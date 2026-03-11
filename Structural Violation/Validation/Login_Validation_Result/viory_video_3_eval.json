@@ -1,0 +1,120 @@
+{
+  "url": "https://www.viory.video/en/videos/a3401_05082025/send-him-to-the-hague-protesters-lay-siege-to-foreign-secretary-lammy-s-london-office-over-uk-complicity-in-gaza-genocide-",
+  "site_name": "viory_video_3",
+  "analysis_timestamp": "2025-08-20T16:29:14.817551",
+  "tracking_domains": {
+    "detected_domains": 4,
+    "wec_domains": 5,
+    "overlap": 4,
+    "detected_unique": 0,
+    "wec_unique": 1,
+    "overlap_rate": 80.0,
+    "detected_overlap": 100.0,
+    "wec_overlap": 80.0,
+    "coverage_score": 0.0,
+    "missing_rate": 20.0,
+    "overlap_domains": [
+      "snap.licdn.com",
+      "mc.yandex.com",
+      "px.ads.linkedin.com",
+      "mc.yandex.ru"
+    ],
+    "detected_unique_domains": [],
+    "wec_unique_domains": [
+      "sentry.ops.viory.team"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 8,
+    "wec_cookies": 19,
+    "overlap": 6,
+    "detected_unique": 2,
+    "wec_unique": 13,
+    "overlap_rate": 28.57142857142857,
+    "detected_overlap": 75.0,
+    "wec_overlap": 31.57894736842105,
+    "coverage_score": 25.0,
+    "missing_rate": 68.42105263157895,
+    "overlap_cookies": [
+      "_ym_uid",
+      "user_timezone",
+      "_ym_d",
+      "_ym_visorc",
+      "metrika_enabled",
+      "_ym_isad"
+    ],
+    "detected_unique_cookies": [
+      "project_tv_app_session",
+      "remember_user_token"
+    ],
+    "wec_unique_cookies": [
+      "receive-cookie-deprecation",
+      "li_gc",
+      "bcookie",
+      "yabs-sid",
+      "yandexuid",
+      "ymex",
+      "sync_cookie_csrf",
+      "sync_cookie_csrf_secondary",
+      "i",
+      "NEXT_LOCALE",
+      "lidc",
+      "yuidss",
+      "bh"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 10,
+    "wec_storage": 8,
+    "overlap": 7,
+    "detected_unique": 3,
+    "wec_unique": 1,
+    "overlap_rate": 63.63636363636363,
+    "detected_overlap": 70.0,
+    "wec_overlap": 87.5,
+    "coverage_score": 30.0,
+    "missing_rate": 12.5,
+    "overlap_storage": [
+      "_ym_retryReqs",
+      "_ym99954645:0_reqNum",
+      "_ym_wv2rf:99954645:0",
+      "i18nextLng",
+      "_ym_uid",
+      "breaking_alerts_autodisplay",
+      "_ym99954645_lsid"
+    ],
+    "detected_unique_storage": [
+      "_ym99954645_lastHit",
+      "i18next.translate.boo",
+      "_ymBRC"
+    ],
+    "wec_unique_storage": [
+      "_ym_synced"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 85,
+      "earliest_timestamp": 1755540734496,
+      "latest_timestamp": 1755540840830
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 100.0,
+    "tracking_coverage": 0.0,
+    "tracking_missing": 20.0,
+    "cookie_overlap": 75.0,
+    "cookie_coverage": 25.0,
+    "cookie_missing": 68.42105263157895,
+    "storage_overlap": 70.0,
+    "storage_coverage": 30.0,
+    "storage_missing": 12.5,
+    "total_overlap_rate": 81.66666666666667,
+    "total_coverage_rate": 27.5,
+    "total_missing_rate": 33.64035087719298
+  }
+}

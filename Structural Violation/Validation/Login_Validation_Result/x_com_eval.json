@@ -1,0 +1,98 @@
+{
+  "url": "https://x.com/oldtoons_/status/1920599608071221364/video/1",
+  "site_name": "x_com",
+  "analysis_timestamp": "2025-08-20T16:37:13.699703",
+  "tracking_domains": {
+    "detected_domains": 8,
+    "wec_domains": 0,
+    "overlap": 0,
+    "detected_unique": 8,
+    "wec_unique": 0,
+    "overlap_rate": 0.0,
+    "detected_overlap": 0.0,
+    "wec_overlap": 0.0,
+    "coverage_score": 100.0,
+    "missing_rate": 0.0,
+    "overlap_domains": [],
+    "detected_unique_domains": [
+      "video.twimg.com",
+      "accounts.google.com",
+      "pbs.twimg.com",
+      "api.x.com",
+      "fonts.gstatic.com",
+      "abs.twimg.com",
+      "abs-0.twimg.com",
+      "play.google.com"
+    ],
+    "wec_unique_domains": []
+  },
+  "cookies": {
+    "detected_cookies": 3,
+    "wec_cookies": 4,
+    "overlap": 2,
+    "detected_unique": 1,
+    "wec_unique": 2,
+    "overlap_rate": 40.0,
+    "detected_overlap": 66.66666666666666,
+    "wec_overlap": 50.0,
+    "coverage_score": 33.33333333333333,
+    "missing_rate": 50.0,
+    "overlap_cookies": [
+      "__cuid",
+      "gt"
+    ],
+    "detected_unique_cookies": [
+      "d_prefs"
+    ],
+    "wec_unique_cookies": [
+      "__cf_bm",
+      "guest_id"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 4,
+    "wec_storage": 2,
+    "overlap": 2,
+    "detected_unique": 2,
+    "wec_unique": 0,
+    "overlap_rate": 50.0,
+    "detected_overlap": 50.0,
+    "wec_overlap": 100.0,
+    "coverage_score": 50.0,
+    "missing_rate": 0.0,
+    "overlap_storage": [
+      "__cuid",
+      "volume"
+    ],
+    "detected_unique_storage": [
+      "test",
+      "__ctst"
+    ],
+    "wec_unique_storage": []
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 13,
+      "earliest_timestamp": 1755543345353,
+      "latest_timestamp": 1755543350658
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 0.0,
+    "tracking_coverage": 100.0,
+    "tracking_missing": 0.0,
+    "cookie_overlap": 66.66666666666666,
+    "cookie_coverage": 33.33333333333333,
+    "cookie_missing": 50.0,
+    "storage_overlap": 50.0,
+    "storage_coverage": 50.0,
+    "storage_missing": 0.0,
+    "total_overlap_rate": 58.33333333333333,
+    "total_coverage_rate": 61.11111111111111,
+    "total_missing_rate": 50.0
+  }
+}

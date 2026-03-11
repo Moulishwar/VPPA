@@ -1,0 +1,351 @@
+{"level":"info","message":"No proxy configuration found.","timestamp":"2025-08-20T15:15:00.173Z"}
+{"level":"info","message":"Chromium called  with following options: ","timestamp":"2025-08-20T15:15:00.175Z"}
+{"level":"info","message":"Done: Creating puppeteer chrome session","timestamp":"2025-08-20T15:15:01.177Z"}
+{"level":"info","message":"Run testHttps","timestamp":"2025-08-20T15:15:01.178Z"}
+{"level":"error","message":"testHttps: HTTPError: Response code 403 (Forbidden)","timestamp":"2025-08-20T15:15:01.388Z"}
+{"error":{"code":"ERR_NON_2XX_3XX_RESPONSE","name":"HTTPError","options":{"agent":{},"allowGetBody":false,"cacheOptions":{},"context":{},"decompress":true,"enableUnixSockets":false,"followRedirect":false,"headers":{"accept-encoding":"gzip, deflate, br","user-agent":"got (https://github.com/sindresorhus/got)"},"hooks":{"afterResponse":[],"beforeError":[],"beforeRedirect":[],"beforeRequest":[],"beforeRetry":[],"init":[]},"http2":false,"https":{},"ignoreInvalidCookies":false,"isStream":false,"maxRedirects":10,"method":"GET","methodRewriting":false,"pagination":{"backoff":0,"countLimit":null,"requestLimit":10000,"stackAllItems":false},"password":"","prefixUrl":"","resolveBodyOnly":false,"responseType":"text","retry":{"backoffLimit":null,"errorCodes":["ETIMEDOUT","ECONNRESET","EADDRINUSE","ECONNREFUSED","EPIPE","ENOTFOUND","ENETUNREACH","EAI_AGAIN"],"limit":2,"methods":["GET","PUT","HEAD","DELETE","OPTIONS","TRACE"],"noise":100,"statusCodes":[408,413,429,500,502,503,504,521,522,524]},"setHost":true,"throwHttpErrors":true,"timeout":{},"url":"https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636","username":""},"timings":{"connect":1755702901302,"end":1755702901385,"lookup":1755702901241,"phases":{"dns":52,"download":2,"firstByte":62,"request":0,"tcp":61,"tls":19,"total":197,"wait":1},"response":1755702901383,"secureConnect":1755702901321,"socket":1755702901189,"start":1755702901188,"upload":1755702901321}},"level":"error","message":"testHttps:","timestamp":"2025-08-20T15:15:01.389Z"}
+{"level":"error","message":"testHttps: HTTPError: Response code 403 (Forbidden)","timestamp":"2025-08-20T15:15:01.630Z"}
+{"error":{"code":"ERR_NON_2XX_3XX_RESPONSE","name":"HTTPError","options":{"agent":{},"allowGetBody":false,"cacheOptions":{},"context":{},"decompress":true,"enableUnixSockets":false,"followRedirect":true,"headers":{"accept-encoding":"gzip, deflate, br","user-agent":"got (https://github.com/sindresorhus/got)"},"hooks":{"afterResponse":[],"beforeError":[],"beforeRedirect":[],"beforeRequest":[],"beforeRetry":[],"init":[]},"http2":false,"https":{"rejectUnauthorized":false},"ignoreInvalidCookies":false,"isStream":false,"maxRedirects":10,"method":"GET","methodRewriting":false,"pagination":{"backoff":0,"countLimit":null,"requestLimit":10000,"stackAllItems":false},"password":"","prefixUrl":"","resolveBodyOnly":false,"responseType":"text","retry":{"backoffLimit":null,"errorCodes":["ETIMEDOUT","ECONNRESET","EADDRINUSE","ECONNREFUSED","EPIPE","ENOTFOUND","ENETUNREACH","EAI_AGAIN"],"limit":2,"methods":["GET","PUT","HEAD","DELETE","OPTIONS","TRACE"],"noise":100,"statusCodes":[408,413,429,500,502,503,504,521,522,524]},"setHost":true,"throwHttpErrors":true,"timeout":{},"url":"https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636","username":""},"timings":{"connect":1755702901478,"end":1755702901629,"lookup":1755702901466,"phases":{"dns":0,"download":1,"firstByte":82,"request":0,"tcp":12,"tls":68,"total":164,"wait":1},"response":1755702901628,"secureConnect":1755702901546,"socket":1755702901466,"start":1755702901465,"upload":1755702901546}},"level":"error","message":"testHttps:","timestamp":"2025-08-20T15:15:01.630Z"}
+{"level":"info","message":"Done: Testing connection using testHttps and testSSL","timestamp":"2025-08-20T15:15:01.631Z"}
+{"level":"info","message":"browsing now to https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636","timestamp":"2025-08-20T15:15:01.631Z","type":"Browser"}
+{"level":"info","message":"Session Cookie (JS) set for host politico.com with key _cbt.","timestamp":"2025-08-20T15:15:02.192Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cbt.","timestamp":"2025-08-20T15:15:02.193Z"}
+{"level":"info","message":"Session Cookie (JS) set for host politico.com with key _cbt.","timestamp":"2025-08-20T15:15:02.194Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cbt.","timestamp":"2025-08-20T15:15:02.195Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cb_ls_test for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:02.195Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _cookie_test.","timestamp":"2025-08-20T15:15:02.845Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _cookie_test.","timestamp":"2025-08-20T15:15:02.846Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cookie_test.","timestamp":"2025-08-20T15:15:02.846Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cookie_test.","timestamp":"2025-08-20T15:15:02.847Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _cookie_test.","timestamp":"2025-08-20T15:15:02.850Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _cookie_test.","timestamp":"2025-08-20T15:15:02.850Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cookie_test.","timestamp":"2025-08-20T15:15:02.851Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cookie_test.","timestamp":"2025-08-20T15:15:02.852Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _cookie_test.","timestamp":"2025-08-20T15:15:02.854Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _cookie_test.","timestamp":"2025-08-20T15:15:02.854Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cookie_test.","timestamp":"2025-08-20T15:15:02.855Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cookie_test.","timestamp":"2025-08-20T15:15:02.855Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _cookie_test.","timestamp":"2025-08-20T15:15:02.880Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _cookie_test.","timestamp":"2025-08-20T15:15:02.881Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cookie_test.","timestamp":"2025-08-20T15:15:02.882Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cookie_test.","timestamp":"2025-08-20T15:15:02.882Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _pcid.","timestamp":"2025-08-20T15:15:02.890Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key utag_main.","timestamp":"2025-08-20T15:15:02.983Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key utag_main.","timestamp":"2025-08-20T15:15:02.984Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key utag_main.","timestamp":"2025-08-20T15:15:02.990Z"}
+{"level":"info","message":"Session Cookie (JS) set for host politico.com with key _cp_pt.","timestamp":"2025-08-20T15:15:02.991Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key utag_vnum.","timestamp":"2025-08-20T15:15:02.993Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key utag_invisit.","timestamp":"2025-08-20T15:15:02.994Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key utag_vi.","timestamp":"2025-08-20T15:15:02.994Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key utag_vs.","timestamp":"2025-08-20T15:15:02.995Z"}
+{"level":"info","message":"Session Cookie (JS) set for host politico.com with key utag_vs.","timestamp":"2025-08-20T15:15:02.998Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key utag_dslv.","timestamp":"2025-08-20T15:15:03.000Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key utag_dslv_s.","timestamp":"2025-08-20T15:15:03.001Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key utag_main.","timestamp":"2025-08-20T15:15:03.003Z"}
+{"level":"info","message":"Session Cookie (JS) set for host politico.com with key _vapi1755702903024.","timestamp":"2025-08-20T15:15:03.014Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _vapi1755702903024.","timestamp":"2025-08-20T15:15:03.016Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key utag_main.","timestamp":"2025-08-20T15:15:03.017Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key s_fid.","timestamp":"2025-08-20T15:15:03.022Z"}
+{"level":"info","message":"Session Cookie (JS) set for host politico.com with key SC_LINKS.","timestamp":"2025-08-20T15:15:03.023Z"}
+{"level":"info","message":"Session Cookie (JS) set for host politico.com with key s_cc.","timestamp":"2025-08-20T15:15:03.025Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.028Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key utag_main.","timestamp":"2025-08-20T15:15:03.029Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key __tbc.","timestamp":"2025-08-20T15:15:03.043Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _cookie_test.","timestamp":"2025-08-20T15:15:03.044Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _cookie_test.","timestamp":"2025-08-20T15:15:03.045Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cookie_test.","timestamp":"2025-08-20T15:15:03.046Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cookie_test.","timestamp":"2025-08-20T15:15:03.046Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key __pat.","timestamp":"2025-08-20T15:15:03.047Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key __pvi.","timestamp":"2025-08-20T15:15:03.048Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _pctx.","timestamp":"2025-08-20T15:15:03.048Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key xbc.","timestamp":"2025-08-20T15:15:03.049Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _sp_user_consent_35511 for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.284Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _sp_user_consent_35511 for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.284Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key utag_main.","timestamp":"2025-08-20T15:15:03.430Z"}
+{"level":"info","message":"LocalStorage filled with key(s) __storage_test__ for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.446Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _sp_local_state for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.451Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _sp_non_keyed_local_state for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.453Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _sp_user_consent_35511 for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.455Z"}
+{"level":"info","message":"LocalStorage filled with key(s) asadEls_freeid for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.496Z"}
+{"level":"info","message":"LocalStorage filled with key(s) asadEls_mi for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.497Z"}
+{"level":"info","message":"LocalStorage filled with key(s) asadEls_miId for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.498Z"}
+{"level":"info","message":"LocalStorage filled with key(s) asadEls_netId for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.499Z"}
+{"level":"info","message":"LocalStorage filled with key(s) asadEls_utiq for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.500Z"}
+{"level":"info","message":"LocalStorage filled with key(s) asadEls_se for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.501Z"}
+{"level":"info","message":"LocalStorage filled with key(s) asadTls for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.502Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _gcl_au.","timestamp":"2025-08-20T15:15:03.610Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _gcl_ls for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.612Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.asadcdn.com with key cookieTest.","timestamp":"2025-08-20T15:15:03.646Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.asadcdn.com with key cookieTest.","timestamp":"2025-08-20T15:15:03.648Z"}
+{"level":"info","message":"LocalStorage filled with key(s) asadTls for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.670Z"}
+{"level":"info","message":"Session Cookie (JS) set for host politico.com with key _cbt.","timestamp":"2025-08-20T15:15:03.696Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cbt.","timestamp":"2025-08-20T15:15:03.709Z"}
+{"level":"info","message":"Session Cookie (JS) set for host politico.com with key _cbt.","timestamp":"2025-08-20T15:15:03.710Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cbt.","timestamp":"2025-08-20T15:15:03.712Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cb_ls_test for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.713Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cb for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.719Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cb_expires for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.720Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cb.","timestamp":"2025-08-20T15:15:03.720Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _chartbeat2 for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.721Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _chartbeat2_expires for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.721Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _chartbeat2.","timestamp":"2025-08-20T15:15:03.722Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cb_svref for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.723Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cb_svref_expires for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.723Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cb_svref.","timestamp":"2025-08-20T15:15:03.724Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.politico.com with key _cb_svref.","timestamp":"2025-08-20T15:15:03.726Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cb_svref for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.728Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cb_svref_expires for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.729Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cb_svref.","timestamp":"2025-08-20T15:15:03.729Z"}
+{"level":"info","message":"Session Cookie (JS) set for host politico.com with key _cbt.","timestamp":"2025-08-20T15:15:03.741Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cbt.","timestamp":"2025-08-20T15:15:03.751Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.politico.com with key _cb_svref.","timestamp":"2025-08-20T15:15:03.755Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.politico.com with key _cb_svref.","timestamp":"2025-08-20T15:15:03.759Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cb_svref for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.768Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cb_svref_expires for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.769Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cb_svref.","timestamp":"2025-08-20T15:15:03.771Z"}
+{"level":"info","message":"Session Cookie (JS) set for host politico.com with key _cbt.","timestamp":"2025-08-20T15:15:03.782Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cbt.","timestamp":"2025-08-20T15:15:03.783Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _v__chartbeat3 for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.793Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _v__chartbeat3_expires for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.794Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _v__chartbeat3.","timestamp":"2025-08-20T15:15:03.796Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.politico.com with key _cb_svref.","timestamp":"2025-08-20T15:15:03.798Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.politico.com with key _cb_svref.","timestamp":"2025-08-20T15:15:03.799Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cb_svref for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.800Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cb_svref_expires for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.801Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cb_svref.","timestamp":"2025-08-20T15:15:03.802Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _sp_user_consent_35511 for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:03.810Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key usnatUUID.","timestamp":"2025-08-20T15:15:03.811Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.asadcdn.com with key acorns_list.","timestamp":"2025-08-20T15:15:03.857Z"}
+{"level":"info","message":"LocalStorage filled with key(s) asadEls_freeid for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.010Z"}
+{"level":"info","message":"LocalStorage filled with key(s) asadEls_mi for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.011Z"}
+{"level":"info","message":"LocalStorage filled with key(s) asadEls_miId for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.012Z"}
+{"level":"info","message":"LocalStorage filled with key(s) asadEls_netId for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.013Z"}
+{"level":"info","message":"LocalStorage filled with key(s) asadEls_utiq for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.015Z"}
+{"level":"info","message":"LocalStorage filled with key(s) asadEls_se for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.015Z"}
+{"level":"info","message":"LocalStorage filled with key(s) asadTls for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.016Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.037Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.038Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.040Z"}
+{"level":"info","message":"LocalStorage filled with key(s) rc::a for origin https://www.google.com.","timestamp":"2025-08-20T15:15:04.133Z"}
+{"level":"info","message":"LocalStorage filled with key(s) prebid.cookieTest for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.229Z"}
+{"level":"info","message":"LocalStorage filled with key(s) prebid.cookieTest for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.231Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _rdc1755702904242.","timestamp":"2025-08-20T15:15:04.235Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _rdc1755702904242.","timestamp":"2025-08-20T15:15:04.237Z"}
+{"level":"info","message":"LocalStorage filled with key(s) petra_exp for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.240Z"}
+{"level":"info","message":"LocalStorage filled with key(s) petra_cst for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.241Z"}
+{"level":"info","message":"LocalStorage filled with key(s) petra for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.242Z"}
+{"level":"info","message":"LocalStorage filled with key(s) prebid.cookieTest for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.262Z"}
+{"level":"info","message":"LocalStorage filled with key(s) prebid.cookieTest for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.277Z"}
+{"level":"info","message":"LocalStorage filled with key(s) prebid.cookieTest for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.278Z"}
+{"level":"info","message":"LocalStorage filled with key(s) prebid.cookieTest for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.278Z"}
+{"level":"info","message":"LocalStorage filled with key(s) __storage_test__ for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.367Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _mkto_trk.","timestamp":"2025-08-20T15:15:04.386Z"}
+{"level":"info","message":"LocalStorage filled with key(s) prebid.cookieTest for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.395Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _cookie_test.","timestamp":"2025-08-20T15:15:04.560Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _cookie_test.","timestamp":"2025-08-20T15:15:04.562Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cookie_test.","timestamp":"2025-08-20T15:15:04.562Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cookie_test.","timestamp":"2025-08-20T15:15:04.563Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _cookie_test.","timestamp":"2025-08-20T15:15:04.567Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _cookie_test.","timestamp":"2025-08-20T15:15:04.567Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cookie_test.","timestamp":"2025-08-20T15:15:04.568Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cookie_test.","timestamp":"2025-08-20T15:15:04.568Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cX_check for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.570Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _ls_ttl for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.580Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cX_segmentInfo for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.583Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.politico.com with key cX_P.","timestamp":"2025-08-20T15:15:04.584Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.politico.com with key cX_P.","timestamp":"2025-08-20T15:15:04.585Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _cookie_test.","timestamp":"2025-08-20T15:15:04.586Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _cookie_test.","timestamp":"2025-08-20T15:15:04.586Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cookie_test.","timestamp":"2025-08-20T15:15:04.587Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cookie_test.","timestamp":"2025-08-20T15:15:04.587Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key cX_P.","timestamp":"2025-08-20T15:15:04.588Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _ls_ttl for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.590Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cX_segmentInfo for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.590Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.politico.com with key cX_P.","timestamp":"2025-08-20T15:15:04.591Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.politico.com with key cX_P.","timestamp":"2025-08-20T15:15:04.592Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _cookie_test.","timestamp":"2025-08-20T15:15:04.592Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _cookie_test.","timestamp":"2025-08-20T15:15:04.593Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cookie_test.","timestamp":"2025-08-20T15:15:04.593Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cookie_test.","timestamp":"2025-08-20T15:15:04.594Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key cX_P.","timestamp":"2025-08-20T15:15:04.595Z"}
+{"level":"info","message":"LocalStorage filled with key(s) petra_exp for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.603Z"}
+{"level":"info","message":"LocalStorage filled with key(s) petra_cst for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.604Z"}
+{"level":"info","message":"LocalStorage filled with key(s) petra for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.605Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key panoramaId.","timestamp":"2025-08-20T15:15:04.684Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.politico.com with key cto_bundle.","timestamp":"2025-08-20T15:15:04.991Z"}
+{"level":"info","message":"LocalStorage filled with key(s) cto_bundle for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:04.994Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cX_atfr for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:05.022Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cX_atfr for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:05.023Z"}
+{"level":"info","message":"Session Cookie (JS) set for host www.politico.com with key _gd1755702905038_33acrossId.","timestamp":"2025-08-20T15:15:05.029Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.politico.com with key _gd1755702905038_33acrossId.","timestamp":"2025-08-20T15:15:05.031Z"}
+{"level":"info","message":"Session Cookie (JS) set for host politico.com with key _gd1755702905038_33acrossId.","timestamp":"2025-08-20T15:15:05.032Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _gd1755702905038_33acrossId.","timestamp":"2025-08-20T15:15:05.033Z"}
+{"level":"info","message":"Session Cookie (JS) set for host com with key _gd1755702905038_33acrossId.","timestamp":"2025-08-20T15:15:05.034Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _gd1755702905038_33acrossId.","timestamp":"2025-08-20T15:15:05.034Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key 33acrossId.","timestamp":"2025-08-20T15:15:05.035Z"}
+{"level":"info","message":"Session Cookie (JS) set for host www.politico.com with key _gd1755702905045_33acrossId.","timestamp":"2025-08-20T15:15:05.036Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.politico.com with key _gd1755702905045_33acrossId.","timestamp":"2025-08-20T15:15:05.037Z"}
+{"level":"info","message":"Session Cookie (JS) set for host politico.com with key _gd1755702905045_33acrossId.","timestamp":"2025-08-20T15:15:05.037Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _gd1755702905045_33acrossId.","timestamp":"2025-08-20T15:15:05.038Z"}
+{"level":"info","message":"Session Cookie (JS) set for host com with key _gd1755702905045_33acrossId.","timestamp":"2025-08-20T15:15:05.038Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _gd1755702905045_33acrossId.","timestamp":"2025-08-20T15:15:05.040Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key 33acrossIdFp.","timestamp":"2025-08-20T15:15:05.040Z"}
+{"level":"info","message":"Session Cookie (JS) set for host www.politico.com with key _gd1755702905050_33acrossId.","timestamp":"2025-08-20T15:15:05.041Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.politico.com with key _gd1755702905050_33acrossId.","timestamp":"2025-08-20T15:15:05.043Z"}
+{"level":"info","message":"Session Cookie (JS) set for host politico.com with key _gd1755702905050_33acrossId.","timestamp":"2025-08-20T15:15:05.044Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _gd1755702905050_33acrossId.","timestamp":"2025-08-20T15:15:05.045Z"}
+{"level":"info","message":"Session Cookie (JS) set for host com with key _gd1755702905050_33acrossId.","timestamp":"2025-08-20T15:15:05.046Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _gd1755702905050_33acrossId.","timestamp":"2025-08-20T15:15:05.047Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key 33acrossIdTp.","timestamp":"2025-08-20T15:15:05.048Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:05.063Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:05.064Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:05.065Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:05.067Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:05.067Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:05.068Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:05.069Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:05.070Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:05.070Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key nol_fpid.","timestamp":"2025-08-20T15:15:05.227Z"}
+{"level":"info","message":"LocalStorage filled with key(s) nol_lsid for origin https://cdn-gl.imrworldwide.com.","timestamp":"2025-08-20T15:15:05.360Z"}
+{"level":"info","message":"LocalStorage filled with key(s) nol_lsid for origin https://cdn-gl.imrworldwide.com.","timestamp":"2025-08-20T15:15:05.365Z"}
+{"level":"info","message":"LocalStorage filled with key(s) nol_emmURL for origin https://cdn-gl.imrworldwide.com.","timestamp":"2025-08-20T15:15:05.368Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host pubmatic.com with key KTPCACOOKIE.","timestamp":"2025-08-20T15:15:05.388Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cX_atfr for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:05.516Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host admatic.de with key uids.","timestamp":"2025-08-20T15:15:05.947Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host admatic.de with key uids.","timestamp":"2025-08-20T15:15:05.949Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host admatic.de with key uids.","timestamp":"2025-08-20T15:15:05.950Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cX_atfr for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.014Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.098Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.099Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.099Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.100Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.100Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.104Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.105Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.106Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.107Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.107Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.108Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.109Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.110Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.110Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.111Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.112Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.113Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.114Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.114Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.115Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.115Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.116Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.116Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.117Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.117Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.118Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.118Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _ls_ttl for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.190Z"}
+{"level":"info","message":"LocalStorage filled with key(s) __tp-gaAccount for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.191Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cX_atfr for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:06.504Z"}
+{"level":"info","message":"Session Cookie (JS) set for host vid.vidoomy.com with key cookietest.","timestamp":"2025-08-20T15:15:06.890Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host vid.vidoomy.com with key cookietest.","timestamp":"2025-08-20T15:15:06.891Z"}
+{"level":"info","message":"Session Cookie (JS) set for host vid.vidoomy.com with key cookietest.","timestamp":"2025-08-20T15:15:06.940Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host vid.vidoomy.com with key cookietest.","timestamp":"2025-08-20T15:15:06.942Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cX_atfr for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:07.017Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:07.080Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:07.081Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:07.081Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:07.081Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:07.081Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:07.082Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:07.082Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:07.082Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:07.083Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:07.083Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:07.083Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:07.083Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:07.083Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:07.084Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:07.084Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:07.084Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:07.085Z"}
+{"level":"info","message":"LocalStorage filled with key(s) tealium_timing for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:07.085Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cX_atfr for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:07.518Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cX_atfr for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:08.024Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cX_atfr for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:08.525Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cX_atfr for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:09.040Z"}
+{"level":"info","message":"Done: Loading page","timestamp":"2025-08-20T15:15:09.048Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cX_atfr for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:09.550Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cX_atfr for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:09.552Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cX_atfr for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:10.388Z"}
+{"level":"info","message":"Done: Collecting screenshots","timestamp":"2025-08-20T15:15:10.394Z"}
+{"level":"info","message":"Done: Collecting links","timestamp":"2025-08-20T15:15:10.411Z"}
+{"level":"info","message":"Done: Collecting forms","timestamp":"2025-08-20T15:15:10.414Z"}
+{"level":"info","message":"Done: Collecting cookies","timestamp":"2025-08-20T15:15:10.419Z"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.423Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.424Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.426Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.427Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.428Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.429Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.430Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.432Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.433Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.434Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.436Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.437Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.438Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.439Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.441Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.443Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.444Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.445Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.446Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.447Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.448Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.449Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.450Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.451Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.452Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.454Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.455Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.456Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.457Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.459Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.460Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.462Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.463Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.464Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.466Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.467Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.468Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.469Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.470Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.471Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.472Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.473Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.474Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.475Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.476Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.477Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.479Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.480Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.482Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:15:10.483Z","type":"Browser"}
+{"level":"info","message":"Done: Collecting local storage","timestamp":"2025-08-20T15:15:10.483Z"}
+{"level":"info","message":"Done: Collecting websocket log","timestamp":"2025-08-20T15:15:10.484Z"}
+{"level":"info","message":"Done: Browsing samples","timestamp":"2025-08-20T15:15:10.484Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cX_atfr for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:10.611Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _chartbeat4 for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:10.620Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _chartbeat4_expires for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:10.622Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _chartbeat4.","timestamp":"2025-08-20T15:15:10.623Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _v__cb_cp for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:10.624Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _v__cb_cp_expires for origin https://www.politico.com.","timestamp":"2025-08-20T15:15:10.625Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _v__cb_cp.","timestamp":"2025-08-20T15:15:10.626Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.politico.com with key cX_P.","timestamp":"2025-08-20T15:15:10.626Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.politico.com with key cX_P.","timestamp":"2025-08-20T15:15:10.627Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _cookie_test.","timestamp":"2025-08-20T15:15:10.628Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _cookie_test.","timestamp":"2025-08-20T15:15:10.629Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cookie_test.","timestamp":"2025-08-20T15:15:10.630Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key _cookie_test.","timestamp":"2025-08-20T15:15:10.630Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host politico.com with key cX_P.","timestamp":"2025-08-20T15:15:10.631Z"}
+{"level":"info","message":"Done: Ending session","timestamp":"2025-08-20T15:15:11.121Z"}

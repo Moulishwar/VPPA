@@ -1,0 +1,946 @@
+- name: mc
+  domain: quantserve.com
+  path: /
+  value: 68a5b030-66b33-4a8cf-3be72
+  expires: 2026-09-20T11:23:28.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://pixel.quantserve.com/pixel;r=199882608;rf=0;a=p-54Nt-1NAaEEe0;url=https%3A%2F%2Finstaread.co%2Fplayer%3Farticle%3Djosh-and-lori-shapiro-share-secret-to-28-years-of-blissful-bliss-in-anniversary-video%26publication%3Dphillyvoice%26article_url%3Dhttps%253A%252F%252Fwww.phillyvoice.com%252Fjosh-lori-shapiro-anniversary-video%26version%3D1755687600000;ref=https%3A%2F%2Fwww.phillyvoice.com%2F;ns=1;ce=1;qjs=1;qv=228ee872-20250820103301;dst=1;et=1755689009120;tzo=-60;ogl=;d=instaread.co;uh=e51ed67dfb8d91dc24b15e2ace0c3bc33bc53c3e1dfb09200d6c2f8387d67ea6;uht=2;fpan=1;fpa=P1-6f0fdcbf-f5c4-4566-93bf-69efbc1dd018;pbc=;_ses=c1753d26-be6b-488e-a821-87c16f9e9745;_seg=0;_ss=1;gdpr=0;mdl=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://pixel.quantserve.com/pixel;r=199882608;rf=0;a=p-54Nt-1NAaEEe0;url=https%3A%2F%2Finstaread.co%2Fplayer%3Farticle%3Djosh-and-lori-shapiro-share-secret-to-28-years-of-blissful-bliss-in-anniversary-video%26publication%3Dphillyvoice%26article_url%3Dhttps%253A%252F%252Fwww.phillyvoice.com%252Fjosh-lori-shapiro-anniversary-video%26version%3D1755687600000;ref=https%3A%2F%2Fwww.phillyvoice.com%2F;ns=1;ce=1;qjs=1;qv=228ee872-20250820103301;dst=1;et=1755689009120;tzo=-60;ogl=;d=instaread.co;uh=e51ed67dfb8d91dc24b15e2ace0c3bc33bc53c3e1dfb09200d6c2f8387d67ea6;uht=2;fpan=1;fpa=P1-6f0fdcbf-f5c4-4566-93bf-69efbc1dd018;pbc=;_ses=c1753d26-be6b-488e-a821-87c16f9e9745;_seg=0;_ss=1;gdpr=0;mdl=
+    type: Cookie.HTTP
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  expiresDays: 396
+  session: false
+  firstPartyStorage: false
+- name: uuid
+  domain: mathtag.com
+  path: /
+  value: c85e68a5-b032-4500-9862-29f8f3f9bc3b
+  expires: 2026-09-17T11:23:30.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://pixel.mathtag.com/misc/img?mop_seq=1:1&mt_cb=107527&check=c85e68a5-b032-4500-9862-29f8f3f9bc3b&mop_top=&gdpr=&gdpr_consent=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://pixel.mathtag.com/misc/img?mop_seq=1:1&mt_cb=107527&check=c85e68a5-b032-4500-9862-29f8f3f9bc3b&mop_top=&gdpr=&gdpr_consent=
+    type: Cookie.HTTP
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  expiresDays: 393
+  session: false
+  firstPartyStorage: false
+- name: MUID
+  domain: clarity.ms
+  path: /
+  value: 10575E50B9086E253165481EBD086017
+  expires: 2026-09-14T11:23:26.000Z
+  log:
+    stack:
+      - fileName: https://c.clarity.ms/c.gif
+        source: set in Set-Cookie HTTP response header for https://c.clarity.ms/c.gif
+    type: Cookie.HTTP
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: MUID
+  domain: bing.com
+  path: /
+  value: 14B345BA96D563EE36DD53F4974262E1
+  expires: 2026-09-14T11:23:26.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=9EAE955CF9794D4AA3EDE2409AA6F947&RedC=c.clarity.ms&MXFR=10575E50B9086E253165481EBD086017
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=9EAE955CF9794D4AA3EDE2409AA6F947&RedC=c.clarity.ms&MXFR=10575E50B9086E253165481EBD086017
+    type: Cookie.HTTP
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: SRM_B
+  domain: c.bing.com
+  path: /
+  value: 14B345BA96D563EE36DD53F4974262E1
+  expires: 2026-09-14T11:23:26.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=9EAE955CF9794D4AA3EDE2409AA6F947&RedC=c.clarity.ms&MXFR=10575E50B9086E253165481EBD086017
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=9EAE955CF9794D4AA3EDE2409AA6F947&RedC=c.clarity.ms&MXFR=10575E50B9086E253165481EBD086017
+    type: Cookie.HTTP
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: _rxuuid
+  domain: 1rx.io
+  path: /
+  value: >-
+    %7B%22rx_uuid%22%3A%22RX-21651375-da7e-47be-8347-435e57522414-003%22%2C%22zdxidn%22%3A%222064%22%2C%22nxtrdr%22%3A%22https%3A%2F%2Fuser-sync-api.anyclip.com%2Fsetuid%3Fbidder%3Drhythmone%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D%26uid%3D%5BRX_UUID%5D%22%7D
+  expires: 2026-08-20T11:23:28.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://sync.1rx.io/usersync2/rmphb?gdpr=&gdpr_consent=&us_privacy=&redir=https%3A%2F%2Fuser-sync-api.anyclip.com%2Fsetuid%3Fbidder%3Drhythmone%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D%26uid%3D%5BRX_UUID%5D
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sync.1rx.io/usersync2/rmphb?gdpr=&gdpr_consent=&us_privacy=&redir=https%3A%2F%2Fuser-sync-api.anyclip.com%2Fsetuid%3Fbidder%3Drhythmone%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D%26uid%3D%5BRX_UUID%5D
+    type: Cookie.HTTP
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: _clck
+  domain: instaread.co
+  path: /
+  value: z8s3ry%5E2%5Efym%5E0%5E2058
+  expires: 2026-08-20T11:23:27.000Z
+  log:
+    stack:
+      - columnNumber: 68075
+        lineNumber: 2
+        fileName: https://scripts.clarity.ms/0.8.25/clarity.js
+        functionName: fo
+        source: '    at fo (https://scripts.clarity.ms/0.8.25/clarity.js:2:68075)'
+      - columnNumber: 66374
+        lineNumber: 2
+        fileName: https://scripts.clarity.ms/0.8.25/clarity.js
+        functionName: io
+        source: '    at io (https://scripts.clarity.ms/0.8.25/clarity.js:2:66374)'
+    type: Cookie.JS
+    location: https://www.phillyvoice.com
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: disqus_unique
+  domain: disqus.com
+  path: /
+  value: 5960kff1mtkvpe
+  expires: 2026-08-20T11:23:27.000Z
+  log:
+    stack:
+      - columnNumber: 2134
+        lineNumber: 1
+        fileName: >-
+          https://c.disquscdn.com/next/recommendations/recommendations.bundle.6a1d9502c16b2fe4a283969ce84f714a.js
+        functionName: Object.create
+        source: '    at Object.create (https://c.disquscdn.com/next/recommendations/recommendations.bundle.6a1d9502c16b2fe4a283969ce84f714a.js:1:2134)'
+      - columnNumber: 4862
+        lineNumber: 1
+        fileName: >-
+          https://c.disquscdn.com/next/recommendations/recommendations.bundle.6a1d9502c16b2fe4a283969ce84f714a.js
+        functionName: h.init
+        source: '    at h.init (https://c.disquscdn.com/next/recommendations/recommendations.bundle.6a1d9502c16b2fe4a283969ce84f714a.js:1:4862)'
+    type: Cookie.JS
+    location: https://www.phillyvoice.com
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: CLID
+  domain: www.clarity.ms
+  path: /
+  value: 3521c3c7ec6d4f1480dfbac380b5edc4.20250820.20260820
+  expires: 2026-08-20T11:23:25.000Z
+  log:
+    stack:
+      - fileName: https://www.clarity.ms/tag/ruzcbyv17b
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.clarity.ms/tag/ruzcbyv17b
+    type: Cookie.HTTP
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: KTPCACOOKIE
+  domain: pubmatic.com
+  path: /
+  value: 'YES'
+  expires: 2025-11-18T11:23:33.000Z
+  log:
+    stack:
+      - columnNumber: 14726
+        lineNumber: 1
+        fileName: >-
+          https://ads.pubmatic.com/AdServer/js/user_sync.html?gdpr=&gdpr_consent=&us_privacy=&predirect=https%3A%2F%2Fuser-sync-api.anyclip.com%2Fsetuid%3Fbidder%3Dpubmatic%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D%26uid%3D
+        functionName: ax
+        source: '    at ax (https://ads.pubmatic.com/AdServer/js/user_sync.html?gdpr=&gdpr_consent=&us_privacy=&predirect=https%3A%2F%2Fuser-sync-api.anyclip.com%2Fsetuid%3Fbidder%3Dpubmatic%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D%26uid%3D:1:14726)'
+      - columnNumber: 19382
+        lineNumber: 1
+        fileName: >-
+          https://ads.pubmatic.com/AdServer/js/user_sync.html?gdpr=&gdpr_consent=&us_privacy=&predirect=https%3A%2F%2Fuser-sync-api.anyclip.com%2Fsetuid%3Fbidder%3Dpubmatic%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D%26uid%3D
+        functionName: j
+        source: '    at j (https://ads.pubmatic.com/AdServer/js/user_sync.html?gdpr=&gdpr_consent=&us_privacy=&predirect=https%3A%2F%2Fuser-sync-api.anyclip.com%2Fsetuid%3Fbidder%3Dpubmatic%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D%26uid%3D:1:19382)'
+    type: Cookie.JS
+    location: https://www.phillyvoice.com
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: tluid
+  domain: 3lift.com
+  path: /
+  value: '2166204503458731094924'
+  expires: 2025-11-18T11:23:31.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://eb2.3lift.com/getuid?gdpr=&cmp_cs=&us_privacy=&redir=https%3A%2F%2Fuser-sync-api.anyclip.com%2Fsetuid%3Fbidder%3Dtriplelift%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D%26uid%3D%24UID
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://eb2.3lift.com/getuid?gdpr=&cmp_cs=&us_privacy=&redir=https%3A%2F%2Fuser-sync-api.anyclip.com%2Fsetuid%3Fbidder%3Dtriplelift%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D%26uid%3D%24UID
+    type: Cookie.HTTP
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: aniC
+  domain: opamarketplace.com
+  path: /
+  value: 1755689009013-172026134205-000957-014-001505
+  expires: 2025-09-09T11:23:29.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://servx.opamarketplace.com/api/adserver/vast3/?AV_PUBLISHERID=64254c8141d4b90ab409c917&AV_CHANNELID=682c85e06d7f5b1ae00027a1&AV_URL=[URL_MACRO]&cb=825804581&AV_WIDTH=[WIDTH_MACRO]&AV_HEIGHT=[HEIGHT_MACRO]&tgt=0&AV_PLCMT=[PLCMT_MACRO]
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://servx.opamarketplace.com/api/adserver/vast3/?AV_PUBLISHERID=64254c8141d4b90ab409c917&AV_CHANNELID=682c85e06d7f5b1ae00027a1&AV_URL=[URL_MACRO]&cb=825804581&AV_WIDTH=[WIDTH_MACRO]&AV_HEIGHT=[HEIGHT_MACRO]&tgt=0&AV_PLCMT=[PLCMT_MACRO]
+    type: Cookie.HTTP
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  expiresDays: 20
+  session: false
+  firstPartyStorage: false
+- name: MR
+  domain: c.bing.com
+  path: /
+  value: '0'
+  expires: 2025-08-27T11:23:26.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=9EAE955CF9794D4AA3EDE2409AA6F947&RedC=c.clarity.ms&MXFR=10575E50B9086E253165481EBD086017
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=9EAE955CF9794D4AA3EDE2409AA6F947&RedC=c.clarity.ms&MXFR=10575E50B9086E253165481EBD086017
+    type: Cookie.HTTP
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: _dlt
+  domain: instaread.co
+  path: /
+  value: '1'
+  expires: 2025-08-21T11:23:29.000Z
+  log:
+    stack:
+      - columnNumber: 19103
+        lineNumber: 2
+        fileName: https://secure.quantserve.com/quant.js
+        source: '    at https://secure.quantserve.com/quant.js:2:19103'
+      - columnNumber: 19272
+        lineNumber: 2
+        fileName: https://secure.quantserve.com/quant.js
+        source: '    at https://secure.quantserve.com/quant.js:2:19272'
+    type: Cookie.JS
+    location: https://www.phillyvoice.com
+  expiresDays: 1
+  session: false
+  firstPartyStorage: false
+- name: _clsk
+  domain: instaread.co
+  path: /
+  value: 8kynsn%5E1755689007716%5E1%5E0%5Es.clarity.ms%2Fcollect
+  expires: 2025-08-21T11:23:27.000Z
+  log:
+    stack:
+      - columnNumber: 68075
+        lineNumber: 2
+        fileName: https://scripts.clarity.ms/0.8.25/clarity.js
+        functionName: fo
+        source: '    at fo (https://scripts.clarity.ms/0.8.25/clarity.js:2:68075)'
+      - columnNumber: 66050
+        lineNumber: 2
+        fileName: https://scripts.clarity.ms/0.8.25/clarity.js
+        functionName: ao
+        source: '    at ao (https://scripts.clarity.ms/0.8.25/clarity.js:2:66050)'
+    type: Cookie.JS
+    location: https://www.phillyvoice.com
+  expiresDays: 1
+  session: false
+  firstPartyStorage: false
+- name: __jid
+  domain: disqus.com
+  path: /
+  value: 5960kc723hdime
+  expires: 2025-08-20T11:53:27.000Z
+  log:
+    stack:
+      - columnNumber: 2134
+        lineNumber: 1
+        fileName: >-
+          https://c.disquscdn.com/next/recommendations/recommendations.bundle.6a1d9502c16b2fe4a283969ce84f714a.js
+        functionName: Object.create
+        source: '    at Object.create (https://c.disquscdn.com/next/recommendations/recommendations.bundle.6a1d9502c16b2fe4a283969ce84f714a.js:1:2134)'
+      - columnNumber: 4474
+        lineNumber: 1
+        fileName: >-
+          https://c.disquscdn.com/next/recommendations/recommendations.bundle.6a1d9502c16b2fe4a283969ce84f714a.js
+        functionName: g.persist
+        source: '    at g.persist (https://c.disquscdn.com/next/recommendations/recommendations.bundle.6a1d9502c16b2fe4a283969ce84f714a.js:1:4474)'
+    type: Cookie.JS
+    location: https://www.phillyvoice.com
+  expiresDays: 0.02
+  session: false
+  firstPartyStorage: false
+- name: __cf_bm
+  domain: icanhazip.com
+  path: /
+  value: >-
+    hZH9rMAYer89HQ_vvsL1n3UKDnGwzuMVoeTt08xCORA-1755689006-1.0.1.1-M6X2uhZjBLnNeJ8acmNnMAOZHDeZR8zzyH6E1y.hFFAGoRHXQfitUOHu8.569CpQ7vDBj09HYFEDXTqFh1RCu1mn96CW5DDNWunWNRvaR3o
+  expires: 2025-08-20T11:53:26.000Z
+  log:
+    stack:
+      - fileName: https://ipv4.icanhazip.com/
+        source: set in Set-Cookie HTTP response header for https://ipv4.icanhazip.com/
+    type: Cookie.HTTP
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  expiresDays: 0.02
+  session: false
+  firstPartyStorage: false
+- name: ANONCHK
+  domain: c.clarity.ms
+  path: /
+  value: '0'
+  expires: 2025-08-20T11:33:26.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://c.clarity.ms/c.gif?ctsa=mr&CtsSyncId=9EAE955CF9794D4AA3EDE2409AA6F947&MUID=14B345BA96D563EE36DD53F4974262E1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://c.clarity.ms/c.gif?ctsa=mr&CtsSyncId=9EAE955CF9794D4AA3EDE2409AA6F947&MUID=14B345BA96D563EE36DD53F4974262E1
+    type: Cookie.HTTP
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: TESTCOOKIESENABLED
+  domain: www.youtube.com
+  path: /
+  value: '1'
+  expires: 2025-08-20T11:24:26.000Z
+  log:
+    stack:
+      - columnNumber: 471
+        lineNumber: 8317
+        fileName: >-
+          https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js
+        functionName: g.k.set
+        source: '    at g.k.set (https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js:8317:471)'
+      - columnNumber: 663
+        lineNumber: 8316
+        fileName: >-
+          https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js
+        functionName: g.k.isEnabled
+        source: '    at g.k.isEnabled (https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js:8316:663)'
+    type: Cookie.JS
+    location: https://www.phillyvoice.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _ga_PREQSLLLMX
+  value: GS2.1.s1755689006$o1$g0$t1755689006$j60$l0$h0
+  domain: phillyvoice.com
+  path: /
+  expires: 1790249006.731184
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:23:26.731Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 507
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-PREQSLLLMX&cx=c&gtm=45He58i1v77920174za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-PREQSLLLMX&cx=c&gtm=45He58i1v77920174za200:507:273)'
+      - columnNumber: 239
+        lineNumber: 509
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-PREQSLLLMX&cx=c&gtm=45He58i1v77920174za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-PREQSLLLMX&cx=c&gtm=45He58i1v77920174za200:509:239)'
+    type: Cookie.JS
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.1057931533.1755689006
+  domain: phillyvoice.com
+  path: /
+  expires: 1790249006.568715
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:23:26.568Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 507
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-PREQSLLLMX&cx=c&gtm=45He58i1v77920174za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-PREQSLLLMX&cx=c&gtm=45He58i1v77920174za200:507:273)'
+      - columnNumber: 239
+        lineNumber: 509
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-PREQSLLLMX&cx=c&gtm=45He58i1v77920174za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-PREQSLLLMX&cx=c&gtm=45He58i1v77920174za200:509:239)'
+    type: Cookie.JS
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  firstPartyStorage: false
+- name: _omappvp
+  value: >-
+    zKVGQfSgmqa6tkgBbAFhQwhqONw1redXPRgVVUk4iB5ryVdDCfDwDR8rojCtq8cPpoTjKmtOZpFRndkMZGDc6JkWHpD4rgLI
+  domain: www.phillyvoice.com
+  path: /
+  expires: 1790249006.204743
+  size: 104
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:23:26.204Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 2469
+        lineNumber: 1
+        fileName: https://a.optmnstr.com/app/js/api.min.js
+        functionName: r.create
+        source: '    at r.create (https://a.optmnstr.com/app/js/api.min.js:1:2469)'
+      - columnNumber: 3353
+        lineNumber: 1
+        fileName: https://a.optmnstr.com/app/js/api.min.js
+        functionName: r.setPersistent
+        source: '    at r.setPersistent (https://a.optmnstr.com/app/js/api.min.js:1:3353)'
+    type: Cookie.JS
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  firstPartyStorage: false
+- name: ac_cclang
+  value: ''
+  domain: www.phillyvoice.com
+  path: /
+  expires: 1790249006.086187
+  size: 9
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:23:26.086Z
+  expiresDays: 400
+  firstPartyStorage: false
+- name: _awl
+  value: >-
+    2.1755689006.5-384e4b5f2cc087001c2e6c0f3b3eaff3-6763652d6575726f70652d7765737431-0
+  domain: phillyvoice.com
+  path: /
+  expires: 1789817007.166
+  size: 86
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T11:23:27.166Z
+  expiresDays: 395
+  firstPartyStorage: false
+- name: VISITOR_PRIVACY_METADATA
+  value: CgJHQhIEGgAgLA%3D%3D
+  domain: youtube.com
+  path: /
+  expires: 1771241006.046534
+  size: 44
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://phillyvoice.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T11:23:26.046Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/_0aqaIjyiWk?feature=oembed
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/_0aqaIjyiWk?feature=oembed
+    type: Cookie.HTTP
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  firstPartyStorage: false
+- name: VISITOR_INFO1_LIVE
+  value: f7_7-s9g0WA
+  domain: youtube.com
+  path: /
+  expires: 1771241006.046474
+  size: 29
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://phillyvoice.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T11:23:26.046Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/_0aqaIjyiWk?feature=oembed
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/_0aqaIjyiWk?feature=oembed
+    type: Cookie.HTTP
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  firstPartyStorage: false
+- name: __Secure-ROLLOUT_TOKEN
+  value: CPajwMWVrJr7QBCf9_Cbo5mPAxif9_Cbo5mPAw%3D%3D
+  domain: youtube.com
+  path: /
+  expires: 1771241006.046368
+  size: 66
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://phillyvoice.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T11:23:26.046Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/_0aqaIjyiWk?feature=oembed
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/_0aqaIjyiWk?feature=oembed
+    type: Cookie.HTTP
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  firstPartyStorage: false
+- name: tluidp
+  value: '2166204503458731094924'
+  domain: 3lift.com
+  path: /
+  expires: 1763465012.664439
+  size: 28
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://phillyvoice.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2025-11-18T11:23:32.664Z
+  expiresDays: 90
+  log:
+    stack:
+      - fileName: >-
+          https://eb2.3lift.com/getuid?gdpr=&cmp_cs=&us_privacy=&redir=https%3A%2F%2Fuser-sync-api.anyclip.com%2Fsetuid%3Fbidder%3Dtriplelift%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D%26uid%3D%24UID
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://eb2.3lift.com/getuid?gdpr=&cmp_cs=&us_privacy=&redir=https%3A%2F%2Fuser-sync-api.anyclip.com%2Fsetuid%3Fbidder%3Dtriplelift%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D%26uid%3D%24UID
+    type: Cookie.HTTP
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  firstPartyStorage: false
+- name: ac_user_id
+  value: >-
+    ac8yjpk2xleglukaa613e3c0834746327d7c74d761c15638ce61420b4b75a38d09e3eb1faeddd1a
+  domain: www.phillyvoice.com
+  path: /
+  expires: 1758281007.649648
+  size: 89
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T11:23:27.649Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 43381
+        lineNumber: 2
+        fileName: >-
+          https://player.anyclip.com/anyclip-widget/lre-widget/prod/v1/src/lre.js
+        functionName: u
+        source: '    at u (https://player.anyclip.com/anyclip-widget/lre-widget/prod/v1/src/lre.js:2:43381)'
+      - columnNumber: 43652
+        lineNumber: 2
+        fileName: >-
+          https://player.anyclip.com/anyclip-widget/lre-widget/prod/v1/src/lre.js
+        functionName: d
+        source: '    at d (https://player.anyclip.com/anyclip-widget/lre-widget/prod/v1/src/lre.js:2:43652)'
+    type: Cookie.JS
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  firstPartyStorage: false
+- name: _pbjs_userid_consent_data
+  value: '3524755945110770'
+  domain: www.phillyvoice.com
+  path: /
+  expires: 1758281006
+  size: 41
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T11:23:26.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 95363
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/160835/4933/pwt.js
+        functionName: a
+        source: '    at a (https://ads.pubmatic.com/AdServer/js/pwt/160835/4933/pwt.js:1:95363)'
+      - columnNumber: 94531
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/160835/4933/pwt.js
+        functionName: g
+        source: '    at g (https://ads.pubmatic.com/AdServer/js/pwt/160835/4933/pwt.js:1:94531)'
+    type: Cookie.JS
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  firstPartyStorage: false
+- name: __cmpconsentx86685
+  value: >-
+    CQWchNgQWchNgAfKtBENB4FgAAAAAEPgAAigAAATpgXAALAAcABUAC4AHAAPAAgABIACoAGQANAAcAA8ACOAEwAKAAVQA0AB-AEIAI4ATgArQBgADKAGiAOQAc4A7gB-wEHAQgAiwBPwDXgHEAO2Ae0A_4CYgFDgKlAXmAyQBlgD5AJ0gAA.YAAACHwAAAA
+  domain: phillyvoice.com
+  path: /
+  expires: 1756898607
+  size: 209
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-03T11:23:27.000Z
+  expiresDays: 14
+  log:
+    stack:
+      - columnNumber: 84582
+        lineNumber: 1
+        fileName: https://cdn.consentmanager.net/delivery/js/cmp_final.min.js
+        functionName: cmp_storage.writeCookie
+        source: '    at cmp_storage.writeCookie (https://cdn.consentmanager.net/delivery/js/cmp_final.min.js:1:84582)'
+      - columnNumber: 84213
+        lineNumber: 1
+        fileName: https://cdn.consentmanager.net/delivery/js/cmp_final.min.js
+        functionName: cmp_storage.writeData
+        source: '    at cmp_storage.writeData (https://cdn.consentmanager.net/delivery/js/cmp_final.min.js:1:84213)'
+    type: Cookie.JS
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  firstPartyStorage: false
+- name: __cmpcccx86685
+  value: aCQWeOHcAAAAAAA
+  domain: phillyvoice.com
+  path: /
+  expires: 1756898607
+  size: 29
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-03T11:23:27.000Z
+  expiresDays: 14
+  log:
+    stack:
+      - columnNumber: 84582
+        lineNumber: 1
+        fileName: https://cdn.consentmanager.net/delivery/js/cmp_final.min.js
+        functionName: cmp_storage.writeCookie
+        source: '    at cmp_storage.writeCookie (https://cdn.consentmanager.net/delivery/js/cmp_final.min.js:1:84582)'
+      - columnNumber: 84213
+        lineNumber: 1
+        fileName: https://cdn.consentmanager.net/delivery/js/cmp_final.min.js
+        functionName: cmp_storage.writeData
+        source: '    at cmp_storage.writeData (https://cdn.consentmanager.net/delivery/js/cmp_final.min.js:1:84213)'
+    type: Cookie.JS
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  firstPartyStorage: false
+- name: _gid
+  value: GA1.2.471307491.1755689006
+  domain: phillyvoice.com
+  path: /
+  expires: 1755775405
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T11:23:25.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 401
+        lineNumber: 69
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: ma
+        source: '    at ma (https://www.google-analytics.com/analytics.js:69:401)'
+    type: Cookie.JS
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  firstPartyStorage: false
+- name: _omappvs
+  value: '1755689006205'
+  domain: www.phillyvoice.com
+  path: /
+  expires: 1755690206
+  size: 21
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:43:26.000Z
+  expiresDays: 0.01
+  log:
+    stack:
+      - columnNumber: 2469
+        lineNumber: 1
+        fileName: https://a.optmnstr.com/app/js/api.min.js
+        functionName: r.create
+        source: '    at r.create (https://a.optmnstr.com/app/js/api.min.js:1:2469)'
+      - columnNumber: 2520
+        lineNumber: 1
+        fileName: https://a.optmnstr.com/app/js/api.min.js
+        functionName: r.sessionCreate
+        source: '    at r.sessionCreate (https://a.optmnstr.com/app/js/api.min.js:1:2520)'
+    type: Cookie.JS
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  firstPartyStorage: false
+- name: _gat
+  value: '1'
+  domain: phillyvoice.com
+  path: /
+  expires: 1755689065
+  size: 5
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:24:25.000Z
+  expiresDays: 0
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 25
+        lineNumber: 84
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: Qd
+        source: '    at Qd (https://www.google-analytics.com/analytics.js:84:25)'
+    type: Cookie.JS
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  firstPartyStorage: false
+- name: YSC
+  value: P1SKpc3iVZc
+  domain: youtube.com
+  path: /
+  expires: -1
+  size: 14
+  httpOnly: true
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://phillyvoice.com
+    hasCrossSiteAncestor: true
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/_0aqaIjyiWk?feature=oembed
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/_0aqaIjyiWk?feature=oembed
+    type: Cookie.HTTP
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  firstPartyStorage: false
+- name: testCookie
+  domain: instaread.co
+  path: /
+  value: 'true'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 19
+        lineNumber: 4
+        fileName: https://instaread.co/js/storage.js?version=1.1.202508201040
+        functionName: areThirdPartyCookiesEnabled
+        source: '    at areThirdPartyCookiesEnabled (https://instaread.co/js/storage.js?version=1.1.202508201040:4:19)'
+      - columnNumber: 9
+        lineNumber: 114
+        fileName: https://instaread.co/js/storage.js?version=1.1.202508201040
+        functionName: Object.set
+        source: '    at Object.set (https://instaread.co/js/storage.js?version=1.1.202508201040:114:9)'
+    type: Cookie.JS
+    location: https://www.phillyvoice.com
+  session: true
+  firstPartyStorage: false
+- name: adb_blk
+  domain: revcontent.com
+  path: /
+  value: 'false'
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://trends.revcontent.com/api/delivery/?is_blocked=undefined&w=267623&width=1680&us_privacy=1---&rev_allow_cookies=1&site_url=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video%2F&icr_url=&va=0&time=1755689007168&up=pc&bn=chrome&bv=126&widget_width=720&style_id=0&an=false&mr=false&ib=false
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://trends.revcontent.com/api/delivery/?is_blocked=undefined&w=267623&width=1680&us_privacy=1---&rev_allow_cookies=1&site_url=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video%2F&icr_url=&va=0&time=1755689007168&up=pc&bn=chrome&bv=126&widget_width=720&style_id=0&an=false&mr=false&ib=false
+    type: Cookie.HTTP
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  session: true
+  firstPartyStorage: false
+- name: __ID
+  domain: revcontent.com
+  path: /
+  value: 6df3b63e3a8548c0b24e6a21610644bd
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://trends.revcontent.com/api/delivery/?is_blocked=undefined&w=267623&width=1680&us_privacy=1---&rev_allow_cookies=1&site_url=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video%2F&icr_url=&va=0&time=1755689007168&up=pc&bn=chrome&bv=126&widget_width=720&style_id=0&an=false&mr=false&ib=false
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://trends.revcontent.com/api/delivery/?is_blocked=undefined&w=267623&width=1680&us_privacy=1---&rev_allow_cookies=1&site_url=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video%2F&icr_url=&va=0&time=1755689007168&up=pc&bn=chrome&bv=126&widget_width=720&style_id=0&an=false&mr=false&ib=false
+    type: Cookie.HTTP
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  session: true
+  firstPartyStorage: false
+- name: SM
+  domain: c.clarity.ms
+  path: /
+  value: T
+  expires: -1
+  log:
+    stack:
+      - fileName: https://c.clarity.ms/c.gif
+        source: set in Set-Cookie HTTP response header for https://c.clarity.ms/c.gif
+    type: Cookie.HTTP
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  session: true
+  firstPartyStorage: false
+- name: HAPLB8G
+  domain: go.sonobi.com
+  path: /
+  value: s86123|aKWwM
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://sync.go.sonobi.com/us.gif?loc=https%3A%2F%2Fuser-sync-api.anyclip.com%2Fsetuid%3Fbidder%3Dsonobi%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D%26uid%3D%5BUID%5D
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sync.go.sonobi.com/us.gif?loc=https%3A%2F%2Fuser-sync-api.anyclip.com%2Fsetuid%3Fbidder%3Dsonobi%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D%26uid%3D%5BUID%5D
+    type: Cookie.HTTP
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  session: true
+  firstPartyStorage: false
+- name: version
+  domain: track4.aniview.com
+  path: /
+  value: av23.5.4-c6eb4aa13a882b15f9d592beed9bd9f083157d64
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://track4.aniview.com/track?avh=38a8fc2d6a0d744c3a5a7898ac3f93270275f4038972e1c53292819ebf54d4307d3000416e560dc8ac8d7de129a1d30e0511d58c4577092b3f5c4dee7d6d884451746542c70805055af2df7badea9388995686498d8a1bcd912ac3e0252216c6e7011daf7afdc76ae1ea282996cba33f&r=&rs=&sid=10482&t=1755689009&sn=&tgt=5&osv=0&bv=126.0&brn=Chrome&wi=-1&he=-1&app=&AV_PUBLISHERID=64254c8141d4b90ab409c917&test=&d64=ef030db0b520f7e0721652ea03f3facd&d63=ef030db0b520f7e0721652ea03f3facd&aafaid=&proto=https&uid=1755689009133-172026134205-000957-014-001507&stagid=&stplid=&d35=&d36=&cb=5018437937060&d39=&d66=&d74=&d56=&d86=&d87=&d88=&d89=&d90=&d94=e265644&apppkg=&d51=&d9=1000&context=&d70=1&d68=&d22=64254c8141d4b90ab409c917&d24=682c85e06d7f5b1ae00027a1&d37=realtime&asid=67502f4b6d08a5a97e004568&pid=64254c8141d4b90ab409c917&cid=682c85e06d7f5b1ae00027a1&h=7f78c346741d975ba7a6ee6c78a4f6d433f7a27a&d9=1000&ttn=1755689009&tsid=10482&imid=ef030db0b520f7e0721652ea03f3facd_flx9x_2899717__&e=AdError&prbdres=303
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://track4.aniview.com/track?avh=38a8fc2d6a0d744c3a5a7898ac3f93270275f4038972e1c53292819ebf54d4307d3000416e560dc8ac8d7de129a1d30e0511d58c4577092b3f5c4dee7d6d884451746542c70805055af2df7badea9388995686498d8a1bcd912ac3e0252216c6e7011daf7afdc76ae1ea282996cba33f&r=&rs=&sid=10482&t=1755689009&sn=&tgt=5&osv=0&bv=126.0&brn=Chrome&wi=-1&he=-1&app=&AV_PUBLISHERID=64254c8141d4b90ab409c917&test=&d64=ef030db0b520f7e0721652ea03f3facd&d63=ef030db0b520f7e0721652ea03f3facd&aafaid=&proto=https&uid=1755689009133-172026134205-000957-014-001507&stagid=&stplid=&d35=&d36=&cb=5018437937060&d39=&d66=&d74=&d56=&d86=&d87=&d88=&d89=&d90=&d94=e265644&apppkg=&d51=&d9=1000&context=&d70=1&d68=&d22=64254c8141d4b90ab409c917&d24=682c85e06d7f5b1ae00027a1&d37=realtime&asid=67502f4b6d08a5a97e004568&pid=64254c8141d4b90ab409c917&cid=682c85e06d7f5b1ae00027a1&h=7f78c346741d975ba7a6ee6c78a4f6d433f7a27a&d9=1000&ttn=1755689009&tsid=10482&imid=ef030db0b520f7e0721652ea03f3facd_flx9x_2899717__&e=AdError&prbdres=303
+    type: Cookie.HTTP
+    location: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+  session: true
+  firstPartyStorage: false

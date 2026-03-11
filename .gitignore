@@ -1,0 +1,19 @@
+Case Study/
+
+# Experiment results and large generated data
+Consent Mechanism/Results/
+Structural Violation/Results/
+Video + PII/Results/
+
+# Authentication state and local environment artefacts
+Video + PII/auth_states/
+
+# Python cache and virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/

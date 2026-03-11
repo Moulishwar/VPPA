@@ -1,0 +1,101 @@
+{
+  "url": "https://www.cbsnews.com/video/atlanta-police-officer-gunman-dead-after-shooting-near-cdc-headquarters-emory-university/",
+  "site_name": "cbsnews_com",
+  "analysis_timestamp": "2025-08-20T17:30:57.732167",
+  "tracking_domains": {
+    "detected_domains": 5,
+    "wec_domains": 2,
+    "overlap": 0,
+    "detected_unique": 5,
+    "wec_unique": 2,
+    "overlap_rate": 0.0,
+    "detected_overlap": 0.0,
+    "wec_overlap": 0.0,
+    "coverage_score": 100.0,
+    "missing_rate": 100.0,
+    "overlap_domains": [],
+    "detected_unique_domains": [
+      "b.ns1p.net",
+      "pagead2.googlesyndication.com",
+      "securepubads.g.doubleclick.net",
+      "imasdk.googleapis.com",
+      "doppler-beacon.cbsivideo.com"
+    ],
+    "wec_unique_domains": [
+      "global.ketchcdn.com",
+      "cdn.ketchjs.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 6,
+    "wec_cookies": 8,
+    "overlap": 6,
+    "detected_unique": 0,
+    "wec_unique": 2,
+    "overlap_rate": 75.0,
+    "detected_overlap": 100.0,
+    "wec_overlap": 75.0,
+    "coverage_score": 0.0,
+    "missing_rate": 25.0,
+    "overlap_cookies": [
+      "fly_js_debug",
+      "_ketch_consent_v1_",
+      "_swb",
+      "_swb_consent_",
+      "usprivacy",
+      "us_privacy"
+    ],
+    "detected_unique_cookies": [],
+    "wec_unique_cookies": [
+      "fly_geo",
+      "fly_device"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 6,
+    "wec_storage": 6,
+    "overlap": 6,
+    "detected_unique": 0,
+    "wec_unique": 0,
+    "overlap_rate": 100.0,
+    "detected_overlap": 100.0,
+    "wec_overlap": 100.0,
+    "coverage_score": 0.0,
+    "missing_rate": 0.0,
+    "overlap_storage": [
+      "_ketch_consent_v1_",
+      "_ketch_tcf_tcdata_v1_",
+      "ParamountCMP_LegalMenuText",
+      "_swb_consent_",
+      "_swb_consent__metadata",
+      "_ketch_tcf_ping_v1_"
+    ],
+    "detected_unique_storage": [],
+    "wec_unique_storage": []
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 52,
+      "earliest_timestamp": 1755521703487,
+      "latest_timestamp": 1755521765514
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 0.0,
+    "tracking_coverage": 100.0,
+    "tracking_missing": 100.0,
+    "cookie_overlap": 100.0,
+    "cookie_coverage": 0.0,
+    "cookie_missing": 25.0,
+    "storage_overlap": 100.0,
+    "storage_coverage": 0.0,
+    "storage_missing": 0.0,
+    "total_overlap_rate": 100.0,
+    "total_coverage_rate": 100.0,
+    "total_missing_rate": 62.5
+  }
+}

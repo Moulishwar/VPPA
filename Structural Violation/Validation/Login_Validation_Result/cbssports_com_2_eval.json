@@ -1,0 +1,131 @@
+{
+  "url": "https://www.cbssports.com/watch/nhl/video/brad-marchand-shayne-gostisbehere-scrap-in-game-1",
+  "site_name": "cbssports_com_2",
+  "analysis_timestamp": "2025-08-20T15:17:21.715704",
+  "tracking_domains": {
+    "detected_domains": 19,
+    "wec_domains": 3,
+    "overlap": 3,
+    "detected_unique": 16,
+    "wec_unique": 0,
+    "overlap_rate": 15.789473684210526,
+    "detected_overlap": 15.789473684210526,
+    "wec_overlap": 100.0,
+    "coverage_score": 84.21052631578947,
+    "missing_rate": 0.0,
+    "overlap_domains": [
+      "csi.gstatic.com",
+      "client.rum.us-east-1.amazonaws.com",
+      "dpm.demdex.net"
+    ],
+    "detected_unique_domains": [
+      "api.auth.adobe.com",
+      "doppler-beacon.cbsivideo.com",
+      "geolocation.onetrust.com",
+      "entitlement.auth.adobe.com",
+      "imasdk.googleapis.com",
+      "pagead2.googlesyndication.com",
+      "tags.tiqcdn.com",
+      "s0.2mdn.net",
+      "sts.us-east-1.amazonaws.com",
+      "7f077.v.fwmrm.net",
+      "sp.auth.adobe.com",
+      "securepubads.g.doubleclick.net",
+      "cdnjs.cloudflare.com",
+      "cognito-identity.us-east-1.amazonaws.com",
+      "cdn.cookielaw.org",
+      "b.ns1p.net"
+    ],
+    "wec_unique_domains": []
+  },
+  "cookies": {
+    "detected_cookies": 10,
+    "wec_cookies": 17,
+    "overlap": 9,
+    "detected_unique": 1,
+    "wec_unique": 8,
+    "overlap_rate": 50.0,
+    "detected_overlap": 90.0,
+    "wec_overlap": 52.94117647058824,
+    "coverage_score": 10.0,
+    "missing_rate": 47.05882352941176,
+    "overlap_cookies": [
+      "cwr_u",
+      "client_type",
+      "OTGPPConsent",
+      "cwr_s",
+      "utag_main",
+      "client_version",
+      "randomGroup",
+      "bison_tracking",
+      "OptanonConsent"
+    ],
+    "detected_unique_cookies": [
+      "userWebVitalsFlag "
+    ],
+    "wec_unique_cookies": [
+      "fly_ab_uid",
+      "AWSALB",
+      "test_cookie",
+      "fly_geo",
+      "AWSALBCORS",
+      "fly_device",
+      "userWebVitalsFlag",
+      "demdex"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 13,
+    "wec_storage": 13,
+    "overlap": 13,
+    "detected_unique": 0,
+    "wec_unique": 0,
+    "overlap_rate": 100.0,
+    "detected_overlap": 100.0,
+    "wec_overlap": 100.0,
+    "coverage_score": 0.0,
+    "missing_rate": 0.0,
+    "overlap_storage": [
+      "canWrite",
+      "GppData",
+      "regCode",
+      "applicationRegistration",
+      "storageVersion",
+      "PrivacyConsentData",
+      "_BB.bs",
+      "d_mid",
+      "csaiFmsCookie",
+      "accessToken",
+      "entitlementToken",
+      "GppSidData",
+      "cwr_c"
+    ],
+    "detected_unique_storage": [],
+    "wec_unique_storage": []
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 151,
+      "earliest_timestamp": 1755532869141,
+      "latest_timestamp": 1755532973778
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 15.789473684210526,
+    "tracking_coverage": 84.21052631578947,
+    "tracking_missing": 0.0,
+    "cookie_overlap": 90.0,
+    "cookie_coverage": 10.0,
+    "cookie_missing": 47.05882352941176,
+    "storage_overlap": 100.0,
+    "storage_coverage": 0.0,
+    "storage_missing": 0.0,
+    "total_overlap_rate": 68.59649122807018,
+    "total_coverage_rate": 47.10526315789473,
+    "total_missing_rate": 47.05882352941176
+  }
+}

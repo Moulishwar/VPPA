@@ -1,0 +1,292 @@
+- name: __cf_bm
+  domain: ads.rmbl.ws
+  path: /
+  value: >-
+    aRZ8oeingMlgyjf3j0MimEIiMIVSyVk_TZE2ZPfrioM-1755703202-1.0.1.1-GZqROjOglKAxSkertXgvtr4AtFl_iFEsyG0bmebwN61wan37wAF6q0UZzG_v3MKxhNnRizCdvPMUdcaPNdIjlu0OIzBguaxY2dn12wPlLXo
+  expires: 2025-08-20T15:50:02.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://d2.ads.rmbl.ws/cdn-cgi/challenge-platform/h/b/jsd/r/0.44575092177516007:1755699934:kiit-wIviSubriFlAeWJy6hCt2qTeg4LfZWq0LTfa6o/9722df536dd0d85e
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://d2.ads.rmbl.ws/cdn-cgi/challenge-platform/h/b/jsd/r/0.44575092177516007:1755699934:kiit-wIviSubriFlAeWJy6hCt2qTeg4LfZWq0LTfa6o/9722df536dd0d85e
+    type: Cookie.HTTP
+    location: >-
+      https://rumble.com/v6xd2kq-sen.-mark-finchem-discusses-actblue-mortgage-fraud-probe-on-stinchfield-ton.html?e9s=src_v1_cvp
+  expiresDays: 0.02
+  session: false
+  firstPartyStorage: false
+- name: __ssid
+  value: 17bb34b9416b30a0abf2e0c549f4add
+  domain: rumble.com
+  path: /
+  expires: 1790263205.066153
+  size: 37
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:20:05.066Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 72363
+        lineNumber: 26
+        fileName: https://cdn.sift.com/s.js
+        functionName: S
+        source: '    at S (https://cdn.sift.com/s.js:26:72363)'
+      - columnNumber: 73791
+        lineNumber: 26
+        fileName: https://cdn.sift.com/s.js
+        functionName: T.A
+        source: '    at T.A (https://cdn.sift.com/s.js:26:73791)'
+    type: Cookie.JS
+    location: >-
+      https://rumble.com/v6xd2kq-sen.-mark-finchem-discusses-actblue-mortgage-fraud-probe-on-stinchfield-ton.html?e9s=src_v1_cvp
+  firstPartyStorage: false
+- name: abt__ga
+  value: GA1.1.820620695.1755703202
+  domain: rumble.com
+  path: /
+  expires: 1790263201.886864
+  size: 33
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:20:01.886Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 478
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-1NHX4PCCT5
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-1NHX4PCCT5:478:273)'
+      - columnNumber: 239
+        lineNumber: 480
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-1NHX4PCCT5
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-1NHX4PCCT5:480:239)'
+    type: Cookie.JS
+    location: https://rumble.com
+  firstPartyStorage: false
+- name: abt__ga_1NHX4PCCT5
+  value: GS2.1.s1755703201$o1$g0$t1755703201$j60$l0$h0
+  domain: rumble.com
+  path: /
+  expires: 1790263201.885894
+  size: 63
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:20:01.885Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 478
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-1NHX4PCCT5
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-1NHX4PCCT5:478:273)'
+      - columnNumber: 239
+        lineNumber: 480
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-1NHX4PCCT5
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-1NHX4PCCT5:480:239)'
+    type: Cookie.JS
+    location: https://rumble.com
+  firstPartyStorage: false
+- name: a_s
+  value: Jft9rFLJa6e5bUuQZhMG
+  domain: rumble.com
+  path: /
+  expires: 1790263200.311806
+  size: 23
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:20:00.311Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: >-
+          https://rumble.com/v6xd2kq-sen.-mark-finchem-discusses-actblue-mortgage-fraud-probe-on-stinchfield-ton.html?e9s=src_v1_cvp
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://rumble.com/v6xd2kq-sen.-mark-finchem-discusses-actblue-mortgage-fraud-probe-on-stinchfield-ton.html?e9s=src_v1_cvp
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: cf_clearance
+  value: >-
+    GZksNR9Hzgr4.jJMXyoN9xMxvp1OtW11M_UtEke2TH0-1755703202-1.2.1.1-eO8_oMmhdcxx9_NjOzdCGRkSmzt_0Z5a2sVCLwS6mcJsEQ3a.tKWKB1IHsTEb3OsN_igsP6oibXrtHHKMGI128EzKs2tyUgjnuiU4lY_9_eM1cI4iaBmRPXgJKore_9Gw4YP8ruEQjMx.iqStQ_nHx.WNDveGnAWqqU.yJTE8L2ocX498h1iEymJ9CmmRyenu03u5FtahqtwNBvF7GDNSf.j5IjM0MEm.gLabEuvgP8
+  domain: ads.rmbl.ws
+  path: /
+  expires: 1787239203.07531
+  size: 310
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://rumble.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-08-20T15:20:03.075Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://d2.ads.rmbl.ws/cdn-cgi/challenge-platform/h/b/jsd/r/0.44575092177516007:1755699934:kiit-wIviSubriFlAeWJy6hCt2qTeg4LfZWq0LTfa6o/9722df536dd0d85e
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://d2.ads.rmbl.ws/cdn-cgi/challenge-platform/h/b/jsd/r/0.44575092177516007:1755699934:kiit-wIviSubriFlAeWJy6hCt2qTeg4LfZWq0LTfa6o/9722df536dd0d85e
+    type: Cookie.HTTP
+    location: >-
+      https://rumble.com/v6xd2kq-sen.-mark-finchem-discusses-actblue-mortgage-fraud-probe-on-stinchfield-ton.html?e9s=src_v1_cvp
+  firstPartyStorage: false
+- name: _cids
+  value: W10=
+  domain: rumble.com
+  path: /
+  expires: 1764346801
+  size: 9
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-28T16:20:01.000Z
+  expiresDays: 100.04
+  log:
+    stack:
+      - columnNumber: 1001
+        lineNumber: 1
+        fileName: https://a.ads.rmbl.ws/ratag?id=AV-6775
+        source: '    at https://a.ads.rmbl.ws/ratag?id=AV-6775:1:1001'
+      - columnNumber: 3142
+        lineNumber: 1
+        fileName: https://a.ads.rmbl.ws/ratag?id=AV-6775
+        functionName: Object.safe
+        source: '    at Object.safe (https://a.ads.rmbl.ws/ratag?id=AV-6775:1:3142)'
+    type: Cookie.JS
+    location: >-
+      https://rumble.com/v6xd2kq-sen.-mark-finchem-discusses-actblue-mortgage-fraud-probe-on-stinchfield-ton.html?e9s=src_v1_cvp
+  firstPartyStorage: false
+- name: abt_g
+  value: '1'
+  domain: rumble.com
+  path: /
+  expires: 1756912800.311678
+  size: 6
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-03T15:20:00.311Z
+  expiresDays: 14
+  log:
+    stack:
+      - fileName: >-
+          https://rumble.com/v6xd2kq-sen.-mark-finchem-discusses-actblue-mortgage-fraud-probe-on-stinchfield-ton.html?e9s=src_v1_cvp
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://rumble.com/v6xd2kq-sen.-mark-finchem-discusses-actblue-mortgage-fraud-probe-on-stinchfield-ton.html?e9s=src_v1_cvp
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: RNSC
+  value: 31.205.14.11
+  domain: rumble.com
+  path: /
+  expires: 1755706799.764602
+  size: 16
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T16:19:59.764Z
+  expiresDays: 0.04
+  log:
+    stack:
+      - fileName: >-
+          https://rumble.com/v6xd2kq-sen.-mark-finchem-discusses-actblue-mortgage-fraud-probe-on-stinchfield-ton.html?e9s=src_v1_cvp
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://rumble.com/v6xd2kq-sen.-mark-finchem-discusses-actblue-mortgage-fraud-probe-on-stinchfield-ton.html?e9s=src_v1_cvp
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: cookietest
+  domain: d2.ads.rmbl.ws
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 7052
+        lineNumber: 274
+        fileName: https://jsc.mgid.com/site/927882.js
+        functionName: cookiesEnabled
+        source: '    at cookiesEnabled (https://jsc.mgid.com/site/927882.js:274:7052)'
+      - columnNumber: 50801
+        lineNumber: 272
+        fileName: https://jsc.mgid.com/site/927882.js
+        functionName: st
+        source: '    at st (https://jsc.mgid.com/site/927882.js:272:50801)'
+    type: Cookie.JS
+    location: https://rumble.com
+  session: true
+  firstPartyStorage: false
+- name: cookietest
+  domain: rumble.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 18026
+        lineNumber: 26
+        fileName: https://cdn.sift.com/s.js
+        functionName: cookiesEnabled
+        source: '    at cookiesEnabled (https://cdn.sift.com/s.js:26:18026)'
+      - columnNumber: 9054
+        lineNumber: 26
+        fileName: https://cdn.sift.com/s.js
+        functionName: g
+        source: '    at g (https://cdn.sift.com/s.js:26:9054)'
+    type: Cookie.JS
+    location: >-
+      https://rumble.com/v6xd2kq-sen.-mark-finchem-discusses-actblue-mortgage-fraud-probe-on-stinchfield-ton.html?e9s=src_v1_cvp
+  session: true
+  firstPartyStorage: false

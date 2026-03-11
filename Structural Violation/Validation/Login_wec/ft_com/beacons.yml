@@ -1,0 +1,42 @@
+- url: https://spoor-api.ft.com/ingest?type=page:view
+  query:
+    type: page:view
+  filter: '||ft.com/ingest?'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:24:39 GMT
+  stack:
+    - fileName: https://www.ft.com/video/4d1a1666-20d4-4930-ab80-eda742640f16
+      source: >-
+        requested from
+        https://www.ft.com/video/4d1a1666-20d4-4930-ab80-eda742640f16 and
+        matched with easyprivacy.txt filter ||ft.com/ingest?
+  occurrances: 2
+- url: >-
+    https://consent-manager.ft.com/wrapper/v2/pv-data?hasCsp=true&env=prod&ch=489133669489133669973e4891378064370&scriptVersion=4.37.1&scriptType=unified
+  query:
+    hasCsp: true
+    env: prod
+    ch: .inf
+    scriptVersion: 4.37.1
+    scriptType: unified
+  filter: /v2/pv-data?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:24:40 GMT
+  stack:
+    - source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        /v2/pv-data?
+  occurrances: 2
+- url: >-
+    https://cdn.brandmetrics.com/survey/script/45b903c6675b4a9b85db13385a3d6084.js
+  query: null
+  filter: '||brandmetrics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:24:40 GMT
+  stack:
+    - fileName: https://www.ft.com/video/4d1a1666-20d4-4930-ab80-eda742640f16
+      source: >-
+        requested from
+        https://www.ft.com/video/4d1a1666-20d4-4930-ab80-eda742640f16 and
+        matched with easyprivacy.txt filter ||brandmetrics.com^$third-party
+  occurrances: 1

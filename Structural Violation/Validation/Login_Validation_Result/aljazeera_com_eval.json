@@ -1,0 +1,120 @@
+{
+  "url": "https://www.aljazeera.com/video/inside-story/2025/8/8/why-is-israel-moving-to-seize-control-of-gaza-city",
+  "site_name": "aljazeera_com",
+  "analysis_timestamp": "2025-08-20T15:00:08.491588",
+  "tracking_domains": {
+    "detected_domains": 14,
+    "wec_domains": 7,
+    "overlap": 7,
+    "detected_unique": 7,
+    "wec_unique": 0,
+    "overlap_rate": 50.0,
+    "detected_overlap": 50.0,
+    "wec_overlap": 100.0,
+    "coverage_score": 50.0,
+    "missing_rate": 0.0,
+    "overlap_domains": [
+      "www.googletagmanager.com",
+      "api2.amplitude.com",
+      "api.lab.amplitude.com",
+      "region1.google-analytics.com",
+      "cdn.amplitude.com",
+      "static.chartbeat.com",
+      "ping.chartbeat.net"
+    ],
+    "detected_unique_domains": [
+      "securepubads.g.doubleclick.net",
+      "pagead2.googlesyndication.com",
+      "cdn.cookielaw.org",
+      "cdn.onesignal.com",
+      "d.pub.network",
+      "geolocation.onetrust.com",
+      "a.pub.network"
+    ],
+    "wec_unique_domains": []
+  },
+  "cookies": {
+    "detected_cookies": 11,
+    "wec_cookies": 13,
+    "overlap": 11,
+    "detected_unique": 0,
+    "wec_unique": 2,
+    "overlap_rate": 84.61538461538461,
+    "detected_overlap": 100.0,
+    "wec_overlap": 84.61538461538461,
+    "coverage_score": 0.0,
+    "missing_rate": 15.384615384615385,
+    "overlap_cookies": [
+      "AMP_TLDTEST",
+      "OptanonConsent",
+      "_cb_svref",
+      "_ga",
+      "_cb",
+      "AMP_TEST",
+      "_chartbeat2",
+      "AMP_9e2bdeb55f",
+      "_ga_XN9JB9Q0M1",
+      "_cbt",
+      "_splunk_rum_sid"
+    ],
+    "detected_unique_cookies": [],
+    "wec_unique_cookies": [
+      "__cf_bm",
+      "_chartbeat4"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 12,
+    "wec_storage": 10,
+    "overlap": 10,
+    "detected_unique": 2,
+    "wec_unique": 0,
+    "overlap_rate": 83.33333333333334,
+    "detected_overlap": 83.33333333333334,
+    "wec_overlap": 100.0,
+    "coverage_score": 16.666666666666664,
+    "missing_rate": 0.0,
+    "overlap_storage": [
+      "aj_store",
+      "_cb_svref",
+      "amp-exp-$default_instance-SqyZpE",
+      "_cb",
+      "_chartbeat2_expires",
+      "_chartbeat2",
+      "AMP_unsent_9e2bdeb55f",
+      "_cb_svref_expires",
+      "userSignInMethod",
+      "_cb_expires"
+    ],
+    "detected_unique_storage": [
+      "__sak",
+      "_cb_ls_test"
+    ],
+    "wec_unique_storage": []
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 100,
+      "earliest_timestamp": 1755122438019,
+      "latest_timestamp": 1755122548780
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 50.0,
+    "tracking_coverage": 50.0,
+    "tracking_missing": 0.0,
+    "cookie_overlap": 100.0,
+    "cookie_coverage": 0.0,
+    "cookie_missing": 15.384615384615385,
+    "storage_overlap": 83.33333333333334,
+    "storage_coverage": 16.666666666666664,
+    "storage_missing": 0.0,
+    "total_overlap_rate": 77.77777777777779,
+    "total_coverage_rate": 33.33333333333333,
+    "total_missing_rate": 15.384615384615385
+  }
+}

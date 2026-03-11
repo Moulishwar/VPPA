@@ -1,0 +1,886 @@
+- name: uid
+  domain: criteo.com
+  path: /
+  value: 53c411c1-360f-4ced-9255-61e4387b2d0b
+  expires: 2026-09-14T15:04:52.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://gum.criteo.com/syncframe?origin=publishertag&topUrl=www.nbcchicago.com#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22nbcchicago.com%22,%22topUrl%22:%22www.nbcchicago.com%22,%22version%22:162,%22origin%22:%22publishertag%22,%22requestId%22:%220.6763750935188443%22}
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://gum.criteo.com/syncframe?origin=publishertag&topUrl=www.nbcchicago.com#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22nbcchicago.com%22,%22topUrl%22:%22www.nbcchicago.com%22,%22version%22:162,%22origin%22:%22publishertag%22,%22requestId%22:%220.6763750935188443%22}
+    type: Cookie.HTTP
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: _s
+  domain: app.link
+  path: /
+  value: Y3gf27Ha6obiMid%2F6SvXjmBGxm%2BQz0q2pmVHbCLqFd%2BkNcyCGvBkZjoaX8vna63o
+  expires: 2026-08-20T15:05:02.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://app.link/_r?sdk=web2.86.4&branch_key=key_live_cgXQ1xuvOLon4MtRJx1wbflirDjFKz2k&callback=branch_callback__0
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://app.link/_r?sdk=web2.86.4&branch_key=key_live_cgXQ1xuvOLon4MtRJx1wbflirDjFKz2k&callback=branch_callback__0
+    type: Cookie.HTTP
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: demdex
+  domain: demdex.net
+  path: /
+  value: '88038878598139928302793758443222222613'
+  expires: 2026-02-16T15:05:02.000Z
+  log:
+    stack:
+      - fileName: https://nbcu.demdex.net/event?d_dil_ver=9.5&_ts=1755702305197
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://nbcu.demdex.net/event?d_dil_ver=9.5&_ts=1755702305197
+    type: Cookie.HTTP
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  expiresDays: 180
+  session: false
+  firstPartyStorage: false
+- name: cto_writeable
+  domain: nbcchicago.com
+  path: /
+  value: '1'
+  expires: 2025-08-20T16:05:03.000Z
+  log:
+    stack:
+      - columnNumber: 36090
+        lineNumber: 1
+        fileName: https://static.criteo.net/js/ld/publishertag.js
+        functionName: e.setCookieString
+        source: '    at e.setCookieString (https://static.criteo.net/js/ld/publishertag.js:1:36090)'
+      - columnNumber: 35462
+        lineNumber: 1
+        fileName: https://static.criteo.net/js/ld/publishertag.js
+        functionName: e.setCookie
+        source: '    at e.setCookie (https://static.criteo.net/js/ld/publishertag.js:1:35462)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  expiresDays: 0.04
+  session: false
+  firstPartyStorage: false
+- name: cto_pub_test_tld
+  domain: nbcchicago.com
+  path: /
+  value: test
+  expires: 2025-08-20T16:05:03.000Z
+  log:
+    stack:
+      - columnNumber: 36090
+        lineNumber: 1
+        fileName: https://static.criteo.net/js/ld/publishertag.js
+        functionName: e.setCookieString
+        source: '    at e.setCookieString (https://static.criteo.net/js/ld/publishertag.js:1:36090)'
+      - columnNumber: 35462
+        lineNumber: 1
+        fileName: https://static.criteo.net/js/ld/publishertag.js
+        functionName: e.setCookie
+        source: '    at e.setCookie (https://static.criteo.net/js/ld/publishertag.js:1:35462)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  expiresDays: 0.04
+  session: false
+  firstPartyStorage: false
+- name: _dp
+  domain: demdex.net
+  path: /
+  value: '1'
+  expires: 2025-08-20T15:06:03.000Z
+  log:
+    stack:
+      - columnNumber: 99
+        lineNumber: 6
+        fileName: https://nbcuni.demdex.net/dest5.html?d_nsid=0
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://nbcuni.demdex.net/dest5.html?d_nsid=0:6:99)'
+      - columnNumber: 147
+        lineNumber: 5
+        fileName: https://nbcuni.demdex.net/dest5.html?d_nsid=0
+        functionName: Object.canSetCookie
+        source: '    at Object.canSetCookie (https://nbcuni.demdex.net/dest5.html?d_nsid=0:5:147)'
+    type: Cookie.JS
+    location: https://www.nbcchicago.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: parsely_uuid
+  domain: nbcchicago.com
+  path: /
+  value: undefined
+  expires: 2025-08-20T15:05:01.000Z
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/nbcchicago.com/p.js?ver=3.20.6
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/nbcchicago.com/p.js?ver=3.20.6:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/nbcchicago.com/p.js?ver=3.20.6
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/nbcchicago.com/p.js?ver=3.20.6:7:28423)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: s_tslv
+  value: '1755702305191'
+  domain: nbcchicago.com
+  path: /
+  expires: 1790262305.192074
+  size: 19
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:05:05.192Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 26933
+        lineNumber: 8
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: e.cookieWrite
+        source: '    at e.cookieWrite (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:8:26933)'
+      - columnNumber: 14158
+        lineNumber: 3
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: AppMeasurement.t [as getTimeSinceLastVisit]
+        source: '    at AppMeasurement.t [as getTimeSinceLastVisit] (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:3:14158)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  firstPartyStorage: false
+- name: AMCV_A8AB776A5245B4220A490D44%40AdobeOrg
+  value: >-
+    -2121179033%7CMCIDTS%7C20321%7CMCMID%7C88230033996167487322781332335909163735%7CMCAAMLH-1756307102%7C6%7CMCAAMB-1756307102%7C6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y%7CMCOPTOUT-1755709502s%7CNONE%7CvVersion%7C5.3.0
+  domain: nbcchicago.com
+  path: /
+  expires: 1790262302.764154
+  size: 266
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:05:02.764Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 25321
+        lineNumber: 5
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: Object.set
+        source: '    at Object.set (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:5:25321)'
+      - columnNumber: 17640
+        lineNumber: 6
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: Ue.b.cookieWrite
+        source: '    at Ue.b.cookieWrite (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:6:17640)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  firstPartyStorage: false
+- name: _parsely_visitor
+  value: >-
+    {%22id%22:%22pid=25c46eb2-2f75-458b-912f-067217dd1de0%22%2C%22session_count%22:1%2C%22last_session_ts%22:1755702302230}
+  domain: nbcchicago.com
+  path: /
+  expires: 1789866302
+  size: 135
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-20T01:05:02.000Z
+  expiresDays: 395.42
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/nbcchicago.com/p.js?ver=3.20.6
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/nbcchicago.com/p.js?ver=3.20.6:7:28147)'
+      - columnNumber: 28354
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/nbcchicago.com/p.js?ver=3.20.6
+        functionName: n.extendExpiry
+        source: '    at n.extendExpiry (https://cdn.parsely.com/keys/nbcchicago.com/p.js?ver=3.20.6:7:28354)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  firstPartyStorage: false
+- name: cto_bundle
+  value: >-
+    OORNSV9JQ0hyck0zUmgwMVglMkJ4d0NTR0lFTlBsaVl6UlZGYjZ6dTlUU0NDSSUyRlNVVFclMkJwT1V5ejdpOHlUQ3g1cWNCamRxcHRiUkV4eG1BZ1J4SGE0amZwNW91NEVSZkJjaDJSZnZ4WEtiaGZ4TXJIWmtnd1IzWmpTVXpaN3NDdFl3YkpMcQ
+  domain: criteo.com
+  path: /
+  expires: 1789398303.980189
+  size: 196
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://nbcchicago.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-09-14T15:05:03.980Z
+  expiresDays: 390
+  log:
+    stack:
+      - fileName: >-
+          https://gum.criteo.com/sid/json?origin=publishertag&domain=nbcchicago.com&sn=ChromeSyncframe&so=0&topUrl=www.nbcchicago.com&topicsavail=1&fledgeavail=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://gum.criteo.com/sid/json?origin=publishertag&domain=nbcchicago.com&sn=ChromeSyncframe&so=0&topUrl=www.nbcchicago.com&topicsavail=1&fledgeavail=1
+    type: Cookie.HTTP
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  firstPartyStorage: false
+- name: cto_bundle
+  value: >-
+    brQAUl9WUTJPa3dVUFcyZVNFVFNjVCUyQnFHd05hZ1B5QzhOemZmc0pBZ1N0cWNMWjl6WndWVjl2c2FNbmJ0aTZvSEZEb01qZWwxOUJpeUp6b0xNQ29vcWkxcVV5V2xwTDRPQUtDQzRmT1VuMjM2RU1XaTc5d1BJb3didUZvRmRlVVlJZ2Ey
+  domain: nbcchicago.com
+  path: /
+  expires: 1789398303
+  size: 190
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-14T15:05:03.000Z
+  expiresDays: 390
+  log:
+    stack:
+      - columnNumber: 36090
+        lineNumber: 1
+        fileName: https://static.criteo.net/js/ld/publishertag.js
+        functionName: e.setCookieString
+        source: '    at e.setCookieString (https://static.criteo.net/js/ld/publishertag.js:1:36090)'
+      - columnNumber: 35462
+        lineNumber: 1
+        fileName: https://static.criteo.net/js/ld/publishertag.js
+        functionName: e.setCookie
+        source: '    at e.setCookie (https://static.criteo.net/js/ld/publishertag.js:1:35462)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  firstPartyStorage: false
+- name: s_vnc365
+  value: 1787238302780%26vn%3D1
+  domain: nbcchicago.com
+  path: /
+  expires: 1787266799
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T22:59:59.000Z
+  expiresDays: 365.33
+  log:
+    stack:
+      - columnNumber: 26933
+        lineNumber: 8
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: e.cookieWrite
+        source: '    at e.cookieWrite (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:8:26933)'
+      - columnNumber: 21894
+        lineNumber: 3
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: AppMeasurement.t [as getVisitNum]
+        source: '    at AppMeasurement.t [as getVisitNum] (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:3:21894)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  firstPartyStorage: false
+- name: OptanonConsent
+  value: >-
+    isGpcEnabled=0&datestamp=Wed+Aug+20+2025+16%3A05%3A03+GMT%2B0100+(British+Summer+Time)&version=202309.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=7427bb41-dcf7-4768-b70e-a036457a6771&interactionCount=0&landingPath=https%3A%2F%2Fwww.nbcchicago.com%2Fvideo%2Fnews%2Fnational-international%2Fviral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash%2F3704490%2F&groups=1%3A1%2C9%3A1%2C14%3A1%2C12%3A1%2C13%3A1%2COOF%3A1%2CUSP%3A1
+  domain: nbcchicago.com
+  path: /
+  expires: 1787238303
+  size: 460
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:05:03.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 21322
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js
+        functionName: Ht.setCookie
+        source: '    at Ht.setCookie (https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js:7:21322)'
+      - columnNumber: 19618
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js
+        functionName: Ht.writeCookieParam
+        source: '    at Ht.writeCookieParam (https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js:7:19618)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  firstPartyStorage: false
+- name: usprivacy
+  value: 1---
+  domain: www.nbcchicago.com
+  path: /
+  expires: 1787238302
+  size: 13
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:05:02.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 20
+        lineNumber: 144
+        fileName: https://cdn.cookielaw.org/opt-out/otCCPAiab.js
+        functionName: createCookie
+        source: '    at createCookie (https://cdn.cookielaw.org/opt-out/otCCPAiab.js:144:20)'
+      - columnNumber: 4
+        lineNumber: 203
+        fileName: https://cdn.cookielaw.org/opt-out/otCCPAiab.js
+        functionName: Object.createPrivacyCookie [as create]
+        source: '    at Object.createPrivacyCookie [as create] (https://cdn.cookielaw.org/opt-out/otCCPAiab.js:203:4)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  firstPartyStorage: false
+- name: sailthru_content
+  value: 1ccb7c3922fc814c72cb346b7bcf538b
+  domain: www.nbcchicago.com
+  path: /
+  expires: 1787238302
+  size: 48
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:05:02.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 121945
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534
+        functionName: Object.create
+        source: '    at Object.create (https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534:2:121945)'
+      - columnNumber: 122939
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534
+        functionName: Object.updateSailthruContentCookie
+        source: '    at Object.updateSailthruContentCookie (https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534:2:122939)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  firstPartyStorage: false
+- name: sailthru_visitor
+  value: ee38d73b-e242-4ccd-a7de-bae3c1c0fb80
+  domain: www.nbcchicago.com
+  path: /
+  expires: 1787238302
+  size: 52
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:05:02.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 121945
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534
+        functionName: Object.create
+        source: '    at Object.create (https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534:2:121945)'
+      - columnNumber: 170933
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534
+        functionName: sr
+        source: '    at sr (https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534:2:170933)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  firstPartyStorage: false
+- name: __eoi
+  value: >-
+    ID=24d04157fe5da9e0:T=1755702303:RT=1755702303:S=AA-AfjZIun8fzmPYcQOgKYmdvk36
+  domain: nbcchicago.com
+  path: /
+  expires: 1771254303
+  size: 82
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T15:05:03.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 313357
+        lineNumber: 19
+        fileName: >-
+          https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508190101/pubads_impl.js?cb=31094173
+        functionName: _.t.set
+        source: '    at _.t.set (https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508190101/pubads_impl.js?cb=31094173:19:313357)'
+      - columnNumber: 43458
+        lineNumber: 19
+        fileName: >-
+          https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508190101/pubads_impl.js?cb=31094173
+        functionName: Bj
+        source: '    at Bj (https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508190101/pubads_impl.js?cb=31094173:19:43458)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  firstPartyStorage: false
+- name: aam_uuid
+  value: '88501234091414457992754278295203396300'
+  domain: nbcchicago.com
+  path: /
+  expires: 1764342305
+  size: 46
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-28T15:05:05.000Z
+  expiresDays: 100
+  log:
+    stack:
+      - columnNumber: 1667
+        lineNumber: 5
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:5:1667)'
+      - columnNumber: 30172
+        lineNumber: 4
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: defaultCallback
+        source: '    at defaultCallback (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:4:30172)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  firstPartyStorage: false
+- name: s_nr30
+  value: 1755702305188-New
+  domain: nbcchicago.com
+  path: /
+  expires: 1758294305
+  size: 23
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:05:05.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 26933
+        lineNumber: 8
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: e.cookieWrite
+        source: '    at e.cookieWrite (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:8:26933)'
+      - columnNumber: 1038
+        lineNumber: 3
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: AppMeasurement.t [as getNewRepeat]
+        source: '    at AppMeasurement.t [as getNewRepeat] (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:3:1038)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  firstPartyStorage: false
+- name: s_ivc
+  value: 'true'
+  domain: nbcchicago.com
+  path: /
+  expires: 1755704105
+  size: 9
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:35:05.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 26933
+        lineNumber: 8
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: e.cookieWrite
+        source: '    at e.cookieWrite (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:8:26933)'
+      - columnNumber: 21667
+        lineNumber: 3
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: AppMeasurement.t [as getVisitNum]
+        source: '    at AppMeasurement.t [as getVisitNum] (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:3:21667)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  firstPartyStorage: false
+- name: s_inv
+  value: '0'
+  domain: nbcchicago.com
+  path: /
+  expires: 1755704105
+  size: 6
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:35:05.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 26933
+        lineNumber: 8
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: e.cookieWrite
+        source: '    at e.cookieWrite (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:8:26933)'
+      - columnNumber: 14260
+        lineNumber: 3
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: AppMeasurement.t [as getTimeSinceLastVisit]
+        source: '    at AppMeasurement.t [as getTimeSinceLastVisit] (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:3:14260)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  firstPartyStorage: false
+- name: nbcu_prepagename
+  value: news%3Adetail%20content%20page
+  domain: nbcchicago.com
+  path: /
+  expires: 1755704105
+  size: 46
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:35:05.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 26933
+        lineNumber: 8
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: e.cookieWrite
+        source: '    at e.cookieWrite (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:8:26933)'
+      - columnNumber: 6273
+        lineNumber: 3
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: AppMeasurement.t [as getPreviousValue]
+        source: '    at AppMeasurement.t [as getPreviousValue] (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:3:6273)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  firstPartyStorage: false
+- name: _parsely_session
+  value: >-
+    {%22sid%22:1%2C%22surl%22:%22https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/%22%2C%22sref%22:%22%22%2C%22sts%22:1755702302230%2C%22slts%22:0}
+  domain: nbcchicago.com
+  path: /
+  expires: 1755704102
+  size: 244
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:35:02.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/nbcchicago.com/p.js?ver=3.20.6
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/nbcchicago.com/p.js?ver=3.20.6:7:28147)'
+      - columnNumber: 28354
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/nbcchicago.com/p.js?ver=3.20.6
+        functionName: n.extendExpiry
+        source: '    at n.extendExpiry (https://cdn.parsely.com/keys/nbcchicago.com/p.js?ver=3.20.6:7:28354)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  firstPartyStorage: false
+- name: sailthru_pageviews
+  value: '1'
+  domain: www.nbcchicago.com
+  path: /
+  expires: 1755704101
+  size: 19
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:35:01.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 121945
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534
+        functionName: Object.create
+        source: '    at Object.create (https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534:2:121945)'
+      - columnNumber: 123101
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534
+        functionName: Object.updatePageviewsCookie
+        source: '    at Object.updatePageviewsCookie (https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534:2:123101)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  firstPartyStorage: false
+- name: optout
+  domain: criteo.com
+  path: /
+  value: '0'
+  expires: 1970-01-01T00:00:00.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://gum.criteo.com/syncframe?origin=publishertag&topUrl=www.nbcchicago.com#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22nbcchicago.com%22,%22topUrl%22:%22www.nbcchicago.com%22,%22version%22:162,%22origin%22:%22publishertag%22,%22requestId%22:%220.6763750935188443%22}
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://gum.criteo.com/syncframe?origin=publishertag&topUrl=www.nbcchicago.com#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22nbcchicago.com%22,%22topUrl%22:%22www.nbcchicago.com%22,%22version%22:162,%22origin%22:%22publishertag%22,%22requestId%22:%220.6763750935188443%22}
+    type: Cookie.HTTP
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  expiresDays: -20320.63
+  session: false
+  firstPartyStorage: false
+- name: AMCVS_A8AB776A5245B4220A490D44%40AdobeOrg
+  value: '1'
+  domain: nbcchicago.com
+  path: /
+  expires: -1
+  size: 42
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 25321
+        lineNumber: 5
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: Object.set
+        source: '    at Object.set (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:5:25321)'
+      - columnNumber: 17640
+        lineNumber: 6
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: Ue.b.cookieWrite
+        source: '    at Ue.b.cookieWrite (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:6:17640)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  firstPartyStorage: false
+- name: s_cc
+  value: 'true'
+  domain: nbcchicago.com
+  path: /
+  expires: -1
+  size: 8
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 1678
+        lineNumber: 2
+        fileName: >-
+          https://assets.adobedtm.com/extensions/EPb56e12d7054b4acea984e91c910051cc/AppMeasurement.min.js
+        functionName: AppMeasurement.g.c_w.g.cookieWrite
+        source: '    at AppMeasurement.g.c_w.g.cookieWrite (https://assets.adobedtm.com/extensions/EPb56e12d7054b4acea984e91c910051cc/AppMeasurement.min.js:2:1678)'
+      - columnNumber: 12234
+        lineNumber: 2
+        fileName: >-
+          https://assets.adobedtm.com/extensions/EPb56e12d7054b4acea984e91c910051cc/AppMeasurement.min.js
+        functionName: AppMeasurement.g.Sb
+        source: '    at AppMeasurement.g.Sb (https://assets.adobedtm.com/extensions/EPb56e12d7054b4acea984e91c910051cc/AppMeasurement.min.js:2:12234)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  firstPartyStorage: false
+- name: s_plt
+  value: 2.39%2Cnews%3Adetail%20content%20page
+  domain: nbcchicago.com
+  path: /
+  expires: -1
+  size: 42
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 26933
+        lineNumber: 8
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: e.cookieWrite
+        source: '    at e.cookieWrite (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:8:26933)'
+      - columnNumber: 26121
+        lineNumber: 8
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: 'n'
+        source: '    at n (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:8:26121)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  firstPartyStorage: false
+- name: cookies.js_dtest
+  domain: nbcchicago.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/nbcchicago.com/p.js?ver=3.20.6
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/nbcchicago.com/p.js?ver=3.20.6:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/nbcchicago.com/p.js?ver=3.20.6
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/nbcchicago.com/p.js?ver=3.20.6:7:28423)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  session: true
+  firstPartyStorage: false
+- name: test
+  domain: nbcchicago.com
+  path: /
+  value: cookie
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 25321
+        lineNumber: 5
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: Object.set
+        source: '    at Object.set (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:5:25321)'
+      - columnNumber: 25857
+        lineNumber: 5
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: W
+        source: '    at W (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:5:25857)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcchicago.com/video/news/national-international/viral-therapy-dogs-jump-into-action-after-tragic-d-c-plane-crash/3704490/
+  session: true
+  firstPartyStorage: false

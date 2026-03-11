@@ -1,0 +1,164 @@
+{
+  "url": "https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/",
+  "site_name": "amny_com",
+  "analysis_timestamp": "2025-08-20T17:30:18.730388",
+  "tracking_domains": {
+    "detected_domains": 41,
+    "wec_domains": 26,
+    "overlap": 26,
+    "detected_unique": 15,
+    "wec_unique": 0,
+    "overlap_rate": 63.41463414634146,
+    "detected_overlap": 63.41463414634146,
+    "wec_overlap": 100.0,
+    "coverage_score": 36.58536585365854,
+    "missing_rate": 0.0,
+    "overlap_domains": [
+      "stats.g.doubleclick.net",
+      "cdn.parsely.com",
+      "pixel.wp.com",
+      "cdn.keywee.co",
+      "cavecurtain.com",
+      "region1.analytics.google.com",
+      "cdn01.basis.net",
+      "www.facebook.com",
+      "pixel.quantserve.com",
+      "connect.facebook.net",
+      "api.sail-personalize.com",
+      "ws.zoominfo.com",
+      "ak.sail-horizon.com",
+      "fundingchoicesmessages.google.com",
+      "pixel-sync.sitescout.com",
+      "static.getclicky.com",
+      "rules.quantcount.com",
+      "pixel.sitescout.com",
+      "play.google.com",
+      "www.google-analytics.com",
+      "www.googletagmanager.com",
+      "in.getclicky.com",
+      "secure.quantserve.com",
+      "pixel.keywee.co",
+      "www.youtube.com",
+      "stats.wp.com"
+    ],
+    "detected_unique_domains": [
+      "googleads.g.doubleclick.net",
+      "static.doubleclick.net",
+      "fonts.gstatic.com",
+      "yt3.ggpht.com",
+      "js.zi-scripts.com",
+      "static.adsafeprotected.com",
+      "www.google.com",
+      "www.google.co.uk",
+      "jnn-pa.googleapis.com",
+      "pagead2.googlesyndication.com",
+      "i.ytimg.com",
+      "p1.parsely.com",
+      "cdnjs.cloudflare.com",
+      "securepubads.g.doubleclick.net",
+      "fonts.googleapis.com"
+    ],
+    "wec_unique_domains": []
+  },
+  "cookies": {
+    "detected_cookies": 20,
+    "wec_cookies": 27,
+    "overlap": 19,
+    "detected_unique": 1,
+    "wec_unique": 8,
+    "overlap_rate": 67.85714285714286,
+    "detected_overlap": 95.0,
+    "wec_overlap": 70.37037037037037,
+    "coverage_score": 5.0,
+    "missing_rate": 29.629629629629626,
+    "overlap_cookies": [
+      "_sp_id.e396",
+      "kw.session_ts",
+      "_parsely_session",
+      "sailthru_pageviews",
+      "kw.pv_session",
+      "_dlt",
+      "cookies.js_dtest",
+      "_zitok",
+      "_gat_gtag_UA_42545688_2",
+      "_parsely_visitor",
+      "_ga_XJYLNCK4WG",
+      "sailthru_visitor",
+      "_fbp",
+      "_ga",
+      "_sp_ses.e396",
+      "_gid",
+      "_awl",
+      "parsely_uuid",
+      "sailthru_content"
+    ],
+    "detected_unique_cookies": [
+      "__qca"
+    ],
+    "wec_unique_cookies": [
+      "VISITOR_INFO1_LIVE",
+      "TESTCOOKIESENABLED",
+      "__Secure-ROLLOUT_TOKEN",
+      "YSC",
+      "_cfuvid",
+      "VISITOR_PRIVACY_METADATA",
+      "sp",
+      "mc"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 11,
+    "wec_storage": 7,
+    "overlap": 6,
+    "detected_unique": 5,
+    "wec_unique": 1,
+    "overlap_rate": 50.0,
+    "detected_overlap": 54.54545454545454,
+    "wec_overlap": 85.71428571428571,
+    "coverage_score": 45.45454545454545,
+    "missing_rate": 14.285714285714285,
+    "overlap_storage": [
+      "keyweeHistory",
+      "snowplowOutQueue_snowplowKW_cf_get",
+      "lastExternalReferrerTime",
+      "lastExternalReferrer",
+      "cntr_attr",
+      "_qcses_p-b9L3JGn1-4d-_"
+    ],
+    "detected_unique_storage": [
+      "kw.elapsed_session_duration_thresholds",
+      "Mon Aug 18 2025 13:51:08 GMT+0100 (British Summer Time)",
+      "sailthru-overlay-info",
+      "imagesInfo",
+      "modernizr"
+    ],
+    "wec_unique_storage": [
+      "topicsLastReferenceTime"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 142,
+      "earliest_timestamp": 1755521467594,
+      "latest_timestamp": 1755521577372
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 63.41463414634146,
+    "tracking_coverage": 36.58536585365854,
+    "tracking_missing": 0.0,
+    "cookie_overlap": 95.0,
+    "cookie_coverage": 5.0,
+    "cookie_missing": 29.629629629629626,
+    "storage_overlap": 54.54545454545454,
+    "storage_coverage": 45.45454545454545,
+    "storage_missing": 14.285714285714285,
+    "total_overlap_rate": 70.98669623059867,
+    "total_coverage_rate": 29.01330376940133,
+    "total_missing_rate": 21.957671957671955
+  }
+}

@@ -1,0 +1,49 @@
+- url: https://webed.dm-event.net/
+  query: null
+  filter: '||dm-event.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:20:49 GMT
+  stack:
+    - fileName: https://www.dailymotion.com/video/x95r2as
+      source: >-
+        requested from https://www.dailymotion.com/video/x95r2as and matched
+        with easyprivacy.txt filter ||dm-event.net^
+  occurrances: 5
+- url: https://pebed.dm-event.net/
+  query: null
+  filter: '||dm-event.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:20:49 GMT
+  stack:
+    - fileName: https://www.dailymotion.com/video/x95r2as
+      source: >-
+        requested from https://www.dailymotion.com/video/x95r2as and matched
+        with easyprivacy.txt filter ||dm-event.net^
+  occurrances: 8
+- url: >-
+    https://consent.dailymotion.com/wrapper/v2/pv-data?hasCsp=true&env=prod&ch=491391134491392906b0f5&scriptVersion=4.37.1&scriptType=unified
+  query:
+    hasCsp: true
+    env: prod
+    ch: 491391134491392906b0f5
+    scriptVersion: 4.37.1
+    scriptType: unified
+  filter: /v2/pv-data?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:20:49 GMT
+  stack:
+    - source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        /v2/pv-data?
+  occurrances: 2
+- url: https://cdn.hubvisor.io/wrapper/01EZWD1S0HKM48S35DDHP8C9C1/hubvisor.js
+  query: null
+  filter: '||hubvisor.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:20:50 GMT
+  stack:
+    - fileName: https://www.dailymotion.com/video/x95r2as
+      source: >-
+        requested from https://www.dailymotion.com/video/x95r2as and matched
+        with easyprivacy.txt filter ||hubvisor.io^$third-party
+  occurrances: 1

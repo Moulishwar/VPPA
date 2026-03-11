@@ -1,0 +1,122 @@
+{
+  "url": "https://www.cbssports.com/watch/nfl/video/tyler-sullivan-joins-hailey-sutton-to-discuss-travis-hunter-being-set-to-make-his-debut-today",
+  "site_name": "cbssports_com",
+  "analysis_timestamp": "2025-08-20T15:17:02.459315",
+  "tracking_domains": {
+    "detected_domains": 12,
+    "wec_domains": 1,
+    "overlap": 1,
+    "detected_unique": 11,
+    "wec_unique": 0,
+    "overlap_rate": 8.333333333333332,
+    "detected_overlap": 8.333333333333332,
+    "wec_overlap": 100.0,
+    "coverage_score": 91.66666666666666,
+    "missing_rate": 0.0,
+    "overlap_domains": [
+      "client.rum.us-east-1.amazonaws.com"
+    ],
+    "detected_unique_domains": [
+      "tags.tiqcdn.com",
+      "b.ns1p.net",
+      "geolocation.onetrust.com",
+      "entitlement.auth.adobe.com",
+      "static.adsafeprotected.com",
+      "sheargovernor.com",
+      "sp.auth.adobe.com",
+      "sts.us-east-1.amazonaws.com",
+      "cognito-identity.us-east-1.amazonaws.com",
+      "cdn.cookielaw.org",
+      "api.auth.adobe.com"
+    ],
+    "wec_unique_domains": []
+  },
+  "cookies": {
+    "detected_cookies": 10,
+    "wec_cookies": 16,
+    "overlap": 9,
+    "detected_unique": 1,
+    "wec_unique": 7,
+    "overlap_rate": 52.94117647058824,
+    "detected_overlap": 90.0,
+    "wec_overlap": 56.25,
+    "coverage_score": 10.0,
+    "missing_rate": 43.75,
+    "overlap_cookies": [
+      "OptanonConsent",
+      "bison_tracking",
+      "utag_main",
+      "randomGroup",
+      "client_version",
+      "cwr_s",
+      "client_type",
+      "OTGPPConsent",
+      "cwr_u"
+    ],
+    "detected_unique_cookies": [
+      "userWebVitalsFlag "
+    ],
+    "wec_unique_cookies": [
+      "fly_device",
+      "fly_ab_uid",
+      "AWSALB",
+      "fly_geo",
+      "_awl",
+      "userWebVitalsFlag",
+      "AWSALBCORS"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 12,
+    "wec_storage": 12,
+    "overlap": 12,
+    "detected_unique": 0,
+    "wec_unique": 0,
+    "overlap_rate": 100.0,
+    "detected_overlap": 100.0,
+    "wec_overlap": 100.0,
+    "coverage_score": 0.0,
+    "missing_rate": 0.0,
+    "overlap_storage": [
+      "regCode",
+      "csaiFmsCookie",
+      "applicationRegistration",
+      "accessToken",
+      "canWrite",
+      "GppData",
+      "cwr_c",
+      "PrivacyConsentData",
+      "_aQS01RDlDQzI1QTgyQ0FFMzUwNTQ5RkMwQUMtNA",
+      "GppSidData",
+      "storageVersion",
+      "entitlementToken"
+    ],
+    "detected_unique_storage": [],
+    "wec_unique_storage": []
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 130,
+      "earliest_timestamp": 1755121542354,
+      "latest_timestamp": 1755121565234
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 8.333333333333332,
+    "tracking_coverage": 91.66666666666666,
+    "tracking_missing": 0.0,
+    "cookie_overlap": 90.0,
+    "cookie_coverage": 10.0,
+    "cookie_missing": 43.75,
+    "storage_overlap": 100.0,
+    "storage_coverage": 0.0,
+    "storage_missing": 0.0,
+    "total_overlap_rate": 66.1111111111111,
+    "total_coverage_rate": 50.83333333333333,
+    "total_missing_rate": 43.75
+  }
+}

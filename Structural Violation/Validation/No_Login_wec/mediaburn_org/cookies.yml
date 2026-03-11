@@ -1,0 +1,250 @@
+- name: TESTCOOKIESENABLED
+  domain: www.youtube.com
+  path: /
+  value: '1'
+  expires: 2025-08-20T11:22:53.000Z
+  log:
+    stack:
+      - columnNumber: 471
+        lineNumber: 8317
+        fileName: >-
+          https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js
+        functionName: g.k.set
+        source: '    at g.k.set (https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js:8317:471)'
+      - columnNumber: 663
+        lineNumber: 8316
+        fileName: >-
+          https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js
+        functionName: g.k.isEnabled
+        source: '    at g.k.isEnabled (https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js:8316:663)'
+    type: Cookie.JS
+    location: https://mediaburn.org
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.334480022.1755688913
+  domain: mediaburn.org
+  path: /
+  expires: 1790248912.772395
+  size: 29
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:21:52.772Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 453
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-ZPB7TVRCYC
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-ZPB7TVRCYC:453:273)'
+      - columnNumber: 239
+        lineNumber: 455
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-ZPB7TVRCYC
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-ZPB7TVRCYC:455:239)'
+    type: Cookie.JS
+    location: https://mediaburn.org/stephen-colbert-in-the-media-burn-archive/
+  firstPartyStorage: false
+- name: _ga_ZPB7TVRCYC
+  value: GS2.1.s1755688912$o1$g0$t1755688912$j60$l0$h0
+  domain: mediaburn.org
+  path: /
+  expires: 1790248912.771363
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:21:52.771Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 453
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-ZPB7TVRCYC
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-ZPB7TVRCYC:453:273)'
+      - columnNumber: 239
+        lineNumber: 455
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-ZPB7TVRCYC
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-ZPB7TVRCYC:455:239)'
+    type: Cookie.JS
+    location: https://mediaburn.org/stephen-colbert-in-the-media-burn-archive/
+  firstPartyStorage: false
+- name: cf_clearance
+  value: >-
+    pXOwhetcwv_qvoUd.DjaSw6Yo5ljW1A38MV4Wlra.QQ-1755688912-1.2.1.1-DmFfs7lYQlfZ2sxeb9Dq9VeqkMJyJwUcqCc5tEdLJbHfEQLn75v8wZBkuXl4b9MPFDDYvW8XF96smsKlU7j48fh.pFJfr2F7XVQzf2TjkKlGxFAI1YoemqOb5kg3qrtP3zsCQnY7NSkBs0kw_BIpkvD9eDps6C_NwwizTBEPuQaTT7MFxUbrItbi5mDt1Tddhs60gsqimYyXeESkL.B4COIKOc6lt5eNmQN8hBT0x7k
+  domain: mediaburn.org
+  path: /
+  expires: 1787224912.741427
+  size: 310
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://mediaburn.org
+    hasCrossSiteAncestor: false
+  expiresUTC: 2026-08-20T11:21:52.741Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://mediaburn.org/cdn-cgi/challenge-platform/h/b/jsd/r/0.6343654805367581:1755685608:WyQ4mf7drkBtXItRe9yTs_Bt0KKdxsHsHxjddjfw_SU/9721826f1d99793e
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://mediaburn.org/cdn-cgi/challenge-platform/h/b/jsd/r/0.6343654805367581:1755685608:WyQ4mf7drkBtXItRe9yTs_Bt0KKdxsHsHxjddjfw_SU/9721826f1d99793e
+    type: Cookie.HTTP
+    location: https://mediaburn.org/stephen-colbert-in-the-media-burn-archive/
+  firstPartyStorage: false
+- name: VISITOR_PRIVACY_METADATA
+  value: CgJHQhIEGgAgSA%3D%3D
+  domain: youtube.com
+  path: /
+  expires: 1771240912.727873
+  size: 44
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://mediaburn.org
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T11:21:52.727Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/R0WmM2VoU8s?feature=oembed
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/R0WmM2VoU8s?feature=oembed
+    type: Cookie.HTTP
+    location: https://mediaburn.org/stephen-colbert-in-the-media-burn-archive/
+  firstPartyStorage: false
+- name: VISITOR_INFO1_LIVE
+  value: uzPKj-svSvI
+  domain: youtube.com
+  path: /
+  expires: 1771240912.727812
+  size: 29
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://mediaburn.org
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T11:21:52.727Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/R0WmM2VoU8s?feature=oembed
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/R0WmM2VoU8s?feature=oembed
+    type: Cookie.HTTP
+    location: https://mediaburn.org/stephen-colbert-in-the-media-burn-archive/
+  firstPartyStorage: false
+- name: __Secure-ROLLOUT_TOKEN
+  value: CJmDu9O7jKrZLhCnkLPvopmPAxinkLPvopmPAw%3D%3D
+  domain: youtube.com
+  path: /
+  expires: 1771240912.727721
+  size: 66
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://mediaburn.org
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T11:21:52.727Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/R0WmM2VoU8s?feature=oembed
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/R0WmM2VoU8s?feature=oembed
+    type: Cookie.HTTP
+    location: https://mediaburn.org/stephen-colbert-in-the-media-burn-archive/
+  firstPartyStorage: false
+- name: __cf_bm
+  value: >-
+    K4HQSfvJkuPEFRGyYGkpzJD8sBhufC6Qcr5ZnjXVW3o-1755688911-1.0.1.1-07z13XzCp1pxFT17QyisDxlBdUaZJgeMAod779XEkSfGbFHnf0lhFfAxs8OpM1poFjX0FOtaBZ5f3MK7KFvO.9Dstzr747BN5JWt6GWv9R0
+  domain: mediaburn.org
+  path: /
+  expires: 1755690712.006505
+  size: 177
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:51:52.006Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - fileName: https://mediaburn.org/stephen-colbert-in-the-media-burn-archive/
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://mediaburn.org/stephen-colbert-in-the-media-burn-archive/
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: YSC
+  value: 9xMoMFtv49Q
+  domain: youtube.com
+  path: /
+  expires: -1
+  size: 14
+  httpOnly: true
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://mediaburn.org
+    hasCrossSiteAncestor: true
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/R0WmM2VoU8s?feature=oembed
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/R0WmM2VoU8s?feature=oembed
+    type: Cookie.HTTP
+    location: https://mediaburn.org/stephen-colbert-in-the-media-burn-archive/
+  firstPartyStorage: false

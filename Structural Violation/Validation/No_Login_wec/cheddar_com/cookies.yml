@@ -1,0 +1,800 @@
+- name: muc_ads
+  domain: t.co
+  path: /
+  value: f64a4ad2-f600-44a2-b4d5-0684810a5a30
+  expires: 2027-08-20T11:18:55.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://t.co/i/adsct?bci=3&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=2&event_id=58fd64c5-2f5a-4728-832a-a71c1c13bebf&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=536e490b-5b51-4920-9401-1e26692c56a9&tw_document_href=https%3A%2F%2Fwww.cheddar.com%2Fmedia%2Fopenai-releases-new-model%2F&tw_iframe_status=0&tw_order_quantity=0&tw_sale_amount=0&txn_id=o4w1l&type=javascript&version=2.3.33
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://t.co/i/adsct?bci=3&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=2&event_id=58fd64c5-2f5a-4728-832a-a71c1c13bebf&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=536e490b-5b51-4920-9401-1e26692c56a9&tw_document_href=https%3A%2F%2Fwww.cheddar.com%2Fmedia%2Fopenai-releases-new-model%2F&tw_iframe_status=0&tw_order_quantity=0&tw_sale_amount=0&txn_id=o4w1l&type=javascript&version=2.3.33
+    type: Cookie.HTTP
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  expiresDays: 730
+  session: false
+  firstPartyStorage: false
+- name: personalization_id
+  domain: twitter.com
+  path: /
+  value: '"v1_SoxcC1r7WflgK0ptEsYueQ=="'
+  expires: 2027-08-20T11:18:54.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://analytics.twitter.com/i/adsct?bci=3&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=2&event_id=58fd64c5-2f5a-4728-832a-a71c1c13bebf&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=536e490b-5b51-4920-9401-1e26692c56a9&tw_document_href=https%3A%2F%2Fwww.cheddar.com%2Fmedia%2Fopenai-releases-new-model%2F&tw_iframe_status=0&tw_order_quantity=0&tw_sale_amount=0&txn_id=o4w1l&type=javascript&version=2.3.33
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://analytics.twitter.com/i/adsct?bci=3&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=2&event_id=58fd64c5-2f5a-4728-832a-a71c1c13bebf&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=536e490b-5b51-4920-9401-1e26692c56a9&tw_document_href=https%3A%2F%2Fwww.cheddar.com%2Fmedia%2Fopenai-releases-new-model%2F&tw_iframe_status=0&tw_order_quantity=0&tw_sale_amount=0&txn_id=o4w1l&type=javascript&version=2.3.33
+    type: Cookie.HTTP
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  expiresDays: 730
+  session: false
+  firstPartyStorage: false
+- name: bcookie
+  domain: linkedin.com
+  path: /
+  value: '"v=2&1867f45d-3769-47aa-82f4-115576d6f53c"'
+  expires: 2026-08-20T11:18:54.000Z
+  log:
+    stack:
+      - fileName: https://px.ads.linkedin.com/wa/
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://px.ads.linkedin.com/wa/
+    type: Cookie.HTTP
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: li_gc
+  domain: linkedin.com
+  path: /
+  value: MTswOzE3NTU2ODg3MzQ7MjswMjGyp9KbVQI86im6CrWulpp6LmHUmiNFtEx6ngdAbxtb3Q==
+  expires: 2026-02-16T11:18:54.000Z
+  log:
+    stack:
+      - fileName: https://px.ads.linkedin.com/wa/
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://px.ads.linkedin.com/wa/
+    type: Cookie.HTTP
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  expiresDays: 180
+  session: false
+  firstPartyStorage: false
+- name: _tt_enable_cookie
+  domain: com
+  path: /
+  value: '1'
+  expires: 2025-11-18T11:18:55.000Z
+  log:
+    stack:
+      - columnNumber: 60430
+        lineNumber: 1
+        fileName: https://analytics.tiktok.com/i18n/pixel/static/main.MWIyN2JhN2U2MA.js
+        functionName: eF
+        source: '    at eF (https://analytics.tiktok.com/i18n/pixel/static/main.MWIyN2JhN2U2MA.js:1:60430)'
+      - columnNumber: 59897
+        lineNumber: 1
+        fileName: https://analytics.tiktok.com/i18n/pixel/static/main.MWIyN2JhN2U2MA.js
+        functionName: ek
+        source: '    at ek (https://analytics.tiktok.com/i18n/pixel/static/main.MWIyN2JhN2U2MA.js:1:59897)'
+    type: Cookie.JS
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: _fbp
+  domain: com
+  path: /
+  value: fb.0.1755688735649.3614903581903389
+  expires: 2025-11-18T11:18:55.000Z
+  log:
+    stack:
+      - columnNumber: 1031
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: v
+        source: '    at v (https://connect.facebook.net/en_US/fbevents.js:294:1031)'
+      - columnNumber: 1582
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: x
+        source: '    at x (https://connect.facebook.net/en_US/fbevents.js:294:1582)'
+    type: Cookie.JS
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: lidc
+  domain: linkedin.com
+  path: /
+  value: >-
+    "b=OGST04:s=O:r=O:a=O:p=O:g=3598:u=1:x=1:i=1755688734:t=1755775134:v=2:sig=AQEh6IzdBddOb6t2ZMKW5IH75I94f5Ks"
+  expires: 2025-08-21T11:18:54.000Z
+  log:
+    stack:
+      - fileName: https://px.ads.linkedin.com/wa/
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://px.ads.linkedin.com/wa/
+    type: Cookie.HTTP
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  expiresDays: 1
+  session: false
+  firstPartyStorage: false
+- name: __cf_bm
+  domain: twitter.com
+  path: /
+  value: >-
+    TbKS07Yys7FZPXLdFjSbWSkoSMxOIJVa0ud5mdx00Tg-1755688735-1.0.1.1-N8vU0ULjY9Gh..gjZpep.IE4W.V_8vDv0pvti.ByX4YK7vmss_lsRkpnr7MActmUzMUW4ZxNm6ikzxLw5eOSA14eDc5GFPZ8imRY91u41yU
+  expires: 2025-08-20T11:48:55.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://analytics.twitter.com/i/adsct?bci=3&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=2&event_id=58fd64c5-2f5a-4728-832a-a71c1c13bebf&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=536e490b-5b51-4920-9401-1e26692c56a9&tw_document_href=https%3A%2F%2Fwww.cheddar.com%2Fmedia%2Fopenai-releases-new-model%2F&tw_iframe_status=0&tw_order_quantity=0&tw_sale_amount=0&txn_id=o4w1l&type=javascript&version=2.3.33
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://analytics.twitter.com/i/adsct?bci=3&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=2&event_id=58fd64c5-2f5a-4728-832a-a71c1c13bebf&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=536e490b-5b51-4920-9401-1e26692c56a9&tw_document_href=https%3A%2F%2Fwww.cheddar.com%2Fmedia%2Fopenai-releases-new-model%2F&tw_iframe_status=0&tw_order_quantity=0&tw_sale_amount=0&txn_id=o4w1l&type=javascript&version=2.3.33
+    type: Cookie.HTTP
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  expiresDays: 0.02
+  session: false
+  firstPartyStorage: false
+- name: __cf_bm
+  domain: t.co
+  path: /
+  value: >-
+    R4KGSEIirTeSyWgennEXOkYYGwnRE843UpyPU4e075s-1755688735-1.0.1.1-WRWtKpZf4pAzEpmogWlqcr02OFbZViI9bFpcJksVjjiCaS.XI5NR39Rjf4LBlgpfYY03Lsqwkp1DJOzwcb9muO5N.NZTD0eT8epTrPzmKeY
+  expires: 2025-08-20T11:48:55.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://t.co/i/adsct?bci=3&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=2&event_id=58fd64c5-2f5a-4728-832a-a71c1c13bebf&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=536e490b-5b51-4920-9401-1e26692c56a9&tw_document_href=https%3A%2F%2Fwww.cheddar.com%2Fmedia%2Fopenai-releases-new-model%2F&tw_iframe_status=0&tw_order_quantity=0&tw_sale_amount=0&txn_id=o4w1l&type=javascript&version=2.3.33
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://t.co/i/adsct?bci=3&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=2&event_id=58fd64c5-2f5a-4728-832a-a71c1c13bebf&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=536e490b-5b51-4920-9401-1e26692c56a9&tw_document_href=https%3A%2F%2Fwww.cheddar.com%2Fmedia%2Fopenai-releases-new-model%2F&tw_iframe_status=0&tw_order_quantity=0&tw_sale_amount=0&txn_id=o4w1l&type=javascript&version=2.3.33
+    type: Cookie.HTTP
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  expiresDays: 0.02
+  session: false
+  firstPartyStorage: false
+- name: parsely_uuid
+  domain: cheddar.com
+  path: /
+  value: undefined
+  expires: 2025-08-20T11:18:54.000Z
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/cheddar.com/p.js?gtm_ver=3.1
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/cheddar.com/p.js?gtm_ver=3.1:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/cheddar.com/p.js?gtm_ver=3.1
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/cheddar.com/p.js?gtm_ver=3.1:7:28423)'
+    type: Cookie.JS
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.2.44448297.1755688735
+  domain: cheddar.com
+  path: /
+  expires: 1790248735.340368
+  size: 28
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:18:55.340Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 15
+        lineNumber: 70
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: ma
+        source: '    at ma (https://www.google-analytics.com/analytics.js:70:15)'
+    type: Cookie.JS
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  firstPartyStorage: false
+- name: _parsely_visitor
+  value: >-
+    {%22id%22:%22pid=f87d1457-4044-4569-bfc1-adee8540da62%22%2C%22session_count%22:1%2C%22last_session_ts%22:1755688735322}
+  domain: cheddar.com
+  path: /
+  expires: 1789852735
+  size: 135
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T21:18:55.000Z
+  expiresDays: 395.42
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/cheddar.com/p.js?gtm_ver=3.1
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/cheddar.com/p.js?gtm_ver=3.1:7:28147)'
+      - columnNumber: 28354
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/cheddar.com/p.js?gtm_ver=3.1
+        functionName: n.extendExpiry
+        source: '    at n.extendExpiry (https://cdn.parsely.com/keys/cheddar.com/p.js?gtm_ver=3.1:7:28354)'
+    type: Cookie.JS
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  firstPartyStorage: false
+- name: sailthru_content
+  value: 5176bdd4651765560c5e65d30183f736
+  domain: www.cheddar.com
+  path: /
+  expires: 1787224735
+  size: 48
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:18:55.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 121945
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js
+        functionName: Object.create
+        source: '    at Object.create (https://ak.sail-horizon.com/spm/spm.v1.min.js:2:121945)'
+      - columnNumber: 122939
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js
+        functionName: Object.updateSailthruContentCookie
+        source: '    at Object.updateSailthruContentCookie (https://ak.sail-horizon.com/spm/spm.v1.min.js:2:122939)'
+    type: Cookie.JS
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  firstPartyStorage: false
+- name: sailthru_visitor
+  value: 2ce24cac-b75e-43a0-8b88-d86df0999929
+  domain: www.cheddar.com
+  path: /
+  expires: 1787224735
+  size: 52
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:18:55.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 121945
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js
+        functionName: Object.create
+        source: '    at Object.create (https://ak.sail-horizon.com/spm/spm.v1.min.js:2:121945)'
+      - columnNumber: 170933
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js
+        functionName: sr
+        source: '    at sr (https://ak.sail-horizon.com/spm/spm.v1.min.js:2:170933)'
+    type: Cookie.JS
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  firstPartyStorage: false
+- name: __eoi
+  value: >-
+    ID=ef8ec811dfb9a37f:T=1755688735:RT=1755688735:S=AA-AfjaHmGjwbX6Ha2jb3yT9JOSP
+  domain: cheddar.com
+  path: /
+  expires: 1771240735
+  size: 82
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T11:18:55.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 293301
+        lineNumber: 19
+        fileName: >-
+          https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508180101/pubads_impl.js?cb=31094172
+        functionName: _.t.set
+        source: '    at _.t.set (https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508180101/pubads_impl.js?cb=31094172:19:293301)'
+      - columnNumber: 43296
+        lineNumber: 19
+        fileName: >-
+          https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508180101/pubads_impl.js?cb=31094172
+        functionName: Bj
+        source: '    at Bj (https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508180101/pubads_impl.js?cb=31094172:19:43296)'
+    type: Cookie.JS
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  firstPartyStorage: false
+- name: _rdt_uuid
+  value: 1755688735197.4f915951-62b5-48f5-a8a3-fa109118187e
+  domain: cheddar.com
+  path: /
+  expires: 1763464735
+  size: 59
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T11:18:55.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 34717
+        lineNumber: 1
+        fileName: https://www.redditstatic.com/ads/pixel.js
+        functionName: l
+        source: '    at l (https://www.redditstatic.com/ads/pixel.js:1:34717)'
+      - columnNumber: 35051
+        lineNumber: 1
+        fileName: https://www.redditstatic.com/ads/pixel.js
+        functionName: Object.h [as setCookie]
+        source: '    at Object.h [as setCookie] (https://www.redditstatic.com/ads/pixel.js:1:35051)'
+    type: Cookie.JS
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  firstPartyStorage: false
+- name: _tt_enable_cookie
+  value: '1'
+  domain: cheddar.com
+  path: /
+  expires: 1763464735
+  size: 18
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T11:18:55.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 60430
+        lineNumber: 1
+        fileName: https://analytics.tiktok.com/i18n/pixel/static/main.MWIyN2JhN2U2MA.js
+        functionName: eF
+        source: '    at eF (https://analytics.tiktok.com/i18n/pixel/static/main.MWIyN2JhN2U2MA.js:1:60430)'
+      - columnNumber: 59897
+        lineNumber: 1
+        fileName: https://analytics.tiktok.com/i18n/pixel/static/main.MWIyN2JhN2U2MA.js
+        functionName: ek
+        source: '    at ek (https://analytics.tiktok.com/i18n/pixel/static/main.MWIyN2JhN2U2MA.js:1:59897)'
+    type: Cookie.JS
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  firstPartyStorage: false
+- name: _ttp
+  value: 01K33K84SVA0RR44A74QHD8YN5_.tt.1
+  domain: cheddar.com
+  path: /
+  expires: 1763464735
+  size: 36
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T11:18:55.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 60430
+        lineNumber: 1
+        fileName: https://analytics.tiktok.com/i18n/pixel/static/main.MWIyN2JhN2U2MA.js
+        functionName: eF
+        source: '    at eF (https://analytics.tiktok.com/i18n/pixel/static/main.MWIyN2JhN2U2MA.js:1:60430)'
+      - columnNumber: 59823
+        lineNumber: 1
+        fileName: https://analytics.tiktok.com/i18n/pixel/static/main.MWIyN2JhN2U2MA.js
+        functionName: ek
+        source: '    at ek (https://analytics.tiktok.com/i18n/pixel/static/main.MWIyN2JhN2U2MA.js:1:59823)'
+    type: Cookie.JS
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  firstPartyStorage: false
+- name: ttcsid
+  value: 1755688735551::rBs5nW0mvuIgXGGsir91.1.1755688735551
+  domain: cheddar.com
+  path: /
+  expires: 1763464735
+  size: 57
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T11:18:55.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 86033
+        lineNumber: 1
+        fileName: https://analytics.tiktok.com/i18n/pixel/static/main.MWIyN2JhN2U2MA.js
+        functionName: rt
+        source: '    at rt (https://analytics.tiktok.com/i18n/pixel/static/main.MWIyN2JhN2U2MA.js:1:86033)'
+      - columnNumber: 86320
+        lineNumber: 1
+        fileName: https://analytics.tiktok.com/i18n/pixel/static/main.MWIyN2JhN2U2MA.js
+        functionName: re
+        source: '    at re (https://analytics.tiktok.com/i18n/pixel/static/main.MWIyN2JhN2U2MA.js:1:86320)'
+    type: Cookie.JS
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  firstPartyStorage: false
+- name: _fbp
+  value: fb.1.1755688735649.3614903581903389
+  domain: cheddar.com
+  path: /
+  expires: 1763464735
+  size: 39
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T11:18:55.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 1031
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: v
+        source: '    at v (https://connect.facebook.net/en_US/fbevents.js:294:1031)'
+      - columnNumber: 1582
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: x
+        source: '    at x (https://connect.facebook.net/en_US/fbevents.js:294:1582)'
+    type: Cookie.JS
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  firstPartyStorage: false
+- name: ttcsid_C03JQO5SDURFOPG0JC8G
+  value: 1755688735550::-Kjoha_wVT-VHltpz474.1.1755688735873
+  domain: cheddar.com
+  path: /
+  expires: 1763464735
+  size: 78
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T11:18:55.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 86033
+        lineNumber: 1
+        fileName: https://analytics.tiktok.com/i18n/pixel/static/main.MWIyN2JhN2U2MA.js
+        functionName: rt
+        source: '    at rt (https://analytics.tiktok.com/i18n/pixel/static/main.MWIyN2JhN2U2MA.js:1:86033)'
+      - columnNumber: 86320
+        lineNumber: 1
+        fileName: https://analytics.tiktok.com/i18n/pixel/static/main.MWIyN2JhN2U2MA.js
+        functionName: re
+        source: '    at re (https://analytics.tiktok.com/i18n/pixel/static/main.MWIyN2JhN2U2MA.js:1:86320)'
+    type: Cookie.JS
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  firstPartyStorage: false
+- name: tn-pixel-ref
+  value: Direct
+  domain: www.cheddar.com
+  path: /
+  expires: 1756898334
+  size: 18
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-03T11:18:54.000Z
+  expiresDays: 14
+  log:
+    stack:
+      - columnNumber: 248
+        lineNumber: 1
+        functionName: m
+        source: '    at m (<anonymous>:1:248)'
+      - columnNumber: 298
+        lineNumber: 2
+        source: '    at <anonymous>:2:298'
+    type: Cookie.JS
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  firstPartyStorage: false
+- name: tn-pixel-userId
+  value: 5e7a28f0-d728-4121-8579-3b4336c37bfb
+  domain: www.cheddar.com
+  path: /
+  expires: 1756898334
+  size: 51
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-03T11:18:54.000Z
+  expiresDays: 14
+  log:
+    stack:
+      - columnNumber: 248
+        lineNumber: 1
+        functionName: m
+        source: '    at m (<anonymous>:1:248)'
+      - columnNumber: 329
+        lineNumber: 2
+        source: '    at <anonymous>:2:329'
+    type: Cookie.JS
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  firstPartyStorage: false
+- name: _gid
+  value: GA1.2.685154032.1755688735
+  domain: cheddar.com
+  path: /
+  expires: 1755775135
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T11:18:55.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 401
+        lineNumber: 69
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: ma
+        source: '    at ma (https://www.google-analytics.com/analytics.js:69:401)'
+    type: Cookie.JS
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  firstPartyStorage: false
+- name: AKA_A2
+  value: A
+  domain: cheddar.com
+  path: /
+  expires: 1755692333.703724
+  size: 7
+  httpOnly: true
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T12:18:53.703Z
+  expiresDays: 0.04
+  log:
+    stack:
+      - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.cheddar.com/media/openai-releases-new-model/
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: sailthru_pageviews
+  value: '1'
+  domain: www.cheddar.com
+  path: /
+  expires: 1755690535
+  size: 19
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:48:55.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 121945
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js
+        functionName: Object.create
+        source: '    at Object.create (https://ak.sail-horizon.com/spm/spm.v1.min.js:2:121945)'
+      - columnNumber: 123101
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js
+        functionName: Object.updatePageviewsCookie
+        source: '    at Object.updatePageviewsCookie (https://ak.sail-horizon.com/spm/spm.v1.min.js:2:123101)'
+    type: Cookie.JS
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  firstPartyStorage: false
+- name: _parsely_session
+  value: >-
+    {%22sid%22:1%2C%22surl%22:%22https://www.cheddar.com/media/openai-releases-new-model/%22%2C%22sref%22:%22%22%2C%22sts%22:1755688735322%2C%22slts%22:0}
+  domain: cheddar.com
+  path: /
+  expires: 1755690535
+  size: 166
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:48:55.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/cheddar.com/p.js?gtm_ver=3.1
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/cheddar.com/p.js?gtm_ver=3.1:7:28147)'
+      - columnNumber: 28354
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/cheddar.com/p.js?gtm_ver=3.1
+        functionName: n.extendExpiry
+        source: '    at n.extendExpiry (https://cdn.parsely.com/keys/cheddar.com/p.js?gtm_ver=3.1:7:28354)'
+    type: Cookie.JS
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  firstPartyStorage: false
+- name: _gat_UA-74718514-3
+  value: '1'
+  domain: cheddar.com
+  path: /
+  expires: 1755688795
+  size: 19
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:19:55.000Z
+  expiresDays: 0
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 25
+        lineNumber: 84
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: Qd
+        source: '    at Qd (https://www.google-analytics.com/analytics.js:84:25)'
+    type: Cookie.JS
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  firstPartyStorage: false
+- name: _ttp
+  domain: tiktok.com
+  path: /
+  value: 31Y6c5hlgUufY4ukPWA4JG7wfAO
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=C03JQO5SDURFOPG0JC8G&lib=ttq
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=C03JQO5SDURFOPG0JC8G&lib=ttq
+    type: Cookie.HTTP
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  session: true
+  firstPartyStorage: false
+- name: cookies.js_dtest
+  domain: cheddar.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/cheddar.com/p.js?gtm_ver=3.1
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/cheddar.com/p.js?gtm_ver=3.1:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/cheddar.com/p.js?gtm_ver=3.1
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/cheddar.com/p.js?gtm_ver=3.1:7:28423)'
+    type: Cookie.JS
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  session: true
+  firstPartyStorage: false
+- name: tld
+  domain: com
+  path: /media/openai-releases-new-model
+  value: ck
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 83610
+        lineNumber: 1996
+        fileName: https://my.hellobar.com/modules-v2.js
+        functionName: t.getTLD
+        source: '    at t.getTLD (https://my.hellobar.com/modules-v2.js:1996:83610)'
+      - columnNumber: 105941
+        lineNumber: 1996
+        fileName: https://my.hellobar.com/modules-v2.js
+        functionName: t.default
+        source: '    at t.default (https://my.hellobar.com/modules-v2.js:1996:105941)'
+    type: Cookie.JS
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  session: true
+  firstPartyStorage: false
+- name: tld
+  domain: cheddar.com
+  path: /media/openai-releases-new-model
+  value: ck
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 83610
+        lineNumber: 1996
+        fileName: https://my.hellobar.com/modules-v2.js
+        functionName: t.getTLD
+        source: '    at t.getTLD (https://my.hellobar.com/modules-v2.js:1996:83610)'
+      - columnNumber: 105941
+        lineNumber: 1996
+        fileName: https://my.hellobar.com/modules-v2.js
+        functionName: t.default
+        source: '    at t.default (https://my.hellobar.com/modules-v2.js:1996:105941)'
+    type: Cookie.JS
+    location: https://www.cheddar.com/media/openai-releases-new-model/
+  session: true
+  firstPartyStorage: false

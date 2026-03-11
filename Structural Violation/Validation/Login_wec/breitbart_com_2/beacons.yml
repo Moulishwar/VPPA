@@ -1,0 +1,177 @@
+- url: https://www.googletagmanager.com/gtag/js?id=G-5PBM4HC45W
+  query:
+    id: G-5PBM4HC45W
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:15:10 GMT
+  stack:
+    - fileName: https://www.breitbart.com/videos/v/8yLdU2ud/
+      source: >-
+        requested from https://www.breitbart.com/videos/v/8yLdU2ud/ and matched
+        with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://ssl.p.jwpcdn.com/player/v/8.38.3/gapro.js
+  query: null
+  filter: /gapro.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:15:11 GMT
+  stack:
+    - fileName: https://www.breitbart.com/videos/v/8yLdU2ud/
+      source: >-
+        requested from https://www.breitbart.com/videos/v/8yLdU2ud/ and matched
+        with easyprivacy.txt filter /gapro.js
+  occurrances: 1
+- url: >-
+    https://region1.google-analytics.com/g/collect?v=2&tid=G-5PBM4HC45W&gtm=45je58i1v9129799435za200zd9129799435&_p=1755699310612&gcs=G100&gcd=13q3p3W3q5l1&npa=1&dma_cps=-&dma=1&tcfd=10s5q&tag_exp=101509157~103116026~103200004~103233427~104527906~104528501~104684208~104684211~104948813~105102052&gdid=dYWJhMj&cid=963286857.1755699312&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=denied&_prs=wg&_s=1&sid=1755699311&sct=1&seg=0&dl=https%3A%2F%2Fwww.breitbart.com%2Fvideos%2Fv%2F8yLdU2ud%2F&dt=Video%20-%20Breitbart&en=page_view&_fv=1&_nsi=1&_ss=2&_ee=1&ep.dimension5=A&epn.metric2=0&epn.adblock=0&epn.consented=110100&ep.dimension1=breitbart-news&tfd=1594
+  query:
+    v: 2
+    tid: G-5PBM4HC45W
+    gtm: 45je58i1v9129799435za200zd9129799435
+    _p: 1755699310612
+    gcs: G100
+    gcd: 13q3p3W3q5l1
+    npa: 1
+    dma_cps: '-'
+    dma: 1
+    tcfd: 10s5q
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527906~104528501~104684208~104684211~104948813~105102052
+    gdid: dYWJhMj
+    cid: 963286857.1755699
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: denied
+    _prs: wg
+    _s: 1
+    sid: 1755699311
+    sct: 1
+    seg: 0
+    dl: https://www.breitbart.com/videos/v/8yLdU2ud/
+    dt: Video - Breitbart
+    en: page_view
+    _fv: 1
+    _nsi: 1
+    _ss: 2
+    _ee: 1
+    ep.dimension5: A
+    epn.metric2: 0
+    epn.adblock: 0
+    epn.consented: 110100
+    ep.dimension1: breitbart-news
+    tfd: 1594
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:15:11 GMT
+  stack:
+    - fileName: https://www.breitbart.com/videos/v/8yLdU2ud/
+      source: >-
+        requested from https://www.breitbart.com/videos/v/8yLdU2ud/ and matched
+        with easyprivacy.txt filter ||google-analytics.com^$third-party
+  occurrances: 1
+- url: >-
+    https://prd.jwpltx.com/v1/jwplayer6/ping.gif?h=-33671647&e=e&n=6766588967339837&aid=XUrMxEbxEee82AY3v_uBow&amp=0&at=1&c=-1&ccp=0&cp=0&d=2&eb=0&ed=6&emi=hjkqf7155c5l&i=0&id=8yLdU2ud&mt=0&pbd=1&pbr=1&pgi=eyigo3uy1n68&ph=1&pid=W6UZUFLe&pii=0&pl=360&plc=1&pli=y6hxvwotwf7y&pp=hlsjs&ppm=VOD&prc=1&ps=4&pss=1&pt=Video%20-%20Breitbart&pu=https%3A%2F%2Fwww.breitbart.com%2Fvideos%2Fv%2F8yLdU2ud%2F&pv=8.38.3&pyc=0&s=0&sdk=0&stc=1&stpe=0&t=Joy%20Behar%3A%20Half%20The%20Country%20Is%20Miserable%20Because%20%27We%20Hate%27%20Trump%20Won&tv=4.0.9&vb=1&vi=1&vl=90&wd=640&ab=1&cae=0&cb=1&cdid=largeVideoPlayer&cme=0&dd=0&flc=0&fv=&ga=1&lng=en&mk=hls&mu=https%3A%2F%2Fcdn.jwplayer.com%2Fmanifests%2F8yLdU2ud.m3u8&pbc=0&pd=1&pdr=&plng=en&plt=1550&pni=1&po=0&pogt=Watch%20%E2%80%93%20Joy%20Behar%3A%20Half%20The%20Country%20Is%20Miserable%20Because%20%E2%80%98We%20Hate%E2%80%98%20Trump%20Won&sn=%7B%22controlbar%22%3A%7B%22background%22%3A%22rgba(0%2C0%2C0%2C0)%22%2C%22icons%22%3A%22rgba(255%2C255%2C255%2C0.8)%22%2C%22iconsActive%22%3A%22%23FFFFFF%22%2C%22text%22%3A%22%23FFFFFF%22%7D%2C%22menus%22%3A%7B%22background%22%3A%22%23333333%22%2C%22text%22%3A%22rgba(255%2C255%2C255%2C0.8)%22%2C%22textActive%22%3A%22%23FFFFFF%22%7D%2C%22timeslider%22%3A%7B%22progress%22%3A%22%23F2F2F2%22%2C%22rail%22%3A%22rgba(255%2C255%2C255%2C0.3)%22%7D%2C%22tooltips%22%3A%7B%22background%22%3A%22%23FFFFFF%22%2C%22text%22%3A%22%23000000%22%7D%7D&sp=0&st=500&sa=1755699311639
+  query:
+    h: -33671647
+    e: e
+    'n': 6766588967339837
+    aid: XUrMxEbxEee82AY3v_uBow
+    amp: 0
+    at: 1
+    c: -1
+    ccp: 0
+    cp: 0
+    d: 2
+    eb: 0
+    ed: 6
+    emi: hjkqf7155c5l
+    i: 0
+    id: 8yLdU2ud
+    mt: 0
+    pbd: 1
+    pbr: 1
+    pgi: eyigo3uy1n68
+    ph: 1
+    pid: W6UZUFLe
+    pii: 0
+    pl: 360
+    plc: 1
+    pli: y6hxvwotwf7y
+    pp: hlsjs
+    ppm: VOD
+    prc: 1
+    ps: 4
+    pss: 1
+    pt: Video - Breitbart
+    pu: https://www.breitbart.com/videos/v/8yLdU2ud/
+    pv: 8.38.3
+    pyc: 0
+    s: 0
+    sdk: 0
+    stc: 1
+    stpe: 0
+    t: 'Joy Behar: Half The Country Is Miserable Because ''We Hate'' Trump Won'
+    tv: 4.0.9
+    vb: 1
+    vi: 1
+    vl: 90
+    wd: 640
+    ab: 1
+    cae: 0
+    cb: 1
+    cdid: largeVideoPlayer
+    cme: 0
+    dd: 0
+    flc: 0
+    fv: ''
+    ga: 1
+    lng: en
+    mk: hls
+    mu: https://cdn.jwplayer.com/manifests/8yLdU2ud.m3u8
+    pbc: 0
+    pd: 1
+    pdr: ''
+    plng: en
+    plt: 1550
+    pni: 1
+    po: 0
+    pogt: >-
+      Watch – Joy Behar: Half The Country Is Miserable Because ‘We Hate‘ Trump
+      Won
+    sn:
+      controlbar:
+        background: rgba(0,0,0,0)
+        icons: rgba(255,255,255,0.8)
+        iconsActive: '#FFFFFF'
+        text: '#FFFFFF'
+      menus:
+        background: '#333333'
+        text: rgba(255,255,255,0.8)
+        textActive: '#FFFFFF'
+      timeslider:
+        progress: '#F2F2F2'
+        rail: rgba(255,255,255,0.3)
+      tooltips:
+        background: '#FFFFFF'
+        text: '#000000'
+    sp: 0
+    st: 500
+    sa: 1755699311639
+  filter: /ping.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:15:12 GMT
+  stack:
+    - fileName: https://www.breitbart.com/videos/v/8yLdU2ud/
+      source: >-
+        requested from https://www.breitbart.com/videos/v/8yLdU2ud/ and matched
+        with easyprivacy.txt filter /ping.gif?
+  occurrances: 3

@@ -1,0 +1,175 @@
+{
+  "url": "https://www.indiatimes.com/videocafe/news/major-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html",
+  "site_name": "indiatimes_com_3",
+  "analysis_timestamp": "2025-08-20T15:27:01.535211",
+  "tracking_domains": {
+    "detected_domains": 37,
+    "wec_domains": 20,
+    "overlap": 18,
+    "detected_unique": 19,
+    "wec_unique": 2,
+    "overlap_rate": 46.15384615384615,
+    "detected_overlap": 48.64864864864865,
+    "wec_overlap": 90.0,
+    "coverage_score": 51.35135135135135,
+    "missing_rate": 10.0,
+    "overlap_domains": [
+      "googleads.g.doubleclick.net",
+      "s.clarity.ms",
+      "www.google.com",
+      "stats.g.doubleclick.net",
+      "fundingchoicesmessages.google.com",
+      "connect.facebook.net",
+      "csi.gstatic.com",
+      "c.clarity.ms",
+      "scripts.clarity.ms",
+      "secure.cdn.fastclick.net",
+      "www.clarity.ms",
+      "www.googletagmanager.com",
+      "assets.bounceexchange.com",
+      "www.facebook.com",
+      "sb.scorecardresearch.com",
+      "region1.analytics.google.com",
+      "c.bing.com",
+      "tag.wknd.ai"
+    ],
+    "detected_unique_domains": [
+      "c.amazon-adsystem.com",
+      "ase.clmbtech.com",
+      "s0.2mdn.net",
+      "gum.criteo.com",
+      "pagead2.googlesyndication.com",
+      "securepubads.g.doubleclick.net",
+      "fonts.googleapis.com",
+      "events.bouncex.net",
+      "ade.clmbtech.com",
+      "static.clmbtech.com",
+      "www.google.co.uk",
+      "match.adsrvr.org",
+      "fonts.gstatic.com",
+      "aax.amazon-adsystem.com",
+      "frontend-api-navik.indiatimes.com",
+      "id.hadron.ad.gt",
+      "config.aps.amazon-adsystem.com",
+      "imasdk.googleapis.com",
+      "id.crwdcntrl.net"
+    ],
+    "wec_unique_domains": [
+      "www.googleadservices.com",
+      "tvid.in"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 26,
+    "wec_cookies": 24,
+    "overlap": 12,
+    "detected_unique": 14,
+    "wec_unique": 12,
+    "overlap_rate": 31.57894736842105,
+    "detected_overlap": 46.15384615384615,
+    "wec_overlap": 50.0,
+    "coverage_score": 53.84615384615385,
+    "missing_rate": 50.0,
+    "overlap_cookies": [
+      "_ga_N0QYL21CPD",
+      "_ga",
+      "_clsk",
+      "bounceClientVisit7535v",
+      "geo_continent",
+      "geo_region_code",
+      "geo_country",
+      "_gcl_au",
+      "geo_city",
+      "_fbp",
+      "_clck",
+      "optout"
+    ],
+    "detected_unique_cookies": [
+      "bounceClientVisit7535",
+      "__uid2_advertising_token",
+      "_gd1755538530773_sharedId",
+      "_sharedid_cst",
+      "_col_secure",
+      " bounceClientVisit7535",
+      "panoramaId",
+      "ckns_policy",
+      "geo_region",
+      "_rdc1755538530766",
+      " bounceClientVisit7535v",
+      "_sharedid",
+      "_gd1755538530768_sharedId",
+      "cto_bidid"
+    ],
+    "wec_unique_cookies": [
+      "_suuid",
+      "MR",
+      "lgc_deviceid",
+      "MUID",
+      "ANONCHK",
+      "deviceid",
+      "usid",
+      "test_cookie",
+      "SM",
+      "SRM_B",
+      "CLID",
+      "_col_uuid"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 12,
+    "wec_storage": 11,
+    "overlap": 9,
+    "detected_unique": 3,
+    "wec_unique": 2,
+    "overlap_rate": 64.28571428571429,
+    "detected_overlap": 75.0,
+    "wec_overlap": 81.81818181818183,
+    "coverage_score": 25.0,
+    "missing_rate": 18.181818181818183,
+    "overlap_storage": [
+      "lastExternalReferrerTime",
+      "_pubcid_exp",
+      "_gcl_ls",
+      "lastExternalReferrer",
+      "dmp_emh",
+      "adInteractionLogs",
+      "adVisitLogs",
+      "_pubcid",
+      "dmp_lmo"
+    ],
+    "detected_unique_storage": [
+      "bounceClientVisit7535",
+      "__localStorage_test__",
+      "prebid.cookieTest"
+    ],
+    "wec_unique_storage": [
+      "loglevel",
+      "topicsLastReferenceTime"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 120,
+      "earliest_timestamp": 1755538530108,
+      "latest_timestamp": 1755538549253
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 48.64864864864865,
+    "tracking_coverage": 51.35135135135135,
+    "tracking_missing": 10.0,
+    "cookie_overlap": 46.15384615384615,
+    "cookie_coverage": 53.84615384615385,
+    "cookie_missing": 50.0,
+    "storage_overlap": 75.0,
+    "storage_coverage": 25.0,
+    "storage_missing": 18.181818181818183,
+    "total_overlap_rate": 56.600831600831604,
+    "total_coverage_rate": 43.399168399168396,
+    "total_missing_rate": 26.060606060606062
+  }
+}

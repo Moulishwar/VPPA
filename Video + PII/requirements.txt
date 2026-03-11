@@ -1,0 +1,31 @@
+# Video + PII VPPA Detection Tool Requirements
+# Core dependencies for VPPA violation detection with authentication state management
+
+# Web automation and browser control
+playwright>=1.40.0
+
+# HTTP requests and network analysis
+requests>=2.31.0
+
+# Data processing and analysis
+pandas>=2.0.0
+numpy>=1.24.0
+
+# JSON and data handling
+jsonschema>=4.17.0
+
+# URL parsing and manipulation
+tldextract>=5.1.0
+
+# DNS resolution for tracking detection
+dnspython>=2.4.0
+
+# Standard library dependencies (included with Python 3.8+):
+# - asyncio, json, re, time, logging, argparse, sys
+# - typing, pathlib, urllib.parse, os, glob
+# - No additional installation needed for these
+
+# Development dependencies (optional):
+# pytest>=7.0.0  # For testing
+# black>=23.0.0   # For code formatting
+# flake8>=6.0.0   # For linting

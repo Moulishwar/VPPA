@@ -1,0 +1,133 @@
+- name: validated-age
+  value: '0'
+  domain: www.arte.tv
+  path: /
+  expires: 1787148122
+  size: 14
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-19T14:02:02.000Z
+  expiresDays: 364
+  log:
+    stack:
+      - columnNumber: 56617
+        lineNumber: 1
+        fileName: https://www.arte.tv/_next/static/chunks/2519-5758b8b3800902fa.js
+        functionName: t.setCookie
+        source: '    at t.setCookie (https://www.arte.tv/_next/static/chunks/2519-5758b8b3800902fa.js:1:56617)'
+      - columnNumber: 55004
+        lineNumber: 1
+        fileName: https://www.arte.tv/_next/static/chunks/4840-5a3e3ad8722a4000.js
+        functionName: p
+        source: '    at p (https://www.arte.tv/_next/static/chunks/4840-5a3e3ad8722a4000.js:1:55004)'
+    type: Cookie.JS
+    location: https://www.arte.tv/en/videos/123318-000-A/emotional-architecture-1959/
+  firstPartyStorage: false
+- name: nol_fpid
+  value: >-
+    xqcfd4fvuraux2sprbttkcy2nbrbx1755698523|1755698523384|1755698523384|1755698523384
+  domain: arte.tv
+  path: /
+  expires: 1771250523
+  size: 89
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T14:02:03.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 17141
+        lineNumber: 6
+        fileName: https://cdn-gl.nmrodam.com/novms/js/2/nlsSDK600.bundle.min.js
+        functionName: Object.e [as _set]
+        source: '    at Object.e [as _set] (https://cdn-gl.nmrodam.com/novms/js/2/nlsSDK600.bundle.min.js:6:17141)'
+      - columnNumber: 17785
+        lineNumber: 6
+        fileName: https://cdn-gl.nmrodam.com/novms/js/2/nlsSDK600.bundle.min.js
+        functionName: Object.t [as create]
+        source: '    at Object.t [as create] (https://cdn-gl.nmrodam.com/novms/js/2/nlsSDK600.bundle.min.js:6:17785)'
+    type: Cookie.JS
+    location: https://www.arte.tv/en/videos/123318-000-A/emotional-architecture-1959/
+  firstPartyStorage: false
+- name: AUTH_SESSION_ID
+  value: 17392115-8aec-4502-b849-73c1cdb14843.714dc4d4ec4c-52131
+  domain: id.arte.tv
+  path: /auth/realms/myarte-prod/
+  expires: -1
+  size: 70
+  httpOnly: true
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: >-
+          https://id.arte.tv/auth/realms/myarte-prod/protocol/openid-connect/auth?client_id=replay&redirect_uri=https%3A%2F%2Fwww.arte.tv%2Fen%2Fstandalone%2Fcallback&response_type=code&scope=openid&state=15080205f6b3413ba7b378a1525a28ad&code_challenge=TjJejWaJqfZIEzK0O-r6w8DLINJaAZH59BAkEMcOP48&code_challenge_method=S256&prompt=none
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://id.arte.tv/auth/realms/myarte-prod/protocol/openid-connect/auth?client_id=replay&redirect_uri=https%3A%2F%2Fwww.arte.tv%2Fen%2Fstandalone%2Fcallback&response_type=code&scope=openid&state=15080205f6b3413ba7b378a1525a28ad&code_challenge=TjJejWaJqfZIEzK0O-r6w8DLINJaAZH59BAkEMcOP48&code_challenge_method=S256&prompt=none
+    type: Cookie.HTTP
+    location: https://www.arte.tv/en/videos/123318-000-A/emotional-architecture-1959/
+  firstPartyStorage: false
+- name: AUTH_SESSION_ID_LEGACY
+  value: 17392115-8aec-4502-b849-73c1cdb14843.714dc4d4ec4c-52131
+  domain: id.arte.tv
+  path: /auth/realms/myarte-prod/
+  expires: -1
+  size: 77
+  httpOnly: true
+  secure: true
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: >-
+          https://id.arte.tv/auth/realms/myarte-prod/protocol/openid-connect/auth?client_id=replay&redirect_uri=https%3A%2F%2Fwww.arte.tv%2Fen%2Fstandalone%2Fcallback&response_type=code&scope=openid&state=15080205f6b3413ba7b378a1525a28ad&code_challenge=TjJejWaJqfZIEzK0O-r6w8DLINJaAZH59BAkEMcOP48&code_challenge_method=S256&prompt=none
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://id.arte.tv/auth/realms/myarte-prod/protocol/openid-connect/auth?client_id=replay&redirect_uri=https%3A%2F%2Fwww.arte.tv%2Fen%2Fstandalone%2Fcallback&response_type=code&scope=openid&state=15080205f6b3413ba7b378a1525a28ad&code_challenge=TjJejWaJqfZIEzK0O-r6w8DLINJaAZH59BAkEMcOP48&code_challenge_method=S256&prompt=none
+    type: Cookie.HTTP
+    location: https://www.arte.tv/en/videos/123318-000-A/emotional-architecture-1959/
+  firstPartyStorage: false
+- name: ABV
+  value: A
+  domain: arte.tv
+  path: /
+  expires: -1
+  size: 4
+  httpOnly: false
+  secure: false
+  session: true
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: >-
+          https://www.arte.tv/pa/api/multimedia/v1/123318-000/A/en/ARTE_NEXT/DESKTOP/WEB/arte.gif
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.arte.tv/pa/api/multimedia/v1/123318-000/A/en/ARTE_NEXT/DESKTOP/WEB/arte.gif
+    type: Cookie.HTTP
+    location: https://www.arte.tv/en/videos/123318-000-A/emotional-architecture-1959/
+  firstPartyStorage: false

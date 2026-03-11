@@ -1,0 +1,635 @@
+https://observer.com:
+  iiq:
+    value:
+      pcid: e11a9000-9079-4c73-af27-debe233e891d
+      pcidDate: 1755688990299
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 118569
+          lineNumber: 2
+          fileName: https://s.ntv.io/serve/load.js?ver=1.0.0
+          functionName: a.setItem
+          source: '    at a.setItem (https://s.ntv.io/serve/load.js?ver=1.0.0:2:118569)'
+        - columnNumber: 118973
+          lineNumber: 2
+          fileName: https://s.ntv.io/serve/load.js?ver=1.0.0
+          functionName: Object.setItem
+          source: '    at Object.setItem (https://s.ntv.io/serve/load.js?ver=1.0.0:2:118973)'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  id5id_exp:
+    value: Tue, 18 Nov 2025 11:23:08 GMT
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 125184
+          lineNumber: 16
+          fileName: >-
+            https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D
+          source: '    at https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D:16:125184'
+        - columnNumber: 124059
+          lineNumber: 16
+          fileName: >-
+            https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D
+          functionName: b
+          source: '    at b (https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D:16:124059)'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  cwgl:
+    value:
+      country: GB
+      region: SCT
+      city: Edinburgh
+      postalCode: EH11
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 23934
+          lineNumber: 2
+          fileName: >-
+            https://dn0qt3r0xannq.cloudfront.net/observermedia-OPVkdFmD2x/observer.com/prebid-load.js
+          functionName: eu
+          source: '    at eu (https://dn0qt3r0xannq.cloudfront.net/observermedia-OPVkdFmD2x/observer.com/prebid-load.js:2:23934)'
+        - columnNumber: 26885
+          lineNumber: 2
+          fileName: >-
+            https://dn0qt3r0xannq.cloudfront.net/observermedia-OPVkdFmD2x/observer.com/prebid-load.js
+          functionName: async ev.getGeo
+          source: '    at async ev.getGeo (https://dn0qt3r0xannq.cloudfront.net/observermedia-OPVkdFmD2x/observer.com/prebid-load.js:2:26885)'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  _ls_ttl:
+    value:
+      __tp-gaAccount: melbc1iz
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 36287
+          lineNumber: 1
+          fileName: https://sandbox.tinypass.com/api/tinypass.min.js
+          functionName: t
+          source: '    at t (https://sandbox.tinypass.com/api/tinypass.min.js:1:36287)'
+        - columnNumber: 37041
+          lineNumber: 1
+          fileName: https://sandbox.tinypass.com/api/tinypass.min.js
+          source: '    at https://sandbox.tinypass.com/api/tinypass.min.js:1:37041'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  tude-raven-sampling-bucket:
+    value: 0.2775508952790807
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 108932
+          lineNumber: 2
+          fileName: https://raven-static.aditude.io/prod/1.9.1-m4r6ba/raven.js
+          source: '    at https://raven-static.aditude.io/prod/1.9.1-m4r6ba/raven.js:2:108932'
+        - columnNumber: 108997
+          lineNumber: 2
+          fileName: https://raven-static.aditude.io/prod/1.9.1-m4r6ba/raven.js
+          functionName: ua
+          source: '    at ua (https://raven-static.aditude.io/prod/1.9.1-m4r6ba/raven.js:2:108997)'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  id5id_1016_nb_exp:
+    value: Fri, 19 Sep 2025 11:23:08 GMT
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 125184
+          lineNumber: 16
+          fileName: >-
+            https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D
+          source: '    at https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D:16:125184'
+        - columnNumber: 124059
+          lineNumber: 16
+          fileName: >-
+            https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D
+          functionName: b
+          source: '    at b (https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D:16:124059)'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  id5id:
+    value: >-
+      %7B%22created_at%22%3A%222025-08-20T11%3A23%3A07.32457153Z%22%2C%22id5_consent%22%3Afalse%2C%22original_uid%22%3A%220%22%2C%22universal_uid%22%3A%220%22%2C%22link_type%22%3A0%2C%22cascade_needed%22%3Afalse%2C%22privacy%22%3A%7B%22jurisdiction%22%3A%22gdpr%22%2C%22id5_consent%22%3Afalse%7D%2C%22ext%22%3A%7B%22linkType%22%3A0%2C%22pba%22%3A%22ZcnDfdQD6F%2FW%2B7zzl2qSL%2Bt%2BmR80xV1KJUauOGjRn1yEw49VarCuASwGNlFuVLzA%22%7D%2C%22ids%22%3A%7B%22id5id%22%3A%7B%22eid%22%3A%7B%22source%22%3A%22id5-sync.com%22%2C%22uids%22%3A%5B%7B%22id%22%3A%220%22%2C%22atype%22%3A1%2C%22ext%22%3A%7B%22linkType%22%3A0%2C%22pba%22%3A%22ZcnDfdQD6F%2FW%2B7zzl2qSL%2Bt%2BmR80xV1KJUauOGjRn1yEw49VarCuASwGNlFuVLzA%22%7D%7D%5D%7D%7D%7D%7D
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 125184
+          lineNumber: 16
+          fileName: >-
+            https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D
+          source: '    at https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D:16:125184'
+        - columnNumber: 124059
+          lineNumber: 16
+          fileName: >-
+            https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D
+          functionName: b
+          source: '    at b (https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D:16:124059)'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  _qcses_p-UtaLhd9K6h6Mf:
+    value:
+      lastEvent: 1755688990791
+      sid: 382f3a34-42f7-4cb9-a260-fbd2f0a18987
+      engagementState:
+        eventsCount: 1
+        engagementDurationMs: 0
+        hasConversionEvent: false
+        lastVisibleTs: 1755688990391
+      config:
+        timeoutMs: 1800000
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 3519
+          lineNumber: 2
+          fileName: https://secure.quantserve.com/quant.js
+          functionName: p
+          source: '    at p (https://secure.quantserve.com/quant.js:2:3519)'
+        - columnNumber: 4235
+          lineNumber: 2
+          fileName: https://secure.quantserve.com/quant.js
+          functionName: S.createNewSession
+          source: '    at S.createNewSession (https://secure.quantserve.com/quant.js:2:4235)'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  _sharedid:
+    value: efce5505-7109-4604-8277-0906f769057f
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 125184
+          lineNumber: 16
+          fileName: >-
+            https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D
+          source: '    at https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D:16:125184'
+        - columnNumber: 124059
+          lineNumber: 16
+          fileName: >-
+            https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D
+          functionName: b
+          source: '    at b (https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D:16:124059)'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  cwglt:
+    value: 1755688987146
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 23988
+          lineNumber: 2
+          fileName: >-
+            https://dn0qt3r0xannq.cloudfront.net/observermedia-OPVkdFmD2x/observer.com/prebid-load.js
+          functionName: eu
+          source: '    at eu (https://dn0qt3r0xannq.cloudfront.net/observermedia-OPVkdFmD2x/observer.com/prebid-load.js:2:23988)'
+        - columnNumber: 26885
+          lineNumber: 2
+          fileName: >-
+            https://dn0qt3r0xannq.cloudfront.net/observermedia-OPVkdFmD2x/observer.com/prebid-load.js
+          functionName: async ev.getGeo
+          source: '    at async ev.getGeo (https://dn0qt3r0xannq.cloudfront.net/observermedia-OPVkdFmD2x/observer.com/prebid-load.js:2:26885)'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  _sharedid_cst:
+    value: zix7LPQsHA==
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 125184
+          lineNumber: 16
+          fileName: >-
+            https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D
+          source: '    at https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D:16:125184'
+        - columnNumber: 124059
+          lineNumber: 16
+          fileName: >-
+            https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D
+          functionName: b
+          source: '    at b (https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D:16:124059)'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  ditu_identity_providers_sampled:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 109890
+          lineNumber: 2
+          fileName: https://raven-static.aditude.io/prod/1.9.1-m4r6ba/raven.js
+          source: '    at https://raven-static.aditude.io/prod/1.9.1-m4r6ba/raven.js:2:109890'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  lastExternalReferrer:
+    value: empty
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 234
+          lineNumber: 55
+          fileName: >-
+            https://connect.facebook.net/signals/config/618909876214345?v=2.9.225&r=stable&domain=observer.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137
+          functionName: d
+          source: '    at d (https://connect.facebook.net/signals/config/618909876214345?v=2.9.225&r=stable&domain=observer.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137:55:234)'
+        - columnNumber: 1013
+          lineNumber: 95
+          fileName: >-
+            https://connect.facebook.net/signals/config/618909876214345?v=2.9.225&r=stable&domain=observer.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137
+          functionName: a.plugin
+          source: '    at a.plugin (https://connect.facebook.net/signals/config/618909876214345?v=2.9.225&r=stable&domain=observer.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137:95:1013)'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  IH_LGCL_TS:
+    value: Wed, 27 Aug 2025 11:23:09 GMT
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 114104
+          lineNumber: 1
+          fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+          source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114104'
+        - columnNumber: 113448
+          lineNumber: 1
+          fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+          functionName: i
+          source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  ntv_tapi:
+    value: ''
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 118569
+          lineNumber: 2
+          fileName: https://s.ntv.io/serve/load.js?ver=1.0.0
+          functionName: a.setItem
+          source: '    at a.setItem (https://s.ntv.io/serve/load.js?ver=1.0.0:2:118569)'
+        - columnNumber: 118973
+          lineNumber: 2
+          fileName: https://s.ntv.io/serve/load.js?ver=1.0.0
+          functionName: Object.setItem
+          source: '    at Object.setItem (https://s.ntv.io/serve/load.js?ver=1.0.0:2:118973)'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  rciv:
+    value: null
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 76348
+          lineNumber: 2
+          fileName: https://raven-static.aditude.io/prod/1.9.1-m4r6ba/raven.js
+          functionName: Ai
+          source: '    at Ai (https://raven-static.aditude.io/prod/1.9.1-m4r6ba/raven.js:2:76348)'
+        - columnNumber: 77406
+          lineNumber: 2
+          fileName: https://raven-static.aditude.io/prod/1.9.1-m4r6ba/raven.js
+          source: '    at https://raven-static.aditude.io/prod/1.9.1-m4r6ba/raven.js:2:77406'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  _iiq_fdata:
+    value:
+      pcid: e11a9000-9079-4c73-af27-debe233e891d
+      pcidDate: 1755688990299
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 4537
+          lineNumber: 1
+          fileName: >-
+            https://agent.intentiq.com/Agent/GA/UniversalID-Sync/IIQUniversalID-sync.js
+          functionName: IntentIqSyncObject.storeData
+          source: '    at IntentIqSyncObject.storeData (https://agent.intentiq.com/Agent/GA/UniversalID-Sync/IIQUniversalID-sync.js:1:4537)'
+        - columnNumber: 3724
+          lineNumber: 1
+          fileName: >-
+            https://agent.intentiq.com/Agent/GA/UniversalID-Sync/IIQUniversalID-sync.js
+          functionName: IntentIqSyncObject.loadOrCreateFirstPartyData
+          source: '    at IntentIqSyncObject.loadOrCreateFirstPartyData (https://agent.intentiq.com/Agent/GA/UniversalID-Sync/IIQUniversalID-sync.js:1:3724)'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  topicsLastReferenceTime:
+    value: 1755688990008
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 234
+          lineNumber: 55
+          fileName: >-
+            https://connect.facebook.net/signals/config/618909876214345?v=2.9.225&r=stable&domain=observer.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137
+          functionName: d
+          source: '    at d (https://connect.facebook.net/signals/config/618909876214345?v=2.9.225&r=stable&domain=observer.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137:55:234)'
+        - columnNumber: 1246
+          lineNumber: 111
+          fileName: >-
+            https://connect.facebook.net/signals/config/618909876214345?v=2.9.225&r=stable&domain=observer.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137
+          functionName: z
+          source: '    at z (https://connect.facebook.net/signals/config/618909876214345?v=2.9.225&r=stable&domain=observer.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137:111:1246)'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  ditu_tude_meta_sampled:
+    value: true
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 109773
+          lineNumber: 2
+          fileName: https://raven-static.aditude.io/prod/1.9.1-m4r6ba/raven.js
+          source: '    at https://raven-static.aditude.io/prod/1.9.1-m4r6ba/raven.js:2:109773'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  _sharedid_exp:
+    value: Thu, 20 Aug 2026 11:23:07 GMT
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 125184
+          lineNumber: 16
+          fileName: >-
+            https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D
+          source: '    at https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D:16:125184'
+        - columnNumber: 124059
+          lineNumber: 16
+          fileName: >-
+            https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D
+          functionName: b
+          source: '    at b (https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D:16:124059)'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  _tab_ids:
+    value:
+      - 4b541f52-3c7a-49fb-8dd4-fc8b98a1a6f1
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 50
+          lineNumber: 3
+          source: '    at <anonymous>:3:50'
+        - columnNumber: 434
+          lineNumber: 4
+          source: '    at <anonymous>:4:434'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  id5id_cst:
+    value: zix7LPQsHA==
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 125184
+          lineNumber: 16
+          fileName: >-
+            https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D
+          source: '    at https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D:16:125184'
+        - columnNumber: 124059
+          lineNumber: 16
+          fileName: >-
+            https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D
+          functionName: b
+          source: '    at b (https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D:16:124059)'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  ntv_eids_v2:
+    value:
+      - source: id5-sync.com
+        uids:
+          - id: '0'
+            atype: 1
+            ext:
+              linkType: 0
+              pba: ZcnDfdQD6F/W+7zzl2qSL+t+mR80xV1KJUauOGjRn1yEw49VarCuASwGNlFuVLzA
+      - source: pubcid.org
+        uids:
+          - id: 9cd3f504-d935-4219-8815-71193c1dfca8
+            atype: 1
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 118569
+          lineNumber: 2
+          fileName: https://s.ntv.io/serve/load.js?ver=1.0.0
+          functionName: a.setItem
+          source: '    at a.setItem (https://s.ntv.io/serve/load.js?ver=1.0.0:2:118569)'
+        - columnNumber: 118973
+          lineNumber: 2
+          fileName: https://s.ntv.io/serve/load.js?ver=1.0.0
+          functionName: Object.setItem
+          source: '    at Object.setItem (https://s.ntv.io/serve/load.js?ver=1.0.0:2:118973)'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  id5id_privacy:
+    value:
+      jurisdiction: gdpr
+      id5_consent: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 125184
+          lineNumber: 16
+          fileName: >-
+            https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D
+          source: '    at https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D:16:125184'
+        - columnNumber: 124059
+          lineNumber: 16
+          fileName: >-
+            https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D
+          functionName: b
+          source: '    at b (https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D:16:124059)'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  id5id_last:
+    value: Wed, 20 Aug 2025 11:23:08 GMT
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 125184
+          lineNumber: 16
+          fileName: >-
+            https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D
+          source: '    at https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D:16:125184'
+        - columnNumber: 124059
+          lineNumber: 16
+          fileName: >-
+            https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D
+          functionName: b
+          source: '    at b (https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D:16:124059)'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  lastExternalReferrerTime:
+    value: 1755688986899
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 234
+          lineNumber: 55
+          fileName: >-
+            https://connect.facebook.net/signals/config/618909876214345?v=2.9.225&r=stable&domain=observer.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137
+          functionName: d
+          source: '    at d (https://connect.facebook.net/signals/config/618909876214345?v=2.9.225&r=stable&domain=observer.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137:55:234)'
+        - columnNumber: 1130
+          lineNumber: 95
+          fileName: >-
+            https://connect.facebook.net/signals/config/618909876214345?v=2.9.225&r=stable&domain=observer.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137
+          functionName: a.plugin
+          source: '    at a.plugin (https://connect.facebook.net/signals/config/618909876214345?v=2.9.225&r=stable&domain=observer.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137:95:1130)'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  _iiq_sync_456059511:
+    value: 1755688990300
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 4537
+          lineNumber: 1
+          fileName: >-
+            https://agent.intentiq.com/Agent/GA/UniversalID-Sync/IIQUniversalID-sync.js
+          functionName: IntentIqSyncObject.storeData
+          source: '    at IntentIqSyncObject.storeData (https://agent.intentiq.com/Agent/GA/UniversalID-Sync/IIQUniversalID-sync.js:1:4537)'
+        - columnNumber: 5173
+          lineNumber: 1
+          fileName: >-
+            https://agent.intentiq.com/Agent/GA/UniversalID-Sync/IIQUniversalID-sync.js
+          functionName: IntentIqSyncObject.pixelSync
+          source: '    at IntentIqSyncObject.pixelSync (https://agent.intentiq.com/Agent/GA/UniversalID-Sync/IIQUniversalID-sync.js:1:5173)'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  ditu_session:
+    value:
+      id: JFgyj7FdiVoB
+      lastActivityTimestamp: 1755688989628
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 75965
+          lineNumber: 2
+          fileName: https://raven-static.aditude.io/prod/1.9.1-m4r6ba/raven.js
+          source: '    at https://raven-static.aditude.io/prod/1.9.1-m4r6ba/raven.js:2:75965'
+        - columnNumber: 75996
+          lineNumber: 2
+          fileName: https://raven-static.aditude.io/prod/1.9.1-m4r6ba/raven.js
+          functionName: ki
+          source: '    at ki (https://raven-static.aditude.io/prod/1.9.1-m4r6ba/raven.js:2:75996)'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  id5id_1016_nb:
+    value: 0
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 125184
+          lineNumber: 16
+          fileName: >-
+            https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D
+          source: '    at https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D:16:125184'
+        - columnNumber: 124059
+          lineNumber: 16
+          fileName: >-
+            https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D
+          functionName: b
+          source: '    at b (https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D:16:124059)'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  id5id_privacy_exp:
+    value: Fri, 19 Sep 2025 11:23:08 GMT
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 125184
+          lineNumber: 16
+          fileName: >-
+            https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D
+          source: '    at https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D:16:125184'
+        - columnNumber: 124059
+          lineNumber: 16
+          fileName: >-
+            https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D
+          functionName: b
+          source: '    at b (https://edge.aditude.io/prebid/8.49.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFwcG5leHVzQmlkQWRhcHRlciIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcG1zdGFyQ3VzdG9tQmlkQWRhcHRlciIsImNyaXRlb0lkU3lzdGVtIiwiZmFicmlja0lkU3lzdGVtIiwiZ3BwQ29udHJvbF91c25hdCIsImdwdFByZUF1Y3Rpb24iLCJndW1ndW1CaWRBZGFwdGVyIiwiaWQ1SWRTeXN0ZW0iLCJpeEJpZEFkYXB0ZXIiLCJqdXN0cHJlbWl1bUJpZEFkYXB0ZXIiLCJtaW51dGVtZWRpYUJpZEFkYXB0ZXIiLCJvcGVueEJpZEFkYXB0ZXIiLCJwdWJQcm92aWRlZElkU3lzdGVtIiwicHVibWF0aWNCaWRBZGFwdGVyIiwicmlzZUJpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJzaGFyZXRocm91Z2hCaWRBZGFwdGVyIiwic292cm5CaWRBZGFwdGVyIiwidGVhZHNCaWRBZGFwdGVyIiwidHJpcGxlbGlmdEJpZEFkYXB0ZXIiLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ2aWFudE9ydGJCaWRBZGFwdGVyIl0%3D:16:124059)'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  rcik:
+    value: null
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 76305
+          lineNumber: 2
+          fileName: https://raven-static.aditude.io/prod/1.9.1-m4r6ba/raven.js
+          functionName: Ai
+          source: '    at Ai (https://raven-static.aditude.io/prod/1.9.1-m4r6ba/raven.js:2:76305)'
+        - columnNumber: 77406
+          lineNumber: 2
+          fileName: https://raven-static.aditude.io/prod/1.9.1-m4r6ba/raven.js
+          source: '    at https://raven-static.aditude.io/prod/1.9.1-m4r6ba/raven.js:2:77406'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  ditu_user:
+    value:
+      id: _nA7HorboL_h
+      userAddedTimestamp: 1755688987374
+      lastPageload: 1755688987392
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 75709
+          lineNumber: 2
+          fileName: https://raven-static.aditude.io/prod/1.9.1-m4r6ba/raven.js
+          source: '    at https://raven-static.aditude.io/prod/1.9.1-m4r6ba/raven.js:2:75709'
+        - columnNumber: 75740
+          lineNumber: 2
+          fileName: https://raven-static.aditude.io/prod/1.9.1-m4r6ba/raven.js
+          functionName: Si
+          source: '    at Si (https://raven-static.aditude.io/prod/1.9.1-m4r6ba/raven.js:2:75740)'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  __tp-gaAccount:
+    value: disabled
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 37088
+          lineNumber: 1
+          fileName: https://sandbox.tinypass.com/api/tinypass.min.js
+          functionName: set
+          source: '    at set (https://sandbox.tinypass.com/api/tinypass.min.js:1:37088)'
+        - columnNumber: 75379
+          lineNumber: 1
+          fileName: https://sandbox.tinypass.com/api/tinypass.min.js
+          functionName: Object.set
+          source: '    at Object.set (https://sandbox.tinypass.com/api/tinypass.min.js:1:75379)'
+      type: Storage.LocalStorage
+      location: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/

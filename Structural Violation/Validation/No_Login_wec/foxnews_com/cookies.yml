@@ -1,0 +1,928 @@
+- name: TEST_AMCV_COOKIE
+  domain: foxnews.com
+  path: /
+  value: T
+  expires: 2027-08-20T11:20:01.000Z
+  log:
+    stack:
+      - columnNumber: 49317
+        lineNumber: 2
+        fileName: https://static.foxnews.com/static/isa/app/lib/VisitorAPI.js
+        functionName: Object.set
+        source: '    at Object.set (https://static.foxnews.com/static/isa/app/lib/VisitorAPI.js:2:49317)'
+      - columnNumber: 14987
+        lineNumber: 2
+        fileName: https://static.foxnews.com/static/isa/app/lib/VisitorAPI.js
+        functionName: D.h.cookieWrite
+        source: '    at D.h.cookieWrite (https://static.foxnews.com/static/isa/app/lib/VisitorAPI.js:2:14987)'
+    type: Cookie.JS
+    location: https://www.foxnews.com
+  expiresDays: 730
+  session: false
+  firstPartyStorage: false
+- name: AWSALB
+  domain: sp.auth.adobe.com
+  path: /
+  value: >-
+    qiVN1tO7REfijhmfYO4qK7R2nCl1ktlZOhCFHgmQDmxmI1mJKRQY9oCRHmSvgOgCPMnA4RH2Kvh1JtknEg4YSCUwCH2qbfISyhjkElHoPGTsBkBFP1biNMahp7Wd
+  expires: 2025-08-27T11:19:57.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://sp.auth.adobe.com/adobe-services/config/foxnews?_=1755688798997&ap_vi=2dae0635-b79b-4937-a0e6-ae83663b7bed
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sp.auth.adobe.com/adobe-services/config/foxnews?_=1755688798997&ap_vi=2dae0635-b79b-4937-a0e6-ae83663b7bed
+    type: Cookie.HTTP
+    location: https://www.foxnews.com/video/6373849221112
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: AWSALBCORS
+  domain: sp.auth.adobe.com
+  path: /
+  value: >-
+    qiVN1tO7REfijhmfYO4qK7R2nCl1ktlZOhCFHgmQDmxmI1mJKRQY9oCRHmSvgOgCPMnA4RH2Kvh1JtknEg4YSCUwCH2qbfISyhjkElHoPGTsBkBFP1biNMahp7Wd
+  expires: 2025-08-27T11:19:57.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://sp.auth.adobe.com/adobe-services/config/foxnews?_=1755688798997&ap_vi=2dae0635-b79b-4937-a0e6-ae83663b7bed
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sp.auth.adobe.com/adobe-services/config/foxnews?_=1755688798997&ap_vi=2dae0635-b79b-4937-a0e6-ae83663b7bed
+    type: Cookie.HTTP
+    location: https://www.foxnews.com/video/6373849221112
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: dd_cookie_test_d86e6e76-b9b7-4684-aa1b-f1f3c43d398b
+  domain: www.foxnews.com
+  path: /
+  value: test
+  expires: 2025-08-20T11:20:56.000Z
+  log:
+    stack:
+      - columnNumber: 9519
+        lineNumber: 1
+        fileName: https://www.datadoghq-browser-agent.com/datadog-rum-v4.js
+        functionName: kt
+        source: '    at kt (https://www.datadoghq-browser-agent.com/datadog-rum-v4.js:1:9519)'
+      - columnNumber: 16229
+        lineNumber: 1
+        fileName: https://www.datadoghq-browser-agent.com/datadog-rum-v4.js
+        source: '    at https://www.datadoghq-browser-agent.com/datadog-rum-v4.js:1:16229'
+    type: Cookie.JS
+    location: https://www.foxnews.com/video/6373849221112
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: AMCV_17FC406C5357BA6E0A490D4D%40AdobeOrg
+  value: >-
+    1585540135%7CMCIDTS%7C20321%7CMCMID%7C18183216779043970755886656896313815625%7CMCAID%7CNONE%7CMCOPTOUT-1755696001s%7CNONE%7CvVersion%7C4.4.0
+  domain: foxnews.com
+  path: /
+  expires: 1790248801.15693
+  size: 180
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:20:01.156Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 49317
+        lineNumber: 2
+        fileName: https://static.foxnews.com/static/isa/app/lib/VisitorAPI.js
+        functionName: Object.set
+        source: '    at Object.set (https://static.foxnews.com/static/isa/app/lib/VisitorAPI.js:2:49317)'
+      - columnNumber: 14987
+        lineNumber: 2
+        fileName: https://static.foxnews.com/static/isa/app/lib/VisitorAPI.js
+        functionName: D.h.cookieWrite
+        source: '    at D.h.cookieWrite (https://static.foxnews.com/static/isa/app/lib/VisitorAPI.js:2:14987)'
+    type: Cookie.JS
+    location: https://www.foxnews.com
+  firstPartyStorage: false
+- name: s_ecid
+  value: MCMID%7C18183216779043970755886656896313815625
+  domain: foxnews.com
+  path: /
+  expires: 1790248796.543985
+  size: 52
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:19:56.543Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: >-
+          https://smetrics.foxnews.com/b/ss/foxnews/1/JS-2.23.0/s338348679599?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2012%3A19%3A56%203%20-60&mid=18183216779043970755886656896313815625&ce=ISO-8859-1&ns=foxnews&pageName=fnc%3Afox-news.video%3Aon-demand%3Avideo%3Avideo&g=https%3A%2F%2Fwww.foxnews.com%2Fvideo%2F6373849221112&cc=USD&ch=fox-news.video&events=event1%2Cevent42&c1=fox-news.video&v1=D%3Dc1&h1=fnc%2Cfox-news.video%2Con-demand&c2=fox-news.video%2Fon-demand&v2=D%3Dc2&c3=fox-news.video%2Fon-demand&v3=D%3Dc3&c4=fox-news.video%2Fon-demand&v4=D%3Dc4&c10=D%3DpageName&v10=D%3DpageName&c11=dHJhbnNjcmlwdDI0Mw%3D%3D&v11=D%3Dc11&c12=Gutfeld%3A%20A%20bitter%20hack%20is%20on%20the%20attack%20%7C%20Fox%20News%20Video&v12=D%3Dc12&c13=video&v13=D%3Dc13&c14=NA&v14=D%3Dc14&c15=Fox%20News&v15=D%3Dc15&c16=on-demand&v16=D%3Dc16&c22=New&v22=New&c23=D%3DpageName&c27=First%20Visit&c40=fox-news.video%3Avideo%3A6373849221112&c41=7%3A00AM&c42=Wednesday&c58=undefined%7Cundefined&c59=undefinedxundefined&c60=undefinedxundefined&c63=false&c75=www.foxnews.com%2Fvideo%2F6373849221112&v75=www.foxnews.com%2Fvideo%2F6373849221112&v82=false&v143=2dae0635-b79b-4937-a0e6-ae83663b7bed&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=17FC406C5357BA6E0A490D4D%40AdobeOrg&AQE=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://smetrics.foxnews.com/b/ss/foxnews/1/JS-2.23.0/s338348679599?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2012%3A19%3A56%203%20-60&mid=18183216779043970755886656896313815625&ce=ISO-8859-1&ns=foxnews&pageName=fnc%3Afox-news.video%3Aon-demand%3Avideo%3Avideo&g=https%3A%2F%2Fwww.foxnews.com%2Fvideo%2F6373849221112&cc=USD&ch=fox-news.video&events=event1%2Cevent42&c1=fox-news.video&v1=D%3Dc1&h1=fnc%2Cfox-news.video%2Con-demand&c2=fox-news.video%2Fon-demand&v2=D%3Dc2&c3=fox-news.video%2Fon-demand&v3=D%3Dc3&c4=fox-news.video%2Fon-demand&v4=D%3Dc4&c10=D%3DpageName&v10=D%3DpageName&c11=dHJhbnNjcmlwdDI0Mw%3D%3D&v11=D%3Dc11&c12=Gutfeld%3A%20A%20bitter%20hack%20is%20on%20the%20attack%20%7C%20Fox%20News%20Video&v12=D%3Dc12&c13=video&v13=D%3Dc13&c14=NA&v14=D%3Dc14&c15=Fox%20News&v15=D%3Dc15&c16=on-demand&v16=D%3Dc16&c22=New&v22=New&c23=D%3DpageName&c27=First%20Visit&c40=fox-news.video%3Avideo%3A6373849221112&c41=7%3A00AM&c42=Wednesday&c58=undefined%7Cundefined&c59=undefinedxundefined&c60=undefinedxundefined&c63=false&c75=www.foxnews.com%2Fvideo%2F6373849221112&v75=www.foxnews.com%2Fvideo%2F6373849221112&v82=false&v143=2dae0635-b79b-4937-a0e6-ae83663b7bed&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=17FC406C5357BA6E0A490D4D%40AdobeOrg&AQE=1
+    type: Cookie.HTTP
+    location: https://www.foxnews.com/video/6373849221112
+  firstPartyStorage: false
+- name: s_pers
+  value: >-
+    %20omtr_lv%3D1755688796512%7C1850296796512%3B%20omtr_lv_s%3DFirst%2520Visit%7C1755690596512%3B%20s_nr%3D1755688796513-New%7C1758280796513%3B
+  domain: foxnews.com
+  path: /
+  expires: 1790248796.514167
+  size: 146
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:19:56.514Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 20589
+        lineNumber: 2
+        fileName: https://static.foxnews.com/static/isa/app/lib/omtr_code.js
+        functionName: AppMeasurement.u.c_w.u.cookieWrite
+        source: '    at AppMeasurement.u.c_w.u.cookieWrite (https://static.foxnews.com/static/isa/app/lib/omtr_code.js:2:20589)'
+      - columnNumber: 69243
+        lineNumber: 2
+        fileName: https://static.foxnews.com/static/isa/app/lib/omtr_code.js
+        functionName: AppMeasurement.eval [as c_w]
+        source: '    at AppMeasurement.eval [as c_w] (https://static.foxnews.com/static/isa/app/lib/omtr_code.js:2:69243'
+    type: Cookie.JS
+    location: https://www.foxnews.com
+  firstPartyStorage: false
+- name: xid
+  value: 2dae0635-b79b-4937-a0e6-ae83663b7bed
+  domain: foxnews.com
+  path: /
+  expires: 1790248796.26645
+  size: 39
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:19:56.266Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: https://www.foxnews.com/xid
+        source: set in Set-Cookie HTTP response header for https://www.foxnews.com/xid
+    type: Cookie.HTTP
+    location: https://www.foxnews.com/video/6373849221112
+  firstPartyStorage: false
+- name: ab.storage.sessionId.275a5f1b-9bdf-455f-ba87-81c7b20ce830
+  value: >-
+    g%3A0fc5f836-950e-e4da-000c-5535704c9bca%7Ce%3A1755690596377%7Cc%3A1755688796373%7Cl%3A1755688796377
+  domain: foxnews.com
+  path: /
+  expires: 1790248796
+  size: 157
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:19:56.000Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 79
+        lineNumber: 102
+        fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+        functionName: Zb.store
+        source: '    at Zb.store (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:102:79)'
+      - columnNumber: 373
+        lineNumber: 104
+        fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+        functionName: lc.store
+        source: '    at lc.store (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:104:373)'
+    type: Cookie.JS
+    location: https://www.foxnews.com/video/6373849221112
+  firstPartyStorage: false
+- name: ab.storage.deviceId.275a5f1b-9bdf-455f-ba87-81c7b20ce830
+  value: >-
+    g%3A6c7581e6-620c-96c7-60fa-40dd0fae0f6a%7Ce%3Aundefined%7Cc%3A1755688796386%7Cl%3A1755688796386
+  domain: foxnews.com
+  path: /
+  expires: 1790248796
+  size: 152
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:19:56.000Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 79
+        lineNumber: 102
+        fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+        functionName: Zb.store
+        source: '    at Zb.store (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:102:79)'
+      - columnNumber: 373
+        lineNumber: 104
+        fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+        functionName: lc.store
+        source: '    at lc.store (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:104:373)'
+    type: Cookie.JS
+    location: https://www.foxnews.com/video/6373849221112
+  firstPartyStorage: false
+- name: kn_cs_visitor_id
+  value: 492eef56-2a05-4ead-a415-7c528b6d5daa
+  domain: www.foxnews.com
+  path: /
+  expires: 1787224796
+  size: 52
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:19:56.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 4549
+        lineNumber: 1
+        fileName: >-
+          https://www.knotch-cdn.com/ktag/latest/ktag.min.js?accountId=0c1098d4-e85c-41fd-be56-6189d39234c9
+        functionName: Object.set
+        source: '    at Object.set (https://www.knotch-cdn.com/ktag/latest/ktag.min.js?accountId=0c1098d4-e85c-41fd-be56-6189d39234c9:1:4549)'
+      - columnNumber: 46892
+        lineNumber: 1
+        fileName: >-
+          https://www.knotch-cdn.com/ktag/latest/ktag.min.js?accountId=0c1098d4-e85c-41fd-be56-6189d39234c9
+        source: '    at https://www.knotch-cdn.com/ktag/latest/ktag.min.js?accountId=0c1098d4-e85c-41fd-be56-6189d39234c9:1:46892'
+    type: Cookie.JS
+    location: https://www.foxnews.com/video/6373849221112
+  firstPartyStorage: false
+- name: _foxid_busso
+  value: '1'
+  domain: foxnews.com
+  path: /
+  expires: 1787224796
+  size: 13
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:19:56.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 86806
+        lineNumber: 2
+        fileName: https://my.foxnews.com/v2/scripts/ag.app.js?v=v3.11.0
+        functionName: Cookie
+        source: '    at Cookie (https://my.foxnews.com/v2/scripts/ag.app.js?v=v3.11.0:2:86806)'
+      - columnNumber: 87250
+        lineNumber: 2
+        fileName: https://my.foxnews.com/v2/scripts/ag.app.js?v=v3.11.0
+        functionName: Cookie.set
+        source: '    at Cookie.set (https://my.foxnews.com/v2/scripts/ag.app.js?v=v3.11.0:2:87250)'
+    type: Cookie.JS
+    location: https://www.foxnews.com
+  firstPartyStorage: false
+- name: UID_STATE
+  value: 'false'
+  domain: foxnews.com
+  path: /
+  expires: 1787224796
+  size: 14
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:19:56.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 1000
+        lineNumber: 2
+        fileName: >-
+          https://static.foxnews.com/static/orion/scripts/core/base/app/utils/cookie.js
+        functionName: Cookie
+        source: '    at Cookie (https://static.foxnews.com/static/orion/scripts/core/base/app/utils/cookie.js:2:1000)'
+      - columnNumber: 1453
+        lineNumber: 2
+        fileName: >-
+          https://static.foxnews.com/static/orion/scripts/core/base/app/utils/cookie.js
+        functionName: Cookie.set
+        source: '    at Cookie.set (https://static.foxnews.com/static/orion/scripts/core/base/app/utils/cookie.js:2:1453)'
+    type: Cookie.JS
+    location: https://www.foxnews.com/video/6373849221112
+  firstPartyStorage: false
+- name: EID
+  value: 'null'
+  domain: foxnews.com
+  path: /
+  expires: 1787224795
+  size: 7
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:19:55.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 21938
+        lineNumber: 36
+        fileName: https://static.foxnews.com/static/isa/core-app.js
+        functionName: f [as set]
+        source: '    at f [as set] (https://static.foxnews.com/static/isa/core-app.js:36:21938)'
+      - columnNumber: 9311
+        lineNumber: 36
+        fileName: https://static.foxnews.com/static/isa/core-app.js
+        functionName: o
+        source: '    at o (https://static.foxnews.com/static/isa/core-app.js:36:9311)'
+    type: Cookie.JS
+    location: https://www.foxnews.com/video/6373849221112
+  firstPartyStorage: false
+- name: bm_s
+  value: >-
+    YAAQS0vdWMiUVrWYAQAA3gY1xwN0xWczR8qiBmGDriyl4w89lUmSlgLml9//J1vhU7+EtzGh3qLfKr7qL0/scKrQjGj+3FYUEFoIAHA2Sh4xjFHtbFxbbrFt5gK7/1fzX0z9nI5m84ukBCURIfqS/S9aP9bmfPp8n6uwpQ/Z0shFOotlZE9jBNhBj3BFB5BjCd9rrtegVkfA+WJm5m8Yx31xqGVMH0wgS2BOZVnhksuirsRewbEKVWXV++WV6LTi1hZnh3bOOdCPVyVSwGY4T8SbiWYPxxcNGOpJ5WnidrrcyRvL5rOYaM54VEIAhr8CuiRHP6H7PEgEVBTLSJQR393z6KcvFfyHhtZj8lMrGvy4HokeDSQ2V0dl1TqFzcxsjOctx/E/s++VzmGhkfGoP6o8DSmyLTmZvRn1lEQdq7GUUe3tMJhg1TVbN//Zq9PRwew+mZfKlFoWFMotPR8f32ONplis/EjnfIsqEEA3HVRAjD0CLftv6sDUQG72CyXFFECKxB39bYVdwYS3XJTtfvXGiTXLa/eSGM6RqbmWftTA5T8AQd1uDw==
+  domain: foxnews.com
+  path: /
+  expires: 1758367198.651535
+  size: 572
+  httpOnly: true
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-20T11:19:58.651Z
+  expiresDays: 31
+  log:
+    stack:
+      - fileName: >-
+          https://my.foxnews.com/GaDxwl/alc/etG/TKc6ow/JcJuQpOD/SmE9Qw/Pgh5UXl/6RiJFAQ
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://my.foxnews.com/GaDxwl/alc/etG/TKc6ow/JcJuQpOD/SmE9Qw/Pgh5UXl/6RiJFAQ
+    type: Cookie.HTTP
+    location: https://www.foxnews.com/video/6373849221112
+  firstPartyStorage: false
+- name: bm_lso
+  value: >-
+    C1A3CF672CD387FE87C2EA29E9648672546FDF1775D7B54AA3818657053F773E~YAAQS0vdWJKSVrWYAQAAA/80xwS0c9WeRSroW7isQEWfCuNgzWKVIpaZ9w0ZNgFbevHfFi36XmsEFtz4miz10C69I8edxBStoVvyC774cfter7RkGHbbBThrXDxVVYCwblai7bOqXxCeIwvpUtXl7YiV4UdwtnC7RnvOkvjsmExP7bZJVnF8QvBqOEIlNG+K86tsQug8NZxF8n0T/2+Za4xmyCw4xiA84an2Rr23Su81rPwRVL8BdN8zDkTqe40BDzUVcgySb30SYDKHtwMa9sfyo0n9KfmpXZHTKDenhrYAH5GbQRUr5a5PGxbaYCJG8CTvvMtFMM3HhKHMq+EA0IM/qrg6xzKZMq03JV1kkEQZoZB5zkT7escO34WFWc1hnhcVvkLhFD5E4FVLzc1eJ+65qIO52o/58VyB10KdGPT5dpo4tcEIqwlCLGOZ1FWZKYIqz3TOWIyd/PfG4Do=^1755688796946
+  domain: my.foxnews.com
+  path: /
+  expires: 1758280796
+  size: 553
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T11:19:56.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 102873
+        lineNumber: 1
+        fileName: >-
+          https://my.foxnews.com/GaDxwl/alc/etG/TKc6ow/JcJuQpOD/SmE9Qw/Pgh5UXl/6RiJFAQ?v=ee71049d-d019-ebeb-b961-d7abc93f58dd
+        functionName: QG
+        source: '    at QG (https://my.foxnews.com/GaDxwl/alc/etG/TKc6ow/JcJuQpOD/SmE9Qw/Pgh5UXl/6RiJFAQ?v=ee71049d-d019-ebeb-b961-d7abc93f58dd:1:102873)'
+      - columnNumber: 136220
+        lineNumber: 1
+        fileName: >-
+          https://my.foxnews.com/GaDxwl/alc/etG/TKc6ow/JcJuQpOD/SmE9Qw/Pgh5UXl/6RiJFAQ?v=ee71049d-d019-ebeb-b961-d7abc93f58dd
+        functionName: IMT
+        source: '    at IMT (https://my.foxnews.com/GaDxwl/alc/etG/TKc6ow/JcJuQpOD/SmE9Qw/Pgh5UXl/6RiJFAQ?v=ee71049d-d019-ebeb-b961-d7abc93f58dd:1:136220)'
+    type: Cookie.JS
+    location: https://www.foxnews.com
+  firstPartyStorage: false
+- name: bm_so
+  value: >-
+    C1A3CF672CD387FE87C2EA29E9648672546FDF1775D7B54AA3818657053F773E~YAAQS0vdWJKSVrWYAQAAA/80xwS0c9WeRSroW7isQEWfCuNgzWKVIpaZ9w0ZNgFbevHfFi36XmsEFtz4miz10C69I8edxBStoVvyC774cfter7RkGHbbBThrXDxVVYCwblai7bOqXxCeIwvpUtXl7YiV4UdwtnC7RnvOkvjsmExP7bZJVnF8QvBqOEIlNG+K86tsQug8NZxF8n0T/2+Za4xmyCw4xiA84an2Rr23Su81rPwRVL8BdN8zDkTqe40BDzUVcgySb30SYDKHtwMa9sfyo0n9KfmpXZHTKDenhrYAH5GbQRUr5a5PGxbaYCJG8CTvvMtFMM3HhKHMq+EA0IM/qrg6xzKZMq03JV1kkEQZoZB5zkT7escO34WFWc1hnhcVvkLhFD5E4FVLzc1eJ+65qIO52o/58VyB10KdGPT5dpo4tcEIqwlCLGOZ1FWZKYIqz3TOWIyd/PfG4Do=
+  domain: foxnews.com
+  path: /
+  expires: 1755775196.640504
+  size: 538
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T11:19:56.640Z
+  expiresDays: 1
+  log:
+    stack:
+      - fileName: https://my.foxnews.com/xd-channel.html?_x_auth=foxid&
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://my.foxnews.com/xd-channel.html?_x_auth=foxid&
+    type: Cookie.HTTP
+    location: https://www.foxnews.com/video/6373849221112
+  firstPartyStorage: false
+- name: FXN_flk
+  value: '1'
+  domain: foxnews.com
+  path: /
+  expires: 1755775195
+  size: 8
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T11:19:55.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 609
+        lineNumber: 150
+        fileName: https://static.foxnews.com/static/orion/scripts/core/ag.core.js
+        functionName: jQuery.cookie
+        source: '    at jQuery.cookie (https://static.foxnews.com/static/orion/scripts/core/ag.core.js:150:609)'
+      - columnNumber: 89386
+        lineNumber: 19
+        fileName: https://static.foxnews.com/static/isa/core-app.js
+        source: '    at https://static.foxnews.com/static/isa/core-app.js:19:89386'
+    type: Cookie.JS
+    location: https://www.foxnews.com/video/6373849221112
+  firstPartyStorage: false
+- name: bm_sv
+  value: >-
+    FF968A5E9FC211EF8882D4AD0D46BA41~YAAQiD4SArJLEK+YAQAAoww1xxwVuKoFYeVwegnB0YzQd/67jkqEyopSpdSKMx0UnPj2WC9lKWLhal7UxTGZBhahvsybBarY9y6v3XLmA1v5Bqv1UinWN4fh2GL84Y7GKdaWvsRImuqjuOMgJtwN1qrLVR2kbUd1EO0hSOhR14rmqGxGsD6lS9iPcpLphMxbEU5moqr/JXIVsDTLuZtMec7KIIgF67Db3KcDyVh/gXRXUVHAhxiPnI/ckaKACu4JGQ==~1
+  domain: foxnews.com
+  path: /
+  expires: 1755696000.129555
+  size: 300
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T13:20:00.129Z
+  expiresDays: 0.08
+  log:
+    stack:
+      - fileName: >-
+          https://static.foxnews.com/static/orion/html/video/iframe/vod.html?v=null#uid=fnc-embed-2&url=www.foxnews.com%2Fvideo%2F6373849221112
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://static.foxnews.com/static/orion/html/video/iframe/vod.html?v=null#uid=fnc-embed-2&url=www.foxnews.com%2Fvideo%2F6373849221112
+    type: Cookie.HTTP
+    location: https://www.foxnews.com/video/6373849221112
+  firstPartyStorage: false
+- name: ak_bmsc
+  value: >-
+    DCB44C1757A0B6B00AC5B916BD89A951~000000000000000000000000000000~YAAQiD4SApJJEK+YAQAAs/80xxz/9Um6Z1fROXf1Ypj9dq0N32bRVJQq1GL472gdwLtN3V3Cd1D4mPXOq5BCueuNyO1qweE3L0Uka2VuqfogFeRWHckdTw/NOwfv55WKsqe1292WiXj+QxMADdEXxYnfOG8UvMWnOE8DZA+vPQEWEQwr53mddTv2suyCfD6TymTJCK/ORryUR+yjMwXZZItTTsIyyyYm2ehwjrvkLpJAAEXsHO1Ob6YUeo3oO7sCVwQpOv4imomvQqk7Z7lkVBuja2cNaj8sgvBkDpDehmLfoHPSVt9Da/EFKrFEQ6m+5k/3OBrx+GtJIlY5hJsvWWFvf7/EzByzcLCUIYaWZWktge3ad3GqMRwolZ4RAmVb8i4lfTAbxJcTlIF3
+  domain: foxnews.com
+  path: /
+  expires: 1755695996.822189
+  size: 471
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T13:19:56.822Z
+  expiresDays: 0.08
+  log:
+    stack:
+      - fileName: >-
+          https://static.foxnews.com/mvpd/xdcomm.html?v=null&cb=eyJ0bXBwcyI6ZmFsc2UsInJlZmVycmVyIjoiZm94bmV3cyIsInRlc3RfZmxhZ3MiOnsidG1wcF8xX3R0bCI6bnVsbCwidG1wcF8yX3R0bCI6bnVsbCwicmVzZXRfcGFzcyI6bnVsbCwicmVmcmVzaF9wZXJpb2QiOm51bGx9fQ==
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://static.foxnews.com/mvpd/xdcomm.html?v=null&cb=eyJ0bXBwcyI6ZmFsc2UsInJlZmVycmVyIjoiZm94bmV3cyIsInRlc3RfZmxhZ3MiOnsidG1wcF8xX3R0bCI6bnVsbCwidG1wcF8yX3R0bCI6bnVsbCwicmVzZXRfcGFzcyI6bnVsbCwicmVmcmVzaF9wZXJpb2QiOm51bGx9fQ==
+    type: Cookie.HTTP
+    location: https://www.foxnews.com/video/6373849221112
+  firstPartyStorage: false
+- name: bm_ss
+  value: ab8e18ef4e
+  domain: foxnews.com
+  path: /
+  expires: 1755692396.640398
+  size: 15
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T12:19:56.640Z
+  expiresDays: 0.04
+  log:
+    stack:
+      - fileName: https://my.foxnews.com/xd-channel.html?_x_auth=foxid&
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://my.foxnews.com/xd-channel.html?_x_auth=foxid&
+    type: Cookie.HTTP
+    location: https://www.foxnews.com/video/6373849221112
+  firstPartyStorage: false
+- name: AKA_A2
+  value: A
+  domain: foxnews.com
+  path: /
+  expires: 1755692396.640232
+  size: 7
+  httpOnly: true
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T12:19:56.640Z
+  expiresDays: 0.04
+  log:
+    stack:
+      - fileName: https://my.foxnews.com/xd-channel.html?_x_auth=foxid&
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://my.foxnews.com/xd-channel.html?_x_auth=foxid&
+    type: Cookie.HTTP
+    location: https://www.foxnews.com/video/6373849221112
+  firstPartyStorage: false
+- name: _dd_s
+  value: rum=0&expire=1755689702212
+  domain: www.foxnews.com
+  path: /
+  expires: 1755689702
+  size: 31
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:35:02.000Z
+  expiresDays: 0.01
+  log:
+    stack:
+      - columnNumber: 9519
+        lineNumber: 1
+        fileName: https://www.datadoghq-browser-agent.com/datadog-rum-v4.js
+        functionName: kt
+        source: '    at kt (https://www.datadoghq-browser-agent.com/datadog-rum-v4.js:1:9519)'
+      - columnNumber: 16501
+        lineNumber: 1
+        fileName: https://www.datadoghq-browser-agent.com/datadog-rum-v4.js
+        functionName: Ae.n.persistSession
+        source: '    at Ae.n.persistSession (https://www.datadoghq-browser-agent.com/datadog-rum-v4.js:1:16501)'
+    type: Cookie.JS
+    location: https://www.foxnews.com/video/6373849221112
+  firstPartyStorage: false
+- name: __gg_xid
+  domain: www.foxnews.com
+  path: /
+  value: 2dae0635-b79b-4937-a0e6-ae83663b7bed
+  expires: 1970-01-01T00:00:00.000Z
+  log:
+    stack:
+      - columnNumber: 18709
+        lineNumber: 2
+        fileName: https://static.foxnews.com/static/isa/app/lib/fox-profile.js
+        functionName: Object.set
+        source: '    at Object.set (https://static.foxnews.com/static/isa/app/lib/fox-profile.js:2:18709)'
+      - columnNumber: 100912
+        lineNumber: 2
+        fileName: https://static.foxnews.com/static/isa/app/lib/fox-profile.js
+        source: '    at https://static.foxnews.com/static/isa/app/lib/fox-profile.js:2:100912'
+    type: Cookie.JS
+    location: https://www.foxnews.com/video/6373849221112
+  expiresDays: -20320.47
+  session: false
+  firstPartyStorage: false
+- name: _lr_env
+  domain: foxnews.com
+  path: /
+  value: eyJlbnZlbG9wZSI6bnVsbH0=
+  expires: 1970-01-01T00:00:00.000Z
+  log:
+    stack:
+      - columnNumber: 3085
+        lineNumber: 2
+        fileName: https://static.foxnews.com/static/isa/app/lib/graphApi.js
+        source: '    at https://static.foxnews.com/static/isa/app/lib/graphApi.js:2:3085'
+      - columnNumber: 3058
+        lineNumber: 2
+        fileName: https://static.foxnews.com/static/isa/app/lib/graphApi.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://static.foxnews.com/static/isa/app/lib/graphApi.js:2:3058)'
+    type: Cookie.JS
+    location: https://www.foxnews.com/video/6373849221112
+  expiresDays: -20320.47
+  session: false
+  firstPartyStorage: false
+- name: _lr_env
+  domain: foxbusiness.com
+  path: /
+  value: eyJlbnZlbG9wZSI6bnVsbH0=
+  expires: 1970-01-01T00:00:00.000Z
+  log:
+    stack:
+      - columnNumber: 3085
+        lineNumber: 2
+        fileName: https://static.foxnews.com/static/isa/app/lib/graphApi.js
+        source: '    at https://static.foxnews.com/static/isa/app/lib/graphApi.js:2:3085'
+      - columnNumber: 3058
+        lineNumber: 2
+        fileName: https://static.foxnews.com/static/isa/app/lib/graphApi.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://static.foxnews.com/static/isa/app/lib/graphApi.js:2:3058)'
+    type: Cookie.JS
+    location: https://www.foxnews.com/video/6373849221112
+  expiresDays: -20320.47
+  session: false
+  firstPartyStorage: false
+- name: AMCVS_17FC406C5357BA6E0A490D4D%40AdobeOrg
+  value: '1'
+  domain: foxnews.com
+  path: /
+  expires: -1
+  size: 42
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 49317
+        lineNumber: 2
+        fileName: https://static.foxnews.com/static/isa/app/lib/VisitorAPI.js
+        functionName: Object.set
+        source: '    at Object.set (https://static.foxnews.com/static/isa/app/lib/VisitorAPI.js:2:49317)'
+      - columnNumber: 14987
+        lineNumber: 2
+        fileName: https://static.foxnews.com/static/isa/app/lib/VisitorAPI.js
+        functionName: D.h.cookieWrite
+        source: '    at D.h.cookieWrite (https://static.foxnews.com/static/isa/app/lib/VisitorAPI.js:2:14987)'
+    type: Cookie.JS
+    location: https://www.foxnews.com/video/6373849221112
+  firstPartyStorage: false
+- name: s_cc
+  value: 'true'
+  domain: foxnews.com
+  path: /
+  expires: -1
+  size: 8
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 20589
+        lineNumber: 2
+        fileName: https://static.foxnews.com/static/isa/app/lib/omtr_code.js
+        functionName: AppMeasurement.u.c_w.u.cookieWrite
+        source: '    at AppMeasurement.u.c_w.u.cookieWrite (https://static.foxnews.com/static/isa/app/lib/omtr_code.js:2:20589)'
+      - columnNumber: 31119
+        lineNumber: 2
+        fileName: https://static.foxnews.com/static/isa/app/lib/omtr_code.js
+        functionName: AppMeasurement.u.Wb
+        source: '    at AppMeasurement.u.Wb (https://static.foxnews.com/static/isa/app/lib/omtr_code.js:2:31119)'
+    type: Cookie.JS
+    location: https://www.foxnews.com
+  firstPartyStorage: false
+- name: client_type
+  value: html5
+  domain: static.foxnews.com
+  path: /
+  expires: -1
+  size: 16
+  httpOnly: false
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 99177
+        lineNumber: 1
+        fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+        functionName: nt.setCookies
+        source: '    at nt.setCookies (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:99177)'
+      - columnNumber: 103020
+        lineNumber: 1
+        fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+        functionName: new nt
+        source: '    at new nt (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:103020)'
+    type: Cookie.JS
+    location: https://www.foxnews.com
+  firstPartyStorage: false
+- name: client_version
+  value: 4.7.1
+  domain: static.foxnews.com
+  path: /
+  expires: -1
+  size: 19
+  httpOnly: false
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 99177
+        lineNumber: 1
+        fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+        functionName: nt.setCookies
+        source: '    at nt.setCookies (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:99177)'
+      - columnNumber: 103020
+        lineNumber: 1
+        fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+        functionName: new nt
+        source: '    at new nt (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:103020)'
+    type: Cookie.JS
+    location: https://www.foxnews.com
+  firstPartyStorage: false
+- name: s_sess
+  value: >-
+    %20s_ppvl%3D%3B%20SC_LINKS%3D%3B%20s_ppv%3Dfnc%25253Afox-news.video%25253Aon-demand%25253Avideo%25253Avideo%252C40%252C100%252C2328%252C1680%252C927%252C800%252C600%252C1%252CL%3B
+  domain: foxnews.com
+  path: /
+  expires: -1
+  size: 185
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 20589
+        lineNumber: 2
+        fileName: https://static.foxnews.com/static/isa/app/lib/omtr_code.js
+        functionName: AppMeasurement.u.c_w.u.cookieWrite
+        source: '    at AppMeasurement.u.c_w.u.cookieWrite (https://static.foxnews.com/static/isa/app/lib/omtr_code.js:2:20589)'
+      - columnNumber: 69243
+        lineNumber: 2
+        fileName: https://static.foxnews.com/static/isa/app/lib/omtr_code.js
+        functionName: AppMeasurement.eval [as c_w]
+        source: '    at AppMeasurement.eval [as c_w] (https://static.foxnews.com/static/isa/app/lib/omtr_code.js:2:69243'
+    type: Cookie.JS
+    location: https://www.foxnews.com/video/6373849221112
+  firstPartyStorage: false
+- name: test
+  domain: foxnews.com
+  path: /
+  value: cookie
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 49317
+        lineNumber: 2
+        fileName: https://static.foxnews.com/static/isa/app/lib/VisitorAPI.js
+        functionName: Object.set
+        source: '    at Object.set (https://static.foxnews.com/static/isa/app/lib/VisitorAPI.js:2:49317)'
+      - columnNumber: 9366
+        lineNumber: 2
+        fileName: https://static.foxnews.com/static/isa/app/lib/VisitorAPI.js
+        functionName: 'N'
+        source: '    at N (https://static.foxnews.com/static/isa/app/lib/VisitorAPI.js:2:9366)'
+    type: Cookie.JS
+    location: https://www.foxnews.com
+  session: true
+  firstPartyStorage: false
+- name: cookietest
+  domain: www.foxnews.com
+  path: /video
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 3688
+        lineNumber: 8
+        fileName: >-
+          https://static.foxnews.com/static/orion/scripts/core/utils/modernizr.js
+        functionName: Object.fn
+        source: '    at Object.fn (https://static.foxnews.com/static/orion/scripts/core/utils/modernizr.js:8:3688)'
+      - columnNumber: 342
+        lineNumber: 8
+        fileName: >-
+          https://static.foxnews.com/static/orion/scripts/core/utils/modernizr.js
+        functionName: r
+        source: '    at r (https://static.foxnews.com/static/orion/scripts/core/utils/modernizr.js:8:342)'
+    type: Cookie.JS
+    location: https://www.foxnews.com/video/6373849221112
+  session: true
+  firstPartyStorage: false
+- name: ab._gd
+  domain: foxnews.com
+  path: /video
+  value: ab._gd
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 322
+        lineNumber: 99
+        fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+        functionName: new Zb
+        source: '    at new Zb (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:99:322)'
+      - columnNumber: 331
+        lineNumber: 224
+        fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+        functionName: $f.initialize
+        source: '    at $f.initialize (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:224:331)'
+    type: Cookie.JS
+    location: https://www.foxnews.com/video/6373849221112
+  session: true
+  firstPartyStorage: false
+- name: pyxis_session_id
+  domain: prod.pyxis.atp.fox
+  path: /
+  value: 99c99fe2-7db7-11f0-9974-0a58a9feac02
+  expires: -1
+  log:
+    stack:
+      - fileName: https://prod.pyxis.atp.fox/pyxis/submit
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://prod.pyxis.atp.fox/pyxis/submit
+    type: Cookie.HTTP
+    location: https://www.foxnews.com/video/6373849221112
+  session: true
+  firstPartyStorage: false
+- name: cookietest
+  domain: static.foxnews.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 3688
+        lineNumber: 8
+        fileName: >-
+          https://static.foxnews.com/static/orion/scripts/core/utils/modernizr.js
+        functionName: Object.fn
+        source: '    at Object.fn (https://static.foxnews.com/static/orion/scripts/core/utils/modernizr.js:8:3688)'
+      - columnNumber: 342
+        lineNumber: 8
+        fileName: >-
+          https://static.foxnews.com/static/orion/scripts/core/utils/modernizr.js
+        functionName: r
+        source: '    at r (https://static.foxnews.com/static/orion/scripts/core/utils/modernizr.js:8:342)'
+    type: Cookie.JS
+    location: https://www.foxnews.com
+  session: true
+  firstPartyStorage: false

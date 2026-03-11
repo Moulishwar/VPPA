@@ -1,0 +1,90 @@
+- url: >-
+    https://www.youtube.com/api/stats/qoe?fmt=398&afmt=251&cpn=m-NOzr7f54T1ANCG&el=detailpage&ns=yt&fexp=v1%2C23986030%2C18614%2C695255%2C14625955%2C11684381%2C53408%2C9105%2C22730%2C2821%2C106030%2C18644%2C14869%2C47210%2C15124%2C65%2C13526%2C391%2C26504%2C9252%2C3479%2C2519%2C10511%2C23206%2C10365%2C4814%2C2%2C39473%2C12345%2C1549%2C3843%2C5656%2C2625%2C1904%2C12017%2C6045%2C64%2C4324%2C5396%2C5385%2C5452%2C552%2C5217%2C5364%2C2382%2C6092%2C2130%2C2044%2C1059%2C7110%2C1226%2C525%2C1786%2C1014%2C1366%2C2210%2C1192%2C2281%2C5948%2C739%2C3990%2C567%2C596%2C2939%2C2%2C2221%2C1131%2C3533%2C3043&cl=795142196&seq=1&docid=sQ4SKbDrmzI&ei=8uulaP3iN4ydzPsPtor50AY&event=streamingstats&plid=AAY8zcOLfNuUf_UU&cbr=Chrome&cbrver=126.0.6478.126&c=WEB&cver=2.20250819.01.00&cplayer=UNIPLAYER&cos=X11&cplatform=DESKTOP&vps=0.000:N,0.187:B,0.437:B,0.437:B&cat=streaming,sabr&ctmp=esfw:usbc.1;hsu.1,stp:t.414;s.0;b.0,atrkchg:t.428;id.und;m.0&cmt=0.187:0.000,0.437:0.000&afs=0.424:251;CggKA2RyYxIBMQ::i:CAEoAQ&vfs=0.437:398:398::r:CAEoAQ&view=0.437:1206:678&bwm=0.437:251173:0.359&bwe=0.437:655360&bat=0.437:1:1&vis=0.437:0&bh=0.437:0.000&qclc=ChBtLU5PenI3ZjU0VDFBTkNHEAE
+  query:
+    fmt: 398
+    afmt: 251
+    cpn: m-NOzr7f54T1ANCG
+    el: detailpage
+    ns: yt
+    fexp: >-
+      v1,23986030,18614,695255,14625955,11684381,53408,9105,22730,2821,106030,18644,14869,47210,15124,65,13526,391,26504,9252,3479,2519,10511,23206,10365,4814,2,39473,12345,1549,3843,5656,2625,1904,12017,6045,64,4324,5396,5385,5452,552,5217,5364,2382,6092,2130,2044,1059,7110,1226,525,1786,1014,1366,2210,1192,2281,5948,739,3990,567,596,2939,2,2221,1131,3533,3043
+    cl: 795142196
+    seq: 1
+    docid: sQ4SKbDrmzI
+    ei: 8uulaP3iN4ydzPsPtor50AY
+    event: streamingstats
+    plid: AAY8zcOLfNuUf_UU
+    cbr: Chrome
+    cbrver: 126.0.6478.126
+    c: WEB
+    cver: 2.20250819.01.00
+    cplayer: UNIPLAYER
+    cos: X11
+    cplatform: DESKTOP
+    vps: 0.000:N,0.187:B,0.437:B,0.437:B
+    cat: streaming,sabr
+    ctmp: esfw:usbc.1;hsu.1,stp:t.414;s.0;b.0,atrkchg:t.428;id.und;m.0
+    cmt: 0.187:0.000,0.437:0.000
+    afs: 0.424:251;CggKA2RyYxIBMQ::i:CAEoAQ
+    vfs: 0.437:398:398::r:CAEoAQ
+    view: 0.437:1206:678
+    bwm: 0.437:251173:0.359
+    bwe: 0.437:655360
+    bat: 0.437:1:1
+    vis: 0.437:0
+    bh: 0.437:0.000
+    qclc: ChBtLU5PenI3ZjU0VDFBTkNHEAE
+  filter: '||youtube.com/api/stats/qoe?'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:38:29 GMT
+  stack:
+    - fileName: https://www.youtube.com/watch?v=sQ4SKbDrmzI
+      source: >-
+        requested from https://www.youtube.com/watch?v=sQ4SKbDrmzI and matched
+        with easyprivacy.txt filter ||youtube.com/api/stats/qoe?
+  occurrances: 2
+- url: >-
+    https://www.youtube.com/ptracking?html5=1&video_id=sQ4SKbDrmzI&cpn=m-NOzr7f54T1ANCG&ei=8uulaP3iN4ydzPsPtor50AY&ptk=youtube_single&oid=m0EDxeWOUvlMqwGxE0EScg&ptchn=B9_VH_CNbbH4GfKu8qh63w&pltype=content
+  query:
+    html5: 1
+    video_id: sQ4SKbDrmzI
+    cpn: m-NOzr7f54T1ANCG
+    ei: 8uulaP3iN4ydzPsPtor50AY
+    ptk: youtube_single
+    oid: m0EDxeWOUvlMqwGxE0EScg
+    ptchn: B9_VH_CNbbH4GfKu8qh63w
+    pltype: content
+  filter: '||youtube.com/ptracking?'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:38:31 GMT
+  stack:
+    - fileName: https://www.youtube.com/watch?v=sQ4SKbDrmzI
+      source: >-
+        requested from https://www.youtube.com/watch?v=sQ4SKbDrmzI and matched
+        with easyprivacy.txt filter ||youtube.com/ptracking?
+  occurrances: 2
+- url: https://www.youtube.com/generate_204?1iZNig
+  query:
+    1iZNig: null
+  filter: /generate_204?$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:38:33 GMT
+  stack:
+    - fileName: https://www.youtube.com/watch?v=sQ4SKbDrmzI&themeRefresh=1
+      source: >-
+        requested from
+        https://www.youtube.com/watch?v=sQ4SKbDrmzI&themeRefresh=1 and matched
+        with easyprivacy.txt filter /generate_204?$image
+  occurrances: 1
+- url: https://www.youtube.com/youtubei/v1/log_event?alt=json
+  query:
+    alt: json
+  filter: '||youtube.com/youtubei/v1/log_event?'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:38:36 GMT
+  stack:
+    - fileName: https://www.youtube.com/watch?v=sQ4SKbDrmzI
+      source: >-
+        requested from https://www.youtube.com/watch?v=sQ4SKbDrmzI and matched
+        with easyprivacy.txt filter ||youtube.com/youtubei/v1/log_event?
+  occurrances: 1

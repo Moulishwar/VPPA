@@ -1,0 +1,125 @@
+{
+  "url": "https://www.salon.com/tv/video/zw5uakrstcu",
+  "site_name": "salon_com",
+  "analysis_timestamp": "2025-08-20T16:20:25.309876",
+  "tracking_domains": {
+    "detected_domains": 19,
+    "wec_domains": 9,
+    "overlap": 9,
+    "detected_unique": 10,
+    "wec_unique": 0,
+    "overlap_rate": 47.368421052631575,
+    "detected_overlap": 47.368421052631575,
+    "wec_overlap": 100.0,
+    "coverage_score": 52.63157894736842,
+    "missing_rate": 0.0,
+    "overlap_domains": [
+      "www.youtube.com",
+      "www.googletagmanager.com",
+      "www.google-analytics.com",
+      "ping.chartbeat.net",
+      "mab.chartbeat.com",
+      "region1.analytics.google.com",
+      "stats.g.doubleclick.net",
+      "static.chartbeat.com",
+      "play.google.com"
+    ],
+    "detected_unique_domains": [
+      "fonts.gstatic.com",
+      "googleads.g.doubleclick.net",
+      "www.google.com",
+      "i.ytimg.com",
+      "jnn-pa.googleapis.com",
+      "accounts.google.com",
+      "connect.facebook.net",
+      "static.doubleclick.net",
+      "yt3.ggpht.com",
+      "www.google.co.uk"
+    ],
+    "wec_unique_domains": []
+  },
+  "cookies": {
+    "detected_cookies": 7,
+    "wec_cookies": 17,
+    "overlap": 7,
+    "detected_unique": 0,
+    "wec_unique": 10,
+    "overlap_rate": 41.17647058823529,
+    "detected_overlap": 100.0,
+    "wec_overlap": 41.17647058823529,
+    "coverage_score": 0.0,
+    "missing_rate": 58.82352941176471,
+    "overlap_cookies": [
+      "_chartbeat2",
+      "_cb_svref",
+      "_ga",
+      "_gid",
+      "_cb",
+      "_cbt",
+      "_ga_7VPPFM7ET6"
+    ],
+    "detected_unique_cookies": [],
+    "wec_unique_cookies": [
+      "AWSALBCORS",
+      "TESTCOOKIESENABLED",
+      "VISITOR_INFO1_LIVE",
+      "AWSALBTGCORS",
+      "AWSALBTG",
+      "AWSALB",
+      "VISITOR_PRIVACY_METADATA",
+      "__Secure-ROLLOUT_TOKEN",
+      "YSC",
+      "_chartbeat4"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 8,
+    "wec_storage": 7,
+    "overlap": 7,
+    "detected_unique": 1,
+    "wec_unique": 0,
+    "overlap_rate": 87.5,
+    "detected_overlap": 87.5,
+    "wec_overlap": 100.0,
+    "coverage_score": 12.5,
+    "missing_rate": 0.0,
+    "overlap_storage": [
+      "_chartbeat2",
+      "_cb_expires",
+      "_cb_svref",
+      "_cb",
+      "_cb_svref_expires",
+      "_chartbeat2_expires",
+      "userDetails"
+    ],
+    "detected_unique_storage": [
+      "_cb_ls_test"
+    ],
+    "wec_unique_storage": []
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 39,
+      "earliest_timestamp": 1755392527711,
+      "latest_timestamp": 1755392528549
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 47.368421052631575,
+    "tracking_coverage": 52.63157894736842,
+    "tracking_missing": 0.0,
+    "cookie_overlap": 100.0,
+    "cookie_coverage": 0.0,
+    "cookie_missing": 58.82352941176471,
+    "storage_overlap": 87.5,
+    "storage_coverage": 12.5,
+    "storage_missing": 0.0,
+    "total_overlap_rate": 78.28947368421052,
+    "total_coverage_rate": 32.565789473684205,
+    "total_missing_rate": 58.82352941176471
+  }
+}

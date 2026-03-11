@@ -1,0 +1,725 @@
+- url: >-
+    https://dpm.demdex.net/optOutStatus?d_visid_ver=5.2.0&d_rtbd=json&d_ver=2&d_orgid=A8AB776A5245B4220A490D44%40AdobeOrg&d_nsid=0&d_coppa=true&ts=1755699517291
+  query:
+    d_visid_ver: 5.2.0
+    d_rtbd: json
+    d_ver: 2
+    d_orgid: A8AB776A5245B4220A490D44@AdobeOrg
+    d_nsid: 0
+    d_coppa: true
+    ts: 1755699517291
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:37 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter ||demdex.net^
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC85679e8f5cc14fc0bc03e623954ad35a-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:37 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC6ca6d642bfbf4a2f94590dd65bd40a23-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:37 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC7e6923699f8746a594b516d448923ba5-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:37 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location/dnsfeed
+  query: null
+  filter: '||onetrust.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:18:37 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with fanboy-annoyance.txt filter ||onetrust.com^$third-party
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC4c862e7538c4453881e6317839f39d33-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:37 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location
+  query: null
+  filter: '||onetrust.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:18:37 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with fanboy-annoyance.txt filter ||onetrust.com^$third-party
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC8038b9a9cce84d6184cf54d7a91b3278-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:37 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC2e6a83214b0042c2ab3a4f93c6b5cf8a-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:37 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC57c42b8b56094e94a47ca9bcaca7e4c0-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:37 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js
+  query: null
+  filter: /otBannerSdk.js
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:18:37 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with fanboy-annoyance.txt filter /otBannerSdk.js
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC0040f0d8c22240e487e03d98996c6b95-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:37 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC8e8922508cd84b479468e725dce79df9-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:37 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC6be04ee9f070448eadd4b423d7293cab-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:38 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC69a2fab22496490b8765b510ccf9ab04-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:38 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC70de41e4b26b471099703b3235e36274-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:38 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC976bbb5979fd4f8fb24b4889b968987e-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:38 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://www.cnbc.com/blaize/datalayer
+  query: null
+  filter: /blaize/datalayer
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:38 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter /blaize/datalayer
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC1be1ed6570194ac9980b790bc2b9d30c-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:38 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC6fc787bd4df3462a9e20b83ed63a6aff-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:38 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC18e7dae14e324e29a0273b1eb556d350-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:38 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC96725b90e9a945f4a2c80b2e8a041aa1-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:38 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC40428d616816481db0d29d197e9cd821-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:38 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC85a46948cc9e48c1925ef3d93b1e5204-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:38 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RCb974aee43cbf4ab6b30a78e14e5c2dc1-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:38 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://sb.scorecardresearch.com/beacon.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:39 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://www.nbcudigitaladops.com/hosted/util/geo_data.js
+  query: null
+  filter: '||nbcudigitaladops.com/hosted/util/geo_data.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:39 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter
+        ||nbcudigitaladops.com/hosted/util/geo_data.js
+  occurrances: 1
+- url: https://cdn.cxense.com/cx.cce.js
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:40 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: https://cdn.cxense.com/cx.js
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:40 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 2
+- url: >-
+    https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek25vumxl97vzca&sid=1140838234280700879&loc=https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F06%2F10%2Fwhy-elon-musk-opposes-trumps-bill.html&new=1&arf=0&ltm=1755699520690&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek25wb35vavjc1m&ckp=mek25vumraagdpfx&glb=&amo=1749568681&cp_userState=anon
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:40 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||cxense.com^
+  occurrances: 1
+- url: https://p1cluster.cxense.com/p1.js
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:41 GMT
+  stack:
+    - fileName: >-
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek25vumxl97vzca&sid=1140838234280700879&loc=https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F06%2F10%2Fwhy-elon-musk-opposes-trumps-bill.html&new=1&arf=0&ltm=1755699520690&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek25wb35vavjc1m&ckp=mek25vumraagdpfx&glb=&amo=1749568681&cp_userState=anon
+      source: >-
+        requested from
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek25vumxl97vzca&sid=1140838234280700879&loc=https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F06%2F10%2Fwhy-elon-musk-opposes-trumps-bill.html&new=1&arf=0&ltm=1755699520690&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek25wb35vavjc1m&ckp=mek25vumraagdpfx&glb=&amo=1749568681&cp_userState=anon
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: >-
+    https://vtrk.doubleverify.com/?ec=dvtag&ea=ad-request&ctx=24187061&cmp=DV1473088&cd111=success&cm106=0&cm107=2&cd112=modern&cd115=1&cm116=1&cd102=847a954&cd103=&cd107=d7a036e4-8a04-46ad-8d0f-34afd0995fe0&cd109=modern&cd108=&cd105=24187061&cd106=DV1473088&cd104=www.cnbc.com&cd101=ad-request&cm101=1&cid=0441fb51-e2ed-490f-8c59-5784d47de673&t=event&v=1&z=0441fb51-e2ed-490f-8c59-5784d47de673&cd160=0441fb51-e2ed-490f-8c59-5784d47de673
+  query:
+    ec: dvtag
+    ea: ad-request
+    ctx: 24187061
+    cmp: DV1473088
+    cd111: success
+    cm106: 0
+    cm107: 2
+    cd112: modern
+    cd115: 1
+    cm116: 1
+    cd102: 847a954
+    cd103: ''
+    cd107: d7a036e4-8a04-46ad-8d0f-34afd0995fe0
+    cd109: modern
+    cd108: ''
+    cd105: 24187061
+    cd106: DV1473088
+    cd104: www.cnbc.com
+    cd101: ad-request
+    cm101: 1
+    cid: 0441fb51-e2ed-490f-8c59-5784d47de673
+    t: event
+    v: 1
+    z: 0441fb51-e2ed-490f-8c59-5784d47de673
+    cd160: 0441fb51-e2ed-490f-8c59-5784d47de673
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:41 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://prd.jwpltx.com/v1/jwplayer6/ping.gif?h=345100520&e=pa&n=6502843226711306&abc=0&aid=Ex1syh3xEeeGbwY3v_uBow&amp=0&at=1&c=2&ccp=0&cp=0&d=0&eb=0&ed=6&emi=ku1e5l5j2jo3&i=0&lid=5cxli51ilf2l&lsa=set&mt=0&pbd=1&pbr=1&pgi=nl4vhlyxbi54&ph=0&pii=0&pl=541&plc=1&pli=4uv35a16cwor&pp=hlsjs&ppm=VOD&prc=1&ps=4&pss=1&pt=Why%20Elon%20Musk%20opposes%20Trump%E2%80%99s%20bill&pu=https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F06%2F10%2Fwhy-elon-musk-opposes-trumps-bill.html&pv=8.22.2&pyc=0&s=1&sdk=0&stc=1&stpe=0&t=Why%20Elon%20Musk%20turned%20against%20Trump%E2%80%99s%20%245%20trillion%20mega%20tax%20and%20spending%20bill&tv=4.0.9&vb=0&vi=0&vl=90&wd=961&ab=1&cme=0&flc=0&lng=en&mu=%2F%2Fcnbcawsmpvod.akamaized.net%2Fout%2Fv1%2Fe7ee397accbe4bdfb3b07f27484d0622%2F54fbf64382f04b94bb69340d5528ff8b%2F26cdcccd8cb84f5398bc0124836d47ee%2Fmaster.m3u8&pd=2&pdr=&plng=en&pni=0&pogt=Why%20Elon%20Musk%20turned%20against%20Trump%E2%80%99s%20%245%20trillion%20mega%20tax%20and%20spending%20bill&pr=4&tb=0&vd=589&sa=1755699521409
+  query:
+    h: 345100520
+    e: pa
+    'n': 6502843226711306
+    abc: 0
+    aid: Ex1syh3xEeeGbwY3v_uBow
+    amp: 0
+    at: 1
+    c: 2
+    ccp: 0
+    cp: 0
+    d: 0
+    eb: 0
+    ed: 6
+    emi: ku1e5l5j2jo3
+    i: 0
+    lid: 5cxli51ilf2l
+    lsa: set
+    mt: 0
+    pbd: 1
+    pbr: 1
+    pgi: nl4vhlyxbi54
+    ph: 0
+    pii: 0
+    pl: 541
+    plc: 1
+    pli: 4uv35a16cwor
+    pp: hlsjs
+    ppm: VOD
+    prc: 1
+    ps: 4
+    pss: 1
+    pt: Why Elon Musk opposes Trump’s bill
+    pu: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+    pv: 8.22.2
+    pyc: 0
+    s: 1
+    sdk: 0
+    stc: 1
+    stpe: 0
+    t: >-
+      Why Elon Musk turned against Trump’s $5 trillion mega tax and spending
+      bill
+    tv: 4.0.9
+    vb: 0
+    vi: 0
+    vl: 90
+    wd: 961
+    ab: 1
+    cme: 0
+    flc: 0
+    lng: en
+    mu: >-
+      //cnbcawsmpvod.akamaized.net/out/v1/e7ee397accbe4bdfb3b07f27484d0622/54fbf64382f04b94bb69340d5528ff8b/26cdcccd8cb84f5398bc0124836d47ee/master.m3u8
+    pd: 2
+    pdr: ''
+    plng: en
+    pni: 0
+    pogt: >-
+      Why Elon Musk turned against Trump’s $5 trillion mega tax and spending
+      bill
+    pr: 4
+    tb: 0
+    vd: 589
+    sa: 1755699521409
+  filter: /ping.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:41 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter /ping.gif?
+  occurrances: 2
+- url: >-
+    https://comcluster.cxense.com/Repo/rep.gif?ver=3.1.6&typ=pgv&rnd=mek25vumxl97vzca&sid=1140838234280700879&loc=https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F06%2F10%2Fwhy-elon-musk-opposes-trumps-bill.html&new=1&arf=0&ltm=1755699520690&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek25wb35vavjc1m&ckp=mek25vumraagdpfx&glb=&amo=1749568681&cp_userState=anon&cst=1q7wvlid3n9xf22qrefaiyx5f6
+  query:
+    ver: 3.1.6
+    typ: pgv
+    rnd: mek25vumxl97vzca
+    sid: 1140838234280700900
+    loc: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+    new: 1
+    arf: 0
+    ltm: 1755699520690
+    ref: ''
+    tzo: -60
+    wsz: 1680x927
+    res: 800x600
+    dpr: 1
+    col: 24
+    bln: en-GB
+    chs: UTF-8
+    cks: mek25wb35vavjc1m
+    ckp: mek25vumraagdpfx
+    glb: ''
+    amo: 1749568681
+    cp_userState: anon
+    cst: 1q7wvlid3n9xf22qrefaiyx5f6
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:41 GMT
+  stack:
+    - fileName: >-
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek25vumxl97vzca&sid=1140838234280700879&loc=https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F06%2F10%2Fwhy-elon-musk-opposes-trumps-bill.html&new=1&arf=0&ltm=1755699520690&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek25wb35vavjc1m&ckp=mek25vumraagdpfx&glb=&amo=1749568681&cp_userState=anon
+      source: >-
+        requested from
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek25vumxl97vzca&sid=1140838234280700879&loc=https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F06%2F10%2Fwhy-elon-musk-opposes-trumps-bill.html&new=1&arf=0&ltm=1755699520690&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek25wb35vavjc1m&ckp=mek25vumraagdpfx&glb=&amo=1749568681&cp_userState=anon
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: >-
+    https://id.cxense.com/public/user/id?json=%7B%22identities%22%3A%5B%7B%22type%22%3A%22ckp%22%2C%22id%22%3A%22mek25vumraagdpfx%22%7D%2C%7B%22type%22%3A%22lst%22%2C%22id%22%3A%221q7wvlid3n9xf22qrefaiyx5f6%22%7D%2C%7B%22type%22%3A%22cst%22%2C%22id%22%3A%221q7wvlid3n9xf22qrefaiyx5f6%22%7D%5D%7D&callback=cXJsonpCB1
+  query:
+    json:
+      identities:
+        - type: ckp
+          id: mek25vumraagdpfx
+        - type: lst
+          id: 1q7wvlid3n9xf22qrefaiyx5f6
+        - type: cst
+          id: 1q7wvlid3n9xf22qrefaiyx5f6
+    callback: cXJsonpCB1
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:41 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: >-
+    https://c2.piano.io/api/v3/composer/logExecutionStats?aid=o19WonOrHQ&items=%5B%7B%22mId%22%3A%22showOfferHPF8UCHG6HYMVG3%22%2C%22eId%22%3A%22EXGMZSP05U25%22%2C%22eV%22%3A10%2C%22eeId%22%3A%221808a0g0c0-00003667r2h1m7ekdckokn3vi8%22%7D%5D&execution_stats_context=%7Bkpdx%7DAAAA5TdNb_P1BgoAEhBtZWsyNXZ1bXJhYWdkcGZ4GhIAw3hsOTd2emNhIhJ2LSYA8151bnkxazc3cTIqaU1vemlsbGEvNS4wIChYMTE7IExpbnV4IHg4Nl82NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCxsaWtlIEdlY2tvKSBDaHJvbWUvMTI2LjAuNjQ3OC4xMjYgU2FmYXJpNwDzFToGCAASAkFNOgYIARICQUQ6BggCEgJDUDoGCAMSAlBSOgYIBAgAEwUIANAGEgJBRDoGCAcSAkRM&ts=1755699522571&source=rootTimer834
+  query:
+    aid: o19WonOrHQ
+    items:
+      - mId: showOfferHPF8UCHG6HYMVG3
+        eId: EXGMZSP05U25
+        eV: 10
+        eeId: 1808a0g0c0-00003667r2h1m7ekdckokn3vi8
+    execution_stats_context: >-
+      {kpdx}AAAA5TdNb_P1BgoAEhBtZWsyNXZ1bXJhYWdkcGZ4GhIAw3hsOTd2emNhIhJ2LSYA8151bnkxazc3cTIqaU1vemlsbGEvNS4wIChYMTE7IExpbnV4IHg4Nl82NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCxsaWtlIEdlY2tvKSBDaHJvbWUvMTI2LjAuNjQ3OC4xMjYgU2FmYXJpNwDzFToGCAASAkFNOgYIARICQUQ6BggCEgJDUDoGCAMSAlBSOgYIBAgAEwUIANAGEgJBRDoGCAcSAkRM
+    ts: 1755699522571
+    source: rootTimer834
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:42 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://prd.jwpltx.com/v1/clienta/ping.gif?h=105617247&e=ar&n=3864992998258659&abc=0&aid=Ex1syh3xEeeGbwY3v_uBow&amp=0&at=1&c=2&ccp=0&cp=0&d=0&eb=0&ed=6&emi=ku1e5l5j2jo3&i=0&lid=5cxli51ilf2l&lsa=set&mt=0&pbd=1&pbr=1&pgi=nl4vhlyxbi54&ph=0&pii=0&pl=541&plc=1&pli=4uv35a16cwor&pp=hlsjs&ppm=VOD&prc=1&ps=3&pss=1&pt=Why%20Elon%20Musk%20opposes%20Trump%E2%80%99s%20bill&pu=https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F06%2F10%2Fwhy-elon-musk-opposes-trumps-bill.html&pv=8.22.2&pyc=0&s=1&sdk=0&stc=1&stpe=0&t=Why%20Elon%20Musk%20turned%20against%20Trump%E2%80%99s%20%245%20trillion%20mega%20tax%20and%20spending%20bill&tv=4.0.9&vb=1&vi=1&vl=90&wd=961&ab=1&awi=1&awc=1&p=-1&pc=0&pi=0&pr=4&rtp=%7B%7D&sa=1755699522927
+  query:
+    h: 105617247
+    e: ar
+    'n': 3864992998258659
+    abc: 0
+    aid: Ex1syh3xEeeGbwY3v_uBow
+    amp: 0
+    at: 1
+    c: 2
+    ccp: 0
+    cp: 0
+    d: 0
+    eb: 0
+    ed: 6
+    emi: ku1e5l5j2jo3
+    i: 0
+    lid: 5cxli51ilf2l
+    lsa: set
+    mt: 0
+    pbd: 1
+    pbr: 1
+    pgi: nl4vhlyxbi54
+    ph: 0
+    pii: 0
+    pl: 541
+    plc: 1
+    pli: 4uv35a16cwor
+    pp: hlsjs
+    ppm: VOD
+    prc: 1
+    ps: 3
+    pss: 1
+    pt: Why Elon Musk opposes Trump’s bill
+    pu: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+    pv: 8.22.2
+    pyc: 0
+    s: 1
+    sdk: 0
+    stc: 1
+    stpe: 0
+    t: >-
+      Why Elon Musk turned against Trump’s $5 trillion mega tax and spending
+      bill
+    tv: 4.0.9
+    vb: 1
+    vi: 1
+    vl: 90
+    wd: 961
+    ab: 1
+    awi: 1
+    awc: 1
+    p: -1
+    pc: 0
+    pi: 0
+    pr: 4
+    rtp: {}
+    sa: 1755699522927
+  filter: /ping.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:42 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        and matched with easyprivacy.txt filter /ping.gif?
+  occurrances: 1

@@ -1,0 +1,33 @@
+- url: https://libs.platform.latimes.com/newsletter-campaign-manager/latest.js
+  query: null
+  filter: /newsletter-campaign-manager/latest.js
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:20:37 GMT
+  stack:
+    - fileName: https://www.latimes.com/00000198-9c22-d60b-a1db-9c6aee680000-123
+      source: >-
+        requested from
+        https://www.latimes.com/00000198-9c22-d60b-a1db-9c6aee680000-123 and
+        matched with fanboy-annoyance.txt filter
+        /newsletter-campaign-manager/latest.js
+  occurrances: 1
+- url: >-
+    https://activate.platform.californiatimes.com/privacy/v1/b/b.rnc?n=0&c=2715&i=6f5owy&p=latimes&s=347&d=8HB7InZlcnNpb24iOiIxLjAuMCIsImdhdGV3YXkiOiIyLjMuNzUxIiwiY2xpZW50SWQiOjI3MTUsInB1Ymxpc2hQYXRoIjoibGF0aW1lcyIsImluc3RhbmNlSWQiOiI2ZjVvd3kiLCJwYWNrZXQiOjAsIm1vZGUiOiJlbmZvcmNlWgDwFG9va2llcyI6e30sImVudmlyb25tZW50IjoiRVUiLCJkb2N1EADyFFJlZmVycmVyIjoiIiwicmVxdWVzdHMiOlt7ImRlc3RpbmF0xwDwGSIsInR5cGUiOiJiaWxsaW5nIiwic3RhcnQiOjE3NTU2ODg4MzgyNDhuAMBkIjotMSwic291cmMyAAIrADR0dXNmAEBhc29uZQDUXSwiZGF0YVBhdHRlchIAwmxpc3QiOltdLCJpZF0AwDY4ODgzODI0OH1dfQ
+  query:
+    'n': 0
+    c: 2715
+    i: 6f5owy
+    p: latimes
+    s: 347
+    d: >-
+      8HB7InZlcnNpb24iOiIxLjAuMCIsImdhdGV3YXkiOiIyLjMuNzUxIiwiY2xpZW50SWQiOjI3MTUsInB1Ymxpc2hQYXRoIjoibGF0aW1lcyIsImluc3RhbmNlSWQiOiI2ZjVvd3kiLCJwYWNrZXQiOjAsIm1vZGUiOiJlbmZvcmNlWgDwFG9va2llcyI6e30sImVudmlyb25tZW50IjoiRVUiLCJkb2N1EADyFFJlZmVycmVyIjoiIiwicmVxdWVzdHMiOlt7ImRlc3RpbmF0xwDwGSIsInR5cGUiOiJiaWxsaW5nIiwic3RhcnQiOjE3NTU2ODg4MzgyNDhuAMBkIjotMSwic291cmMyAAIrADR0dXNmAEBhc29uZQDUXSwiZGF0YVBhdHRlchIAwmxpc3QiOltdLCJpZF0AwDY4ODgzODI0OH1dfQ
+  filter: '||californiatimes.com/privacy/$image'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:20:38 GMT
+  stack:
+    - fileName: https://www.latimes.com/00000198-9c22-d60b-a1db-9c6aee680000-123
+      source: >-
+        requested from
+        https://www.latimes.com/00000198-9c22-d60b-a1db-9c6aee680000-123 and
+        matched with easyprivacy.txt filter ||californiatimes.com/privacy/$image
+  occurrances: 4

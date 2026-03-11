@@ -1,0 +1,44 @@
+- url: >-
+    https://www.googletagmanager.com/gtm.js?id=GTM-NKZQ5T9&gtm_auth=_yuUNVFRWUN6TL_ZKmmA_w&gtm_preview=env-1&gtm_cookies_win=x
+  query:
+    id: GTM-NKZQ5T9
+    gtm_auth: _yuUNVFRWUN6TL_ZKmmA_w
+    gtm_preview: env-1
+    gtm_cookies_win: x
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:14:43 GMT
+  stack:
+    - fileName: https://pluto.tv/uk/hub/home#id=6888a2a9cb15389834e23d4a&type=movie
+      source: >-
+        requested from
+        https://pluto.tv/uk/hub/home#id=6888a2a9cb15389834e23d4a&type=movie and
+        matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 2
+- url: >-
+    https://service-cookie-sync-use1-1.prd.pluto.tv/v1/pixel?plutotv_uid=9c7b2d27-15f2-4cfc-b39d-6896db201fbd&region=uk
+  query:
+    plutotv_uid: 9c7b2d27-15f2-4cfc-b39d-6896db201fbd
+    region: uk
+  filter: /v1/pixel?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:14:44 GMT
+  stack:
+    - fileName: https://pluto.tv/uk/hub/home#id=6888a2a9cb15389834e23d4a&type=movie
+      source: >-
+        requested from
+        https://pluto.tv/uk/hub/home#id=6888a2a9cb15389834e23d4a&type=movie and
+        matched with easyprivacy.txt filter /v1/pixel?
+  occurrances: 1
+- url: https://web-sdk.control.kochava.com/track/json
+  query: null
+  filter: '||kochava.com/track/$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:14:50 GMT
+  stack:
+    - fileName: https://pluto.tv/uk/hub/home#id=6888a2a9cb15389834e23d4a&type=movie
+      source: >-
+        requested from
+        https://pluto.tv/uk/hub/home#id=6888a2a9cb15389834e23d4a&type=movie and
+        matched with easyprivacy.txt filter ||kochava.com/track/$third-party
+  occurrances: 3

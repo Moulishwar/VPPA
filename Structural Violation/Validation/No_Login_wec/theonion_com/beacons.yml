@@ -1,0 +1,320 @@
+- url: https://www.googletagmanager.com/gtag/js?id=GT-NNSC28VG
+  query:
+    id: GT-NNSC28VG
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:27 GMT
+  stack:
+    - fileName: https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+      source: >-
+        requested from
+        https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://stats.wp.com/w.js?ver=202534
+  query:
+    ver: 202534
+  filter: '||stats.wp.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:27 GMT
+  stack:
+    - fileName: https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+      source: >-
+        requested from
+        https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+        and matched with easyprivacy.txt filter ||stats.wp.com^
+  occurrances: 1
+- url: https://cdn.parsely.com/keys/theonion.com/p.js?ver=3.20.6
+  query:
+    ver: 3.20.6
+  filter: '||parsely.com/keys/$script,third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:27 GMT
+  stack:
+    - fileName: https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+      source: >-
+        requested from
+        https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+        and matched with easyprivacy.txt filter
+        ||parsely.com/keys/$script,third-party
+  occurrances: 1
+- url: https://stats.wp.com/e-202534.js
+  query: null
+  filter: '||stats.wp.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:27 GMT
+  stack:
+    - fileName: https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+      source: >-
+        requested from
+        https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+        and matched with easyprivacy.txt filter ||stats.wp.com^
+  occurrances: 1
+- url: >-
+    https://p.typekit.net/p.css?s=1&k=rug6psx&ht=tk&f=17042.17051.17055.18220.18223.29456.29472&a=105577817&app=typekit&e=css
+  query:
+    s: 1
+    k: rug6psx
+    ht: tk
+    f: 17042.17051.17055.18220.18223.29456.29472
+    a: 105577817
+    app: typekit
+    e: css
+  filter: '||p.typekit.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:28 GMT
+  stack:
+    - fileName: https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+      source: >-
+        requested from
+        https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+        and matched with easyprivacy.txt filter ||p.typekit.net^
+  occurrances: 1
+- url: >-
+    https://pixel.wp.com/g.gif?x_stats-initial-visibility=visible&v=wpcom-no-pv&rand=0.8269753755894473
+  query:
+    x_stats-initial-visibility: visible
+    v: wpcom-no-pv
+    rand: 0.8269753755894473
+  filter: '||pixel.wp.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:28 GMT
+  stack:
+    - fileName: https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+      source: >-
+        requested from
+        https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+        and matched with easyprivacy.txt filter ||pixel.wp.com^
+  occurrances: 2
+- url: >-
+    https://region1.google-analytics.com/g/collect?v=2&tid=G-FMSPM0875F&gtm=45Pe58j0h2v9186718716za200zd9186718716&_p=1755689068532&gcs=G100&gcd=13p3p3p3p5l1&npa=1&dma_cps=-&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948813&gdid=dZTNiMT&cid=716581579.1755689069&ecid=649488107&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=denied&ec_mode=a&_s=1&sid=1755689069&sct=1&seg=0&dl=https%3A%2F%2Ftheonion.com%2Fwhite-house-evacuated-after-trans-alarm-goes-off-2%2F&dt=White%20House%20Evacuated%20After%20Trans%20Alarm%20Goes%20Off%20-%20The%20Onion&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=2017
+  query:
+    v: 2
+    tid: G-FMSPM0875F
+    gtm: 45Pe58j0h2v9186718716za200zd9186718716
+    _p: 1755689068532
+    gcs: G100
+    gcd: 13p3p3p3p5l1
+    npa: 1
+    dma_cps: '-'
+    dma: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948813
+    gdid: dZTNiMT
+    cid: 716581579.1755689
+    ecid: 649488107
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: denied
+    ec_mode: a
+    _s: 1
+    sid: 1755689069
+    sct: 1
+    seg: 0
+    dl: https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+    dt: White House Evacuated After Trans Alarm Goes Off - The Onion
+    en: page_view
+    _fv: 1
+    _nsi: 1
+    _ss: 1
+    _ee: 1
+    tfd: 2017
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:29 GMT
+  stack:
+    - fileName: https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+      source: >-
+        requested from
+        https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+        and matched with easyprivacy.txt filter
+        ||google-analytics.com^$third-party
+  occurrances: 1
+- url: https://fundingchoicesmessages.google.com/i/23200099374?ers=3
+  query:
+    ers: 3
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:24:29 GMT
+  stack:
+    - fileName: https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+      source: >-
+        requested from
+        https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: >-
+    https://gum.criteo.com/sid/json?origin=prebid&topUrl=https%3A%2F%2Ftheonion.com%2F&domain=theonion.com&cw=1&lsw=1
+  query:
+    origin: prebid
+    topUrl: https://theonion.com/
+    domain: theonion.com
+    cw: 1
+    lsw: 1
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:29 GMT
+  stack:
+    - fileName: https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+      source: >-
+        requested from
+        https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+        and matched with easyprivacy.txt filter ||criteo.com^$third-party
+  occurrances: 1
+- url: >-
+    https://fid.agkn.com/f?apiKey=2254903614&r=https%3A%2F%2Ftheonion.com%2Fwhite-house-evacuated-after-trans-alarm-goes-off-2%2F
+  query:
+    apiKey: 2254903614
+    r: https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+  filter: '||agkn.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:29 GMT
+  stack:
+    - fileName: https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+      source: >-
+        requested from
+        https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+        and matched with easyprivacy.txt filter ||agkn.com^
+  occurrances: 1
+- url: https://id5-sync.com/api/config/prebid
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:29 GMT
+  stack:
+    - fileName: https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+      source: >-
+        requested from
+        https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+        and matched with easyprivacy.txt filter ||id5-sync.com^
+  occurrances: 1
+- url: https://lb.eu-1-id5-sync.com/lb/v1
+  query: null
+  filter: '||eu-1-id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:29 GMT
+  stack:
+    - fileName: https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+      source: >-
+        requested from
+        https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+        and matched with easyprivacy.txt filter ||eu-1-id5-sync.com^
+  occurrances: 1
+- url: https://cdn.id5-sync.com/api/1.0/id5-api.js
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:29 GMT
+  stack:
+    - fileName: https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+      source: >-
+        requested from
+        https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+        and matched with easyprivacy.txt filter ||id5-sync.com^
+  occurrances: 1
+- url: >-
+    https://fundingchoicesmessages.google.com/el/AGSKWxXAZ2AHRQ8ofxyNEmmq8m0JNOpQF_ueOAA_tfA4_MjkT8JVLWufphpeYrecRBwMlJ14IqueqJIa5-DpX2atq_ADN47wuq161M7JJKpAN91dAkVRwJUN8zNodVYdhxUkcp5ZhfjQuA==
+  query: null
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:24:29 GMT
+  stack:
+    - fileName: https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+      source: >-
+        requested from
+        https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 3
+- url: >-
+    https://fundingchoicesmessages.google.com/f/AGSKWxVgSW7IRXYfqX-Wti6d_CTqWdrqk-pjNDeX_WKTMcUZloISbcmATpiMIC66IH-Jh1tk1buEw6KM5lT9yMAo4f3fVKfLxPTi_XL7eRHRcV703zlwnaZmCd2RS2oCMC70RfvMagPueQ==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1Njg5MDY5LDc0NDAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly90aGVvbmlvbi5jb20vd2hpdGUtaG91c2UtZXZhY3VhdGVkLWFmdGVyLXRyYW5zLWFsYXJtLWdvZXMtb2ZmLTIvIixudWxsLFtbOCwicmctVFVSTzhEYnciXSxbOSwiZW4tR0IiXSxbMTksIjEiXSxbMjQsIiJdLFsyOSwiZmFsc2UiXV1d
+  query:
+    fccs: >-
+      W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1Njg5MDY5LDc0NDAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly90aGVvbmlvbi5jb20vd2hpdGUtaG91c2UtZXZhY3VhdGVkLWFmdGVyLXRyYW5zLWFsYXJtLWdvZXMtb2ZmLTIvIixudWxsLFtbOCwicmctVFVSTzhEYnciXSxbOSwiZW4tR0IiXSxbMTksIjEiXSxbMjQsIiJdLFsyOSwiZmFsc2UiXV1d
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:24:29 GMT
+  stack:
+    - fileName: https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+      source: >-
+        requested from
+        https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: https://id5-sync.com/g/v2/1016.json
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:29 GMT
+  stack:
+    - fileName: https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+      source: >-
+        requested from
+        https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+        and matched with easyprivacy.txt filter ||id5-sync.com^
+  occurrances: 1
+- url: https://www.youtube.com/generate_204?0xSL-A
+  query:
+    0xSL-A: null
+  filter: /generate_204?$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:30 GMT
+  stack:
+    - fileName: https://www.youtube.com/embed/kkt-s39bwWY?feature=oembed
+      source: >-
+        requested from https://www.youtube.com/embed/kkt-s39bwWY?feature=oembed
+        and matched with easyprivacy.txt filter /generate_204?$image
+  occurrances: 1
+- url: https://play.google.com/log?hasfast=true&authuser=0&format=json
+  query:
+    hasfast: true
+    authuser: 0
+    format: json
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:30 GMT
+  stack:
+    - fileName: https://www.youtube.com/embed/kkt-s39bwWY?feature=oembed
+      source: >-
+        requested from https://www.youtube.com/embed/kkt-s39bwWY?feature=oembed
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: https://ams-pageview-public.s3.amazonaws.com/1x1-pixel.png?id=de2ead89fb97
+  query:
+    id: de2ead89fb97
+  filter: '||ams-pageview-public.s3.amazonaws.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:30 GMT
+  stack:
+    - fileName: https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+      source: >-
+        requested from
+        https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/
+        and matched with easyprivacy.txt filter
+        ||ams-pageview-public.s3.amazonaws.com^
+  occurrances: 1
+- url: https://www.youtube.com/youtubei/v1/log_event?alt=json
+  query:
+    alt: json
+  filter: '||youtube.com/youtubei/v1/log_event?'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:32 GMT
+  stack:
+    - fileName: https://www.youtube.com/embed/kkt-s39bwWY?feature=oembed
+      source: >-
+        requested from https://www.youtube.com/embed/kkt-s39bwWY?feature=oembed
+        and matched with easyprivacy.txt filter
+        ||youtube.com/youtubei/v1/log_event?
+  occurrances: 1

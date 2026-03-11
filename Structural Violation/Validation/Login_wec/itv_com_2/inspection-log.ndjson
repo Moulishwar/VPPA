@@ -1,0 +1,21 @@
+{"level":"info","message":"No proxy configuration found.","timestamp":"2025-08-20T14:27:24.345Z"}
+{"level":"info","message":"Chromium called  with following options: ","timestamp":"2025-08-20T14:27:24.347Z"}
+{"level":"info","message":"Done: Creating puppeteer chrome session","timestamp":"2025-08-20T14:27:25.170Z"}
+{"level":"info","message":"Run testHttps","timestamp":"2025-08-20T14:27:25.171Z"}
+{"level":"info","message":"Done: Testing connection using testHttps and testSSL","timestamp":"2025-08-20T14:27:26.112Z"}
+{"level":"info","message":"browsing now to https://www.itv.com/news/2025-08-12/what-is-the-latest-drought-warning-and-what-does-it-mean-for-you","timestamp":"2025-08-20T14:27:26.113Z","type":"Browser"}
+{"level":"info","message":"LocalStorage filled with key(s) dummy for origin https://www.itv.com.","timestamp":"2025-08-20T14:27:26.898Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host itv.com with key Itv.Cid.","timestamp":"2025-08-20T14:27:27.669Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host itv.com with key Itv.Session.","timestamp":"2025-08-20T14:27:27.703Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cb_ls_test for origin https://www.itv.com.","timestamp":"2025-08-20T14:27:27.863Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cb_ls_test for origin https://www.itv.com.","timestamp":"2025-08-20T14:27:27.883Z"}
+{"level":"info","message":"Done: Loading page","timestamp":"2025-08-20T14:27:30.497Z"}
+{"level":"info","message":"Done: Collecting screenshots","timestamp":"2025-08-20T14:27:31.945Z"}
+{"level":"info","message":"Done: Collecting links","timestamp":"2025-08-20T14:27:31.960Z"}
+{"level":"info","message":"Done: Collecting forms","timestamp":"2025-08-20T14:27:31.963Z"}
+{"level":"info","message":"Done: Collecting cookies","timestamp":"2025-08-20T14:27:31.967Z"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T14:27:31.970Z","type":"Browser"}
+{"level":"info","message":"Done: Collecting local storage","timestamp":"2025-08-20T14:27:31.971Z"}
+{"level":"info","message":"Done: Collecting websocket log","timestamp":"2025-08-20T14:27:31.971Z"}
+{"level":"info","message":"Done: Browsing samples","timestamp":"2025-08-20T14:27:31.972Z"}
+{"level":"info","message":"Done: Ending session","timestamp":"2025-08-20T14:27:32.281Z"}

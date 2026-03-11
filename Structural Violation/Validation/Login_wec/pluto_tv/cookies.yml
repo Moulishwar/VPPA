@@ -1,0 +1,201 @@
+- name: dd_cookie_test_9113352d-4631-4ab5-9338-b2cada420ce9
+  domain: pluto.tv
+  path: /
+  value: test
+  expires: 2025-08-20T15:15:44.000Z
+  log:
+    stack:
+      - columnNumber: 2386
+        lineNumber: 2
+        fileName: https://pluto.tv/assets/bundle/6551.cc0158ee9c128fc5da57.js
+        functionName: u
+        source: '    at u (https://pluto.tv/assets/bundle/6551.cc0158ee9c128fc5da57.js:2:2386)'
+      - columnNumber: 2758
+        lineNumber: 2
+        fileName: https://pluto.tv/assets/bundle/6551.cc0158ee9c128fc5da57.js
+        functionName: p
+        source: '    at p (https://pluto.tv/assets/bundle/6551.cc0158ee9c128fc5da57.js:2:2758)'
+    type: Cookie.JS
+    location: https://pluto.tv/uk/hub/home#id=6888a2a9cb15389834e23d4a&type=movie
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: dd_cookie_test_475b0dcc-3cdd-4bc1-a9c9-8c9dc2989a05
+  domain: pluto.tv
+  path: /
+  value: test
+  expires: 2025-08-20T15:15:44.000Z
+  log:
+    stack:
+      - columnNumber: 2386
+        lineNumber: 2
+        fileName: https://pluto.tv/assets/bundle/6551.cc0158ee9c128fc5da57.js
+        functionName: u
+        source: '    at u (https://pluto.tv/assets/bundle/6551.cc0158ee9c128fc5da57.js:2:2386)'
+      - columnNumber: 2758
+        lineNumber: 2
+        fileName: https://pluto.tv/assets/bundle/6551.cc0158ee9c128fc5da57.js
+        functionName: p
+        source: '    at p (https://pluto.tv/assets/bundle/6551.cc0158ee9c128fc5da57.js:2:2758)'
+    type: Cookie.JS
+    location: https://pluto.tv/uk/hub/home#id=6888a2a9cb15389834e23d4a&type=movie
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: utag_main
+  value: >-
+    v_id:0198c80bf7a5001b4f72e642724c05069004306100590$_sn:1$_se:18$_ss:0$_st:1755704690682$ses_id:1755702884271%3Bexp-session$_pn:1%3Bexp-session
+  domain: pluto.tv
+  path: /
+  expires: 1787238890
+  size: 151
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:14:50.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 16
+        lineNumber: 448
+        fileName: https://tags.tiqcdn.com/utag/cbsi/pluto-tv/prod/utag.js
+        functionName: Object.SC
+        source: '    at Object.SC (https://tags.tiqcdn.com/utag/cbsi/pluto-tv/prod/utag.js:448:16)'
+      - columnNumber: 86
+        lineNumber: 431
+        fileName: https://tags.tiqcdn.com/utag/cbsi/pluto-tv/prod/utag.js
+        functionName: Object.RDses
+        source: '    at Object.RDses (https://tags.tiqcdn.com/utag/cbsi/pluto-tv/prod/utag.js:431:86)'
+    type: Cookie.JS
+    location: https://pluto.tv/uk/hub/home#id=6888a2a9cb15389834e23d4a&type=movie
+  firstPartyStorage: false
+- name: ptv-client-id
+  value: 9c7b2d27-15f2-4cfc-b39d-6896db201fbd
+  domain: pluto.tv
+  path: /
+  expires: 1787238884
+  size: 49
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:14:44.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 22857
+        lineNumber: 1
+        fileName: https://pluto.tv/assets/bundle/9496.4688af7a55765011126f.js
+        functionName: t.set
+        source: '    at t.set (https://pluto.tv/assets/bundle/9496.4688af7a55765011126f.js:1:22857)'
+      - columnNumber: 42292
+        lineNumber: 1
+        fileName: https://pluto.tv/assets/bundle/webapp-182f79bf.a568e775ec0c7b8b3881.js
+        functionName: c.setItem
+        source: '    at c.setItem (https://pluto.tv/assets/bundle/webapp-182f79bf.a568e775ec0c7b8b3881.js:1:42292)'
+    type: Cookie.JS
+    location: https://pluto.tv/uk/hub/home#id=6888a2a9cb15389834e23d4a&type=movie
+  firstPartyStorage: false
+- name: OTGPPConsent
+  value: >-
+    DBABMA~CQWcqAAQWcqAAAcABBENB4FgAAAAAEsAACiQAAAVLQDMFCqmhLB0lCoQOAIERCgrCBAgQBgAAkDZAAIkSQgQAgArMBgAIAQAAAAMgABBCgCAgCQABAoAIACAQACQADQABgAQCAQAACAACICgAAAAIAFBRBAAAAABAAsCAhBAhAIQCAIsKABgBBARABAAQAAAQAAAAYAAAAQAAAAAiAJBAAEAAAAAAQCAAAAACAQAAACAAAAAQAACAAAAAQAIAAgAAAAAAAAAAABAAAAA.YAAACWAAAAAA
+  domain: pluto.tv
+  path: /
+  expires: 1787238884
+  size: 304
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:14:44.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 22308
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202409.1.0/otBannerSdk.js
+        functionName: _t.setCookie
+        source: '    at _t.setCookie (https://cdn.cookielaw.org/scripttemplates/202409.1.0/otBannerSdk.js:7:22308)'
+      - columnNumber: 358828
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202409.1.0/otBannerSdk.js
+        functionName: ti.writeGppCookies
+        source: '    at ti.writeGppCookies (https://cdn.cookielaw.org/scripttemplates/202409.1.0/otBannerSdk.js:7:358828)'
+    type: Cookie.JS
+    location: https://pluto.tv/uk/hub/home#id=6888a2a9cb15389834e23d4a&type=movie
+  firstPartyStorage: false
+- name: OptanonConsent
+  value: >-
+    isGpcEnabled=0&datestamp=Wed+Aug+20+2025+16%3A14%3A44+GMT%2B0100+(British+Summer+Time)&version=202409.1.0&browserGpcFlag=0&isIABGlobal=false&identifierType=Cookie+Unique+Id&hosts=&genVendors=V16%3A0%2CV21%3A0%2CV10%3A0%2CV12%3A0%2CV20%3A0%2CV9%3A0%2CV15%3A0%2CV6%3A0%2CV8%3A0%2CV5%3A0%2CV7%3A0%2CV11%3A0%2C&consentId=bad5ad64-852e-44d2-92f9-f74c1a4fd191&interactionCount=0&isAnonUser=1&landingPath=https%3A%2F%2Fpluto.tv%2Fuk%2Fhub%2Fhome%23id%3D6888a2a9cb15389834e23d4a%26type%3Dmovie&GPPCookiesCount=1&groups=1%3A1%2C2%3A0%2C3%3A0%2C4%3A0%2C5%3A0
+  domain: pluto.tv
+  path: /
+  expires: 1787238884
+  size: 562
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:14:44.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 22308
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202409.1.0/otBannerSdk.js
+        functionName: _t.setCookie
+        source: '    at _t.setCookie (https://cdn.cookielaw.org/scripttemplates/202409.1.0/otBannerSdk.js:7:22308)'
+      - columnNumber: 20588
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202409.1.0/otBannerSdk.js
+        functionName: _t.writeCookieParam
+        source: '    at _t.writeCookieParam (https://cdn.cookielaw.org/scripttemplates/202409.1.0/otBannerSdk.js:7:20588)'
+    type: Cookie.JS
+    location: https://pluto.tv/uk/hub/home#id=6888a2a9cb15389834e23d4a&type=movie
+  firstPartyStorage: false
+- name: _dd_s
+  value: rum=0&expire=1755703784233&logs=0
+  domain: pluto.tv
+  path: /
+  expires: 1755703790
+  size: 38
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:29:50.000Z
+  expiresDays: 0.01
+  log:
+    stack:
+      - columnNumber: 2386
+        lineNumber: 2
+        fileName: https://pluto.tv/assets/bundle/6551.cc0158ee9c128fc5da57.js
+        functionName: u
+        source: '    at u (https://pluto.tv/assets/bundle/6551.cc0158ee9c128fc5da57.js:2:2386)'
+      - columnNumber: 21301
+        lineNumber: 2
+        fileName: https://pluto.tv/assets/bundle/6551.cc0158ee9c128fc5da57.js
+        functionName: F.t.type.h.persistSession
+        source: '    at F.t.type.h.persistSession (https://pluto.tv/assets/bundle/6551.cc0158ee9c128fc5da57.js:2:21301)'
+    type: Cookie.JS
+    location: https://pluto.tv/uk/hub/home#id=6888a2a9cb15389834e23d4a&type=movie
+  firstPartyStorage: false

@@ -1,0 +1,375 @@
+- url: >-
+    https://cdn.cookielaw.org/consent/82089dfe-410c-4e1b-a7f9-698174b62a86/OtAutoBlock.js
+  query: null
+  filter: /OtAutoBlock.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:37 GMT
+  stack:
+    - fileName: >-
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+      source: >-
+        requested from
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+        and matched with easyprivacy.txt filter /OtAutoBlock.js
+  occurrances: 1
+- url: https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location/dnsfeed
+  query: null
+  filter: '||onetrust.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:12:37 GMT
+  stack:
+    - fileName: >-
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+      source: >-
+        requested from
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+        and matched with fanboy-annoyance.txt filter ||onetrust.com^$third-party
+  occurrances: 1
+- url: https://www.googletagmanager.com/gtm.js?id=GTM-MVD397M
+  query:
+    id: GTM-MVD397M
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:37 GMT
+  stack:
+    - fileName: >-
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+      source: >-
+        requested from
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://cdn.piano.io/api/tinypass.min.js
+  query: null
+  filter: >-
+    ||piano.io^$domain=bbcgoodfood.com|billboard.com|nationalobserver.com|npr.org|rawstory.com|refinery29.com|rollingstone.com|sifted.eu|thedailybeast.com|theintercept.com|thenation.com|wwd.com
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:12:37 GMT
+  stack:
+    - fileName: >-
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+      source: >-
+        requested from
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+        and matched with fanboy-annoyance.txt filter
+        ||piano.io^$domain=bbcgoodfood.com|billboard.com|nationalobserver.com|npr.org|rawstory.com|refinery29.com|rollingstone.com|sifted.eu|thedailybeast.com|theintercept.com|thenation.com|wwd.com
+  occurrances: 1
+- url: https://s.go-mpulse.net/boomerang/MBVDT-3L9KY-36ZMJ-SPSAR-JR833
+  query: null
+  filter: '||go-mpulse.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:37 GMT
+  stack:
+    - fileName: >-
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+      source: >-
+        requested from
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+        and matched with easyprivacy.txt filter ||go-mpulse.net^
+  occurrances: 1
+- url: https://script.crazyegg.com/pages/scripts/0127/0462.js
+  query: null
+  filter: '||crazyegg.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:37 GMT
+  stack:
+    - fileName: >-
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+      source: >-
+        requested from
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+        and matched with easyprivacy.txt filter ||crazyegg.com^$third-party
+  occurrances: 1
+- url: >-
+    https://script.crazyegg.com/pages/data-scripts/0127/0462/site/www.npr.org.json?t=1
+  query:
+    t: 1
+  filter: '||crazyegg.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:38 GMT
+  stack:
+    - fileName: >-
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+      source: >-
+        requested from
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+        and matched with easyprivacy.txt filter ||crazyegg.com^$third-party
+  occurrances: 1
+- url: >-
+    https://script.crazyegg.com/pages/versioned/common-scripts/3de1523d84f0813a40597871762c910b.js
+  query: null
+  filter: '||crazyegg.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:38 GMT
+  stack:
+    - fileName: >-
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+      source: >-
+        requested from
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+        and matched with easyprivacy.txt filter ||crazyegg.com^$third-party
+  occurrances: 1
+- url: >-
+    https://api.permutive.com/ctx/v1/segment?k=12730e07-f09d-4a69-93da-99b43983b663
+  query:
+    k: 12730e07-f09d-4a69-93da-99b43983b663
+  filter: '||permutive.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:38 GMT
+  stack:
+    - fileName: >-
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+      source: >-
+        requested from
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+        and matched with easyprivacy.txt filter ||permutive.com^$third-party
+  occurrances: 1
+- url: >-
+    https://script.crazyegg.com/pages/data-scripts/0127/0462/sampling/www.npr.org.json?t=1
+  query:
+    t: 1
+  filter: '||crazyegg.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:38 GMT
+  stack:
+    - fileName: >-
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+      source: >-
+        requested from
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+        and matched with easyprivacy.txt filter ||crazyegg.com^$third-party
+  occurrances: 1
+- url: https://cdn.cxense.com/cx.cce.js
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:38 GMT
+  stack:
+    - fileName: >-
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+      source: >-
+        requested from
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: https://c2.piano.io/xbuilder/experience/execute?aid=9ENxKQ58pu
+  query:
+    aid: 9ENxKQ58pu
+  filter: >-
+    ||piano.io^$domain=bbcgoodfood.com|billboard.com|nationalobserver.com|npr.org|rawstory.com|refinery29.com|rollingstone.com|sifted.eu|thedailybeast.com|theintercept.com|thenation.com|wwd.com
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:12:38 GMT
+  stack:
+    - fileName: >-
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+      source: >-
+        requested from
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+        and matched with fanboy-annoyance.txt filter
+        ||piano.io^$domain=bbcgoodfood.com|billboard.com|nationalobserver.com|npr.org|rawstory.com|refinery29.com|rollingstone.com|sifted.eu|thedailybeast.com|theintercept.com|thenation.com|wwd.com
+  occurrances: 2
+- url: >-
+    https://prd.jwpltx.com/v1/jwplayer6/ping.gif?h=-156975896&e=e&n=7630030681170925&abc=0&aid=yQ6kDC3dEein9xKCk4Wcgw&amp=0&at=1&c=1&ccp=0&cp=0&d=0&eb=0&ed=6&emi=c2jeot1acg1z&i=0&id=B5zAq1lb&lid=1a2n7j8trw9s&lsa=set&mt=0&pbd=1&pbr=1&pgi=1473tms12trj&ph=0&pii=0&pl=366&plc=1&pli=1vd1m8qwxy6g&pp=hlsjs&prc=1&ps=4&pss=1&pt=Video%3A%20Watch%20David%20Crosby%20Play%20The%20Tiny%20Desk%20%3A%20NPR&pu=https%3A%2F%2Fwww.npr.org%2F2019%2F08%2F07%2F748289553%2Fdavid-crosby-the-lighthouse-band-tiny-desk-concert&pv=8.20.10&pyc=0&s=1&sdk=0&stc=1&stpe=0&tv=4.0.9&vb=1&vi=0.94&vl=90&wd=650&ab=1&cae=0&cb=0&cdid=jwPlayer748315256&cme=0&dd=1&flc=0&fv=&ga=0&lng=en&mk=hls&mu=https%3A%2F%2Fcdn.jwplayer.com%2Fmanifests%2FB5zAq1lb.m3u8&pbc=0&pd=2&pdr=&plng=en&plt=1250&pni=0&po=0&pogt=David%20Crosby%20%26%20The%20Lighthouse%20Band%3A%20Tiny%20Desk%20Concert&sn=%7B%22name%22%3A%22npr%22%2C%22url%22%3A%22https%3A%2F%2Fprod-eks-static-assets.npr.org%2Fstatic%2Fjavascript%2Fjwplayer%2Fskins%2Fnpr.css%22%7D&sp=0&st=260&sa=1755702758831
+  query:
+    h: -156975896
+    e: e
+    'n': 7630030681170925
+    abc: 0
+    aid: yQ6kDC3dEein9xKCk4Wcgw
+    amp: 0
+    at: 1
+    c: 1
+    ccp: 0
+    cp: 0
+    d: 0
+    eb: 0
+    ed: 6
+    emi: c2jeot1acg1z
+    i: 0
+    id: B5zAq1lb
+    lid: 1a2n7j8trw9s
+    lsa: set
+    mt: 0
+    pbd: 1
+    pbr: 1
+    pgi: 1473tms12trj
+    ph: 0
+    pii: 0
+    pl: 366
+    plc: 1
+    pli: 1vd1m8qwxy6g
+    pp: hlsjs
+    prc: 1
+    ps: 4
+    pss: 1
+    pt: 'Video: Watch David Crosby Play The Tiny Desk : NPR'
+    pu: >-
+      https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+    pv: 8.20.10
+    pyc: 0
+    s: 1
+    sdk: 0
+    stc: 1
+    stpe: 0
+    tv: 4.0.9
+    vb: 1
+    vi: 0.94
+    vl: 90
+    wd: 650
+    ab: 1
+    cae: 0
+    cb: 0
+    cdid: jwPlayer748315256
+    cme: 0
+    dd: 1
+    flc: 0
+    fv: ''
+    ga: 0
+    lng: en
+    mk: hls
+    mu: https://cdn.jwplayer.com/manifests/B5zAq1lb.m3u8
+    pbc: 0
+    pd: 2
+    pdr: ''
+    plng: en
+    plt: 1250
+    pni: 0
+    po: 0
+    pogt: 'David Crosby & The Lighthouse Band: Tiny Desk Concert'
+    sn:
+      name: npr
+      url: >-
+        https://prod-eks-static-assets.npr.org/static/javascript/jwplayer/skins/npr.css
+    sp: 0
+    st: 260
+    sa: 1755702758831
+  filter: /ping.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:38 GMT
+  stack:
+    - fileName: >-
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+      source: >-
+        requested from
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+        and matched with easyprivacy.txt filter /ping.gif?
+  occurrances: 1
+- url: https://cdn.cxense.com/cx.js
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:38 GMT
+  stack:
+    - fileName: >-
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+      source: >-
+        requested from
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: >-
+    https://c2.piano.io/api/v3/composer/logExecutionStats?aid=9ENxKQ58pu&items=%5B%7B%22mId%22%3A%22timer348FZPD48FS86%22%2C%22eId%22%3A%22EXTKYVSL30HO%22%2C%22eV%22%3A1%2C%22eeId%22%3A%221805am00c4-000036681868ueq0v1gifhkqn4%22%7D%2C%7B%22mId%22%3A%22nonSiteAction2ALMR5E4OM2X430%22%2C%22eId%22%3A%22EXTKYVSL30HO%22%2C%22eV%22%3A1%2C%22eeId%22%3A%221805am00c4-000036681868ueq0v1gifhkqn4%22%7D%5D&execution_stats_context=%7Bkpdx%7DAAABFRe-d0r1BgoAEhBtZWs0M2FtM216dXVrbXA1GhIAw3N5cHdqeTc0IhJ2LSYA815ibnBveHFoYWIqaU1vemlsbGEvNS4wIChYMTE7IExpbnV4IHg4Nl82NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCxsaWtlIEdlY2tvKSBDaHJvbWUvMTI2LjAuNjQ3OC4xMjYgU2FmYXJpNwChMgQIABACMgQIAQYAEQIGABEDBgARBAYAEQUGABEGBgDzGAcQAjoGCAASAkFNOgYIARICQUQ6BggCEgJDUDoGCAMSAlBSOgYIBAgAEwUIANAGEgJBRDoGCAcSAkRM&ts=1755702760980&source=rootTimer184
+  query:
+    aid: 9ENxKQ58pu
+    items:
+      - mId: timer348FZPD48FS86
+        eId: EXTKYVSL30HO
+        eV: 1
+        eeId: 1805am00c4-000036681868ueq0v1gifhkqn4
+      - mId: nonSiteAction2ALMR5E4OM2X430
+        eId: EXTKYVSL30HO
+        eV: 1
+        eeId: 1805am00c4-000036681868ueq0v1gifhkqn4
+    execution_stats_context: >-
+      {kpdx}AAABFRe-d0r1BgoAEhBtZWs0M2FtM216dXVrbXA1GhIAw3N5cHdqeTc0IhJ2LSYA815ibnBveHFoYWIqaU1vemlsbGEvNS4wIChYMTE7IExpbnV4IHg4Nl82NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCxsaWtlIEdlY2tvKSBDaHJvbWUvMTI2LjAuNjQ3OC4xMjYgU2FmYXJpNwChMgQIABACMgQIAQYAEQIGABEDBgARBAYAEQUGABEGBgDzGAcQAjoGCAASAkFNOgYIARICQUQ6BggCEgJDUDoGCAMSAlBSOgYIBAgAEwUIANAGEgJBRDoGCAcSAkRM
+    ts: 1755702760980
+    source: rootTimer184
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:40 GMT
+  stack:
+    - fileName: >-
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+      source: >-
+        requested from
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 2
+- url: >-
+    https://buy.tinypass.com/api/v3/anon/assets/sdk-runtime-config.js?aid=9ENxKQ58pu
+  query:
+    aid: 9ENxKQ58pu
+  filter: >-
+    ||tinypass.com^$domain=bbcgoodfood.com|billboard.com|nationalobserver.com|npr.org|rawstory.com|refinery29.com|rollingstone.com|sifted.eu|thedailybeast.com|theintercept.com|thenation.com|wwd.com
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:12:41 GMT
+  stack:
+    - fileName: >-
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+      source: >-
+        requested from
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+        and matched with fanboy-annoyance.txt filter
+        ||tinypass.com^$domain=bbcgoodfood.com|billboard.com|nationalobserver.com|npr.org|rawstory.com|refinery29.com|rollingstone.com|sifted.eu|thedailybeast.com|theintercept.com|thenation.com|wwd.com
+  occurrances: 1
+- url: >-
+    https://buy.tinypass.com/api/v3/anon/template/loadTemplateContext?aid=9ENxKQ58pu
+  query:
+    aid: 9ENxKQ58pu
+  filter: >-
+    ||tinypass.com^$domain=bbcgoodfood.com|billboard.com|nationalobserver.com|npr.org|rawstory.com|refinery29.com|rollingstone.com|sifted.eu|thedailybeast.com|theintercept.com|thenation.com|wwd.com
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:12:42 GMT
+  stack:
+    - fileName: >-
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+      source: >-
+        requested from
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+        and matched with fanboy-annoyance.txt filter
+        ||tinypass.com^$domain=bbcgoodfood.com|billboard.com|nationalobserver.com|npr.org|rawstory.com|refinery29.com|rollingstone.com|sifted.eu|thedailybeast.com|theintercept.com|thenation.com|wwd.com
+  occurrances: 2
+- url: >-
+    https://buy.tinypass.com/checkout/template/cacheableShow.html?aid=9ENxKQ58pu&templateId=OTFIJSDGM533&templateVariantId=OTVMGCUD1C0IJ&offerId=fakeOfferId&experienceId=EX88MX45B98K&iframeId=offer_a6487c45af875573f372-0&displayMode=inline&pianoIdUrl=https%3A%2F%2Fid.tinypass.com%2Fid%2F&widget=template&url=https%3A%2F%2Fwww.npr.org%2F2019%2F08%2F07%2F748289553%2Fdavid-crosby-the-lighthouse-band-tiny-desk-concert
+  query:
+    aid: 9ENxKQ58pu
+    templateId: OTFIJSDGM533
+    templateVariantId: OTVMGCUD1C0IJ
+    offerId: fakeOfferId
+    experienceId: EX88MX45B98K
+    iframeId: offer_a6487c45af875573f372-0
+    displayMode: inline
+    pianoIdUrl: https://id.tinypass.com/id/
+    widget: template
+    url: >-
+      https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+  filter: >-
+    ||tinypass.com^$domain=bbcgoodfood.com|billboard.com|nationalobserver.com|npr.org|rawstory.com|refinery29.com|rollingstone.com|sifted.eu|thedailybeast.com|theintercept.com|thenation.com|wwd.com
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:12:42 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with fanboy-annoyance.txt
+        filter
+        ||tinypass.com^$domain=bbcgoodfood.com|billboard.com|nationalobserver.com|npr.org|rawstory.com|refinery29.com|rollingstone.com|sifted.eu|thedailybeast.com|theintercept.com|thenation.com|wwd.com
+  occurrances: 2
+- url: >-
+    https://comcluster.cxense.com/Repo/rep.gif?con=y&loc=https%3A%2F%2Fwww.npr.org%2F2019%2F08%2F07%2F748289553%2Fdavid-crosby-the-lighthouse-band-tiny-desk-concert&sid=4730272259874493122&rnd=mek43am3sypwjy74
+  query:
+    con: 'y'
+    loc: >-
+      https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+    sid: 4730272259874493000
+    rnd: mek43am3sypwjy74
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:43 GMT
+  stack:
+    - fileName: >-
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+      source: >-
+        requested from
+        https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1

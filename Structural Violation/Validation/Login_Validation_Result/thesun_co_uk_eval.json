@@ -1,0 +1,158 @@
+{
+  "url": "https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/",
+  "site_name": "thesun_co_uk",
+  "analysis_timestamp": "2025-08-20T16:27:54.083750",
+  "tracking_domains": {
+    "detected_domains": 24,
+    "wec_domains": 17,
+    "overlap": 13,
+    "detected_unique": 11,
+    "wec_unique": 4,
+    "overlap_rate": 46.42857142857143,
+    "detected_overlap": 54.166666666666664,
+    "wec_overlap": 76.47058823529412,
+    "coverage_score": 45.83333333333333,
+    "missing_rate": 23.52941176470588,
+    "overlap_domains": [
+      "uk-script.dotmetrics.net",
+      "bam.nr-data.net",
+      "js-agent.newrelic.com",
+      "cdn.parsely.com",
+      "www.googletagmanager.com",
+      "r.skimresources.com",
+      "metrics.brightcove.com",
+      "sb.scorecardresearch.com",
+      "s.skimresources.com",
+      "region1.google-analytics.com",
+      "rm-script.dotmetrics.net",
+      "t.skimresources.com",
+      "p.skimresources.com"
+    ],
+    "detected_unique_domains": [
+      "pagead2.googlesyndication.com",
+      "edge.api.brightcove.com",
+      "s0.2mdn.net",
+      "p1.parsely.com",
+      "scripts.webcontentassessor.com",
+      "client.aps.amazon-adsystem.com",
+      "cdn.onesignal.com",
+      "api.onesignal.com",
+      "imasdk.googleapis.com",
+      "config.aps.amazon-adsystem.com",
+      "tags.tiqcdn.com"
+    ],
+    "wec_unique_domains": [
+      "pac.thesun.co.uk",
+      "cmp.cdn.thesun.co.uk",
+      "sac.thesun.co.uk",
+      "commercial-analytics-collector.news.co.uk"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 22,
+    "wec_cookies": 25,
+    "overlap": 17,
+    "detected_unique": 5,
+    "wec_unique": 8,
+    "overlap_rate": 56.666666666666664,
+    "detected_overlap": 77.27272727272727,
+    "wec_overlap": 68.0,
+    "coverage_score": 22.727272727272727,
+    "missing_rate": 32.0,
+    "overlap_cookies": [
+      "_sp_su",
+      "nukt_lv",
+      "nukt_mem",
+      "utag_main__ss",
+      "utag_main__se",
+      "_parsely_slot_click",
+      "parsely_uuid",
+      "utag_main__st",
+      "_nuk_sp_ses.9caf",
+      "cookies.js_dtest",
+      "_parsely_visitor",
+      "utag_main__sn",
+      "_parsely_session",
+      "utag_main__pn",
+      "_nuk_sp_id.9caf",
+      "utag_main_ses_id",
+      "utag_main_v_id"
+    ],
+    "detected_unique_cookies": [
+      "_scor_uid",
+      "QSI_HistorySession",
+      "OptanonAlertBoxClosed",
+      "utag_main",
+      "OptanonConsent"
+    ],
+    "wec_unique_cookies": [
+      "_ngn_pb_p",
+      "nuPixelAppSession",
+      "_nuk_sp_id_",
+      "nuPixelApp",
+      "__cf_bm",
+      "rc_id2",
+      "rc_id1",
+      "nuk_customer_country_code"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 14,
+    "wec_storage": 13,
+    "overlap": 11,
+    "detected_unique": 3,
+    "wec_unique": 2,
+    "overlap_rate": 68.75,
+    "detected_overlap": 78.57142857142857,
+    "wec_overlap": 84.61538461538461,
+    "coverage_score": 21.428571428571427,
+    "missing_rate": 15.384615384615385,
+    "overlap_storage": [
+      "_sp_non_keyed_local_state",
+      "snowplowOutQueue_nukNewsIdSnowplow__ncg_nuk__post2.expires",
+      "nuktPermutiveIdentity",
+      "nuk-client-persisted-state",
+      "_sp_user_consent_5048",
+      "uPV_log",
+      "NRBA_SESSION",
+      "snowplowOutQueue_nukNewsIdSnowplow__ncg_nuk__post2",
+      "_sp_local_state",
+      "user",
+      "os_pageViews"
+    ],
+    "detected_unique_storage": [
+      "bc-managed-release-choice-7.36.1_7.37.1",
+      "onesignal-notification-prompt",
+      "modernizr"
+    ],
+    "wec_unique_storage": [
+      "pStore-_parsely_session",
+      "pStore-_parsely_visitor"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 119,
+      "earliest_timestamp": 1755120995732,
+      "latest_timestamp": 1755121087860
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 54.166666666666664,
+    "tracking_coverage": 45.83333333333333,
+    "tracking_missing": 23.52941176470588,
+    "cookie_overlap": 77.27272727272727,
+    "cookie_coverage": 22.727272727272727,
+    "cookie_missing": 32.0,
+    "storage_overlap": 78.57142857142857,
+    "storage_coverage": 21.428571428571427,
+    "storage_missing": 15.384615384615385,
+    "total_overlap_rate": 70.0036075036075,
+    "total_coverage_rate": 29.9963924963925,
+    "total_missing_rate": 23.638009049773757
+  }
+}

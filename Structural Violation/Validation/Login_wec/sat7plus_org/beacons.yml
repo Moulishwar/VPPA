@@ -1,0 +1,391 @@
+- url: https://www.googletagmanager.com/gtm.js?id=GTM-WCG6J4B
+  query:
+    id: GTM-WCG6J4B
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:01 GMT
+  stack:
+    - fileName: https://sat7plus.org/episode/18536?continue=2
+      source: >-
+        requested from https://sat7plus.org/episode/18536?continue=2 and matched
+        with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: >-
+    https://www.googletagmanager.com/gtag/js?id=G-C34NGEVKVG&cx=c&gtm=45He58i1v841320593za200
+  query:
+    id: G-C34NGEVKVG
+    cx: c
+    gtm: 45He58i1v841320593za200
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:02 GMT
+  stack:
+    - fileName: https://sat7plus.org/episode/18536?continue=2
+      source: >-
+        requested from https://sat7plus.org/episode/18536?continue=2 and matched
+        with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 2
+- url: https://connect.facebook.net/en_US/fbevents.js
+  query: null
+  filter: /fbevents.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:02 GMT
+  stack:
+    - fileName: https://sat7plus.org/episode/18536?continue=2
+      source: >-
+        requested from https://sat7plus.org/episode/18536?continue=2 and matched
+        with easyprivacy.txt filter /fbevents.js
+  occurrances: 1
+- url: https://www.clarity.ms/tag/ll6be6f8jn?ref=gtm2
+  query:
+    ref: gtm2
+  filter: '||clarity.ms^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:02 GMT
+  stack:
+    - fileName: https://sat7plus.org/episode/18536?continue=2
+      source: >-
+        requested from https://sat7plus.org/episode/18536?continue=2 and matched
+        with easyprivacy.txt filter ||clarity.ms^
+  occurrances: 1
+- url: >-
+    https://www.googletagmanager.com/gtag/destination?id=AW-393571334&cx=c&gtm=45je58i1v9116239300za200zb841320593
+  query:
+    id: AW-393571334
+    cx: c
+    gtm: 45je58i1v9116239300za200zb841320593
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:02 GMT
+  stack:
+    - fileName: https://sat7plus.org/episode/18536?continue=2
+      source: >-
+        requested from https://sat7plus.org/episode/18536?continue=2 and matched
+        with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: >-
+    https://region1.analytics.google.com/g/collect?v=2&tid=G-C34NGEVKVG&gtm=45je58i1v9116239300z8841320593za200zb841320593zd841320593&_p=1755703261491&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527906~104528500~104684208~104684211~104948813&cid=1882362908.1755703263&ecid=1750269388&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=&ec_mode=a&_prs=wg&_s=1&sid=1755703262&sct=1&seg=0&dl=https%3A%2F%2Fsat7plus.org%2Fepisode%2F18536%3Fcontinue%3D2&dt=&en=page_view&_fv=2&_nsi=1&_ss=1&tfd=2088
+  query:
+    v: 2
+    tid: G-C34NGEVKVG
+    gtm: 45je58i1v9116239300z8841320593za200zb841320593zd841320593
+    _p: 1755703261491
+    _gaz: 1
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    dma: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527906~104528500~104684208~104684211~104948813
+    cid: 1882362908.1755702
+    ecid: 1750269388
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: ''
+    ec_mode: a
+    _prs: wg
+    _s: 1
+    sid: 1755703262
+    sct: 1
+    seg: 0
+    dl: https://sat7plus.org/episode/18536?continue=2
+    dt: ''
+    en: page_view
+    _fv: 2
+    _nsi: 1
+    _ss: 1
+    tfd: 2088
+  filter: '||analytics.google.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:02 GMT
+  stack:
+    - fileName: https://sat7plus.org/episode/18536?continue=2
+      source: >-
+        requested from https://sat7plus.org/episode/18536?continue=2 and matched
+        with easyprivacy.txt filter ||analytics.google.com^$third-party
+  occurrances: 2
+- url: >-
+    https://stats.g.doubleclick.net/g/collect?v=2&tid=G-C34NGEVKVG&cid=1882362908.1755703263&gtm=45je58i1v9116239300z8841320593za200zb841320593zd841320593&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=101509157~103116026~103200004~103233427~104527906~104528500~104684208~104684211~104948813
+  query:
+    v: 2
+    tid: G-C34NGEVKVG
+    cid: 1882362908.1755702
+    gtm: 45je58i1v9116239300z8841320593za200zb841320593zd841320593
+    aip: 1
+    dma: 0
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    frm: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527906~104528500~104684208~104684211~104948813
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:02 GMT
+  stack:
+    - fileName: https://sat7plus.org/episode/18536?continue=2
+      source: >-
+        requested from https://sat7plus.org/episode/18536?continue=2 and matched
+        with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://connect.facebook.net/signals/config/493484071675466?v=2.9.225&r=stable&domain=sat7plus.org&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137
+  query:
+    v: 2.9.225
+    r: stable
+    domain: sat7plus.org
+    hme: 3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8
+    ex_m: >-
+      84,145,126,18,119,59,40,120,65,58,133,73,13,83,26,114,105,63,66,113,130,92,135,7,3,4,6,5,2,74,82,136,210,157,53,215,212,213,46,172,25,62,219,218,160,28,52,8,55,78,79,80,85,109,27,24,112,108,107,127,64,129,128,42,110,51,102,12,132,37,201,203,167,21,22,23,15,16,36,33,34,69,75,77,90,118,121,38,91,19,17,96,60,31,123,122,124,115,20,30,50,89,131,29,182,153,259,199,143,185,178,87,111,68,100,45,39,98,99,104,49,14,106,97,56,41,93,44,47,0,81,134,1,103,11,101,9,48,76,54,125,57,95,72,71,43,116,70,67,61,94,86,35,117,32,88,10,137
+  filter: '||connect.facebook.net/signals/$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:02 GMT
+  stack:
+    - fileName: https://sat7plus.org/episode/18536?continue=2
+      source: >-
+        requested from https://sat7plus.org/episode/18536?continue=2 and matched
+        with easyprivacy.txt filter ||connect.facebook.net/signals/$third-party
+  occurrances: 1
+- url: https://scripts.clarity.ms/0.8.25/clarity.js
+  query: null
+  filter: '||clarity.ms^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:02 GMT
+  stack:
+    - fileName: https://sat7plus.org/episode/18536?continue=2
+      source: >-
+        requested from https://sat7plus.org/episode/18536?continue=2 and matched
+        with easyprivacy.txt filter ||clarity.ms^
+  occurrances: 1
+- url: https://c.clarity.ms/c.gif
+  query: null
+  filter: '||clarity.ms^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:02 GMT
+  stack:
+    - fileName: https://sat7plus.org/episode/18536?continue=2
+      source: >-
+        requested from https://sat7plus.org/episode/18536?continue=2 and matched
+        with easyprivacy.txt filter ||clarity.ms^
+  occurrances: 2
+- url: >-
+    https://www.googletagmanager.com/static/service_worker/5840/sw_iframe.html?origin=https%3A%2F%2Fsat7plus.org
+  query:
+    origin: https://sat7plus.org
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:02 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||googletagmanager.com^
+  occurrances: 1
+- url: >-
+    https://connect.facebook.net/signals/config/775899897558599?v=2.9.225&r=stable&domain=sat7plus.org&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137%2C225%2C224%2C226%2C231%2C232%2C233%2C229%2C221%2C159%2C161%2C197%2C220%2C222%2C261%2C200%2C146%2C190%2C174%2C155%2C258%2C140%2C152%2C163%2C147%2C180%2C154%2C211%2C138%2C168%2C188
+  query:
+    v: 2.9.225
+    r: stable
+    domain: sat7plus.org
+    hme: 3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8
+    ex_m: >-
+      84,145,126,18,119,59,40,120,65,58,133,73,13,83,26,114,105,63,66,113,130,92,135,7,3,4,6,5,2,74,82,136,210,157,53,215,212,213,46,172,25,62,219,218,160,28,52,8,55,78,79,80,85,109,27,24,112,108,107,127,64,129,128,42,110,51,102,12,132,37,201,203,167,21,22,23,15,16,36,33,34,69,75,77,90,118,121,38,91,19,17,96,60,31,123,122,124,115,20,30,50,89,131,29,182,153,259,199,143,185,178,87,111,68,100,45,39,98,99,104,49,14,106,97,56,41,93,44,47,0,81,134,1,103,11,101,9,48,76,54,125,57,95,72,71,43,116,70,67,61,94,86,35,117,32,88,10,137,225,224,226,231,232,233,229,221,159,161,197,220,222,261,200,146,190,174,155,258,140,152,163,147,180,154,211,138,168,188
+  filter: '||connect.facebook.net/signals/$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:03 GMT
+  stack:
+    - fileName: https://sat7plus.org/episode/18536?continue=2
+      source: >-
+        requested from https://sat7plus.org/episode/18536?continue=2 and matched
+        with easyprivacy.txt filter ||connect.facebook.net/signals/$third-party
+  occurrances: 1
+- url: >-
+    https://www.facebook.com/tr/?id=493484071675466&ev=PageView&dl=https%3A%2F%2Fsat7plus.org%2Fepisode%2F18536%3Fcontinue%3D2&rl=&if=false&ts=1755703263190&sw=800&sh=600&v=2.9.225&r=stable&a=tmgoogletagmanager&ec=0&o=4126&fbp=fb.1.1755703263185.551170620582792903&cs_est=true&ler=empty&pmd[title]=&plt=647.8000000119209&it=1755703262938&coo=false&cdl=&rqm=GET
+  query:
+    id: 493484071675466
+    ev: PageView
+    dl: https://sat7plus.org/episode/18536?continue=2
+    rl: ''
+    if: false
+    ts: 1755703263190
+    sw: 800
+    sh: 600
+    v: 2.9.225
+    r: stable
+    a: tmgoogletagmanager
+    ec: 0
+    o: 4126
+    fbp: fb.1.1755703263185.551170620582792903
+    cs_est: true
+    ler: empty
+    pmd[title]: ''
+    plt: 647.8000000119209
+    it: 1755703262938
+    coo: false
+    cdl: ''
+    rqm: GET
+  filter: .facebook.com/tr/$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:03 GMT
+  stack:
+    - fileName: https://sat7plus.org/episode/18536?continue=2
+      source: >-
+        requested from https://sat7plus.org/episode/18536?continue=2 and matched
+        with easyprivacy.txt filter .facebook.com/tr/$image
+  occurrances: 3
+- url: >-
+    https://www.facebook.com/privacy_sandbox/pixel/register/trigger/?id=493484071675466&ev=PageView&dl=https%3A%2F%2Fsat7plus.org%2Fepisode%2F18536%3Fcontinue%3D2&rl=&if=false&ts=1755703263190&sw=800&sh=600&v=2.9.225&r=stable&a=tmgoogletagmanager&ec=0&o=4126&fbp=fb.1.1755703263185.551170620582792903&cs_est=true&ler=empty&pmd[title]=&plt=647.8000000119209&it=1755703262938&coo=false&cdl=&rqm=FGET
+  query:
+    id: 493484071675466
+    ev: PageView
+    dl: https://sat7plus.org/episode/18536?continue=2
+    rl: ''
+    if: false
+    ts: 1755703263190
+    sw: 800
+    sh: 600
+    v: 2.9.225
+    r: stable
+    a: tmgoogletagmanager
+    ec: 0
+    o: 4126
+    fbp: fb.1.1755703263185.551170620582792903
+    cs_est: true
+    ler: empty
+    pmd[title]: ''
+    plt: 647.8000000119209
+    it: 1755703262938
+    coo: false
+    cdl: ''
+    rqm: FGET
+  filter: '&ev=PageView&'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:03 GMT
+  stack:
+    - fileName: https://sat7plus.org/episode/18536?continue=2
+      source: >-
+        requested from https://sat7plus.org/episode/18536?continue=2 and matched
+        with easyprivacy.txt filter &ev=PageView&
+  occurrances: 3
+- url: >-
+    https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=7615451DF18E47F5843CAF87F302BF2A&RedC=c.clarity.ms&MXFR=2B66770C690A6C29056961426D0A62E6
+  query:
+    ctsa: mr
+    CtsSyncId: 7615451DF18E47F5843CAF87F302BF2A
+    RedC: c.clarity.ms
+    MXFR: 2B66770C690A6C29056961426D0A62E6
+  filter: /c.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:03 GMT
+  stack:
+    - fileName: https://sat7plus.org/episode/18536?continue=2
+      source: >-
+        requested from https://sat7plus.org/episode/18536?continue=2 and matched
+        with easyprivacy.txt filter /c.gif?
+  occurrances: 1
+- url: https://s.clarity.ms/collect
+  query: null
+  filter: '||clarity.ms^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:03 GMT
+  stack:
+    - fileName: https://sat7plus.org/episode/18536?continue=2
+      source: >-
+        requested from https://sat7plus.org/episode/18536?continue=2 and matched
+        with easyprivacy.txt filter ||clarity.ms^
+  occurrances: 3
+- url: https://web-sdk.smartlook.com/recorder.js
+  query: null
+  filter: '||smartlook.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:06 GMT
+  stack:
+    - fileName: https://sat7plus.org/episode/18536?continue=2
+      source: >-
+        requested from https://sat7plus.org/episode/18536?continue=2 and matched
+        with easyprivacy.txt filter ||smartlook.com^$third-party
+  occurrances: 1
+- url: >-
+    https://connect.facebook.net/signals/config/1268273680491909?v=2.9.225&r=stable&domain=sat7plus.org&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137%2C225%2C224%2C226%2C231%2C232%2C233%2C229%2C221%2C159%2C161%2C197%2C220%2C222%2C261%2C200%2C146%2C190%2C174%2C155%2C258%2C140%2C152%2C163%2C147%2C180%2C154%2C211%2C138%2C168%2C188
+  query:
+    v: 2.9.225
+    r: stable
+    domain: sat7plus.org
+    hme: 3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8
+    ex_m: >-
+      84,145,126,18,119,59,40,120,65,58,133,73,13,83,26,114,105,63,66,113,130,92,135,7,3,4,6,5,2,74,82,136,210,157,53,215,212,213,46,172,25,62,219,218,160,28,52,8,55,78,79,80,85,109,27,24,112,108,107,127,64,129,128,42,110,51,102,12,132,37,201,203,167,21,22,23,15,16,36,33,34,69,75,77,90,118,121,38,91,19,17,96,60,31,123,122,124,115,20,30,50,89,131,29,182,153,259,199,143,185,178,87,111,68,100,45,39,98,99,104,49,14,106,97,56,41,93,44,47,0,81,134,1,103,11,101,9,48,76,54,125,57,95,72,71,43,116,70,67,61,94,86,35,117,32,88,10,137,225,224,226,231,232,233,229,221,159,161,197,220,222,261,200,146,190,174,155,258,140,152,163,147,180,154,211,138,168,188
+  filter: '||connect.facebook.net/signals/$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:06 GMT
+  stack:
+    - fileName: https://sat7plus.org/episode/18536?continue=2
+      source: >-
+        requested from https://sat7plus.org/episode/18536?continue=2 and matched
+        with easyprivacy.txt filter ||connect.facebook.net/signals/$third-party
+  occurrances: 1
+- url: https://web-sdk.smartlook.com/es6/init.cdc840947d17d40acc65.js
+  query: null
+  filter: '||smartlook.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:06 GMT
+  stack:
+    - fileName: https://sat7plus.org/episode/18536?continue=2
+      source: >-
+        requested from https://sat7plus.org/episode/18536?continue=2 and matched
+        with easyprivacy.txt filter ||smartlook.com^$third-party
+  occurrances: 1
+- url: >-
+    https://player.kwikmotion.com/packages/videojs-stat/videojs-kwikstat.min.js?ver=0.3
+  query:
+    ver: 0.3
+  filter: '||kwikmotion.com^*/videojs-kwikstat.min.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:06 GMT
+  stack:
+    - fileName: https://sat7plus.org/episode/18536?continue=2
+      source: >-
+        requested from https://sat7plus.org/episode/18536?continue=2 and matched
+        with easyprivacy.txt filter ||kwikmotion.com^*/videojs-kwikstat.min.js
+  occurrances: 1
+- url: >-
+    https://lma.npaw.com/configuration?system=wps&pluginVersion=7.2.27-js-sdk&requestNumber=0.07217207461077435&timemark=1755703267994&outputFormat=json
+  query:
+    system: wps
+    pluginVersion: 7.2.27-js-sdk
+    requestNumber: 0.07217207461077435
+    timemark: 1755703267994
+    outputFormat: json
+  filter: '||lma.npaw.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:07 GMT
+  stack:
+    - fileName: https://sat7plus.org/episode/18536?continue=2
+      source: >-
+        requested from https://sat7plus.org/episode/18536?continue=2 and matched
+        with easyprivacy.txt filter ||lma.npaw.com^
+  occurrances: 1
+- url: >-
+    https://lma.npaw.com/data?system=wps&pluginVersion=7.2.27-js-sdk&requestNumber=0.3094771527493879&timemark=1755703267995&outputFormat=json
+  query:
+    system: wps
+    pluginVersion: 7.2.27-js-sdk
+    requestNumber: 0.3094771527493879
+    timemark: 1755703267995
+    outputFormat: json
+  filter: '||lma.npaw.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:08 GMT
+  stack:
+    - fileName: https://sat7plus.org/episode/18536?continue=2
+      source: >-
+        requested from https://sat7plus.org/episode/18536?continue=2 and matched
+        with easyprivacy.txt filter ||lma.npaw.com^
+  occurrances: 1

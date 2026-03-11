@@ -1,0 +1,117 @@
+{
+  "url": "https://www.itv.com/news/2025-08-12/what-is-the-latest-drought-warning-and-what-does-it-mean-for-you",
+  "site_name": "itv_com_2",
+  "analysis_timestamp": "2025-08-20T15:27:35.575569",
+  "tracking_domains": {
+    "detected_domains": 18,
+    "wec_domains": 7,
+    "overlap": 5,
+    "detected_unique": 13,
+    "wec_unique": 2,
+    "overlap_rate": 25.0,
+    "detected_overlap": 27.77777777777778,
+    "wec_overlap": 71.42857142857143,
+    "coverage_score": 72.22222222222221,
+    "missing_rate": 28.57142857142857,
+    "overlap_domains": [
+      "metrics.brightcove.com",
+      "www.googletagmanager.com",
+      "ping.chartbeat.net",
+      "static.chartbeat.com",
+      "mab.chartbeat.com"
+    ],
+    "detected_unique_domains": [
+      "vjs.zencdn.net",
+      "d3770qakewhkht.cloudfront.net",
+      "imasdk.googleapis.com",
+      "d1sojsgu0jwtb7.cloudfront.net",
+      "www.google-analytics.com",
+      "pagead2.googlesyndication.com",
+      "stats.g.doubleclick.net",
+      "www.google.co.uk",
+      "s0.2mdn.net",
+      "edge.api.brightcove.com",
+      "content.aimatch.com",
+      "region1.analytics.google.com",
+      "d3wo5wojvuv7l.cloudfront.net"
+    ],
+    "wec_unique_domains": [
+      "cscript-cdn-irl.cassiecloud.com",
+      "cpt.itv.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 10,
+    "wec_cookies": 4,
+    "overlap": 1,
+    "detected_unique": 9,
+    "wec_unique": 3,
+    "overlap_rate": 7.6923076923076925,
+    "detected_overlap": 10.0,
+    "wec_overlap": 25.0,
+    "coverage_score": 90.0,
+    "missing_rate": 75.0,
+    "overlap_cookies": [
+      "Itv.Cid"
+    ],
+    "detected_unique_cookies": [
+      "SyrenisCookieConsentDate_213aea86-31e5-43f3-8d6b-e01ba0d420c7",
+      "Itv.Session",
+      "SyrenisGuid_213aea86-31e5-43f3-8d6b-e01ba0d420c7",
+      "_gat_UA-17825253-1",
+      "SyrenisCookiePrivacyLink_213aea86-31e5-43f3-8d6b-e01ba0d420c7",
+      "_gid",
+      "_ga",
+      "_ga_D6PQ6YDTQK",
+      "SyrenisCookieFormConsent_213aea86-31e5-43f3-8d6b-e01ba0d420c7"
+    ],
+    "wec_unique_cookies": [
+      "_abck",
+      "mid",
+      "bm_sz"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 2,
+    "wec_storage": 0,
+    "overlap": 0,
+    "detected_unique": 2,
+    "wec_unique": 0,
+    "overlap_rate": 0.0,
+    "detected_overlap": 0.0,
+    "wec_overlap": 0.0,
+    "coverage_score": 100.0,
+    "missing_rate": 0.0,
+    "overlap_storage": [],
+    "detected_unique_storage": [
+      "dummy",
+      "_cb_ls_test"
+    ],
+    "wec_unique_storage": []
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 33,
+      "earliest_timestamp": 1755533916759,
+      "latest_timestamp": 1755533924398
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 27.77777777777778,
+    "tracking_coverage": 72.22222222222221,
+    "tracking_missing": 28.57142857142857,
+    "cookie_overlap": 10.0,
+    "cookie_coverage": 90.0,
+    "cookie_missing": 75.0,
+    "storage_overlap": 0.0,
+    "storage_coverage": 100.0,
+    "storage_missing": 0.0,
+    "total_overlap_rate": 18.88888888888889,
+    "total_coverage_rate": 87.4074074074074,
+    "total_missing_rate": 51.785714285714285
+  }
+}

@@ -1,0 +1,1120 @@
+- name: optimizelyDomainTestCookie
+  domain: seattletimes.com
+  path: /
+  value: '0.4672050342021593'
+  expires: 2026-02-16T15:23:12.000Z
+  log:
+    stack:
+      - columnNumber: 134247
+        lineNumber: 2
+        fileName: https://cdn.optimizely.com/js/25075460524.js
+        functionName: n.setCookie
+        source: '    at n.setCookie (https://cdn.optimizely.com/js/25075460524.js:2:134247)'
+      - columnNumber: 198258
+        lineNumber: 2
+        fileName: https://cdn.optimizely.com/js/25075460524.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.optimizely.com/js/25075460524.js:2:198258)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  expiresDays: 180
+  session: false
+  firstPartyStorage: false
+- name: 2907_u
+  domain: newsroom.bi
+  path: /
+  value: c81c22db-2245-4262-a7c2-d3dc95ae211a
+  expires: 2026-02-16T15:23:11.000Z
+  log:
+    stack:
+      - fileName: https://events.newsroom.bi/ingest.php
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://events.newsroom.bi/ingest.php
+    type: Cookie.HTTP
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  expiresDays: 180
+  session: false
+  firstPartyStorage: false
+- name: id5
+  domain: id5-sync.com
+  path: /
+  value: d8cf81e3-4405-74fa-aee8-38be4d89fcf0#1755703392597#1
+  expires: 2025-11-18T15:23:12.000Z
+  log:
+    stack:
+      - fileName: https://id5-sync.com/api/config/prebid
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://id5-sync.com/api/config/prebid
+    type: Cookie.HTTP
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: 2907_lv
+  domain: newsroom.bi
+  path: /
+  value: 'null'
+  expires: 2025-09-19T15:23:11.000Z
+  log:
+    stack:
+      - fileName: https://events.newsroom.bi/ingest.php
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://events.newsroom.bi/ingest.php
+    type: Cookie.HTTP
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  expiresDays: 30
+  session: false
+  firstPartyStorage: false
+- name: 2907_ut
+  domain: newsroom.bi
+  path: /
+  value: '0'
+  expires: 2025-09-19T15:23:11.000Z
+  log:
+    stack:
+      - fileName: https://events.newsroom.bi/ingest.php
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://events.newsroom.bi/ingest.php
+    type: Cookie.HTTP
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  expiresDays: 30
+  session: false
+  firstPartyStorage: false
+- name: _chartbeat4
+  domain: seattletimes.com
+  path: /
+  value: t=BH-rUGBCIpEhDWebCJDlocXARqPBu&E=0&x=2831&c=0.06&y=4339&w=927
+  expires: 2025-08-20T15:24:17.000Z
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _ga_3BBN1BHX44
+  value: GS2.1.s1755703391$o1$g0$t1755703396$j55$l0$h1741308251
+  domain: seattletimes.com
+  path: /
+  expires: 1790263396.797178
+  size: 68
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:23:16.797Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 506
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-3BBN1BHX44&cx=c&gtm=45He58j0h2v6707840za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-3BBN1BHX44&cx=c&gtm=45He58j0h2v6707840za200:506:273)'
+      - columnNumber: 239
+        lineNumber: 508
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-3BBN1BHX44&cx=c&gtm=45He58j0h2v6707840za200
+        functionName: ws
+        source: '    at ws (https://www.googletagmanager.com/gtag/js?id=G-3BBN1BHX44&cx=c&gtm=45He58j0h2v6707840za200:508:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  firstPartyStorage: false
+- name: _matherSegments
+  value: MATHER_U2I_PAYWALL2_20230907%2CMATHER_PW_GROUPB_20250421
+  domain: seattletimes.com
+  path: /
+  expires: 1790263392.012839
+  size: 71
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:23:12.012Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 114848
+        lineNumber: 2
+        fileName: https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693
+        functionName: Object.cookie
+        source: '    at Object.cookie (https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693:2:114848)'
+      - columnNumber: 74978
+        lineNumber: 2
+        fileName: https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693
+        functionName: Object.setCookieValue
+        source: '    at Object.setCookieValue (https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693:2:74978)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  firstPartyStorage: false
+- name: _matheriSegs
+  value: MATHER_U2I_PAYWALL2_20230907%2CMATHER_PW_GROUPB_20250421
+  domain: seattletimes.com
+  path: /
+  expires: 1790263392.012591
+  size: 68
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:23:12.012Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 114848
+        lineNumber: 2
+        fileName: https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693
+        functionName: Object.cookie
+        source: '    at Object.cookie (https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693:2:114848)'
+      - columnNumber: 74978
+        lineNumber: 2
+        fileName: https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693
+        functionName: Object.setCookieValue
+        source: '    at Object.setCookieValue (https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693:2:74978)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  firstPartyStorage: false
+- name: _sp_id.e46f
+  value: 7be0f5b3-44aa-4f4f-b697-4b5fa03b16f0.1755703392.1.1755703392.1755703392
+  domain: seattletimes.com
+  path: /
+  expires: 1790263392.00139
+  size: 82
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:23:12.001Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 114848
+        lineNumber: 2
+        fileName: https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693
+        functionName: Object.cookie
+        source: '    at Object.cookie (https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693:2:114848)'
+      - columnNumber: 64408
+        lineNumber: 2
+        fileName: https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693
+        functionName: Xe
+        source: '    at Xe (https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693:2:64408)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.850541950.1755703392
+  domain: seattletimes.com
+  path: /
+  expires: 1790263391.668826
+  size: 29
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:23:11.668Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 506
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-3BBN1BHX44&cx=c&gtm=45He58j0h2v6707840za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-3BBN1BHX44&cx=c&gtm=45He58j0h2v6707840za200:506:273)'
+      - columnNumber: 239
+        lineNumber: 508
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-3BBN1BHX44&cx=c&gtm=45He58j0h2v6707840za200
+        functionName: ws
+        source: '    at ws (https://www.googletagmanager.com/gtag/js?id=G-3BBN1BHX44&cx=c&gtm=45He58j0h2v6707840za200:508:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  firstPartyStorage: false
+- name: _cb
+  value: H5ij0DRqO3QDBKGYA
+  domain: seattletimes.com
+  path: /
+  expires: 1789831393
+  size: 20
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:23:13.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  firstPartyStorage: false
+- name: _chartbeat2
+  value: .1755703393649.1755703393649.1.Dvx-bYCRGUhVCcE2p1CwqAWYmQc3V.1
+  domain: seattletimes.com
+  path: /
+  expires: 1789831393
+  size: 73
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:23:13.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  firstPartyStorage: false
+- name: ConsentPreferences
+  value: datestamp%3D20250820152311%26groups%3DP%3A1%2CT%3A1%2CSM%3A1
+  domain: seattletimes.com
+  path: /
+  expires: 1787270400
+  size: 78
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-21T00:00:00.000Z
+  expiresDays: 365.36
+  log:
+    stack:
+      - columnNumber: 18612
+        lineNumber: 2
+        fileName: >-
+          https://www.seattletimes.com/wp-content/themes/st_refresh/js/site-wide/dist/st-sitewide-bundle.js?ver=1755541857
+        functionName: S
+        source: '    at S (https://www.seattletimes.com/wp-content/themes/st_refresh/js/site-wide/dist/st-sitewide-bundle.js?ver=1755541857:2:18612)'
+      - columnNumber: 18933
+        lineNumber: 2
+        fileName: >-
+          https://www.seattletimes.com/wp-content/themes/st_refresh/js/site-wide/dist/st-sitewide-bundle.js?ver=1755541857
+        functionName: O
+        source: '    at O (https://www.seattletimes.com/wp-content/themes/st_refresh/js/site-wide/dist/st-sitewide-bundle.js?ver=1755541857:2:18933)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  firstPartyStorage: false
+- name: usprivacy
+  value: 1YNN
+  domain: www.seattletimes.com
+  path: /
+  expires: 1787270400
+  size: 13
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-21T00:00:00.000Z
+  expiresDays: 365.36
+  log:
+    stack:
+      - columnNumber: 18612
+        lineNumber: 2
+        fileName: >-
+          https://www.seattletimes.com/wp-content/themes/st_refresh/js/site-wide/dist/st-sitewide-bundle.js?ver=1755541857
+        functionName: S
+        source: '    at S (https://www.seattletimes.com/wp-content/themes/st_refresh/js/site-wide/dist/st-sitewide-bundle.js?ver=1755541857:2:18612)'
+      - columnNumber: 18706
+        lineNumber: 2
+        fileName: >-
+          https://www.seattletimes.com/wp-content/themes/st_refresh/js/site-wide/dist/st-sitewide-bundle.js?ver=1755541857
+        functionName: E
+        source: '    at E (https://www.seattletimes.com/wp-content/themes/st_refresh/js/site-wide/dist/st-sitewide-bundle.js?ver=1755541857:2:18706)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  firstPartyStorage: false
+- name: ___nrbic
+  value: >-
+    %7B%22isNewUser%22%3Atrue%2C%22previousVisit%22%3A1755703391%2C%22lastBeat%22%3A1755703391%2C%22currentVisitStarted%22%3A1755703391%2C%22sessionId%22%3A%22430790fe-9852-4dad-a879-5a2b9d355012%22%2C%22sessionVars%22%3A%5B%5D%2C%22visitedInThisSession%22%3Atrue%2C%22pagesViewed%22%3A1%2C%22landingPage%22%3A%22https%3A//www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/%22%2C%22referrer%22%3A%22%22%2C%22lpti%22%3A%222024-01-08T22%3A59%3A18-08%3A00%22%7D
+  domain: seattletimes.com
+  path: /
+  expires: 1771258992
+  size: 540
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T16:23:12.000Z
+  expiresDays: 180.04
+  log:
+    stack:
+      - columnNumber: 35227
+        lineNumber: 2
+        fileName: https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907
+        source: '    at https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907:2:35227'
+      - columnNumber: 35199
+        lineNumber: 2
+        fileName: https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907
+        functionName: tt
+        source: '    at tt (https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907:2:35199)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  firstPartyStorage: false
+- name: ___nrbi
+  value: >-
+    %7B%22firstVisit%22%3A1755703391%2C%22userId%22%3A%22c81c22db-2245-4262-a7c2-d3dc95ae211a%22%2C%22userVars%22%3A%5B%5D%2C%22futurePreviousVisit%22%3A1755703391%2C%22timesVisited%22%3A1%7D
+  domain: seattletimes.com
+  path: /
+  expires: 1771258992
+  size: 194
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T16:23:12.000Z
+  expiresDays: 180.04
+  log:
+    stack:
+      - columnNumber: 35227
+        lineNumber: 2
+        fileName: https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907
+        source: '    at https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907:2:35227'
+      - columnNumber: 35199
+        lineNumber: 2
+        fileName: https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907
+        functionName: tt
+        source: '    at tt (https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907:2:35199)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  firstPartyStorage: false
+- name: compass_uid
+  value: c81c22db-2245-4262-a7c2-d3dc95ae211a
+  domain: seattletimes.com
+  path: /
+  expires: 1771258992
+  size: 47
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T16:23:12.000Z
+  expiresDays: 180.04
+  log:
+    stack:
+      - columnNumber: 35227
+        lineNumber: 2
+        fileName: https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907
+        source: '    at https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907:2:35227'
+      - columnNumber: 35199
+        lineNumber: 2
+        fileName: https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907
+        functionName: tt
+        source: '    at tt (https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907:2:35199)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  firstPartyStorage: false
+- name: optimizelyEndUserId
+  value: oeu1755703392154r0.5482058160451939
+  domain: seattletimes.com
+  path: /
+  expires: 1771255392
+  size: 54
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T15:23:12.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 134247
+        lineNumber: 2
+        fileName: https://cdn.optimizely.com/js/25075460524.js
+        functionName: n.setCookie
+        source: '    at n.setCookie (https://cdn.optimizely.com/js/25075460524.js:2:134247)'
+      - columnNumber: 198258
+        lineNumber: 2
+        fileName: https://cdn.optimizely.com/js/25075460524.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.optimizely.com/js/25075460524.js:2:198258)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  firstPartyStorage: false
+- name: optimizelySession
+  value: '1755703392195'
+  domain: seattletimes.com
+  path: /
+  expires: 1771255392
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T15:23:12.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 134247
+        lineNumber: 2
+        fileName: https://cdn.optimizely.com/js/25075460524.js
+        functionName: n.setCookie
+        source: '    at n.setCookie (https://cdn.optimizely.com/js/25075460524.js:2:134247)'
+      - columnNumber: 198258
+        lineNumber: 2
+        fileName: https://cdn.optimizely.com/js/25075460524.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.optimizely.com/js/25075460524.js:2:198258)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  firstPartyStorage: false
+- name: _pn
+  value: >-
+    eyJzdWIiOnsidWRyIjowLCJpZCI6InhRaGZDUnkydW80VG1QektnR3ozeFJ5dm55Q2pEWWM4Iiwic3MiOjB9LCJsdWEiOjE3NTU3MDMzOTIzMjV9
+  domain: seattletimes.com
+  path: /
+  expires: 1771255392
+  size: 115
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T15:23:12.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 96130
+        lineNumber: 1
+        fileName: >-
+          https://cdn.p-n.io/pushly-sdk.min.js?domain_key=5PYtX3tOeW6xvo5rIlz9xALDt933Xdu9fsDU
+        functionName: set _documentCookie
+        source: '    at set _documentCookie (https://cdn.p-n.io/pushly-sdk.min.js?domain_key=5PYtX3tOeW6xvo5rIlz9xALDt933Xdu9fsDU:1:96130)'
+      - columnNumber: 99009
+        lineNumber: 1
+        fileName: >-
+          https://cdn.p-n.io/pushly-sdk.min.js?domain_key=5PYtX3tOeW6xvo5rIlz9xALDt933Xdu9fsDU
+        functionName: e._persist
+        source: '    at e._persist (https://cdn.p-n.io/pushly-sdk.min.js?domain_key=5PYtX3tOeW6xvo5rIlz9xALDt933Xdu9fsDU:1:99009)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  firstPartyStorage: false
+- name: cw-test-htlbid-tude0-100
+  value: tude
+  domain: www.seattletimes.com
+  path: /
+  expires: 1758295392
+  size: 28
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:23:12.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 7097
+        lineNumber: 2
+        fileName: >-
+          https://dn0qt3r0xannq.cloudfront.net/seattletimes-P7FMILtrWc/seattletimes.com/prebid-load.js
+        functionName: Object.i [as set]
+        source: '    at Object.i [as set] (https://dn0qt3r0xannq.cloudfront.net/seattletimes-P7FMILtrWc/seattletimes.com/prebid-load.js:2:7097)'
+      - columnNumber: 31600
+        lineNumber: 2
+        fileName: >-
+          https://dn0qt3r0xannq.cloudfront.net/seattletimes-P7FMILtrWc/seattletimes.com/prebid-load.js
+        functionName: eS
+        source: '    at eS (https://dn0qt3r0xannq.cloudfront.net/seattletimes-P7FMILtrWc/seattletimes.com/prebid-load.js:2:31600)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  firstPartyStorage: false
+- name: cw-test-20250625-prebid-v2-test-1-99
+  value: control
+  domain: www.seattletimes.com
+  path: /
+  expires: 1758295392
+  size: 43
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:23:12.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 94130
+        lineNumber: 2
+        fileName: >-
+          https://dn0qt3r0xannq.cloudfront.net/seattletimes-P7FMILtrWc/seattletimes.com/prebid-wrapper.js
+        functionName: Object.i [as set]
+        source: '    at Object.i [as set] (https://dn0qt3r0xannq.cloudfront.net/seattletimes-P7FMILtrWc/seattletimes.com/prebid-wrapper.js:2:94130)'
+      - columnNumber: 174438
+        lineNumber: 2
+        fileName: >-
+          https://dn0qt3r0xannq.cloudfront.net/seattletimes-P7FMILtrWc/seattletimes.com/prebid-wrapper.js
+        functionName: a
+        source: '    at a (https://dn0qt3r0xannq.cloudfront.net/seattletimes-P7FMILtrWc/seattletimes.com/prebid-wrapper.js:2:174438)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  firstPartyStorage: false
+- name: _cb_svref
+  value: external
+  domain: seattletimes.com
+  path: /
+  expires: 1755705193
+  size: 17
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:53:13.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  firstPartyStorage: false
+- name: _sp_ses.e46f
+  value: '*'
+  domain: seattletimes.com
+  path: /
+  expires: 1755705192
+  size: 13
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:53:12.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 114848
+        lineNumber: 2
+        fileName: https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693
+        functionName: Object.cookie
+        source: '    at Object.cookie (https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693:2:114848)'
+      - columnNumber: 74517
+        lineNumber: 2
+        fileName: https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693
+        functionName: Object.setSesionCookie
+        source: '    at Object.setSesionCookie (https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693:2:74517)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  firstPartyStorage: false
+- name: 2907_s
+  domain: events.newsroom.bi
+  path: /recirculation
+  value: deleted
+  expires: 1970-01-01T00:00:01.000Z
+  log:
+    stack:
+      - fileName: https://events.newsroom.bi/recirculation/recirculation.php
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://events.newsroom.bi/recirculation/recirculation.php
+    type: Cookie.HTTP
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  expiresDays: -20320.64
+  session: false
+  firstPartyStorage: false
+- name: optimizelyOptOut
+  domain: www.seattletimes.com
+  path: /
+  value: 'null'
+  expires: 1970-01-01T00:00:00.000Z
+  log:
+    stack:
+      - columnNumber: 134247
+        lineNumber: 2
+        fileName: https://cdn.optimizely.com/js/25075460524.js
+        functionName: n.setCookie
+        source: '    at n.setCookie (https://cdn.optimizely.com/js/25075460524.js:2:134247)'
+      - columnNumber: 198258
+        lineNumber: 2
+        fileName: https://cdn.optimizely.com/js/25075460524.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.optimizely.com/js/25075460524.js:2:198258)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  expiresDays: -20320.64
+  session: false
+  firstPartyStorage: false
+- name: optimizelyOptOut
+  domain: seattletimes.com
+  path: /
+  value: 'null'
+  expires: 1970-01-01T00:00:00.000Z
+  log:
+    stack:
+      - columnNumber: 134247
+        lineNumber: 2
+        fileName: https://cdn.optimizely.com/js/25075460524.js
+        functionName: n.setCookie
+        source: '    at n.setCookie (https://cdn.optimizely.com/js/25075460524.js:2:134247)'
+      - columnNumber: 198258
+        lineNumber: 2
+        fileName: https://cdn.optimizely.com/js/25075460524.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.optimizely.com/js/25075460524.js:2:198258)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  expiresDays: -20320.64
+  session: false
+  firstPartyStorage: false
+- name: optimizelyDomainTestCookie
+  domain: www.seattletimes.com
+  path: /
+  value: 'null'
+  expires: 1970-01-01T00:00:00.000Z
+  log:
+    stack:
+      - columnNumber: 134247
+        lineNumber: 2
+        fileName: https://cdn.optimizely.com/js/25075460524.js
+        functionName: n.setCookie
+        source: '    at n.setCookie (https://cdn.optimizely.com/js/25075460524.js:2:134247)'
+      - columnNumber: 198258
+        lineNumber: 2
+        fileName: https://cdn.optimizely.com/js/25075460524.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.optimizely.com/js/25075460524.js:2:198258)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  expiresDays: -20320.64
+  session: false
+  firstPartyStorage: false
+- name: cookietest
+  domain: www.seattletimes.com
+  path: >-
+    /sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 37284
+        lineNumber: 2
+        fileName: >-
+          https://www.seattletimes.com/wp-content/themes/st_refresh/js/site-wide/dist/st-sitewide-bundle.js?ver=1755541857
+        source: '    at https://www.seattletimes.com/wp-content/themes/st_refresh/js/site-wide/dist/st-sitewide-bundle.js?ver=1755541857:2:37284'
+      - columnNumber: 37578
+        lineNumber: 2
+        fileName: >-
+          https://www.seattletimes.com/wp-content/themes/st_refresh/js/site-wide/dist/st-sitewide-bundle.js?ver=1755541857
+        source: '    at https://www.seattletimes.com/wp-content/themes/st_refresh/js/site-wide/dist/st-sitewide-bundle.js?ver=1755541857:2:37578'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  session: true
+  firstPartyStorage: true
+- name: mrf_cookie
+  domain: seattletimes.com
+  path: /
+  value: ok
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 35227
+        lineNumber: 2
+        fileName: https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907
+        source: '    at https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907:2:35227'
+      - columnNumber: 35199
+        lineNumber: 2
+        fileName: https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907
+        functionName: tt
+        source: '    at tt (https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907:2:35199)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  session: true
+  firstPartyStorage: false
+- name: _cbt
+  domain: seattletimes.com
+  path: >-
+    /sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans
+  value: _cbt
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 390
+        lineNumber: 16
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: Xa
+        source: '    at Xa (https://static.chartbeat.com/js/chartbeat.js:16:390)'
+      - columnNumber: 128
+        lineNumber: 34
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: Rb
+        source: '    at Rb (https://static.chartbeat.com/js/chartbeat.js:34:128)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  session: true
+  firstPartyStorage: false
+- name: 2907_s
+  domain: newsroom.bi
+  path: /
+  value: 430790fe-9852-4dad-a879-5a2b9d355012
+  expires: -1
+  log:
+    stack:
+      - fileName: https://events.newsroom.bi/ingest.php
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://events.newsroom.bi/ingest.php
+    type: Cookie.HTTP
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  session: true
+  firstPartyStorage: false
+- name: _sw_tld_check
+  domain: seattletimes.com
+  path: >-
+    /sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans
+  value: cookie
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 99496
+        lineNumber: 1
+        fileName: >-
+          https://cdn.p-n.io/pushly-sdk.min.js?domain_key=5PYtX3tOeW6xvo5rIlz9xALDt933Xdu9fsDU
+        source: '    at https://cdn.p-n.io/pushly-sdk.min.js?domain_key=5PYtX3tOeW6xvo5rIlz9xALDt933Xdu9fsDU:1:99496'
+      - columnNumber: 99664
+        lineNumber: 1
+        fileName: >-
+          https://cdn.p-n.io/pushly-sdk.min.js?domain_key=5PYtX3tOeW6xvo5rIlz9xALDt933Xdu9fsDU
+        functionName: e._getDomain
+        source: '    at e._getDomain (https://cdn.p-n.io/pushly-sdk.min.js?domain_key=5PYtX3tOeW6xvo5rIlz9xALDt933Xdu9fsDU:1:99664)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  session: true
+  firstPartyStorage: false
+- name: _gd1755703393060_33acrossId
+  domain: www.seattletimes.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 106335
+        lineNumber: 16
+        fileName: >-
+          https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd
+        source: '    at https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd:16:106335'
+      - columnNumber: 105250
+        lineNumber: 16
+        fileName: >-
+          https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd
+        functionName: i
+        source: '    at i (https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd:16:105250)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  session: true
+  firstPartyStorage: false
+- name: _gd1755703393060_33acrossId
+  domain: seattletimes.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 106335
+        lineNumber: 16
+        fileName: >-
+          https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd
+        source: '    at https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd:16:106335'
+      - columnNumber: 105250
+        lineNumber: 16
+        fileName: >-
+          https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd
+        functionName: i
+        source: '    at i (https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd:16:105250)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  session: true
+  firstPartyStorage: false
+- name: _gd1755703393060_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 106335
+        lineNumber: 16
+        fileName: >-
+          https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd
+        source: '    at https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd:16:106335'
+      - columnNumber: 105250
+        lineNumber: 16
+        fileName: >-
+          https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd
+        functionName: i
+        source: '    at i (https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd:16:105250)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  session: true
+  firstPartyStorage: false
+- name: _gd1755703393079_33acrossId
+  domain: www.seattletimes.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 106335
+        lineNumber: 16
+        fileName: >-
+          https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd
+        source: '    at https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd:16:106335'
+      - columnNumber: 105250
+        lineNumber: 16
+        fileName: >-
+          https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd
+        functionName: i
+        source: '    at i (https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd:16:105250)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  session: true
+  firstPartyStorage: false
+- name: _gd1755703393079_33acrossId
+  domain: seattletimes.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 106335
+        lineNumber: 16
+        fileName: >-
+          https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd
+        source: '    at https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd:16:106335'
+      - columnNumber: 105250
+        lineNumber: 16
+        fileName: >-
+          https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd
+        functionName: i
+        source: '    at i (https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd:16:105250)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  session: true
+  firstPartyStorage: false
+- name: _gd1755703393079_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 106335
+        lineNumber: 16
+        fileName: >-
+          https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd
+        source: '    at https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd:16:106335'
+      - columnNumber: 105250
+        lineNumber: 16
+        fileName: >-
+          https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd
+        functionName: i
+        source: '    at i (https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd:16:105250)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  session: true
+  firstPartyStorage: false
+- name: _gd1755703393082_33acrossId
+  domain: www.seattletimes.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 106335
+        lineNumber: 16
+        fileName: >-
+          https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd
+        source: '    at https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd:16:106335'
+      - columnNumber: 105250
+        lineNumber: 16
+        fileName: >-
+          https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd
+        functionName: i
+        source: '    at i (https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd:16:105250)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  session: true
+  firstPartyStorage: false
+- name: _gd1755703393082_33acrossId
+  domain: seattletimes.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 106335
+        lineNumber: 16
+        fileName: >-
+          https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd
+        source: '    at https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd:16:106335'
+      - columnNumber: 105250
+        lineNumber: 16
+        fileName: >-
+          https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd
+        functionName: i
+        source: '    at i (https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd:16:105250)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  session: true
+  firstPartyStorage: false
+- name: _gd1755703393082_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 106335
+        lineNumber: 16
+        fileName: >-
+          https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd
+        source: '    at https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd:16:106335'
+      - columnNumber: 105250
+        lineNumber: 16
+        fileName: >-
+          https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd
+        functionName: i
+        source: '    at i (https://edge.aditude.io/prebid/9.19.0.js?v=962764a159d8746ae3cfd8f8402d1db9&modules=WyIzM2Fjcm9zc0JpZEFkYXB0ZXIiLCIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFteEJpZEFkYXB0ZXIiLCJhcHBuZXh1c0JpZEFkYXB0ZXIiLCJjYWRlbnRBcGVydHVyZU1YQmlkQWRhcHRlciIsImNvbnNlbnRNYW5hZ2VtZW50IiwiY29uc2VudE1hbmFnZW1lbnRHcHAiLCJjb25zZW50TWFuYWdlbWVudFVzcCIsImNyaXRlb0JpZEFkYXB0ZXIiLCJjcml0ZW9JZFN5c3RlbSIsImZhYnJpY2tJZFN5c3RlbSIsImdwcENvbnRyb2xfdXNuYXQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwiaXhCaWRBZGFwdGVyIiwibWVkaWFuZXRCaWRBZGFwdGVyIiwibWludXRlbWVkaWFCaWRBZGFwdGVyIiwib3BlbnhCaWRBZGFwdGVyIiwicHJlYmlkU2VydmVyQmlkQWRhcHRlciIsInByaWNlRmxvb3JzIiwicHViUHJvdmlkZWRJZFN5c3RlbSIsInB1Ym1hdGljQmlkQWRhcHRlciIsInJpc2VCaWRBZGFwdGVyIiwicnViaWNvbkJpZEFkYXB0ZXIiLCJzaGFyZWRJZFN5c3RlbSIsInNvdnJuQmlkQWRhcHRlciIsInVuaWZpZWRJZFN5c3RlbSJd:16:105250)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/sports/washington-huskies-football/video-agony-of-huskies-title-game-loss-as-told-through-faces-of-uw-fans/
+  session: true
+  firstPartyStorage: false

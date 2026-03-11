@@ -1,0 +1,243 @@
+- url: https://static.chartbeat.com/js/chartbeat_mab.js
+  query: null
+  filter: '||static.chartbeat.com/js/chartbeat_mab.js$script,redirect=chartbeat.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:20:17 GMT
+  stack:
+    - fileName: https://www.salon.com/tv/video/zw5uakrstcu
+      source: >-
+        requested from https://www.salon.com/tv/video/zw5uakrstcu and matched
+        with easyprivacy.txt filter
+        ||static.chartbeat.com/js/chartbeat_mab.js$script,redirect=chartbeat.js
+  occurrances: 1
+- url: https://www.googletagmanager.com/gtm.js?id=GTM-MGRKVFC2
+  query:
+    id: GTM-MGRKVFC2
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:20:17 GMT
+  stack:
+    - fileName: https://www.salon.com/tv/video/zw5uakrstcu
+      source: >-
+        requested from https://www.salon.com/tv/video/zw5uakrstcu and matched
+        with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://static.chartbeat.com/js/chartbeat.js
+  query: null
+  filter: '||static.chartbeat.com/js/chartbeat.js$script,redirect=chartbeat.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:20:17 GMT
+  stack:
+    - fileName: https://www.salon.com/tv/video/zw5uakrstcu
+      source: >-
+        requested from https://www.salon.com/tv/video/zw5uakrstcu and matched
+        with easyprivacy.txt filter
+        ||static.chartbeat.com/js/chartbeat.js$script,redirect=chartbeat.js
+  occurrances: 1
+- url: https://www.google-analytics.com/analytics.js
+  query: null
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:20:17 GMT
+  stack:
+    - fileName: https://www.salon.com/tv/video/zw5uakrstcu
+      source: >-
+        requested from https://www.salon.com/tv/video/zw5uakrstcu and matched
+        with easyprivacy.txt filter ||google-analytics.com^$third-party
+  occurrances: 1
+- url: >-
+    https://www.googletagmanager.com/gtag/js?id=G-7VPPFM7ET6&cx=c&gtm=45He58i1v9195960881za200
+  query:
+    id: G-7VPPFM7ET6
+    cx: c
+    gtm: 45He58i1v9195960881za200
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:20:18 GMT
+  stack:
+    - fileName: https://www.salon.com/tv/video/zw5uakrstcu
+      source: >-
+        requested from https://www.salon.com/tv/video/zw5uakrstcu and matched
+        with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: >-
+    https://mab.chartbeat.com/mab_strategy/headline_testing/get_strategy/?host=salon.com&domain=salon.com&path=%2Ftv%2Fvideo%2Fzw5uakrstcu
+  query:
+    host: salon.com
+    domain: salon.com
+    path: /tv/video/zw5uakrstcu
+  filter: '||chartbeat.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:20:18 GMT
+  stack:
+    - fileName: https://www.salon.com/tv/video/zw5uakrstcu
+      source: >-
+        requested from https://www.salon.com/tv/video/zw5uakrstcu and matched
+        with easyprivacy.txt filter ||chartbeat.com^$third-party
+  occurrances: 1
+- url: >-
+    https://ping.chartbeat.net/ping?h=salon.com&p=%2Ftv%2Fvideo%2Fzw5uakrstcu&u=BxP9S0q_-roBeF_A&d=salon.com&g=1614&g0=No%20Section&g1=No%20Author&g7=1742376768000&n=1&f=00001&c=0&x=0&m=0&y=2306&o=1680&w=927&j=45&R=1&W=0&I=0&E=0&e=0&r=&PA=https%3A%2F%2Fwww.salon.com%2Ftv%2Fvideo%2Fzw5uakrstcu&b=1209&t=pb74UGzEmyD9g_JPDAyh80BWNRWD&V=150&i=Jeff%20Daniels%20on%20career%20gambles%2C%20Trump%E2%80%99s%20second%20term%2C%20and%20his%20%22Dumb%20and%20Dumber%22%20intervention%20-%20Salon.com&tz=-60&_acct=anon&sn=1&sv=CwZb-jDCSL-BCuL80MDSjBR5DaNzOI&sr=external&sd=1&im=066b0770&_
+  query:
+    h: salon.com
+    p: /tv/video/zw5uakrstcu
+    u: BxP9S0q_-roBeF_A
+    d: salon.com
+    g: 1614
+    g0: No Section
+    g1: No Author
+    g7: 1742376768000
+    'n': 1
+    f: '00001'
+    c: 0
+    x: 0
+    m: 0
+    'y': 2306
+    o: 1680
+    w: 927
+    j: 45
+    R: 1
+    W: 0
+    I: 0
+    E: 0
+    e: 0
+    r: ''
+    PA: https://www.salon.com/tv/video/zw5uakrstcu
+    b: 1209
+    t: pb74UGzEmyD9g_JPDAyh80BWNRWD
+    V: 150
+    i: >-
+      Jeff Daniels on career gambles, Trump’s second term, and his "Dumb and
+      Dumber" intervention - Salon.com
+    tz: -60
+    _acct: anon
+    sn: 1
+    sv: CwZb-jDCSL-BCuL80MDSjBR5DaNzOI
+    sr: external
+    sd: 1
+    im: 066b0770
+    _: null
+  filter: /ping?h=
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:20:18 GMT
+  stack:
+    - fileName: https://www.salon.com/tv/video/zw5uakrstcu
+      source: >-
+        requested from https://www.salon.com/tv/video/zw5uakrstcu and matched
+        with easyprivacy.txt filter /ping?h=
+  occurrances: 1
+- url: >-
+    https://region1.analytics.google.com/g/collect?v=2&tid=G-7VPPFM7ET6&gtm=45je58i1v897870262z89195960881za200zb9195960881zd9195960881&_p=1755703217643&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105347236&cid=220689397.1755703218&ecid=2116538230&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=&ec_mode=a&_s=1&sid=1755703218&sct=1&seg=0&dl=https%3A%2F%2Fwww.salon.com%2Ftv%2Fvideo%2Fzw5uakrstcu&dt=Jeff%20Daniels%20on%20career%20gambles%2C%20Trump%E2%80%99s%20second%20term%2C%20and%20his%20%22Dumb%20and%20Dumber%22%20intervention%20-%20Salon.com&en=page_view&_fv=1&_ss=1&ep.user_agent=Mozilla%2F5.0%20(X11%3B%20Linux%20x86_64)%20AppleWebKit%2F537.36%20(KHTML%2Clike%20Gecko)%20Chrome%2F126.0.6478.126%20Safari%2F537.36&ep.user_agent_2=37.36&tfd=1360
+  query:
+    v: 2
+    tid: G-7VPPFM7ET6
+    gtm: 45je58i1v897870262z89195960881za200zb9195960881zd9195960881
+    _p: 1755703217643
+    _gaz: 1
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    dma: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105347236
+    cid: 220689397.1755703
+    ecid: 2116538230
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: ''
+    ec_mode: a
+    _s: 1
+    sid: 1755703218
+    sct: 1
+    seg: 0
+    dl: https://www.salon.com/tv/video/zw5uakrstcu
+    dt: >-
+      Jeff Daniels on career gambles, Trump’s second term, and his "Dumb and
+      Dumber" intervention - Salon.com
+    en: page_view
+    _fv: 1
+    _ss: 1
+    ep.user_agent: >-
+      Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML,like Gecko)
+      Chrome/126.0.6478.126 Safari/537.36
+    ep.user_agent_2: 37.36
+    tfd: 1360
+  filter: '||analytics.google.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:20:18 GMT
+  stack:
+    - fileName: https://www.salon.com/tv/video/zw5uakrstcu
+      source: >-
+        requested from https://www.salon.com/tv/video/zw5uakrstcu and matched
+        with easyprivacy.txt filter ||analytics.google.com^$third-party
+  occurrances: 1
+- url: >-
+    https://stats.g.doubleclick.net/g/collect?v=2&tid=G-7VPPFM7ET6&cid=220689397.1755703218&gtm=45je58i1v897870262z89195960881za200zb9195960881zd9195960881&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105347236
+  query:
+    v: 2
+    tid: G-7VPPFM7ET6
+    cid: 220689397.1755703
+    gtm: 45je58i1v897870262z89195960881za200zb9195960881zd9195960881
+    aip: 1
+    dma: 0
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    frm: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105347236
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:20:18 GMT
+  stack:
+    - fileName: https://www.salon.com/tv/video/zw5uakrstcu
+      source: >-
+        requested from https://www.salon.com/tv/video/zw5uakrstcu and matched
+        with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: https://www.youtube.com/generate_204?w-SBcA
+  query:
+    w-SBcA: null
+  filter: /generate_204?$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:20:19 GMT
+  stack:
+    - fileName: https://www.youtube.com/embed/ZW5uAkRSTcU?feature=oembed
+      source: >-
+        requested from https://www.youtube.com/embed/ZW5uAkRSTcU?feature=oembed
+        and matched with easyprivacy.txt filter /generate_204?$image
+  occurrances: 1
+- url: https://play.google.com/log?hasfast=true&authuser=0&format=json
+  query:
+    hasfast: true
+    authuser: 0
+    format: json
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:20:19 GMT
+  stack:
+    - fileName: https://www.youtube.com/embed/ZW5uAkRSTcU?feature=oembed
+      source: >-
+        requested from https://www.youtube.com/embed/ZW5uAkRSTcU?feature=oembed
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: https://www.youtube.com/youtubei/v1/log_event?alt=json
+  query:
+    alt: json
+  filter: '||youtube.com/youtubei/v1/log_event?'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:20:21 GMT
+  stack:
+    - fileName: https://www.youtube.com/embed/ZW5uAkRSTcU?feature=oembed
+      source: >-
+        requested from https://www.youtube.com/embed/ZW5uAkRSTcU?feature=oembed
+        and matched with easyprivacy.txt filter
+        ||youtube.com/youtubei/v1/log_event?
+  occurrances: 1

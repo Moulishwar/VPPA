@@ -1,0 +1,132 @@
+{
+  "url": "https://www.buzzfeed.com/watch/video/578",
+  "site_name": "buzzfeed_com",
+  "analysis_timestamp": "2025-08-20T15:16:10.617244",
+  "tracking_domains": {
+    "detected_domains": 19,
+    "wec_domains": 9,
+    "overlap": 8,
+    "detected_unique": 11,
+    "wec_unique": 1,
+    "overlap_rate": 40.0,
+    "detected_overlap": 42.10526315789473,
+    "wec_overlap": 88.88888888888889,
+    "coverage_score": 57.89473684210527,
+    "missing_rate": 11.11111111111111,
+    "overlap_domains": [
+      "cdn.cookielaw.org",
+      "www.google-analytics.com",
+      "www.youtube.com",
+      "region1.analytics.google.com",
+      "www.googletagmanager.com",
+      "stats.g.doubleclick.net",
+      "accounts.google.com",
+      "play.google.com"
+    ],
+    "detected_unique_domains": [
+      "jnn-pa.googleapis.com",
+      "www.google.com",
+      "geolocation.onetrust.com",
+      "yt3.ggpht.com",
+      "rr2---sn-5n3-ajte.googlevideo.com",
+      "i.ytimg.com",
+      "fonts.gstatic.com",
+      "googleads.g.doubleclick.net",
+      "static.doubleclick.net",
+      "www.google.co.uk",
+      "www.gstatic.com"
+    ],
+    "wec_unique_domains": [
+      "pixiedust.buzzfeed.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 15,
+    "wec_cookies": 24,
+    "overlap": 14,
+    "detected_unique": 1,
+    "wec_unique": 10,
+    "overlap_rate": 56.00000000000001,
+    "detected_overlap": 93.33333333333333,
+    "wec_overlap": 58.333333333333336,
+    "coverage_score": 6.666666666666667,
+    "missing_rate": 41.66666666666667,
+    "overlap_cookies": [
+      "OptanonConsent",
+      "bf-xdomain-session-uuid",
+      "OOVIDEO-see-more-from-the-cast_metadata",
+      "TimeSpentRO_1",
+      "bf_visit",
+      "TimeSpentRO_1_metadata",
+      "_gid",
+      "TimeSpentRO_1_version",
+      "OOVIDEO-see-more-from-the-cast_version",
+      "_xsrf",
+      "_ga_LHKZPVTNWC",
+      "_gat",
+      "_ga",
+      "OOVIDEO-see-more-from-the-cast"
+    ],
+    "detected_unique_cookies": [
+      "bfauth_session"
+    ],
+    "wec_unique_cookies": [
+      "bf-geo-country",
+      "VISITOR_PRIVACY_METADATA",
+      "gdpr",
+      "bf-browser-language",
+      "VISITOR_INFO1_LIVE",
+      "country",
+      "bf-geo-region",
+      "YSC",
+      "TESTCOOKIESENABLED",
+      "__Secure-ROLLOUT_TOKEN"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 4,
+    "wec_storage": 3,
+    "overlap": 3,
+    "detected_unique": 1,
+    "wec_unique": 0,
+    "overlap_rate": 75.0,
+    "detected_overlap": 75.0,
+    "wec_overlap": 100.0,
+    "coverage_score": 25.0,
+    "missing_rate": 0.0,
+    "overlap_storage": [
+      "cet-page_session_id",
+      "pdv3-previous_page_session_id",
+      "pdv3-previous_page_session_id|expiration"
+    ],
+    "detected_unique_storage": [
+      "ls_test"
+    ],
+    "wec_unique_storage": []
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 56,
+      "earliest_timestamp": 1755121736800,
+      "latest_timestamp": 1755121781623
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 42.10526315789473,
+    "tracking_coverage": 57.89473684210527,
+    "tracking_missing": 11.11111111111111,
+    "cookie_overlap": 93.33333333333333,
+    "cookie_coverage": 6.666666666666667,
+    "cookie_missing": 41.66666666666667,
+    "storage_overlap": 75.0,
+    "storage_coverage": 25.0,
+    "storage_missing": 0.0,
+    "total_overlap_rate": 70.14619883040935,
+    "total_coverage_rate": 29.853801169590643,
+    "total_missing_rate": 26.388888888888893
+  }
+}

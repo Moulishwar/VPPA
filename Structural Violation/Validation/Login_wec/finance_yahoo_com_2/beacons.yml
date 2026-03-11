@@ -1,0 +1,24 @@
+- url: >-
+    https://consent.yahoo.com/beacon?tag=TCF2&step=Layer1-View&brandDomain=finance.yahoo.com&brandBid=&userType=nonreg&sdk=false&tos=en-GB&country=UK&x=&sessionId=3_cc-session_3f6e5eee-e262-42a3-bf93-23033e32582f
+  query:
+    tag: TCF2
+    step: Layer1-View
+    brandDomain: finance.yahoo.com
+    brandBid: ''
+    userType: nonreg
+    sdk: false
+    tos: en-GB
+    country: UK
+    x: ''
+    sessionId: 3_cc-session_3f6e5eee-e262-42a3-bf93-23033e32582f
+  filter: '||yahoo.com/beacon?'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:24:11 GMT
+  stack:
+    - fileName: >-
+        https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_3f6e5eee-e262-42a3-bf93-23033e32582f
+      source: >-
+        requested from
+        https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_3f6e5eee-e262-42a3-bf93-23033e32582f
+        and matched with easyprivacy.txt filter ||yahoo.com/beacon?
+  occurrances: 2

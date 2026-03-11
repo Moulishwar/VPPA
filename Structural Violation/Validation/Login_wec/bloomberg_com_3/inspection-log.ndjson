@@ -1,0 +1,39 @@
+{"level":"info","message":"No proxy configuration found.","timestamp":"2025-08-20T14:14:20.911Z"}
+{"level":"info","message":"Chromium called  with following options: ","timestamp":"2025-08-20T14:14:20.913Z"}
+{"level":"info","message":"Done: Creating puppeteer chrome session","timestamp":"2025-08-20T14:14:21.848Z"}
+{"level":"info","message":"Run testHttps","timestamp":"2025-08-20T14:14:21.849Z"}
+{"level":"error","message":"testHttps: HTTPError: Response code 403 (Forbidden)","timestamp":"2025-08-20T14:14:22.061Z"}
+{"error":{"code":"ERR_NON_2XX_3XX_RESPONSE","name":"HTTPError","options":{"agent":{},"allowGetBody":false,"cacheOptions":{},"context":{},"decompress":true,"enableUnixSockets":false,"followRedirect":false,"headers":{"accept-encoding":"gzip, deflate, br","user-agent":"got (https://github.com/sindresorhus/got)"},"hooks":{"afterResponse":[],"beforeError":[],"beforeRedirect":[],"beforeRequest":[],"beforeRetry":[],"init":[]},"http2":false,"https":{},"ignoreInvalidCookies":false,"isStream":false,"maxRedirects":10,"method":"GET","methodRewriting":false,"pagination":{"backoff":0,"countLimit":null,"requestLimit":10000,"stackAllItems":false},"password":"","prefixUrl":"","resolveBodyOnly":false,"responseType":"text","retry":{"backoffLimit":null,"errorCodes":["ETIMEDOUT","ECONNRESET","EADDRINUSE","ECONNREFUSED","EPIPE","ENOTFOUND","ENETUNREACH","EAI_AGAIN"],"limit":2,"methods":["GET","PUT","HEAD","DELETE","OPTIONS","TRACE"],"noise":100,"statusCodes":[408,413,429,500,502,503,504,521,522,524]},"setHost":true,"throwHttpErrors":true,"timeout":{},"url":"https://www.bloomberg.com/news/videos/2025-07-30/jpmorgan-coinbase-agree-to-link-bank-crypto-accounts","username":""},"timings":{"connect":1755699261901,"end":1755699262060,"lookup":1755699261867,"phases":{"dns":3,"download":2,"firstByte":79,"request":1,"tcp":34,"tls":77,"total":197,"wait":1},"response":1755699262058,"secureConnect":1755699261978,"socket":1755699261864,"start":1755699261863,"upload":1755699261979}},"level":"error","message":"testHttps:","timestamp":"2025-08-20T14:14:22.062Z"}
+{"level":"error","message":"testHttps: HTTPError: Response code 403 (Forbidden)","timestamp":"2025-08-20T14:14:22.217Z"}
+{"error":{"code":"ERR_NON_2XX_3XX_RESPONSE","name":"HTTPError","options":{"agent":{},"allowGetBody":false,"cacheOptions":{},"context":{},"decompress":true,"enableUnixSockets":false,"followRedirect":true,"headers":{"accept-encoding":"gzip, deflate, br","user-agent":"got (https://github.com/sindresorhus/got)"},"hooks":{"afterResponse":[],"beforeError":[],"beforeRedirect":[],"beforeRequest":[],"beforeRetry":[],"init":[]},"http2":false,"https":{"rejectUnauthorized":false},"ignoreInvalidCookies":false,"isStream":false,"maxRedirects":10,"method":"GET","methodRewriting":false,"pagination":{"backoff":0,"countLimit":null,"requestLimit":10000,"stackAllItems":false},"password":"","prefixUrl":"","resolveBodyOnly":false,"responseType":"text","retry":{"backoffLimit":null,"errorCodes":["ETIMEDOUT","ECONNRESET","EADDRINUSE","ECONNREFUSED","EPIPE","ENOTFOUND","ENETUNREACH","EAI_AGAIN"],"limit":2,"methods":["GET","PUT","HEAD","DELETE","OPTIONS","TRACE"],"noise":100,"statusCodes":[408,413,429,500,502,503,504,521,522,524]},"setHost":true,"throwHttpErrors":true,"timeout":{},"url":"http://www.bloomberg.com/news/videos/2025-07-30/jpmorgan-coinbase-agree-to-link-bank-crypto-accounts","username":""},"timings":{"connect":1755699262134,"end":1755699262216,"lookup":1755699262064,"phases":{"dns":1,"download":0,"firstByte":82,"request":0,"tcp":70,"total":153,"wait":0},"response":1755699262216,"socket":1755699262063,"start":1755699262063,"upload":1755699262134}},"level":"error","message":"testHttps:","timestamp":"2025-08-20T14:14:22.217Z"}
+{"level":"info","message":"Done: Testing connection using testHttps and testSSL","timestamp":"2025-08-20T14:14:22.218Z"}
+{"level":"info","message":"browsing now to https://www.bloomberg.com/news/videos/2025-07-30/jpmorgan-coinbase-agree-to-link-bank-crypto-accounts","timestamp":"2025-08-20T14:14:22.218Z","type":"Browser"}
+{"level":"info","message":"LocalStorage filled with key(s) tk_1755699263321 for origin https://www.bloomberg.com.","timestamp":"2025-08-20T14:14:23.321Z"}
+{"level":"info","message":"LocalStorage filled with key(s) PX8FCGYgk4_px-ff for origin https://www.bloomberg.com.","timestamp":"2025-08-20T14:14:23.334Z"}
+{"level":"info","message":"LocalStorage filled with key(s) PX8FCGYgk4_px-ff for origin https://www.bloomberg.com.","timestamp":"2025-08-20T14:14:23.696Z"}
+{"level":"info","message":"Session Cookie (JS) set for host www.bloomberg.com with key _pxttld.","timestamp":"2025-08-20T14:14:23.697Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.bloomberg.com with key _pxttld.","timestamp":"2025-08-20T14:14:23.697Z"}
+{"level":"info","message":"Session Cookie (JS) set for host bloomberg.com with key _pxttld.","timestamp":"2025-08-20T14:14:23.698Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host bloomberg.com with key _pxttld.","timestamp":"2025-08-20T14:14:23.698Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host bloomberg.com with key _px2.","timestamp":"2025-08-20T14:14:23.698Z"}
+{"level":"info","message":"Session Cookie (JS) set for host bloomberg.com with key pxcts.","timestamp":"2025-08-20T14:14:23.699Z"}
+{"level":"info","message":"LocalStorage filled with key(s) PX8FCGYgk4_px_hvd for origin https://www.bloomberg.com.","timestamp":"2025-08-20T14:14:23.699Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host bloomberg.com with key _pxvid.","timestamp":"2025-08-20T14:14:23.699Z"}
+{"level":"info","message":"LocalStorage filled with key(s) PX8FCGYgk4_px-ff for origin https://www.bloomberg.com.","timestamp":"2025-08-20T14:14:23.739Z"}
+{"level":"info","message":"LocalStorage filled with key(s) PX8FCGYgk4_px-ff for origin https://www.bloomberg.com.","timestamp":"2025-08-20T14:14:23.740Z"}
+{"level":"info","message":"LocalStorage filled with key(s) PX8FCGYgk4_px-ff for origin https://www.bloomberg.com.","timestamp":"2025-08-20T14:14:23.740Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host bloomberg.com with key _pxde.","timestamp":"2025-08-20T14:14:23.740Z"}
+{"level":"info","message":"LocalStorage filled with key(s) PX8FCGYgk4_px_fp for origin https://www.bloomberg.com.","timestamp":"2025-08-20T14:14:24.612Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host bloomberg.com with key _px2.","timestamp":"2025-08-20T14:14:25.025Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host bloomberg.com with key _pxde.","timestamp":"2025-08-20T14:14:25.026Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host bloomberg.com with key _px2.","timestamp":"2025-08-20T14:14:25.905Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host bloomberg.com with key _pxde.","timestamp":"2025-08-20T14:14:25.905Z"}
+{"level":"info","message":"Done: Loading page","timestamp":"2025-08-20T14:14:26.330Z"}
+{"level":"info","message":"Done: Collecting screenshots","timestamp":"2025-08-20T14:14:26.575Z"}
+{"level":"info","message":"Done: Collecting links","timestamp":"2025-08-20T14:14:26.580Z"}
+{"level":"info","message":"Done: Collecting forms","timestamp":"2025-08-20T14:14:26.581Z"}
+{"level":"info","message":"Done: Collecting cookies","timestamp":"2025-08-20T14:14:26.582Z"}
+{"level":"info","message":"Done: Collecting local storage","timestamp":"2025-08-20T14:14:26.583Z"}
+{"level":"info","message":"Done: Collecting websocket log","timestamp":"2025-08-20T14:14:26.583Z"}
+{"level":"info","message":"Done: Browsing samples","timestamp":"2025-08-20T14:14:26.583Z"}
+{"level":"info","message":"Done: Ending session","timestamp":"2025-08-20T14:14:26.769Z"}

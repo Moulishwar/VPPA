@@ -1,0 +1,11 @@
+- url: https://client.rum.us-east-1.amazonaws.com/1.0.2/cwr.js
+  query: null
+  filter: '://client.rum.'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:16:51 GMT
+  stack:
+    - fileName: https://www.cbssports.com/watch/nfl
+      source: >-
+        requested from https://www.cbssports.com/watch/nfl and matched with
+        easyprivacy.txt filter ://client.rum.
+  occurrances: 1

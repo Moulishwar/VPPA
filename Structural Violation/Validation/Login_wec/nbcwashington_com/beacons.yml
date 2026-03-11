@@ -1,0 +1,927 @@
+- url: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534
+  query:
+    ver: 202534
+  filter: '||sail-horizon.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:10:45 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with fanboy-annoyance.txt filter
+        ||sail-horizon.com^$third-party
+  occurrances: 1
+- url: https://cdn.parsely.com/keys/nbcwashington.com/p.js?ver=3.20.6
+  query:
+    ver: 3.20.6
+  filter: '||parsely.com/keys/$script,third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:45 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter
+        ||parsely.com/keys/$script,third-party
+  occurrances: 1
+- url: https://stats.wp.com/e-202534.js
+  query: null
+  filter: '||stats.wp.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:45 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter ||stats.wp.com^
+  occurrances: 1
+- url: >-
+    https://api.sail-personalize.com/v1/personalize/simple?pageviews=1&isMobile=0
+  query:
+    pageviews: 1
+    isMobile: 0
+  filter: '?pageviews=$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter ?pageviews=$third-party
+  occurrances: 2
+- url: https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location/dnsfeed
+  query: null
+  filter: '||onetrust.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:10:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with fanboy-annoyance.txt filter ||onetrust.com^$third-party
+  occurrances: 1
+- url: https://sb.scorecardresearch.com/beacon.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://cdn.taboola.com/libtrc/nbcots-network/loader.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://c2.taboola.com/nr/nbcots-wrc-tv/newsroom.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://sb.scorecardresearch.com/b?c1=2&c2=6035083&cs_it=b1&cv=4.13.0%2B2504041036&ns__t=1755702646289&ns_c=UTF-8&cs_cfg=1001110&cs_ucfr=&c7=https%3A%2F%2Fwww.nbcwashington.com%2Fvideo%2Fnews%2Flocal%2Ftrayon-white-sworn-in-again-as-ward-8-dc-council-member%2F3972645%2F&c8=Trayon%20White%20sworn%20in%20again%20as%20Ward%208%20DC%20Council%20member%20%E2%80%93%20NBC4%20Washington&c9=
+  query:
+    c1: 2
+    c2: 6035083
+    cs_it: b1
+    cv: 4.13.0+2504041036
+    ns__t: 1755702646289
+    ns_c: UTF-8
+    cs_cfg: 1001110
+    cs_ucfr: ''
+    c7: >-
+      https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+    c8: Trayon White sworn in again as Ward 8 DC Council member – NBC4 Washington
+    c9: ''
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js
+  query: null
+  filter: /otBannerSdk.js
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:10:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with fanboy-annoyance.txt filter /otBannerSdk.js
+  occurrances: 1
+- url: https://cdn.branch.io/branch-latest.min.js
+  query: null
+  filter: '||branch.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter ||branch.io^$third-party
+  occurrances: 1
+- url: >-
+    https://dpm.demdex.net/id?d_visid_ver=5.3.0&d_fieldgroup=MC&d_rtbd=json&d_ver=2&d_orgid=A8AB776A5245B4220A490D44%40AdobeOrg&d_nsid=0&ts=1755702646606
+  query:
+    d_visid_ver: 5.3.0
+    d_fieldgroup: MC
+    d_rtbd: json
+    d_ver: 2
+    d_orgid: A8AB776A5245B4220A490D44@AdobeOrg
+    d_nsid: 0
+    ts: 1755702646606
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter ||demdex.net^
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/extensions/EPb56e12d7054b4acea984e91c910051cc/AppMeasurement.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/extensions/EPb56e12d7054b4acea984e91c910051cc/AppMeasurement_Module_ActivityMap.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://static.criteo.net/js/ld/publishertag.js
+  query: null
+  filter: '||criteo.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter ||criteo.net^$third-party
+  occurrances: 1
+- url: >-
+    https://id.sv.rkdms.com/identity/?vendor=idsv2&sv_cid=5274_04512&sv_pubid=NBCLOCAL&sv_domain=www.nbcwashington.com
+  query:
+    vendor: idsv2
+    sv_cid: '5274_04512'
+    sv_pubid: NBCLOCAL
+    sv_domain: www.nbcwashington.com
+  filter: '||rkdms.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter ||rkdms.com^
+  occurrances: 1
+- url: https://match.adsrvr.org/track/rid?ttd_pid=casale&fmt=json&p=185796
+  query:
+    ttd_pid: casale
+    fmt: json
+    p: 185796
+  filter: '||adsrvr.org^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter ||adsrvr.org^$third-party
+  occurrances: 1
+- url: >-
+    https://pixel.wp.com/g.gif?v=ext&blog=165596213&post=3972645&tz=-4&srv=www.nbcwashington.com&hp=vip&j=1%3A14.5&host=www.nbcwashington.com&ref=&fcp=1128&rand=0.4489629936075452
+  query:
+    v: ext
+    blog: 165596213
+    post: 3972645
+    tz: -4
+    srv: www.nbcwashington.com
+    hp: vip
+    j: '1:14.5'
+    host: www.nbcwashington.com
+    ref: ''
+    fcp: 1128
+    rand: 0.4489629936075452
+  filter: '||pixel.wp.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter ||pixel.wp.com^
+  occurrances: 1
+- url: https://pm-widget.taboola.com/nbcots-network/load.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://gum.criteo.com/sync?c=72&r=2&j=TRC.getRTUS&us_privacy=1---&gdpr=0&gdpr_consent=&gdpr_pd=
+  query:
+    c: 72
+    r: 2
+    j: TRC.getRTUS
+    us_privacy: 1---
+    gdpr: 0
+    gdpr_consent: ''
+    gdpr_pd: ''
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter ||criteo.com^$third-party
+  occurrances: 1
+- url: >-
+    https://beacon.taboola.com/?ab=trecs&pub=nbcots-wrc-tv&trecsImpl=before&start=0&end=0
+  query:
+    ab: trecs
+    pub: nbcots-wrc-tv
+    trecsImpl: before
+    start: 0
+    end: 0
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://jssdkcdns.mparticle.com/js/v2/us1-36d67c9e4d591d4bb1bc1fa6c82ffcb9/mparticle.js?env=0
+  query:
+    env: 0
+  filter: '||mparticle.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter ||mparticle.com^$third-party
+  occurrances: 1
+- url: >-
+    https://app.link/_r?sdk=web2.86.4&branch_key=key_live_neXT1FwqOYOu29K1bYTfrdieDBknvXdw&callback=branch_callback__0
+  query:
+    sdk: web2.86.4
+    branch_key: key_live_neXT1FwqOYOu29K1bYTfrdieDBknvXdw
+    callback: branch_callback__0
+  filter: '||app.link/_r?$script,third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter
+        ||app.link/_r?$script,third-party
+  occurrances: 1
+- url: >-
+    https://nbcuni.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.nbcwashington.com
+  query:
+    d_nsid: 0
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:46 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||demdex.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s57332492226409
+  query: null
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:47 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: https://nbcu.demdex.net/event?d_dil_ver=9.5&_ts=1755702647027
+  query:
+    d_dil_ver: 9.5
+    _ts: 1755702647027
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:47 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter ||demdex.net^
+  occurrances: 6
+- url: https://pm-widget.taboola.com/nbcots-network/pmk-20220605.44.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:47 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://bidder.criteo.com/cdb?ptv=162&profileId=154&cb=87955175015
+  query:
+    ptv: 162
+    profileId: 154
+    cb: 87955175015
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:47 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter ||criteo.com^$third-party
+  occurrances: 1
+- url: https://api2.branch.io/v1/open
+  query: null
+  filter: '||branch.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:47 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter ||branch.io^$third-party
+  occurrances: 1
+- url: https://bidder.criteo.com/csm/events
+  query: null
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:47 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://gum.criteo.com/syncframe?origin=publishertag&topUrl=www.nbcwashington.com#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22nbcwashington.com%22,%22topUrl%22:%22www.nbcwashington.com%22,%22version%22:162,%22origin%22:%22publishertag%22,%22requestId%22:%220.6747128126251811%22}
+  query:
+    origin: publishertag
+    topUrl: www.nbcwashington.com
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:47 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||criteo.com^$third-party
+  occurrances: 1
+- url: https://api2.branch.io/v1/pageview
+  query: null
+  filter: '||branch.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:47 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter ||branch.io^$third-party
+  occurrances: 1
+- url: https://ep2.adtrafficquality.google/generate_204?PVXukg
+  query:
+    PVXukg: null
+  filter: /generate_204?$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:48 GMT
+  stack:
+    - fileName: https://ep2.adtrafficquality.google/sodar/sodar2/237/runner.html
+      source: >-
+        requested from
+        https://ep2.adtrafficquality.google/sodar/sodar2/237/runner.html and
+        matched with easyprivacy.txt filter /generate_204?$image
+  occurrances: 1
+- url: https://events.launchdarkly.com/events/diagnostic/61e73e52574f7e16d1e36e36
+  query: null
+  filter: '||events.launchdarkly.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:48 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter
+        ||events.launchdarkly.com^$third-party
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s55101831042478?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2016%3A10%3A49%203%20-60&mid=59353116083047850100023577674896256309&aamlh=6&ce=UTF-8&pageName=news%3Adetail%20content%20page&g=https%3A%2F%2Fwww.nbcwashington.com%2Fvideo%2Fnews%2Flocal%2Ftrayon-white-sworn-in-again-as-ward-8-dc-council-member%2F3972645%2F&c.&actionmodule=identity%20state%20change&actionname=identity%20state%20change&.c&cc=USD&c1=news&c2=video%20landing&c3=local&c8=nbc&c9=dc&c10=WRC&c20=nbcuotsdivisiontotal&c21=10143972645&c22=Trayon%20White%20sworn%20in%20again%20as%20Ward%208%20DC%20Council%20member&c23=video%20hub&c48=desktop&c52=news%3Adetail%20content%20page&c53=identity%20state%20change&c54=news%3Adetail%20content%20page%20%7C%20identity%20state%20change&c55=identity%20state%20change&v123=unauthenticated&pe=lnk_o&pev2=identity%20state%20change&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=A8AB776A5245B4220A490D44%40AdobeOrg&lrt=233&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 16:10:49 3 -60
+    mid: 5.935311608304785e+37
+    aamlh: 6
+    ce: UTF-8
+    pageName: news:detail content page
+    g: >-
+      https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+    c.: null
+    actionmodule: identity state change
+    actionname: identity state change
+    .c: null
+    cc: USD
+    c1: news
+    c2: video landing
+    c3: local
+    c8: nbc
+    c9: dc
+    c10: WRC
+    c20: nbcuotsdivisiontotal
+    c21: 10143972645
+    c22: Trayon White sworn in again as Ward 8 DC Council member
+    c23: video hub
+    c48: desktop
+    c52: news:detail content page
+    c53: identity state change
+    c54: news:detail content page | identity state change
+    c55: identity state change
+    v123: unauthenticated
+    pe: lnk_o
+    pev2: identity state change
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: A8AB776A5245B4220A490D44@AdobeOrg
+    lrt: 233
+    AQE: 1
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:49 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s59816914693919?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2016%3A10%3A49%203%20-60&mid=59353116083047850100023577674896256309&aamlh=6&ce=UTF-8&pageName=news%3Adetail%20content%20page&g=https%3A%2F%2Fwww.nbcwashington.com%2Fvideo%2Fnews%2Flocal%2Ftrayon-white-sworn-in-again-as-ward-8-dc-council-member%2F3972645%2F&c.&actionmodule=identity%20state%20change&actionname=identity%20state%20change&.c&cc=USD&c1=news&c2=video%20landing&c3=local&c8=nbc&c9=dc&c10=WRC&c20=nbcuotsdivisiontotal&c21=10143972645&c22=Trayon%20White%20sworn%20in%20again%20as%20Ward%208%20DC%20Council%20member&c23=video%20hub&c48=desktop&c52=news%3Adetail%20content%20page&c53=identity%20state%20change&c54=news%3Adetail%20content%20page%20%7C%20identity%20state%20change&c55=identity%20state%20change&v123=unauthenticated&pe=lnk_o&pev2=identity%20state%20change&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=A8AB776A5245B4220A490D44%40AdobeOrg&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 16:10:49 3 -60
+    mid: 5.935311608304785e+37
+    aamlh: 6
+    ce: UTF-8
+    pageName: news:detail content page
+    g: >-
+      https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+    c.: null
+    actionmodule: identity state change
+    actionname: identity state change
+    .c: null
+    cc: USD
+    c1: news
+    c2: video landing
+    c3: local
+    c8: nbc
+    c9: dc
+    c10: WRC
+    c20: nbcuotsdivisiontotal
+    c21: 10143972645
+    c22: Trayon White sworn in again as Ward 8 DC Council member
+    c23: video hub
+    c48: desktop
+    c52: news:detail content page
+    c53: identity state change
+    c54: news:detail content page | identity state change
+    c55: identity state change
+    v123: unauthenticated
+    pe: lnk_o
+    pev2: identity state change
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: A8AB776A5245B4220A490D44@AdobeOrg
+    AQE: 1
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:49 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s54036334654027?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2016%3A10%3A49%203%20-60&mid=59353116083047850100023577674896256309&aamlh=6&ce=UTF-8&pageName=news%3Adetail%20content%20page&g=https%3A%2F%2Fwww.nbcwashington.com%2Fvideo%2Fnews%2Flocal%2Ftrayon-white-sworn-in-again-as-ward-8-dc-council-member%2F3972645%2F&c.&actionmodule=identity%20state%20change&actionname=identity%20state%20change&.c&cc=USD&c1=news&c2=video%20landing&c3=local&c8=nbc&c9=dc&c10=WRC&c20=nbcuotsdivisiontotal&c21=10143972645&c22=Trayon%20White%20sworn%20in%20again%20as%20Ward%208%20DC%20Council%20member&c23=video%20hub&c48=desktop&c52=news%3Adetail%20content%20page&c53=identity%20state%20change&c54=news%3Adetail%20content%20page%20%7C%20identity%20state%20change&c55=identity%20state%20change&v123=unauthenticated&pe=lnk_o&pev2=identity%20state%20change&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=A8AB776A5245B4220A490D44%40AdobeOrg&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 16:10:49 3 -60
+    mid: 5.935311608304785e+37
+    aamlh: 6
+    ce: UTF-8
+    pageName: news:detail content page
+    g: >-
+      https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+    c.: null
+    actionmodule: identity state change
+    actionname: identity state change
+    .c: null
+    cc: USD
+    c1: news
+    c2: video landing
+    c3: local
+    c8: nbc
+    c9: dc
+    c10: WRC
+    c20: nbcuotsdivisiontotal
+    c21: 10143972645
+    c22: Trayon White sworn in again as Ward 8 DC Council member
+    c23: video hub
+    c48: desktop
+    c52: news:detail content page
+    c53: identity state change
+    c54: news:detail content page | identity state change
+    c55: identity state change
+    v123: unauthenticated
+    pe: lnk_o
+    pev2: identity state change
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: A8AB776A5245B4220A490D44@AdobeOrg
+    AQE: 1
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:49 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s58803464851096?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2016%3A10%3A49%203%20-60&mid=59353116083047850100023577674896256309&aamlh=6&ce=UTF-8&pageName=news%3Adetail%20content%20page&g=https%3A%2F%2Fwww.nbcwashington.com%2Fvideo%2Fnews%2Flocal%2Ftrayon-white-sworn-in-again-as-ward-8-dc-council-member%2F3972645%2F&c.&actionmodule=identity%20state%20change&actionname=identity%20state%20change&.c&cc=USD&c1=news&c2=video%20landing&c3=local&c8=nbc&c9=dc&c10=WRC&c20=nbcuotsdivisiontotal&c21=10143972645&c22=Trayon%20White%20sworn%20in%20again%20as%20Ward%208%20DC%20Council%20member&c23=video%20hub&c48=desktop&c52=news%3Adetail%20content%20page&c53=identity%20state%20change&c54=news%3Adetail%20content%20page%20%7C%20identity%20state%20change&c55=identity%20state%20change&v123=unauthenticated&pe=lnk_o&pev2=identity%20state%20change&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=A8AB776A5245B4220A490D44%40AdobeOrg&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 16:10:49 3 -60
+    mid: 5.935311608304785e+37
+    aamlh: 6
+    ce: UTF-8
+    pageName: news:detail content page
+    g: >-
+      https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+    c.: null
+    actionmodule: identity state change
+    actionname: identity state change
+    .c: null
+    cc: USD
+    c1: news
+    c2: video landing
+    c3: local
+    c8: nbc
+    c9: dc
+    c10: WRC
+    c20: nbcuotsdivisiontotal
+    c21: 10143972645
+    c22: Trayon White sworn in again as Ward 8 DC Council member
+    c23: video hub
+    c48: desktop
+    c52: news:detail content page
+    c53: identity state change
+    c54: news:detail content page | identity state change
+    c55: identity state change
+    v123: unauthenticated
+    pe: lnk_o
+    pev2: identity state change
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: A8AB776A5245B4220A490D44@AdobeOrg
+    AQE: 1
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:49 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: https://events.launchdarkly.com/events/bulk/61e73e52574f7e16d1e36e36
+  query: null
+  filter: '||events.launchdarkly.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:51 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter
+        ||events.launchdarkly.com^$third-party
+  occurrances: 1
+- url: >-
+    https://nbcume.hb.omtrdc.net/settings/a8ab776a5245b4220a490d44-adobeorg.xml?r=1755702651081
+  query:
+    r: 1755702651081
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:51 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s5555702618732
+  query: null
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:51 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.hb.omtrdc.net/?s:sc:rsid=nbcuotsdivisiontotal&s:sc:tracking_server=nbcume.sc.omtrdc.net&h:sc:ssl=1&s:sp:ovp=jwplayer&s:sp:sdk=8.30.1%2Bcommercial_master.549.hls.js%401.4.10.jwplayer%40mono.jwplayer-ads-dai%40mono.jwplayer-ads-freewheel%40mono.jwplayer-ads-googima%40mono.jwplayer-ads-header-bidding%40github%3Ajwplayer%2Fjwplayer-ads-header-bidding%23v7.4.5.jwplayer-ads-vast%40mono.jwplayer-analytics%40github%3Ajwplayer%2Fjwplayer-analytics%233.43.x.jwplayer-analytics-kraken%40v0.0.4.jwplayer-plugin-gapro%40mono&s:sp:channel=WRC&s:sp:player_name=jw%20player&s:sp:hb_version=js-2.1.1.192-0bfddc&l:sp:hb_api_lvl=4&s:event:sid=1755702651086854970395&s:event:type=start&l:event:duration=0&l:event:playhead=0&l:event:ts=1755702651113&l:event:prev_ts=-1&s:asset:type=main&s:asset:name=Trayon%20White%20sworn%20in%20again%20as%20Ward%208%20DC%20Council%20member&s:asset:video_id=aoVtlNa9Bsmg&s:asset:publisher=A8AB776A5245B4220A490D44%40AdobeOrg&l:asset:length=58&s:stream:type=vod&l:stream:bitrate=50000&l:stream:fps=29&l:stream:dropped_frames=0&l:stream:startup_time=0&s:meta:a.media.asset=aoVtlNa9Bsmg&s:meta:ovp=html5&s:meta:player_type=fullplayer&s:meta:network=nbc&s:meta:videomarketorigination=WRC&s:meta:videocontentsource=nbc&s:meta:videoSentiment=neutral&s:meta:videoTopic=politics&s:meta:minute=16%3A10&s:meta:hour=16%3A00&s:meta:day=Wednesday&s:meta:date=08%2F20%2F2025&s:meta:videompxid=2443729987998&s:meta:platform=desktop&s:meta:businessunit=dc&s:meta:videopageurl=https%3A%2F%2Fwww.nbcwashington.com%2Fvideo%2Fnews%2Flocal%2Ftrayon-white-sworn-in-again-as-ward-8-dc-council-member%2F3972645%2F&s:meta:continuousplay=first%20play&s:meta:videotag=washington-dc%2C%20local%2C%20dc-council%2C%20news&s:meta:videocollection=home%20top%20videos%2C%20ott%20local
+  query:
+    s:sc:rsid: nbcuotsdivisiontotal
+    s:sc:tracking_server: nbcume.sc.omtrdc.net
+    h:sc:ssl: 1
+    s:sp:ovp: jwplayer
+    s:sp:sdk: >-
+      8.30.1+commercial_master.549.hls.js@1.4.10.jwplayer@mono.jwplayer-ads-dai@mono.jwplayer-ads-freewheel@mono.jwplayer-ads-googima@mono.jwplayer-ads-header-bidding@github:jwplayer/jwplayer-ads-header-bidding#v7.4.5.jwplayer-ads-vast@mono.jwplayer-analytics@github:jwplayer/jwplayer-analytics#3.43.x.jwplayer-analytics-kraken@v0.0.4.jwplayer-plugin-gapro@mono
+    s:sp:channel: WRC
+    s:sp:player_name: jw player
+    s:sp:hb_version: js-2.1.1.192-0bfddc
+    l:sp:hb_api_lvl: 4
+    s:event:sid: 1.755702651086855e+21
+    s:event:type: start
+    l:event:duration: 0
+    l:event:playhead: 0
+    l:event:ts: 1755702651113
+    l:event:prev_ts: -1
+    s:asset:type: main
+    s:asset:name: Trayon White sworn in again as Ward 8 DC Council member
+    s:asset:video_id: aoVtlNa9Bsmg
+    s:asset:publisher: A8AB776A5245B4220A490D44@AdobeOrg
+    l:asset:length: 58
+    s:stream:type: vod
+    l:stream:bitrate: 50000
+    l:stream:fps: 29
+    l:stream:dropped_frames: 0
+    l:stream:startup_time: 0
+    s:meta:a.media.asset: aoVtlNa9Bsmg
+    s:meta:ovp: html5
+    s:meta:player_type: fullplayer
+    s:meta:network: nbc
+    s:meta:videomarketorigination: WRC
+    s:meta:videocontentsource: nbc
+    s:meta:videoSentiment: neutral
+    s:meta:videoTopic: politics
+    s:meta:minute: '16:10'
+    s:meta:hour: '16:00'
+    s:meta:day: Wednesday
+    s:meta:date: 08/20/2025
+    s:meta:videompxid: 2443729987998
+    s:meta:platform: desktop
+    s:meta:businessunit: dc
+    s:meta:videopageurl: >-
+      https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+    s:meta:continuousplay: first play
+    s:meta:videotag: washington-dc, local, dc-council, news
+    s:meta:videocollection: home top videos, ott local
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:51 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://prd.jwpltx.com/v1/jwplayer6/ping.gif?h=-482259260&e=pa&n=0657452821256651&abc=0&aid=NZmKqxH6Ee6MGB6nOJnC5g&amp=0&at=1&c=2&ccp=0&cp=1&d=1&eb=0&ed=6&emi=1cbfwykc1k9e&i=0&lid=l0o78413nzqv&lsa=set&mt=1&pbd=1&pbr=1&pgi=3zwded12szg3&ph=0&pii=0&pl=0&plc=1&pli=t0acqz1w1uil&pp=hlsjs&ppm=VOD&prc=1&ps=3&pss=1&pt=Trayon%20White%20sworn%20in%20again%20as%20Ward%208%20DC%20Council%20member%20%E2%80%93%20NBC4%20Washington&pu=https%3A%2F%2Fwww.nbcwashington.com%2Fvideo%2Fnews%2Flocal%2Ftrayon-white-sworn-in-again-as-ward-8-dc-council-member%2F3972645%2F&pv=8.30.1&pyc=0&s=0&sdk=0&stc=1&stpe=0&tv=4.0.9&vb=0&vi=0&vl=90&wd=836&ab=1&cme=0&flc=0&lng=en-US&mu=https%3A%2F%2Fprodamdlim.akamaized.net%2Fout%2Fv1%2Fab498c6a44154e018ba5bb431390844a%2F2bb150785d0e46878b849fb4f8add1c9%2Fd81eee37923941738ba5c009f69b18ec%2Findex.m3u8&pd=2&pdr=&plng=en-US&pni=0&pogt=Trayon%20White%20sworn%20in%20again%20as%20Ward%208%20DC%20Council%20member&pr=2&tb=0&vd=58&sa=1755702651121
+  query:
+    h: -482259260
+    e: pa
+    'n': '0657452821256651'
+    abc: 0
+    aid: NZmKqxH6Ee6MGB6nOJnC5g
+    amp: 0
+    at: 1
+    c: 2
+    ccp: 0
+    cp: 1
+    d: 1
+    eb: 0
+    ed: 6
+    emi: 1cbfwykc1k9e
+    i: 0
+    lid: l0o78413nzqv
+    lsa: set
+    mt: 1
+    pbd: 1
+    pbr: 1
+    pgi: 3zwded12szg3
+    ph: 0
+    pii: 0
+    pl: 0
+    plc: 1
+    pli: t0acqz1w1uil
+    pp: hlsjs
+    ppm: VOD
+    prc: 1
+    ps: 3
+    pss: 1
+    pt: Trayon White sworn in again as Ward 8 DC Council member – NBC4 Washington
+    pu: >-
+      https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+    pv: 8.30.1
+    pyc: 0
+    s: 0
+    sdk: 0
+    stc: 1
+    stpe: 0
+    tv: 4.0.9
+    vb: 0
+    vi: 0
+    vl: 90
+    wd: 836
+    ab: 1
+    cme: 0
+    flc: 0
+    lng: en-US
+    mu: >-
+      https://prodamdlim.akamaized.net/out/v1/ab498c6a44154e018ba5bb431390844a/2bb150785d0e46878b849fb4f8add1c9/d81eee37923941738ba5c009f69b18ec/index.m3u8
+    pd: 2
+    pdr: ''
+    plng: en-US
+    pni: 0
+    pogt: Trayon White sworn in again as Ward 8 DC Council member
+    pr: 2
+    tb: 0
+    vd: 58
+    sa: 1755702651121
+  filter: /ping.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:10:51 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+      source: >-
+        requested from
+        https://www.nbcwashington.com/video/news/local/trayon-white-sworn-in-again-as-ward-8-dc-council-member/3972645/
+        and matched with easyprivacy.txt filter /ping.gif?
+  occurrances: 1

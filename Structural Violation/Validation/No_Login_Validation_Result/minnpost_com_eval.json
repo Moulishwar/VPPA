@@ -1,0 +1,122 @@
+{
+  "url": "https://www.minnpost.com/inside-minnpost/2019/05/video-at-minnroast-duluth-mayor-emily-larson-on-being-superior/",
+  "site_name": "minnpost_com",
+  "analysis_timestamp": "2025-08-20T17:34:12.981444",
+  "tracking_domains": {
+    "detected_domains": 20,
+    "wec_domains": 4,
+    "overlap": 2,
+    "detected_unique": 18,
+    "wec_unique": 2,
+    "overlap_rate": 9.090909090909092,
+    "detected_overlap": 10.0,
+    "wec_overlap": 50.0,
+    "coverage_score": 90.0,
+    "missing_rate": 50.0,
+    "overlap_domains": [
+      "s0.wp.com",
+      "cdn.parsely.com"
+    ],
+    "detected_unique_domains": [
+      "stats.g.doubleclick.net",
+      "stats.wp.com",
+      "f45dfc50cd0fe34c16f7a4a1b4387e8f.safeframe.googlesyndication.com",
+      "pixel.wp.com",
+      "tpc.googlesyndication.com",
+      "securepubads.g.doubleclick.net",
+      "ep2.adtrafficquality.google",
+      "www.google.co.uk",
+      "p1.parsely.com",
+      "www.google.com",
+      "pagead2.googlesyndication.com",
+      "i.ytimg.com",
+      "region1.google-analytics.com",
+      "region1.analytics.google.com",
+      "c0.wp.com",
+      "ep1.adtrafficquality.google",
+      "www.googletagmanager.com",
+      "www.gstatic.com"
+    ],
+    "wec_unique_domains": [
+      "licensebuttons.net",
+      "www.minnpost.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 12,
+    "wec_cookies": 4,
+    "overlap": 4,
+    "detected_unique": 8,
+    "wec_unique": 0,
+    "overlap_rate": 33.33333333333333,
+    "detected_overlap": 33.33333333333333,
+    "wec_overlap": 100.0,
+    "coverage_score": 66.66666666666666,
+    "missing_rate": 0.0,
+    "overlap_cookies": [
+      "parsely_uuid",
+      "_parsely_session",
+      "_parsely_visitor",
+      "cookies.js_dtest"
+    ],
+    "detected_unique_cookies": [
+      "newspack-cid",
+      "_ga_9YNZEFS945",
+      "tk_aip",
+      "_ga",
+      "tk_tc",
+      "__eoi",
+      "tk_ai",
+      "_ga_FVCBX27SJ1"
+    ],
+    "wec_unique_cookies": []
+  },
+  "local_storage": {
+    "detected_storage": 7,
+    "wec_storage": 0,
+    "overlap": 0,
+    "detected_unique": 7,
+    "wec_unique": 0,
+    "overlap_rate": 0.0,
+    "detected_overlap": 0.0,
+    "wec_overlap": 0.0,
+    "coverage_score": 100.0,
+    "missing_rate": 0.0,
+    "overlap_storage": [],
+    "detected_unique_storage": [
+      "np_reader_1_article_view_per_month",
+      "np_reader_1__unsynced",
+      "np_reader_1_activity",
+      "_grecaptcha",
+      "np_reader_1_reader",
+      "np_reader_1_article_view_per_week",
+      "np_reader_1_pageviews"
+    ],
+    "wec_unique_storage": []
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 52,
+      "earliest_timestamp": 1755524109591,
+      "latest_timestamp": 1755524216675
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 10.0,
+    "tracking_coverage": 90.0,
+    "tracking_missing": 50.0,
+    "cookie_overlap": 33.33333333333333,
+    "cookie_coverage": 66.66666666666666,
+    "cookie_missing": 0.0,
+    "storage_overlap": 0.0,
+    "storage_coverage": 100.0,
+    "storage_missing": 0.0,
+    "total_overlap_rate": 21.666666666666664,
+    "total_coverage_rate": 85.55555555555554,
+    "total_missing_rate": 50.0
+  }
+}

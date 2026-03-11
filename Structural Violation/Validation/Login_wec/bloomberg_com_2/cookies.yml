@@ -1,0 +1,299 @@
+- name: _pxvid
+  value: eeed2a15-7dcf-11f0-91ea-6c7aaf1d24ba
+  domain: bloomberg.com
+  path: /
+  expires: 1787235248
+  size: 42
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:14:08.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 17474
+        lineNumber: 2
+        fileName: https://client.px-cloud.net/PX8FCGYgk4/main.min.js
+        functionName: Un
+        source: '    at Un (https://client.px-cloud.net/PX8FCGYgk4/main.min.js:2:17474)'
+      - columnNumber: 70379
+        lineNumber: 2
+        fileName: https://client.px-cloud.net/PX8FCGYgk4/main.min.js
+        functionName: Object.OOOlOl
+        source: '    at Object.OOOlOl (https://client.px-cloud.net/PX8FCGYgk4/main.min.js:2:70379)'
+    type: Cookie.JS
+    location: >-
+      https://www.bloomberg.com/news/videos/2025-07-30/executive-education-boosts-harvard-s-revenue-video
+  firstPartyStorage: false
+- name: session_key
+  value: 00a794b157b40e9782fe26832a77f15866557a87
+  domain: bloomberg.com
+  path: /
+  expires: 1787235247.324752
+  size: 51
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:14:07.324Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://www.bloomberg.com/news/videos/2025-07-30/executive-education-boosts-harvard-s-revenue-video
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.bloomberg.com/news/videos/2025-07-30/executive-education-boosts-harvard-s-revenue-video
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: agent_id
+  value: 0198c7d4-770b-78d7-b954-e2952a8b3d7c
+  domain: bloomberg.com
+  path: /
+  expires: 1787235247.324736
+  size: 44
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:14:07.324Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://www.bloomberg.com/news/videos/2025-07-30/executive-education-boosts-harvard-s-revenue-video
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.bloomberg.com/news/videos/2025-07-30/executive-education-boosts-harvard-s-revenue-video
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: _session_id_backup
+  value: 0198c7d4-770b-7e98-ac85-7f11ade57981
+  domain: bloomberg.com
+  path: /
+  expires: 1787235247.324702
+  size: 54
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:14:07.324Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://www.bloomberg.com/news/videos/2025-07-30/executive-education-boosts-harvard-s-revenue-video
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.bloomberg.com/news/videos/2025-07-30/executive-education-boosts-harvard-s-revenue-video
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: session_id
+  value: 0198c7d4-770b-7e98-ac85-7f11ade57981
+  domain: bloomberg.com
+  path: /
+  expires: 1787235247.324628
+  size: 46
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:14:07.324Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://www.bloomberg.com/news/videos/2025-07-30/executive-education-boosts-harvard-s-revenue-video
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.bloomberg.com/news/videos/2025-07-30/executive-education-boosts-harvard-s-revenue-video
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: _pxhd
+  value: >-
+    BjToKWR19MfxLeSwUGYgf5S-0x5jTbtbs/rLBUC2QGLcf5velQU-ynBE7eGYNUTu9dEi06toXN1m2Vj5-ee5OA==:DKIGfBzPQBTFclKB6TfaDg6kx7Cu55ILZiMgHRdVaX9rDEV6rvCLN/6/RQgMKF81l/IbUzqTzrvlUbB/mSSyqYE5wcW6qnKYVmlv6XY2fD4=
+  domain: www.bloomberg.com
+  path: /
+  expires: 1787235247.324328
+  size: 202
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:14:07.324Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://www.bloomberg.com/news/videos/2025-07-30/executive-education-boosts-harvard-s-revenue-video
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.bloomberg.com/news/videos/2025-07-30/executive-education-boosts-harvard-s-revenue-video
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: _px2
+  value: >-
+    eyJ1IjoiZWVlZDI1ZTYtN2RjZi0xMWYwLTkxZWEtYTU5Njk2NDQ0N2M5IiwidiI6ImVlZWQyYTE1LTdkY2YtMTFmMC05MWVhLTZjN2FhZjFkMjRiYSIsInQiOjYyMDIzMzg4MDAxMiwiaCI6IjAwZTRmNGNjNTY1MjNiZTUyNWUzOGQ3NWU3ZjdjNjQyZGZmMmMzYzM1NDUxMjY1MmUxZGIzZTM4OTUxMzgyODgifQ==
+  domain: bloomberg.com
+  path: /
+  expires: 1755699579
+  size: 240
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:19:39.000Z
+  expiresDays: 0
+  log:
+    stack:
+      - columnNumber: 17474
+        lineNumber: 2
+        fileName: https://client.px-cloud.net/PX8FCGYgk4/main.min.js
+        functionName: Un
+        source: '    at Un (https://client.px-cloud.net/PX8FCGYgk4/main.min.js:2:17474)'
+      - columnNumber: 74079
+        lineNumber: 2
+        fileName: https://client.px-cloud.net/PX8FCGYgk4/main.min.js
+        functionName: Object.ff
+        source: '    at Object.ff (https://client.px-cloud.net/PX8FCGYgk4/main.min.js:2:74079)'
+    type: Cookie.JS
+    location: >-
+      https://www.bloomberg.com/news/videos/2025-07-30/executive-education-boosts-harvard-s-revenue-video
+  firstPartyStorage: false
+- name: _pxde
+  value: >-
+    576488280cca7bc2bf6b21d109f7cce28f3ce28883a205e64e0ea05117496e84:eyJ0aW1lc3RhbXAiOjE3NTU2OTkyNDkyODAsImZfa2IiOjAsImlwY19pZCI6W119
+  domain: bloomberg.com
+  path: /
+  expires: 1755699579
+  size: 134
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:19:39.000Z
+  expiresDays: 0
+  log:
+    stack:
+      - columnNumber: 17474
+        lineNumber: 2
+        fileName: https://client.px-cloud.net/PX8FCGYgk4/main.min.js
+        functionName: Un
+        source: '    at Un (https://client.px-cloud.net/PX8FCGYgk4/main.min.js:2:17474)'
+      - columnNumber: 71247
+        lineNumber: 2
+        fileName: https://client.px-cloud.net/PX8FCGYgk4/main.min.js
+        functionName: Object.OlllOlll
+        source: '    at Object.OlllOlll (https://client.px-cloud.net/PX8FCGYgk4/main.min.js:2:71247)'
+    type: Cookie.JS
+    location: >-
+      https://www.bloomberg.com/news/videos/2025-07-30/executive-education-boosts-harvard-s-revenue-video
+  firstPartyStorage: false
+- name: pxcts
+  value: ef96ff31-7dcf-11f0-a378-8c2c70007705
+  domain: bloomberg.com
+  path: /
+  expires: -1
+  size: 41
+  httpOnly: false
+  secure: false
+  session: true
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 17474
+        lineNumber: 2
+        fileName: https://client.px-cloud.net/PX8FCGYgk4/main.min.js
+        functionName: Un
+        source: '    at Un (https://client.px-cloud.net/PX8FCGYgk4/main.min.js:2:17474)'
+      - columnNumber: 72308
+        lineNumber: 2
+        fileName: https://client.px-cloud.net/PX8FCGYgk4/main.min.js
+        functionName: Object.OlllOOOl
+        source: '    at Object.OlllOOOl (https://client.px-cloud.net/PX8FCGYgk4/main.min.js:2:72308)'
+    type: Cookie.JS
+    location: >-
+      https://www.bloomberg.com/news/videos/2025-07-30/executive-education-boosts-harvard-s-revenue-video
+  firstPartyStorage: false
+- name: _pxttld
+  domain: www.bloomberg.com
+  path: /news/videos/2025-07-30
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 16898
+        lineNumber: 2
+        fileName: https://client.px-cloud.net/PX8FCGYgk4/main.min.js
+        functionName: 'On'
+        source: '    at On (https://client.px-cloud.net/PX8FCGYgk4/main.min.js:2:16898)'
+      - columnNumber: 17543
+        lineNumber: 2
+        fileName: https://client.px-cloud.net/PX8FCGYgk4/main.min.js
+        functionName: Nn
+        source: '    at Nn (https://client.px-cloud.net/PX8FCGYgk4/main.min.js:2:17543)'
+    type: Cookie.JS
+    location: >-
+      https://www.bloomberg.com/news/videos/2025-07-30/executive-education-boosts-harvard-s-revenue-video
+  session: true
+  firstPartyStorage: false
+- name: _pxttld
+  domain: bloomberg.com
+  path: /news/videos/2025-07-30
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 16898
+        lineNumber: 2
+        fileName: https://client.px-cloud.net/PX8FCGYgk4/main.min.js
+        functionName: 'On'
+        source: '    at On (https://client.px-cloud.net/PX8FCGYgk4/main.min.js:2:16898)'
+      - columnNumber: 16620
+        lineNumber: 2
+        fileName: https://client.px-cloud.net/PX8FCGYgk4/main.min.js
+        functionName: Fn
+        source: '    at Fn (https://client.px-cloud.net/PX8FCGYgk4/main.min.js:2:16620)'
+    type: Cookie.JS
+    location: >-
+      https://www.bloomberg.com/news/videos/2025-07-30/executive-education-boosts-harvard-s-revenue-video
+  session: true
+  firstPartyStorage: false

@@ -1,0 +1,82 @@
+{
+  "url": "https://www.facebook.com/watch/?ref=search&v=1467340331067686&external_log_id=80c47ba6-9f40-45a8-a16a-e79e9c364925&q=videos",
+  "site_name": "facebook_com_2",
+  "analysis_timestamp": "2025-08-20T15:23:47.052905",
+  "tracking_domains": {
+    "detected_domains": 4,
+    "wec_domains": 1,
+    "overlap": 0,
+    "detected_unique": 4,
+    "wec_unique": 1,
+    "overlap_rate": 0.0,
+    "detected_overlap": 0.0,
+    "wec_overlap": 0.0,
+    "coverage_score": 100.0,
+    "missing_rate": 100.0,
+    "overlap_domains": [],
+    "detected_unique_domains": [
+      "static.xx.fbcdn.net",
+      "scontent-man2-1.xx.fbcdn.net",
+      "video-man2-1.xx.fbcdn.net",
+      "scontent.xx.fbcdn.net"
+    ],
+    "wec_unique_domains": [
+      "www.facebook.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 0,
+    "wec_cookies": 0,
+    "overlap": 0,
+    "detected_unique": 0,
+    "wec_unique": 0,
+    "overlap_rate": 0.0,
+    "detected_overlap": 0.0,
+    "wec_overlap": 0.0,
+    "coverage_score": 0.0,
+    "missing_rate": 0.0,
+    "overlap_cookies": [],
+    "detected_unique_cookies": [],
+    "wec_unique_cookies": []
+  },
+  "local_storage": {
+    "detected_storage": 0,
+    "wec_storage": 0,
+    "overlap": 0,
+    "detected_unique": 0,
+    "wec_unique": 0,
+    "overlap_rate": 0.0,
+    "detected_overlap": 0.0,
+    "wec_overlap": 0.0,
+    "coverage_score": 0.0,
+    "missing_rate": 0.0,
+    "overlap_storage": [],
+    "detected_unique_storage": [],
+    "wec_unique_storage": []
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 68,
+      "earliest_timestamp": 1755541790915,
+      "latest_timestamp": 1755541875732
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 0.0,
+    "tracking_coverage": 100.0,
+    "tracking_missing": 100.0,
+    "cookie_overlap": 0.0,
+    "cookie_coverage": 0.0,
+    "cookie_missing": 0.0,
+    "storage_overlap": 0.0,
+    "storage_coverage": 0.0,
+    "storage_missing": 0.0,
+    "total_overlap_rate": 0,
+    "total_coverage_rate": 100.0,
+    "total_missing_rate": 100.0
+  }
+}

@@ -1,0 +1,397 @@
+- url: https://www.datadoghq-browser-agent.com/datadog-rum-v4.js
+  query: null
+  filter: '||datadoghq-browser-agent.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:19:55 GMT
+  stack:
+    - fileName: https://www.foxnews.com/video/6373849221112
+      source: >-
+        requested from https://www.foxnews.com/video/6373849221112 and matched
+        with easyprivacy.txt filter ||datadoghq-browser-agent.com^$third-party
+  occurrances: 1
+- url: >-
+    https://www.knotch-cdn.com/ktag/latest/ktag.min.js?accountId=0c1098d4-e85c-41fd-be56-6189d39234c9
+  query:
+    accountId: 0c1098d4-e85c-41fd-be56-6189d39234c9
+  filter: '||knotch-cdn.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:19:55 GMT
+  stack:
+    - fileName: https://www.foxnews.com/video/6373849221112
+      source: >-
+        requested from https://www.foxnews.com/video/6373849221112 and matched
+        with easyprivacy.txt filter ||knotch-cdn.com^$third-party
+  occurrances: 1
+- url: >-
+    https://dpm.demdex.net/id?d_visid_ver=4.4.0&d_fieldgroup=MC&d_rtbd=json&d_ver=2&d_verify=1&d_orgid=17FC406C5357BA6E0A490D4D%40AdobeOrg&d_nsid=0&ts=1755688796238
+  query:
+    d_visid_ver: 4.4.0
+    d_fieldgroup: MC
+    d_rtbd: json
+    d_ver: 2
+    d_verify: 1
+    d_orgid: 17FC406C5357BA6E0A490D4D@AdobeOrg
+    d_nsid: 0
+    ts: 1755688796238
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:19:56 GMT
+  stack:
+    - fileName: https://www.foxnews.com/video/6373849221112
+      source: >-
+        requested from https://www.foxnews.com/video/6373849221112 and matched
+        with easyprivacy.txt filter ||demdex.net^
+  occurrances: 6
+- url: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+  query: null
+  filter: '||appboycdn.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:19:56 GMT
+  stack:
+    - fileName: https://www.foxnews.com/video/6373849221112
+      source: >-
+        requested from https://www.foxnews.com/video/6373849221112 and matched
+        with easyprivacy.txt filter ||appboycdn.com^$third-party
+  occurrances: 1
+- url: >-
+    https://pix.pub/t.png?l=foxnews-pix-fox-news-reach-and-frequency-062d298b-c587-4c31-a1b7-81d0d182403b&t=493201.2751480493
+  query:
+    l: >-
+      foxnews-pix-fox-news-reach-and-frequency-062d298b-c587-4c31-a1b7-81d0d182403b
+    t: 493201.2751480493
+  filter: '||pix.pub^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:19:56 GMT
+  stack:
+    - fileName: https://www.foxnews.com/video/6373849221112
+      source: >-
+        requested from https://www.foxnews.com/video/6373849221112 and matched
+        with easyprivacy.txt filter ||pix.pub^
+  occurrances: 2
+- url: >-
+    https://smetrics.foxnews.com/id?d_visid_ver=4.4.0&d_fieldgroup=A&mcorgid=17FC406C5357BA6E0A490D4D%40AdobeOrg&mid=18183216779043970755886656896313815625&ts=1755688796342
+  query:
+    d_visid_ver: 4.4.0
+    d_fieldgroup: A
+    mcorgid: 17FC406C5357BA6E0A490D4D@AdobeOrg
+    mid: 1.818321677904397e+37
+    ts: 1755688796342
+  filter: '||smetrics.foxnews.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:19:56 GMT
+  stack:
+    - fileName: https://www.foxnews.com/video/6373849221112
+      source: >-
+        requested from https://www.foxnews.com/video/6373849221112 and matched
+        with easyprivacy.txt filter ||smetrics.foxnews.com^
+  occurrances: 1
+- url: https://sdk.iad-05.braze.com/api/v3/data/
+  query: null
+  filter: '||braze.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:19:56 GMT
+  stack:
+    - fileName: https://www.foxnews.com/video/6373849221112
+      source: >-
+        requested from https://www.foxnews.com/video/6373849221112 and matched
+        with fanboy-annoyance.txt filter ||braze.com^$third-party
+  occurrances: 1
+- url: >-
+    https://smetrics.foxnews.com/b/ss/foxnews/1/JS-2.23.0/s338348679599?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2012%3A19%3A56%203%20-60&mid=18183216779043970755886656896313815625&ce=ISO-8859-1&ns=foxnews&pageName=fnc%3Afox-news.video%3Aon-demand%3Avideo%3Avideo&g=https%3A%2F%2Fwww.foxnews.com%2Fvideo%2F6373849221112&cc=USD&ch=fox-news.video&events=event1%2Cevent42&c1=fox-news.video&v1=D%3Dc1&h1=fnc%2Cfox-news.video%2Con-demand&c2=fox-news.video%2Fon-demand&v2=D%3Dc2&c3=fox-news.video%2Fon-demand&v3=D%3Dc3&c4=fox-news.video%2Fon-demand&v4=D%3Dc4&c10=D%3DpageName&v10=D%3DpageName&c11=dHJhbnNjcmlwdDI0Mw%3D%3D&v11=D%3Dc11&c12=Gutfeld%3A%20A%20bitter%20hack%20is%20on%20the%20attack%20%7C%20Fox%20News%20Video&v12=D%3Dc12&c13=video&v13=D%3Dc13&c14=NA&v14=D%3Dc14&c15=Fox%20News&v15=D%3Dc15&c16=on-demand&v16=D%3Dc16&c22=New&v22=New&c23=D%3DpageName&c27=First%20Visit&c40=fox-news.video%3Avideo%3A6373849221112&c41=7%3A00AM&c42=Wednesday&c58=undefined%7Cundefined&c59=undefinedxundefined&c60=undefinedxundefined&c63=false&c75=www.foxnews.com%2Fvideo%2F6373849221112&v75=www.foxnews.com%2Fvideo%2F6373849221112&v82=false&v143=2dae0635-b79b-4937-a0e6-ae83663b7bed&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=17FC406C5357BA6E0A490D4D%40AdobeOrg&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 12:19:56 3 -60
+    mid: 1.818321677904397e+37
+    ce: ISO-8859-1
+    ns: foxnews
+    pageName: fnc:fox-news.video:on-demand:video:video
+    g: https://www.foxnews.com/video/6373849221112
+    cc: USD
+    ch: fox-news.video
+    events: event1,event42
+    c1: fox-news.video
+    v1: D=c1
+    h1: fnc,fox-news.video,on-demand
+    c2: fox-news.video/on-demand
+    v2: D=c2
+    c3: fox-news.video/on-demand
+    v3: D=c3
+    c4: fox-news.video/on-demand
+    v4: D=c4
+    c10: D=pageName
+    v10: D=pageName
+    c11: dHJhbnNjcmlwdDI0Mw==
+    v11: D=c11
+    c12: 'Gutfeld: A bitter hack is on the attack | Fox News Video'
+    v12: D=c12
+    c13: video
+    v13: D=c13
+    c14: NA
+    v14: D=c14
+    c15: Fox News
+    v15: D=c15
+    c16: on-demand
+    v16: D=c16
+    c22: New
+    v22: New
+    c23: D=pageName
+    c27: First Visit
+    c40: fox-news.video:video:6373849221112
+    c41: 7:00AM
+    c42: Wednesday
+    c58: undefined|undefined
+    c59: undefinedxundefined
+    c60: undefinedxundefined
+    c63: false
+    c75: www.foxnews.com/video/6373849221112
+    v75: www.foxnews.com/video/6373849221112
+    v82: false
+    v143: 2dae0635-b79b-4937-a0e6-ae83663b7bed
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: 17FC406C5357BA6E0A490D4D@AdobeOrg
+    AQE: 1
+  filter: '||smetrics.foxnews.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:19:56 GMT
+  stack:
+    - fileName: https://www.foxnews.com/video/6373849221112
+      source: >-
+        requested from https://www.foxnews.com/video/6373849221112 and matched
+        with easyprivacy.txt filter ||smetrics.foxnews.com^
+  occurrances: 1
+- url: https://frontdoor.knotch.it/ingress
+  query: null
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:19:56 GMT
+  stack:
+    - fileName: https://www.foxnews.com/video/6373849221112
+      source: >-
+        requested from https://www.foxnews.com/video/6373849221112 and matched
+        with easyprivacy.txt filter $ping,third-party
+  occurrances: 3
+- url: https://prod.fennec.atp.fox/js/fennec.js
+  query: null
+  filter: '||prod.fennec.atp.fox^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:19:56 GMT
+  stack:
+    - fileName: https://www.foxnews.com/video/6373849221112
+      source: >-
+        requested from https://www.foxnews.com/video/6373849221112 and matched
+        with easyprivacy.txt filter ||prod.fennec.atp.fox^
+  occurrances: 2
+- url: >-
+    https://prod.fennec.atp.fox/config/v2?query=query%20FennecConfig(%24businessUnit%3A%20String!)%20%7B%20opx%20%7B%20accountId%20idspaceMap%20%7B%20all%20%7B%20key%20value%20%7D%20%7D%20%7D%20bu%20%7B%20one(key%3A%20%24businessUnit)%20%7B%20value%20%7B%20origin%20spec%20xidEndpoint%20pyxisEndpoint%20cdpBase%20defaultEvents%20firstPartyXidCookieEnabled%20opx%20%7B%20enabled%20%7D%20%7D%20%7D%20%7D%20%7D&variables=%7B%22businessUnit%22%3A%22fnc%22%7D&operationName=FennecConfig
+  query:
+    query: >-
+      query FennecConfig($businessUnit: String!) { opx { accountId idspaceMap {
+      all { key value } } } bu { one(key: $businessUnit) { value { origin spec
+      xidEndpoint pyxisEndpoint cdpBase defaultEvents firstPartyXidCookieEnabled
+      opx { enabled } } } } }
+    variables:
+      businessUnit: fnc
+    operationName: FennecConfig
+  filter: '||prod.fennec.atp.fox^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:19:57 GMT
+  stack:
+    - fileName: https://www.foxnews.com/video/6373849221112
+      source: >-
+        requested from https://www.foxnews.com/video/6373849221112 and matched
+        with easyprivacy.txt filter ||prod.fennec.atp.fox^
+  occurrances: 4
+- url: >-
+    https://amp.akamaized.net/amp.gif?prod=premier&prodver=9.0.23&platform=web&os=Linux&browser=Chrome&browserver=126.0&url=https%3A%2F%2Fstatic.foxnews.com%2Fstatic%2Forion%2Fhtml%2Fvideo%2Fiframe%2Fvod.html%3Fv%3Dnull%23uid%3Dfnc-embed-2%26url%3Dwww.foxnews.com%252Fvideo%252F6373849221112&event=create&&lic=
+  query:
+    prod: premier
+    prodver: 9.0.23
+    platform: web
+    os: Linux
+    browser: Chrome
+    browserver: 126
+    url: >-
+      https://static.foxnews.com/static/orion/html/video/iframe/vod.html?v=null#uid=fnc-embed-2&url=www.foxnews.com%2Fvideo%2F6373849221112
+    event: create
+    '': null
+    lic: ''
+  filter: /amp.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:20:02 GMT
+  stack:
+    - fileName: >-
+        https://static.foxnews.com/static/orion/html/video/iframe/vod.html?v=null#uid=fnc-embed-2&url=www.foxnews.com%2Fvideo%2F6373849221112
+      source: >-
+        requested from
+        https://static.foxnews.com/static/orion/html/video/iframe/vod.html?v=null#uid=fnc-embed-2&url=www.foxnews.com%2Fvideo%2F6373849221112
+        and matched with easyprivacy.txt filter /amp.gif?
+  occurrances: 2
+- url: >-
+    https://foxnews.hb.omtrdc.net/settings/17fc406c5357ba6e0a490d4d-adobeorg.xml?r=1755688802648
+  query:
+    r: 1755688802648
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:20:02 GMT
+  stack:
+    - fileName: >-
+        https://static.foxnews.com/static/orion/html/video/iframe/vod.html?v=null#uid=fnc-embed-2&url=www.foxnews.com%2Fvideo%2F6373849221112
+      source: >-
+        requested from
+        https://static.foxnews.com/static/orion/html/video/iframe/vod.html?v=null#uid=fnc-embed-2&url=www.foxnews.com%2Fvideo%2F6373849221112
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://foxnews.hb.omtrdc.net/?s:sc:rsid=foxnews&s:sc:tracking_server=smetrics.foxnews.com&h:sc:ssl=1&s:sp:ovp=AMP%20v9.0.23%2Bpremier%3Ahtml5&s:sp:sdk=AMP%20v9.0.23%2Bpremier&s:sp:channel=Fox%20News&s:sp:player_name=CLIP&s:sp:hb_version=js-2.2.0.223-05c3c4&l:sp:hb_api_lvl=4&s:event:sid=175568880265512394956&s:event:type=start&l:event:duration=0&l:event:playhead=0&l:event:ts=1755688802658&l:event:prev_ts=-1&s:asset:type=main&s:asset:name=Gutfeld%3A%20A%20bitter%20hack%20is%20on%20the%20attack&s:asset:video_id=6373849221112&s:asset:publisher=17FC406C5357BA6E0A490D4D%40AdobeOrg&l:asset:length=553&s:stream:type=vod&l:stream:bitrate=0&l:stream:fps=0&l:stream:dropped_frames=0&l:stream:startup_time=0&s:meta:a.media.view=true&s:meta:fn.ContentLevel1=fox-news.video&s:meta:fn.ContentLevel2=fox-news.video%2Fon-demand&s:meta:fn.ContentLevel3=fox-news.video%2Fon-demand&s:meta:fn.ContentLevel4=fox-news.video%2Fon-demand&s:meta:fn.PageName=fnc%3Afox-news.video%3Aon-demand%3Avideo%3Avideo&s:meta:fn.GlobalLinkName=NA&s:meta:fn.PageNameLinkNameID=NA&s:meta:fn.PagesConversion=D%3DpageName&s:meta:fn.ContentName=Gutfeld%3A%20A%20bitter%20hack%20is%20on%20the%20attack%20%7C%20Fox%20News%20Video&s:meta:fn.InternalCampaignCode=NA&s:meta:fn.NewvsRepeatVisitors=New&s:meta:fn.VisitorNumberPerMonth=NA&s:meta:fn.DaysSinceLastVisit=First%20Visit&s:meta:fn.AltPagesReport=fox-news.video%3Avideo%3A6373849221112&s:meta:fn.Hour=7%3A00AM&s:meta:fn.Day=Wednesday&s:meta:fn.PublishDate=Wed%20Aug%2020%202025%2012%3A20%3A02%20GMT%2B0100%20(British%20Summer%20Time)&s:meta:fn.ContentType=video&s:meta:fn.ContentAuthor=NA&s:meta:fn.ContentSource=Fox%20News&s:meta:fn.Category=NA&s:meta:fn.VideoCategory=on_air%2Con_air%7Cgutfeld%2Cpersonality%2Cpersonality%7Cgreg_gutfield%2Cpersonality%7Ckennedy%2Cpersonality%7Ctyrus%2Cprimary_politics%2Cprimary_us&s:meta:fn.PageLoadEvents=event1%2Cevent42&s:meta:fn.ExternalCampaigns=NA&s:meta:fn.UserID=18183216779043970755886656896313815625&s:meta:fn.PlayType=auto-play&s:meta:a.media.pass.mvpd=%23%7Bwindow.TrackEvent.getPageInfo().options.traits.mvpd%7D&s:meta:fn.user_fox_known_profile_id=NA&s:meta:fn.user_fox_last_known_profile_id=NA&s:meta:fn.PageContentDistributor=owned&s:meta:v66=NA&s:meta:a.media.streamType=video
+  query:
+    s:sc:rsid: foxnews
+    s:sc:tracking_server: smetrics.foxnews.com
+    h:sc:ssl: 1
+    s:sp:ovp: AMP v9.0.23+premier:html5
+    s:sp:sdk: AMP v9.0.23+premier
+    s:sp:channel: Fox News
+    s:sp:player_name: CLIP
+    s:sp:hb_version: js-2.2.0.223-05c3c4
+    l:sp:hb_api_lvl: 4
+    s:event:sid: 175568880265512400000
+    s:event:type: start
+    l:event:duration: 0
+    l:event:playhead: 0
+    l:event:ts: 1755688802658
+    l:event:prev_ts: -1
+    s:asset:type: main
+    s:asset:name: 'Gutfeld: A bitter hack is on the attack'
+    s:asset:video_id: 6373849221112
+    s:asset:publisher: 17FC406C5357BA6E0A490D4D@AdobeOrg
+    l:asset:length: 553
+    s:stream:type: vod
+    l:stream:bitrate: 0
+    l:stream:fps: 0
+    l:stream:dropped_frames: 0
+    l:stream:startup_time: 0
+    s:meta:a.media.view: true
+    s:meta:fn.ContentLevel1: fox-news.video
+    s:meta:fn.ContentLevel2: fox-news.video/on-demand
+    s:meta:fn.ContentLevel3: fox-news.video/on-demand
+    s:meta:fn.ContentLevel4: fox-news.video/on-demand
+    s:meta:fn.PageName: fnc:fox-news.video:on-demand:video:video
+    s:meta:fn.GlobalLinkName: NA
+    s:meta:fn.PageNameLinkNameID: NA
+    s:meta:fn.PagesConversion: D=pageName
+    s:meta:fn.ContentName: 'Gutfeld: A bitter hack is on the attack | Fox News Video'
+    s:meta:fn.InternalCampaignCode: NA
+    s:meta:fn.NewvsRepeatVisitors: New
+    s:meta:fn.VisitorNumberPerMonth: NA
+    s:meta:fn.DaysSinceLastVisit: First Visit
+    s:meta:fn.AltPagesReport: fox-news.video:video:6373849221112
+    s:meta:fn.Hour: 7:00AM
+    s:meta:fn.Day: Wednesday
+    s:meta:fn.PublishDate: Wed Aug 20 2025 12:20:02 GMT+0100 (British Summer Time)
+    s:meta:fn.ContentType: video
+    s:meta:fn.ContentAuthor: NA
+    s:meta:fn.ContentSource: Fox News
+    s:meta:fn.Category: NA
+    s:meta:fn.VideoCategory: >-
+      on_air,on_air|gutfeld,personality,personality|greg_gutfield,personality|kennedy,personality|tyrus,primary_politics,primary_us
+    s:meta:fn.PageLoadEvents: event1,event42
+    s:meta:fn.ExternalCampaigns: NA
+    s:meta:fn.UserID: 1.818321677904397e+37
+    s:meta:fn.PlayType: auto-play
+    s:meta:a.media.pass.mvpd: '#{window.TrackEvent.getPageInfo().options.traits.mvpd}'
+    s:meta:fn.user_fox_known_profile_id: NA
+    s:meta:fn.user_fox_last_known_profile_id: NA
+    s:meta:fn.PageContentDistributor: owned
+    s:meta:v66: NA
+    s:meta:a.media.streamType: video
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:20:02 GMT
+  stack:
+    - fileName: >-
+        https://static.foxnews.com/static/orion/html/video/iframe/vod.html?v=null#uid=fnc-embed-2&url=www.foxnews.com%2Fvideo%2F6373849221112
+      source: >-
+        requested from
+        https://static.foxnews.com/static/orion/html/video/iframe/vod.html?v=null#uid=fnc-embed-2&url=www.foxnews.com%2Fvideo%2F6373849221112
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://smetrics.foxnews.com/b/ss/foxnews/1/JS-2.23.0/s39061851453768?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2012%3A20%3A2%203%20-60&mid=18183216779043970755886656896313815625&ce=UTF-8&ns=foxnews&pageName=fnc%3Afox-news.video%3Aon-demand%3Avideo%3Avideo&g=https%3A%2F%2Fstatic.foxnews.com%2Fstatic%2Forion%2Fhtml%2Fvideo%2Fiframe%2Fvod.html%3Fv%3Dnull%23uid%3Dfnc-embed-2%26url%3Dwww.foxnews.com%252Fvideo%252F6373849221112&r=https%3A%2F%2Fwww.foxnews.com%2Fvideo%2F6373849221112&c.&a.&media.&view=true&pass.&mvpd=%23%7Bwindow.TrackEvent.getPageInfo%28%29.options.traits.mvpd%7D&.pass&name=6373849221112&friendlyName=Gutfeld%3A%20A%20bitter%20hack%20is%20on%20the%20attack&length=553&playerName=CLIP&channel=Fox%20News&.media&contentType=vod&.a&.c&cc=USD&ch=fox-news.video&c1=fox-news.video&v1=D%3Dc1&c2=fox-news.video%2Fon-demand&v2=D%3Dc2&c3=fox-news.video%2Fon-demand&v3=D%3Dc3&c4=fox-news.video%2Fon-demand&v4=D%3Dc4&c11=dHJhbnNjcmlwdDI0Mw%3D%3D&v11=D%3Dc11&c12=Gutfeld%3A%20A%20bitter%20hack%20is%20on%20the%20attack%20%7C%20Fox%20News%20Video&v12=D%3Dc12&c13=video&v13=D%3Dc13&c14=NA&v14=D%3Dc14&c33=on_air%2Con_air%7Cgutfeld%2Cpersonality%2Cpersonality%7Cgreg_gutfield%2Cpersonality%7Ckennedy%2Cpersonality%7Ctyrus%2Cprimary_politics%2Cprimary_us&v33=D%3Dc33&pe=ms_s&pev3=video&s=800x600&c=24&j=1.6&v=N&k=Y&bw=400&bh=225&mcorgid=17FC406C5357BA6E0A490D4D%40AdobeOrg&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 12:20:2 3 -60
+    mid: 1.818321677904397e+37
+    ce: UTF-8
+    ns: foxnews
+    pageName: fnc:fox-news.video:on-demand:video:video
+    g: >-
+      https://static.foxnews.com/static/orion/html/video/iframe/vod.html?v=null#uid=fnc-embed-2&url=www.foxnews.com%2Fvideo%2F6373849221112
+    r: https://www.foxnews.com/video/6373849221112
+    c.: null
+    a.: null
+    media.: null
+    view: true
+    pass.: null
+    mvpd: '#{window.TrackEvent.getPageInfo().options.traits.mvpd}'
+    .pass: null
+    name: 6373849221112
+    friendlyName: 'Gutfeld: A bitter hack is on the attack'
+    length: 553
+    playerName: CLIP
+    channel: Fox News
+    .media: null
+    contentType: vod
+    .a: null
+    .c: null
+    cc: USD
+    ch: fox-news.video
+    c1: fox-news.video
+    v1: D=c1
+    c2: fox-news.video/on-demand
+    v2: D=c2
+    c3: fox-news.video/on-demand
+    v3: D=c3
+    c4: fox-news.video/on-demand
+    v4: D=c4
+    c11: dHJhbnNjcmlwdDI0Mw==
+    v11: D=c11
+    c12: 'Gutfeld: A bitter hack is on the attack | Fox News Video'
+    v12: D=c12
+    c13: video
+    v13: D=c13
+    c14: NA
+    v14: D=c14
+    c33: >-
+      on_air,on_air|gutfeld,personality,personality|greg_gutfield,personality|kennedy,personality|tyrus,primary_politics,primary_us
+    v33: D=c33
+    pe: ms_s
+    pev3: video
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 400
+    bh: 225
+    mcorgid: 17FC406C5357BA6E0A490D4D@AdobeOrg
+    AQE: 1
+  filter: '||smetrics.foxnews.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:20:02 GMT
+  stack:
+    - fileName: >-
+        https://static.foxnews.com/static/orion/html/video/iframe/vod.html?v=null#uid=fnc-embed-2&url=www.foxnews.com%2Fvideo%2F6373849221112
+      source: >-
+        requested from
+        https://static.foxnews.com/static/orion/html/video/iframe/vod.html?v=null#uid=fnc-embed-2&url=www.foxnews.com%2Fvideo%2F6373849221112
+        and matched with easyprivacy.txt filter ||smetrics.foxnews.com^
+  occurrances: 1

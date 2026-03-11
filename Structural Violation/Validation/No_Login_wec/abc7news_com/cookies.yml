@@ -1,0 +1,985 @@
+- name: SWID
+  domain: go.com
+  path: /
+  value: 3592B31E-E734-4560-87CF-E8190736084C
+  expires: 2045-08-15T11:03:53.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://prod.gatekeeper.us-abc.symphony.edgedatg.go.com/vp2/ws/utils/2021/geo/video/geolocation/203/001/gt/-1.jsonp
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://prod.gatekeeper.us-abc.symphony.edgedatg.go.com/vp2/ws/utils/2021/geo/video/geolocation/203/001/gt/-1.jsonp
+    type: Cookie.HTTP
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  expiresDays: 7300
+  session: false
+  firstPartyStorage: false
+- name: s_ecid
+  domain: go.com
+  path: /
+  value: MCMID%7C00338532013504571700364642958194959708
+  expires: 2027-08-20T11:03:03.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://sw88.go.com/id?d_visid_ver=5.5.0&d_fieldgroup=A&mcorgid=19916ABB53224B2C0A490D45%40AdobeOrg&mid=00338532013504571700364642958194959708&d_coppa=true&ts=1755687835619
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sw88.go.com/id?d_visid_ver=5.5.0&d_fieldgroup=A&mcorgid=19916ABB53224B2C0A490D45%40AdobeOrg&mid=00338532013504571700364642958194959708&d_coppa=true&ts=1755687835619
+    type: Cookie.HTTP
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  expiresDays: 730
+  session: false
+  firstPartyStorage: false
+- name: IMRID
+  domain: imrworldwide.com
+  path: /
+  value: 5e11c1e0-7db5-11f0-84d1-51dc8c69f978
+  expires: 2026-09-14T11:03:56.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://secure-dcr.imrworldwide.com/cgi-bin/gn?prd=session&c9=devid,&c13=asid,PB7224939-D30A-4469-99C1-D3A33E7CE6CF&sessionId=yqt3bnbyehncxxbg7nbgnbxu245dh1755687837&c16=sdkv,bj.6.0.0&uoo=&fp_id=&fp_cr_tm=&fp_acc_tm=&fp_emm_tm=&ve_id=&c30=bldv,6.0.0.734&uid2=&uid2_token=&hem_sha256=&hem_sha1=&hem_md5=&hem_unknown=&sdd=&retry=0
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://secure-dcr.imrworldwide.com/cgi-bin/gn?prd=session&c9=devid,&c13=asid,PB7224939-D30A-4469-99C1-D3A33E7CE6CF&sessionId=yqt3bnbyehncxxbg7nbgnbxu245dh1755687837&c16=sdkv,bj.6.0.0&uoo=&fp_id=&fp_cr_tm=&fp_acc_tm=&fp_emm_tm=&ve_id=&c30=bldv,6.0.0.734&uid2=&uid2_token=&hem_sha256=&hem_sha1=&hem_md5=&hem_unknown=&sdd=&retry=0
+    type: Cookie.HTTP
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: api_uid
+  domain: temu.com
+  path: /
+  value: CnD5AGilq51D4QBTEPw+Ag==
+  expires: 2026-08-20T11:03:57.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://www.temu.com/api/adx/cm/pixel-taboola?id=ef29884b-e729-490d-9b94-0da471c9b37e-tuctf9f311d
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.temu.com/api/adx/cm/pixel-taboola?id=ef29884b-e729-490d-9b94-0da471c9b37e-tuctf9f311d
+    type: Cookie.HTTP
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: __cf_bm
+  domain: temu.com
+  path: /
+  value: >-
+    Tc4ctXHy65hDGP3lDi3UqcHuq84.Cueo.AEfIaqH3Wc-1755687837-1.0.1.1-aEt4HMqm4PbmhVXSvZUEEGVTf4btDRSjOBp0XUs1jgJLM6cUvYe9KSk93UbnbYfrNcaT9i5tvQ2AcBGVL8TGPvYlQTuD2Cal5UAWDIdif2c
+  expires: 2025-08-20T11:33:57.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://www.temu.com/api/adx/cm/pixel-taboola?id=ef29884b-e729-490d-9b94-0da471c9b37e-tuctf9f311d
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.temu.com/api/adx/cm/pixel-taboola?id=ef29884b-e729-490d-9b94-0da471c9b37e-tuctf9f311d
+    type: Cookie.HTTP
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  expiresDays: 0.02
+  session: false
+  firstPartyStorage: false
+- name: _chartbeat4
+  domain: abc7news.com
+  path: /
+  value: t=dVVBgBPgDB-Z125_DakvLjCdjsc-&E=0&x=5171&c=0.11&y=6098&w=927
+  expires: 2025-08-20T11:05:04.000Z
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: AMCV_19916ABB53224B2C0A490D45%40AdobeOrg
+  value: >-
+    -50417514%7CMCMID%7C00338532013504571700364642958194959708%7CMCAAMLH-1756292635%7C6%7CMCAAMB-1756292635%7C6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y%7CMCOPTOUT-1755695036s%7CNONE%7CMCAID%7CNONE%7CvVersion%7C5.5.0
+  domain: abc7news.com
+  path: /
+  expires: 1790247836.107133
+  size: 262
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:03:56.107Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 111
+        lineNumber: 71
+        fileName: >-
+          https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4901551
+        functionName: Object.set
+        source: '    at Object.set (https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4901551:71:111)'
+      - columnNumber: 275
+        lineNumber: 119
+        fileName: >-
+          https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4901551
+        functionName: Je.S.cookieWrite
+        source: '    at Je.S.cookieWrite (https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4901551:119:275)'
+    type: Cookie.JS
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  firstPartyStorage: false
+- name: ab.storage.userId.10f17976-ec0f-40bc-8fb8-e5b7fedd400b
+  value: >-
+    g%3AF003A66F-543D-471F-C763-1F587F9B7CF4%7Ce%3Aundefined%7Cc%3A1755687835555%7Cl%3A1755687835560
+  domain: abc7news.com
+  path: /
+  expires: 1790247835
+  size: 150
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:03:55.000Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 79
+        lineNumber: 102
+        fileName: https://js.appboycdn.com/web-sdk/5.6/braze.min.js
+        functionName: bc.store
+        source: '    at bc.store (https://js.appboycdn.com/web-sdk/5.6/braze.min.js:102:79)'
+      - columnNumber: 373
+        lineNumber: 104
+        fileName: https://js.appboycdn.com/web-sdk/5.6/braze.min.js
+        functionName: oc.store
+        source: '    at oc.store (https://js.appboycdn.com/web-sdk/5.6/braze.min.js:104:373)'
+    type: Cookie.JS
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  firstPartyStorage: false
+- name: ab.storage.deviceId.10f17976-ec0f-40bc-8fb8-e5b7fedd400b
+  value: >-
+    g%3Ae04a9342-8c3a-313f-ad70-69820b29a854%7Ce%3Aundefined%7Cc%3A1755687835563%7Cl%3A1755687835563
+  domain: abc7news.com
+  path: /
+  expires: 1790247835
+  size: 152
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:03:55.000Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 79
+        lineNumber: 102
+        fileName: https://js.appboycdn.com/web-sdk/5.6/braze.min.js
+        functionName: bc.store
+        source: '    at bc.store (https://js.appboycdn.com/web-sdk/5.6/braze.min.js:102:79)'
+      - columnNumber: 373
+        lineNumber: 104
+        fileName: https://js.appboycdn.com/web-sdk/5.6/braze.min.js
+        functionName: oc.store
+        source: '    at oc.store (https://js.appboycdn.com/web-sdk/5.6/braze.min.js:104:373)'
+    type: Cookie.JS
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  firstPartyStorage: false
+- name: ab.storage.sessionId.10f17976-ec0f-40bc-8fb8-e5b7fedd400b
+  value: >-
+    g%3A01e82543-bbe1-68fb-b2f6-7a11f3d937f5%7Ce%3A1755689635568%7Cc%3A1755687835558%7Cl%3A1755687835568
+  domain: abc7news.com
+  path: /
+  expires: 1790247835
+  size: 157
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:03:55.000Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 79
+        lineNumber: 102
+        fileName: https://js.appboycdn.com/web-sdk/5.6/braze.min.js
+        functionName: bc.store
+        source: '    at bc.store (https://js.appboycdn.com/web-sdk/5.6/braze.min.js:102:79)'
+      - columnNumber: 373
+        lineNumber: 104
+        fileName: https://js.appboycdn.com/web-sdk/5.6/braze.min.js
+        functionName: oc.store
+        source: '    at oc.store (https://js.appboycdn.com/web-sdk/5.6/braze.min.js:104:373)'
+    type: Cookie.JS
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  firstPartyStorage: false
+- name: SWID
+  value: F003A66F-543D-471F-C763-1F587F9B7CF4
+  domain: abc7news.com
+  path: /
+  expires: 1790247832.985179
+  size: 40
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:03:52.985Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: >-
+          https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: _cb
+  value: gnFcfpr2vko9hj8
+  domain: abc7news.com
+  path: /
+  expires: 1789815837
+  size: 18
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T11:03:57.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  firstPartyStorage: false
+- name: _chartbeat2
+  value: .1755687837682.1755687837682.1.BORqCOD0SJehDlZNZVDkqOenD5JJjI.1
+  domain: abc7news.com
+  path: /
+  expires: 1789815837
+  size: 74
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T11:03:57.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  firstPartyStorage: false
+- name: _scor_uid
+  value: bf1bc7261dcf44bfa84960b312b743ea
+  domain: abc7news.com
+  path: /
+  expires: 1789383842
+  size: 41
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-14T11:04:02.000Z
+  expiresDays: 390
+  firstPartyStorage: false
+- name: cto_bundle
+  value: >-
+    ozJB9V9UbFBiOFkzSEJuUkNpUXRKUlpBV1ppUFF2V0lCWGFwWTdyVU5OUU9oM0tUYXpremU5JTJGQWRrUGtieXdNVlRkMFVHRnJkVDRKdDEzem95akFGJTJCSUpnVndreDZJWTN4Rmt2WGVJUFFacExyZ1ElM0Q
+  domain: criteo.com
+  path: /
+  expires: 1789383837.897972
+  size: 169
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://abc7news.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-09-14T11:03:57.897Z
+  expiresDays: 390
+  log:
+    stack:
+      - fileName: >-
+          https://gum.criteo.com/sync?c=72&r=2&j=TRC.getRTUS&us_privacy=1YNY&gdpr=0&gdpr_consent=&gdpr_pd=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://gum.criteo.com/sync?c=72&r=2&j=TRC.getRTUS&us_privacy=1YNY&gdpr=0&gdpr_consent=&gdpr_pd=
+    type: Cookie.HTTP
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  firstPartyStorage: false
+- name: _scor_uid
+  value: bf1bc7261dcf44bfa84960b312b743ea
+  domain: abc7news.com
+  path: /
+  expires: 1789383836
+  size: 41
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-14T11:03:56.000Z
+  expiresDays: 390
+  log:
+    stack:
+      - columnNumber: 53
+        lineNumber: 429
+        fileName: >-
+          https://dcf.espn.com/TWDC-DTCI/prod/code/2e6c6d140ae95833d4be3beb4b68cb7e.js?conditionId0=4905161
+        functionName: Object.e [as Bc]
+        source: '    at Object.e [as Bc] (https://dcf.espn.com/TWDC-DTCI/prod/code/2e6c6d140ae95833d4be3beb4b68cb7e.js?conditionId0=4905161:429:53)'
+      - columnNumber: 388
+        lineNumber: 427
+        fileName: >-
+          https://dcf.espn.com/TWDC-DTCI/prod/code/2e6c6d140ae95833d4be3beb4b68cb7e.js?conditionId0=4905161
+        functionName: s
+        source: '    at s (https://dcf.espn.com/TWDC-DTCI/prod/code/2e6c6d140ae95833d4be3beb4b68cb7e.js?conditionId0=4905161:427:388)'
+    type: Cookie.JS
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  firstPartyStorage: false
+- name: OptanonConsent
+  value: >-
+    isGpcEnabled=0&datestamp=Wed+Aug+20+2025+12%3A03%3A55+GMT%2B0100+(British+Summer+Time)&version=202212.1.0&isIABGlobal=false&hosts=&consentId=70580560-218d-4584-939a-c7cf5e96a476&interactionCount=0&landingPath=https%3A%2F%2Fabc7news.com%2Fpost%2Fwarriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%2F17512348%2F&groups=C0001%3A1%2CC0003%3A1%2CBG407%3A1%2CC0002%3A1%2CC0004%3A1%2CC0005%3A1
+  domain: abc7news.com
+  path: /
+  expires: 1787223835
+  size: 432
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:03:55.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 20080
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202212.1.0/otBannerSdk.js
+        functionName: Ht.setCookie
+        source: '    at Ht.setCookie (https://cdn.cookielaw.org/scripttemplates/202212.1.0/otBannerSdk.js:7:20080)'
+      - columnNumber: 18345
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202212.1.0/otBannerSdk.js
+        functionName: Ht.writeCookieParam
+        source: '    at Ht.writeCookieParam (https://cdn.cookielaw.org/scripttemplates/202212.1.0/otBannerSdk.js:7:18345)'
+    type: Cookie.JS
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  firstPartyStorage: false
+- name: usprivacy
+  value: 1YNY
+  domain: abc7news.com
+  path: /
+  expires: 1787223834
+  size: 13
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:03:54.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 20
+        lineNumber: 144
+        fileName: https://cdn.espn.com/onetrust/otCCPAiab.js
+        functionName: createCookie
+        source: '    at createCookie (https://cdn.espn.com/onetrust/otCCPAiab.js:144:20)'
+      - columnNumber: 4
+        lineNumber: 203
+        fileName: https://cdn.espn.com/onetrust/otCCPAiab.js
+        functionName: Object.createPrivacyCookie [as create]
+        source: '    at Object.createPrivacyCookie [as create] (https://cdn.espn.com/onetrust/otCCPAiab.js:203:4)'
+    type: Cookie.JS
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  firstPartyStorage: false
+- name: __eoi
+  value: >-
+    ID=759db9f690492aba:T=1755687834:RT=1755687834:S=AA-AfjafBxee-5Noc_PhqjghEctm
+  domain: abc7news.com
+  path: /
+  expires: 1771239834
+  size: 82
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T11:03:54.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 18072
+        lineNumber: 34
+        fileName: https://imasdk.googleapis.com/pal/sdkloader/pal.js
+        functionName: ct.set
+        source: '    at ct.set (https://imasdk.googleapis.com/pal/sdkloader/pal.js:34:18072)'
+      - columnNumber: 19481
+        lineNumber: 34
+        fileName: https://imasdk.googleapis.com/pal/sdkloader/pal.js
+        functionName: jt
+        source: '    at jt (https://imasdk.googleapis.com/pal/sdkloader/pal.js:34:19481)'
+    type: Cookie.JS
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  firstPartyStorage: false
+- name: s_ensNR
+  value: 1755687835498-New
+  domain: abc7news.com
+  path: /
+  expires: 1758283435
+  size: 24
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T12:03:55.000Z
+  expiresDays: 30.04
+  log:
+    stack:
+      - columnNumber: 414
+        lineNumber: 502
+        fileName: https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js
+        functionName: _public.set
+        source: '    at _public.set (https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js:502:414)'
+      - columnNumber: 398
+        lineNumber: 537
+        fileName: https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js
+        functionName: Bootstrapper.newRepeat
+        source: '    at Bootstrapper.newRepeat (https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js:537:398)'
+    type: Cookie.JS
+    location: https://abc7news.com
+  firstPartyStorage: false
+- name: region
+  value: ccpa
+  domain: abc7news.com
+  path: /
+  expires: 1756292635.120432
+  size: 10
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T11:03:55.120Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: https://abc7news.com/manifest.json
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://abc7news.com/manifest.json
+    type: Cookie.HTTP
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  firstPartyStorage: false
+- name: country
+  value: uk
+  domain: abc7news.com
+  path: /
+  expires: 1755774234.667079
+  size: 9
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T11:03:54.667Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 801170
+        lineNumber: 1
+        fileName: >-
+          https://assets-cdn.abcotvs.net/abcotv/5652029d102c-release-08-06-2025.8/client/abcotv/5687-6e3c55ee.js
+        functionName: e.value
+        source: '    at e.value (https://assets-cdn.abcotvs.net/abcotv/5652029d102c-release-08-06-2025.8/client/abcotv/5687-6e3c55ee.js:1:801170)'
+      - columnNumber: 320537
+        lineNumber: 1
+        fileName: >-
+          https://assets-cdn.abcotvs.net/abcotv/5652029d102c-release-08-06-2025.8/client/abcotv/5687-6e3c55ee.js
+        source: '    at https://assets-cdn.abcotvs.net/abcotv/5652029d102c-release-08-06-2025.8/client/abcotv/5687-6e3c55ee.js:1:320537'
+    type: Cookie.JS
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  firstPartyStorage: false
+- name: _cb_svref
+  value: external
+  domain: abc7news.com
+  path: /
+  expires: 1755689637
+  size: 17
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:33:57.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  firstPartyStorage: false
+- name: _dcf
+  value: '1'
+  domain: abc7news.com
+  path: /
+  expires: -1
+  size: 5
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 264
+        lineNumber: 577
+        fileName: https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js
+        functionName: updateCookies
+        source: '    at updateCookies (https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js:577:264)'
+      - columnNumber: 185
+        lineNumber: 580
+        fileName: https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js
+        functionName: d.Rule.code
+        source: '    at d.Rule.code (https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js:580:185)'
+    type: Cookie.JS
+    location: https://abc7news.com
+  firstPartyStorage: false
+- name: s_ensCDS
+  value: '0'
+  domain: abc7news.com
+  path: /
+  expires: -1
+  size: 9
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 473
+        lineNumber: 572
+        fileName: https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js
+        functionName: d.Rule.code
+        source: '    at d.Rule.code (https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js:572:473)'
+      - columnNumber: 272
+        lineNumber: 13
+        fileName: https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js
+        functionName: d.Rule.execute
+        source: '    at d.Rule.execute (https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js:13:272)'
+    type: Cookie.JS
+    location: https://abc7news.com
+  firstPartyStorage: false
+- name: s_ensNSL
+  value: '0'
+  domain: abc7news.com
+  path: /
+  expires: -1
+  size: 9
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 349
+        lineNumber: 579
+        fileName: https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js
+        functionName: configureGPC
+        source: '    at configureGPC (https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js:579:349)'
+      - columnNumber: 313
+        lineNumber: 577
+        fileName: https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js
+        functionName: updateCookies
+        source: '    at updateCookies (https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js:577:313)'
+    type: Cookie.JS
+    location: https://abc7news.com
+  firstPartyStorage: false
+- name: s_ensRegion
+  value: ccpa
+  domain: abc7news.com
+  path: /
+  expires: -1
+  size: 15
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 343
+        lineNumber: 577
+        fileName: https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js
+        functionName: updateCookies
+        source: '    at updateCookies (https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js:577:343)'
+      - columnNumber: 185
+        lineNumber: 580
+        fileName: https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js
+        functionName: d.Rule.code
+        source: '    at d.Rule.code (https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js:580:185)'
+    type: Cookie.JS
+    location: https://abc7news.com
+  firstPartyStorage: false
+- name: _nr
+  value: '1'
+  domain: abc7news.com
+  path: /
+  expires: -1
+  size: 4
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 190
+        lineNumber: 25
+        fileName: >-
+          https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        functionName: sc
+        source: '    at sc (https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/:25:190)'
+      - columnNumber: 337
+        lineNumber: 25
+        fileName: >-
+          https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        source: '    at https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/:25:337'
+    type: Cookie.JS
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  firstPartyStorage: false
+- name: AMCVS_19916ABB53224B2C0A490D45%40AdobeOrg
+  value: '1'
+  domain: abc7news.com
+  path: /
+  expires: -1
+  size: 42
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 111
+        lineNumber: 71
+        fileName: >-
+          https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4901551
+        functionName: Object.set
+        source: '    at Object.set (https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4901551:71:111)'
+      - columnNumber: 275
+        lineNumber: 119
+        fileName: >-
+          https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4901551
+        functionName: Je.S.cookieWrite
+        source: '    at Je.S.cookieWrite (https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4901551:119:275)'
+    type: Cookie.JS
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  firstPartyStorage: false
+- name: s_cc
+  value: 'true'
+  domain: abc7news.com
+  path: /
+  expires: -1
+  size: 8
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 447
+        lineNumber: 173
+        fileName: >-
+          https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4901551
+        functionName: AppMeasurement.a.c_w.a.cookieWrite
+        source: '    at AppMeasurement.a.c_w.a.cookieWrite (https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4901551:173:447)'
+      - columnNumber: 239
+        lineNumber: 195
+        fileName: >-
+          https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4901551
+        functionName: AppMeasurement.a.oc
+        source: '    at AppMeasurement.a.oc (https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4901551:195:239)'
+    type: Cookie.JS
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  firstPartyStorage: false
+- name: TEST_AMCV_COOKIE_WRITE
+  domain: abc7news.com
+  path: /
+  value: cookie
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 111
+        lineNumber: 71
+        fileName: >-
+          https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4901551
+        functionName: Object.set
+        source: '    at Object.set (https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4901551:71:111)'
+      - columnNumber: 166
+        lineNumber: 72
+        fileName: >-
+          https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4901551
+        functionName: ee
+        source: '    at ee (https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4901551:72:166)'
+    type: Cookie.JS
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  session: true
+  firstPartyStorage: false
+- name: ab._gd
+  domain: abc7news.com
+  path: >-
+    /post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348
+  value: ab._gd
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 322
+        lineNumber: 99
+        fileName: https://js.appboycdn.com/web-sdk/5.6/braze.min.js
+        functionName: new bc
+        source: '    at new bc (https://js.appboycdn.com/web-sdk/5.6/braze.min.js:99:322)'
+      - columnNumber: 331
+        lineNumber: 239
+        fileName: https://js.appboycdn.com/web-sdk/5.6/braze.min.js
+        functionName: og.initialize
+        source: '    at og.initialize (https://js.appboycdn.com/web-sdk/5.6/braze.min.js:239:331)'
+    type: Cookie.JS
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  session: true
+  firstPartyStorage: true
+- name: s_ac
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 218
+        lineNumber: 172
+        fileName: >-
+          https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4901551
+        functionName: AppMeasurement.a.yb
+        source: '    at AppMeasurement.a.yb (https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4901551:172:218)'
+      - columnNumber: 255
+        lineNumber: 171
+        fileName: >-
+          https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4901551
+        functionName: AppMeasurement.a.zb
+        source: '    at AppMeasurement.a.zb (https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4901551:171:255)'
+    type: Cookie.JS
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  session: true
+  firstPartyStorage: false
+- name: s_ac
+  domain: abc7news.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 289
+        lineNumber: 172
+        fileName: >-
+          https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4901551
+        functionName: AppMeasurement.a.yb
+        source: '    at AppMeasurement.a.yb (https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4901551:172:289)'
+      - columnNumber: 255
+        lineNumber: 171
+        fileName: >-
+          https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4901551
+        functionName: AppMeasurement.a.zb
+        source: '    at AppMeasurement.a.zb (https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4901551:171:255)'
+    type: Cookie.JS
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  session: true
+  firstPartyStorage: false
+- name: SWID
+  domain: log.go.com
+  path: /
+  value: F9477F26-41CD-4F53-944B-AA52818D6980
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://log.go.com/log?appid=DTCI-ONEID-UI&client_id=DATG-OTV.KGO.WEB-PROD&sdk_version=web%204.4.196&timestamp=1755687835078&action_name=log%3Ainvalid%3Aoidconfig&info=clientId&conversation_id=36bd13cd-3b13-4674-b93a-8ec87ac8e174&swid=F003A66F-543D-471F-C763-1F587F9B7CF4&anon=true
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://log.go.com/log?appid=DTCI-ONEID-UI&client_id=DATG-OTV.KGO.WEB-PROD&sdk_version=web%204.4.196&timestamp=1755687835078&action_name=log%3Ainvalid%3Aoidconfig&info=clientId&conversation_id=36bd13cd-3b13-4674-b93a-8ec87ac8e174&swid=F003A66F-543D-471F-C763-1F587F9B7CF4&anon=true
+    type: Cookie.HTTP
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  session: true
+  firstPartyStorage: false
+- name: _cbt
+  domain: abc7news.com
+  path: >-
+    /post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348
+  value: _cbt
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 210
+        lineNumber: 8
+        fileName: https://static.chartbeat.com/js/chartbeat_mab.js
+        functionName: F
+        source: '    at F (https://static.chartbeat.com/js/chartbeat_mab.js:8:210)'
+      - columnNumber: 982
+        lineNumber: 8
+        fileName: https://static.chartbeat.com/js/chartbeat_mab.js
+        functionName: ta
+        source: '    at ta (https://static.chartbeat.com/js/chartbeat_mab.js:8:982)'
+    type: Cookie.JS
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  session: true
+  firstPartyStorage: true
+- name: JSESSIONID
+  domain: nr-data.net
+  path: /
+  value: 6fa607e3599255b4
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://bam.nr-data.net/1/8d01ff17d1?a=415461361&sa=1&v=1216.487a282&t=Unnamed%20Transaction&rst=5140&ck=1&ref=https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/&be=1102&fe=5053&dc=2012&af=err,xhr,stn,ins,spa&perf=%7B%22timing%22:%7B%22of%22:1755687832461,%22n%22:0,%22f%22:1,%22dn%22:29,%22dne%22:88,%22c%22:88,%22s%22:100,%22ce%22:184,%22rq%22:184,%22rp%22:522,%22rpe%22:616,%22dl%22:535,%22di%22:1205,%22ds%22:2011,%22de%22:2012,%22dc%22:5049,%22l%22:5052,%22le%22:5059%7D,%22navigation%22:%7B%7D%7D&fp=1184&fcp=1184&ja=%7B%22slug%22:%22post%22,%22slug2%22:%22warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%22,%22id%22:%2217512348%22,%22pageType%22:%22prism-story%22%7D&jsonp=NREUM.setToken
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://bam.nr-data.net/1/8d01ff17d1?a=415461361&sa=1&v=1216.487a282&t=Unnamed%20Transaction&rst=5140&ck=1&ref=https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/&be=1102&fe=5053&dc=2012&af=err,xhr,stn,ins,spa&perf=%7B%22timing%22:%7B%22of%22:1755687832461,%22n%22:0,%22f%22:1,%22dn%22:29,%22dne%22:88,%22c%22:88,%22s%22:100,%22ce%22:184,%22rq%22:184,%22rp%22:522,%22rpe%22:616,%22dl%22:535,%22di%22:1205,%22ds%22:2011,%22de%22:2012,%22dc%22:5049,%22l%22:5052,%22le%22:5059%7D,%22navigation%22:%7B%7D%7D&fp=1184&fcp=1184&ja=%7B%22slug%22:%22post%22,%22slug2%22:%22warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%22,%22id%22:%2217512348%22,%22pageType%22:%22prism-story%22%7D&jsonp=NREUM.setToken
+    type: Cookie.HTTP
+    location: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  session: true
+  firstPartyStorage: false

@@ -1,0 +1,30 @@
+- url: >-
+    https://dcf.espn.com/privacy/v1/b/b.rnc?n=0&c=2750&i=7612q4&p=prod&s=364&d=8EZ7InZlcnNpb24iOiIxLjAuMCIsImdhdGV3YXkiOiIyLjMuNzU2IiwiY2xpZW50SWQiOjI3NTAsInB1Ymxpc2hQYXRoIjoicHJvZCIsImluc3RhbmNlJwDwFCI3NjEycTQiLCJwYWNrZXQiOjAsIm1vZGUiOiJlbmZvcmNlVwDwKG9va2llcyI6e30sImVudmlyb25tZW50IjoiRVNQTiBFZGl0aW9ucyBHRFBSIElBQiIsImRvY3UkAPATUmVmZXJyZXIiOiIiLCJyZXF1ZXN0cyI6W3siZGVzdGluYTsAAh4AMHR5cHkA8A9iaWxsaW5nIiwic3RhcnQiOjE3NTU2OTk3NDQ1NDaCAKBkIjotMSwic291oQABWgBic3RhdHVzSABgcmVhc29uZQDUXSwiZGF0YVBhdHRlchIAwmxpc3QiOltdLCJpZF0AwDY5OTc0NDU0Nn1dfQ
+  query:
+    'n': 0
+    c: 2750
+    i: 7612q4
+    p: prod
+    s: 364
+    d: >-
+      8EZ7InZlcnNpb24iOiIxLjAuMCIsImdhdGV3YXkiOiIyLjMuNzU2IiwiY2xpZW50SWQiOjI3NTAsInB1Ymxpc2hQYXRoIjoicHJvZCIsImluc3RhbmNlJwDwFCI3NjEycTQiLCJwYWNrZXQiOjAsIm1vZGUiOiJlbmZvcmNlVwDwKG9va2llcyI6e30sImVudmlyb25tZW50IjoiRVNQTiBFZGl0aW9ucyBHRFBSIElBQiIsImRvY3UkAPATUmVmZXJyZXIiOiIiLCJyZXF1ZXN0cyI6W3siZGVzdGluYTsAAh4AMHR5cHkA8A9iaWxsaW5nIiwic3RhcnQiOjE3NTU2OTk3NDQ1NDaCAKBkIjotMSwic291oQABWgBic3RhdHVzSABgcmVhc29uZQDUXSwiZGF0YVBhdHRlchIAwmxpc3QiOltdLCJpZF0AwDY5OTc0NDU0Nn1dfQ
+  filter: '||dcf.espn.com/privacy/'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:22:24 GMT
+  stack:
+    - fileName: https://www.espn.co.uk/video/clip/_/id/45969318
+      source: >-
+        requested from https://www.espn.co.uk/video/clip/_/id/45969318 and
+        matched with easyprivacy.txt filter ||dcf.espn.com/privacy/
+  occurrances: 2
+- url: https://cdn.cookielaw.org/scripttemplates/202407.2.0/otBannerSdk.js
+  query: null
+  filter: /otBannerSdk.js
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:22:24 GMT
+  stack:
+    - fileName: https://www.espn.co.uk/video/clip/_/id/45969318
+      source: >-
+        requested from https://www.espn.co.uk/video/clip/_/id/45969318 and
+        matched with fanboy-annoyance.txt filter /otBannerSdk.js
+  occurrances: 1

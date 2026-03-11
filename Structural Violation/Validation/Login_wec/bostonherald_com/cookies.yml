@@ -1,0 +1,1002 @@
+- name: BCSessionID
+  domain: medianewsgroup.blueconic.net
+  path: /DG/DEFAULT
+  value: 547cef08-ba94-4adf-8b92-a6c93999876b
+  expires: 2026-08-20T14:14:43.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://medianewsgroup.blueconic.net/DG/DEFAULT/cs?bcsessionid=547cef08-ba94-4adf-8b92-a6c93999876b&&callback=bc_json992
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://medianewsgroup.blueconic.net/DG/DEFAULT/cs?bcsessionid=547cef08-ba94-4adf-8b92-a6c93999876b&&callback=bc_json992
+    type: Cookie.HTTP
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: AWSALB
+  domain: medianewsgroup.blueconic.net
+  path: /
+  value: >-
+    +Meh/hfGcpwoQMIHWiN3XZQDZSzao8heaNi41ZxbT14g6pje/Hp6bGCy3gO2SJxu9iLaOe3JEc+8JL/d/zGWRklKCs+8+zNW8t0Yqo3jXLEfyJKMqAZwudPO4Hv5
+  expires: 2025-08-27T14:14:41.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://medianewsgroup.blueconic.net/DG/DEFAULT/cs?bcsessionid=547cef08-ba94-4adf-8b92-a6c93999876b&&callback=bc_json992
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://medianewsgroup.blueconic.net/DG/DEFAULT/cs?bcsessionid=547cef08-ba94-4adf-8b92-a6c93999876b&&callback=bc_json992
+    type: Cookie.HTTP
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: AWSALBCORS
+  domain: medianewsgroup.blueconic.net
+  path: /
+  value: >-
+    +Meh/hfGcpwoQMIHWiN3XZQDZSzao8heaNi41ZxbT14g6pje/Hp6bGCy3gO2SJxu9iLaOe3JEc+8JL/d/zGWRklKCs+8+zNW8t0Yqo3jXLEfyJKMqAZwudPO4Hv5
+  expires: 2025-08-27T14:14:41.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://medianewsgroup.blueconic.net/DG/DEFAULT/cs?bcsessionid=547cef08-ba94-4adf-8b92-a6c93999876b&&callback=bc_json992
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://medianewsgroup.blueconic.net/DG/DEFAULT/cs?bcsessionid=547cef08-ba94-4adf-8b92-a6c93999876b&&callback=bc_json992
+    type: Cookie.HTTP
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: fp_test_cookie
+  domain: bostonherald.com
+  path: /
+  value: Done!
+  expires: 2025-08-21T14:14:43.000Z
+  log:
+    stack:
+      - columnNumber: 59670
+        lineNumber: 8
+        fileName: https://fp.bostonherald.com/prod/dfm/fp.min.js?2025720
+        functionName: r
+        source: '    at r (https://fp.bostonherald.com/prod/dfm/fp.min.js?2025720:8:59670)'
+      - columnNumber: 59862
+        lineNumber: 8
+        fileName: https://fp.bostonherald.com/prod/dfm/fp.min.js?2025720
+        functionName: i
+        source: '    at i (https://fp.bostonherald.com/prod/dfm/fp.min.js?2025720:8:59862)'
+    type: Cookie.JS
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  expiresDays: 1
+  session: false
+  firstPartyStorage: false
+- name: BCTempID
+  domain: www.bostonherald.com
+  path: /
+  value: 547cef08-ba94-4adf-8b92-a6c93999876b
+  expires: 2025-08-20T14:24:43.000Z
+  log:
+    stack:
+      - columnNumber: 103
+        lineNumber: 131
+        fileName: https://f023.bostonherald.com/script.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://f023.bostonherald.com/script.js:131:103)'
+      - columnNumber: 390
+        lineNumber: 128
+        fileName: https://f023.bostonherald.com/script.js
+        functionName: Object.setBcId
+        source: '    at Object.setBcId (https://f023.bostonherald.com/script.js:128:390)'
+    type: Cookie.JS
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: BCTempID
+  domain: f023.bostonherald.com
+  path: /DG/DEFAULT
+  value: 547cef08-ba94-4adf-8b92-a6c93999876b
+  expires: 2025-08-20T14:24:42.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://f023.bostonherald.com/DG/DEFAULT/rest/rpc/989/LB-Zone-2?referer=https%3A%2F%2Fwww.bostonherald.com%2F2024%2F07%2F15%2Fvideo-the-trump-assassination-attempt-detailed%2F&bcsessionid=&bctempid=547cef08-ba94-4adf-8b92-a6c93999876b&overruleReferrer=&time=2025-08-20T15%3A14%3A43%2B01%3A00&ts=1755699283229
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://f023.bostonherald.com/DG/DEFAULT/rest/rpc/989/LB-Zone-2?referer=https%3A%2F%2Fwww.bostonherald.com%2F2024%2F07%2F15%2Fvideo-the-trump-assassination-attempt-detailed%2F&bcsessionid=&bctempid=547cef08-ba94-4adf-8b92-a6c93999876b&overruleReferrer=&time=2025-08-20T15%3A14%3A43%2B01%3A00&ts=1755699283229
+    type: Cookie.HTTP
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: parsely_uuid
+  domain: bostonherald.com
+  path: /
+  value: undefined
+  expires: 2025-08-20T14:14:40.000Z
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/bostonherald.com/p.js?ver=3.20.6
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/bostonherald.com/p.js?ver=3.20.6:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/bostonherald.com/p.js?ver=3.20.6
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/bostonherald.com/p.js?ver=3.20.6:7:28423)'
+    type: Cookie.JS
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: _ga_MX7K631D6D
+  value: GS2.1.s1755699282$o1$g0$t1755699288$j54$l0$h2010644256
+  domain: bostonherald.com
+  path: /
+  expires: 1790259288.721654
+  size: 68
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:14:48.721Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 506
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-MX7K631D6D&cx=c&gtm=45He58i1v71194413za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-MX7K631D6D&cx=c&gtm=45He58i1v71194413za200:506:273)'
+      - columnNumber: 239
+        lineNumber: 508
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-MX7K631D6D&cx=c&gtm=45He58i1v71194413za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-MX7K631D6D&cx=c&gtm=45He58i1v71194413za200:508:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  firstPartyStorage: false
+- name: _ga_LSWCPW2MC3
+  value: GS2.1.s1755699286$o1$g0$t1755699286$j60$l0$h853827235
+  domain: bostonherald.com
+  path: /
+  expires: 1790259286.575715
+  size: 67
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:14:46.575Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 450
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-LSWCPW2MC3&l=MG2DL&cx=c&gtm=45He58i1v79549296za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-LSWCPW2MC3&l=MG2DL&cx=c&gtm=45He58i1v79549296za200:450:273)'
+      - columnNumber: 239
+        lineNumber: 452
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-LSWCPW2MC3&l=MG2DL&cx=c&gtm=45He58i1v79549296za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-LSWCPW2MC3&l=MG2DL&cx=c&gtm=45He58i1v79549296za200:452:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.1821097049.1755699283
+  domain: bostonherald.com
+  path: /
+  expires: 1790259286.536274
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:14:46.536Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 450
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-LSWCPW2MC3&l=MG2DL&cx=c&gtm=45He58i1v79549296za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-LSWCPW2MC3&l=MG2DL&cx=c&gtm=45He58i1v79549296za200:450:273)'
+      - columnNumber: 239
+        lineNumber: 452
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-LSWCPW2MC3&l=MG2DL&cx=c&gtm=45He58i1v79549296za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-LSWCPW2MC3&l=MG2DL&cx=c&gtm=45He58i1v79549296za200:452:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  firstPartyStorage: false
+- name: BCSessionID
+  value: 547cef08-ba94-4adf-8b92-a6c93999876b
+  domain: f023.bostonherald.com
+  path: /DG/DEFAULT
+  expires: 1790259283.522463
+  size: 47
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:14:43.522Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: >-
+          https://f023.bostonherald.com/DG/DEFAULT/rest/rpc/989/LB-Zone-2?referer=https%3A%2F%2Fwww.bostonherald.com%2F2024%2F07%2F15%2Fvideo-the-trump-assassination-attempt-detailed%2F&bcsessionid=&bctempid=547cef08-ba94-4adf-8b92-a6c93999876b&overruleReferrer=&time=2025-08-20T15%3A14%3A43%2B01%3A00&ts=1755699283229
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://f023.bostonherald.com/DG/DEFAULT/rest/rpc/989/LB-Zone-2?referer=https%3A%2F%2Fwww.bostonherald.com%2F2024%2F07%2F15%2Fvideo-the-trump-assassination-attempt-detailed%2F&bcsessionid=&bctempid=547cef08-ba94-4adf-8b92-a6c93999876b&overruleReferrer=&time=2025-08-20T15%3A14%3A43%2B01%3A00&ts=1755699283229
+    type: Cookie.HTTP
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  firstPartyStorage: false
+- name: _matheriSegs
+  value: MATHER_PWI_AB_TEST5-V
+  domain: bostonherald.com
+  path: /
+  expires: 1790259280.616381
+  size: 33
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:14:40.616Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 410
+        lineNumber: 2
+        fileName: https://cdn.sophi.io/sdks/abtest/1207387832.js?ver=6.8.2
+        functionName: r
+        source: '    at r (https://cdn.sophi.io/sdks/abtest/1207387832.js?ver=6.8.2:2:410)'
+      - columnNumber: 14327
+        lineNumber: 2
+        fileName: https://cdn.sophi.io/sdks/abtest/1207387832.js?ver=6.8.2
+        functionName: 'N'
+        source: '    at N (https://cdn.sophi.io/sdks/abtest/1207387832.js?ver=6.8.2:2:14327)'
+    type: Cookie.JS
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  firstPartyStorage: false
+- name: _ml_id
+  value: 3ece6876-8403-49e9-a599-e1ee07da7482.1818771280.1.1818771280.1818771280
+  domain: bostonherald.com
+  path: /
+  expires: 1790259280.614175
+  size: 77
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:14:40.614Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 410
+        lineNumber: 2
+        fileName: https://cdn.sophi.io/sdks/abtest/1207387832.js?ver=6.8.2
+        functionName: r
+        source: '    at r (https://cdn.sophi.io/sdks/abtest/1207387832.js?ver=6.8.2:2:410)'
+      - columnNumber: 4510
+        lineNumber: 2
+        fileName: https://cdn.sophi.io/sdks/abtest/1207387832.js?ver=6.8.2
+        source: '    at https://cdn.sophi.io/sdks/abtest/1207387832.js?ver=6.8.2:2:4510'
+    type: Cookie.JS
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  firstPartyStorage: false
+- name: _parsely_visitor
+  value: >-
+    {%22id%22:%22pid=2369e87b-b1a0-4bfb-b4bc-3aa2ef2786ac%22%2C%22session_count%22:1%2C%22last_session_ts%22:1755699281024}
+  domain: bostonherald.com
+  path: /
+  expires: 1789863281
+  size: 135
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-20T00:14:41.000Z
+  expiresDays: 395.42
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/bostonherald.com/p.js?ver=3.20.6
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/bostonherald.com/p.js?ver=3.20.6:7:28147)'
+      - columnNumber: 28354
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/bostonherald.com/p.js?ver=3.20.6
+        functionName: n.extendExpiry
+        source: '    at n.extendExpiry (https://cdn.parsely.com/keys/bostonherald.com/p.js?ver=3.20.6:7:28354)'
+    type: Cookie.JS
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  firstPartyStorage: false
+- name: sub_nxt_upd_ac_DFM_SOPHIBOS_PROD
+  value: '1'
+  domain: www.bostonherald.com
+  path: /
+  expires: 1787235286
+  size: 33
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:14:46.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 414827
+        lineNumber: 8
+        fileName: https://engage.bostonherald.com/prod/dfm/t8y9347t.min.js?2025720
+        functionName: i.set
+        source: '    at i.set (https://engage.bostonherald.com/prod/dfm/t8y9347t.min.js?2025720:8:414827)'
+      - columnNumber: 401867
+        lineNumber: 8
+        fileName: https://engage.bostonherald.com/prod/dfm/t8y9347t.min.js?2025720
+        functionName: a.dublicateLocalStorageToCookieIfItNeed
+        source: '    at a.dublicateLocalStorageToCookieIfItNeed (https://engage.bostonherald.com/prod/dfm/t8y9347t.min.js?2025720:8:401867)'
+    type: Cookie.JS
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  firstPartyStorage: false
+- name: sub_nxt_DFM_SOPHIBOS_PROD
+  value: >-
+    {%222%22:{%22104870%22:{%22ac%22:1%2C%22ac_d%22:1%2C%22s%22:1755699286040%2C%22far%22:0%2C%22frp%22:[]}%2C%22104871%22:{%22ac%22:0%2C%22ac_d%22:0%2C%22s%22:1755699285901%2C%22far%22:0%2C%22frp%22:[]}%2C%22_ac_d%22:1%2C%22_ac%22:1%2C%22_acnv%22:%22104870%22}}
+  domain: www.bostonherald.com
+  path: /
+  expires: 1787235286
+  size: 283
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:14:46.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 414827
+        lineNumber: 8
+        fileName: https://engage.bostonherald.com/prod/dfm/t8y9347t.min.js?2025720
+        functionName: i.set
+        source: '    at i.set (https://engage.bostonherald.com/prod/dfm/t8y9347t.min.js?2025720:8:414827)'
+      - columnNumber: 401867
+        lineNumber: 8
+        fileName: https://engage.bostonherald.com/prod/dfm/t8y9347t.min.js?2025720
+        functionName: a.dublicateLocalStorageToCookieIfItNeed
+        source: '    at a.dublicateLocalStorageToCookieIfItNeed (https://engage.bostonherald.com/prod/dfm/t8y9347t.min.js?2025720:8:401867)'
+    type: Cookie.JS
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  firstPartyStorage: false
+- name: anonDeviceId
+  value: 7d93d9f4713da51006fd068bcc5d410a
+  domain: bostonherald.com
+  path: /
+  expires: 1787235283
+  size: 44
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:14:43.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 59670
+        lineNumber: 8
+        fileName: https://fp.bostonherald.com/prod/dfm/fp.min.js?2025720
+        functionName: r
+        source: '    at r (https://fp.bostonherald.com/prod/dfm/fp.min.js?2025720:8:59670)'
+      - columnNumber: 60240
+        lineNumber: 8
+        fileName: https://fp.bostonherald.com/prod/dfm/fp.min.js?2025720
+        functionName: Object.set
+        source: '    at Object.set (https://fp.bostonherald.com/prod/dfm/fp.min.js?2025720:8:60240)'
+    type: Cookie.JS
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  firstPartyStorage: false
+- name: nxt_last_visit
+  value: '1755699283476'
+  domain: bostonherald.com
+  path: /
+  expires: 1787235283
+  size: 27
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:14:43.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 414827
+        lineNumber: 8
+        fileName: https://engage.bostonherald.com/prod/dfm/t8y9347t.min.js?2025720
+        functionName: i.set
+        source: '    at i.set (https://engage.bostonherald.com/prod/dfm/t8y9347t.min.js?2025720:8:414827)'
+      - columnNumber: 401867
+        lineNumber: 8
+        fileName: https://engage.bostonherald.com/prod/dfm/t8y9347t.min.js?2025720
+        functionName: a.dublicateLocalStorageToCookieIfItNeed
+        source: '    at a.dublicateLocalStorageToCookieIfItNeed (https://engage.bostonherald.com/prod/dfm/t8y9347t.min.js?2025720:8:401867)'
+    type: Cookie.JS
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  firstPartyStorage: false
+- name: bcVWOCookie
+  value: ''
+  domain: www.bostonherald.com
+  path: /
+  expires: 1787235283
+  size: 11
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:14:43.000Z
+  expiresDays: 365
+  firstPartyStorage: false
+- name: bc_tstgrp
+  value: '6'
+  domain: bostonherald.com
+  path: /
+  expires: 1787235281
+  size: 10
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:14:41.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 137
+        lineNumber: 4
+        fileName: https://f023.bostonherald.com/script.js
+        functionName: N._createCookie
+        source: '    at N._createCookie (https://f023.bostonherald.com/script.js:4:137)'
+      - columnNumber: 410
+        lineNumber: 3
+        fileName: https://f023.bostonherald.com/script.js
+        functionName: N.onPrepare
+        source: '    at N.onPrepare (https://f023.bostonherald.com/script.js:3:410)'
+    type: Cookie.JS
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  firstPartyStorage: false
+- name: ai_user
+  value: i+KIs|2025-08-20T14:14:41.533Z
+  domain: www.bostonherald.com
+  path: /
+  expires: 1787235281
+  size: 37
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:14:41.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 13917
+        lineNumber: 1
+        fileName: https://az416426.vo.msecnd.net/scripts/a/ai.0.js
+        functionName: r.setCookie
+        source: '    at r.setCookie (https://az416426.vo.msecnd.net/scripts/a/ai.0.js:1:13917)'
+      - columnNumber: 31377
+        lineNumber: 1
+        fileName: https://az416426.vo.msecnd.net/scripts/a/ai.0.js
+        functionName: new c
+        source: '    at new c (https://az416426.vo.msecnd.net/scripts/a/ai.0.js:1:31377)'
+    type: Cookie.JS
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  firstPartyStorage: false
+- name: _pn
+  value: >-
+    eyJzdWIiOnsidWRyIjowLCJpZCI6IlZweENPeW83d2x3ZmROY2F3SGdQTHpCTTZEWk03NU1JIiwic3MiOjB9LCJsdWEiOjE3NTU2OTkyODE1Mjd9
+  domain: bostonherald.com
+  path: /
+  expires: 1771251281
+  size: 115
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T14:14:41.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 96130
+        lineNumber: 1
+        fileName: >-
+          https://cdn.p-n.io/pushly-sdk.min.js?domain_key=Rncqm88TXVNQmmtPBkhRPaN7L3XJCGZ33eJS&ver=6.8.2
+        functionName: set _documentCookie
+        source: '    at set _documentCookie (https://cdn.p-n.io/pushly-sdk.min.js?domain_key=Rncqm88TXVNQmmtPBkhRPaN7L3XJCGZ33eJS&ver=6.8.2:1:96130)'
+      - columnNumber: 99009
+        lineNumber: 1
+        fileName: >-
+          https://cdn.p-n.io/pushly-sdk.min.js?domain_key=Rncqm88TXVNQmmtPBkhRPaN7L3XJCGZ33eJS&ver=6.8.2
+        functionName: e._persist
+        source: '    at e._persist (https://cdn.p-n.io/pushly-sdk.min.js?domain_key=Rncqm88TXVNQmmtPBkhRPaN7L3XJCGZ33eJS&ver=6.8.2:1:99009)'
+    type: Cookie.JS
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  firstPartyStorage: false
+- name: AWSALBCORS
+  value: >-
+    8Dy59pX+R8xGbjL1lKouijmhd0kP5MI2TA8Qw/t2AfZKftlvnU3L81R9fGBIMskuO9kNkkClwWEbE27NG6Xg6fGuws5YR3Lz7u6j9avBdcvRfL2AmDHgHLPG8WJn
+  domain: f023.bostonherald.com
+  path: /
+  expires: 1756304087.826737
+  size: 134
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T14:14:47.826Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: >-
+          https://f023.bostonherald.com/DG/DEFAULT/rest/rpc/989?referer=https%3A%2F%2Fwww.bostonherald.com%2F2024%2F07%2F15%2Fvideo-the-trump-assassination-attempt-detailed%2F&bcsessionid=547cef08-ba94-4adf-8b92-a6c93999876b&bctempid=&overruleReferrer=&time=2025-08-20T15%3A14%3A47%2B01%3A00&ts=1755699287580
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://f023.bostonherald.com/DG/DEFAULT/rest/rpc/989?referer=https%3A%2F%2Fwww.bostonherald.com%2F2024%2F07%2F15%2Fvideo-the-trump-assassination-attempt-detailed%2F&bcsessionid=547cef08-ba94-4adf-8b92-a6c93999876b&bctempid=&overruleReferrer=&time=2025-08-20T15%3A14%3A47%2B01%3A00&ts=1755699287580
+    type: Cookie.HTTP
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  firstPartyStorage: false
+- name: AWSALB
+  value: >-
+    8Dy59pX+R8xGbjL1lKouijmhd0kP5MI2TA8Qw/t2AfZKftlvnU3L81R9fGBIMskuO9kNkkClwWEbE27NG6Xg6fGuws5YR3Lz7u6j9avBdcvRfL2AmDHgHLPG8WJn
+  domain: f023.bostonherald.com
+  path: /
+  expires: 1756304087.826572
+  size: 130
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T14:14:47.826Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: >-
+          https://f023.bostonherald.com/DG/DEFAULT/rest/rpc/989?referer=https%3A%2F%2Fwww.bostonherald.com%2F2024%2F07%2F15%2Fvideo-the-trump-assassination-attempt-detailed%2F&bcsessionid=547cef08-ba94-4adf-8b92-a6c93999876b&bctempid=&overruleReferrer=&time=2025-08-20T15%3A14%3A47%2B01%3A00&ts=1755699287580
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://f023.bostonherald.com/DG/DEFAULT/rest/rpc/989?referer=https%3A%2F%2Fwww.bostonherald.com%2F2024%2F07%2F15%2Fvideo-the-trump-assassination-attempt-detailed%2F&bcsessionid=547cef08-ba94-4adf-8b92-a6c93999876b&bctempid=&overruleReferrer=&time=2025-08-20T15%3A14%3A47%2B01%3A00&ts=1755699287580
+    type: Cookie.HTTP
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  firstPartyStorage: false
+- name: mng_byline
+  value: Boston Herald staff
+  domain: bostonherald.com
+  path: /
+  expires: 1755701083
+  size: 29
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:44:43.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 244
+        lineNumber: 1
+        source: '    at <anonymous>:1:244'
+      - columnNumber: 341
+        lineNumber: 1
+        source: '    at <anonymous>:1:341'
+    type: Cookie.JS
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  firstPartyStorage: false
+- name: mng_section
+  value: Politics
+  domain: bostonherald.com
+  path: /
+  expires: 1755701083
+  size: 19
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:44:43.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 247
+        lineNumber: 1
+        source: '    at <anonymous>:1:247'
+      - columnNumber: 344
+        lineNumber: 1
+        source: '    at <anonymous>:1:344'
+    type: Cookie.JS
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  firstPartyStorage: false
+- name: ai_session
+  value: HmFl7|1755699283809.3|1755699283809.3
+  domain: www.bostonherald.com
+  path: /
+  expires: 1755701083
+  size: 47
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:44:43.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 13917
+        lineNumber: 1
+        fileName: https://az416426.vo.msecnd.net/scripts/a/ai.0.js
+        functionName: r.setCookie
+        source: '    at r.setCookie (https://az416426.vo.msecnd.net/scripts/a/ai.0.js:1:13917)'
+      - columnNumber: 30490
+        lineNumber: 1
+        fileName: https://az416426.vo.msecnd.net/scripts/a/ai.0.js
+        functionName: i.setCookie
+        source: '    at i.setCookie (https://az416426.vo.msecnd.net/scripts/a/ai.0.js:1:30490)'
+    type: Cookie.JS
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  firstPartyStorage: false
+- name: _parsely_session
+  value: >-
+    {%22sid%22:1%2C%22surl%22:%22https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/%22%2C%22sref%22:%22%22%2C%22sts%22:1755699281024%2C%22slts%22:0}
+  domain: bostonherald.com
+  path: /
+  expires: 1755701081
+  size: 197
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:44:41.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/bostonherald.com/p.js?ver=3.20.6
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/bostonherald.com/p.js?ver=3.20.6:7:28147)'
+      - columnNumber: 28354
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/bostonherald.com/p.js?ver=3.20.6
+        functionName: n.extendExpiry
+        source: '    at n.extendExpiry (https://cdn.parsely.com/keys/bostonherald.com/p.js?ver=3.20.6:7:28354)'
+    type: Cookie.JS
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  firstPartyStorage: false
+- name: _ml_ses
+  value: '*'
+  domain: bostonherald.com
+  path: /
+  expires: 1755701080
+  size: 8
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:44:40.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 410
+        lineNumber: 2
+        fileName: https://cdn.sophi.io/sdks/abtest/1207387832.js?ver=6.8.2
+        functionName: r
+        source: '    at r (https://cdn.sophi.io/sdks/abtest/1207387832.js?ver=6.8.2:2:410)'
+      - columnNumber: 4519
+        lineNumber: 2
+        fileName: https://cdn.sophi.io/sdks/abtest/1207387832.js?ver=6.8.2
+        source: '    at https://cdn.sophi.io/sdks/abtest/1207387832.js?ver=6.8.2:2:4519'
+    type: Cookie.JS
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  firstPartyStorage: false
+- name: BCSessionID
+  value: 547cef08-ba94-4adf-8b92-a6c93999876b
+  domain: www.bostonherald.com
+  path: /
+  expires: -1
+  size: 47
+  httpOnly: false
+  secure: true
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 103
+        lineNumber: 131
+        fileName: https://f023.bostonherald.com/script.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://f023.bostonherald.com/script.js:131:103)'
+      - columnNumber: 293
+        lineNumber: 128
+        fileName: https://f023.bostonherald.com/script.js
+        functionName: Object.setBcId
+        source: '    at Object.setBcId (https://f023.bostonherald.com/script.js:128:293)'
+    type: Cookie.JS
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  firstPartyStorage: false
+- name: cookies.js_dtest
+  domain: bostonherald.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/bostonherald.com/p.js?ver=3.20.6
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/bostonherald.com/p.js?ver=3.20.6:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/bostonherald.com/p.js?ver=3.20.6
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/bostonherald.com/p.js?ver=3.20.6:7:28423)'
+    type: Cookie.JS
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  session: true
+  firstPartyStorage: false
+- name: _sw_tld_check
+  domain: bostonherald.com
+  path: /2024/07/15/video-the-trump-assassination-attempt-detailed
+  value: cookie
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 99496
+        lineNumber: 1
+        fileName: >-
+          https://cdn.p-n.io/pushly-sdk.min.js?domain_key=Rncqm88TXVNQmmtPBkhRPaN7L3XJCGZ33eJS&ver=6.8.2
+        source: '    at https://cdn.p-n.io/pushly-sdk.min.js?domain_key=Rncqm88TXVNQmmtPBkhRPaN7L3XJCGZ33eJS&ver=6.8.2:1:99496'
+      - columnNumber: 99664
+        lineNumber: 1
+        fileName: >-
+          https://cdn.p-n.io/pushly-sdk.min.js?domain_key=Rncqm88TXVNQmmtPBkhRPaN7L3XJCGZ33eJS&ver=6.8.2
+        functionName: e._getDomain
+        source: '    at e._getDomain (https://cdn.p-n.io/pushly-sdk.min.js?domain_key=Rncqm88TXVNQmmtPBkhRPaN7L3XJCGZ33eJS&ver=6.8.2:1:99664)'
+    type: Cookie.JS
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  session: true
+  firstPartyStorage: false
+- name: isSupportedCookieKey
+  domain: www.bostonherald.com
+  path: /
+  value: isSupportedCookieValue
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 414827
+        lineNumber: 8
+        fileName: https://engage.bostonherald.com/prod/dfm/t8y9347t.min.js?2025720
+        functionName: i.set
+        source: '    at i.set (https://engage.bostonherald.com/prod/dfm/t8y9347t.min.js?2025720:8:414827)'
+      - columnNumber: 381717
+        lineNumber: 20
+        fileName: https://engage.bostonherald.com/prod/dfm/t8y9347t.min.js?2025720
+        functionName: s.isSupported
+        source: '    at s.isSupported (https://engage.bostonherald.com/prod/dfm/t8y9347t.min.js?2025720:20:381717)'
+    type: Cookie.JS
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  session: true
+  firstPartyStorage: false
+- name: mrf_cookie
+  domain: bostonherald.com
+  path: /
+  value: ok
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 35227
+        lineNumber: 2
+        fileName: https://sdk.mrf.io/statics/marfeel-sdk.js?id=5546
+        source: '    at https://sdk.mrf.io/statics/marfeel-sdk.js?id=5546:2:35227'
+      - columnNumber: 35199
+        lineNumber: 2
+        fileName: https://sdk.mrf.io/statics/marfeel-sdk.js?id=5546
+        functionName: tt
+        source: '    at tt (https://sdk.mrf.io/statics/marfeel-sdk.js?id=5546:2:35199)'
+    type: Cookie.JS
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  session: true
+  firstPartyStorage: false
+- name: cookietest
+  domain: www.bostonherald.com
+  path: /2024/07/15/video-the-trump-assassination-attempt-detailed
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 51647
+        lineNumber: 8
+        fileName: https://fp.bostonherald.com/prod/dfm/fp.min.js?2025720
+        functionName: cookiesEnabled
+        source: '    at cookiesEnabled (https://fp.bostonherald.com/prod/dfm/fp.min.js?2025720:8:51647)'
+      - columnNumber: 25688
+        lineNumber: 8
+        fileName: https://fp.bostonherald.com/prod/dfm/fp.min.js?2025720
+        functionName: c
+        source: '    at c (https://fp.bostonherald.com/prod/dfm/fp.min.js?2025720:8:25688)'
+    type: Cookie.JS
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  session: true
+  firstPartyStorage: true
+- name: nxt_ckck_dmn_wrt
+  domain: bostonherald.com
+  path: /
+  value: Done!
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 414827
+        lineNumber: 8
+        fileName: https://engage.bostonherald.com/prod/dfm/t8y9347t.min.js?2025720
+        functionName: i.set
+        source: '    at i.set (https://engage.bostonherald.com/prod/dfm/t8y9347t.min.js?2025720:8:414827)'
+      - columnNumber: 382035
+        lineNumber: 20
+        fileName: https://engage.bostonherald.com/prod/dfm/t8y9347t.min.js?2025720
+        functionName: s.set
+        source: '    at s.set (https://engage.bostonherald.com/prod/dfm/t8y9347t.min.js?2025720:20:382035)'
+    type: Cookie.JS
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  session: true
+  firstPartyStorage: false
+- name: ARRAffinity
+  domain: prod-dfm-proxy-connext.azurewebsites.net
+  path: /
+  value: 453d551962d06fd3c75a05d72f795853f286562e1a5723feb69012586eb8f0de
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://prod-dfm-proxy-connext.azurewebsites.net/api/views/user/delete?UserId=7d93d9f4713da51006fd068bcc5d410a&ConfigCode=SOPHIBOS&SiteCode=DFM&SettingsKey=NORCAL%2CBH&conversationId=104871
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://prod-dfm-proxy-connext.azurewebsites.net/api/views/user/delete?UserId=7d93d9f4713da51006fd068bcc5d410a&ConfigCode=SOPHIBOS&SiteCode=DFM&SettingsKey=NORCAL%2CBH&conversationId=104871
+    type: Cookie.HTTP
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  session: true
+  firstPartyStorage: false
+- name: ARRAffinitySameSite
+  domain: prod-dfm-proxy-connext.azurewebsites.net
+  path: /
+  value: 453d551962d06fd3c75a05d72f795853f286562e1a5723feb69012586eb8f0de
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://prod-dfm-proxy-connext.azurewebsites.net/api/views/user/delete?UserId=7d93d9f4713da51006fd068bcc5d410a&ConfigCode=SOPHIBOS&SiteCode=DFM&SettingsKey=NORCAL%2CBH&conversationId=104871
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://prod-dfm-proxy-connext.azurewebsites.net/api/views/user/delete?UserId=7d93d9f4713da51006fd068bcc5d410a&ConfigCode=SOPHIBOS&SiteCode=DFM&SettingsKey=NORCAL%2CBH&conversationId=104871
+    type: Cookie.HTTP
+    location: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+  session: true
+  firstPartyStorage: false

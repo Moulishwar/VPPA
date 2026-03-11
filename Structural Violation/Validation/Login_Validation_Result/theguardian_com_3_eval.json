@@ -1,0 +1,94 @@
+{
+  "url": "https://www.theguardian.com/cities/video/2024/feb/20/the-london-hell-estate-fighting-back-murders-fires-and-broken-lifts",
+  "site_name": "theguardian_com_3",
+  "analysis_timestamp": "2025-08-20T16:27:34.061995",
+  "tracking_domains": {
+    "detected_domains": 0,
+    "wec_domains": 2,
+    "overlap": 0,
+    "detected_unique": 0,
+    "wec_unique": 2,
+    "overlap_rate": 0.0,
+    "detected_overlap": 0.0,
+    "wec_overlap": 0.0,
+    "coverage_score": 0.0,
+    "missing_rate": 100.0,
+    "overlap_domains": [],
+    "detected_unique_domains": [],
+    "wec_unique_domains": [
+      "sourcepoint.theguardian.com",
+      "ophan.theguardian.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 1,
+    "wec_cookies": 7,
+    "overlap": 1,
+    "detected_unique": 0,
+    "wec_unique": 6,
+    "overlap_rate": 14.285714285714285,
+    "detected_overlap": 100.0,
+    "wec_overlap": 14.285714285714285,
+    "coverage_score": 0.0,
+    "missing_rate": 85.71428571428571,
+    "overlap_cookies": [
+      "consentUUID"
+    ],
+    "detected_unique_cookies": [],
+    "wec_unique_cookies": [
+      "bwid_withoutSameSiteForIncompatibleClients",
+      "GU_mvt_id",
+      "gu_v2_mvt_id",
+      "gu_client_ab_tests",
+      "GU_geo_country",
+      "bwid"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 5,
+    "wec_storage": 4,
+    "overlap": 4,
+    "detected_unique": 1,
+    "wec_unique": 0,
+    "overlap_rate": 80.0,
+    "detected_overlap": 80.0,
+    "wec_overlap": 100.0,
+    "coverage_score": 20.0,
+    "missing_rate": 0.0,
+    "overlap_storage": [
+      "_sp_user_consent_7417",
+      "gu.history.dailyArticleCount",
+      "_sp_non_keyed_local_state",
+      "_sp_local_state"
+    ],
+    "detected_unique_storage": [
+      "Mon Aug 18 2025 19:09:19 GMT+0100 (British Summer Time)"
+    ],
+    "wec_unique_storage": []
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 24,
+      "earliest_timestamp": 1755540559236,
+      "latest_timestamp": 1755540560564
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 0.0,
+    "tracking_coverage": 0.0,
+    "tracking_missing": 100.0,
+    "cookie_overlap": 100.0,
+    "cookie_coverage": 0.0,
+    "cookie_missing": 85.71428571428571,
+    "storage_overlap": 80.0,
+    "storage_coverage": 20.0,
+    "storage_missing": 0.0,
+    "total_overlap_rate": 90.0,
+    "total_coverage_rate": 20.0,
+    "total_missing_rate": 92.85714285714286
+  }
+}

@@ -1,0 +1,1287 @@
+- name: mc
+  domain: quantserve.com
+  path: /
+  value: 68a5b01e-1a5db-70ff9-3ae92
+  expires: 2026-09-20T11:23:10.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://pixel.quantserve.com/pixel;r=1767036945;source=gtm;rf=0;a=p-UtaLhd9K6h6Mf;url=https%3A%2F%2Fobserver.com%2F2012%2F07%2Fhappy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video%2F;ns=0;ce=1;qjs=1;qv=228ee872-20250820103301;ref=;dst=1;et=1755688990790;tzo=-60;ogl=type.article%2Ctitle.%E2%80%98Happy%20Little%20Clouds%E2%80%99%3A%20PBS%20Takes%20Preemptive%20Measures%20With%20Bob%20Ross%20Mashup%20(Video%2Curl.https%3A%2F%2Fobserver%252Ecom%2F2012%2F07%2Fhappy-little-clouds-pbs-takes-preemptive-measures-w%2Cdescription.Kudos%20to%20PBS%20for%20getting%20on%20the%20ball%20with%20this%20whole%20Internet%2Fmeme%20fad%252E%20Unlike%20s%2Csite_name.Observer%2Cimage.https%3A%2F%2Fobserver%252Ecom%2Fwp-content%2Fuploads%2Fsites%2F2%2F2012%2F07%2Fbobross%252Ejpg%3Fquality%3D80%2Cimage%3Awidth.468%2Cimage%3Aheight.342%2Cimage%3Aalt.Bob%20Ross'%20'Happy%20Little%20Clouds'%20(YouTube)%2Clocale.en_US;d=observer.com;uht=2;fpan=1;fpa=P1-8d4b7371-3576-4d68-b8f4-b317c1d46c93;pbc=9cd3f504-d935-4219-8815-71193c1dfca8;_ses=382f3a34-42f7-4cb9-a260-fbd2f0a18987;_seg=0;_ss=1;gdpr=0;mdl=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://pixel.quantserve.com/pixel;r=1767036945;source=gtm;rf=0;a=p-UtaLhd9K6h6Mf;url=https%3A%2F%2Fobserver.com%2F2012%2F07%2Fhappy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video%2F;ns=0;ce=1;qjs=1;qv=228ee872-20250820103301;ref=;dst=1;et=1755688990790;tzo=-60;ogl=type.article%2Ctitle.%E2%80%98Happy%20Little%20Clouds%E2%80%99%3A%20PBS%20Takes%20Preemptive%20Measures%20With%20Bob%20Ross%20Mashup%20(Video%2Curl.https%3A%2F%2Fobserver%252Ecom%2F2012%2F07%2Fhappy-little-clouds-pbs-takes-preemptive-measures-w%2Cdescription.Kudos%20to%20PBS%20for%20getting%20on%20the%20ball%20with%20this%20whole%20Internet%2Fmeme%20fad%252E%20Unlike%20s%2Csite_name.Observer%2Cimage.https%3A%2F%2Fobserver%252Ecom%2Fwp-content%2Fuploads%2Fsites%2F2%2F2012%2F07%2Fbobross%252Ejpg%3Fquality%3D80%2Cimage%3Awidth.468%2Cimage%3Aheight.342%2Cimage%3Aalt.Bob%20Ross'%20'Happy%20Little%20Clouds'%20(YouTube)%2Clocale.en_US;d=observer.com;uht=2;fpan=1;fpa=P1-8d4b7371-3576-4d68-b8f4-b317c1d46c93;pbc=9cd3f504-d935-4219-8815-71193c1dfca8;_ses=382f3a34-42f7-4cb9-a260-fbd2f0a18987;_seg=0;_ss=1;gdpr=0;mdl=
+    type: Cookie.HTTP
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  expiresDays: 396
+  session: false
+  firstPartyStorage: false
+- name: opt_out
+  domain: postrelease.com
+  path: /
+  value: '1'
+  expires: 2026-08-20T11:23:09.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://jadserve.postrelease.com/t?ntv_mvi=&ntv_url=https%253A%252F%252Fobserver.com%252F2012%252F07%252Fhappy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video%252F
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://jadserve.postrelease.com/t?ntv_mvi=&ntv_url=https%253A%252F%252Fobserver.com%252F2012%252F07%252Fhappy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video%252F
+    type: Cookie.HTTP
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: id5
+  domain: id5-sync.com
+  path: /
+  value: f77ffa0a-3487-7303-9e11-82d3bed344f3#1755688987018#1
+  expires: 2025-11-18T11:23:07.000Z
+  log:
+    stack:
+      - fileName: https://id5-sync.com/api/config/prebid
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://id5-sync.com/api/config/prebid
+    type: Cookie.HTTP
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: _fbp
+  domain: com
+  path: /
+  value: fb.0.1755688986909.499791967322684212
+  expires: 2025-11-18T11:23:06.000Z
+  log:
+    stack:
+      - columnNumber: 1031
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: v
+        source: '    at v (https://connect.facebook.net/en_US/fbevents.js:294:1031)'
+      - columnNumber: 1582
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: x
+        source: '    at x (https://connect.facebook.net/en_US/fbevents.js:294:1582)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: _dlt
+  domain: observer.com
+  path: /
+  value: '1'
+  expires: 2025-08-21T11:23:10.000Z
+  log:
+    stack:
+      - columnNumber: 19103
+        lineNumber: 2
+        fileName: https://secure.quantserve.com/quant.js
+        source: '    at https://secure.quantserve.com/quant.js:2:19103'
+      - columnNumber: 19272
+        lineNumber: 2
+        fileName: https://secure.quantserve.com/quant.js
+        source: '    at https://secure.quantserve.com/quant.js:2:19272'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  expiresDays: 1
+  session: false
+  firstPartyStorage: false
+- name: TESTCOOKIESENABLED
+  domain: www.youtube.com
+  path: /
+  value: '1'
+  expires: 2025-08-20T11:24:07.000Z
+  log:
+    stack:
+      - columnNumber: 471
+        lineNumber: 8318
+        fileName: >-
+          https://www.youtube.com/s/player/3d3ba064/player_ias.vflset/en_GB/base.js
+        functionName: g.R.set
+        source: '    at g.R.set (https://www.youtube.com/s/player/3d3ba064/player_ias.vflset/en_GB/base.js:8318:471)'
+      - columnNumber: 663
+        lineNumber: 8317
+        fileName: >-
+          https://www.youtube.com/s/player/3d3ba064/player_ias.vflset/en_GB/base.js
+        functionName: g.R.isEnabled
+        source: '    at g.R.isEnabled (https://www.youtube.com/s/player/3d3ba064/player_ias.vflset/en_GB/base.js:8317:663)'
+    type: Cookie.JS
+    location: https://observer.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: com
+  path: /
+  value: mejvw490x3uiar
+  expires: 2025-08-20T11:23:36.000Z
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://sandbox.tinypass.com/api/tinypass.min.js
+        functionName: t
+        source: '    at t (https://sandbox.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 35655
+        lineNumber: 1
+        fileName: https://sandbox.tinypass.com/api/tinypass.min.js
+        functionName: Object.u [as getTopLevelDomain]
+        source: '    at Object.u [as getTopLevelDomain] (https://sandbox.tinypass.com/api/tinypass.min.js:1:35655)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: observer.com
+  path: /
+  value: mejvw490x3uiar
+  expires: 2025-08-20T11:23:36.000Z
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://sandbox.tinypass.com/api/tinypass.min.js
+        functionName: t
+        source: '    at t (https://sandbox.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 35655
+        lineNumber: 1
+        fileName: https://sandbox.tinypass.com/api/tinypass.min.js
+        functionName: Object.u [as getTopLevelDomain]
+        source: '    at Object.u [as getTopLevelDomain] (https://sandbox.tinypass.com/api/tinypass.min.js:1:35655)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: parsely_uuid
+  domain: observer.com
+  path: /
+  value: undefined
+  expires: 2025-08-20T11:23:05.000Z
+  log:
+    stack:
+      - columnNumber: 27367
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/observer.com/p.js?ver=3.20.6
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/observer.com/p.js?ver=3.20.6:7:27367)'
+      - columnNumber: 27643
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/observer.com/p.js?ver=3.20.6
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/observer.com/p.js?ver=3.20.6:7:27643)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.2.449079130.1755688987
+  domain: observer.com
+  path: /
+  expires: 1790248990.494981
+  size: 29
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:23:10.494Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 15
+        lineNumber: 70
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: ma
+        source: '    at ma (https://www.google-analytics.com/analytics.js:70:15)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: _ga_T9PLB60R8S
+  value: GS2.1.s1755688986$o1$g0$t1755688989$j60$l0$h0
+  domain: observer.com
+  path: /
+  expires: 1790248990.424037
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:23:10.424Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 507
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-T9PLB60R8S
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-T9PLB60R8S:507:273)'
+      - columnNumber: 239
+        lineNumber: 509
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-T9PLB60R8S
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-T9PLB60R8S:509:239)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: xbc
+  value: '%7Bkpex%7DSI1ebUVAVwwUBwsx9DqYO6XayiPiBsdJwb5KIjLsexY'
+  domain: observer.com
+  path: /
+  expires: 1790248987.057337
+  size: 56
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:23:07.057Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://sandbox.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://sandbox.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://sandbox.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://sandbox.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: __tbc
+  value: '%7Bkpex%7DryVm862Xm6LIQmSWACso30y7c2ra0WCP4-BeyAdLOzhQ5UnP7_LkxLABlshujTYy'
+  domain: observer.com
+  path: /
+  expires: 1790248987.051947
+  size: 79
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:23:07.051Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://sandbox.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://sandbox.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://sandbox.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://sandbox.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: _parsely_visitor
+  value: >-
+    {%22id%22:%22pid=c31fb58551e0cc111182953e2a62c337%22%2C%22session_count%22:1%2C%22last_session_ts%22:1755688986517}
+  domain: observer.com
+  path: /
+  expires: 1789852986
+  size: 131
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T21:23:06.000Z
+  expiresDays: 395.42
+  log:
+    stack:
+      - columnNumber: 27367
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/observer.com/p.js?ver=3.20.6
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/observer.com/p.js?ver=3.20.6:7:27367)'
+      - columnNumber: 27574
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/observer.com/p.js?ver=3.20.6
+        functionName: n.extendExpiry
+        source: '    at n.extendExpiry (https://cdn.parsely.com/keys/observer.com/p.js?ver=3.20.6:7:27574)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: _awl
+  value: >-
+    2.1755688986.5-40f53a2c3b787176c906198461174e0f-6763652d6575726f70652d7765737431-0
+  domain: observer.com
+  path: /
+  expires: 1789816987.145
+  size: 86
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T11:23:07.145Z
+  expiresDays: 395
+  firstPartyStorage: false
+- name: _pctx
+  value: '%7Bu%7DN4IgrgzgpgThIC4B2YA2qA05owMoBcBDfSREQpAeyRCwgEt8oBJAE0RXQF8g'
+  domain: observer.com
+  path: /
+  expires: 1789816987
+  size: 72
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T11:23:07.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://sandbox.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://sandbox.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 61388
+        lineNumber: 1
+        fileName: https://sandbox.tinypass.com/api/tinypass.min.js
+        functionName: f
+        source: '    at f (https://sandbox.tinypass.com/api/tinypass.min.js:1:61388)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: _pcid
+  value: '%7B%22browserId%22%3A%22mejvw4afy288p5za%22%7D'
+  domain: observer.com
+  path: /
+  expires: 1789816986
+  size: 51
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T11:23:06.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://sandbox.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://sandbox.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 61388
+        lineNumber: 1
+        fileName: https://sandbox.tinypass.com/api/tinypass.min.js
+        functionName: f
+        source: '    at f (https://sandbox.tinypass.com/api/tinypass.min.js:1:61388)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: OptanonConsent
+  value: >-
+    isIABGlobal=false&datestamp=Wed+Aug+20+2025+12%3A23%3A10+GMT%2B0100+(British+Summer+Time)&version=6.9.0&hosts=&landingPath=https%3A%2F%2Fobserver.com%2F2012%2F07%2Fhappy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video%2F&groups=C0003%3A1%2CC0001%3A1%2CC0002%3A1%2CC0004%3A1
+  domain: observer.com
+  path: /
+  expires: 1787224990
+  size: 311
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:23:10.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 37929
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/6.9.0/otBannerSdk.js
+        functionName: tt.setCookie
+        source: '    at tt.setCookie (https://cdn.cookielaw.org/scripttemplates/6.9.0/otBannerSdk.js:7:37929)'
+      - columnNumber: 36356
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/6.9.0/otBannerSdk.js
+        functionName: tt.writeCookieParam
+        source: '    at tt.writeCookieParam (https://cdn.cookielaw.org/scripttemplates/6.9.0/otBannerSdk.js:7:36356)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: _hjSessionUser_3537567
+  value: >-
+    eyJpZCI6IjYwMWNjZjIyLTdkYjgtNTAwZS1hOWYyLWUwMDMxYWI2MGE4ZCIsImNyZWF0ZWQiOjE3NTU2ODg5OTA3NTIsImV4aXN0aW5nIjpmYWxzZX0=
+  domain: observer.com
+  path: /
+  expires: 1787224990
+  size: 138
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:23:10.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 228224
+        lineNumber: 4
+        fileName: https://script.hotjar.com/modules.79484904679daf64371c.js
+        functionName: Object.o [as set]
+        source: '    at Object.o [as set] (https://script.hotjar.com/modules.79484904679daf64371c.js:4:228224)'
+      - columnNumber: 209358
+        lineNumber: 4
+        fileName: https://script.hotjar.com/modules.79484904679daf64371c.js
+        functionName: u._setCookie
+        source: '    at u._setCookie (https://script.hotjar.com/modules.79484904679daf64371c.js:4:209358)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: sailthru_content
+  value: f233f773100289d63ba65cd66e799883
+  domain: observer.com
+  path: /
+  expires: 1787224987
+  size: 48
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:23:07.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 121945
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=5.5.1
+        functionName: Object.create
+        source: '    at Object.create (https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=5.5.1:2:121945)'
+      - columnNumber: 122939
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=5.5.1
+        functionName: Object.updateSailthruContentCookie
+        source: '    at Object.updateSailthruContentCookie (https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=5.5.1:2:122939)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: sailthru_visitor
+  value: 149948a6-f777-4cd2-a784-dc3782a6fc50
+  domain: observer.com
+  path: /
+  expires: 1787224987
+  size: 52
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:23:07.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 121945
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=5.5.1
+        functionName: Object.create
+        source: '    at Object.create (https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=5.5.1:2:121945)'
+      - columnNumber: 170933
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=5.5.1
+        functionName: sr
+        source: '    at sr (https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=5.5.1:2:170933)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: _pubcid
+  value: 9cd3f504-d935-4219-8815-71193c1dfca8
+  domain: observer.com
+  path: /
+  expires: 1771240989
+  size: 43
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T11:23:09.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: _pubcid_cst
+  value: zix7LPQsHA%3D%3D
+  domain: observer.com
+  path: /
+  expires: 1771240989
+  size: 27
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T11:23:09.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: __Secure-ROLLOUT_TOKEN
+  value: CL2hs7LOn53E2AEQmvHKkqOZjwMYmvHKkqOZjwM%3D
+  domain: youtube.com
+  path: /
+  expires: 1771240986.499044
+  size: 64
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://observer.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T11:23:06.499Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/YLO7tCdBVrA?feature=oembed
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/YLO7tCdBVrA?feature=oembed
+    type: Cookie.HTTP
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: VISITOR_PRIVACY_METADATA
+  value: CgJHQhIEGgAgHg%3D%3D
+  domain: youtube.com
+  path: /
+  expires: 1771240986.498984
+  size: 44
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://observer.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T11:23:06.498Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/YLO7tCdBVrA?feature=oembed
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/YLO7tCdBVrA?feature=oembed
+    type: Cookie.HTTP
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: VISITOR_INFO1_LIVE
+  value: X8WeVI97QF0
+  domain: youtube.com
+  path: /
+  expires: 1771240986.498928
+  size: 29
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://observer.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T11:23:06.498Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/YLO7tCdBVrA?feature=oembed
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/YLO7tCdBVrA?feature=oembed
+    type: Cookie.HTTP
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: __pnahc
+  value: '0'
+  domain: observer.com
+  path: /
+  expires: 1763468586
+  size: 8
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T12:23:06.000Z
+  expiresDays: 90.04
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://sandbox.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://sandbox.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://sandbox.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://sandbox.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: _fbp
+  value: fb.1.1755688986909.499791967322684212
+  domain: observer.com
+  path: /
+  expires: 1763464990
+  size: 41
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T11:23:10.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 1031
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: v
+        source: '    at v (https://connect.facebook.net/en_US/fbevents.js:294:1031)'
+      - columnNumber: 1368
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: w
+        source: '    at w (https://connect.facebook.net/en_US/fbevents.js:294:1368)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: pbjs-unifiedid
+  value: >-
+    %7B%22TDID_LOOKUP%22%3A%22FALSE%22%2C%22TDID_CREATED_AT%22%3A%222025-08-20T11%3A23%3A09%22%7D
+  domain: observer.com
+  path: /
+  expires: 1760872989
+  size: 107
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T11:23:09.000Z
+  expiresDays: 60
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: pbjs-unifiedid_cst
+  value: zix7LPQsHA%3D%3D
+  domain: observer.com
+  path: /
+  expires: 1760872989
+  size: 34
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T11:23:09.000Z
+  expiresDays: 60
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: __pat
+  value: '-14400000'
+  domain: observer.com
+  path: /
+  expires: 1758280987
+  size: 14
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T11:23:07.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://sandbox.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://sandbox.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://sandbox.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://sandbox.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: cw-test-20250625-prebid-v2-test-1-99
+  value: control
+  domain: observer.com
+  path: /
+  expires: 1758280987
+  size: 43
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T11:23:07.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 94130
+        lineNumber: 2
+        fileName: >-
+          https://dn0qt3r0xannq.cloudfront.net/observermedia-OPVkdFmD2x/observer.com/prebid-wrapper.js
+        functionName: Object.i [as set]
+        source: '    at Object.i [as set] (https://dn0qt3r0xannq.cloudfront.net/observermedia-OPVkdFmD2x/observer.com/prebid-wrapper.js:2:94130)'
+      - columnNumber: 174438
+        lineNumber: 2
+        fileName: >-
+          https://dn0qt3r0xannq.cloudfront.net/observermedia-OPVkdFmD2x/observer.com/prebid-wrapper.js
+        functionName: a
+        source: '    at a (https://dn0qt3r0xannq.cloudfront.net/observermedia-OPVkdFmD2x/observer.com/prebid-wrapper.js:2:174438)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: cw-test-htlbid-tude0-100
+  value: tude
+  domain: observer.com
+  path: /
+  expires: 1758280986
+  size: 28
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T11:23:06.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 7097
+        lineNumber: 2
+        fileName: >-
+          https://dn0qt3r0xannq.cloudfront.net/observermedia-OPVkdFmD2x/observer.com/prebid-load.js
+        functionName: Object.i [as set]
+        source: '    at Object.i [as set] (https://dn0qt3r0xannq.cloudfront.net/observermedia-OPVkdFmD2x/observer.com/prebid-load.js:2:7097)'
+      - columnNumber: 31598
+        lineNumber: 2
+        fileName: >-
+          https://dn0qt3r0xannq.cloudfront.net/observermedia-OPVkdFmD2x/observer.com/prebid-load.js
+        functionName: eS
+        source: '    at eS (https://dn0qt3r0xannq.cloudfront.net/observermedia-OPVkdFmD2x/observer.com/prebid-load.js:2:31598)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: _gid
+  value: GA1.2.759755372.1755688987
+  domain: observer.com
+  path: /
+  expires: 1755775390
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T11:23:10.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 401
+        lineNumber: 69
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: ma
+        source: '    at ma (https://www.google-analytics.com/analytics.js:69:401)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: __pvi
+  value: >-
+    eyJpZCI6InYtbWVqdnc0YXFneng4aDNqeSIsImRvbWFpbiI6Ii5vYnNlcnZlci5jb20iLCJ0aW1lIjoxNzU1Njg4OTg3MDU1fQ%3D%3D
+  domain: observer.com
+  path: /
+  expires: 1755775387
+  size: 109
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T11:23:07.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://sandbox.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://sandbox.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://sandbox.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://sandbox.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: _hjSession_3537567
+  value: >-
+    eyJpZCI6IjI2ODM2NTJhLTI3ODgtNDYyMi1iNDI2LWUwMzI1MmUxMTZkYSIsImMiOjE3NTU2ODg5OTA3NTQsInMiOjAsInIiOjAsInNiIjowLCJzciI6MCwic2UiOjAsImZzIjoxLCJzcCI6MX0=
+  domain: observer.com
+  path: /
+  expires: 1755690790
+  size: 166
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:53:10.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 228224
+        lineNumber: 4
+        fileName: https://script.hotjar.com/modules.79484904679daf64371c.js
+        functionName: Object.o [as set]
+        source: '    at Object.o [as set] (https://script.hotjar.com/modules.79484904679daf64371c.js:4:228224)'
+      - columnNumber: 209358
+        lineNumber: 4
+        fileName: https://script.hotjar.com/modules.79484904679daf64371c.js
+        functionName: u._setCookie
+        source: '    at u._setCookie (https://script.hotjar.com/modules.79484904679daf64371c.js:4:209358)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: sailthru_pageviews
+  value: '1'
+  domain: observer.com
+  path: /
+  expires: 1755690786
+  size: 19
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:53:06.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 121945
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=5.5.1
+        functionName: Object.create
+        source: '    at Object.create (https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=5.5.1:2:121945)'
+      - columnNumber: 123101
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=5.5.1
+        functionName: Object.updatePageviewsCookie
+        source: '    at Object.updatePageviewsCookie (https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=5.5.1:2:123101)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: _parsely_session
+  value: >-
+    {%22sid%22:1%2C%22surl%22:%22https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/%22%2C%22sref%22:%22%22%2C%22sts%22:1755688986517%2C%22slts%22:0}
+  domain: observer.com
+  path: /
+  expires: 1755690786
+  size: 217
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:53:06.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 27367
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/observer.com/p.js?ver=3.20.6
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/observer.com/p.js?ver=3.20.6:7:27367)'
+      - columnNumber: 27574
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/observer.com/p.js?ver=3.20.6
+        functionName: n.extendExpiry
+        source: '    at n.extendExpiry (https://cdn.parsely.com/keys/observer.com/p.js?ver=3.20.6:7:27574)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: __adblocker
+  value: 'false'
+  domain: observer.com
+  path: /
+  expires: 1755689286
+  size: 16
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:28:06.000Z
+  expiresDays: 0
+  log:
+    stack:
+      - columnNumber: 900
+        lineNumber: 1
+        fileName: https://www.npttech.com/advertising.js
+        functionName: 'n'
+        source: '    at n (https://www.npttech.com/advertising.js:1:900)'
+      - columnNumber: 1033
+        lineNumber: 1
+        fileName: https://www.npttech.com/advertising.js
+        functionName: Array.c
+        source: '    at Array.c (https://www.npttech.com/advertising.js:1:1033)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: _dc_gtm_UA-1212249-1
+  value: '1'
+  domain: observer.com
+  path: /
+  expires: 1755689050
+  size: 21
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:24:10.000Z
+  expiresDays: 0
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 25
+        lineNumber: 84
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: Qd
+        source: '    at Qd (https://www.google-analytics.com/analytics.js:84:25)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: YSC
+  value: EZhvIZHaRVo
+  domain: youtube.com
+  path: /
+  expires: -1
+  size: 14
+  httpOnly: true
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://observer.com
+    hasCrossSiteAncestor: true
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/YLO7tCdBVrA?feature=oembed
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/YLO7tCdBVrA?feature=oembed
+    type: Cookie.HTTP
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  firstPartyStorage: false
+- name: cookies.js_dtest
+  domain: observer.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 27367
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/observer.com/p.js?ver=3.20.6
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/observer.com/p.js?ver=3.20.6:7:27367)'
+      - columnNumber: 27643
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/observer.com/p.js?ver=3.20.6
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/observer.com/p.js?ver=3.20.6:7:27643)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  session: true
+  firstPartyStorage: false
+- name: _gd1755688989805_sharedId
+  domain: observer.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  session: true
+  firstPartyStorage: false
+- name: _gd1755688989805_sharedId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  session: true
+  firstPartyStorage: false
+- name: _gd1755688989813_sharedId
+  domain: observer.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  session: true
+  firstPartyStorage: false
+- name: _gd1755688989813_sharedId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  session: true
+  firstPartyStorage: false

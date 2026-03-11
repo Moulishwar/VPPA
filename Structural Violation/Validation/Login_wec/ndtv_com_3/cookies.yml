@@ -1,0 +1,1337 @@
+- name: ar_debug
+  domain: region1.google-analytics.com
+  path: /
+  value: '1'
+  expires: 2025-11-18T15:11:54.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://region1.google-analytics.com/privacy-sandbox/register-conversion?_c=1&cid=1785009140.1755702715&dbk=18239541635997361368&dma=0&en=page_view&gtm=45je58i1v873431283z876535019za200zb76535019zd76535019&npa=0&tid=G-XQCGTLW8NV&dl=https%3A%2F%2Fwww.ndtv.com%3F
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://region1.google-analytics.com/privacy-sandbox/register-conversion?_c=1&cid=1785009140.1755702715&dbk=18239541635997361368&dma=0&en=page_view&gtm=45je58i1v873431283z876535019za200zb76535019zd76535019&npa=0&tid=G-XQCGTLW8NV&dl=https%3A%2F%2Fwww.ndtv.com%3F
+    type: Cookie.HTTP
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: id5
+  domain: id5-sync.com
+  path: /
+  value: 6d37e070-55c1-7ebe-90ae-4a4470ce4958#1755702713798#1
+  expires: 2025-11-18T15:11:53.000Z
+  log:
+    stack:
+      - fileName: https://id5-sync.com/bounce
+        source: set in Set-Cookie HTTP response header for https://id5-sync.com/bounce
+    type: Cookie.HTTP
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: test_cookie
+  domain: doubleclick.net
+  path: /
+  value: CheckForPermission
+  expires: 2025-08-20T15:26:55.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://securepubads.g.doubleclick.net/pagead/ima_ppub_config?ippd=https%3A%2F%2Fwww.ndtv.com
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://securepubads.g.doubleclick.net/pagead/ima_ppub_config?ippd=https%3A%2F%2Fwww.ndtv.com
+    type: Cookie.HTTP
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: _chartbeat4
+  domain: ndtv.com
+  path: /
+  value: t=DkqCPlCAGgqHyNcXyrDfLgFMu-a&E=0&x=2768&c=0.13&y=3695&w=927
+  expires: 2025-08-20T15:13:01.000Z
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _rdc1755702713982
+  domain: ndtv.com
+  path: /
+  value: writeable
+  expires: 2025-08-20T15:12:03.000Z
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _ga_EDK4P8CHKM
+  value: GS2.1.s1755702715$o1$g0$t1755702717$j58$l0$h0
+  domain: ndtv.com
+  path: /
+  expires: 1790262717.181197
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:11:57.181Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 493
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=G-EDK4P8CHKM&cx=c&gtm=45je58i1v873431283za200zb76535019
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/destination?id=G-EDK4P8CHKM&cx=c&gtm=45je58i1v873431283za200zb76535019:493:273)'
+      - columnNumber: 239
+        lineNumber: 495
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=G-EDK4P8CHKM&cx=c&gtm=45je58i1v873431283za200zb76535019
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/destination?id=G-EDK4P8CHKM&cx=c&gtm=45je58i1v873431283za200zb76535019:495:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  firstPartyStorage: false
+- name: __utma
+  value: 165355488.63298898.1755702714.1755702714.1755702714.1
+  domain: ndtv.com
+  path: /
+  expires: 1790262717.146533
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:11:57.146Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 222
+        lineNumber: 28
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: X
+        source: '    at X (https://ssl.google-analytics.com/ga.js:28:222)'
+      - columnNumber: 654
+        lineNumber: 39
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: Xc
+        source: '    at Xc (https://ssl.google-analytics.com/ga.js:39:654)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  firstPartyStorage: false
+- name: _ga_XQCGTLW8NV
+  value: GS2.1.s1755702714$o1$g0$t1755702716$j58$l0$h1903198124
+  domain: ndtv.com
+  path: /
+  expires: 1790262716.074294
+  size: 68
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:11:56.074Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 534
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-XQCGTLW8NV&cx=c&gtm=45He58i1v76535019za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-XQCGTLW8NV&cx=c&gtm=45He58i1v76535019za200:534:273)'
+      - columnNumber: 239
+        lineNumber: 536
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-XQCGTLW8NV&cx=c&gtm=45He58i1v76535019za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-XQCGTLW8NV&cx=c&gtm=45He58i1v76535019za200:536:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.1785009140.1755702715
+  domain: ndtv.com
+  path: /
+  expires: 1790262715.091889
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:11:55.091Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 493
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=G-EDK4P8CHKM&cx=c&gtm=45je58i1v873431283za200zb76535019
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/destination?id=G-EDK4P8CHKM&cx=c&gtm=45je58i1v873431283za200zb76535019:493:273)'
+      - columnNumber: 239
+        lineNumber: 495
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=G-EDK4P8CHKM&cx=c&gtm=45je58i1v873431283za200zb76535019
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/destination?id=G-EDK4P8CHKM&cx=c&gtm=45je58i1v873431283za200zb76535019:495:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  firstPartyStorage: false
+- name: _ga_WHYDFTB5HJ
+  value: GS2.1.s1755702714$o1$g0$t1755702714$j60$l0$h0
+  domain: ndtv.com
+  path: /
+  expires: 1790262714.99574
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:11:54.995Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 477
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=G-WHYDFTB5HJ&cx=c&gtm=45je58i1v873431283za200zb76535019
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/destination?id=G-WHYDFTB5HJ&cx=c&gtm=45je58i1v873431283za200zb76535019:477:273)'
+      - columnNumber: 239
+        lineNumber: 479
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=G-WHYDFTB5HJ&cx=c&gtm=45je58i1v873431283za200zb76535019
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/destination?id=G-WHYDFTB5HJ&cx=c&gtm=45je58i1v873431283za200zb76535019:479:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  firstPartyStorage: false
+- name: _cb
+  value: BNznzcCk3fuv-A__E
+  domain: ndtv.com
+  path: /
+  expires: 1789830713
+  size: 20
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:11:53.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  firstPartyStorage: false
+- name: _chartbeat2
+  value: .1755702713684.1755702713684.1.4z1aBB1OsvqHTmxAoyXVgC3vexw.1
+  domain: ndtv.com
+  path: /
+  expires: 1789830713
+  size: 71
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:11:53.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  firstPartyStorage: false
+- name: __utmz
+  value: 165355488.1755702714.1.1.utmcsr=(direct)|utmccn=(direct)|utmcmd=(none)
+  domain: ndtv.com
+  path: /
+  expires: 1771470717
+  size: 76
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-19T03:11:57.000Z
+  expiresDays: 182.5
+  log:
+    stack:
+      - columnNumber: 222
+        lineNumber: 28
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: X
+        source: '    at X (https://ssl.google-analytics.com/ga.js:28:222)'
+      - columnNumber: 769
+        lineNumber: 39
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: Xc
+        source: '    at Xc (https://ssl.google-analytics.com/ga.js:39:769)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  firstPartyStorage: false
+- name: _gcl_au
+  value: 1.1.1676144205.1755702714
+  domain: ndtv.com
+  path: /
+  expires: 1763478714
+  size: 32
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T15:11:54.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 502
+        fileName: https://www.googletagmanager.com/gtm.js?id=GTM-N2R2KQQ
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtm.js?id=GTM-N2R2KQQ:502:273)'
+      - columnNumber: 239
+        lineNumber: 504
+        fileName: https://www.googletagmanager.com/gtm.js?id=GTM-N2R2KQQ
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtm.js?id=GTM-N2R2KQQ:504:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  firstPartyStorage: false
+- name: pbjs-unifiedid
+  value: >-
+    %7B%22TDID_LOOKUP%22%3A%22FALSE%22%2C%22TDID_CREATED_AT%22%3A%222025-08-20T15%3A11%3A53%22%7D
+  domain: www.ndtv.com
+  path: /
+  expires: 1760886714
+  size: 107
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T15:11:54.000Z
+  expiresDays: 60
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  firstPartyStorage: false
+- name: pbjs-unifiedid_cst
+  value: zix7LPQsHA%3D%3D
+  domain: www.ndtv.com
+  path: /
+  expires: 1760886714
+  size: 34
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T15:11:54.000Z
+  expiresDays: 60
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  firstPartyStorage: false
+- name: _sharedID
+  value: 92d67682-7035-485e-afec-8d58844344c4
+  domain: ndtv.com
+  path: /
+  expires: 1758294714
+  size: 45
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:11:54.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  firstPartyStorage: false
+- name: _sharedID_cst
+  value: zix7LPQsHA%3D%3D
+  domain: ndtv.com
+  path: /
+  expires: 1758294714
+  size: 29
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:11:54.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  firstPartyStorage: false
+- name: __usrCntry
+  value: GB
+  domain: www.ndtv.com
+  path: /
+  expires: 1755789113
+  size: 12
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T15:11:53.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 29
+        lineNumber: 99
+        fileName: >-
+          https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+        functionName: setCookie
+        source: '    at setCookie (https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408:99:29)'
+      - columnNumber: 21
+        lineNumber: 590
+        fileName: >-
+          https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+        source: '    at https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408:590:21'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  firstPartyStorage: false
+- name: english_session
+  value: >-
+    eyJpdiI6ImVsc2Yxck1rYkFtd2xFQ0RzbXRINVE9PSIsInZhbHVlIjoiVEIrZExFdWJHUlB5b2VpY3o5TU96ZkV3TVlqcENxN3J3U1lnd0wwVkJ0UGhLK202cERGWUFvTVNHRUN6OVk5TzhFcjVPRFFTcHBoRW9QbUEwRjRpZlQ1MjJ4cE1WaDFZM3ZHZU1EZXZscU82a0crUis5VnQzM29GSTJIdFBQUjgiLCJtYWMiOiI4NmQ4NGQ3NGEwNDQ2Y2QzMGUyYjAyYWJjZjY0NjM1M2RmYjJhZDg1M2Q5NTVhZGI1YTM1NDI1ZmVmMGYyNmQxIiwidGFnIjoiIn0%3D
+  domain: www.ndtv.com
+  path: /
+  expires: 1755709912.898621
+  size: 357
+  httpOnly: true
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T17:11:52.898Z
+  expiresDays: 0.08
+  log:
+    stack:
+      - fileName: >-
+          https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: XSRF-TOKEN
+  value: >-
+    eyJpdiI6IjZ5ZkQ0UVlzczRIeFI1YmZ6SnNnMEE9PSIsInZhbHVlIjoic1JVbEc3VzRTektNRk9rRHhyS0s1ZENoRERqZG84TUxHbEcwaHBCdklEOWpOWlBITEI0RUtZZTdUSm5lZS9Zb2crVUk4RVgxRndIWUdBcnRDdmRGbWtROFVXYkJDWHpiTy80RUYzM09lQlFCS1pueVRwM05NMjZaUkFpNWhmeEQiLCJtYWMiOiIyOGNjYzE1ZDlhODgxYmZhZmNmOTc4MzI4NTY3MjBkZmEyMWNiY2UwMTM4ZmZiZmE0YTk4MGNmZDdiNzYxZTViIiwidGFnIjoiIn0%3D
+  domain: www.ndtv.com
+  path: /
+  expires: 1755709912.898231
+  size: 352
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T17:11:52.898Z
+  expiresDays: 0.08
+  log:
+    stack:
+      - fileName: >-
+          https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: __utmb
+  value: 165355488.4.9.1755702717144
+  domain: ndtv.com
+  path: /
+  expires: 1755704517
+  size: 33
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:41:57.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 222
+        lineNumber: 28
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: X
+        source: '    at X (https://ssl.google-analytics.com/ga.js:28:222)'
+      - columnNumber: 688
+        lineNumber: 39
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: Xc
+        source: '    at Xc (https://ssl.google-analytics.com/ga.js:39:688)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  firstPartyStorage: false
+- name: tvc_adBlocker_check
+  value: '1'
+  domain: ndtv.com
+  path: /
+  expires: 1755704516
+  size: 20
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:41:56.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 28
+        lineNumber: 5
+        fileName: https://www.googletagmanager.com/gtm.js?id=GTM-N2R2KQQ
+        functionName: Function.eval
+        source: '    at Function.eval (https://www.googletagmanager.com/gtm.js?id=GTM-N2R2KQQ:5:28'
+      - columnNumber: 497
+        lineNumber: 202
+        fileName: https://www.googletagmanager.com/gtm.js?id=GTM-N2R2KQQ
+        functionName: La.H
+        source: '    at La.H (https://www.googletagmanager.com/gtm.js?id=GTM-N2R2KQQ:202:497)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  firstPartyStorage: false
+- name: _cb_svref
+  value: external
+  domain: ndtv.com
+  path: /
+  expires: 1755704513
+  size: 17
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:41:53.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  firstPartyStorage: false
+- name: __utmt
+  value: '1'
+  domain: ndtv.com
+  path: /
+  expires: 1755703314
+  size: 7
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:21:54.000Z
+  expiresDays: 0.01
+  log:
+    stack:
+      - columnNumber: 222
+        lineNumber: 28
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: X
+        source: '    at X (https://ssl.google-analytics.com/ga.js:28:222)'
+      - columnNumber: 265
+        lineNumber: 57
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: hf
+        source: '    at hf (https://ssl.google-analytics.com/ga.js:57:265)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  firstPartyStorage: false
+- name: __utmc
+  value: '165355488'
+  domain: ndtv.com
+  path: /
+  expires: -1
+  size: 15
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 222
+        lineNumber: 28
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: X
+        source: '    at X (https://ssl.google-analytics.com/ga.js:28:222)'
+      - columnNumber: 722
+        lineNumber: 39
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: Xc
+        source: '    at Xc (https://ssl.google-analytics.com/ga.js:39:722)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  firstPartyStorage: false
+- name: _cbt
+  domain: ndtv.com
+  path: /video
+  value: _cbt
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 390
+        lineNumber: 16
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: Xa
+        source: '    at Xa (https://static.chartbeat.com/js/chartbeat.js:16:390)'
+      - columnNumber: 128
+        lineNumber: 34
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: Rb
+        source: '    at Rb (https://static.chartbeat.com/js/chartbeat.js:34:128)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702713997_sharedId
+  domain: www.ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702713997_sharedId
+  domain: ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702713997_sharedId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702714011_sharedId
+  domain: www.ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702714011_sharedId
+  domain: ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702714011_sharedId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702714383_33acrossId
+  domain: www.ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702714383_33acrossId
+  domain: ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702714383_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702714392_33acrossId
+  domain: www.ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702714392_33acrossId
+  domain: ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702714392_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702714395_33acrossId
+  domain: www.ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702714395_33acrossId
+  domain: ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702714395_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702714398_33acrossId
+  domain: www.ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702714398_33acrossId
+  domain: ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702714398_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702714401_33acrossId
+  domain: www.ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702714401_33acrossId
+  domain: ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702714401_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702714405_33acrossId
+  domain: www.ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702714405_33acrossId
+  domain: ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702714405_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702714409_33acrossId
+  domain: www.ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702714409_33acrossId
+  domain: ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702714409_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/opposition-mps-wear-124-year-old-minta-devi-shirts-poll-body-says-error-979408
+  session: true
+  firstPartyStorage: false

@@ -1,0 +1,111 @@
+{
+  "url": "https://www.meidasplus.com/p/top-oversight-dem-demands-hearings",
+  "site_name": "meidasplus_com",
+  "analysis_timestamp": "2025-08-20T15:46:47.656110",
+  "tracking_domains": {
+    "detected_domains": 6,
+    "wec_domains": 4,
+    "overlap": 2,
+    "detected_unique": 4,
+    "wec_unique": 2,
+    "overlap_rate": 25.0,
+    "detected_overlap": 33.33333333333333,
+    "wec_overlap": 50.0,
+    "coverage_score": 66.66666666666666,
+    "missing_rate": 50.0,
+    "overlap_domains": [
+      "js.sentry-cdn.com",
+      "static.cloudflareinsights.com"
+    ],
+    "detected_unique_domains": [
+      "image.mux.com",
+      "substack.com",
+      "stream.mux.com",
+      "substack-video.s3.amazonaws.com"
+    ],
+    "wec_unique_domains": [
+      "u42pci814i6011qg3segrcpp9.litix.io",
+      "www.meidasplus.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 3,
+    "wec_cookies": 12,
+    "overlap": 2,
+    "detected_unique": 1,
+    "wec_unique": 10,
+    "overlap_rate": 15.384615384615385,
+    "detected_overlap": 66.66666666666666,
+    "wec_overlap": 16.666666666666664,
+    "coverage_score": 33.33333333333333,
+    "missing_rate": 83.33333333333334,
+    "overlap_cookies": [
+      "ajs_anonymous_id",
+      "muxData"
+    ],
+    "detected_unique_cookies": [
+      "preferred_language"
+    ],
+    "wec_unique_cookies": [
+      "disable_html_pixels",
+      "disable_experiments",
+      "AWSALBTGCORS",
+      "AWSALBTG",
+      "cookie_storage_key",
+      "ab_testing_id",
+      "substack.lli",
+      "cf_clearance",
+      "__cf_bm",
+      "ab_experiment_sampled"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 4,
+    "wec_storage": 5,
+    "overlap": 3,
+    "detected_unique": 1,
+    "wec_unique": 2,
+    "overlap_rate": 50.0,
+    "detected_overlap": 75.0,
+    "wec_overlap": 60.0,
+    "coverage_score": 25.0,
+    "missing_rate": 40.0,
+    "overlap_storage": [
+      "clip_web_nux_seen_at-seen-count",
+      "substack_ref",
+      "substack_ref_url"
+    ],
+    "detected_unique_storage": [
+      "__storejs__test__"
+    ],
+    "wec_unique_storage": [
+      "video:playback_location:d76c44aa-fe53-42ca-ab03-90812ae237e7",
+      "loglevel"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 35,
+      "earliest_timestamp": 1755122934288,
+      "latest_timestamp": 1755123015289
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 33.33333333333333,
+    "tracking_coverage": 66.66666666666666,
+    "tracking_missing": 50.0,
+    "cookie_overlap": 66.66666666666666,
+    "cookie_coverage": 33.33333333333333,
+    "cookie_missing": 83.33333333333334,
+    "storage_overlap": 75.0,
+    "storage_coverage": 25.0,
+    "storage_missing": 40.0,
+    "total_overlap_rate": 58.333333333333336,
+    "total_coverage_rate": 41.666666666666664,
+    "total_missing_rate": 57.77777777777778
+  }
+}

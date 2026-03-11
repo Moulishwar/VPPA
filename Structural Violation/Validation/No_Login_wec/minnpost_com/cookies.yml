@@ -1,0 +1,109 @@
+- name: parsely_uuid
+  domain: minnpost.com
+  path: /
+  value: undefined
+  expires: 2025-08-20T11:22:11.000Z
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/minnpost.com/p.js?ver=3.20.6
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/minnpost.com/p.js?ver=3.20.6:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/minnpost.com/p.js?ver=3.20.6
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/minnpost.com/p.js?ver=3.20.6:7:28423)'
+    type: Cookie.JS
+    location: >-
+      https://www.minnpost.com/inside-minnpost/2019/05/video-at-minnroast-duluth-mayor-emily-larson-on-being-superior/
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: _parsely_visitor
+  value: >-
+    {%22id%22:%22pid=294239d8-9826-4015-b6fb-747b8c215bb0%22%2C%22session_count%22:1%2C%22last_session_ts%22:1755688932042}
+  domain: minnpost.com
+  path: /
+  expires: 1789852932
+  size: 135
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T21:22:12.000Z
+  expiresDays: 395.42
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/minnpost.com/p.js?ver=3.20.6
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/minnpost.com/p.js?ver=3.20.6:7:28147)'
+      - columnNumber: 28354
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/minnpost.com/p.js?ver=3.20.6
+        functionName: n.extendExpiry
+        source: '    at n.extendExpiry (https://cdn.parsely.com/keys/minnpost.com/p.js?ver=3.20.6:7:28354)'
+    type: Cookie.JS
+    location: >-
+      https://www.minnpost.com/inside-minnpost/2019/05/video-at-minnroast-duluth-mayor-emily-larson-on-being-superior/
+  firstPartyStorage: false
+- name: _parsely_session
+  value: >-
+    {%22sid%22:1%2C%22surl%22:%22https://www.minnpost.com/inside-minnpost/2019/05/video-at-minnroast-duluth-mayor-emily-larson-on-being-superior/%22%2C%22sref%22:%22%22%2C%22sts%22:1755688932042%2C%22slts%22:0}
+  domain: minnpost.com
+  path: /
+  expires: 1755690732
+  size: 222
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:52:12.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/minnpost.com/p.js?ver=3.20.6
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/minnpost.com/p.js?ver=3.20.6:7:28147)'
+      - columnNumber: 28354
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/minnpost.com/p.js?ver=3.20.6
+        functionName: n.extendExpiry
+        source: '    at n.extendExpiry (https://cdn.parsely.com/keys/minnpost.com/p.js?ver=3.20.6:7:28354)'
+    type: Cookie.JS
+    location: >-
+      https://www.minnpost.com/inside-minnpost/2019/05/video-at-minnroast-duluth-mayor-emily-larson-on-being-superior/
+  firstPartyStorage: false
+- name: cookies.js_dtest
+  domain: minnpost.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/minnpost.com/p.js?ver=3.20.6
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/minnpost.com/p.js?ver=3.20.6:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/minnpost.com/p.js?ver=3.20.6
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/minnpost.com/p.js?ver=3.20.6:7:28423)'
+    type: Cookie.JS
+    location: >-
+      https://www.minnpost.com/inside-minnpost/2019/05/video-at-minnroast-duluth-mayor-emily-larson-on-being-superior/
+  session: true
+  firstPartyStorage: false

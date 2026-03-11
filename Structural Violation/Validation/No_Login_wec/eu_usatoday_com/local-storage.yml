@@ -1,0 +1,19 @@
+https://eu.usatoday.com:
+  gciVisitDays:
+    value: 20250820
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 15190
+          lineNumber: 1
+          fileName: https://eu.usatoday.com/gcdn/dcjs/prod/main.js
+          functionName: $
+          source: '    at $ (https://eu.usatoday.com/gcdn/dcjs/prod/main.js:1:15190)'
+        - columnNumber: 9765
+          lineNumber: 1
+          fileName: https://eu.usatoday.com/gcdn/dcjs/prod/main.js
+          functionName: Object.collectSevenDayReturn
+          source: '    at Object.collectSevenDayReturn (https://eu.usatoday.com/gcdn/dcjs/prod/main.js:1:9765)'
+      type: Storage.LocalStorage
+      location: >-
+        https://eu.usatoday.com/videos/news/politics/2025/08/11/president-trump-may-reclassify-marijuana-under-federal-law/85617978007/

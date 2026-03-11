@@ -1,0 +1,153 @@
+https://www.youtube.com:
+  ytidb::LAST_RESULT_ENTRY_KEY:
+    value:
+      data:
+        hasSucceededOnce: true
+      expiration: 1758296275344
+      creation: 1755704275344
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 43
+          lineNumber: 8605
+          fileName: >-
+            https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js
+          functionName: g.k.set
+          source: '    at g.k.set (https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js:8605:43)'
+        - columnNumber: 127
+          lineNumber: 8611
+          fileName: >-
+            https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js
+          functionName: L3.set
+          source: '    at L3.set (https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js:8611:127)'
+      type: Storage.LocalStorage
+      location: https://www.youtube.com/watch?v=hiNoTmsrT2s
+  yt-player-bandwidth:
+    value:
+      data: >-
+        {"delay":0.19989990234375,"stall":7.410770952067726e-7,"byterate":1149690.1777668004,"init":1755704270396.3,"interruptions":[{"stamp":1755705600000,"net":1738,"max":1466}]}
+      expiration: 1758296273384
+      creation: 1755704273384
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 43
+          lineNumber: 8605
+          fileName: >-
+            https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js
+          functionName: g.k.set
+          source: '    at g.k.set (https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js:8605:43)'
+        - columnNumber: 139
+          lineNumber: 8598
+          fileName: >-
+            https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js
+          functionName: g.Rf.set
+          source: '    at g.Rf.set (https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js:8598:139)'
+      type: Storage.LocalStorage
+      location: https://www.youtube.com/watch?v=hiNoTmsrT2s&themeRefresh=1
+  yt-icons-last-purged:
+    value: 1749915468838
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 131
+          lineNumber: 21723
+          fileName: >-
+            https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.PtJP0bByI2c.es5.O/am=AAAABA/d=0/br=1/rs=AGKMywF3kt_jbrmQIdc7zJ2Xbx3HztoRnA
+          functionName: d
+          source: '    at d (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.PtJP0bByI2c.es5.O/am=AAAABA/d=0/br=1/rs=AGKMywF3kt_jbrmQIdc7zJ2Xbx3HztoRnA:21723:131)'
+        - columnNumber: 81
+          lineNumber: 21724
+          fileName: >-
+            https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.PtJP0bByI2c.es5.O/am=AAAABA/d=0/br=1/rs=AGKMywF3kt_jbrmQIdc7zJ2Xbx3HztoRnA
+          functionName: dfs
+          source: '    at dfs (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.PtJP0bByI2c.es5.O/am=AAAABA/d=0/br=1/rs=AGKMywF3kt_jbrmQIdc7zJ2Xbx3HztoRnA:21724:81)'
+      type: Storage.LocalStorage
+      location: https://www.youtube.com/watch?v=hiNoTmsrT2s
+  yt-player-user-settings:
+    value:
+      data: '{"484":{"stringValue":""}}'
+      expiration: 1758296272228
+      creation: 1755704272228
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 43
+          lineNumber: 8605
+          fileName: >-
+            https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js
+          functionName: g.k.set
+          source: '    at g.k.set (https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js:8605:43)'
+        - columnNumber: 139
+          lineNumber: 8598
+          fileName: >-
+            https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js
+          functionName: g.Rf.set
+          source: '    at g.Rf.set (https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js:8598:139)'
+      type: Storage.LocalStorage
+      location: https://www.youtube.com/watch?v=hiNoTmsrT2s
+  yt-remote-connected-devices:
+    value:
+      data: '[]'
+      expiration: 1755790670680
+      creation: 1755704270680
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 43
+          lineNumber: 8605
+          fileName: >-
+            https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js
+          functionName: g.k.set
+          source: '    at g.k.set (https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js:8605:43)'
+        - columnNumber: 139
+          lineNumber: 8598
+          fileName: >-
+            https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js
+          functionName: g.Rf.set
+          source: '    at g.Rf.set (https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js:8598:139)'
+      type: Storage.LocalStorage
+      location: https://www.youtube.com/watch?v=hiNoTmsrT2s
+  Vadba4b04||::yt-player::yt-player-lv:
+    value:
+      data: '{}'
+      creation: 1755704276577
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 43
+          lineNumber: 8605
+          fileName: >-
+            https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js
+          functionName: g.k.set
+          source: '    at g.k.set (https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js:8605:43)'
+        - columnNumber: 127
+          lineNumber: 8611
+          fileName: >-
+            https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js
+          functionName: L3.set
+          source: '    at L3.set (https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js:8611:127)'
+      type: Storage.LocalStorage
+      location: https://www.youtube.com/watch?v=hiNoTmsrT2s
+  yt-remote-device-id:
+    value:
+      data: 9d37ebdf-06d8-4c41-9712-063554cb7821
+      expiration: 1787240267906
+      creation: 1755704267906
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 43
+          lineNumber: 8605
+          fileName: >-
+            https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js
+          functionName: g.k.set
+          source: '    at g.k.set (https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js:8605:43)'
+        - columnNumber: 139
+          lineNumber: 8598
+          fileName: >-
+            https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js
+          functionName: g.Rf.set
+          source: '    at g.Rf.set (https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js:8598:139)'
+      type: Storage.LocalStorage
+      location: https://www.youtube.com/watch?v=hiNoTmsrT2s

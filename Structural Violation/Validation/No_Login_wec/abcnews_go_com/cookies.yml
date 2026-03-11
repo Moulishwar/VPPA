@@ -1,0 +1,780 @@
+- name: IMRID
+  domain: imrworldwide.com
+  path: /
+  value: 40deb630-7db7-11f0-9583-a7d0af5d2709
+  expires: 2026-09-14T11:17:26.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://secure-dcr.imrworldwide.com/cgi-bin/gn?prd=session&c9=devid,&c13=asid,PA37ADC65-1F0F-49DB-8D3E-D2B0AE3C8C72&sessionId=82dnifl2r46o5q4ve6htcop2iwots1755688647&c16=sdkv,bj.6.0.0&uoo=&fp_id=sie7mbk5rmrfbwgvt2nbvhg4s7xlf1755688647&fp_cr_tm=1755688647471&fp_acc_tm=1755688647471&fp_emm_tm=1755688647471&ve_id=&c30=bldv,6.0.0.734&uid2=&uid2_token=&hem_sha256=&hem_sha1=&hem_md5=&hem_unknown=&sdd=&retry=0
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://secure-dcr.imrworldwide.com/cgi-bin/gn?prd=session&c9=devid,&c13=asid,PA37ADC65-1F0F-49DB-8D3E-D2B0AE3C8C72&sessionId=82dnifl2r46o5q4ve6htcop2iwots1755688647&c16=sdkv,bj.6.0.0&uoo=&fp_id=sie7mbk5rmrfbwgvt2nbvhg4s7xlf1755688647&fp_cr_tm=1755688647471&fp_acc_tm=1755688647471&fp_emm_tm=1755688647471&ve_id=&c30=bldv,6.0.0.734&uid2=&uid2_token=&hem_sha256=&hem_sha1=&hem_md5=&hem_unknown=&sdd=&retry=0
+    type: Cookie.HTTP
+    location: https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: test_cookie
+  domain: doubleclick.net
+  path: /
+  value: CheckForPermission
+  expires: 2025-08-20T11:32:26.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1010108458/?random=1755688647070&cv=11&fst=1755688647070&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be58i1v875658418za200zb9190976546zd9190976546xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105102051&u_w=800&u_h=600&url=https%3A%2F%2Fabcnews.go.com%2FGMA%2FNews%2Fvideo%2Ffire-weather-danger-west-124505849&hn=www.googleadservices.com&frm=0&tiba=Video%20Fire%20weather%20danger%20in%20the%20West%20-%20ABC%20News&npa=0&auid=395077206.1755688647&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&data=event%3Dgtag.config&rfmt=3&fmt=4
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1010108458/?random=1755688647070&cv=11&fst=1755688647070&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be58i1v875658418za200zb9190976546zd9190976546xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105102051&u_w=800&u_h=600&url=https%3A%2F%2Fabcnews.go.com%2FGMA%2FNews%2Fvideo%2Ffire-weather-danger-west-124505849&hn=www.googleadservices.com&frm=0&tiba=Video%20Fire%20weather%20danger%20in%20the%20West%20-%20ABC%20News&npa=0&auid=395077206.1755688647&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&data=event%3Dgtag.config&rfmt=3&fmt=4
+    type: Cookie.HTTP
+    location: https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: _chartbeat4
+  domain: go.com
+  path: /
+  value: t=CWBWP9BT3K5nD8_i2F6j62rCO2IUx&E=0&x=1884&c=0.12&y=2811&w=927
+  expires: 2025-08-20T11:18:34.000Z
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: s_ecid
+  value: MCMID%7C31518395369958855400129288572220712696
+  domain: go.com
+  path: /
+  expires: 1790248647.601078
+  size: 52
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:17:27.601Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: >-
+          https://sw88.go.com/b/ss/wdgnewabcnews,wdgasec,wdgnewabcnweb,wdgnewabcnewsrollup/1/JS-2.27.0/s3838961339356?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2012%3A17%3A27%203%20-60&mid=31518395369958855400129288572220712696&aamlh=6&ce=UTF-8&ns=abcnews&pageName=abcnews%3Avideo&g=https%3A%2F%2Fabcnews.go.com%2FGMA%2FNews%2Fvideo%2Ffire-weather-danger-west-124505849&c.&ad_blocker=no&affiliate_name=none&app_version=2.0.0&canonical_url=https%3A%2F%2Fabcnews.go.com%2FGMA%2FNews%2Fvideo%2Ffire-weather-danger-west-124505849&client_time=1755688647328&content_type=section&device_platform=desktop&editorial_ad_keywords=none&editorial_ad_location=none&editorial_property=none&envName=production&login_status=logged%20out&a.&media.&name=124505849&friendlyName=Video%20Fire%20weather%20danger%20in%20the%20West&.media&.a&mvpd=none&network=abcn&orientation=landscape&page_auto_refresh=false&page_name=abcnews%3Avideo&page_url=https%3A%2F%2Fabcnews.go.com%2FGMA%2FNews%2Fvideo%2Ffire-weather-danger-west-124505849&platform=abcn%3Asite&portal=news&prev_page=none&prev_url=none&privacystate=GPC%3AOptIn&referrer=none&section1=video&section2=abcn%3Avideo&site=abcn&swid=2980d206-082e-4e2b-9e4a-a945c166311c&takeover_status=none&userab_cookie=0&unid=none&video_domain=none&video_source_class=news&.c&server=abcn&pageType=section&aamb=6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=C7A21CFE532E6E920A490D45%40AdobeOrg&AQE=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sw88.go.com/b/ss/wdgnewabcnews,wdgasec,wdgnewabcnweb,wdgnewabcnewsrollup/1/JS-2.27.0/s3838961339356?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2012%3A17%3A27%203%20-60&mid=31518395369958855400129288572220712696&aamlh=6&ce=UTF-8&ns=abcnews&pageName=abcnews%3Avideo&g=https%3A%2F%2Fabcnews.go.com%2FGMA%2FNews%2Fvideo%2Ffire-weather-danger-west-124505849&c.&ad_blocker=no&affiliate_name=none&app_version=2.0.0&canonical_url=https%3A%2F%2Fabcnews.go.com%2FGMA%2FNews%2Fvideo%2Ffire-weather-danger-west-124505849&client_time=1755688647328&content_type=section&device_platform=desktop&editorial_ad_keywords=none&editorial_ad_location=none&editorial_property=none&envName=production&login_status=logged%20out&a.&media.&name=124505849&friendlyName=Video%20Fire%20weather%20danger%20in%20the%20West&.media&.a&mvpd=none&network=abcn&orientation=landscape&page_auto_refresh=false&page_name=abcnews%3Avideo&page_url=https%3A%2F%2Fabcnews.go.com%2FGMA%2FNews%2Fvideo%2Ffire-weather-danger-west-124505849&platform=abcn%3Asite&portal=news&prev_page=none&prev_url=none&privacystate=GPC%3AOptIn&referrer=none&section1=video&section2=abcn%3Avideo&site=abcn&swid=2980d206-082e-4e2b-9e4a-a945c166311c&takeover_status=none&userab_cookie=0&unid=none&video_domain=none&video_source_class=news&.c&server=abcn&pageType=section&aamb=6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=C7A21CFE532E6E920A490D45%40AdobeOrg&AQE=1
+    type: Cookie.HTTP
+    location: https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+  firstPartyStorage: false
+- name: AMCV_C7A21CFE532E6E920A490D45%40AdobeOrg
+  value: >-
+    -50417514%7CMCMID%7C31518395369958855400129288572220712696%7CMCAAMLH-1756293447%7C6%7CMCAAMB-1756293447%7C6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y%7CMCOPTOUT-1755695847s%7CNONE%7CMCAID%7CNONE%7CvVersion%7C5.5.0
+  domain: go.com
+  path: /
+  expires: 1790248647.57209
+  size: 262
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:17:27.572Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 111
+        lineNumber: 71
+        fileName: >-
+          https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4910200
+        functionName: Object.set
+        source: '    at Object.set (https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4910200:71:111)'
+      - columnNumber: 275
+        lineNumber: 119
+        fileName: >-
+          https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4910200
+        functionName: Je.S.cookieWrite
+        source: '    at Je.S.cookieWrite (https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4910200:119:275)'
+    type: Cookie.JS
+    location: https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+  firstPartyStorage: false
+- name: ab.storage.userId.0ca73e32-3849-46c5-a406-e001c45b799e
+  value: >-
+    g%3A2980d206-082e-4e2b-9e4a-a945c166311c%7Ce%3Aundefined%7Cc%3A1755688647440%7Cl%3A1755688647442
+  domain: go.com
+  path: /
+  expires: 1790248647
+  size: 150
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:17:27.000Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 79
+        lineNumber: 102
+        fileName: https://js.appboycdn.com/web-sdk/5.6/braze.min.js
+        functionName: bc.store
+        source: '    at bc.store (https://js.appboycdn.com/web-sdk/5.6/braze.min.js:102:79)'
+      - columnNumber: 373
+        lineNumber: 104
+        fileName: https://js.appboycdn.com/web-sdk/5.6/braze.min.js
+        functionName: oc.store
+        source: '    at oc.store (https://js.appboycdn.com/web-sdk/5.6/braze.min.js:104:373)'
+    type: Cookie.JS
+    location: https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+  firstPartyStorage: false
+- name: ab.storage.deviceId.0ca73e32-3849-46c5-a406-e001c45b799e
+  value: >-
+    g%3A18baf023-3f60-52ef-d5c4-4fe42d41bd8f%7Ce%3Aundefined%7Cc%3A1755688647444%7Cl%3A1755688647444
+  domain: go.com
+  path: /
+  expires: 1790248647
+  size: 152
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:17:27.000Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 79
+        lineNumber: 102
+        fileName: https://js.appboycdn.com/web-sdk/5.6/braze.min.js
+        functionName: bc.store
+        source: '    at bc.store (https://js.appboycdn.com/web-sdk/5.6/braze.min.js:102:79)'
+      - columnNumber: 373
+        lineNumber: 104
+        fileName: https://js.appboycdn.com/web-sdk/5.6/braze.min.js
+        functionName: oc.store
+        source: '    at oc.store (https://js.appboycdn.com/web-sdk/5.6/braze.min.js:104:373)'
+    type: Cookie.JS
+    location: https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+  firstPartyStorage: false
+- name: ab.storage.sessionId.0ca73e32-3849-46c5-a406-e001c45b799e
+  value: >-
+    g%3A7b160bc0-b186-6158-5900-8d275020bf71%7Ce%3A1755690447447%7Cc%3A1755688647441%7Cl%3A1755688647447
+  domain: go.com
+  path: /
+  expires: 1790248647
+  size: 157
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:17:27.000Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 79
+        lineNumber: 102
+        fileName: https://js.appboycdn.com/web-sdk/5.6/braze.min.js
+        functionName: bc.store
+        source: '    at bc.store (https://js.appboycdn.com/web-sdk/5.6/braze.min.js:102:79)'
+      - columnNumber: 373
+        lineNumber: 104
+        fileName: https://js.appboycdn.com/web-sdk/5.6/braze.min.js
+        functionName: oc.store
+        source: '    at oc.store (https://js.appboycdn.com/web-sdk/5.6/braze.min.js:104:373)'
+    type: Cookie.JS
+    location: https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+  firstPartyStorage: false
+- name: _cb
+  value: B2P1kBCOBbZ_KeieG
+  domain: go.com
+  path: /
+  expires: 1789816647
+  size: 20
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T11:17:27.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+  firstPartyStorage: false
+- name: _chartbeat2
+  value: .1755688647518.1755688647518.1.qiRmpD8EYMBBSgdZ3DYB7kGDeZQEV.1
+  domain: go.com
+  path: /
+  expires: 1789816647
+  size: 73
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T11:17:27.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+  firstPartyStorage: false
+- name: SWID
+  value: 2980d206-082e-4e2b-9e4a-a945c166311c
+  domain: go.com
+  path: /
+  expires: 1787224646
+  size: 40
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:17:26.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 715
+        lineNumber: 34
+        fileName: >-
+          https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+        functionName: d
+        source: '    at d (https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849:34:715)'
+      - columnNumber: 1245
+        lineNumber: 34
+        fileName: >-
+          https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+        source: '    at https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849:34:1245'
+    type: Cookie.JS
+    location: https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+  firstPartyStorage: false
+- name: nol_fpid
+  value: >-
+    sie7mbk5rmrfbwgvt2nbvhg4s7xlf1755688647|1755688647471|1755688647471|1755688647471
+  domain: go.com
+  path: /
+  expires: 1771240647
+  size: 89
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T11:17:27.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 17141
+        lineNumber: 6
+        fileName: https://cdn-gl.imrworldwide.com/novms/js/2/nlsSDK600.bundle.min.js
+        functionName: Object.e [as _set]
+        source: '    at Object.e [as _set] (https://cdn-gl.imrworldwide.com/novms/js/2/nlsSDK600.bundle.min.js:6:17141)'
+      - columnNumber: 17785
+        lineNumber: 6
+        fileName: https://cdn-gl.imrworldwide.com/novms/js/2/nlsSDK600.bundle.min.js
+        functionName: Object.t [as create]
+        source: '    at Object.t [as create] (https://cdn-gl.imrworldwide.com/novms/js/2/nlsSDK600.bundle.min.js:6:17785)'
+    type: Cookie.JS
+    location: https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+  firstPartyStorage: false
+- name: _gcl_au
+  value: 1.1.395077206.1755688647
+  domain: go.com
+  path: /
+  expires: 1763464647
+  size: 31
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T11:17:27.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 379
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=AW-1010108458&cx=c&gtm=45fe58i1v9190976546za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=AW-1010108458&cx=c&gtm=45fe58i1v9190976546za200:379:273)'
+      - columnNumber: 239
+        lineNumber: 381
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=AW-1010108458&cx=c&gtm=45fe58i1v9190976546za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=AW-1010108458&cx=c&gtm=45fe58i1v9190976546za200:381:239)'
+    type: Cookie.JS
+    location: https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+  firstPartyStorage: false
+- name: s_ensNR
+  value: 1755688652266-New
+  domain: abcnews.go.com
+  path: /
+  expires: 1758284252
+  size: 24
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T12:17:32.000Z
+  expiresDays: 30.04
+  log:
+    stack:
+      - columnNumber: 414
+        lineNumber: 502
+        fileName: https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js
+        functionName: _public.set
+        source: '    at _public.set (https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js:502:414)'
+      - columnNumber: 398
+        lineNumber: 537
+        fileName: https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js
+        functionName: Bootstrapper.newRepeat
+        source: '    at Bootstrapper.newRepeat (https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js:537:398)'
+    type: Cookie.JS
+    location: https://abcnews.go.com
+  firstPartyStorage: false
+- name: region
+  value: emea
+  domain: abcnews.go.com
+  path: /
+  expires: 1756293452.088008
+  size: 10
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T11:17:32.088Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: https://abcnews.go.com/proxy/distro/getVideo?id=124505849
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://abcnews.go.com/proxy/distro/getVideo?id=124505849
+    type: Cookie.HTTP
+    location: https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+  firstPartyStorage: false
+- name: country
+  value: uk
+  domain: abcnews.go.com
+  path: /
+  expires: 1755775047.030435
+  size: 9
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T11:17:27.030Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 930478
+        lineNumber: 1
+        fileName: >-
+          https://assets-cdn.abcnews.com/abcnews/9b7ffc4eb7df-release-08-19-2025.7/client/abcnews/5668-07cbabd0.js
+        functionName: e.value
+        source: '    at e.value (https://assets-cdn.abcnews.com/abcnews/9b7ffc4eb7df-release-08-19-2025.7/client/abcnews/5668-07cbabd0.js:1:930478)'
+      - columnNumber: 441916
+        lineNumber: 1
+        fileName: >-
+          https://assets-cdn.abcnews.com/abcnews/9b7ffc4eb7df-release-08-19-2025.7/client/abcnews/5668-07cbabd0.js
+        source: '    at https://assets-cdn.abcnews.com/abcnews/9b7ffc4eb7df-release-08-19-2025.7/client/abcnews/5668-07cbabd0.js:1:441916'
+    type: Cookie.JS
+    location: https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+  firstPartyStorage: false
+- name: _cb_svref
+  value: external
+  domain: go.com
+  path: /
+  expires: 1755690447
+  size: 17
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:47:27.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+  firstPartyStorage: false
+- name: s_ensCDS
+  value: '0'
+  domain: abcnews.go.com
+  path: /
+  expires: -1
+  size: 9
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 473
+        lineNumber: 572
+        fileName: https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js
+        functionName: d.Rule.code
+        source: '    at d.Rule.code (https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js:572:473)'
+      - columnNumber: 272
+        lineNumber: 13
+        fileName: https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js
+        functionName: d.Rule.execute
+        source: '    at d.Rule.execute (https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js:13:272)'
+    type: Cookie.JS
+    location: https://abcnews.go.com
+  firstPartyStorage: false
+- name: _dcf
+  value: '1'
+  domain: abcnews.go.com
+  path: /
+  expires: -1
+  size: 5
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 264
+        lineNumber: 577
+        fileName: https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js
+        functionName: updateCookies
+        source: '    at updateCookies (https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js:577:264)'
+      - columnNumber: 415
+        lineNumber: 580
+        fileName: https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js
+        functionName: d.Rule.code
+        source: '    at d.Rule.code (https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js:580:415)'
+    type: Cookie.JS
+    location: https://abcnews.go.com
+  firstPartyStorage: false
+- name: s_ensRegion
+  value: unknown
+  domain: abcnews.go.com
+  path: /
+  expires: -1
+  size: 18
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 343
+        lineNumber: 577
+        fileName: https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js
+        functionName: updateCookies
+        source: '    at updateCookies (https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js:577:343)'
+      - columnNumber: 415
+        lineNumber: 580
+        fileName: https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js
+        functionName: d.Rule.code
+        source: '    at d.Rule.code (https://dcf.espn.com/TWDC-DTCI/embed_privacy_prod/Bootstrap.js:580:415)'
+    type: Cookie.JS
+    location: https://abcnews.go.com
+  firstPartyStorage: false
+- name: _nr
+  value: '1'
+  domain: abcnews.go.com
+  path: /
+  expires: -1
+  size: 4
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 190
+        lineNumber: 33
+        fileName: >-
+          https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+        functionName: sc
+        source: '    at sc (https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849:33:190)'
+      - columnNumber: 337
+        lineNumber: 33
+        fileName: >-
+          https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+        source: '    at https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849:33:337'
+    type: Cookie.JS
+    location: https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+  firstPartyStorage: false
+- name: AMCVS_C7A21CFE532E6E920A490D45%40AdobeOrg
+  value: '1'
+  domain: go.com
+  path: /
+  expires: -1
+  size: 42
+  httpOnly: false
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 111
+        lineNumber: 71
+        fileName: >-
+          https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4910200
+        functionName: Object.set
+        source: '    at Object.set (https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4910200:71:111)'
+      - columnNumber: 275
+        lineNumber: 119
+        fileName: >-
+          https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4910200
+        functionName: Je.S.cookieWrite
+        source: '    at Je.S.cookieWrite (https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4910200:119:275)'
+    type: Cookie.JS
+    location: https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+  firstPartyStorage: false
+- name: s_cc
+  value: 'true'
+  domain: go.com
+  path: /
+  expires: -1
+  size: 8
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 447
+        lineNumber: 173
+        fileName: >-
+          https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4910200
+        functionName: AppMeasurement.a.c_w.a.cookieWrite
+        source: '    at AppMeasurement.a.c_w.a.cookieWrite (https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4910200:173:447)'
+      - columnNumber: 239
+        lineNumber: 195
+        fileName: >-
+          https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4910200
+        functionName: AppMeasurement.a.oc
+        source: '    at AppMeasurement.a.oc (https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4910200:195:239)'
+    type: Cookie.JS
+    location: https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+  firstPartyStorage: false
+- name: TEST_AMCV_COOKIE_WRITE
+  domain: go.com
+  path: /
+  value: cookie
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 111
+        lineNumber: 71
+        fileName: >-
+          https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4910200
+        functionName: Object.set
+        source: '    at Object.set (https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4910200:71:111)'
+      - columnNumber: 166
+        lineNumber: 72
+        fileName: >-
+          https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4910200
+        functionName: ee
+        source: '    at ee (https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4910200:72:166)'
+    type: Cookie.JS
+    location: https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+  session: true
+  firstPartyStorage: false
+- name: ab._gd
+  domain: go.com
+  path: /GMA/News/video
+  value: ab._gd
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 322
+        lineNumber: 99
+        fileName: https://js.appboycdn.com/web-sdk/5.6/braze.min.js
+        functionName: new bc
+        source: '    at new bc (https://js.appboycdn.com/web-sdk/5.6/braze.min.js:99:322)'
+      - columnNumber: 331
+        lineNumber: 239
+        fileName: https://js.appboycdn.com/web-sdk/5.6/braze.min.js
+        functionName: og.initialize
+        source: '    at og.initialize (https://js.appboycdn.com/web-sdk/5.6/braze.min.js:239:331)'
+    type: Cookie.JS
+    location: https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+  session: true
+  firstPartyStorage: false
+- name: _cbt
+  domain: go.com
+  path: /GMA/News/video
+  value: _cbt
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 211
+        lineNumber: 18
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: mb
+        source: '    at mb (https://static.chartbeat.com/js/chartbeat_video.js:18:211)'
+      - columnNumber: 128
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: jc
+        source: '    at jc (https://static.chartbeat.com/js/chartbeat_video.js:36:128)'
+    type: Cookie.JS
+    location: https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+  session: true
+  firstPartyStorage: false
+- name: s_ac
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 218
+        lineNumber: 172
+        fileName: >-
+          https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4910200
+        functionName: AppMeasurement.a.yb
+        source: '    at AppMeasurement.a.yb (https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4910200:172:218)'
+      - columnNumber: 255
+        lineNumber: 171
+        fileName: >-
+          https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4910200
+        functionName: AppMeasurement.a.zb
+        source: '    at AppMeasurement.a.zb (https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4910200:171:255)'
+    type: Cookie.JS
+    location: https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+  session: true
+  firstPartyStorage: false
+- name: s_ac
+  domain: go.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 289
+        lineNumber: 172
+        fileName: >-
+          https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4910200
+        functionName: AppMeasurement.a.yb
+        source: '    at AppMeasurement.a.yb (https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4910200:172:289)'
+      - columnNumber: 255
+        lineNumber: 171
+        fileName: >-
+          https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4910200
+        functionName: AppMeasurement.a.zb
+        source: '    at AppMeasurement.a.zb (https://dcf.espn.com/TWDC-DTCI/prod/code/cce0b3858fd27ab551a9196698bad40f.js?conditionId0=4910200:171:255)'
+    type: Cookie.JS
+    location: https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+  session: true
+  firstPartyStorage: false
+- name: JSESSIONID
+  domain: nr-data.net
+  path: /
+  value: a6ab02633c589130
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://bam.nr-data.net/1/8d01ff17d1?a=415461361&sa=1&v=1216.487a282&t=Unnamed%20Transaction&rst=3079&ck=1&ref=https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849&be=1348&fe=2909&dc=1796&af=err,xhr,stn,ins,spa&perf=%7B%22timing%22:%7B%22of%22:1755688645092,%22n%22:0,%22f%22:3,%22dn%22:27,%22dne%22:60,%22c%22:60,%22s%22:345,%22ce%22:414,%22rq%22:415,%22rp%22:574,%22rpe%22:586,%22dl%22:587,%22di%22:1384,%22ds%22:1796,%22de%22:1796,%22dc%22:2902,%22l%22:2908,%22le%22:2910%7D,%22navigation%22:%7B%7D%7D&fp=1492&fcp=1492&ja=%7B%22section%22:%22Video%22,%22subsection%22:%22News%22,%22slug%22:%22fire-weather-danger-west-124505849%22,%22pageType%22:%22section%22,%22subSection%22:%22VideoClip%22%7D&jsonp=NREUM.setToken
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://bam.nr-data.net/1/8d01ff17d1?a=415461361&sa=1&v=1216.487a282&t=Unnamed%20Transaction&rst=3079&ck=1&ref=https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849&be=1348&fe=2909&dc=1796&af=err,xhr,stn,ins,spa&perf=%7B%22timing%22:%7B%22of%22:1755688645092,%22n%22:0,%22f%22:3,%22dn%22:27,%22dne%22:60,%22c%22:60,%22s%22:345,%22ce%22:414,%22rq%22:415,%22rp%22:574,%22rpe%22:586,%22dl%22:587,%22di%22:1384,%22ds%22:1796,%22de%22:1796,%22dc%22:2902,%22l%22:2908,%22le%22:2910%7D,%22navigation%22:%7B%7D%7D&fp=1492&fcp=1492&ja=%7B%22section%22:%22Video%22,%22subsection%22:%22News%22,%22slug%22:%22fire-weather-danger-west-124505849%22,%22pageType%22:%22section%22,%22subSection%22:%22VideoClip%22%7D&jsonp=NREUM.setToken
+    type: Cookie.HTTP
+    location: https://abcnews.go.com/GMA/News/video/fire-weather-danger-west-124505849
+  session: true
+  firstPartyStorage: false

@@ -1,0 +1,1369 @@
+- name: _pctx
+  domain: cdn.cxense.com
+  path: /
+  value: '%7Bu%7DN4IgrgzgpgThIC4B2YA2qA05owMoBcBDfSREQpAeyRCwgEt8oBJAE0RXQF8g'
+  expires: 2026-09-19T15:24:57.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 27191
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: v
+        source: '    at v (https://cdn.cxense.com/cx.js:6:27191)'
+    type: Cookie.JS
+    location: https://www.telegraph.co.uk
+  expiresDays: 395
+  session: false
+  firstPartyStorage: false
+- name: gckp
+  domain: cxense.com
+  path: /
+  value: 1kk6p72ujva9x105yi6pw4gqkk
+  expires: 2026-08-20T15:24:56.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://id.cxense.com/public/user/id?json=%7B%22identities%22%3A%5B%7B%22type%22%3A%22ckp%22%2C%22id%22%3A%22mek4j3zpg1ur19vd%22%7D%2C%7B%22type%22%3A%22lst%22%2C%22id%22%3A%223ho0f23wlpu6ewex5dyj7psul%22%7D%2C%7B%22type%22%3A%22cst%22%2C%22id%22%3A%223ho0f23wlpu6ewex5dyj7psul%22%7D%5D%7D&callback=cXJsonpCB1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://id.cxense.com/public/user/id?json=%7B%22identities%22%3A%5B%7B%22type%22%3A%22ckp%22%2C%22id%22%3A%22mek4j3zpg1ur19vd%22%7D%2C%7B%22type%22%3A%22lst%22%2C%22id%22%3A%223ho0f23wlpu6ewex5dyj7psul%22%7D%2C%7B%22type%22%3A%22cst%22%2C%22id%22%3A%223ho0f23wlpu6ewex5dyj7psul%22%7D%5D%7D&callback=cXJsonpCB1
+    type: Cookie.HTTP
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: demdex
+  domain: demdex.net
+  path: /
+  value: '23023624662789198760921223654277008122'
+  expires: 2026-02-16T15:24:55.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://dpm.demdex.net/id?d_visid_ver=4.5.2&d_fieldgroup=MC&d_rtbd=json&d_ver=2&d_orgid=2C7336C753C676BA0A490D4B%40AdobeOrg&d_nsid=0&ts=1755703495730
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://dpm.demdex.net/id?d_visid_ver=4.5.2&d_fieldgroup=MC&d_rtbd=json&d_ver=2&d_orgid=2C7336C753C676BA0A490D4B%40AdobeOrg&d_nsid=0&ts=1755703495730
+    type: Cookie.HTTP
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  expiresDays: 180
+  session: false
+  firstPartyStorage: false
+- name: _chartbeat4
+  domain: telegraph.co.uk
+  path: /
+  value: t=ChQq9QDivinWBJm2CBBN0F_pDi8AcA&E=0&x=0&c=0.07&y=2951&w=927
+  expires: 2025-08-20T15:26:00.000Z
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: uk
+  path: /
+  value: mek4j3y7j9tk15
+  expires: 2025-08-20T15:25:26.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: co.uk
+  path: /
+  value: mek4j3y7j9tk15
+  expires: 2025-08-20T15:25:26.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: telegraph.co.uk
+  path: /
+  value: mek4j3y7j9tk15
+  expires: 2025-08-20T15:25:26.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: com
+  path: /
+  value: mek4j4eic5ttfc
+  expires: 2025-08-20T15:25:26.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: https://www.telegraph.co.uk
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: cxense.com
+  path: /
+  value: mek4j4eic5ttfc
+  expires: 2025-08-20T15:25:26.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: https://www.telegraph.co.uk
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: cdn.cxense.com
+  path: /
+  value: mek4j4eic5ttfc
+  expires: 2025-08-20T15:25:26.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: https://www.telegraph.co.uk
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: xbc
+  value: '%7Bkpex%7Dpa6Tr399q9RG_62hvMy7ao3EMO6G6NwUKlWJI94lJQ8'
+  domain: telegraph.co.uk
+  path: /
+  expires: 1790263496.797469
+  size: 56
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:24:56.797Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: __tbc
+  value: '%7Bkpex%7D43QhO61Uq_wQgpszNB2DI3WY30Urkka3i31_K3nlLG3ShoMwYPxBKggiI8gzSWf0'
+  domain: telegraph.co.uk
+  path: /
+  expires: 1790263496.792538
+  size: 79
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:24:56.792Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: AMCV_2C7336C753C676BA0A490D4B%40AdobeOrg
+  value: >-
+    -432600572%7CMCIDTS%7C20321%7CMCMID%7C23043638829583229410919232130986899651%7CMCAAMLH-1756308295%7C6%7CMCAAMB-1756308295%7C6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y%7CMCOPTOUT-1755710695s%7CNONE%7CMCAID%7CNONE%7CvVersion%7C4.5.2
+  domain: telegraph.co.uk
+  path: /
+  expires: 1790263495.964813
+  size: 280
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:24:55.964Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 2627
+        lineNumber: 6
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: Object.set
+        source: '    at Object.set (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:6:2627)'
+      - columnNumber: 25493
+        lineNumber: 6
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: Re.m.cookieWrite
+        source: '    at Re.m.cookieWrite (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:6:25493)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: s_ecid
+  value: MCMID%7C23043638829583229410919232130986899651
+  domain: telegraph.co.uk
+  path: /
+  expires: 1790263495.957527
+  size: 52
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:24:55.957Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: >-
+          https://smetrics.telegraph.co.uk/id?d_visid_ver=4.5.2&d_fieldgroup=A&mcorgid=2C7336C753C676BA0A490D4B%40AdobeOrg&mid=23043638829583229410919232130986899651&ts=1755703495901
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://smetrics.telegraph.co.uk/id?d_visid_ver=4.5.2&d_fieldgroup=A&mcorgid=2C7336C753C676BA0A490D4B%40AdobeOrg&mid=23043638829583229410919232130986899651&ts=1755703495901
+    type: Cookie.HTTP
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: cX_G
+  value: cx%3A2byutetgld9nt2e87b567qadsj%3A2i9bcob2ppisn
+  domain: telegraph.co.uk
+  path: /
+  expires: 1789831497
+  size: 51
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:24:57.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 52354
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.set
+        source: '    at Object.set (https://cdn.cxense.com/cx.js:6:52354)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: _pctx
+  value: >-
+    %7Bu%7DN4IgrgzgpgThIC4B2YA2qA05owMoBcBDfSREQpAeyRCwgEt8oBJAEzIEYOAWABgA4AzPwCcAdkF9BvAKwAmfr24gAvkA
+  domain: telegraph.co.uk
+  path: /
+  expires: 1789831496
+  size: 104
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:24:56.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 61388
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: f
+        source: '    at f (https://cdn.tinypass.com/api/tinypass.min.js:1:61388)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: _pcid
+  value: '%7B%22browserId%22%3A%22mek4j3zpg1ur19vd%22%7D'
+  domain: telegraph.co.uk
+  path: /
+  expires: 1789831496
+  size: 51
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:24:56.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 61388
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: f
+        source: '    at f (https://cdn.tinypass.com/api/tinypass.min.js:1:61388)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: _cb
+  value: B0TAnXD2GQxnC9V8hb
+  domain: telegraph.co.uk
+  path: /
+  expires: 1789831496
+  size: 21
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:24:56.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: _chartbeat2
+  value: .1755703496753.1755703496753.1.D7xIkwCWQWVjCRzsbsV2f3XCwtISw.1
+  domain: telegraph.co.uk
+  path: /
+  expires: 1789831496
+  size: 73
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:24:56.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: _pcus
+  value: >-
+    eyJ1c2VyU2VnbWVudHMiOnsiQ09NUE9TRVIxWCI6eyJzZWdtZW50cyI6WyJMVHJldHVybjowZTJlNzBlODMyYzUyNDRlZmE1NGNiYjIzZWM1ODVkYzJiNDcwYmMyOm5vX3Njb3JlIiwiTFRzOjQ4MDA1OWEyNjM3MjBmNGQ2OGQwMzY2YWNkOTgxMDc1N2M5MGIzODA6bm9fc2NvcmUiLCJDU2NvcmU6OTFlMmM4Mzc2OGU1NTU2YmJjMDdlNDU4MDQ4YzNjOGUyOTdmZWI0Mzo0Il19fX0%3D
+  domain: telegraph.co.uk
+  path: /
+  expires: 1789831496
+  size: 295
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:24:56.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 61388
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: f
+        source: '    at f (https://cdn.tinypass.com/api/tinypass.min.js:1:61388)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: cX_P
+  value: mek4j3zpg1ur19vd
+  domain: telegraph.co.uk
+  path: /
+  expires: 1789831496
+  size: 20
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:24:56.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 52354
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.set
+        source: '    at Object.set (https://cdn.cxense.com/cx.js:6:52354)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: kndctr_2C7336C753C676BA0A490D4B_AdobeOrg_identity
+  value: >-
+    CiYyNDY2MDgzMzE3NzQ2NzgwNzc0Mzg4NjQ5ODA3MDI3ODkzODY5NFITCOaW1cCMMxABGAEqBElSTDEwAPAB5pbVwIwz
+  domain: telegraph.co.uk
+  path: /
+  expires: 1789831495.881978
+  size: 141
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:24:55.881Z
+  expiresDays: 395
+  log:
+    stack:
+      - fileName: >-
+          https://smetrics.telegraph.co.uk/ee/v1/identity/acquire?configId=d8335474-11d6-405d-8e97-fcbefb61ea64&requestId=29cc9092-f45c-4067-8f6f-869bf96a4ee1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://smetrics.telegraph.co.uk/ee/v1/identity/acquire?configId=d8335474-11d6-405d-8e97-fcbefb61ea64&requestId=29cc9092-f45c-4067-8f6f-869bf96a4ee1
+    type: Cookie.HTTP
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: _sp_su
+  value: 'false'
+  domain: telegraph.co.uk
+  path: /
+  expires: 1787239495.09747
+  size: 11
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:24:55.097Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 10552
+        lineNumber: 1
+        fileName: >-
+          https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js
+        functionName: t.setCookiesAction
+        source: '    at t.setCookiesAction (https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js:1:10552)'
+      - columnNumber: 16277
+        lineNumber: 1
+        fileName: >-
+          https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js
+        functionName: t.sampleUser
+        source: '    at t.sampleUser (https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js:1:16277)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: signedLspa
+  value: undefined
+  domain: telegraph.co.uk
+  path: /
+  expires: 1787239495.094554
+  size: 19
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:24:55.094Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 10552
+        lineNumber: 1
+        fileName: >-
+          https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js
+        functionName: t.setCookiesAction
+        source: '    at t.setCookiesAction (https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js:1:10552)'
+      - columnNumber: 8193
+        lineNumber: 1
+        fileName: >-
+          https://cdn.privacy-mgmt.com/unified/4.37.1/ccpa-gpp.c6dab0a73d2eb9f1f494.bundle.js
+        source: '    at https://cdn.privacy-mgmt.com/unified/4.37.1/ccpa-gpp.c6dab0a73d2eb9f1f494.bundle.js:1:8193'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: ccpaApplies
+  value: 'false'
+  domain: telegraph.co.uk
+  path: /
+  expires: 1787239495.094283
+  size: 16
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:24:55.094Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 10552
+        lineNumber: 1
+        fileName: >-
+          https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js
+        functionName: t.setCookiesAction
+        source: '    at t.setCookiesAction (https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js:1:10552)'
+      - columnNumber: 8193
+        lineNumber: 1
+        fileName: >-
+          https://cdn.privacy-mgmt.com/unified/4.37.1/ccpa-gpp.c6dab0a73d2eb9f1f494.bundle.js
+        source: '    at https://cdn.privacy-mgmt.com/unified/4.37.1/ccpa-gpp.c6dab0a73d2eb9f1f494.bundle.js:1:8193'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: dnsDisplayed
+  value: undefined
+  domain: telegraph.co.uk
+  path: /
+  expires: 1787239495.094091
+  size: 21
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:24:55.094Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 10552
+        lineNumber: 1
+        fileName: >-
+          https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js
+        functionName: t.setCookiesAction
+        source: '    at t.setCookiesAction (https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js:1:10552)'
+      - columnNumber: 8193
+        lineNumber: 1
+        fileName: >-
+          https://cdn.privacy-mgmt.com/unified/4.37.1/ccpa-gpp.c6dab0a73d2eb9f1f494.bundle.js
+        source: '    at https://cdn.privacy-mgmt.com/unified/4.37.1/ccpa-gpp.c6dab0a73d2eb9f1f494.bundle.js:1:8193'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: s_vis_repeat
+  value: 1755703495759-New
+  domain: telegraph.co.uk
+  path: /
+  expires: 1787239495
+  size: 29
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:24:55.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 31409
+        lineNumber: 3
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: Object.source
+        source: '    at Object.source (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:3:31409)'
+      - columnNumber: 12948
+        lineNumber: 4
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: e.exports
+        source: '    at e.exports (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:4:12948)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: bm_s
+  value: >-
+    YAAQSmkXAjF3bLiYAQAAIlYVyAMFRMVVrTqwyP3/mMe8NW0gMkz2ryFnPzKzltHppVHUCspR7eRFnmp4ZYbcOOfuwanXSOm2E8o2Ge73496c5VFQskO4ssGh/oSJD7q81q6MzRbaVi9ZjU3oULjBU/9arbEvs/ZB4Ws3ANajk0VckRlOjPRgfwKVTOlV2vapiOeIlYZoP19RmZ7rnVnfrkDSdAp+QiIgqB59rK9mzz14gOhSO5DC0M6NXuEsxsBkYYn6Qz+Fw3BRJNgvQ4ay2Itvht7Rq2CPhoToJEVX5NBjKXPF0uFu4R1tK10Pp35C1T8jhSkDYAZpPqsoLkq6XnPCieZ/N1KxRx9wV3xGYczG42yK5jPuu5mFJRxFJ96DBFuFmTQwZhZ/F7myLxHz9EWsfpOITZT7GRe21DBNKx5j/N4r4L7Ky3N20I0/qDx90TtDVXTn/ihFhuqkYEO3KvjXHKEidmda1temSfeGpHCgMhLyuMkmjZWyTn4WjsnR0NxzDeIetQI2QgLebqR+f4Ygi0dW95pBZQPSuoGH63MeLgaKVnVfBaimqO4=
+  domain: telegraph.co.uk
+  path: /
+  expires: 1758381898.627305
+  size: 576
+  httpOnly: true
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-20T15:24:58.627Z
+  expiresDays: 31
+  log:
+    stack:
+      - fileName: >-
+          https://www.telegraph.co.uk/X9OOw_/E/6/3KuQqkDJaA/SbuJ0wz1awa5/dVJSDWIB/N3/V2PHgHbVJFAQ
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.telegraph.co.uk/X9OOw_/E/6/3KuQqkDJaA/SbuJ0wz1awa5/dVJSDWIB/N3/V2PHgHbVJFAQ
+    type: Cookie.HTTP
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: __pat
+  value: '3600000'
+  domain: telegraph.co.uk
+  path: /
+  expires: 1758295496
+  size: 12
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:24:56.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: bm_lso
+  value: >-
+    C8BCBD49B0A4EE247B822A8F58CBAC59F7B0257F093E7852E4DB6CCCD078A8B9~YAAQSmkXAnZnbLiYAQAAHUYVyASvFzghwfJVAOfANw1pS+qhwwxkwWKsUQourt3DKU+IBO1AIl7wEp1wBQGVIal652z1Pkol+7XkM8rnQJsN0zLso77LVF4AqSSrEJx0o/BYBXimULDQI82G8nzw7umvReo1EzTVpbMPscpy8FKJlIfu1vWMiBIsO1DUHywvEUMyPMRL4f16BTMXOnfHc9jvjg9qTqbuLofSOKF/jgJczUfVpIldR+jnaRMjsLs1hTOBvN9MdGOvZ9n4WvYtWdb59xXDNhvv6LSTEFNTHNsAjRXIWHFM7HSM431PgKsmXy6beMLzgQz+sUYVSOR6hm02enrf2kwONOwaj9Ag+luzsTU18Vxow97Y83AEDXoRrjxZNlwGLbVZe5zFMqicrEXKP3bcw1Q0ZYtySwbb81ydM3FI7hbM3bNBlQmr3/9k0DbG1CCd6+zaYXvX35hf9qw8^1755703495884
+  domain: www.telegraph.co.uk
+  path: /
+  expires: 1758295495
+  size: 557
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:24:55.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 89125
+        lineNumber: 1
+        fileName: >-
+          https://www.telegraph.co.uk/X9OOw_/E/6/3KuQqkDJaA/SbuJ0wz1awa5/dVJSDWIB/N3/V2PHgHbVJFAQ?v=546ac336-b09c-d6cd-a462-a6e771570217
+        functionName: dMd
+        source: '    at dMd (https://www.telegraph.co.uk/X9OOw_/E/6/3KuQqkDJaA/SbuJ0wz1awa5/dVJSDWIB/N3/V2PHgHbVJFAQ?v=546ac336-b09c-d6cd-a462-a6e771570217:1:89125)'
+      - columnNumber: 121114
+        lineNumber: 1
+        fileName: >-
+          https://www.telegraph.co.uk/X9OOw_/E/6/3KuQqkDJaA/SbuJ0wz1awa5/dVJSDWIB/N3/V2PHgHbVJFAQ?v=546ac336-b09c-d6cd-a462-a6e771570217
+        functionName: RFd
+        source: '    at RFd (https://www.telegraph.co.uk/X9OOw_/E/6/3KuQqkDJaA/SbuJ0wz1awa5/dVJSDWIB/N3/V2PHgHbVJFAQ?v=546ac336-b09c-d6cd-a462-a6e771570217:1:121114)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: __pvi
+  value: >-
+    eyJpZCI6InYtbWVrNGo0MDRxOHVlNWtweiIsImRvbWFpbiI6Ii50ZWxlZ3JhcGguY28udWsiLCJ0aW1lIjoxNzU1NzAzNDk2Nzk1fQ%3D%3D
+  domain: telegraph.co.uk
+  path: /
+  expires: 1755789896
+  size: 113
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T15:24:56.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: bm_so
+  value: >-
+    C8BCBD49B0A4EE247B822A8F58CBAC59F7B0257F093E7852E4DB6CCCD078A8B9~YAAQSmkXAnZnbLiYAQAAHUYVyASvFzghwfJVAOfANw1pS+qhwwxkwWKsUQourt3DKU+IBO1AIl7wEp1wBQGVIal652z1Pkol+7XkM8rnQJsN0zLso77LVF4AqSSrEJx0o/BYBXimULDQI82G8nzw7umvReo1EzTVpbMPscpy8FKJlIfu1vWMiBIsO1DUHywvEUMyPMRL4f16BTMXOnfHc9jvjg9qTqbuLofSOKF/jgJczUfVpIldR+jnaRMjsLs1hTOBvN9MdGOvZ9n4WvYtWdb59xXDNhvv6LSTEFNTHNsAjRXIWHFM7HSM431PgKsmXy6beMLzgQz+sUYVSOR6hm02enrf2kwONOwaj9Ag+luzsTU18Vxow97Y83AEDXoRrjxZNlwGLbVZe5zFMqicrEXKP3bcw1Q0ZYtySwbb81ydM3FI7hbM3bNBlQmr3/9k0DbG1CCd6+zaYXvX35hf9qw8
+  domain: telegraph.co.uk
+  path: /
+  expires: 1755789894.526771
+  size: 542
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T15:24:54.526Z
+  expiresDays: 1
+  log:
+    stack:
+      - fileName: >-
+          https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: ak_bmsc
+  value: >-
+    EE6F3A76875629CBE46CB90CCF879D68~000000000000000000000000000000~YAAQSmkXAuttbLiYAQAA3EwVyBwfPI6ontSR3cSJv+l/rWDb1rDw1T75EGUOoEk1fD2KMXlJnRp2b5dKv9XbbDdCsSgSm1xjZoLU8oN8Qr0gAclRAxRvQNysxY4VTc9iYymlFmD1RDbkm6yaD7ZRoUdZHHoj48NcGNQuHtdcMuiID7sRDR/jTCsroxyUHZXjQwv4XnhXAJTPFTlGca8xDcZH/tV8jlnS1wGGHR7JhvfF/6QELSH64la4DRPyzBsroTumpGa5TY+FLfFAyktg1J87k5uq5j10Guj2Fm1USd1LOo1GuQrIhvOWk3+kX/hT+vHpjre5mda86OEiP+PnKemD1+6mZo2qXM45StZIdOHiLFbqFkDgiOvb2g9P57nDJByQvDFA00Au8yVKAzOPsA==
+  domain: telegraph.co.uk
+  path: /
+  expires: 1755710696.271028
+  size: 479
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T17:24:56.271Z
+  expiresDays: 0.08
+  log:
+    stack:
+      - fileName: https://www.telegraph.co.uk/bin/telegraph/recombee-config
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.telegraph.co.uk/bin/telegraph/recombee-config
+    type: Cookie.HTTP
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: bm_ss
+  value: ab8e18ef4e
+  domain: telegraph.co.uk
+  path: /
+  expires: 1755707094.526538
+  size: 15
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T16:24:54.526Z
+  expiresDays: 0.04
+  log:
+    stack:
+      - fileName: >-
+          https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: kndctr_2C7336C753C676BA0A490D4B_AdobeOrg_cluster
+  value: irl1
+  domain: telegraph.co.uk
+  path: /
+  expires: 1755705299.904015
+  size: 52
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:54:59.904Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - fileName: >-
+          https://smetrics.telegraph.co.uk/ee/irl1/v1/interact?configId=d8335474-11d6-405d-8e97-fcbefb61ea64&requestId=ac68835a-12a8-479e-bb0b-ae39f390ae06
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://smetrics.telegraph.co.uk/ee/irl1/v1/interact?configId=d8335474-11d6-405d-8e97-fcbefb61ea64&requestId=ac68835a-12a8-479e-bb0b-ae39f390ae06
+    type: Cookie.HTTP
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: _cb_svref
+  value: external
+  domain: telegraph.co.uk
+  path: /
+  expires: 1755705296
+  size: 17
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:54:56.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: _topp
+  value: '1755703495761'
+  domain: www.telegraph.co.uk
+  path: /
+  expires: 1755705295
+  size: 18
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:54:55.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 9518
+        lineNumber: 22
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: Object.o [as set]
+        source: '    at Object.o [as set] (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:22:9518)'
+      - columnNumber: 13077
+        lineNumber: 22
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: e.setCookie
+        source: '    at e.setCookie (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:22:13077)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: adb_vis_num_day
+  domain: telegraph.co.uk
+  path: /
+  value: '1'
+  expires: 1970-01-01T00:00:00.000Z
+  log:
+    stack:
+      - columnNumber: 17
+        lineNumber: 14
+        source: '    at <anonymous>:14:17'
+      - columnNumber: 10065
+        lineNumber: 5
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        source: '    at https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:5:10065'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  expiresDays: -20320.64
+  session: false
+  firstPartyStorage: false
+- name: adb_vis_num_week
+  domain: telegraph.co.uk
+  path: /
+  value: '1'
+  expires: 1970-01-01T00:00:00.000Z
+  log:
+    stack:
+      - columnNumber: 17
+        lineNumber: 18
+        source: '    at <anonymous>:18:17'
+      - columnNumber: 10065
+        lineNumber: 5
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        source: '    at https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:5:10065'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  expiresDays: -20320.64
+  session: false
+  firstPartyStorage: false
+- name: adb_vis_num_session
+  domain: telegraph.co.uk
+  path: /
+  value: '1'
+  expires: 1970-01-01T00:00:00.000Z
+  log:
+    stack:
+      - columnNumber: 17
+        lineNumber: 22
+        source: '    at <anonymous>:22:17'
+      - columnNumber: 10065
+        lineNumber: 5
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        source: '    at https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:5:10065'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  expiresDays: -20320.64
+  session: false
+  firstPartyStorage: false
+- name: artTags
+  value: >-
+    uk news,france,politics,standard,news,channel crossing,home
+    office,immigration,migrant crisis,keir starmer
+  domain: telegraph.co.uk
+  path: /
+  expires: -1
+  size: 113
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 1539
+        lineNumber: 3
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:3:1539)'
+      - columnNumber: 16
+        lineNumber: 307
+        source: '    at <anonymous>:307:16'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: AMCVS_2C7336C753C676BA0A490D4B%40AdobeOrg
+  value: '1'
+  domain: telegraph.co.uk
+  path: /
+  expires: -1
+  size: 42
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 2627
+        lineNumber: 6
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: Object.set
+        source: '    at Object.set (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:6:2627)'
+      - columnNumber: 25493
+        lineNumber: 6
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: Re.m.cookieWrite
+        source: '    at Re.m.cookieWrite (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:6:25493)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: qm_mrk-funnel
+  value: '0'
+  domain: telegraph.co.uk
+  path: /
+  expires: -1
+  size: 14
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 764
+        lineNumber: 708
+        fileName: https://cdn.quantummetric.com/qscripts/quantum-telegraph.js
+        source: '    at https://cdn.quantummetric.com/qscripts/quantum-telegraph.js:708:764'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: propensityData
+  value: no_score+no_score++4
+  domain: telegraph.co.uk
+  path: /
+  expires: -1
+  size: 34
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 1539
+        lineNumber: 3
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:3:1539)'
+      - columnNumber: 1612
+        lineNumber: 2
+        source: '    at <anonymous>:2:1612'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  firstPartyStorage: false
+- name: test
+  domain: co.uk
+  path: /
+  value: cookie
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 2627
+        lineNumber: 6
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: Object.set
+        source: '    at Object.set (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:6:2627)'
+      - columnNumber: 3071
+        lineNumber: 6
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: q
+        source: '    at q (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:6:3071)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  session: true
+  firstPartyStorage: false
+- name: test
+  domain: telegraph.co.uk
+  path: /
+  value: cookie
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 2627
+        lineNumber: 6
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: Object.set
+        source: '    at Object.set (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:6:2627)'
+      - columnNumber: 3071
+        lineNumber: 6
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: q
+        source: '    at q (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:6:3071)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  session: true
+  firstPartyStorage: false
+- name: com.adobe.alloy.getTld
+  domain: co.uk
+  path: /
+  value: com.adobe.alloy.getTld
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 32179
+        lineNumber: 7
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: Object.o [as set]
+        source: '    at Object.o [as set] (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:7:32179)'
+      - columnNumber: 6241
+        lineNumber: 8
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: Gt
+        source: '    at Gt (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:8:6241)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  session: true
+  firstPartyStorage: false
+- name: com.adobe.alloy.getTld
+  domain: telegraph.co.uk
+  path: /
+  value: com.adobe.alloy.getTld
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 32179
+        lineNumber: 7
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: Object.o [as set]
+        source: '    at Object.o [as set] (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:7:32179)'
+      - columnNumber: 6241
+        lineNumber: 8
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: Gt
+        source: '    at Gt (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:8:6241)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  session: true
+  firstPartyStorage: false
+- name: _cbt
+  domain: co.uk
+  path: >-
+    /politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal
+  value: _cbt
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 211
+        lineNumber: 18
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: mb
+        source: '    at mb (https://static.chartbeat.com/js/chartbeat_video.js:18:211)'
+      - columnNumber: 128
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: jc
+        source: '    at jc (https://static.chartbeat.com/js/chartbeat_video.js:36:128)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  session: true
+  firstPartyStorage: false
+- name: _cbt
+  domain: telegraph.co.uk
+  path: >-
+    /politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal
+  value: _cbt
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 211
+        lineNumber: 18
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: mb
+        source: '    at mb (https://static.chartbeat.com/js/chartbeat_video.js:18:211)'
+      - columnNumber: 128
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: jc
+        source: '    at jc (https://static.chartbeat.com/js/chartbeat_video.js:36:128)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/politics/2025/08/07/watch-border-force-detains-first-migrants-under-french-deal/
+  session: true
+  firstPartyStorage: false

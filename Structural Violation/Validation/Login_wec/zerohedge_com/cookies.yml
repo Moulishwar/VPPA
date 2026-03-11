@@ -1,0 +1,1248 @@
+- name: _nbxc_
+  domain: public.servenobid.com
+  path: /
+  value: '1'
+  expires: 2735-04-21T15:39:06.000Z
+  log:
+    stack:
+      - columnNumber: 8382
+        lineNumber: 1
+        fileName: https://public.servenobid.com/sync.html
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://public.servenobid.com/sync.html:1:8382)'
+      - columnNumber: 2003
+        lineNumber: 1
+        fileName: https://public.servenobid.com/sync.html
+        source: '    at https://public.servenobid.com/sync.html:1:2003'
+    type: Cookie.JS
+    location: https://www.zerohedge.com
+  expiresDays: 259200
+  session: false
+  firstPartyStorage: false
+- name: eud
+  domain: rfihub.com
+  path: /
+  value: H4sIAAAAAAAA_zslzmtobmpqbmBibGJuaGwIAK1xtccQAAAA
+  expires: 2026-09-14T15:39:07.000Z
+  log:
+    stack:
+      - fileName: https://p.rfihub.com/cm?pub=44007&in=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://p.rfihub.com/cm?pub=44007&in=1
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: rud
+  domain: rfihub.com
+  path: /
+  value: H4sIAAAAAAAA_-MSNjU0MjE2MjI2Nrc0MjA3NDM0NBbiM9QN9s0KSss1Do0PyUoEAJsGaPAlAAAA
+  expires: 2026-09-14T15:39:07.000Z
+  log:
+    stack:
+      - fileName: https://p.rfihub.com/cm?pub=44007&in=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://p.rfihub.com/cm?pub=44007&in=1
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: cu
+  domain: ipredictive.com
+  path: /
+  value: 38a46657-8174-4a3a-a0b9-c5a3f9b8177c|1755704348090
+  expires: 2026-08-20T15:39:08.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://sync.ipredictive.com/d/sync/cookie/generic?partner=gumgum&cspid=9&append=1&cb=${ADELPHIC_CACHE_BUSTER}&gdpr=0&gdpr_consent=&us_privacy=1---&redirect=https%3A%2F%2Fusersync.gumgum.com%2Fusersync%3Fb%3Dvnt%26i%3D
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sync.ipredictive.com/d/sync/cookie/generic?partner=gumgum&cspid=9&append=1&cb=${ADELPHIC_CACHE_BUSTER}&gdpr=0&gdpr_consent=&us_privacy=1---&redirect=https%3A%2F%2Fusersync.gumgum.com%2Fusersync%3Fb%3Dvnt%26i%3D
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: TEST-COOKIE
+  domain: inmobi.com
+  path: /
+  value: 'YES'
+  expires: 2026-08-20T15:39:08.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://sync.inmobi.com/sync?redirect=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D344%26uid%3D%7BID5UID%7D&gdpr_consent=&gdpr=0&us_privacy=1YN-&gdpr_pd=&source=5&google_push=&retry=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sync.inmobi.com/sync?redirect=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D344%26uid%3D%7BID5UID%7D&gdpr_consent=&gdpr=0&us_privacy=1YN-&gdpr_pd=&source=5&google_push=&retry=
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: api_uid
+  domain: temu.com
+  path: /
+  value: CnDkbWil7ByXYwBWH1ZbAg==
+  expires: 2026-08-20T15:39:08.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://www.temu.com/api/adx/cm/pixel-opera?adx_uid=85a105db83a43f1&gdpr=0&gdpr_consent=&us_privacy=&redir=https%3A%2F%2Ft.adx.opera.com%2Fsync%3Fvendor%3D60369%26pubid%3Dpub10682794419520
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.temu.com/api/adx/cm/pixel-opera?adx_uid=85a105db83a43f1&gdpr=0&gdpr_consent=&us_privacy=&redir=https%3A%2F%2Ft.adx.opera.com%2Fsync%3Fvendor%3D60369%26pubid%3Dpub10682794419520
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: vst
+  domain: gumgum.com
+  path: /
+  value: e_43cb1e03-634e-444c-83d6-c83ed461d7a0
+  expires: 2026-08-20T15:39:07.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://g2.gumgum.com/usync/13926?gdpr=0&gdpr_consent=&us_privacy=1---&r=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D309%26uid%3D
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://g2.gumgum.com/usync/13926?gdpr=0&gdpr_consent=&us_privacy=1---&r=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D309%26uid%3D
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: ljt_reader
+  domain: lijit.com
+  path: /
+  value: LMtrARZHoSvkZBSfTYWZdxsf
+  expires: 2026-08-20T15:39:07.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ce.lijit.com/merge?pid=279534&3pid=ua-439544ff-d789-3aa1-b91e-87698ff65194&gdpr=0&gdpr_consent=&us_privacy=&location=https%3A%2F%2Fssp.disqus.com%2Fmatch%3Fbidder%3D12%26buyeruid%3D%5BSOVRNID%5D%26r%3DCid1YS00Mzk1NDRmZi1kNzg5LTNhYTEtYjkxZS04NzY5OGZmNjUxOTQqfWh0dHBzOi8vYWRzLnNlcnZlbm9iaWQuY29tL3N5bmM_b3JpZ2luPWh0dHBzJTNBJTJGJTJGd3d3Lnplcm9oZWRnZS5jb20lMkYmcGlkPTM0NiZ1aWQ9dWEtNDM5NTQ0ZmYtZDc4OS0zYWExLWI5MWUtODc2OThmZjY1MTk0MgIMJTgB&dnr=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ce.lijit.com/merge?pid=279534&3pid=ua-439544ff-d789-3aa1-b91e-87698ff65194&gdpr=0&gdpr_consent=&us_privacy=&location=https%3A%2F%2Fssp.disqus.com%2Fmatch%3Fbidder%3D12%26buyeruid%3D%5BSOVRNID%5D%26r%3DCid1YS00Mzk1NDRmZi1kNzg5LTNhYTEtYjkxZS04NzY5OGZmNjUxOTQqfWh0dHBzOi8vYWRzLnNlcnZlbm9iaWQuY29tL3N5bmM_b3JpZ2luPWh0dHBzJTNBJTJGJTJGd3d3Lnplcm9oZWRnZS5jb20lMkYmcGlkPTM0NiZ1aWQ9dWEtNDM5NTQ0ZmYtZDc4OS0zYWExLWI5MWUtODc2OThmZjY1MTk0MgIMJTgB&dnr=1
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: _rxuuid
+  domain: 1rx.io
+  path: /
+  value: >-
+    %7B%22rx_uuid%22%3A%22RX-15f89812-0207-41e2-85d0-5087adec4862-003%22%2C%22zdxidn%22%3A%222069.26%22%2C%22nxtrdr%22%3A%22https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D321%26uid%3D%5BRX_UUID%5D%22%7D
+  expires: 2026-08-20T15:39:07.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://sync.1rx.io/usersync2/rmpssp?sub=duration&redir=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D321%26uid%3D%5BRX_UUID%5D
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sync.1rx.io/usersync2/rmpssp?sub=duration&redir=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D321%26uid%3D%5BRX_UUID%5D
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: tuuid
+  domain: bidswitch.net
+  path: /
+  value: b3186517-3472-4b77-8ca4-b8a95b9f62a6
+  expires: 2026-08-20T15:39:07.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://x.bidswitch.net/sync?ssp=gumgum2&user_id=e_43cb1e03-634e-444c-83d6-c83ed461d7a0&gdpr=0&gdpr_consent=&us_privacy=1---
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://x.bidswitch.net/sync?ssp=gumgum2&user_id=e_43cb1e03-634e-444c-83d6-c83ed461d7a0&gdpr=0&gdpr_consent=&us_privacy=1---
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: c
+  domain: bidswitch.net
+  path: /
+  value: '1755704347'
+  expires: 2026-08-20T15:39:07.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://x.bidswitch.net/sync?ssp=gumgum2&user_id=e_43cb1e03-634e-444c-83d6-c83ed461d7a0&gdpr=0&gdpr_consent=&us_privacy=1---
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://x.bidswitch.net/sync?ssp=gumgum2&user_id=e_43cb1e03-634e-444c-83d6-c83ed461d7a0&gdpr=0&gdpr_consent=&us_privacy=1---
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: tuuid_lu
+  domain: bidswitch.net
+  path: /
+  value: '1755704347'
+  expires: 2026-08-20T15:39:07.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://x.bidswitch.net/sync?ssp=gumgum2&user_id=e_43cb1e03-634e-444c-83d6-c83ed461d7a0&gdpr=0&gdpr_consent=&us_privacy=1---
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://x.bidswitch.net/sync?ssp=gumgum2&user_id=e_43cb1e03-634e-444c-83d6-c83ed461d7a0&gdpr=0&gdpr_consent=&us_privacy=1---
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: g
+  domain: creativecdn.com
+  path: /
+  value: lCBW4F8BmEecHXYz8cau_1755704347905
+  expires: 2026-08-20T15:39:07.000Z
+  log:
+    stack:
+      - fileName: https://creativecdn.com/cm-notify?pi=gumgum
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://creativecdn.com/cm-notify?pi=gumgum
+    type: Cookie.HTTP
+    location: https://creativecdn.com/cm-notify?pi=gumgum
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: zeta-ssp-user-id
+  domain: disqus.com
+  path: /
+  value: ua-439544ff-d789-3aa1-b91e-87698ff65194
+  expires: 2026-08-20T15:39:07.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ssp.disqus.com/redirectuser?sid=693&r=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D346%26uid%3DBUYERUID
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ssp.disqus.com/redirectuser?sid=693&r=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D346%26uid%3DBUYERUID
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: tuuid
+  domain: creative-serving.com
+  path: /
+  value: b2089cf9-689d-4c6d-9a8a-ff1718ac38e1
+  expires: 2026-08-15T15:39:08.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ads.creative-serving.com/bsw_sync?bidswitch_ssp_id=gumgum2&bsw_custom_parameter=&gdpr=0&gdpr_consent=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ads.creative-serving.com/bsw_sync?bidswitch_ssp_id=gumgum2&bsw_custom_parameter=&gdpr=0&gdpr_consent=
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  expiresDays: 360
+  session: false
+  firstPartyStorage: false
+- name: c
+  domain: creative-serving.com
+  path: /
+  value: '1755704348'
+  expires: 2026-08-15T15:39:08.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ads.creative-serving.com/bsw_sync?bidswitch_ssp_id=gumgum2&bsw_custom_parameter=&gdpr=0&gdpr_consent=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ads.creative-serving.com/bsw_sync?bidswitch_ssp_id=gumgum2&bsw_custom_parameter=&gdpr=0&gdpr_consent=
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  expiresDays: 360
+  session: false
+  firstPartyStorage: false
+- name: tuuid_lu
+  domain: creative-serving.com
+  path: /
+  value: '1755704348'
+  expires: 2026-08-15T15:39:08.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ads.creative-serving.com/bsw_sync?bidswitch_ssp_id=gumgum2&bsw_custom_parameter=&gdpr=0&gdpr_consent=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ads.creative-serving.com/bsw_sync?bidswitch_ssp_id=gumgum2&bsw_custom_parameter=&gdpr=0&gdpr_consent=
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  expiresDays: 360
+  session: false
+  firstPartyStorage: false
+- name: KTPCACOOKIE
+  domain: pubmatic.com
+  path: /
+  value: 'YES'
+  expires: 2025-11-18T15:39:08.000Z
+  log:
+    stack:
+      - columnNumber: 14726
+        lineNumber: 1
+        fileName: >-
+          https://ads.pubmatic.com/AdServer/js/user_sync.html?predirect=https%3A%2F%2Fusersync.gumgum.com%2Fusersync%3Fb%3Dpbm%26i%3D&gdpr=0&gdprConsent=
+        functionName: ax
+        source: '    at ax (https://ads.pubmatic.com/AdServer/js/user_sync.html?predirect=https%3A%2F%2Fusersync.gumgum.com%2Fusersync%3Fb%3Dpbm%26i%3D&gdpr=0&gdprConsent=:1:14726)'
+      - columnNumber: 19382
+        lineNumber: 1
+        fileName: >-
+          https://ads.pubmatic.com/AdServer/js/user_sync.html?predirect=https%3A%2F%2Fusersync.gumgum.com%2Fusersync%3Fb%3Dpbm%26i%3D&gdpr=0&gdprConsent=
+        functionName: j
+        source: '    at j (https://ads.pubmatic.com/AdServer/js/user_sync.html?predirect=https%3A%2F%2Fusersync.gumgum.com%2Fusersync%3Fb%3Dpbm%26i%3D&gdpr=0&gdprConsent=:1:19382)'
+    type: Cookie.JS
+    location: https://g2.gumgum.com
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: obuid
+  domain: outbrain.com
+  path: /
+  value: e17723ff-5f18-4f5c-a65e-80f3f2c47f03
+  expires: 2025-11-18T15:39:08.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://b1sync.outbrain.com/usersync/gumgum/?cb=https%3A%2F%2Fusersync.gumgum.com%2Fusersync%3Fb%3Dzem%26i%3D__ZUID__&gdpr=0&gdpr_consent=&puid=e_43cb1e03-634e-444c-83d6-c83ed461d7a0&s=2&us_privacy=1---
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://b1sync.outbrain.com/usersync/gumgum/?cb=https%3A%2F%2Fusersync.gumgum.com%2Fusersync%3Fb%3Dzem%26i%3D__ZUID__&gdpr=0&gdpr_consent=&puid=e_43cb1e03-634e-444c-83d6-c83ed461d7a0&s=2&us_privacy=1---
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: pid
+  domain: smartadserver.com
+  path: /
+  value: '63187310509550555'
+  expires: 2025-11-18T15:39:07.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ssbsync.smartadserver.com/api/sync?callerId=15&redirectUri=https%3A%2F%2Fusersync.gumgum.com%2Fusersync%3Fb%3Dsad%26i%3D%5Bssb_sync_pid%5D&gdpr=0&gdpr_consent=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ssbsync.smartadserver.com/api/sync?callerId=15&redirectUri=https%3A%2F%2Fusersync.gumgum.com%2Fusersync%3Fb%3Dsad%26i%3D%5Bssb_sync_pid%5D&gdpr=0&gdpr_consent=
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: zuid
+  domain: zemanta.com
+  path: /
+  value: p9wyBqdCOPaz0Uq7T1_S
+  expires: 2025-11-18T15:39:07.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://b1sync.zemanta.com/usersync/gumgum/?puid=e_43cb1e03-634e-444c-83d6-c83ed461d7a0&gdpr=0&gdpr_consent=&us_privacy=1---&cb=https%3A%2F%2Fusersync.gumgum.com%2Fusersync%3Fb%3Dzem%26i%3D__ZUID__
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://b1sync.zemanta.com/usersync/gumgum/?puid=e_43cb1e03-634e-444c-83d6-c83ed461d7a0&gdpr=0&gdpr_consent=&us_privacy=1---&cb=https%3A%2F%2Fusersync.gumgum.com%2Fusersync%3Fb%3Dzem%26i%3D__ZUID__
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: id5
+  domain: id5-sync.com
+  path: /
+  value: b16baaed-10ed-7434-9193-b07b6c7bc243#1755704343094#1
+  expires: 2025-11-18T15:39:03.000Z
+  log:
+    stack:
+      - fileName: https://id5-sync.com/bounce
+        source: set in Set-Cookie HTTP response header for https://id5-sync.com/bounce
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: C
+  domain: adform.net
+  path: /
+  value: '1'
+  expires: 2025-09-20T15:39:07.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://c1.adform.net/serving/cookie/match?party=1301&gdpr=0&gdpr_consent=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://c1.adform.net/serving/cookie/match?party=1301&gdpr=0&gdpr_consent=
+    type: Cookie.HTTP
+    location: https://c1.adform.net/serving/cookie/match?party=1301&gdpr=0&gdpr_consent=
+  expiresDays: 31
+  session: false
+  firstPartyStorage: false
+- name: pid_324
+  domain: servenobid.com
+  path: /
+  value: '5124322337920716113'
+  expires: 2025-08-27T15:39:07.000Z
+  log:
+    stack:
+      - fileName: https://ads.servenobid.com/sync?pid=324&uid=5124322337920716113
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ads.servenobid.com/sync?pid=324&uid=5124322337920716113
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: pid_317
+  domain: servenobid.com
+  path: /
+  value: '63187310509550555'
+  expires: 2025-08-27T15:39:07.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ads.servenobid.com/sync?pid=317&uid=63187310509550555&gdpr=0&gdpr_consent=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ads.servenobid.com/sync?pid=317&uid=63187310509550555&gdpr=0&gdpr_consent=
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: pid_309
+  domain: servenobid.com
+  path: /
+  value: e_43cb1e03-634e-444c-83d6-c83ed461d7a0
+  expires: 2025-08-27T15:39:07.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ads.servenobid.com/sync?origin=https%3A%2F%2Fwww.zerohedge.com%2F&pid=309&uid=e_43cb1e03-634e-444c-83d6-c83ed461d7a0
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ads.servenobid.com/sync?origin=https%3A%2F%2Fwww.zerohedge.com%2F&pid=309&uid=e_43cb1e03-634e-444c-83d6-c83ed461d7a0
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: pid_353
+  domain: servenobid.com
+  path: /
+  value: 0000EEA
+  expires: 2025-08-27T15:39:07.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ads.servenobid.com/sync?origin=https%3A%2F%2Fwww.zerohedge.com%2F&pid=353&uid=0000EEA
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ads.servenobid.com/sync?origin=https%3A%2F%2Fwww.zerohedge.com%2F&pid=353&uid=0000EEA
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: pid_321
+  domain: servenobid.com
+  path: /
+  value: OPTOUT
+  expires: 2025-08-27T15:39:07.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ads.servenobid.com/sync?origin=https%3A%2F%2Fwww.zerohedge.com%2F&pid=321&uid=OPTOUT
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ads.servenobid.com/sync?origin=https%3A%2F%2Fwww.zerohedge.com%2F&pid=321&uid=OPTOUT
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: _dlt
+  domain: zerohedge.com
+  path: /
+  value: '1'
+  expires: 2025-08-21T15:39:04.000Z
+  log:
+    stack:
+      - columnNumber: 19103
+        lineNumber: 2
+        fileName: https://secure.quantserve.com/quant.js
+        source: '    at https://secure.quantserve.com/quant.js:2:19103'
+      - columnNumber: 19272
+        lineNumber: 2
+        fileName: https://secure.quantserve.com/quant.js
+        source: '    at https://secure.quantserve.com/quant.js:2:19272'
+    type: Cookie.JS
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  expiresDays: 1
+  session: false
+  firstPartyStorage: false
+- name: __cf_bm
+  domain: temu.com
+  path: /
+  value: >-
+    jUn4vLzD2OPbrZY6NRoaWd.wW7or0iTCP_xoCABA2e4-1755704348-1.0.1.1-XMvWDlcH24D59ivBXEsQQE42F13U3Gdng3vZt5r4zmDFSmZarknz6ZEJA4KcjExB6DYbd3pxiypQCXfwKCF4KIUzsU_a4P6mFHxahKzEsBE
+  expires: 2025-08-20T16:09:08.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://www.temu.com/api/adx/cm/pixel-opera?adx_uid=85a105db83a43f1&gdpr=0&gdpr_consent=&us_privacy=&redir=https%3A%2F%2Ft.adx.opera.com%2Fsync%3Fvendor%3D60369%26pubid%3Dpub10682794419520
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.temu.com/api/adx/cm/pixel-opera?adx_uid=85a105db83a43f1&gdpr=0&gdpr_consent=&us_privacy=&redir=https%3A%2F%2Ft.adx.opera.com%2Fsync%3Fvendor%3D60369%26pubid%3Dpub10682794419520
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  expiresDays: 0.02
+  session: false
+  firstPartyStorage: false
+- name: test_cookie
+  domain: doubleclick.net
+  path: /
+  value: CheckForPermission
+  expires: 2025-08-20T15:54:03.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://cm.g.doubleclick.net/pixel?google_nid=gumgum_dbm&google_hm=ZV80M2NiMWUwMy02MzRlLTQ0NGMtODNkNi1jODNlZDQ2MWQ3YTA=&gdpr=0&gdpr_consent=&google_redir=https%3A%2F%2Fusersync.gumgum.com%2Fusersync%3Fb%3Dgdv
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://cm.g.doubleclick.net/pixel?google_nid=gumgum_dbm&google_hm=ZV80M2NiMWUwMy02MzRlLTQ0NGMtODNkNi1jODNlZDQ2MWQ3YTA=&gdpr=0&gdpr_consent=&google_redir=https%3A%2F%2Fusersync.gumgum.com%2Fusersync%3Fb%3Dgdv
+    type: Cookie.HTTP
+    location: >-
+      https://cm.g.doubleclick.net/pixel?google_nid=gumgum_dbm&google_hm=ZV80M2NiMWUwMy02MzRlLTQ0NGMtODNkNi1jODNlZDQ2MWQ3YTA=&gdpr=0&gdpr_consent=&google_redir=https%3A%2F%2Fusersync.gumgum.com%2Fusersync%3Fb%3Dgdv
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: _ga_FKZN68L2SQ
+  value: GS2.1.s1755704344$o1$g0$t1755704348$j56$l0$h0
+  domain: zerohedge.com
+  path: /
+  expires: 1790264348.008119
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:39:08.008Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 484
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-FKZN68L2SQ&cx=c&gtm=45He58i1h1v72077925za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-FKZN68L2SQ&cx=c&gtm=45He58i1h1v72077925za200:484:273)'
+      - columnNumber: 239
+        lineNumber: 486
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-FKZN68L2SQ&cx=c&gtm=45He58i1h1v72077925za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-FKZN68L2SQ&cx=c&gtm=45He58i1h1v72077925za200:486:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.286816339.1755704344
+  domain: zerohedge.com
+  path: /
+  expires: 1790264344.271661
+  size: 29
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:39:04.271Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 484
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-FKZN68L2SQ&cx=c&gtm=45He58i1h1v72077925za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-FKZN68L2SQ&cx=c&gtm=45He58i1h1v72077925za200:484:273)'
+      - columnNumber: 239
+        lineNumber: 486
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-FKZN68L2SQ&cx=c&gtm=45He58i1h1v72077925za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-FKZN68L2SQ&cx=c&gtm=45He58i1h1v72077925za200:486:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  firstPartyStorage: false
+- name: sc_is_visitor_unique
+  value: rx4867115.1755704344.5782A20B0373491FBF3920C135756B30.1.1.1.1.1.1.1.1.1
+  domain: zerohedge.com
+  path: /
+  expires: 1790264343.88338
+  size: 91
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:39:03.883Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 7803
+        lineNumber: 1
+        fileName: https://secure.statcounter.com/counter/counter.js
+        functionName: Ze
+        source: '    at Ze (https://secure.statcounter.com/counter/counter.js:1:7803)'
+      - columnNumber: 6539
+        lineNumber: 1
+        fileName: https://secure.statcounter.com/counter/counter.js
+        functionName: Ye
+        source: '    at Ye (https://secure.statcounter.com/counter/counter.js:1:6539)'
+    type: Cookie.JS
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  firstPartyStorage: false
+- name: ts
+  value: '1755704347'
+  domain: creativecdn.com
+  path: /
+  expires: 1787240348.300465
+  size: 12
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://zerohedge.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-08-20T15:39:08.300Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: https://creativecdn.com/cm-notify?pi=gumgum
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://creativecdn.com/cm-notify?pi=gumgum
+    type: Cookie.HTTP
+    location: https://creativecdn.com/cm-notify?pi=gumgum
+  firstPartyStorage: false
+- name: pb_rtb_ev_part
+  value: 3-1zxm|7bq.0.1
+  domain: contextweb.com
+  path: /
+  expires: 1787240348.295305
+  size: 28
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://zerohedge.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-08-20T15:39:08.295Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://bh.contextweb.com/bh/rtset?pid=558355&ev=1&us_privacy=1---&gpp=&gpp_sid=&rurl=https%3A%2F%2Frtb.gumgum.com%2Fusersync%3Fb%3Dpln%26i%3D%25%25VGUID%25%25
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://bh.contextweb.com/bh/rtset?pid=558355&ev=1&us_privacy=1---&gpp=&gpp_sid=&rurl=https%3A%2F%2Frtb.gumgum.com%2Fusersync%3Fb%3Dpln%26i%3D%25%25VGUID%25%25
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  firstPartyStorage: false
+- name: _pubcid
+  value: 063e8c52-a763-45fa-a76c-136cc7f9d9eb
+  domain: zerohedge.com
+  path: /
+  expires: 1787240342
+  size: 43
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:39:02.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 109306
+        lineNumber: 12
+        fileName: https://www.zerohedge.com/prebid.zh.js
+        source: '    at https://www.zerohedge.com/prebid.zh.js:12:109306'
+      - columnNumber: 108221
+        lineNumber: 12
+        fileName: https://www.zerohedge.com/prebid.zh.js
+        functionName: i
+        source: '    at i (https://www.zerohedge.com/prebid.zh.js:12:108221)'
+    type: Cookie.JS
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  firstPartyStorage: false
+- name: _pubcid_cst
+  value: zix7LPQsHA%3D%3D
+  domain: zerohedge.com
+  path: /
+  expires: 1787240342
+  size: 27
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:39:02.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 109306
+        lineNumber: 12
+        fileName: https://www.zerohedge.com/prebid.zh.js
+        source: '    at https://www.zerohedge.com/prebid.zh.js:12:109306'
+      - columnNumber: 108221
+        lineNumber: 12
+        fileName: https://www.zerohedge.com/prebid.zh.js
+        functionName: i
+        source: '    at i (https://www.zerohedge.com/prebid.zh.js:12:108221)'
+    type: Cookie.JS
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  firstPartyStorage: false
+- name: zh_anonymous_id
+  value: c5af1b65-408f-40cf-b9dc-ddbf61a91d31
+  domain: www.zerohedge.com
+  path: /
+  expires: 1787240341
+  size: 51
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:39:01.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 400802
+        lineNumber: 1
+        fileName: >-
+          https://www.zerohedge.com/_next/static/chunks/pages/_app-f4644ac4b9d07512.js
+        functionName: T
+        source: '    at T (https://www.zerohedge.com/_next/static/chunks/pages/_app-f4644ac4b9d07512.js:1:400802)'
+      - columnNumber: 471433
+        lineNumber: 1
+        fileName: >-
+          https://www.zerohedge.com/_next/static/chunks/pages/_app-f4644ac4b9d07512.js
+        source: '    at https://www.zerohedge.com/_next/static/chunks/pages/_app-f4644ac4b9d07512.js:1:471433'
+    type: Cookie.JS
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  firstPartyStorage: false
+- name: VP
+  value: part_Keb9pJl0VeeF
+  domain: contextweb.com
+  path: /
+  expires: 1786808348.294936
+  size: 19
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://zerohedge.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-08-15T15:39:08.294Z
+  expiresDays: 360
+  log:
+    stack:
+      - fileName: >-
+          https://bh.contextweb.com/bh/rtset?pid=558355&ev=1&us_privacy=1---&gpp=&gpp_sid=&rurl=https%3A%2F%2Frtb.gumgum.com%2Fusersync%3Fb%3Dpln%26i%3D%25%25VGUID%25%25
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://bh.contextweb.com/bh/rtset?pid=558355&ev=1&us_privacy=1---&gpp=&gpp_sid=&rurl=https%3A%2F%2Frtb.gumgum.com%2Fusersync%3Fb%3Dpln%26i%3D%25%25VGUID%25%25
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  firstPartyStorage: false
+- name: _unifiedId
+  value: >-
+    %7B%22TDID_LOOKUP%22%3A%22FALSE%22%2C%22TDID_CREATED_AT%22%3A%222025-08-20T15%3A39%3A03%22%7D
+  domain: www.zerohedge.com
+  path: /
+  expires: 1760888343
+  size: 103
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T15:39:03.000Z
+  expiresDays: 60
+  log:
+    stack:
+      - columnNumber: 109306
+        lineNumber: 12
+        fileName: https://www.zerohedge.com/prebid.zh.js
+        source: '    at https://www.zerohedge.com/prebid.zh.js:12:109306'
+      - columnNumber: 108221
+        lineNumber: 12
+        fileName: https://www.zerohedge.com/prebid.zh.js
+        functionName: i
+        source: '    at i (https://www.zerohedge.com/prebid.zh.js:12:108221)'
+    type: Cookie.JS
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  firstPartyStorage: false
+- name: _unifiedId_cst
+  value: zix7LPQsHA%3D%3D
+  domain: www.zerohedge.com
+  path: /
+  expires: 1760888343
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T15:39:03.000Z
+  expiresDays: 60
+  log:
+    stack:
+      - columnNumber: 109306
+        lineNumber: 12
+        fileName: https://www.zerohedge.com/prebid.zh.js
+        source: '    at https://www.zerohedge.com/prebid.zh.js:12:109306'
+      - columnNumber: 108221
+        lineNumber: 12
+        fileName: https://www.zerohedge.com/prebid.zh.js
+        functionName: i
+        source: '    at i (https://www.zerohedge.com/prebid.zh.js:12:108221)'
+    type: Cookie.JS
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  firstPartyStorage: false
+- name: zh_arc
+  value: '1'
+  domain: www.zerohedge.com
+  path: /
+  expires: 1758296341
+  size: 7
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:39:01.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 400802
+        lineNumber: 1
+        fileName: >-
+          https://www.zerohedge.com/_next/static/chunks/pages/_app-f4644ac4b9d07512.js
+        functionName: T
+        source: '    at T (https://www.zerohedge.com/_next/static/chunks/pages/_app-f4644ac4b9d07512.js:1:400802)'
+      - columnNumber: 7079
+        lineNumber: 1
+        fileName: https://www.zerohedge.com/_next/static/chunks/6783-76cfd676084b90a5.js
+        source: '    at https://www.zerohedge.com/_next/static/chunks/6783-76cfd676084b90a5.js:1:7079'
+    type: Cookie.JS
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  firstPartyStorage: false
+- name: _gd1755704342801_sharedId
+  domain: www.zerohedge.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 109306
+        lineNumber: 12
+        fileName: https://www.zerohedge.com/prebid.zh.js
+        source: '    at https://www.zerohedge.com/prebid.zh.js:12:109306'
+      - columnNumber: 108221
+        lineNumber: 12
+        fileName: https://www.zerohedge.com/prebid.zh.js
+        functionName: i
+        source: '    at i (https://www.zerohedge.com/prebid.zh.js:12:108221)'
+    type: Cookie.JS
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  session: true
+  firstPartyStorage: false
+- name: _gd1755704342801_sharedId
+  domain: zerohedge.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 109306
+        lineNumber: 12
+        fileName: https://www.zerohedge.com/prebid.zh.js
+        source: '    at https://www.zerohedge.com/prebid.zh.js:12:109306'
+      - columnNumber: 108221
+        lineNumber: 12
+        fileName: https://www.zerohedge.com/prebid.zh.js
+        functionName: i
+        source: '    at i (https://www.zerohedge.com/prebid.zh.js:12:108221)'
+    type: Cookie.JS
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  session: true
+  firstPartyStorage: false
+- name: _gd1755704342801_sharedId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 109306
+        lineNumber: 12
+        fileName: https://www.zerohedge.com/prebid.zh.js
+        source: '    at https://www.zerohedge.com/prebid.zh.js:12:109306'
+      - columnNumber: 108221
+        lineNumber: 12
+        fileName: https://www.zerohedge.com/prebid.zh.js
+        functionName: i
+        source: '    at i (https://www.zerohedge.com/prebid.zh.js:12:108221)'
+    type: Cookie.JS
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  session: true
+  firstPartyStorage: false
+- name: _gd1755704342817_sharedId
+  domain: www.zerohedge.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 109306
+        lineNumber: 12
+        fileName: https://www.zerohedge.com/prebid.zh.js
+        source: '    at https://www.zerohedge.com/prebid.zh.js:12:109306'
+      - columnNumber: 108221
+        lineNumber: 12
+        fileName: https://www.zerohedge.com/prebid.zh.js
+        functionName: i
+        source: '    at i (https://www.zerohedge.com/prebid.zh.js:12:108221)'
+    type: Cookie.JS
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  session: true
+  firstPartyStorage: false
+- name: _gd1755704342817_sharedId
+  domain: zerohedge.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 109306
+        lineNumber: 12
+        fileName: https://www.zerohedge.com/prebid.zh.js
+        source: '    at https://www.zerohedge.com/prebid.zh.js:12:109306'
+      - columnNumber: 108221
+        lineNumber: 12
+        fileName: https://www.zerohedge.com/prebid.zh.js
+        functionName: i
+        source: '    at i (https://www.zerohedge.com/prebid.zh.js:12:108221)'
+    type: Cookie.JS
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  session: true
+  firstPartyStorage: false
+- name: _gd1755704342817_sharedId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 109306
+        lineNumber: 12
+        fileName: https://www.zerohedge.com/prebid.zh.js
+        source: '    at https://www.zerohedge.com/prebid.zh.js:12:109306'
+      - columnNumber: 108221
+        lineNumber: 12
+        fileName: https://www.zerohedge.com/prebid.zh.js
+        functionName: i
+        source: '    at i (https://www.zerohedge.com/prebid.zh.js:12:108221)'
+    type: Cookie.JS
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  session: true
+  firstPartyStorage: false
+- name: is_unique
+  domain: statcounter.com
+  path: /
+  value: sc4867115.1755704343.0
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://c.statcounter.com/t.php?sc_project=4867115&u1=5782A20B0373491FBF3920C135756B30&java=1&security=9ace1fa5&sc_snum=1&sess=832758&p=0&pv=NaN&rcat=d&rdom=d&rdomg=new&bb=1&jg=new&rr=1.1.1.1.1.1.1.1.1&resolution=800&h=600&camefrom=&u=https%3A//www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now&t=%22Expect%20Violence%22%20-%20Larry%20Klayman%20Says%20Trump%20Must%20Take%20Out%20Deep%20State%20Now%20%7C%20ZeroHedge&invisible=1&sc_rum_e_s=3442&sc_rum_e_e=3601&sc_rum_f_s=0&sc_rum_f_e=3254&get_config=true
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://c.statcounter.com/t.php?sc_project=4867115&u1=5782A20B0373491FBF3920C135756B30&java=1&security=9ace1fa5&sc_snum=1&sess=832758&p=0&pv=NaN&rcat=d&rdom=d&rdomg=new&bb=1&jg=new&rr=1.1.1.1.1.1.1.1.1&resolution=800&h=600&camefrom=&u=https%3A//www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now&t=%22Expect%20Violence%22%20-%20Larry%20Klayman%20Says%20Trump%20Must%20Take%20Out%20Deep%20State%20Now%20%7C%20ZeroHedge&invisible=1&sc_rum_e_s=3442&sc_rum_e_e=3601&sc_rum_f_s=0&sc_rum_f_e=3254&get_config=true
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  session: true
+  firstPartyStorage: false
+- name: ruds
+  domain: rfihub.com
+  path: /
+  value: H4sIAAAAAAAA_-MSNjU0MjE2MjI2Nrc0MjA3NDM0NBbiM9QN9s0KSss1Do0PyUoEAJsGaPAlAAAA
+  expires: -1
+  log:
+    stack:
+      - fileName: https://p.rfihub.com/cm?pub=44007&in=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://p.rfihub.com/cm?pub=44007&in=1
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  session: true
+  firstPartyStorage: false
+- name: INGRESSCOOKIE
+  domain: bh.contextweb.com
+  path: /
+  value: 4d9b516252125559
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://bh.contextweb.com/bh/rtset?pid=558355&ev=1&us_privacy=1---&gpp=&gpp_sid=&rurl=https%3A%2F%2Frtb.gumgum.com%2Fusersync%3Fb%3Dpln%26i%3D%25%25VGUID%25%25
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://bh.contextweb.com/bh/rtset?pid=558355&ev=1&us_privacy=1---&gpp=&gpp_sid=&rurl=https%3A%2F%2Frtb.gumgum.com%2Fusersync%3Fb%3Dpln%26i%3D%25%25VGUID%25%25
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  session: true
+  firstPartyStorage: false
+- name: HAPLB8G
+  domain: go.sonobi.com
+  path: /
+  value: s85120|aKXsH
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://sync.go.sonobi.com/usa?loc=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D332%26uid%3D
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sync.go.sonobi.com/usa?loc=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D332%26uid%3D
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  session: true
+  firstPartyStorage: false
+- name: sa-user-id
+  domain: sync.srv.stackadapt.com
+  path: /
+  value: >-
+    s%3A0-160ebc90-5e61-56f5-685e-dd0309efb469.GGTIHWxW3eb4F5Sr%2B7S4qXLtopn0rzHfwq7cjm%2BYLso
+  expires: -1
+  log:
+    stack:
+      - fileName: https://sync.srv.stackadapt.com/sync?nid=1&gdpr=0&gdpr_consent=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sync.srv.stackadapt.com/sync?nid=1&gdpr=0&gdpr_consent=
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  session: true
+  firstPartyStorage: false
+- name: sa-user-id
+  domain: srv.stackadapt.com
+  path: /
+  value: >-
+    s%3A0-160ebc90-5e61-56f5-685e-dd0309efb469.GGTIHWxW3eb4F5Sr%2B7S4qXLtopn0rzHfwq7cjm%2BYLso
+  expires: -1
+  log:
+    stack:
+      - fileName: https://sync.srv.stackadapt.com/sync?nid=1&gdpr=0&gdpr_consent=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sync.srv.stackadapt.com/sync?nid=1&gdpr=0&gdpr_consent=
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  session: true
+  firstPartyStorage: false
+- name: sa-user-id-v2
+  domain: sync.srv.stackadapt.com
+  path: /
+  value: >-
+    s%3AFg68kF5hVvVoXt0DCe-0aR_NDgs.nfqCMDP2rbabVE%2FMzxOwbmsa8PBhlFydJkxy4FLVYSU
+  expires: -1
+  log:
+    stack:
+      - fileName: https://sync.srv.stackadapt.com/sync?nid=1&gdpr=0&gdpr_consent=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sync.srv.stackadapt.com/sync?nid=1&gdpr=0&gdpr_consent=
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  session: true
+  firstPartyStorage: false
+- name: sa-user-id-v2
+  domain: srv.stackadapt.com
+  path: /
+  value: >-
+    s%3AFg68kF5hVvVoXt0DCe-0aR_NDgs.nfqCMDP2rbabVE%2FMzxOwbmsa8PBhlFydJkxy4FLVYSU
+  expires: -1
+  log:
+    stack:
+      - fileName: https://sync.srv.stackadapt.com/sync?nid=1&gdpr=0&gdpr_consent=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sync.srv.stackadapt.com/sync?nid=1&gdpr=0&gdpr_consent=
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  session: true
+  firstPartyStorage: false
+- name: sa-user-id-v3
+  domain: sync.srv.stackadapt.com
+  path: /
+  value: >-
+    s%3AAQAKIFYGbvG0zCJvC2z33XgWsq10Br53lVMn7C3Bqppd2TItEAEYAyCc2JfFBjABOgSEq9pyQgTm6SuE.t6LeV0ukxXPqEH8ZWyoAzr0xmJ4enx6CTDqMUHq4Dxk
+  expires: -1
+  log:
+    stack:
+      - fileName: https://sync.srv.stackadapt.com/sync?nid=1&gdpr=0&gdpr_consent=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sync.srv.stackadapt.com/sync?nid=1&gdpr=0&gdpr_consent=
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  session: true
+  firstPartyStorage: false
+- name: sa-user-id-v3
+  domain: srv.stackadapt.com
+  path: /
+  value: >-
+    s%3AAQAKIFYGbvG0zCJvC2z33XgWsq10Br53lVMn7C3Bqppd2TItEAEYAyCc2JfFBjABOgSEq9pyQgTm6SuE.t6LeV0ukxXPqEH8ZWyoAzr0xmJ4enx6CTDqMUHq4Dxk
+  expires: -1
+  log:
+    stack:
+      - fileName: https://sync.srv.stackadapt.com/sync?nid=1&gdpr=0&gdpr_consent=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sync.srv.stackadapt.com/sync?nid=1&gdpr=0&gdpr_consent=
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  session: true
+  firstPartyStorage: false
+- name: UID
+  domain: adx.opera.com
+  path: /
+  value: OPU052c3080a3434b3686797ec7d27732ad
+  expires: -1
+  log:
+    stack:
+      - fileName: https://t.adx.opera.com/sync?vendor=60369&pubid=pub10682794419520
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://t.adx.opera.com/sync?vendor=60369&pubid=pub10682794419520
+    type: Cookie.HTTP
+    location: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+  session: true
+  firstPartyStorage: false

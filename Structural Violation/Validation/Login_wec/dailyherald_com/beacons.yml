@@ -1,0 +1,749 @@
+- url: https://tag.simpli.fi/sifitag/1f46e590-f7f6-0135-43e0-067f653fa718
+  query: null
+  filter: '||simpli.fi^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:26 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter ||simpli.fi^$third-party
+  occurrances: 1
+- url: >-
+    https://prod.ew.pdh.navigacloud.com/?dm=57c9b89633572b02cc3fff738d631684&action=load&blogid=2&siteid=1&t=1612533014&back=https%3A%2F%2Fwww.dailyherald.com%2Fvideo%2F%3FplaylistVideoId%3D6376338011112
+  query:
+    dm: 57c9b89633572b02cc3fff738d631684
+    action: load
+    blogid: 2
+    siteid: 1
+    t: 1612533014
+    back: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  filter: /?dm=*&blogid=$script
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:26 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter /?dm=*&blogid=$script
+  occurrances: 1
+- url: >-
+    https://cdn.p-n.io/pushly-sdk.min.js?domain_key=qdGT1zQoMOplpLubDrYDK6gDywAwYrAPp8jo
+  query:
+    domain_key: qdGT1zQoMOplpLubDrYDK6gDywAwYrAPp8jo
+  filter: /pushly-sdk.min.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:26 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter /pushly-sdk.min.js
+  occurrances: 2
+- url: >-
+    https://p.typekit.net/p.css?s=1&k=bqj1qdm&ht=tk&f=139.169.173.175.143.147.149.25138.9869.9870.9871.9872.18350.18351.18352.18357&a=980033&app=typekit&e=css
+  query:
+    s: 1
+    k: bqj1qdm
+    ht: tk
+    f: >-
+      139.169.173.175.143.147.149.25138.9869.9870.9871.9872.18350.18351.18352.18357
+    a: 980033
+    app: typekit
+    e: css
+  filter: '||p.typekit.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:26 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter ||p.typekit.net^
+  occurrances: 1
+- url: https://id5-sync.com/api/config/prebid
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:26 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter ||id5-sync.com^
+  occurrances: 1
+- url: https://www.googletagmanager.com/gtm.js?id=GTM-TM4Q43
+  query:
+    id: GTM-TM4Q43
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:26 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://lb.eu-1-id5-sync.com/lb/v1
+  query: null
+  filter: '||eu-1-id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:27 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter ||eu-1-id5-sync.com^
+  occurrances: 1
+- url: >-
+    https://www.googletagmanager.com/gtag/js?id=G-0JFY7B0Y1P&cx=c&gtm=45He58j0h2v72614454za200
+  query:
+    id: G-0JFY7B0Y1P
+    cx: c
+    gtm: 45He58j0h2v72614454za200
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:27 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://js.matheranalytics.com/s/ma39598/515466300/ml.js?cb=1693
+  query:
+    cb: 1693
+  filter: '||matheranalytics.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:27 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter ||matheranalytics.com^
+  occurrances: 1
+- url: https://id5-sync.com/g/v2/336.json
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:27 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter ||id5-sync.com^
+  occurrances: 1
+- url: >-
+    https://metrics.brightcove.com/v2/tracker?domain=videocloud&platform=video-js&session=a3e76251874ee6fe10574669&account=1659832549&destination=https%3A%2F%2Fwww.dailyherald.com%2Fvideo%2F%3FplaylistVideoId%3D6376338011112&platform_version=6.67.7&player=players.brightcove.com%2F1659832549%2FB1GVHvGLz_default&player_name=DH-2018-Playlist-Homepage&source=&event=player_init&time=1755699567609&autoplay=false&seq=0
+  query:
+    domain: videocloud
+    platform: video-js
+    session: a3e76251874ee6fe10574669
+    account: 1659832549
+    destination: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+    platform_version: 6.67.7
+    player: players.brightcove.com/1659832549/B1GVHvGLz_default
+    player_name: DH-2018-Playlist-Homepage
+    source: ''
+    event: player_init
+    time: 1755699567609
+    autoplay: false
+    seq: 0
+  filter: '||metrics.brightcove.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:27 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter ||metrics.brightcove.com^
+  occurrances: 5
+- url: https://js.matheranalytics.com/static/ltm/ma39598/515466300/7/ml.br.js
+  query: null
+  filter: '||matheranalytics.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:27 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter ||matheranalytics.com^
+  occurrances: 1
+- url: >-
+    https://grid-bidder.criteo.com/openrtb_2_5/pbjs/auction/request?profileId=207&av=37&wv=9.38.0&cb=37964189860&lsavail=1&networkId=12015
+  query:
+    profileId: 207
+    av: 37
+    wv: 9.38.0
+    cb: 37964189860
+    lsavail: 1
+    networkId: 12015
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:27 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter ||criteo.com^$third-party
+  occurrances: 1
+- url: https://mweb-hb.presage.io/api/header-bidding-request
+  query: null
+  filter: '||presage.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:27 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter ||presage.io^$third-party
+  occurrances: 1
+- url: https://ap.lijit.com/rtb/bid?src=prebid_prebid_9.38.0
+  query:
+    src: prebid_prebid_9.38.0
+  filter: /ap.lijit.com/*
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:27 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter /ap.lijit.com/*
+  occurrances: 1
+- url: https://fundingchoicesmessages.google.com/i/30709998?ers=3
+  query:
+    ers: 3
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:19:27 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: >-
+    https://region1.analytics.google.com/g/collect?v=2&tid=G-0JFY7B0Y1P&gtm=45je58j0h2v883868137z872614454za200zb72614454zd72614454&_p=1755699566788&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948813~105102051&cid=1007031764.1755699568&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=&_s=1&uid=&sid=1755699567&sct=1&seg=0&dl=https%3A%2F%2Fwww.dailyherald.com%2Fvideo%2F%3FplaylistVideoId%3D6376338011112&dt=-%20Daily%20Herald&en=page_view&_fv=1&_nsi=1&_ss=1&ep.gam_ad_unit=&ep.gam_page_type=&up.user_has_access=false&tfd=2282
+  query:
+    v: 2
+    tid: G-0JFY7B0Y1P
+    gtm: 45je58j0h2v883868137z872614454za200zb72614454zd72614454
+    _p: 1755699566788
+    _gaz: 1
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    dma: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948813~105102051
+    cid: 1007031764.17557
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: ''
+    _s: 1
+    uid: ''
+    sid: 1755699567
+    sct: 1
+    seg: 0
+    dl: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+    dt: '- Daily Herald'
+    en: page_view
+    _fv: 1
+    _nsi: 1
+    _ss: 1
+    ep.gam_ad_unit: ''
+    ep.gam_page_type: ''
+    up.user_has_access: false
+    tfd: 2282
+  filter: '||analytics.google.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:28 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter ||analytics.google.com^$third-party
+  occurrances: 2
+- url: >-
+    https://stats.g.doubleclick.net/g/collect?v=2&tid=G-0JFY7B0Y1P&cid=1007031764.1755699568&gtm=45je58j0h2v883868137z872614454za200zb72614454zd72614454&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948813~105102051
+  query:
+    v: 2
+    tid: G-0JFY7B0Y1P
+    cid: 1007031764.17557
+    gtm: 45je58j0h2v883868137z872614454za200zb72614454zd72614454
+    aip: 1
+    dma: 0
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    frm: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948813~105102051
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:28 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://www.i.matheranalytics.com/i?e=pv&page=-%20Daily%20Herald&cms=NCS%20Digital&pubname=Daily%20Herald&tv=js-3.0.165&tna=Mather&aid=v1&p=web&tz=Europe%2FLondon&tzoff=-60&lang=en-GB&cs=UTF-8&navt=link&f_pdf=1&res=800x600&cd=24&cookie=1&f_jquery=1&f_es6=1&f_gears=2&tvltm=7&tid=546c6ead-c555-45d6-a478-746889aa223a&pid=b31ab4e2-c495-4d4e-980e-213de9228b8a&dtm=1755699568281&qnm=_matherq&visible=1&tabid=bf8befea-b278-41f3-b101-0b29272d647d&url=https%3A%2F%2Fwww.dailyherald.com%2Fvideo%2F%3FplaylistVideoId%3D6376338011112&vp=1680x927&ds=1680x2191&tofa=1755699568&vid=1&lvidt=1755699568&duid=10ca34f8-a93e-40f0-af05-080a59532ce8&fp=485454407&cid=ma39598&mrk=515466300&cx=eyJwZXJmIjp7InN0YXJ0IjoiMTc1NTY5OTU2NTc2MyIsInJlZGlyQ250IjoiMCIsIm5hdlR5cGUiOiJsaW5rIiwiaGVhcFUiOiIyNy42ODIyMTZtYiIsImhlYXBUIjoiNDYuOTIzNjRtYiIsImZzdFBhaW50IjoiMTA1NiIsImZldGNoUyI6IjEiLCJkb21haW5TIjoiMTMiLCJkb21haW5FIjoiNTQiLCJjb25uUyI6IjU0IiwiY29ubkUiOiIyMTMiLCJzc2xTIjoiMTM1IiwicmVxdVMiOiIyMTQiLCJyZXNwUyI6IjI4OSIsInJlc3BFIjoiMzIxIiwiZG9tTG9hZCI6IjI5MyIsImRvbUludGVyIjoiMTk0NCIsImRvbUxvYWRTIjoiMTk0NCIsImRvbUxvYWRFIjoiMTk0OSJ9LCJpZGVudGl0aWVzIjpbeyJ0eXBlIjoiZ2EiLCJpZCI6IjEwMDcwMzE3NjQiLCJyZWZUaW1lIjoiMTc1NTY5OTU2ODI3OSJ9XSwiYXVkaWVuY2UiOlt7InByb3ZpZGVyIjoidXNlckRCIiwic2VnbWVudHMiOlsiTUFUSEVSX1U5X0lOU1RBTlRPRkYxXzIwMjIwMzE5Il0sInBhZ2VJZCI6ImIzMWFiNGUyLWM0OTUtNGQ0ZS05ODBlLTIxM2RlOTIyOGI4YSJ9LHsicHJvdmlkZXIiOiJpU2VncyIsInNlZ21lbnRzIjpbIk1BVEhFUl9VOV9JTlNUQU5UT0ZGMV8yMDIyMDMxOSJdLCJwYWdlSWQiOiJiMzFhYjRlMi1jNDk1LTRkNGUtOTgwZS0yMTNkZTkyMjhiOGEifV19
+  query:
+    e: pv
+    page: '- Daily Herald'
+    cms: NCS Digital
+    pubname: Daily Herald
+    tv: js-3.0.165
+    tna: Mather
+    aid: v1
+    p: web
+    tz: Europe/London
+    tzoff: -60
+    lang: en-GB
+    cs: UTF-8
+    navt: link
+    f_pdf: 1
+    res: 800x600
+    cd: 24
+    cookie: 1
+    f_jquery: 1
+    f_es6: 1
+    f_gears: 2
+    tvltm: 7
+    tid: 546c6ead-c555-45d6-a478-746889aa223a
+    pid: b31ab4e2-c495-4d4e-980e-213de9228b8a
+    dtm: 1755699568281
+    qnm: _matherq
+    visible: 1
+    tabid: bf8befea-b278-41f3-b101-0b29272d647d
+    url: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+    vp: 1680x927
+    ds: 1680x2191
+    tofa: 1755699568
+    vid: 1
+    lvidt: 1755699568
+    duid: 10ca34f8-a93e-40f0-af05-080a59532ce8
+    fp: 485454407
+    cid: ma39598
+    mrk: 515466300
+    cx: >-
+      eyJwZXJmIjp7InN0YXJ0IjoiMTc1NTY5OTU2NTc2MyIsInJlZGlyQ250IjoiMCIsIm5hdlR5cGUiOiJsaW5rIiwiaGVhcFUiOiIyNy42ODIyMTZtYiIsImhlYXBUIjoiNDYuOTIzNjRtYiIsImZzdFBhaW50IjoiMTA1NiIsImZldGNoUyI6IjEiLCJkb21haW5TIjoiMTMiLCJkb21haW5FIjoiNTQiLCJjb25uUyI6IjU0IiwiY29ubkUiOiIyMTMiLCJzc2xTIjoiMTM1IiwicmVxdVMiOiIyMTQiLCJyZXNwUyI6IjI4OSIsInJlc3BFIjoiMzIxIiwiZG9tTG9hZCI6IjI5MyIsImRvbUludGVyIjoiMTk0NCIsImRvbUxvYWRTIjoiMTk0NCIsImRvbUxvYWRFIjoiMTk0OSJ9LCJpZGVudGl0aWVzIjpbeyJ0eXBlIjoiZ2EiLCJpZCI6IjEwMDcwMzE3NjQiLCJyZWZUaW1lIjoiMTc1NTY5OTU2ODI3OSJ9XSwiYXVkaWVuY2UiOlt7InByb3ZpZGVyIjoidXNlckRCIiwic2VnbWVudHMiOlsiTUFUSEVSX1U5X0lOU1RBTlRPRkYxXzIwMjIwMzE5Il0sInBhZ2VJZCI6ImIzMWFiNGUyLWM0OTUtNGQ0ZS05ODBlLTIxM2RlOTIyOGI4YSJ9LHsicHJvdmlkZXIiOiJpU2VncyIsInNlZ21lbnRzIjpbIk1BVEhFUl9VOV9JTlNUQU5UT0ZGMV8yMDIyMDMxOSJdLCJwYWdlSWQiOiJiMzFhYjRlMi1jNDk1LTRkNGUtOTgwZS0yMTNkZTkyMjhiOGEifV19
+  filter: '||matheranalytics.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:28 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter ||matheranalytics.com^
+  occurrances: 1
+- url: https://cdn.cxense.com/cx.cce.js
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:28 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: >-
+    https://gum.criteo.com/sid/json?origin=prebid&topUrl=https%3A%2F%2Fwww.dailyherald.com%2F&domain=www.dailyherald.com&cw=1&lsw=1
+  query:
+    origin: prebid
+    topUrl: https://www.dailyherald.com/
+    domain: www.dailyherald.com
+    cw: 1
+    lsw: 1
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:28 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter ||criteo.com^$third-party
+  occurrances: 1
+- url: https://id.crwdcntrl.net/id?c=17207
+  query:
+    c: 17207
+  filter: '||crwdcntrl.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:28 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter ||crwdcntrl.net^
+  occurrances: 1
+- url: https://match.adsrvr.org/track/rid?ttd_pid=pubmatic&fmt=json
+  query:
+    ttd_pid: pubmatic
+    fmt: json
+  filter: '||adsrvr.org^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:28 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter ||adsrvr.org^$third-party
+  occurrances: 1
+- url: >-
+    https://fundingchoicesmessages.google.com/el/AGSKWxVq4wutkxidE4e2tT_CAATqABf7Jqqzf50neH2UtN6e3sW8ROuzf-n9eiEyROSOAiMd2OLN9STYdc-MzmE1e9Nlb1TDSOyU_mxzqbeGfpIaduTTjqtuAH317VQdIS7boXeYlL4USw==
+  query: null
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:19:28 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 3
+- url: >-
+    https://fundingchoicesmessages.google.com/f/AGSKWxUtM6-cH-RKOyUuD8-C5z-vrlNz4GQSwNE4ueF1p3n6h5500t3hqmF7jE1ka7fm5Ku_MR-05yYRL4oOAfwfJ6q3xlnd--ZdXQrxMdRl0OUxz8_93X1qjoQMARa8zabMn7Pr6BrtIA==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1Njk5NTY4LDY3MjAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly93d3cuZGFpbHloZXJhbGQuY29tL3ZpZGVvLyIsbnVsbCxbWzgsInJnLVRVUk84RGJ3Il0sWzksImVuLUdCIl0sWzE5LCIxIl0sWzE3LCJbMF0iXSxbMjQsIiJdLFsyOSwiZmFsc2UiXV1d
+  query:
+    fccs: >-
+      W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1Njk5NTY4LDY3MjAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly93d3cuZGFpbHloZXJhbGQuY29tL3ZpZGVvLyIsbnVsbCxbWzgsInJnLVRVUk84RGJ3Il0sWzksImVuLUdCIl0sWzE5LCIxIl0sWzE3LCJbMF0iXSxbMjQsIiJdLFsyOSwiZmFsc2UiXV1d
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:19:28 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: https://cdn.cxense.com/cx.js
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:28 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 2
+- url: >-
+    https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek26wxfnqaz6s9v&sid=1140844842679956851&loc=https%3A%2F%2Fwww.dailyherald.com%2Fvideo%2F%3FplaylistVideoId%3D6376338011112&new=1&arf=0&ltm=1755699568942&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek26xkhkdfrg35w&ckp=mek26wxgf2bhq8uq&glb=&cp_userState=anon
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:29 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||cxense.com^
+  occurrances: 1
+- url: https://p1cluster.cxense.com/p1.js
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:29 GMT
+  stack:
+    - fileName: >-
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek26wxfnqaz6s9v&sid=1140844842679956851&loc=https%3A%2F%2Fwww.dailyherald.com%2Fvideo%2F%3FplaylistVideoId%3D6376338011112&new=1&arf=0&ltm=1755699568942&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek26xkhkdfrg35w&ckp=mek26wxgf2bhq8uq&glb=&cp_userState=anon
+      source: >-
+        requested from
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek26wxfnqaz6s9v&sid=1140844842679956851&loc=https%3A%2F%2Fwww.dailyherald.com%2Fvideo%2F%3FplaylistVideoId%3D6376338011112&new=1&arf=0&ltm=1755699568942&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek26xkhkdfrg35w&ckp=mek26wxgf2bhq8uq&glb=&cp_userState=anon
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: >-
+    https://comcluster.cxense.com/Repo/rep.gif?ver=3.1.6&typ=pgv&rnd=mek26wxfnqaz6s9v&sid=1140844842679956851&loc=https%3A%2F%2Fwww.dailyherald.com%2Fvideo%2F%3FplaylistVideoId%3D6376338011112&new=1&arf=0&ltm=1755699568942&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek26xkhkdfrg35w&ckp=mek26wxgf2bhq8uq&glb=&cp_userState=anon&cst=7eavauwm1g9m1xk8q541aqo5m
+  query:
+    ver: 3.1.6
+    typ: pgv
+    rnd: mek26wxfnqaz6s9v
+    sid: 1140844842679956900
+    loc: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+    new: 1
+    arf: 0
+    ltm: 1755699568942
+    ref: ''
+    tzo: -60
+    wsz: 1680x927
+    res: 800x600
+    dpr: 1
+    col: 24
+    bln: en-GB
+    chs: UTF-8
+    cks: mek26xkhkdfrg35w
+    ckp: mek26wxgf2bhq8uq
+    glb: ''
+    cp_userState: anon
+    cst: 7eavauwm1g9m1xk8q541aqo5m
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:29 GMT
+  stack:
+    - fileName: >-
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek26wxfnqaz6s9v&sid=1140844842679956851&loc=https%3A%2F%2Fwww.dailyherald.com%2Fvideo%2F%3FplaylistVideoId%3D6376338011112&new=1&arf=0&ltm=1755699568942&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek26xkhkdfrg35w&ckp=mek26wxgf2bhq8uq&glb=&cp_userState=anon
+      source: >-
+        requested from
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek26wxfnqaz6s9v&sid=1140844842679956851&loc=https%3A%2F%2Fwww.dailyherald.com%2Fvideo%2F%3FplaylistVideoId%3D6376338011112&new=1&arf=0&ltm=1755699568942&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek26xkhkdfrg35w&ckp=mek26wxgf2bhq8uq&glb=&cp_userState=anon
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: >-
+    https://id.cxense.com/public/user/id?json=%7B%22identities%22%3A%5B%7B%22type%22%3A%22ckp%22%2C%22id%22%3A%22mek26wxgf2bhq8uq%22%7D%2C%7B%22type%22%3A%22lst%22%2C%22id%22%3A%227eavauwm1g9m1xk8q541aqo5m%22%7D%2C%7B%22type%22%3A%22cst%22%2C%22id%22%3A%227eavauwm1g9m1xk8q541aqo5m%22%7D%5D%7D&callback=cXJsonpCB1
+  query:
+    json:
+      identities:
+        - type: ckp
+          id: mek26wxgf2bhq8uq
+        - type: lst
+          id: 7eavauwm1g9m1xk8q541aqo5m
+        - type: cst
+          id: 7eavauwm1g9m1xk8q541aqo5m
+    callback: cXJsonpCB1
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:29 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: https://static.chartbeat.com/js/chartbeat.js
+  query: null
+  filter: '||static.chartbeat.com/js/chartbeat.js$script,redirect=chartbeat.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:29 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter
+        ||static.chartbeat.com/js/chartbeat.js$script,redirect=chartbeat.js
+  occurrances: 1
+- url: >-
+    https://i.viafoura.co/v3/www.dailyherald.com/ingest?t=%7B%22view%22%3A%7B%22domain%22%3A%22www.dailyherald.com%22%2C%22siteUuid%22%3A%2200000000-0000-4000-8000-544782020c4d%22%2C%22pageViews%22%3A1%2C%22outgoing%22%3A10%2C%22sessionStart%22%3A1755699568%2C%22isRecirculation%22%3Afalse%2C%22uniqueId%22%3A%22391706fe-37d6-4f4d-b4f0-3431237c8d98%22%2C%22firstVisit%22%3A1755699568%2C%22previousVisit%22%3A1755699568%2C%22currentVisit%22%3A1755699568%2C%22visitCount%22%3A1%2C%22referrerStart%22%3A1755699568%2C%22refVisitCount%22%3A1%2C%22ref%22%3A%7B%22medium%22%3A%22direct%22%2C%22source%22%3A%22%22%2C%22sharer_uuid%22%3A%22%22%2C%22terms%22%3A%22%22%7D%7D%2C%22meta%22%3A%7B%22domain%22%3A%22www.dailyherald.com%22%2C%22site%22%3A%2200000000-0000-4000-8000-544782020c4d%22%2C%22section%22%3A%2200000000-0000-4000-8000-544782020c4d%22%2C%22pageImage%22%3A%22%22%2C%22ref%22%3A%7B%7D%2C%22vf%22%3Afalse%2C%22url%22%3A%22https%3A%2F%2Fwww.dailyherald.com%2Fvideo%2F%3FplaylistVideoId%3D6376338011112%22%2C%22path%22%3A%22%2Fvideo%2F%3FplaylistVideoId%3D6376338011112%22%2C%22title%22%3A%22-%20Daily%20Herald%22%2C%22privilege%22%3A%22guest%22%2C%22page_type%22%3A%22section%22%2C%22page_description%22%3A%22Suburban%20Chicago%26%23039%3Bs%20Information%20Source%22%2C%22topics%22%3A%5B%5D%2C%22amp%22%3Afalse%2C%22thirdparty_enabled%22%3Afalse%2C%22container_id%22%3A%22%22%7D%2C%22ua%22%3A%7B%22nl%22%3A%22en-GB%22%2C%22nu%22%3A%22Mozilla%2F5.0%20(X11%3B%20Linux%20x86_64)%20AppleWebKit%2F537.36%20(KHTML%2Clike%20Gecko)%20Chrome%2F126.0.6478.126%20Safari%2F537.36%22%2C%22sr%22%3A%22800x600%22%2C%22sd%22%3A24%2C%22vp%22%3A%221680x927%22%2C%22dt%22%3A%22-%20Daily%20Herald%22%2C%22de%22%3A%22UTF-8%22%2C%22dl%22%3A%22en-US%22%7D%2C%22rq%22%3A%225e3449ef-41f1-4347-a7d5-ad690b59700a%22%2C%22w%22%3A%5B%22vf-tray-trigger%22%5D%2C%22event_type%22%3A%22analytics.view_lite%22%7D
+  query:
+    t:
+      view:
+        domain: www.dailyherald.com
+        siteUuid: 00000000-0000-4000-8000-544782020c4d
+        pageViews: 1
+        outgoing: 10
+        sessionStart: 1755699568
+        isRecirculation: false
+        uniqueId: 391706fe-37d6-4f4d-b4f0-3431237c8d98
+        firstVisit: 1755699568
+        previousVisit: 1755699568
+        currentVisit: 1755699568
+        visitCount: 1
+        referrerStart: 1755699568
+        refVisitCount: 1
+        ref:
+          medium: direct
+          source: ''
+          sharer_uuid: ''
+          terms: ''
+      meta:
+        domain: www.dailyherald.com
+        site: 00000000-0000-4000-8000-544782020c4d
+        section: 00000000-0000-4000-8000-544782020c4d
+        pageImage: ''
+        ref: {}
+        vf: false
+        url: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+        path: /video/?playlistVideoId=6376338011112
+        title: '- Daily Herald'
+        privilege: guest
+        page_type: section
+        page_description: Suburban Chicago&#039;s Information Source
+        topics: []
+        amp: false
+        thirdparty_enabled: false
+        container_id: ''
+      ua:
+        nl: en-GB
+        nu: >-
+          Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML,like Gecko)
+          Chrome/126.0.6478.126 Safari/537.36
+        sr: 800x600
+        sd: 24
+        vp: 1680x927
+        dt: '- Daily Herald'
+        de: UTF-8
+        dl: en-US
+      rq: 5e3449ef-41f1-4347-a7d5-ad690b59700a
+      w:
+        - vf-tray-trigger
+      event_type: analytics.view_lite
+  filter: '||i.viafoura.co^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:29 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter ||i.viafoura.co^
+  occurrances: 4
+- url: >-
+    https://ping.chartbeat.net/ping?h=dailyherald.com&p=%2Fvideo%2F&u=DjJeZ8Ho_guBMstPw&d=dailyherald.com&g=56496&g0=No%20Section&g1=No%20Author&n=1&f=00001&c=0&x=0&m=0&y=2410&o=1680&w=927&j=45&R=1&W=0&I=0&E=0&e=0&r=&PA=https%3A%2F%2Fwww.dailyherald.com%2Fvideo%2F%3FplaylistVideoId%3D6376338011112&b=3898&t=BcnDxiBEVctDqkA1LBW8CFhBf5lRd&V=150&i=-%20Daily%20Herald&tz=-60&sn=1&sv=C3VdaECBmDOpDK7NI_D-FHN1B-3l4f&sr=external&sd=1&im=062b0633&_
+  query:
+    h: dailyherald.com
+    p: /video/
+    u: DjJeZ8Ho_guBMstPw
+    d: dailyherald.com
+    g: 56496
+    g0: No Section
+    g1: No Author
+    'n': 1
+    f: '00001'
+    c: 0
+    x: 0
+    m: 0
+    'y': 2410
+    o: 1680
+    w: 927
+    j: 45
+    R: 1
+    W: 0
+    I: 0
+    E: 0
+    e: 0
+    r: ''
+    PA: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+    b: 3898
+    t: BcnDxiBEVctDqkA1LBW8CFhBf5lRd
+    V: 150
+    i: '- Daily Herald'
+    tz: -60
+    sn: 1
+    sv: C3VdaECBmDOpDK7NI_D-FHN1B-3l4f
+    sr: external
+    sd: 1
+    im: 062b0633
+    _: null
+  filter: /ping?h=
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:29 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter /ping?h=
+  occurrances: 1
+- url: https://www.google-analytics.com/analytics.js
+  query: null
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:32 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter ||google-analytics.com^$third-party
+  occurrances: 1
+- url: >-
+    https://www.google-analytics.com/j/collect?v=1&_v=j102&a=32051424&t=event&ni=1&_s=1&dl=https%3A%2F%2Fwww.dailyherald.com%2Fvideo%2F%3FplaylistVideoId%3D6376338011112&ul=en-gb&dt=-%20Daily%20Herald&sr=800x600&vp=1680x927&ec=experienceExecute&el=Experience%20execute&_u=qCDAAEABAAAAACAAI~&jid=2133319000&gjid=568392382&cid=1007031764.1755699568&tid=UA-39205744-5&_gid=1593113236.1755699573&_r=1&_slc=1&z=930562677
+  query:
+    v: 1
+    _v: j102
+    a: 32051424
+    t: event
+    ni: 1
+    _s: 1
+    dl: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+    ul: en-gb
+    dt: '- Daily Herald'
+    sr: 800x600
+    vp: 1680x927
+    ec: experienceExecute
+    el: Experience execute
+    _u: qCDAAEABAAAAACAAI~
+    jid: 2133319000
+    gjid: 568392382
+    cid: 1007031764.17557
+    tid: UA-39205744-5
+    _gid: 1593113236.17557
+    _r: 1
+    _slc: 1
+    z: 930562677
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:33 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter ||google-analytics.com^$third-party
+  occurrances: 1
+- url: >-
+    https://comcluster.cxense.com/activity/push?ver=3.1.6&rnd=mek26wxfnqaz6s9v&ckp=mek26wxgf2bhq8uq&loc=https%3A%2F%2Fwww.dailyherald.com%2Fvideo%2F%3FplaylistVideoId%3D6376338011112&sid=1140844842679956851&glb=cx%3A241lts4f9hsho32c6w9w14hipo%3Agtespsnwmipw&altm=1755699568942&arnd=mek26wxfnqaz6s9v&aatm=3&axtl=&awsz=1680x927&amvw=1680x2410&ascp=100x2410&aclk=0&ause=8
+  query:
+    ver: 3.1.6
+    rnd: mek26wxfnqaz6s9v
+    ckp: mek26wxgf2bhq8uq
+    loc: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+    sid: 1140844842679956900
+    glb: cx:241lts4f9hsho32c6w9w14hipo:gtespsnwmipw
+    altm: 1755699568942
+    arnd: mek26wxfnqaz6s9v
+    aatm: 3
+    axtl: ''
+    awsz: 1680x927
+    amvw: 1680x2410
+    ascp: 100x2410
+    aclk: 0
+    ause: 8
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:33 GMT
+  stack:
+    - fileName: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+      source: >-
+        requested from
+        https://www.dailyherald.com/video/?playlistVideoId=6376338011112 and
+        matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1

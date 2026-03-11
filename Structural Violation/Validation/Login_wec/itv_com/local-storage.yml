@@ -1,0 +1,98 @@
+https://www.itv.com:
+  amp-exp-$default_instance-7d0ko5:
+    value:
+      because-you-watched-r1-2024:
+        key: treatment
+        value: treatment
+        payload:
+          apiVersion: 2
+        expKey: exp-1
+        metadata:
+          experimentKey: exp-1
+      dotcom-pin-modal-pop-up:
+        key: control
+        value: control
+        expKey: exp-1
+        metadata:
+          experimentKey: exp-1
+      fast-channels-in-search-results:
+        key: 'off'
+        metadata:
+          default: true
+      live-page-visible-scrollbar-dotcom-v2:
+        key: 'off'
+        metadata:
+          default: true
+      magiclinksignin:
+        key: 'off'
+        metadata:
+          default: true
+      mobile-app-pair-ctv-mobile-app:
+        key: 'off'
+        metadata:
+          default: true
+      new-upsell-page-browser:
+        key: 'off'
+        metadata:
+          default: true
+      programme-page-more-like-this:
+        key: treatment
+        value: treatment
+        payload:
+          apiVersion: 3
+        expKey: exp-1
+        metadata:
+          experimentKey: exp-1
+      recommended-for-you-aws-vs-cw-v1-1:
+        key: treatment
+        value: treatment
+        expKey: exp-1
+        metadata:
+          experimentKey: exp-1
+      recommended-for-you-cw-vs-cw-v1:
+        key: control
+        value: control
+        expKey: exp-1
+        metadata:
+          experimentKey: exp-1
+      rfy-tile-size-change:
+        key: treatment
+        value: treatment
+        payload:
+          tileType: promo-small-portrait
+        expKey: exp-1
+        metadata:
+          experimentKey: exp-1
+      trailer-404-test:
+        key: treatment
+        value: treatment
+        expKey: exp-1
+        metadata:
+          experimentKey: exp-1
+      training-experiment-2:
+        key: 'off'
+        metadata:
+          default: true
+      viewer-content-preference-rating:
+        key: control
+        value: control
+        expKey: exp-1
+        metadata:
+          experimentKey: exp-1
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 231387
+          lineNumber: 1
+          fileName: >-
+            https://www.itv.com/hades-assets/_next/static/chunks/pages/_app-8e2e804c73b2f19b.js
+          functionName: e.put
+          source: '    at e.put (https://www.itv.com/hades-assets/_next/static/chunks/pages/_app-8e2e804c73b2f19b.js:1:231387)'
+        - columnNumber: 232778
+          lineNumber: 1
+          fileName: >-
+            https://www.itv.com/hades-assets/_next/static/chunks/pages/_app-8e2e804c73b2f19b.js
+          functionName: e.store
+          source: '    at e.store (https://www.itv.com/hades-assets/_next/static/chunks/pages/_app-8e2e804c73b2f19b.js:1:232778)'
+      type: Storage.LocalStorage
+      location: https://www.itv.com/watch/under-the-bridge/10a6597

@@ -1,0 +1,167 @@
+- url: https://cscript-cdn-irl.cassiecloud.com/loader.js
+  query: null
+  filter: '||cscript-cdn-irl.cassiecloud.com/loader.js'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:27:42 GMT
+  stack:
+    - fileName: >-
+        https://www.itv.com/news/2025-07-03/empty-houses-broken-communities-one-month-on-from-the-ballymena-riots
+      source: >-
+        requested from
+        https://www.itv.com/news/2025-07-03/empty-houses-broken-communities-one-month-on-from-the-ballymena-riots
+        and matched with fanboy-annoyance.txt filter
+        ||cscript-cdn-irl.cassiecloud.com/loader.js
+  occurrances: 1
+- url: https://www.googletagmanager.com/gtm.js?id=GTM-PQPHPRM
+  query:
+    id: GTM-PQPHPRM
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:27:43 GMT
+  stack:
+    - fileName: >-
+        https://www.itv.com/news/2025-07-03/empty-houses-broken-communities-one-month-on-from-the-ballymena-riots
+      source: >-
+        requested from
+        https://www.itv.com/news/2025-07-03/empty-houses-broken-communities-one-month-on-from-the-ballymena-riots
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://cpt.itv.com/0.0.4/event
+  query: null
+  filter: '||cpt.itv.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:27:44 GMT
+  stack:
+    - fileName: >-
+        https://www.itv.com/news/2025-07-03/empty-houses-broken-communities-one-month-on-from-the-ballymena-riots
+      source: >-
+        requested from
+        https://www.itv.com/news/2025-07-03/empty-houses-broken-communities-one-month-on-from-the-ballymena-riots
+        and matched with easyprivacy.txt filter ||cpt.itv.com^
+  occurrances: 4
+- url: https://static.chartbeat.com/js/chartbeat.js
+  query: null
+  filter: '||static.chartbeat.com/js/chartbeat.js$script,redirect=chartbeat.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:27:44 GMT
+  stack:
+    - fileName: >-
+        https://www.itv.com/news/2025-07-03/empty-houses-broken-communities-one-month-on-from-the-ballymena-riots
+      source: >-
+        requested from
+        https://www.itv.com/news/2025-07-03/empty-houses-broken-communities-one-month-on-from-the-ballymena-riots
+        and matched with easyprivacy.txt filter
+        ||static.chartbeat.com/js/chartbeat.js$script,redirect=chartbeat.js
+  occurrances: 1
+- url: https://static.chartbeat.com/js/chartbeat_mab.js
+  query: null
+  filter: '||static.chartbeat.com/js/chartbeat_mab.js$script,redirect=chartbeat.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:27:44 GMT
+  stack:
+    - fileName: >-
+        https://www.itv.com/news/2025-07-03/empty-houses-broken-communities-one-month-on-from-the-ballymena-riots
+      source: >-
+        requested from
+        https://www.itv.com/news/2025-07-03/empty-houses-broken-communities-one-month-on-from-the-ballymena-riots
+        and matched with easyprivacy.txt filter
+        ||static.chartbeat.com/js/chartbeat_mab.js$script,redirect=chartbeat.js
+  occurrances: 1
+- url: >-
+    https://ping.chartbeat.net/ping?h=itv.com&p=%2Fnews%2F2025-07-03%2Fempty-houses-broken-communities-one-month-on-from-the-ballymena-riots&u=DwD_zMDEZvkZBgyzA_&d=itv.com&g=66375&g0=national%2C%20ballymena%2C%20northern%20ireland&g1=Peter%20Smith%20&nc=1&c=0&x=0&m=0&y=7040&o=1680&w=927&j=45&R=1&W=0&I=0&E=0&e=0&r=&PA=https%3A%2F%2Fwww.itv.com%2Fnews%2F2025-07-03%2Fempty-houses-broken-communities-one-month-on-from-the-ballymena-riots&b=1789&t=CmRCHABxWHXkC2N-vtDQPTw_B2RtMR&V=150&i=Empty%20houses%2C%20broken%20communities%3A%20One%20month%20on%20from%20the%20Ballymena%20riots%20%7C%20ITV%20News&tz=-60&sn=1&sv=CTMBFGDgXWmZDEuhDlC_B_XUDc2Tqp&sr=external&sd=1&im=067b2fff&_
+  query:
+    h: itv.com
+    p: >-
+      /news/2025-07-03/empty-houses-broken-communities-one-month-on-from-the-ballymena-riots
+    u: DwD_zMDEZvkZBgyzA_
+    d: itv.com
+    g: 66375
+    g0: national, ballymena, northern ireland
+    g1: 'Peter Smith '
+    nc: 1
+    c: 0
+    x: 0
+    m: 0
+    'y': 7040
+    o: 1680
+    w: 927
+    j: 45
+    R: 1
+    W: 0
+    I: 0
+    E: 0
+    e: 0
+    r: ''
+    PA: >-
+      https://www.itv.com/news/2025-07-03/empty-houses-broken-communities-one-month-on-from-the-ballymena-riots
+    b: 1789
+    t: CmRCHABxWHXkC2N-vtDQPTw_B2RtMR
+    V: 150
+    i: >-
+      Empty houses, broken communities: One month on from the Ballymena riots |
+      ITV News
+    tz: -60
+    sn: 1
+    sv: CTMBFGDgXWmZDEuhDlC_B_XUDc2Tqp
+    sr: external
+    sd: 1
+    im: 067b2fff
+    _: null
+  filter: /ping?h=
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:27:44 GMT
+  stack:
+    - fileName: >-
+        https://www.itv.com/news/2025-07-03/empty-houses-broken-communities-one-month-on-from-the-ballymena-riots
+      source: >-
+        requested from
+        https://www.itv.com/news/2025-07-03/empty-houses-broken-communities-one-month-on-from-the-ballymena-riots
+        and matched with easyprivacy.txt filter /ping?h=
+  occurrances: 1
+- url: >-
+    https://mab.chartbeat.com/mab_strategy/headline_testing/get_strategy/?host=itv.com&domain=itv.com&path=%2Fnews%2F2025-07-03%2Fempty-houses-broken-communities-one-month-on-from-the-ballymena-riots
+  query:
+    host: itv.com
+    domain: itv.com
+    path: >-
+      /news/2025-07-03/empty-houses-broken-communities-one-month-on-from-the-ballymena-riots
+  filter: '||chartbeat.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:27:44 GMT
+  stack:
+    - fileName: >-
+        https://www.itv.com/news/2025-07-03/empty-houses-broken-communities-one-month-on-from-the-ballymena-riots
+      source: >-
+        requested from
+        https://www.itv.com/news/2025-07-03/empty-houses-broken-communities-one-month-on-from-the-ballymena-riots
+        and matched with easyprivacy.txt filter ||chartbeat.com^$third-party
+  occurrances: 1
+- url: >-
+    https://metrics.brightcove.com/v2/tracker?domain=videocloud&platform=video-js&session=61e45cd662de675d82ead6f&account=2821697655001&destination=https%3A%2F%2Fwww.itv.com%2Fnews%2F2025-07-03%2Fempty-houses-broken-communities-one-month-on-from-the-ballymena-riots&platform_version=6.67.7&player=players.brightcove.com%2F2821697655001%2FPKK9PbZftv_default&player_name=Html5NewsWithAds&source=&qos.locked=1&event=player_init&time=1755700064667&autoplay=false&seq=0
+  query:
+    domain: videocloud
+    platform: video-js
+    session: 61e45cd662de675d82ead6f
+    account: 2821697655001
+    destination: >-
+      https://www.itv.com/news/2025-07-03/empty-houses-broken-communities-one-month-on-from-the-ballymena-riots
+    platform_version: 6.67.7
+    player: players.brightcove.com/2821697655001/PKK9PbZftv_default
+    player_name: Html5NewsWithAds
+    source: ''
+    qos.locked: 1
+    event: player_init
+    time: 1755700064667
+    autoplay: false
+    seq: 0
+  filter: '||metrics.brightcove.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:27:44 GMT
+  stack:
+    - fileName: >-
+        https://www.itv.com/news/2025-07-03/empty-houses-broken-communities-one-month-on-from-the-ballymena-riots
+      source: >-
+        requested from
+        https://www.itv.com/news/2025-07-03/empty-houses-broken-communities-one-month-on-from-the-ballymena-riots
+        and matched with easyprivacy.txt filter ||metrics.brightcove.com^
+  occurrances: 5

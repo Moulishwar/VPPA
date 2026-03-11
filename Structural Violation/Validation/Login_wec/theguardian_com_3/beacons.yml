@@ -1,0 +1,54 @@
+- url: >-
+    https://ophan.theguardian.com/img/1?v=17&platform=next-gen&url=https%3A%2F%2Fwww.theguardian.com%2Fcities%2Fvideo%2F2024%2Ffeb%2F20%2Fthe-london-hell-estate-fighting-back-murders-fires-and-broken-lifts&ref=&visibilityState=visible&tz=-60&navigationType=navigate&viewId=mek4mcydo7c728piqgyt
+  query:
+    v: 17
+    platform: next-gen
+    url: >-
+      https://www.theguardian.com/cities/video/2024/feb/20/the-london-hell-estate-fighting-back-murders-fires-and-broken-lifts
+    ref: ''
+    visibilityState: visible
+    tz: -60
+    navigationType: navigate
+    viewId: mek4mcydo7c728piqgyt
+  filter: '||ophan.theguardian.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:28 GMT
+  stack:
+    - fileName: >-
+        https://www.theguardian.com/cities/video/2024/feb/20/the-london-hell-estate-fighting-back-murders-fires-and-broken-lifts
+      source: >-
+        requested from
+        https://www.theguardian.com/cities/video/2024/feb/20/the-london-hell-estate-fighting-back-murders-fires-and-broken-lifts
+        and matched with easyprivacy.txt filter ||ophan.theguardian.com^
+  occurrances: 1
+- url: https://ophan.theguardian.com/img/2?viewId=mek4mcydo7c728piqgyt&edition=UK
+  query:
+    viewId: mek4mcydo7c728piqgyt
+    edition: UK
+  filter: '||ophan.theguardian.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:28 GMT
+  stack:
+    - fileName: >-
+        https://www.theguardian.com/cities/video/2024/feb/20/the-london-hell-estate-fighting-back-murders-fires-and-broken-lifts
+      source: >-
+        requested from
+        https://www.theguardian.com/cities/video/2024/feb/20/the-london-hell-estate-fighting-back-murders-fires-and-broken-lifts
+        and matched with easyprivacy.txt filter ||ophan.theguardian.com^
+  occurrances: 11
+- url: >-
+    https://sourcepoint.theguardian.com/wrapper/v2/pv-data?hasCsp=true&env=prod&ch=486109755492590824fda1&scriptVersion=4.37.1&scriptType=unified
+  query:
+    hasCsp: true
+    env: prod
+    ch: 486109755492590824fda1
+    scriptVersion: 4.37.1
+    scriptType: unified
+  filter: /v2/pv-data?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:28 GMT
+  stack:
+    - source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        /v2/pv-data?
+  occurrances: 2

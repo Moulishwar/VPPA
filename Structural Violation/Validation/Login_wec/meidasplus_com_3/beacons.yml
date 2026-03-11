@@ -1,0 +1,51 @@
+- url: https://js.sentry-cdn.com/6c2ff3e3828e4017b7faf7b63e24cdf8.min.js
+  query: null
+  filter: '||sentry-cdn.com^$third-party,domain=~sentry.dev|~sentry.io'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:47:15 GMT
+  stack:
+    - fileName: https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek
+      source: >-
+        requested from
+        https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek and
+        matched with easyprivacy.txt filter
+        ||sentry-cdn.com^$third-party,domain=~sentry.dev|~sentry.io
+  occurrances: 3
+- url: >-
+    https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015
+  query: null
+  filter: '||cloudflareinsights.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:47:15 GMT
+  stack:
+    - fileName: https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek
+      source: >-
+        requested from
+        https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek and
+        matched with easyprivacy.txt filter
+        ||cloudflareinsights.com^$third-party
+  occurrances: 1
+- url: https://www.meidasplus.com/cdn-cgi/rum?
+  query: null
+  filter: /cdn-cgi/rum?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:47:19 GMT
+  stack:
+    - fileName: https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek
+      source: >-
+        requested from
+        https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek and
+        matched with easyprivacy.txt filter /cdn-cgi/rum?
+  occurrances: 1
+- url: https://u42pci814i6011qg3segrcpp9.litix.io/
+  query: null
+  filter: '||litix.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:47:19 GMT
+  stack:
+    - fileName: https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek
+      source: >-
+        requested from
+        https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek and
+        matched with easyprivacy.txt filter ||litix.io^$third-party
+  occurrances: 5

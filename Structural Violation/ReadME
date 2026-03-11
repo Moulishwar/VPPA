@@ -1,0 +1,228 @@
+# VPPA Detection Tool
+
+A comprehensive tool for detecting Video Privacy Protection Act (VPPA) violations through multi-layered analysis of web tracking mechanisms, Meta Pixel detection, and structural privacy violations.
+
+## Overview
+
+This tool implements a three-tier detection system:
+
+- **L1**: Pre-consent tracking detection
+- **L2**: Known tracker contact analysis  
+- **L3**: Structural tracking violations and Meta Pixel detection
+
+## Features
+
+### Core Detection Capabilities
+
+- **Pre-consent Tracking**: Identifies third-party requests made before user consent
+- **Known Tracker Detection**: Uses established filter lists (EasyList, EasyPrivacy, Disconnect.me)
+- **Meta Pixel Detection**: Comprehensive Facebook Meta Pixel identification and analysis
+- **CNAME Cloaking Detection**: Identifies tracker domains disguised as first-party domains
+- **Invisible Pixel Detection**: Finds tracking pixels and their associated cookies
+- **Identifier Sharing**: Detects when user identifiers are shared with third parties
+- **Storage Monitoring**: Tracks localStorage, sessionStorage, and IndexedDB usage
+- **Beacon/Fetch Monitoring**: Monitors navigator.sendBeacon and fetch API calls
+
+### Meta Pixel Detection Features
+
+- **Multi-layered Detection**: Network requests, JavaScript analysis, DOM scanning, and user interactions
+- **Pixel ID Extraction**: Identifies Facebook Pixel IDs from various sources
+- **Implementation Analysis**: Detects standard, GTM-integrated, and custom implementations
+- **Advanced Matching Detection**: Identifies user data sharing configurations
+- **Confidence Scoring**: Provides confidence levels for detection accuracy
+
+## Installation
+
+### Prerequisites
+
+- Python 3.8 or higher
+- Firefox browser (for Playwright)
+
+### Setup
+
+1. **Clone or download the project files**
+
+2. **Install Python dependencies**:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Install Playwright browsers**:
+   ```bash
+   playwright install firefox
+   ```
+
+4. **Verify tracker list files**:
+   Ensure the following files exist in the `Known_Tracker/` directory:
+   - `easyprivacy.txt`
+   - `easylist.txt` 
+   - `Disconnectme.json`
+
+## Usage
+
+### Single URL Analysis
+
+```bash
+python Structural_Violation.py --url "https://example.com" --out result.json
+```
+
+### Batch URL Analysis
+
+```bash
+python Structural_Violation.py --batch urls.txt --out batch_results.json
+```
+
+### Batch with Individual Files
+
+```bash
+python Structural_Violation.py --batch urls.txt --output results_folder/ --out combined_results.json
+```
+
+### Command Line Options
+
+- `--url`: Single URL to analyze
+- `--batch`: Text file containing URLs (one per line)
+- `--out`: Output file for results (default: result.json)
+- `--output`: Output folder for individual batch results
+- `--seconds`: Wait time before/after interactions (default: 10)
+
+## Output Structure
+
+### Summary Data
+
+```json
+{
+  "L1": {
+    "total_pre_consent_requests": 45,
+    "first_party_domains": ["example.com"],
+    "known_third_party_count": 12,
+    "known_third_party_domains": ["google-analytics.com", "facebook.com"],
+    "unlisted_third_party_count": 8,
+    "unlisted_third_party_domains": ["cdn.example.net"]
+  },
+  "L2": {
+    "total_known_tracker_requests": 12,
+    "known_tracker_domains": ["google-analytics.com", "facebook.com"],
+    "known_tracker_domain_counts": {"google-analytics.com": 8, "facebook.com": 4}
+  },
+  "L3": {
+    "invisible_pixels_detected": 3,
+    "invisible_pixels_with_uid": 1,
+    "pixel_cookies_count": 2,
+    "pixel_request_cookies_count": 1,
+    "pixel_identifier_links_count": 1,
+    "identifier_cookie": ["_ga", "_fbp"],
+    "identifier_cookie_count": 2,
+    "meta_pixel_detected": true,
+    "meta_pixel_confidence": 85,
+    "meta_pixel_ids": ["123456789012345"],
+    "beacon_event_counts": {
+      "known_tracker_beacon_events_count": 2,
+      "unknown_tracker_beacon_events_count": 1
+    },
+    "fetch_events_counts": {
+      "known_tracker_fetch_events_count": 3,
+      "unknown_tracker_fetch_events_count": 2
+    }
+  }
+}
+```
+
+### Detailed Data
+
+- **pre_consent_tracker_requests**: All pre-consent requests to known trackers
+- **known_tracker_contacts**: Detailed tracker contact information
+- **sharing_events**: User identifier sharing events
+- **structural_events**: Potential VPPA violations
+- **meta_pixel_results**: Detailed Meta Pixel analysis
+
+## Meta Pixel Detection
+
+The Meta Pixel detector uses a multi-layered approach:
+
+### Detection Methods
+
+1. **Network Monitoring**: Captures Facebook tracking requests
+2. **JavaScript Analysis**: Analyzes fbq function and pixel initialization
+3. **DOM Scanning**: Searches for pixel scripts and noscript fallbacks
+4. **User Interaction Monitoring**: Triggers conditional pixels
+
+### Implementation Types Detected
+
+- **Standard**: Direct Facebook pixel implementation
+- **GTM Integrated**: Google Tag Manager integration
+- **Custom Renamed**: Custom implementations with renamed functions
+- **Advanced Matching**: User data sharing configurations
+
+## Technical Details
+
+### Detection Algorithms
+
+- **Entropy Analysis**: Identifies likely user identifiers
+- **Pattern Matching**: Detects UID patterns in URLs and cookies
+- **CNAME Resolution**: Uncovers cloaked tracker domains
+- **Image Analysis**: Identifies invisible tracking pixels
+
+### Privacy Violation Categories
+
+- **Pre-consent Tracking**: Third-party requests before consent
+- **Identifier Sharing**: User IDs shared with trackers
+- **Structural Violations**: VPPA-specific privacy violations
+- **Meta Pixel Violations**: Facebook tracking without proper consent
+
+## File Structure
+
+```
+Structural Violation/
+├── Structural_Violation.py      # Main detection tool
+├── meta_pixel_detector.py       # Meta Pixel detection module
+├── requirements.txt             # Python dependencies
+├── ReadME                       # This documentation
+└── Known_Tracker/              # Tracker filter lists
+    ├── easyprivacy.txt
+    ├── easylist.txt
+    └── Disconnectme.json
+```
+
+## Limitations
+
+- Requires JavaScript-enabled browser automation
+- Detection accuracy depends on tracker list freshness
+- Some advanced obfuscation techniques may evade detection
+- CNAME cloaking detection requires DNS resolution capabilities
+
+## Troubleshooting
+
+### Common Issues
+
+1. **Missing tracker files**: Ensure all files in `Known_Tracker/` directory exist
+2. **Playwright browser issues**: Run `playwright install firefox`
+3. **DNS resolution errors**: Install `dnspython` for CNAME detection
+4. **Timeout errors**: Increase `--seconds` parameter for slow-loading sites
+
+### Performance Tips
+
+- Use headless mode for batch processing
+- Adjust wait times based on site complexity
+- Consider using SSD storage for large batch operations
+
+## Legal and Ethical Use
+
+This tool is designed for:
+- Academic research on privacy violations
+- Compliance auditing and assessment
+- Security research and analysis
+
+Please ensure compliance with applicable laws and website terms of service when using this tool.
+
+## Contributing
+
+To contribute to this project:
+1. Follow existing code style and patterns
+2. Add comprehensive tests for new features
+3. Update documentation for any changes
+4. Ensure compatibility with existing detection methods
+
+## License
+
+This project is intended for academic and research purposes. Please respect website terms of service and applicable privacy laws when using this tool.

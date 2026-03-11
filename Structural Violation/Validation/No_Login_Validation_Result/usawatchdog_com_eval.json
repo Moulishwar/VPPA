@@ -1,0 +1,114 @@
+{
+  "url": "https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/",
+  "site_name": "usawatchdog_com",
+  "analysis_timestamp": "2025-08-20T17:38:27.225901",
+  "tracking_domains": {
+    "detected_domains": 20,
+    "wec_domains": 12,
+    "overlap": 10,
+    "detected_unique": 10,
+    "wec_unique": 2,
+    "overlap_rate": 45.45454545454545,
+    "detected_overlap": 50.0,
+    "wec_overlap": 83.33333333333334,
+    "coverage_score": 50.0,
+    "missing_rate": 16.666666666666664,
+    "overlap_domains": [
+      "stats.g.doubleclick.net",
+      "region1.analytics.google.com",
+      "apis.google.com",
+      "forms.aweber.com",
+      "www.google-analytics.com",
+      "www.facebook.com",
+      "www.googletagmanager.com",
+      "syndication.twitter.com",
+      "region1.google-analytics.com",
+      "platform.twitter.com"
+    ],
+    "detected_unique_domains": [
+      "connect.facebook.net",
+      "s0.2mdn.net",
+      "ssl.gstatic.com",
+      "fonts.gstatic.com",
+      "ajax.googleapis.com",
+      "accounts.google.com",
+      "imasdk.googleapis.com",
+      "www.google.co.uk",
+      "pagead2.googlesyndication.com",
+      "fonts.googleapis.com"
+    ],
+    "wec_unique_domains": [
+      "usawatchdog.com",
+      "rumble.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 3,
+    "wec_cookies": 7,
+    "overlap": 3,
+    "detected_unique": 0,
+    "wec_unique": 4,
+    "overlap_rate": 42.857142857142854,
+    "detected_overlap": 100.0,
+    "wec_overlap": 42.857142857142854,
+    "coverage_score": 0.0,
+    "missing_rate": 57.14285714285714,
+    "overlap_cookies": [
+      "_ga_Q2WYH8MZDW",
+      "_gid",
+      "_ga"
+    ],
+    "detected_unique_cookies": [],
+    "wec_unique_cookies": [
+      "__cf_bm",
+      "_ga_PRRJGSG9MK",
+      "_gat",
+      "awpopup_1873176665_uniq"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 0,
+    "wec_storage": 4,
+    "overlap": 0,
+    "detected_unique": 0,
+    "wec_unique": 4,
+    "overlap_rate": 0.0,
+    "detected_overlap": 0.0,
+    "wec_overlap": 0.0,
+    "coverage_score": 0.0,
+    "missing_rate": 100.0,
+    "overlap_storage": [],
+    "detected_unique_storage": [],
+    "wec_unique_storage": [
+      "mute",
+      "volume",
+      "p_rwt_t",
+      "p_rwt_v"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 6,
+      "earliest_timestamp": 1755525688866,
+      "latest_timestamp": 1755525694048
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 50.0,
+    "tracking_coverage": 50.0,
+    "tracking_missing": 16.666666666666664,
+    "cookie_overlap": 100.0,
+    "cookie_coverage": 0.0,
+    "cookie_missing": 57.14285714285714,
+    "storage_overlap": 0.0,
+    "storage_coverage": 0.0,
+    "storage_missing": 100.0,
+    "total_overlap_rate": 75.0,
+    "total_coverage_rate": 50.0,
+    "total_missing_rate": 57.93650793650793
+  }
+}

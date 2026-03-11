@@ -1,0 +1,113 @@
+- name: mid
+  value: '12507529210120774903'
+  domain: itv.com
+  path: /
+  expires: 1790260051.133439
+  size: 23
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:27:31.133Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: >-
+          https://tom.itv.com/itv/hserver/random=8616786099/site=itv/categories=weather/topics=climate.weather.drought.heatwave/area=news.national.article/size=728x90/position=2/adcount=2/adpage=1/contentid=2025.08.12.what.is.the.latest.drought.warning.and.what.does.it.mean.for.you/dm=nli/clientwidth=1680/viewid=387982338
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://tom.itv.com/itv/hserver/random=8616786099/site=itv/categories=weather/topics=climate.weather.drought.heatwave/area=news.national.article/size=728x90/position=2/adcount=2/adpage=1/contentid=2025.08.12.what.is.the.latest.drought.warning.and.what.does.it.mean.for.you/dm=nli/clientwidth=1680/viewid=387982338
+    type: Cookie.HTTP
+    location: >-
+      https://www.itv.com/news/2025-08-12/what-is-the-latest-drought-warning-and-what-does-it-mean-for-you
+  firstPartyStorage: false
+- name: Itv.Cid
+  value: 4005c0c3-1663-4e31-8e7a-c5d098088213
+  domain: itv.com
+  path: /
+  expires: 1790260047.69634
+  size: 43
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:27:27.696Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 287399
+        lineNumber: 1711
+        fileName: >-
+          https://www.itv.com/news/_next/static/chunks/pages/_app-d77f0596f01bc01e.js
+        functionName: l
+        source: '    at l (https://www.itv.com/news/_next/static/chunks/pages/_app-d77f0596f01bc01e.js:1711:287399)'
+      - columnNumber: 287776
+        lineNumber: 1711
+        fileName: >-
+          https://www.itv.com/news/_next/static/chunks/pages/_app-d77f0596f01bc01e.js
+        functionName: h
+        source: '    at h (https://www.itv.com/news/_next/static/chunks/pages/_app-d77f0596f01bc01e.js:1711:287776)'
+    type: Cookie.JS
+    location: >-
+      https://www.itv.com/news/2025-08-12/what-is-the-latest-drought-warning-and-what-does-it-mean-for-you
+  firstPartyStorage: false
+- name: _abck
+  value: >-
+    A0DBA882892824DDA29E36C2D974CA60~-1~YAAQRWkXAoc8AriYAQAAaqngxw5BEupqTW/0Xh8AzwpdwVe/wGqzBxAH+gvy1reZkV2stQC1RVoci2tzRINZZ053xZyrBR5ncz5w4auy9v6/2nSYVHSF4Fo3w366UMRbIP/A25QkWCAeewtLGz/BpLzSmZNYUIxBSKg+T6UfWVhujYFTFtunptrWdF37fx1ofEInuUan9PZfbbXUDahcDvBLgOh08FOO8EzyYKaApp8VXzbaidrJxe0mh8HORdieMKK1ChRQWKtopJW776EH8EdJ48QTkAMVwX9f0/j8lxCD9GEwGZYFdD7s9Bjzp+/h0Az6NyC9Kw+6zNFq6JrbzQXsAF5SOHs7Z9sP6oryroKR2bn+1KTNAOE0ObNhh/feYYEQlVIBP9YjP615xI7OQD3EAXnxp7S2yI1y4vru994hDmZnKlboGipME28axau4kZh+cJI+wFD2vh078X1CvzKj/O6UDVNrCd0FAmZQ2eF9epUbJC0bqECobWrXHmFazqGCGvX5VFO6tlNKjUKNsXdtfd3UjWxiExAsEVEY~-1~-1~-1
+  domain: itv.com
+  path: /
+  expires: 1787236046.564411
+  size: 602
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:27:26.564Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://www.itv.com/7LO7fZXg/EW6/E6T/_k2fGKDQ-Y/w3wQGfwGS2JQQbOa/BCxDFUhs/FG/YxRiwwAWEB
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.itv.com/7LO7fZXg/EW6/E6T/_k2fGKDQ-Y/w3wQGfwGS2JQQbOa/BCxDFUhs/FG/YxRiwwAWEB
+    type: Cookie.HTTP
+    location: >-
+      https://www.itv.com/news/2025-08-12/what-is-the-latest-drought-warning-and-what-does-it-mean-for-you
+  firstPartyStorage: false
+- name: bm_sz
+  value: >-
+    1479CE87A809CD056FE5CD4DCD885191~YAAQRWkXAhM8AriYAQAA0qjgxxwonTxv2FxkKDsY+iBcFfClUSN8TJWvE1ty7RczKhdS+e82MmWKzR/d1vYE21nlx8pceHJ/PEYfLYd1J0LGLHKqqpJvHTlbwBxmlni2nUEtrMN6VlIjlC+c2zoo0sRKVXWvuH4EHI+TPX2hTKEsiWtHBG3Xd/ntDVFBXq3tWEbsOh+I9+jDgyS6NCQX19UZLrL2G33j3Fx7KbDsH61u12C4vw/55SOGOwR2u1mofGS20v/vRmMaOl9XOWrwHma0mS/CbruWQrab6Rbqk85gBDXarkuNgo3thKILDox5DeD2wxkFk7ULD+3u/GIZ8R0ZHNLRxz4PXdm/vo6sHiGDwWhUqipY4RX0RK9/Li6V/gGkFSY0SBG+~4604728~3748402
+  domain: itv.com
+  path: /
+  expires: 1755714445.457708
+  size: 450
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T18:27:25.457Z
+  expiresDays: 0.17
+  log:
+    stack:
+      - fileName: >-
+          https://www.itv.com/news/2025-08-12/what-is-the-latest-drought-warning-and-what-does-it-mean-for-you
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.itv.com/news/2025-08-12/what-is-the-latest-drought-warning-and-what-does-it-mean-for-you
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false

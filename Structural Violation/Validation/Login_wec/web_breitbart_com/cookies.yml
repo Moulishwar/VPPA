@@ -1,0 +1,147 @@
+- name: videoWatchCount
+  value: '1'
+  domain: web.breitbart.com
+  path: /
+  expires: 1790264186.804806
+  size: 16
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:36:26.804Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 94198
+        lineNumber: 51
+        fileName: >-
+          https://web.breitbart.com/_next/static/chunks/pages/_app-76e65e5c9b1e92f8.js
+        functionName: tM.set
+        source: '    at tM.set (https://web.breitbart.com/_next/static/chunks/pages/_app-76e65e5c9b1e92f8.js:51:94198)'
+      - columnNumber: 130003
+        lineNumber: 1
+        fileName: https://web.breitbart.com/_next/static/chunks/9932-1d3923c197484a64.js
+        functionName: l2
+        source: '    at l2 (https://web.breitbart.com/_next/static/chunks/9932-1d3923c197484a64.js:1:130003)'
+    type: Cookie.JS
+    location: >-
+      https://web.breitbart.com/videos/virginians-donate-gather-supplies-to-help-hurricane-helene-victims-in-north-carolina-gaqc57bjegv9nhfp76vcsu
+  firstPartyStorage: false
+- name: deviceId
+  value: e8800b50-1844-4dfa-82e1-c7312b63e43a
+  domain: web.breitbart.com
+  path: /
+  expires: 1790264184.360424
+  size: 44
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:36:24.360Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 94198
+        lineNumber: 51
+        fileName: >-
+          https://web.breitbart.com/_next/static/chunks/pages/_app-76e65e5c9b1e92f8.js
+        functionName: tM.set
+        source: '    at tM.set (https://web.breitbart.com/_next/static/chunks/pages/_app-76e65e5c9b1e92f8.js:51:94198)'
+      - columnNumber: 21593
+        lineNumber: 51
+        fileName: >-
+          https://web.breitbart.com/_next/static/chunks/pages/_app-76e65e5c9b1e92f8.js
+        functionName: u
+        source: '    at u (https://web.breitbart.com/_next/static/chunks/pages/_app-76e65e5c9b1e92f8.js:51:21593)'
+    type: Cookie.JS
+    location: >-
+      https://web.breitbart.com/videos/virginians-donate-gather-supplies-to-help-hurricane-helene-victims-in-north-carolina-gaqc57bjegv9nhfp76vcsu
+  firstPartyStorage: false
+- name: OptanonConsent
+  value: >-
+    isGpcEnabled=0&datestamp=Wed+Aug+20+2025+16%3A36%3A24+GMT%2B0100+(British+Summer+Time)&version=202409.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=325d23dd-bc54-4a06-914b-fea76fb9071a&interactionCount=0&isAnonUser=1&landingPath=https%3A%2F%2Fweb.breitbart.com%2Fvideos%2Fvirginians-donate-gather-supplies-to-help-hurricane-helene-victims-in-north-carolina-gaqc57bjegv9nhfp76vcsu&groups=C0002%3A0%2CC0001%3A1%2CC0003%3A1%2CV2STACK42%3A0
+  domain: web.breitbart.com
+  path: /
+  expires: 1787240184
+  size: 460
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:36:24.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 22440
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202409.1.0/otBannerSdk.js
+        functionName: _t.setCookie
+        source: '    at _t.setCookie (https://cdn.cookielaw.org/scripttemplates/202409.1.0/otBannerSdk.js:7:22440)'
+      - columnNumber: 20588
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202409.1.0/otBannerSdk.js
+        functionName: _t.writeCookieParam
+        source: '    at _t.writeCookieParam (https://cdn.cookielaw.org/scripttemplates/202409.1.0/otBannerSdk.js:7:20588)'
+    type: Cookie.JS
+    location: >-
+      https://web.breitbart.com/videos/virginians-donate-gather-supplies-to-help-hurricane-helene-victims-in-north-carolina-gaqc57bjegv9nhfp76vcsu
+  firstPartyStorage: false
+- name: __Host-next-auth.csrf-token
+  value: >-
+    7229d72d43f8109a818f57076cfbeac8cb016b6ce2101ab5a1b55a7c9a28149d%7C7f864422b76af4fb54371b5dab2cbbc7e27df80745e32c9bb5fad6f1f55ffefc
+  domain: web.breitbart.com
+  path: /
+  expires: -1
+  size: 158
+  httpOnly: true
+  secure: true
+  session: true
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: https://web.breitbart.com/api/auth/session
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://web.breitbart.com/api/auth/session
+    type: Cookie.HTTP
+    location: >-
+      https://web.breitbart.com/videos/virginians-donate-gather-supplies-to-help-hurricane-helene-victims-in-north-carolina-gaqc57bjegv9nhfp76vcsu
+  firstPartyStorage: false
+- name: __Secure-next-auth.callback-url
+  value: https%3A%2F%2Fweb.breitbart.com
+  domain: web.breitbart.com
+  path: /
+  expires: -1
+  size: 62
+  httpOnly: true
+  secure: true
+  session: true
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: https://web.breitbart.com/api/auth/session
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://web.breitbart.com/api/auth/session
+    type: Cookie.HTTP
+    location: >-
+      https://web.breitbart.com/videos/virginians-donate-gather-supplies-to-help-hurricane-helene-victims-in-north-carolina-gaqc57bjegv9nhfp76vcsu
+  firstPartyStorage: false

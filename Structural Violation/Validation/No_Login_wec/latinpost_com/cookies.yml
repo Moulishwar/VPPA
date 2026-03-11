@@ -1,0 +1,514 @@
+- name: cmx1
+  domain: myibtimes.com
+  path: /
+  value: '2025-08-20'
+  expires: 2025-09-09T11:20:55.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://stats.myibtimes.com/counter/article?ack=sys_callback&site_id=407&c_what=article&a_id=166054&r_id=698&c_id=17&c_url=&referer=&device=desktop&a_editor=1&c_country=GB&xz=5&from=web&zyx=2&c_uque=1&c_ruque=1&c_visits=1&c_ts=nonpromoted&c_promo=&c_system=1&c_browser=1&c_agent=Mozilla/5.0%20(X11;%20Linux%20x86_64)%20AppleWebKit/537.36%20(KHTML,like%20Gecko)%20Chrome/126.0.6478.126%20Safari/537.36
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://stats.myibtimes.com/counter/article?ack=sys_callback&site_id=407&c_what=article&a_id=166054&r_id=698&c_id=17&c_url=&referer=&device=desktop&a_editor=1&c_country=GB&xz=5&from=web&zyx=2&c_uque=1&c_ruque=1&c_visits=1&c_ts=nonpromoted&c_promo=&c_system=1&c_browser=1&c_agent=Mozilla/5.0%20(X11;%20Linux%20x86_64)%20AppleWebKit/537.36%20(KHTML,like%20Gecko)%20Chrome/126.0.6478.126%20Safari/537.36
+    type: Cookie.HTTP
+    location: >-
+      https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm
+  expiresDays: 20
+  session: false
+  firstPartyStorage: false
+- name: _dlt
+  domain: latinpost.com
+  path: /
+  value: '1'
+  expires: 2025-08-21T11:20:55.000Z
+  log:
+    stack:
+      - columnNumber: 19103
+        lineNumber: 2
+        fileName: https://secure.quantserve.com/quant.js
+        source: '    at https://secure.quantserve.com/quant.js:2:19103'
+      - columnNumber: 19272
+        lineNumber: 2
+        fileName: https://secure.quantserve.com/quant.js
+        source: '    at https://secure.quantserve.com/quant.js:2:19272'
+    type: Cookie.JS
+    location: >-
+      https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm
+  expiresDays: 1
+  session: false
+  firstPartyStorage: false
+- name: cus1
+  domain: myibtimes.com
+  path: /
+  value: '2025-08-20'
+  expires: 2025-08-21T11:20:55.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://stats.myibtimes.com/counter/article?ack=sys_callback&site_id=407&c_what=article&a_id=166054&r_id=698&c_id=17&c_url=&referer=&device=desktop&a_editor=1&c_country=GB&xz=5&from=web&zyx=2&c_uque=1&c_ruque=1&c_visits=1&c_ts=nonpromoted&c_promo=&c_system=1&c_browser=1&c_agent=Mozilla/5.0%20(X11;%20Linux%20x86_64)%20AppleWebKit/537.36%20(KHTML,like%20Gecko)%20Chrome/126.0.6478.126%20Safari/537.36
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://stats.myibtimes.com/counter/article?ack=sys_callback&site_id=407&c_what=article&a_id=166054&r_id=698&c_id=17&c_url=&referer=&device=desktop&a_editor=1&c_country=GB&xz=5&from=web&zyx=2&c_uque=1&c_ruque=1&c_visits=1&c_ts=nonpromoted&c_promo=&c_system=1&c_browser=1&c_agent=Mozilla/5.0%20(X11;%20Linux%20x86_64)%20AppleWebKit/537.36%20(KHTML,like%20Gecko)%20Chrome/126.0.6478.126%20Safari/537.36
+    type: Cookie.HTTP
+    location: >-
+      https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm
+  expiresDays: 1
+  session: false
+  firstPartyStorage: false
+- name: cds1
+  domain: myibtimes.com
+  path: /
+  value: '2025-08-20'
+  expires: 2025-08-20T23:20:55.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://stats.myibtimes.com/counter/article?ack=sys_callback&site_id=407&c_what=article&a_id=166054&r_id=698&c_id=17&c_url=&referer=&device=desktop&a_editor=1&c_country=GB&xz=5&from=web&zyx=2&c_uque=1&c_ruque=1&c_visits=1&c_ts=nonpromoted&c_promo=&c_system=1&c_browser=1&c_agent=Mozilla/5.0%20(X11;%20Linux%20x86_64)%20AppleWebKit/537.36%20(KHTML,like%20Gecko)%20Chrome/126.0.6478.126%20Safari/537.36
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://stats.myibtimes.com/counter/article?ack=sys_callback&site_id=407&c_what=article&a_id=166054&r_id=698&c_id=17&c_url=&referer=&device=desktop&a_editor=1&c_country=GB&xz=5&from=web&zyx=2&c_uque=1&c_ruque=1&c_visits=1&c_ts=nonpromoted&c_promo=&c_system=1&c_browser=1&c_agent=Mozilla/5.0%20(X11;%20Linux%20x86_64)%20AppleWebKit/537.36%20(KHTML,like%20Gecko)%20Chrome/126.0.6478.126%20Safari/537.36
+    type: Cookie.HTTP
+    location: >-
+      https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm
+  expiresDays: 0.5
+  session: false
+  firstPartyStorage: false
+- name: _chartbeat4
+  domain: latinpost.com
+  path: /
+  value: t=D6vmGpDxo9il8LoPGByh6TODnMMpq&E=0&x=3374&c=0.1&y=5310&w=927
+  expires: 2025-08-20T11:22:01.000Z
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cb
+  value: CMDgGLx8hpADx6Tx6
+  domain: latinpost.com
+  path: /
+  expires: 1789816855
+  size: 20
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T11:20:55.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm
+  firstPartyStorage: false
+- name: _chartbeat2
+  value: .1755688855041.1755688855041.1.Djz2b_5vMzyp0OORDO_JELo2XRN.1
+  domain: latinpost.com
+  path: /
+  expires: 1789816855
+  size: 71
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T11:20:55.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm
+  firstPartyStorage: false
+- name: VISITOR_PRIVACY_METADATA
+  value: CgJHQhIEGgAgWA%3D%3D
+  domain: youtube.com
+  path: /
+  expires: 1771240860.477306
+  size: 44
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://latinpost.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T11:21:00.477Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/Iz_aU4QJOOE?feature=oembed
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/Iz_aU4QJOOE?feature=oembed
+    type: Cookie.HTTP
+    location: >-
+      https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm
+  firstPartyStorage: false
+- name: VISITOR_INFO1_LIVE
+  value: 9aG0KtEfnh8
+  domain: youtube.com
+  path: /
+  expires: 1771240860.477246
+  size: 29
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://latinpost.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T11:21:00.477Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/Iz_aU4QJOOE?feature=oembed
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/Iz_aU4QJOOE?feature=oembed
+    type: Cookie.HTTP
+    location: >-
+      https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm
+  firstPartyStorage: false
+- name: __Secure-ROLLOUT_TOKEN
+  value: CIKBxb_ZseLIfxD-2cTWopmPAxj-2cTWopmPAw%3D%3D
+  domain: youtube.com
+  path: /
+  expires: 1771240860.477081
+  size: 66
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://latinpost.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T11:21:00.477Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/Iz_aU4QJOOE?feature=oembed
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/Iz_aU4QJOOE?feature=oembed
+    type: Cookie.HTTP
+    location: >-
+      https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm
+  firstPartyStorage: false
+- name: cmx1
+  value: '1'
+  domain: latinpost.com
+  path: /
+  expires: 1757416855
+  size: 5
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-09T11:20:55.000Z
+  expiresDays: 20
+  log:
+    stack:
+      - columnNumber: 416
+        lineNumber: 4
+        fileName: https://g.latinpost.com/front/js/counter.js?a=28
+        functionName: setCookie
+        source: '    at setCookie (https://g.latinpost.com/front/js/counter.js?a=28:4:416)'
+      - columnNumber: 188
+        lineNumber: 5
+        fileName: https://g.latinpost.com/front/js/counter.js?a=28
+        functionName: news_counter
+        source: '    at news_counter (https://g.latinpost.com/front/js/counter.js?a=28:5:188)'
+    type: Cookie.JS
+    location: >-
+      https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm
+  firstPartyStorage: false
+- name: ustats
+  value: '0.2772824670348901'
+  domain: latinpost.com
+  path: /
+  expires: 1757416855
+  size: 24
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-09T11:20:55.000Z
+  expiresDays: 20
+  log:
+    stack:
+      - columnNumber: 416
+        lineNumber: 4
+        fileName: https://g.latinpost.com/front/js/counter.js?a=28
+        functionName: setCookie
+        source: '    at setCookie (https://g.latinpost.com/front/js/counter.js?a=28:4:416)'
+      - columnNumber: 248
+        lineNumber: 5
+        fileName: https://g.latinpost.com/front/js/counter.js?a=28
+        functionName: news_counter
+        source: '    at news_counter (https://g.latinpost.com/front/js/counter.js?a=28:5:248)'
+    type: Cookie.JS
+    location: >-
+      https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm
+  firstPartyStorage: false
+- name: cus1
+  value: '1'
+  domain: latinpost.com
+  path: /
+  expires: 1755775255
+  size: 5
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T11:20:55.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 416
+        lineNumber: 4
+        fileName: https://g.latinpost.com/front/js/counter.js?a=28
+        functionName: setCookie
+        source: '    at setCookie (https://g.latinpost.com/front/js/counter.js?a=28:4:416)'
+      - columnNumber: 150
+        lineNumber: 5
+        fileName: https://g.latinpost.com/front/js/counter.js?a=28
+        functionName: news_counter
+        source: '    at news_counter (https://g.latinpost.com/front/js/counter.js?a=28:5:150)'
+    type: Cookie.JS
+    location: >-
+      https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm
+  firstPartyStorage: false
+- name: cds1
+  value: '1'
+  domain: latinpost.com
+  path: /
+  expires: 1755732055
+  size: 5
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T23:20:55.000Z
+  expiresDays: 0.5
+  log:
+    stack:
+      - columnNumber: 416
+        lineNumber: 4
+        fileName: https://g.latinpost.com/front/js/counter.js?a=28
+        functionName: setCookie
+        source: '    at setCookie (https://g.latinpost.com/front/js/counter.js?a=28:4:416)'
+      - columnNumber: 112
+        lineNumber: 5
+        fileName: https://g.latinpost.com/front/js/counter.js?a=28
+        functionName: news_counter
+        source: '    at news_counter (https://g.latinpost.com/front/js/counter.js?a=28:5:112)'
+    type: Cookie.JS
+    location: >-
+      https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm
+  firstPartyStorage: false
+- name: _cb_svref
+  value: external
+  domain: latinpost.com
+  path: /
+  expires: 1755690655
+  size: 17
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:50:55.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm
+  firstPartyStorage: false
+- name: orir
+  value: ''
+  domain: www.latinpost.com
+  path: /
+  expires: 1755690583
+  size: 4
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:49:43.000Z
+  expiresDays: 0.02
+  firstPartyStorage: false
+- name: X-UA-Info
+  value: >-
+    country|GB|state|SCT|city|Edinburgh|latitude|55.955200|longitude|-3.200000|isp|Ask4
+    Limited|ip|31.205.14.11|device|desktop|time|1755688854
+  domain: www.latinpost.com
+  path: /
+  expires: -1
+  size: 147
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: >-
+          https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: YSC
+  value: d2UCwPlaQjc
+  domain: youtube.com
+  path: /
+  expires: -1
+  size: 14
+  httpOnly: true
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://latinpost.com
+    hasCrossSiteAncestor: true
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/Iz_aU4QJOOE?feature=oembed
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/Iz_aU4QJOOE?feature=oembed
+    type: Cookie.HTTP
+    location: >-
+      https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm
+  firstPartyStorage: false
+- name: _cbt
+  domain: latinpost.com
+  path: /articles/166054/20250731
+  value: _cbt
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 390
+        lineNumber: 16
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: Xa
+        source: '    at Xa (https://static.chartbeat.com/js/chartbeat.js:16:390)'
+      - columnNumber: 128
+        lineNumber: 34
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: Rb
+        source: '    at Rb (https://static.chartbeat.com/js/chartbeat.js:34:128)'
+    type: Cookie.JS
+    location: >-
+      https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm
+  session: true
+  firstPartyStorage: false
+- name: vuukle_test_user_cookie
+  domain: www.latinpost.com
+  path: /
+  value: 'true'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 4177
+        lineNumber: 98
+        fileName: https://cdn.vuukle.com/platform.js
+        functionName: Object.a [as set]
+        source: '    at Object.a [as set] (https://cdn.vuukle.com/platform.js:98:4177)'
+      - columnNumber: 409
+        lineNumber: 98
+        fileName: https://cdn.vuukle.com/platform.js
+        functionName: h
+        source: '    at h (https://cdn.vuukle.com/platform.js:98:409)'
+    type: Cookie.JS
+    location: >-
+      https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm
+  session: true
+  firstPartyStorage: false

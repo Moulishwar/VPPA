@@ -1,0 +1,672 @@
+- name: _pctx
+  domain: cdn.cxense.com
+  path: /
+  value: '%7Bu%7DN4IgrgzgpgThIC4B2YA2qA05owMoBcBDfSREQpAeyRCwgEt8oBJAE0RXQF8g'
+  expires: 2026-09-19T11:18:15.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 27191
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: v
+        source: '    at v (https://cdn.cxense.com/cx.js:6:27191)'
+    type: Cookie.JS
+    location: https://www.boston.com
+  expiresDays: 395
+  session: false
+  firstPartyStorage: false
+- name: gckp
+  domain: cxense.com
+  path: /
+  value: 3jia5oh9kl06tssjca8ukpjvo
+  expires: 2026-08-20T11:18:14.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://id.cxense.com/public/user/id?json=%7B%22identities%22%3A%5B%7B%22type%22%3A%22ckp%22%2C%22id%22%3A%22mejvpusiuxiopmbt%22%7D%2C%7B%22type%22%3A%22lst%22%2C%22id%22%3A%22ardqqay8iu2twl3alrq17t70%22%7D%2C%7B%22type%22%3A%22cst%22%2C%22id%22%3A%22ardqqay8iu2twl3alrq17t70%22%7D%5D%7D&callback=cXJsonpCB1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://id.cxense.com/public/user/id?json=%7B%22identities%22%3A%5B%7B%22type%22%3A%22ckp%22%2C%22id%22%3A%22mejvpusiuxiopmbt%22%7D%2C%7B%22type%22%3A%22lst%22%2C%22id%22%3A%22ardqqay8iu2twl3alrq17t70%22%7D%2C%7B%22type%22%3A%22cst%22%2C%22id%22%3A%22ardqqay8iu2twl3alrq17t70%22%7D%5D%7D&callback=cXJsonpCB1
+    type: Cookie.HTTP
+    location: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: _fbp
+  domain: com
+  path: /
+  value: fb.0.1755688693049.934732678400853816
+  expires: 2025-11-18T11:18:13.000Z
+  log:
+    stack:
+      - columnNumber: 1031
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: v
+        source: '    at v (https://connect.facebook.net/en_US/fbevents.js:294:1031)'
+      - columnNumber: 1582
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: x
+        source: '    at x (https://connect.facebook.net/en_US/fbevents.js:294:1582)'
+    type: Cookie.JS
+    location: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: cxense.com
+  path: /
+  value: mejvpv83geu2h7
+  expires: 2025-08-20T11:18:45.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: https://www.boston.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: cdn.cxense.com
+  path: /
+  value: mejvpv83geu2h7
+  expires: 2025-08-20T11:18:45.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: https://www.boston.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: com
+  path: /
+  value: mejvpurk7kpn1h
+  expires: 2025-08-20T11:18:44.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: boston.com
+  path: /
+  value: mejvpurk7kpn1h
+  expires: 2025-08-20T11:18:44.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _ga_QDFJMXQEEB
+  value: GS2.2.s1755688695$o1$g0$t1755688695$j60$l0$h0
+  domain: boston.com
+  path: /
+  expires: 1790248695.11664
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:18:15.116Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 444
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-QDFJMXQEEB&cx=c&_slc=1
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-QDFJMXQEEB&cx=c&_slc=1:444:273)'
+      - columnNumber: 400
+        lineNumber: 446
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-QDFJMXQEEB&cx=c&_slc=1
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-QDFJMXQEEB&cx=c&_slc=1:446:400)'
+    type: Cookie.JS
+    location: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.2.1394893742.1755688695
+  domain: boston.com
+  path: /
+  expires: 1790248694.918882
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:18:14.918Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 15
+        lineNumber: 70
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: ma
+        source: '    at ma (https://www.google-analytics.com/analytics.js:70:15)'
+    type: Cookie.JS
+    location: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  firstPartyStorage: false
+- name: xbc
+  value: >-
+    %7Bkpex%7DdXzC2O39ymel1v44Vhf6NvNsJN4Cy3Wo0LqU6-hoPwUuqtd0MNW8MSszEC2ydT0-97umhGo5RZeXUQr4PhAeoxxBze0wRVceuPkpdnlCwFA
+  domain: boston.com
+  path: /
+  expires: 1790248694.880052
+  size: 120
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:18:14.880Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://auth.boston.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://auth.boston.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://auth.boston.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://auth.boston.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  firstPartyStorage: false
+- name: __tbc
+  value: '%7Bkpex%7DkvAePmCy6pAjO6BXr1u6ukcgb44TIc_Q4PYqhqkgq9ZhzCDG6Cs_C_q18Q4KJ7D1'
+  domain: boston.com
+  path: /
+  expires: 1790248694.876339
+  size: 79
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:18:14.876Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://auth.boston.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://auth.boston.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://auth.boston.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://auth.boston.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  firstPartyStorage: false
+- name: cX_G
+  value: cx%3A10il0nozhq3s31jbr4jpi0i05z%3A33yjzd32123ee
+  domain: boston.com
+  path: /
+  expires: 1789816695
+  size: 51
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T11:18:15.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 52354
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.set
+        source: '    at Object.set (https://cdn.cxense.com/cx.js:6:52354)'
+    type: Cookie.JS
+    location: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  firstPartyStorage: false
+- name: _pprv
+  value: >-
+    eyJjb25zZW50Ijp7IjIiOnsibW9kZSI6Im9wdC1vdXQifSwiMyI6eyJtb2RlIjoib3B0LW91dCJ9LCI3Ijp7Im1vZGUiOiJvcHQtb3V0In19LCJwdXJwb3NlcyI6eyIyIjoiQ1AiLCIzIjoiUFIiLCI3IjoiREwifX0%3D
+  domain: boston.com
+  path: /
+  expires: 1789816694
+  size: 171
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T11:18:14.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://auth.boston.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://auth.boston.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 61388
+        lineNumber: 1
+        fileName: https://auth.boston.com/api/tinypass.min.js
+        functionName: f
+        source: '    at f (https://auth.boston.com/api/tinypass.min.js:1:61388)'
+    type: Cookie.JS
+    location: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  firstPartyStorage: false
+- name: _pctx
+  value: >-
+    %7Bu%7DN4IgrgzgpgThIC4B2YA2qA05owMoBcBDfSREQpAeyRCwgEt8oBJAEzIFYAODgTgDYAjAGZhAFgEAmSf35devLiAC%2BQA
+  domain: boston.com
+  path: /
+  expires: 1789816694
+  size: 105
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T11:18:14.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://auth.boston.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://auth.boston.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 61388
+        lineNumber: 1
+        fileName: https://auth.boston.com/api/tinypass.min.js
+        functionName: f
+        source: '    at f (https://auth.boston.com/api/tinypass.min.js:1:61388)'
+    type: Cookie.JS
+    location: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  firstPartyStorage: false
+- name: cX_P
+  value: mejvpusiuxiopmbt
+  domain: boston.com
+  path: /
+  expires: 1789816694
+  size: 20
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T11:18:14.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 52354
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.set
+        source: '    at Object.set (https://cdn.cxense.com/cx.js:6:52354)'
+    type: Cookie.JS
+    location: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  firstPartyStorage: false
+- name: OptanonConsent
+  value: >-
+    isGpcEnabled=0&datestamp=Wed+Aug+20+2025+12%3A18%3A14+GMT%2B0100+(British+Summer+Time)&version=202504.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=40278e22-c1c5-4977-b786-d976e53e84ce&interactionCount=0&isAnonUser=1&landingPath=https%3A%2F%2Fwww.boston.com%2Fnews%2Flocal-news%2F2025%2F06%2F24%2Fwatch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure%2F&groups=C0001%3A1%2CC0002%3A0%2CC0003%3A0%2CC0004%3A0%2CV2STACK42%3A0
+  domain: boston.com
+  path: /
+  expires: 1787224694
+  size: 480
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:18:14.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 36966
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202504.1.0/otBannerSdk.js
+        functionName: Dt.setCookie
+        source: '    at Dt.setCookie (https://cdn.cookielaw.org/scripttemplates/202504.1.0/otBannerSdk.js:7:36966)'
+      - columnNumber: 34887
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202504.1.0/otBannerSdk.js
+        functionName: Dt.writeCookieParam
+        source: '    at Dt.writeCookieParam (https://cdn.cookielaw.org/scripttemplates/202504.1.0/otBannerSdk.js:7:34887)'
+    type: Cookie.JS
+    location: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  firstPartyStorage: false
+- name: _fbp
+  value: fb.1.1755688693049.934732678400853816
+  domain: boston.com
+  path: /
+  expires: 1763464693
+  size: 41
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T11:18:13.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 1031
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: v
+        source: '    at v (https://connect.facebook.net/en_US/fbevents.js:294:1031)'
+      - columnNumber: 1368
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: w
+        source: '    at w (https://connect.facebook.net/en_US/fbevents.js:294:1368)'
+    type: Cookie.JS
+    location: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  firstPartyStorage: false
+- name: _gcl_au
+  value: 1.1.1590186285.1755688693
+  domain: boston.com
+  path: /
+  expires: 1763464692
+  size: 32
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T11:18:12.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 382
+        fileName: https://www.googletagmanager.com/gtag/js?id=DC-11164343
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=DC-11164343:382:273)'
+      - columnNumber: 239
+        lineNumber: 384
+        fileName: https://www.googletagmanager.com/gtag/js?id=DC-11164343
+        functionName: ws
+        source: '    at ws (https://www.googletagmanager.com/gtag/js?id=DC-11164343:384:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  firstPartyStorage: false
+- name: __pat
+  value: '-14400000'
+  domain: boston.com
+  path: /
+  expires: 1758280694
+  size: 14
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T11:18:14.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://auth.boston.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://auth.boston.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://auth.boston.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://auth.boston.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  firstPartyStorage: false
+- name: __pvi
+  value: >-
+    eyJpZCI6InYtbWVqdnB1c294ZjBoOGxycSIsImRvbWFpbiI6Ii5ib3N0b24uY29tIiwidGltZSI6MTc1NTY4ODY5NDg3OH0%3D
+  domain: boston.com
+  path: /
+  expires: 1755775094
+  size: 103
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T11:18:14.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://auth.boston.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://auth.boston.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://auth.boston.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://auth.boston.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  firstPartyStorage: false
+- name: _gid
+  value: GA1.2.449708750.1755688695
+  domain: boston.com
+  path: /
+  expires: 1755775094
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T11:18:14.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 401
+        lineNumber: 69
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: ma
+        source: '    at ma (https://www.google-analytics.com/analytics.js:69:401)'
+    type: Cookie.JS
+    location: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  firstPartyStorage: false
+- name: _gat_powa
+  value: '1'
+  domain: boston.com
+  path: /
+  expires: 1755688754
+  size: 10
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:19:14.000Z
+  expiresDays: 0
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 25
+        lineNumber: 84
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: Qd
+        source: '    at Qd (https://www.google-analytics.com/analytics.js:84:25)'
+    type: Cookie.JS
+    location: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  firstPartyStorage: false
+- name: receive-cookie-deprecation
+  domain: prebid.media.net
+  path: /
+  value: '0'
+  expires: 1970-01-01T00:00:10.000Z
+  log:
+    stack:
+      - fileName: https://prebid.media.net/rtb/prebid?cid=8CUNRE784
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://prebid.media.net/rtb/prebid?cid=8CUNRE784
+    type: Cookie.HTTP
+    location: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  expiresDays: -20320.47
+  session: false
+  firstPartyStorage: false
+- name: ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/
+  domain: boston.com
+  path: >-
+    /news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 6978
+        lineNumber: 2
+        fileName: >-
+          https://assets.bounceexchange.com/assets/smart-tag/versioned/cjs_min_c84323e2726f3e99b307ab7740c6434b.js
+        source: '    at https://assets.bounceexchange.com/assets/smart-tag/versioned/cjs_min_c84323e2726f3e99b307ab7740c6434b.js:2:6978'
+      - columnNumber: 7155
+        lineNumber: 2
+        fileName: >-
+          https://assets.bounceexchange.com/assets/smart-tag/versioned/cjs_min_c84323e2726f3e99b307ab7740c6434b.js
+        functionName: '166'
+        source: '    at 166 (https://assets.bounceexchange.com/assets/smart-tag/versioned/cjs_min_c84323e2726f3e99b307ab7740c6434b.js:2:7155)'
+    type: Cookie.JS
+    location: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  session: true
+  firstPartyStorage: false

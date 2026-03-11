@@ -1,0 +1,54 @@
+- url: >-
+    https://ophan.theguardian.com/img/1?v=17&platform=next-gen&url=https%3A%2F%2Fwww.theguardian.com%2Fworld%2Fvideo%2F2025%2Fjun%2F03%2Fgod-gave-us-israel-all-of-it-along-the-green-line-episode-1-video&ref=&visibilityState=visible&tz=-60&navigationType=navigate&viewId=mek4lr23hoy3v3yr3kkp
+  query:
+    v: 17
+    platform: next-gen
+    url: >-
+      https://www.theguardian.com/world/video/2025/jun/03/god-gave-us-israel-all-of-it-along-the-green-line-episode-1-video
+    ref: ''
+    visibilityState: visible
+    tz: -60
+    navigationType: navigate
+    viewId: mek4lr23hoy3v3yr3kkp
+  filter: '||ophan.theguardian.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:00 GMT
+  stack:
+    - fileName: >-
+        https://www.theguardian.com/world/video/2025/jun/03/god-gave-us-israel-all-of-it-along-the-green-line-episode-1-video
+      source: >-
+        requested from
+        https://www.theguardian.com/world/video/2025/jun/03/god-gave-us-israel-all-of-it-along-the-green-line-episode-1-video
+        and matched with easyprivacy.txt filter ||ophan.theguardian.com^
+  occurrances: 1
+- url: https://ophan.theguardian.com/img/2?viewId=mek4lr23hoy3v3yr3kkp&edition=UK
+  query:
+    viewId: mek4lr23hoy3v3yr3kkp
+    edition: UK
+  filter: '||ophan.theguardian.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:00 GMT
+  stack:
+    - fileName: >-
+        https://www.theguardian.com/world/video/2025/jun/03/god-gave-us-israel-all-of-it-along-the-green-line-episode-1-video
+      source: >-
+        requested from
+        https://www.theguardian.com/world/video/2025/jun/03/god-gave-us-israel-all-of-it-along-the-green-line-episode-1-video
+        and matched with easyprivacy.txt filter ||ophan.theguardian.com^
+  occurrances: 11
+- url: >-
+    https://sourcepoint.theguardian.com/wrapper/v2/pv-data?hasCsp=true&env=prod&ch=486109755492590824fda1&scriptVersion=4.37.1&scriptType=unified
+  query:
+    hasCsp: true
+    env: prod
+    ch: 486109755492590824fda1
+    scriptVersion: 4.37.1
+    scriptType: unified
+  filter: /v2/pv-data?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:00 GMT
+  stack:
+    - source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        /v2/pv-data?
+  occurrances: 2

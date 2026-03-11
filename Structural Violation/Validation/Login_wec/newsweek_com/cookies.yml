@@ -1,0 +1,1834 @@
+- name: lidid
+  domain: liadm.com
+  path: /
+  value: 1621acd2-62c6-478f-b547-b12e1d14fd10
+  expires: 2027-08-20T15:12:17.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://rp.liadm.com/j?dtstmp=1755702737205&aid=a-08dr&se=e30&duid=01a1b5c576a3--01k340ke4cfxwk62ddhz661kbe&tv=v3.13.1&pu=https%3A%2F%2Fwww.newsweek.com%2F&wpn=lc-bundle&wpv=v3.13.1&cd=.newsweek.com&pv=18438eae-304c-46ae-bd45-453c131d8fa6
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://rp.liadm.com/j?dtstmp=1755702737205&aid=a-08dr&se=e30&duid=01a1b5c576a3--01k340ke4cfxwk62ddhz661kbe&tv=v3.13.1&pu=https%3A%2F%2Fwww.newsweek.com%2F&wpn=lc-bundle&wpv=v3.13.1&cd=.newsweek.com&pv=18438eae-304c-46ae-bd45-453c131d8fa6
+    type: Cookie.HTTP
+    location: https://www.newsweek.com/
+  expiresDays: 730
+  session: false
+  firstPartyStorage: false
+- name: _pctx
+  domain: cdn.cxense.com
+  path: /
+  value: '%7Bu%7DN4IgrgzgpgThIC4B2YA2qA05owMoBcBDfSREQpAeyRCwgEt8oBJAE0RXQF8g'
+  expires: 2026-09-19T15:12:17.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 27191
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: v
+        source: '    at v (https://cdn.cxense.com/cx.js:6:27191)'
+    type: Cookie.JS
+    location: https://www.newsweek.com
+  expiresDays: 395
+  session: false
+  firstPartyStorage: false
+- name: eud
+  domain: rfihub.com
+  path: /
+  value: >-
+    H4sIAAAAAAAA_1XIuw2AMAwFwAmoMoeRv3kO4zgRA1FSMiklory7GkRnebqToht5d1DWAskpXCOHrsWHIAKssNw1YJq42_alB56_8wWAQIZKWgAAAA
+  expires: 2026-09-14T15:12:18.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://p.rfihub.com/cm?pub=39342&in=1&userid=12cb4844-2763-4647-8bd7-1f10b9892dd0%3A1755702738.2573287&forward=https%3A//idsync.rlcdn.com/501709.gif%3Fpartner_uid%3D12cb4844-2763-4647-8bd7-1f10b9892dd0%253A1755702738.2573287%26_%3D1755702738.2588782&cb=1755702738.2589025
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://p.rfihub.com/cm?pub=39342&in=1&userid=12cb4844-2763-4647-8bd7-1f10b9892dd0%3A1755702738.2573287&forward=https%3A//idsync.rlcdn.com/501709.gif%3Fpartner_uid%3D12cb4844-2763-4647-8bd7-1f10b9892dd0%253A1755702738.2573287%26_%3D1755702738.2588782&cb=1755702738.2589025
+    type: Cookie.HTTP
+    location: https://www.newsweek.com/
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: rud
+  domain: rfihub.com
+  path: /
+  value: H4sIAAAAAAAA_-MSNjU0NjExNTUxNjA1MzE2N7YwNBTiM9SNKIpw94nwiwzITqkCAO-WZIMlAAAA
+  expires: 2026-09-14T15:12:18.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://p.rfihub.com/cm?pub=39342&in=1&userid=12cb4844-2763-4647-8bd7-1f10b9892dd0%3A1755702738.2573287&forward=https%3A//idsync.rlcdn.com/501709.gif%3Fpartner_uid%3D12cb4844-2763-4647-8bd7-1f10b9892dd0%253A1755702738.2573287%26_%3D1755702738.2588782&cb=1755702738.2589025
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://p.rfihub.com/cm?pub=39342&in=1&userid=12cb4844-2763-4647-8bd7-1f10b9892dd0%3A1755702738.2573287&forward=https%3A//idsync.rlcdn.com/501709.gif%3Fpartner_uid%3D12cb4844-2763-4647-8bd7-1f10b9892dd0%253A1755702738.2573287%26_%3D1755702738.2588782&cb=1755702738.2589025
+    type: Cookie.HTTP
+    location: https://www.newsweek.com/
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: gckp
+  domain: cxense.com
+  path: /
+  value: 1dft4s66fmatu10k1ub0tl4w5q
+  expires: 2026-08-20T15:12:17.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://id.cxense.com/public/user/id?json=%7B%22identities%22%3A%5B%7B%22type%22%3A%22ckp%22%2C%22id%22%3A%22mek42tumw22nfkl0%22%7D%2C%7B%22type%22%3A%22lst%22%2C%22id%22%3A%222x724tsdfo5f9otzhvw4d2p7d%22%7D%2C%7B%22type%22%3A%22cst%22%2C%22id%22%3A%222x724tsdfo5f9otzhvw4d2p7d%22%7D%5D%7D&callback=cXJsonpCB1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://id.cxense.com/public/user/id?json=%7B%22identities%22%3A%5B%7B%22type%22%3A%22ckp%22%2C%22id%22%3A%22mek42tumw22nfkl0%22%7D%2C%7B%22type%22%3A%22lst%22%2C%22id%22%3A%222x724tsdfo5f9otzhvw4d2p7d%22%7D%2C%7B%22type%22%3A%22cst%22%2C%22id%22%3A%222x724tsdfo5f9otzhvw4d2p7d%22%7D%5D%7D&callback=cXJsonpCB1
+    type: Cookie.HTTP
+    location: https://www.newsweek.com/
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: zync-uuid
+  domain: rezync.com
+  path: /
+  value: 12cb4844-2763-4647-8bd7-1f10b9892dd0:1755702738.2573287
+  expires: 2026-02-16T15:12:18.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://live.rezync.com/pixel?c=bd8618c307ae9885a12561b7191e2cea&cid=5134455430564373811&referrer={encSite}&forward=https%3A%2F%2Fidsync.rlcdn.com%2F501709.gif%3Fpartner_uid%3D12cb4844-2763-4647-8bd7-1f10b9892dd0%253A1755702738.2573287%26_%3D1755702738.2588782
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://live.rezync.com/pixel?c=bd8618c307ae9885a12561b7191e2cea&cid=5134455430564373811&referrer={encSite}&forward=https%3A%2F%2Fidsync.rlcdn.com%2F501709.gif%3Fpartner_uid%3D12cb4844-2763-4647-8bd7-1f10b9892dd0%253A1755702738.2573287%26_%3D1755702738.2588782
+    type: Cookie.HTTP
+    location: https://www.newsweek.com/
+  expiresDays: 180
+  session: false
+  firstPartyStorage: false
+- name: sd-session-id
+  domain: live.rezync.com
+  path: /
+  value: >-
+    eyJfcGVybWFuZW50Ijp0cnVlLCJzZXNzaW9uX2lkIjoiMTJjYjQ4NDQtMjc2My00NjQ3LThiZDctMWYxMGI5ODkyZGQwOjE3NTU3MDI3MzguMjU3MzI4NyJ9.aKXl0g.lze2kMsB1KBgskGMKjr-GjCxslY
+  expires: 2026-02-16T15:12:18.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://live.rezync.com/pixel?c=bd8618c307ae9885a12561b7191e2cea&cid=5134455430564373811&referrer={encSite}&forward=https%3A%2F%2Fidsync.rlcdn.com%2F501709.gif%3Fpartner_uid%3D12cb4844-2763-4647-8bd7-1f10b9892dd0%253A1755702738.2573287%26_%3D1755702738.2588782
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://live.rezync.com/pixel?c=bd8618c307ae9885a12561b7191e2cea&cid=5134455430564373811&referrer={encSite}&forward=https%3A%2F%2Fidsync.rlcdn.com%2F501709.gif%3Fpartner_uid%3D12cb4844-2763-4647-8bd7-1f10b9892dd0%253A1755702738.2573287%26_%3D1755702738.2588782
+    type: Cookie.HTTP
+    location: https://www.newsweek.com/
+  expiresDays: 180
+  session: false
+  firstPartyStorage: false
+- name: demdex
+  domain: demdex.net
+  path: /
+  value: '37655891741954055371895257161030269167'
+  expires: 2026-02-16T15:12:17.000Z
+  log:
+    stack:
+      - fileName: https://dpm.demdex.net/ibs:dpid=127444&dpuuid=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://dpm.demdex.net/ibs:dpid=127444&dpuuid=
+    type: Cookie.HTTP
+    location: https://www.newsweek.com/
+  expiresDays: 180
+  session: false
+  firstPartyStorage: false
+- name: uid
+  domain: turn.com
+  path: /
+  value: '2552370741636409401'
+  expires: 2026-02-16T15:12:17.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://d.turn.com/r/dd/id/L21rdC8xOTcxL2NpZC8xNzQ5ODczMjc1L3QvMg/url/https://i.liadm.com/s/53233?bidder_id=183658&bidder_uuid=$!%7BTURN_UUID%7D
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://d.turn.com/r/dd/id/L21rdC8xOTcxL2NpZC8xNzQ5ODczMjc1L3QvMg/url/https://i.liadm.com/s/53233?bidder_id=183658&bidder_uuid=$!%7BTURN_UUID%7D
+    type: Cookie.HTTP
+    location: https://www.newsweek.com/
+  expiresDays: 180
+  session: false
+  firstPartyStorage: false
+- name: _fbp
+  domain: com
+  path: /
+  value: fb.0.1755702737803.846314720816717775
+  expires: 2025-11-18T15:12:17.000Z
+  log:
+    stack:
+      - columnNumber: 1031
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: v
+        source: '    at v (https://connect.facebook.net/en_US/fbevents.js:294:1031)'
+      - columnNumber: 1582
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: x
+        source: '    at x (https://connect.facebook.net/en_US/fbevents.js:294:1582)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: cee
+  domain: mpc-prod-2-1053047382554.us-central1.run.app
+  path: /events/a7f08e6cffeae150471c545025b33442cb0cb9c2367c426e2ddfa3856115fa29
+  value: '%2F9EDnwsEMqwryfk2xPqOnBQ7PMkjBFY7vvBnbOFpge0%3D.%7B%7D'
+  expires: 2025-11-18T15:12:17.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://mpc-prod-2-1053047382554.us-central1.run.app/events/a7f08e6cffeae150471c545025b33442cb0cb9c2367c426e2ddfa3856115fa29
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://mpc-prod-2-1053047382554.us-central1.run.app/events/a7f08e6cffeae150471c545025b33442cb0cb9c2367c426e2ddfa3856115fa29
+    type: Cookie.HTTP
+    location: https://www.newsweek.com/
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: TapAd_TS
+  domain: tapad.com
+  path: /
+  value: '1755702736856'
+  expires: 2025-10-19T15:12:16.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://pixel.tapad.com/idsync/ex/receive/check?partner_id=3416&partner_device_id=3dd04224-a5e5-4c40-9439-041ac32d4e0d
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://pixel.tapad.com/idsync/ex/receive/check?partner_id=3416&partner_device_id=3dd04224-a5e5-4c40-9439-041ac32d4e0d
+    type: Cookie.HTTP
+    location: https://www.newsweek.com/
+  expiresDays: 60
+  session: false
+  firstPartyStorage: false
+- name: TapAd_DID
+  domain: tapad.com
+  path: /
+  value: 9e7d9cf9-ea68-4f56-b23e-d612e0e05a3b
+  expires: 2025-10-19T15:12:16.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://pixel.tapad.com/idsync/ex/receive/check?partner_id=3416&partner_device_id=3dd04224-a5e5-4c40-9439-041ac32d4e0d
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://pixel.tapad.com/idsync/ex/receive/check?partner_id=3416&partner_device_id=3dd04224-a5e5-4c40-9439-041ac32d4e0d
+    type: Cookie.HTTP
+    location: https://www.newsweek.com/
+  expiresDays: 60
+  session: false
+  firstPartyStorage: false
+- name: _li_ss
+  domain: i.liadm.com
+  path: /s
+  value: CjYKBQgKEMQbCgYI3QEQxBsKBgiAAhDGGwoGCIEBEMQbCgYIogEQxBsKBgjSARDEGwoFCH4QxBs
+  expires: 2025-09-19T15:12:17.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://i.liadm.com/sync-container?duid=01a1b5c576a3--01k340ke4cfxwk62ddhz661kbe&appId=a-08dr&euns=0&s=&version=v3.13.1&cd=.newsweek.com&pv=18438eae-304c-46ae-bd45-453c131d8fa6
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://i.liadm.com/sync-container?duid=01a1b5c576a3--01k340ke4cfxwk62ddhz661kbe&appId=a-08dr&euns=0&s=&version=v3.13.1&cd=.newsweek.com&pv=18438eae-304c-46ae-bd45-453c131d8fa6
+    type: Cookie.HTTP
+    location: https://www.newsweek.com/
+  expiresDays: 30
+  session: false
+  firstPartyStorage: false
+- name: _t
+  domain: silo43.p7cloud.net
+  path: /
+  value: '777'
+  expires: 2025-08-20T15:16:16.000Z
+  log:
+    stack:
+      - columnNumber: 2004
+        lineNumber: 9
+        fileName: >-
+          https://silo43.p7cloud.net/if.html?gdpr=false&gdprConsent=false&tpd=true&md=false
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://silo43.p7cloud.net/if.html?gdpr=false&gdprConsent=false&tpd=true&md=false:9:2004)'
+      - columnNumber: 2681
+        lineNumber: 9
+        fileName: >-
+          https://silo43.p7cloud.net/if.html?gdpr=false&gdprConsent=false&tpd=true&md=false
+        functionName: Object.init
+        source: '    at Object.init (https://silo43.p7cloud.net/if.html?gdpr=false&gdprConsent=false&tpd=true&md=false:9:2681)'
+    type: Cookie.JS
+    location: https://www.newsweek.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: cxense.com
+  path: /
+  value: mek42uoxlv5t77
+  expires: 2025-08-20T15:12:47.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: https://www.newsweek.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: cdn.cxense.com
+  path: /
+  value: mek42uoxlv5t77
+  expires: 2025-08-20T15:12:47.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: https://www.newsweek.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: com
+  path: /
+  value: mek42tsyxsrdll
+  expires: 2025-08-20T15:12:46.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: newsweek.com
+  path: /
+  value: mek42tsyxsrdll
+  expires: 2025-08-20T15:12:46.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _ga_2PP6KZK9B2
+  value: GS2.1.s1755702737$o1$g0$t1755702741$j56$l0$h0
+  domain: newsweek.com
+  path: /
+  expires: 1790262741.289013
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:12:21.289Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 522
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-2PP6KZK9B2&cx=c&gtm=45He58i1v811978935za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-2PP6KZK9B2&cx=c&gtm=45He58i1v811978935za200:522:273)'
+      - columnNumber: 239
+        lineNumber: 524
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-2PP6KZK9B2&cx=c&gtm=45He58i1v811978935za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-2PP6KZK9B2&cx=c&gtm=45He58i1v811978935za200:524:239)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: false
+- name: _lc2_fpi
+  value: 01a1b5c576a3--01k340ke4cfxwk62ddhz661kbe
+  domain: newsweek.com
+  path: /
+  expires: 1790262738.296824
+  size: 48
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:12:18.296Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: https://sli.newsweek.com/baker?dtstmp=1755702737205
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sli.newsweek.com/baker?dtstmp=1755702737205
+    type: Cookie.HTTP
+    location: https://www.newsweek.com/
+  firstPartyStorage: false
+- name: _li_ss
+  value: CjYKBQgKEMQbCgYI3QEQxBsKBgiAAhDGGwoGCIEBEMQbCgYIogEQxBsKBgjSARDEGwoFCH4QxBs
+  domain: newsweek.com
+  path: /
+  expires: 1790262738.205706
+  size: 81
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:12:18.205Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 540
+        lineNumber: 2
+        fileName: https://b-code.liadm.com/a-08dr.min.js
+        functionName: Object.n [as set]
+        source: '    at Object.n [as set] (https://b-code.liadm.com/a-08dr.min.js:2:540)'
+      - columnNumber: 2108
+        lineNumber: 2
+        fileName: https://b-code.liadm.com/a-08dr.min.js
+        functionName: xb.setCookie
+        source: '    at xb.setCookie (https://b-code.liadm.com/a-08dr.min.js:2:2108)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: false
+- name: _swb
+  value: a6d5b0a7-dd65-4611-9dcf-558d48f32842
+  domain: newsweek.com
+  path: /
+  expires: 1790262737.624276
+  size: 40
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:12:17.624Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 26292
+        lineNumber: 2
+        fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+        functionName: t.setCookie
+        source: '    at t.setCookie (https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:26292)'
+      - columnNumber: 146803
+        lineNumber: 2
+        fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+        source: '    at https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:146803'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.1812720737.1755702737
+  domain: newsweek.com
+  path: /
+  expires: 1790262737.196118
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:12:17.196Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 522
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-2PP6KZK9B2&cx=c&gtm=45He58i1v811978935za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-2PP6KZK9B2&cx=c&gtm=45He58i1v811978935za200:522:273)'
+      - columnNumber: 239
+        lineNumber: 524
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-2PP6KZK9B2&cx=c&gtm=45He58i1v811978935za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-2PP6KZK9B2&cx=c&gtm=45He58i1v811978935za200:524:239)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: false
+- name: xbc
+  value: '%7Bkpex%7DvRHnQ58CR4lwPo9EEC3OqQ7-COg0D8UrdWByCGd_ehs'
+  domain: newsweek.com
+  path: /
+  expires: 1790262737.118018
+  size: 56
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:12:17.118Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.newsweek.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.newsweek.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.newsweek.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.newsweek.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: false
+- name: __tbc
+  value: '%7Bkpex%7D6XjzC4KgHgy1Nx7NbQap9egjwk2N9FkZk1NEChOsCoHRT4S0HVgzUr-UABbHppqJ'
+  domain: newsweek.com
+  path: /
+  expires: 1790262737.107478
+  size: 79
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:12:17.107Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.newsweek.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.newsweek.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.newsweek.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.newsweek.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: false
+- name: _ketch_consent_v1_
+  value: >-
+    eyJ0Y2ZfcHVycG9zZV8yIjp7InN0YXR1cyI6ImdyYW50ZWQifSwidGNmX3B1cnBvc2VfNyI6eyJzdGF0dXMiOiJncmFudGVkIn0sInRjZl9wdXJwb3NlXzgiOnsic3RhdHVzIjoiZ3JhbnRlZCJ9LCJ0Y2ZfcHVycG9zZV85Ijp7InN0YXR1cyI6ImdyYW50ZWQifSwidGNmX3B1cnBvc2VfMTAiOnsic3RhdHVzIjoiZ3JhbnRlZCJ9LCJ0Y2ZfcHVycG9zZV8xMSI6eyJzdGF0dXMiOiJncmFudGVkIn0sInRjZl9zcGVjaWFsUHVycG9zZV8xIjp7InN0YXR1cyI6ImdyYW50ZWQifSwidGNmX3NwZWNpYWxQdXJwb3NlXzIiOnsic3RhdHVzIjoiZ3JhbnRlZCJ9LCJ0Y2Zfc3BlY2lhbFB1cnBvc2VfMyI6eyJzdGF0dXMiOiJncmFudGVkIn19
+  domain: newsweek.com
+  path: /
+  expires: 1790262737
+  size: 494
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:12:17.000Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 26292
+        lineNumber: 2
+        fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+        functionName: t.setCookie
+        source: '    at t.setCookie (https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:26292)'
+      - columnNumber: 113931
+        lineNumber: 2
+        fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+        source: '    at https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:113931'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: false
+- name: ABTasty
+  value: uid=hjzabvvmnq472ks3
+  domain: newsweek.com
+  path: /
+  expires: 1789917137
+  size: 27
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-20T15:12:17.000Z
+  expiresDays: 396
+  log:
+    stack:
+      - columnNumber: 6864
+        lineNumber: 1
+        fileName: https://try.abtasty.com/shared/commons.12c836eb88fdf410d455.js
+        functionName: Object.i [as set]
+        source: '    at Object.i [as set] (https://try.abtasty.com/shared/commons.12c836eb88fdf410d455.js:1:6864)'
+      - columnNumber: 106582
+        lineNumber: 1
+        fileName: >-
+          https://try.abtasty.com/c4a0dd092c4ac5e3805ceba21d391d38/main.05fbf5c9aaeeb0545577.js
+        functionName: G.save
+        source: '    at G.save (https://try.abtasty.com/c4a0dd092c4ac5e3805ceba21d391d38/main.05fbf5c9aaeeb0545577.js:1:106582)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: false
+- name: cX_G
+  value: cx%3A377lm3p8t40n531rnchnxk4i13%3A3uqjh9l9qq9ws
+  domain: newsweek.com
+  path: /
+  expires: 1789830738
+  size: 51
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:12:18.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 52354
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.set
+        source: '    at Object.set (https://cdn.cxense.com/cx.js:6:52354)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: false
+- name: cX_P
+  value: mek42tumw22nfkl0
+  domain: newsweek.com
+  path: /
+  expires: 1789830737
+  size: 20
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:12:17.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 52354
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.set
+        source: '    at Object.set (https://cdn.cxense.com/cx.js:6:52354)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: false
+- name: _pctx
+  value: >-
+    %7Bu%7DN4IgrgzgpgThIC4B2YA2qA05owMoBcBDfSREQpAeyRCwgEt8oBJAEzIFYAOANgAYA7ACYhPYVwEAWSQGYBPAIxCQAXyA
+  domain: newsweek.com
+  path: /
+  expires: 1789830736
+  size: 104
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:12:16.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.newsweek.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.newsweek.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 61388
+        lineNumber: 1
+        fileName: https://cdn.newsweek.com/api/tinypass.min.js
+        functionName: f
+        source: '    at f (https://cdn.newsweek.com/api/tinypass.min.js:1:61388)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: false
+- name: _pcid
+  value: '%7B%22browserId%22%3A%22mek42tumw22nfkl0%22%7D'
+  domain: newsweek.com
+  path: /
+  expires: 1789830736
+  size: 51
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:12:16.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.newsweek.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.newsweek.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 61388
+        lineNumber: 1
+        fileName: https://cdn.newsweek.com/api/tinypass.min.js
+        functionName: f
+        source: '    at f (https://cdn.newsweek.com/api/tinypass.min.js:1:61388)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: false
+- name: _pubcid
+  value: d530c3f2-1443-41c9-b34a-462f3090f35d
+  domain: newsweek.com
+  path: /
+  expires: 1787238741
+  size: 43
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:12:21.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 99582
+        lineNumber: 12
+        fileName: https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0
+        source: '    at https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0:12:99582'
+      - columnNumber: 99057
+        lineNumber: 12
+        fileName: https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0
+        functionName: r
+        source: '    at r (https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0:12:99057)'
+    type: Cookie.JS
+    location: https://www.newsweek.com
+  firstPartyStorage: false
+- name: _pubcid_cst
+  value: zix7LPQsHA%3D%3D
+  domain: newsweek.com
+  path: /
+  expires: 1787238741
+  size: 27
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:12:21.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 99582
+        lineNumber: 12
+        fileName: https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0
+        source: '    at https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0:12:99582'
+      - columnNumber: 99057
+        lineNumber: 12
+        fileName: https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0
+        functionName: r
+        source: '    at r (https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0:12:99057)'
+    type: Cookie.JS
+    location: https://www.newsweek.com
+  firstPartyStorage: false
+- name: idw-fe-id
+  value: 5cc961ed-39a6-4bf3-8cf8-6e1ce4146aa5
+  domain: www.newsweek.com
+  path: /
+  expires: 1787238739
+  size: 45
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:12:19.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 23553
+        lineNumber: 1
+        fileName: https://static.anonymised.io/light/publisher.js?v=1.3.30
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://static.anonymised.io/light/publisher.js?v=1.3.30:1:23553)'
+      - columnNumber: 23744
+        lineNumber: 1
+        fileName: https://static.anonymised.io/light/publisher.js?v=1.3.30
+        functionName: Object.getOrCreateFeId
+        source: '    at Object.getOrCreateFeId (https://static.anonymised.io/light/publisher.js?v=1.3.30:1:23744)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: true
+- name: sailthru_content
+  value: 389e06bc0d6d2d0a24d8532126e94ccb
+  domain: www.newsweek.com
+  path: /
+  expires: 1787238737
+  size: 48
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:12:17.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 121945
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js
+        functionName: Object.create
+        source: '    at Object.create (https://ak.sail-horizon.com/spm/spm.v1.min.js:2:121945)'
+      - columnNumber: 122939
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js
+        functionName: Object.updateSailthruContentCookie
+        source: '    at Object.updateSailthruContentCookie (https://ak.sail-horizon.com/spm/spm.v1.min.js:2:122939)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: true
+- name: sailthru_visitor
+  value: 7b2417ca-e5dc-4e3b-97a5-bce073e23c7e
+  domain: www.newsweek.com
+  path: /
+  expires: 1787238737
+  size: 52
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:12:17.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 121945
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js
+        functionName: Object.create
+        source: '    at Object.create (https://ak.sail-horizon.com/spm/spm.v1.min.js:2:121945)'
+      - columnNumber: 170933
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js
+        functionName: sr
+        source: '    at sr (https://ak.sail-horizon.com/spm/spm.v1.min.js:2:170933)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: true
+- name: nwuid
+  value: d63ab70f-3a19-4e41-8551-4d7e5c15bf48
+  domain: newsweek.com
+  path: /
+  expires: 1787238735
+  size: 41
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:12:15.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 265
+        lineNumber: 4
+        fileName: https://www.newsweek.com/
+        functionName: setCookieSecure
+        source: '    at setCookieSecure (https://www.newsweek.com/:4:265)'
+      - columnNumber: 185277
+        lineNumber: 20
+        fileName: https://www.newsweek.com/
+        source: '    at https://www.newsweek.com/:20:185277'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: false
+- name: _fbp
+  value: fb.1.1755702737803.846314720816717775
+  domain: newsweek.com
+  path: /
+  expires: 1763478737
+  size: 41
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T15:12:17.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 1031
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: v
+        source: '    at v (https://connect.facebook.net/en_US/fbevents.js:294:1031)'
+      - columnNumber: 1368
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: w
+        source: '    at w (https://connect.facebook.net/en_US/fbevents.js:294:1368)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: false
+- name: TDID
+  value: >-
+    %7B%22TDID_LOOKUP%22%3A%22FALSE%22%2C%22TDID_CREATED_AT%22%3A%222025-08-20T15%3A12%3A21%22%7D
+  domain: videos.newsweek.com
+  path: /
+  expires: 1758294742
+  size: 97
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:12:22.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 99582
+        lineNumber: 12
+        fileName: https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0
+        source: '    at https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0:12:99582'
+      - columnNumber: 99057
+        lineNumber: 12
+        fileName: https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0
+        functionName: r
+        source: '    at r (https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0:12:99057)'
+    type: Cookie.JS
+    location: https://www.newsweek.com
+  firstPartyStorage: false
+- name: TDID_cst
+  value: VyxHLMwsHQ%3D%3D
+  domain: videos.newsweek.com
+  path: /
+  expires: 1758294742
+  size: 24
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:12:22.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 99582
+        lineNumber: 12
+        fileName: https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0
+        source: '    at https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0:12:99582'
+      - columnNumber: 99057
+        lineNumber: 12
+        fileName: https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0
+        functionName: r
+        source: '    at r (https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0:12:99057)'
+    type: Cookie.JS
+    location: https://www.newsweek.com
+  firstPartyStorage: false
+- name: _lr_env_src_ats
+  value: 'false'
+  domain: videos.newsweek.com
+  path: /
+  expires: 1758294741
+  size: 20
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:12:21.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 99582
+        lineNumber: 12
+        fileName: https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0
+        source: '    at https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0:12:99582'
+      - columnNumber: 99057
+        lineNumber: 12
+        fileName: https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0
+        functionName: r
+        source: '    at r (https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0:12:99057)'
+    type: Cookie.JS
+    location: https://www.newsweek.com
+  firstPartyStorage: false
+- name: __pat
+  value: '-14400000'
+  domain: newsweek.com
+  path: /
+  expires: 1758294737
+  size: 14
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:12:17.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.newsweek.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.newsweek.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.newsweek.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.newsweek.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: false
+- name: usprivacy
+  value: 1---
+  domain: newsweek.com
+  path: /
+  expires: 1758294737
+  size: 13
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:12:17.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 290566
+        lineNumber: 1
+        fileName: https://cdn.ketchjs.com/plugins/v1/plugins.js
+        functionName: t.setCookie
+        source: '    at t.setCookie (https://cdn.ketchjs.com/plugins/v1/plugins.js:1:290566)'
+      - columnNumber: 45842
+        lineNumber: 1
+        fileName: https://cdn.ketchjs.com/plugins/v1/plugins.js
+        functionName: a
+        source: '    at a (https://cdn.ketchjs.com/plugins/v1/plugins.js:1:45842)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: false
+- name: us_privacy
+  value: 1---
+  domain: newsweek.com
+  path: /
+  expires: 1758294737
+  size: 14
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:12:17.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 290566
+        lineNumber: 1
+        fileName: https://cdn.ketchjs.com/plugins/v1/plugins.js
+        functionName: t.setCookie
+        source: '    at t.setCookie (https://cdn.ketchjs.com/plugins/v1/plugins.js:1:290566)'
+      - columnNumber: 45887
+        lineNumber: 1
+        fileName: https://cdn.ketchjs.com/plugins/v1/plugins.js
+        functionName: a
+        source: '    at a (https://cdn.ketchjs.com/plugins/v1/plugins.js:1:45887)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: false
+- name: cmx1
+  value: '2025-08-20'
+  domain: newsweek.com
+  path: /
+  expires: 1757430736.73513
+  size: 14
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-09T15:12:16.735Z
+  expiresDays: 20
+  log:
+    stack:
+      - fileName: >-
+          https://stats.newsweek.com/counter/article?ack=sys_callback&site_id=7&c_what=section&a_id=0&r_id=0&c_id=0&c_url=/&referer=&device=desktop&a_editor=1&c_country=GB&xz=5&c_uque=1&c_ruque=1&c_visits=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://stats.newsweek.com/counter/article?ack=sys_callback&site_id=7&c_what=section&a_id=0&r_id=0&c_id=0&c_url=/&referer=&device=desktop&a_editor=1&c_country=GB&xz=5&c_uque=1&c_ruque=1&c_visits=1
+    type: Cookie.HTTP
+    location: https://www.newsweek.com/
+  firstPartyStorage: false
+- name: _swb_consent_
+  value: >-
+    eyJjb2xsZWN0ZWRBdCI6MTc1NTcwMjczOCwiY29udGV4dCI6eyJjb25maWd1cmF0aW9uSWQiOiJibVYzYzNkbFpXc3ZkMlZpYzJsMFpWOXpiV0Z5ZEY5MFlXY3ZjSEp2WkhWamRHbHZiaTluWkhCeUwyVnVMekUzTlRNM056STFNVFU9Iiwic291cmNlIjoibGVnYWxCYXNpc0RlZmF1bHQifSwiZW52aXJvbm1lbnRDb2RlIjoicHJvZHVjdGlvbiIsImlkZW50aXRpZXMiOnsic3diX3dlYnNpdGVfc21hcnRfdGFnIjoiYTZkNWIwYTctZGQ2NS00NjExLTlkY2YtNTU4ZDQ4ZjMyODQyIn0sImp1cmlzZGljdGlvbkNvZGUiOiJnZHByIiwicHJvcGVydHlDb2RlIjoid2Vic2l0ZV9zbWFydF90YWciLCJwdXJwb3NlcyI6eyJ0Y2ZfcHVycG9zZV8xMCI6eyJhbGxvd2VkIjoidHJ1ZSIsImxlZ2FsQmFzaXNDb2RlIjoibGVnaXRpbWF0ZWludGVyZXN0X29iamVjdGFibGUifSwidGNmX3B1cnBvc2VfMTEiOnsiYWxsb3dlZCI6InRydWUiLCJsZWdhbEJhc2lzQ29kZSI6ImxlZ2l0aW1hdGVpbnRlcmVzdF9vYmplY3RhYmxlIn0sInRjZl9wdXJwb3NlXzIiOnsiYWxsb3dlZCI6InRydWUiLCJsZWdhbEJhc2lzQ29kZSI6ImxlZ2l0aW1hdGVpbnRlcmVzdF9vYmplY3RhYmxlIn0sInRjZl9wdXJwb3NlXzciOnsiYWxsb3dlZCI6InRydWUiLCJsZWdhbEJhc2lzQ29kZSI6ImxlZ2l0aW1hdGVpbnRlcmVzdF9vYmplY3RhYmxlIn0sInRjZl9wdXJwb3NlXzgiOnsiYWxsb3dlZCI6InRydWUiLCJsZWdhbEJhc2lzQ29kZSI6ImxlZ2l0aW1hdGVpbnRlcmVzdF9vYmplY3RhYmxlIn0sInRjZl9wdXJwb3NlXzkiOnsiYWxsb3dlZCI6InRydWUiLCJsZWdhbEJhc2lzQ29kZSI6ImxlZ2l0aW1hdGVpbnRlcmVzdF9vYmplY3RhYmxlIn0sInRjZl9zcGVjaWFsUHVycG9zZV8xIjp7ImFsbG93ZWQiOiJ0cnVlIiwibGVnYWxCYXNpc0NvZGUiOiJsZWdpdGltYXRlaW50ZXJlc3QifSwidGNmX3NwZWNpYWxQdXJwb3NlXzIiOnsiYWxsb3dlZCI6InRydWUiLCJsZWdhbEJhc2lzQ29kZSI6ImxlZ2l0aW1hdGVpbnRlcmVzdCJ9LCJ0Y2Zfc3BlY2lhbFB1cnBvc2VfMyI6eyJhbGxvd2VkIjoidHJ1ZSIsImxlZ2FsQmFzaXNDb2RlIjoibGVnaXRpbWF0ZWludGVyZXN0In19fQ%3D%3D
+  domain: newsweek.com
+  path: /
+  expires: 1756307538
+  size: 1477
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T15:12:18.000Z
+  expiresDays: 7
+  log:
+    stack:
+      - columnNumber: 26292
+        lineNumber: 2
+        fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+        functionName: t.setCookie
+        source: '    at t.setCookie (https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:26292)'
+      - columnNumber: 23047
+        lineNumber: 2
+        fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+        functionName: t.default.<anonymous>
+        source: '    at t.default.<anonymous> (https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:23047)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: false
+- name: _lr_geo_location
+  value: GB
+  domain: www.newsweek.com
+  path: /
+  expires: 1755875536.999543
+  size: 18
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-22T15:12:16.999Z
+  expiresDays: 2
+  log:
+    stack:
+      - columnNumber: 91732
+        lineNumber: 1
+        fileName: >-
+          https://ats-wrapper.privacymanager.io/ats-modules/6fbf74f5-22f0-45ea-952c-e066909dd9f1/ats.js
+        functionName: Ue
+        source: '    at Ue (https://ats-wrapper.privacymanager.io/ats-modules/6fbf74f5-22f0-45ea-952c-e066909dd9f1/ats.js:1:91732)'
+      - columnNumber: 92106
+        lineNumber: 1
+        fileName: >-
+          https://ats-wrapper.privacymanager.io/ats-modules/6fbf74f5-22f0-45ea-952c-e066909dd9f1/ats.js
+        functionName: Be
+        source: '    at Be (https://ats-wrapper.privacymanager.io/ats-modules/6fbf74f5-22f0-45ea-952c-e066909dd9f1/ats.js:1:92106)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: true
+- name: _lr_geo_location_state
+  value: SCT
+  domain: www.newsweek.com
+  path: /
+  expires: 1755875536.999216
+  size: 25
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-22T15:12:16.999Z
+  expiresDays: 2
+  log:
+    stack:
+      - columnNumber: 91732
+        lineNumber: 1
+        fileName: >-
+          https://ats-wrapper.privacymanager.io/ats-modules/6fbf74f5-22f0-45ea-952c-e066909dd9f1/ats.js
+        functionName: Ue
+        source: '    at Ue (https://ats-wrapper.privacymanager.io/ats-modules/6fbf74f5-22f0-45ea-952c-e066909dd9f1/ats.js:1:91732)'
+      - columnNumber: 92033
+        lineNumber: 1
+        fileName: >-
+          https://ats-wrapper.privacymanager.io/ats-modules/6fbf74f5-22f0-45ea-952c-e066909dd9f1/ats.js
+        functionName: Be
+        source: '    at Be (https://ats-wrapper.privacymanager.io/ats-modules/6fbf74f5-22f0-45ea-952c-e066909dd9f1/ats.js:1:92033)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: true
+- name: __pvi
+  value: >-
+    eyJpZCI6InYtbWVrNDJ0dXgxZWIxMmw1aSIsImRvbWFpbiI6Ii5uZXdzd2Vlay5jb20iLCJ0aW1lIjoxNzU1NzAyNzM3MTA5fQ%3D%3D
+  domain: newsweek.com
+  path: /
+  expires: 1755789137
+  size: 109
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T15:12:17.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.newsweek.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.newsweek.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.newsweek.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.newsweek.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: false
+- name: cus1
+  value: '2025-08-20'
+  domain: newsweek.com
+  path: /
+  expires: 1755789136.735073
+  size: 14
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T15:12:16.735Z
+  expiresDays: 1
+  log:
+    stack:
+      - fileName: >-
+          https://stats.newsweek.com/counter/article?ack=sys_callback&site_id=7&c_what=section&a_id=0&r_id=0&c_id=0&c_url=/&referer=&device=desktop&a_editor=1&c_country=GB&xz=5&c_uque=1&c_ruque=1&c_visits=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://stats.newsweek.com/counter/article?ack=sys_callback&site_id=7&c_what=section&a_id=0&r_id=0&c_id=0&c_url=/&referer=&device=desktop&a_editor=1&c_country=GB&xz=5&c_uque=1&c_ruque=1&c_visits=1
+    type: Cookie.HTTP
+    location: https://www.newsweek.com/
+  firstPartyStorage: false
+- name: frhp
+  value: '1'
+  domain: newsweek.com
+  path: /
+  expires: 1755789135
+  size: 5
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T15:12:15.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 265
+        lineNumber: 4
+        fileName: https://www.newsweek.com/
+        functionName: setCookieSecure
+        source: '    at setCookieSecure (https://www.newsweek.com/:4:265)'
+      - columnNumber: 990
+        lineNumber: 23
+        fileName: https://www.newsweek.com/
+        source: '    at https://www.newsweek.com/:23:990'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: false
+- name: cds1
+  value: '2025-08-20'
+  domain: newsweek.com
+  path: /
+  expires: 1755745936.73493
+  size: 14
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T03:12:16.734Z
+  expiresDays: 0.5
+  log:
+    stack:
+      - fileName: >-
+          https://stats.newsweek.com/counter/article?ack=sys_callback&site_id=7&c_what=section&a_id=0&r_id=0&c_id=0&c_url=/&referer=&device=desktop&a_editor=1&c_country=GB&xz=5&c_uque=1&c_ruque=1&c_visits=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://stats.newsweek.com/counter/article?ack=sys_callback&site_id=7&c_what=section&a_id=0&r_id=0&c_id=0&c_url=/&referer=&device=desktop&a_editor=1&c_country=GB&xz=5&c_uque=1&c_ruque=1&c_visits=1
+    type: Cookie.HTTP
+    location: https://www.newsweek.com/
+  firstPartyStorage: false
+- name: _lr_retry_request
+  value: 'true'
+  domain: videos.newsweek.com
+  path: /
+  expires: 1755706341
+  size: 21
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T16:12:21.000Z
+  expiresDays: 0.04
+  log:
+    stack:
+      - columnNumber: 99582
+        lineNumber: 12
+        fileName: https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0
+        source: '    at https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0:12:99582'
+      - columnNumber: 99057
+        lineNumber: 12
+        fileName: https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0
+        functionName: r
+        source: '    at r (https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0:12:99057)'
+    type: Cookie.JS
+    location: https://www.newsweek.com
+  firstPartyStorage: false
+- name: aspan_s
+  value: p987knuojqlhy3dtnx4j4
+  domain: www.newsweek.com
+  path: /
+  expires: 1755704538
+  size: 28
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:42:18.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 21568
+        lineNumber: 1
+        fileName: https://silo43.p7cloud.net/as1.js?uri=https://www.newsweek.com
+        functionName: Object.sC
+        source: '    at Object.sC (https://silo43.p7cloud.net/as1.js?uri=https://www.newsweek.com:1:21568)'
+      - columnNumber: 21968
+        lineNumber: 1
+        fileName: https://silo43.p7cloud.net/as1.js?uri=https://www.newsweek.com
+        functionName: Object.sess
+        source: '    at Object.sess (https://silo43.p7cloud.net/as1.js?uri=https://www.newsweek.com:1:21968)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: true
+- name: ABTastySession
+  value: mrasn=&lp=https%253A%252F%252Fwww.newsweek.com%252F
+  domain: newsweek.com
+  path: /
+  expires: 1755704537
+  size: 65
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:42:17.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 6864
+        lineNumber: 1
+        fileName: https://try.abtasty.com/shared/commons.12c836eb88fdf410d455.js
+        functionName: Object.i [as set]
+        source: '    at Object.i [as set] (https://try.abtasty.com/shared/commons.12c836eb88fdf410d455.js:1:6864)'
+      - columnNumber: 117890
+        lineNumber: 1
+        fileName: >-
+          https://try.abtasty.com/c4a0dd092c4ac5e3805ceba21d391d38/main.05fbf5c9aaeeb0545577.js
+        functionName: g.save
+        source: '    at g.save (https://try.abtasty.com/c4a0dd092c4ac5e3805ceba21d391d38/main.05fbf5c9aaeeb0545577.js:1:117890)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: false
+- name: sailthru_pageviews
+  value: '1'
+  domain: www.newsweek.com
+  path: /
+  expires: 1755704536
+  size: 19
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:42:16.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 121945
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js
+        functionName: Object.create
+        source: '    at Object.create (https://ak.sail-horizon.com/spm/spm.v1.min.js:2:121945)'
+      - columnNumber: 123101
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js
+        functionName: Object.updatePageviewsCookie
+        source: '    at Object.updatePageviewsCookie (https://ak.sail-horizon.com/spm/spm.v1.min.js:2:123101)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: true
+- name: orir
+  value: ''
+  domain: www.newsweek.com
+  path: /
+  expires: 1755704464
+  size: 4
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:41:04.000Z
+  expiresDays: 0.02
+  firstPartyStorage: true
+- name: __adblocker
+  value: 'false'
+  domain: www.newsweek.com
+  path: /
+  expires: 1755703036
+  size: 16
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:17:16.000Z
+  expiresDays: 0
+  log:
+    stack:
+      - columnNumber: 900
+        lineNumber: 1
+        fileName: https://www.npttech.com/advertising.js
+        functionName: 'n'
+        source: '    at n (https://www.npttech.com/advertising.js:1:900)'
+      - columnNumber: 1033
+        lineNumber: 1
+        fileName: https://www.npttech.com/advertising.js
+        functionName: Array.c
+        source: '    at Array.c (https://www.npttech.com/advertising.js:1:1033)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: true
+- name: X-UA-Info
+  value: country|GB|state|SCT|city|Edinburgh|isp|ASK4|ip|31.205.14.11|device|desktop
+  domain: www.newsweek.com
+  path: /
+  expires: -1
+  size: 84
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: https://www.newsweek.com/favicon.ico
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.newsweek.com/favicon.ico
+    type: Cookie.HTTP
+    location: https://www.newsweek.com/
+  firstPartyStorage: true
+- name: has_js
+  value: '1'
+  domain: www.newsweek.com
+  path: /
+  expires: -1
+  size: 7
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 487
+        lineNumber: 56
+        fileName: >-
+          https://g.newsweek.com/sys/js/4d0c6c5366ef0cf018b153cd7b7b1e24.js?v=1755692846
+        source: '    at https://g.newsweek.com/sys/js/4d0c6c5366ef0cf018b153cd7b7b1e24.js?v=1755692846:56:487'
+      - columnNumber: 888
+        lineNumber: 56
+        fileName: >-
+          https://g.newsweek.com/sys/js/4d0c6c5366ef0cf018b153cd7b7b1e24.js?v=1755692846
+        source: '    at https://g.newsweek.com/sys/js/4d0c6c5366ef0cf018b153cd7b7b1e24.js?v=1755692846:56:888'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: true
+- name: _li_dcdm_c
+  value: .newsweek.com
+  domain: newsweek.com
+  path: /
+  expires: -1
+  size: 23
+  httpOnly: false
+  secure: false
+  session: true
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 540
+        lineNumber: 2
+        fileName: https://b-code.liadm.com/a-08dr.min.js
+        functionName: Object.n [as set]
+        source: '    at Object.n [as set] (https://b-code.liadm.com/a-08dr.min.js:2:540)'
+      - columnNumber: 2108
+        lineNumber: 2
+        fileName: https://b-code.liadm.com/a-08dr.min.js
+        functionName: xb.setCookie
+        source: '    at xb.setCookie (https://b-code.liadm.com/a-08dr.min.js:2:2108)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: false
+- name: _lc2_fpi_js
+  value: 01a1b5c576a3--01k340ke4cfxwk62ddhz661kbe
+  domain: newsweek.com
+  path: /
+  expires: -1
+  size: 51
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 540
+        lineNumber: 2
+        fileName: https://b-code.liadm.com/a-08dr.min.js
+        functionName: Object.n [as set]
+        source: '    at Object.n [as set] (https://b-code.liadm.com/a-08dr.min.js:2:540)'
+      - columnNumber: 2108
+        lineNumber: 2
+        fileName: https://b-code.liadm.com/a-08dr.min.js
+        functionName: xb.setCookie
+        source: '    at xb.setCookie (https://b-code.liadm.com/a-08dr.min.js:2:2108)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  firstPartyStorage: false
+- name: _li_dcdm_c
+  domain: com
+  path: /
+  value: .com
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 540
+        lineNumber: 2
+        fileName: https://b-code.liadm.com/a-08dr.min.js
+        functionName: Object.n [as set]
+        source: '    at Object.n [as set] (https://b-code.liadm.com/a-08dr.min.js:2:540)'
+      - columnNumber: 2108
+        lineNumber: 2
+        fileName: https://b-code.liadm.com/a-08dr.min.js
+        functionName: xb.setCookie
+        source: '    at xb.setCookie (https://b-code.liadm.com/a-08dr.min.js:2:2108)'
+    type: Cookie.JS
+    location: https://www.newsweek.com/
+  session: true
+  firstPartyStorage: false
+- name: ruds
+  domain: rfihub.com
+  path: /
+  value: H4sIAAAAAAAA_-MSNjU0NjExNTUxNjA1MzE2N7YwNBTiM9SNKIpw94nwiwzITqkCAO-WZIMlAAAA
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://p.rfihub.com/cm?pub=39342&in=1&userid=12cb4844-2763-4647-8bd7-1f10b9892dd0%3A1755702738.2573287&forward=https%3A//idsync.rlcdn.com/501709.gif%3Fpartner_uid%3D12cb4844-2763-4647-8bd7-1f10b9892dd0%253A1755702738.2573287%26_%3D1755702738.2588782&cb=1755702738.2589025
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://p.rfihub.com/cm?pub=39342&in=1&userid=12cb4844-2763-4647-8bd7-1f10b9892dd0%3A1755702738.2573287&forward=https%3A//idsync.rlcdn.com/501709.gif%3Fpartner_uid%3D12cb4844-2763-4647-8bd7-1f10b9892dd0%253A1755702738.2573287%26_%3D1755702738.2588782&cb=1755702738.2589025
+    type: Cookie.HTTP
+    location: https://www.newsweek.com/
+  session: true
+  firstPartyStorage: false
+- name: euds
+  domain: rfihub.com
+  path: /
+  value: >-
+    H4sIAAAAAAAA_wXBwRGAMAgEwI_t4MABOWI5hLEQK3f3u2g4HRUh4HKJFZTqodhr2rs2ZvQxZlJBrxtJR_EHXeHpzToAAAA
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://p.rfihub.com/cm?pub=39342&in=1&userid=12cb4844-2763-4647-8bd7-1f10b9892dd0%3A1755702738.2573287&forward=https%3A//idsync.rlcdn.com/501709.gif%3Fpartner_uid%3D12cb4844-2763-4647-8bd7-1f10b9892dd0%253A1755702738.2573287%26_%3D1755702738.2588782&cb=1755702738.2589025
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://p.rfihub.com/cm?pub=39342&in=1&userid=12cb4844-2763-4647-8bd7-1f10b9892dd0%3A1755702738.2573287&forward=https%3A//idsync.rlcdn.com/501709.gif%3Fpartner_uid%3D12cb4844-2763-4647-8bd7-1f10b9892dd0%253A1755702738.2573287%26_%3D1755702738.2588782&cb=1755702738.2589025
+    type: Cookie.HTTP
+    location: https://www.newsweek.com/
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702741878_sharedId
+  domain: videos.newsweek.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 99582
+        lineNumber: 12
+        fileName: https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0
+        source: '    at https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0:12:99582'
+      - columnNumber: 99057
+        lineNumber: 12
+        fileName: https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0
+        functionName: r
+        source: '    at r (https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0:12:99057)'
+    type: Cookie.JS
+    location: https://www.newsweek.com
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702741878_sharedId
+  domain: newsweek.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 99582
+        lineNumber: 12
+        fileName: https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0
+        source: '    at https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0:12:99582'
+      - columnNumber: 99057
+        lineNumber: 12
+        fileName: https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0
+        functionName: r
+        source: '    at r (https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0:12:99057)'
+    type: Cookie.JS
+    location: https://www.newsweek.com
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702741878_sharedId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 99582
+        lineNumber: 12
+        fileName: https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0
+        source: '    at https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0:12:99582'
+      - columnNumber: 99057
+        lineNumber: 12
+        fileName: https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0
+        functionName: r
+        source: '    at r (https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0:12:99057)'
+    type: Cookie.JS
+    location: https://www.newsweek.com
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702741886_sharedId
+  domain: videos.newsweek.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 99582
+        lineNumber: 12
+        fileName: https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0
+        source: '    at https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0:12:99582'
+      - columnNumber: 99057
+        lineNumber: 12
+        fileName: https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0
+        functionName: r
+        source: '    at r (https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0:12:99057)'
+    type: Cookie.JS
+    location: https://www.newsweek.com
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702741886_sharedId
+  domain: newsweek.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 99582
+        lineNumber: 12
+        fileName: https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0
+        source: '    at https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0:12:99582'
+      - columnNumber: 99057
+        lineNumber: 12
+        fileName: https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0
+        functionName: r
+        source: '    at r (https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0:12:99057)'
+    type: Cookie.JS
+    location: https://www.newsweek.com
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702741886_sharedId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 99582
+        lineNumber: 12
+        fileName: https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0
+        source: '    at https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0:12:99582'
+      - columnNumber: 99057
+        lineNumber: 12
+        fileName: https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0
+        functionName: r
+        source: '    at r (https://g.newsweek.com/www/js/prebid_amp.js?v=8.52.0:12:99057)'
+    type: Cookie.JS
+    location: https://www.newsweek.com
+  session: true
+  firstPartyStorage: false

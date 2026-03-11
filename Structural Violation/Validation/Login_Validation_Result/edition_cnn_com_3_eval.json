@@ -1,0 +1,162 @@
+{
+  "url": "https://edition.cnn.com/2025/03/28/entertainment/video/kindness-contestants-survivor-competitor-with-autism-digvid",
+  "site_name": "edition_cnn_com_3",
+  "analysis_timestamp": "2025-08-20T15:21:53.549574",
+  "tracking_domains": {
+    "detected_domains": 22,
+    "wec_domains": 15,
+    "overlap": 11,
+    "detected_unique": 11,
+    "wec_unique": 4,
+    "overlap_rate": 42.30769230769231,
+    "detected_overlap": 50.0,
+    "wec_overlap": 73.33333333333333,
+    "coverage_score": 50.0,
+    "missing_rate": 26.666666666666668,
+    "overlap_domains": [
+      "onetag-geo.s-onetag.com",
+      "signal-floors.s-onetag.com",
+      "ap.lijit.com",
+      "get.s-onetag.com",
+      "sb.scorecardresearch.com",
+      "signal-metrics-collector-beta.s-onetag.com",
+      "cdn.optimizely.com",
+      "secure.quantserve.com",
+      "connect-metrics-collector.s-onetag.com",
+      "rules.quantcount.com",
+      "signal-beacon.s-onetag.com"
+    ],
+    "detected_unique_domains": [
+      "wmff.warnermediacdn.com",
+      "s.cdn.turner.com",
+      "fonts.googleapis.com",
+      "cdn.jsdelivr.net",
+      "turnip.cdn.turner.com",
+      "fonts.gstatic.com",
+      "vi.ml314.com",
+      "accounts.google.com",
+      "cdn.cookielaw.org",
+      "play.google.com",
+      "cdn.ml314.com"
+    ],
+    "wec_unique_domains": [
+      "lightning.cnn.com",
+      "p8dn7fp1liosd47cq1r3sb455.litix.io",
+      "licensing.bitmovin.com",
+      "edition.cnn.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 9,
+    "wec_cookies": 20,
+    "overlap": 9,
+    "detected_unique": 0,
+    "wec_unique": 11,
+    "overlap_rate": 45.0,
+    "detected_overlap": 100.0,
+    "wec_overlap": 45.0,
+    "coverage_score": 0.0,
+    "missing_rate": 55.00000000000001,
+    "overlap_cookies": [
+      "psm%3Atest",
+      "__tld__",
+      "PsmCoppaPrivacyMode",
+      "OptanonConsent",
+      "optimizelyOptOut",
+      "TEST_AMCV_COOKIE_WRITE",
+      "nexus-web-application-identifier",
+      "OptanonControl",
+      "usprivacy"
+    ],
+    "detected_unique_cookies": [],
+    "wec_unique_cookies": [
+      "_dlt",
+      "ljt_reader",
+      "wbdFch",
+      "geoData",
+      "akacd_cvp_prod_ion",
+      "countryCode",
+      "SecGpc",
+      "stateCode",
+      "FastAB",
+      "akaalb_me-prod-03102020",
+      "muxData"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 18,
+    "wec_storage": 23,
+    "overlap": 8,
+    "detected_unique": 10,
+    "wec_unique": 15,
+    "overlap_rate": 24.242424242424242,
+    "detected_overlap": 44.44444444444444,
+    "wec_overlap": 34.78260869565217,
+    "coverage_score": 55.55555555555556,
+    "missing_rate": 65.21739130434783,
+    "overlap_storage": [
+      "wmConfigCacheStart-psmFFClient-CNN-cnn.com",
+      "wmFeatureFlagResults-psmFFClient-CNN-cnn.com",
+      "wmFeatureFlagConfigEtag-psmFFClient-CNN-cnn.com",
+      "wmFeatureFlagConfig-psmFFClient-CNN-cnn.com",
+      "iabToFwMappingkey",
+      "connect-location-data",
+      "wmFeatureFlagUserId-psmFFClient-CNN-cnn.com",
+      "connect-location"
+    ],
+    "detected_unique_storage": [
+      "e34f5329-8657-45fc-8056-a2d60fc34ffd",
+      "logger.04138df6-8587-418c-b21a-a81d61fb4c30.inProgress",
+      "logger.04138df6-8587-418c-b21a-a81d61fb4c30.queue",
+      "logger.04138df6-8587-418c-b21a-a81d61fb4c30.reclaimEnd",
+      "_ml_temp_",
+      "signal-floors-be03eda9-2861-4b73-ae03-96725ba01f3f",
+      "logger.04138df6-8587-418c-b21a-a81d61fb4c30.ack",
+      "__test_it",
+      "connect_matched_user",
+      "logger.04138df6-8587-418c-b21a-a81d61fb4c30.reclaimStart"
+    ],
+    "wec_unique_storage": [
+      "top-player::lifecycle-playlist-item",
+      "logger.b59edc73-1f4b-4e20-894b-59bdd2ae485d.reclaimEnd",
+      "logger.b59edc73-1f4b-4e20-894b-59bdd2ae485d.reclaimStart",
+      "top-player::cc-lang",
+      "logger.b59edc73-1f4b-4e20-894b-59bdd2ae485d.inProgress",
+      "top-player::cc-settings",
+      "top-player::lifecycle-config",
+      "logger.b59edc73-1f4b-4e20-894b-59bdd2ae485d.ack",
+      "signal-floors-e1ccab54-5077-47b1-a710-b9c5490f408b",
+      "logger.b59edc73-1f4b-4e20-894b-59bdd2ae485d.queue",
+      "top-player::cc-enabled",
+      "top-player::lifecycle-current-time",
+      "bitmovinplayer_config",
+      "fave_closed_captions",
+      "debug"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 422,
+      "earliest_timestamp": 1755538018851,
+      "latest_timestamp": 1755538132094
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 50.0,
+    "tracking_coverage": 50.0,
+    "tracking_missing": 26.666666666666668,
+    "cookie_overlap": 100.0,
+    "cookie_coverage": 0.0,
+    "cookie_missing": 55.00000000000001,
+    "storage_overlap": 44.44444444444444,
+    "storage_coverage": 55.55555555555556,
+    "storage_missing": 65.21739130434783,
+    "total_overlap_rate": 64.81481481481482,
+    "total_coverage_rate": 52.77777777777778,
+    "total_missing_rate": 48.96135265700483
+  }
+}

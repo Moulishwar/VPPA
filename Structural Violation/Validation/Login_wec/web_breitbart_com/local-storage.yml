@@ -1,0 +1,24 @@
+https://web.breitbart.com:
+  nextauth.message:
+    value:
+      event: session
+      data:
+        trigger: getSession
+      timestamp: 1755704185
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 2362
+          lineNumber: 43
+          fileName: >-
+            https://web.breitbart.com/_next/static/chunks/pages/_app-76e65e5c9b1e92f8.js
+          functionName: Object.post
+          source: '    at Object.post (https://web.breitbart.com/_next/static/chunks/pages/_app-76e65e5c9b1e92f8.js:43:2362)'
+        - columnNumber: 15595
+          lineNumber: 43
+          fileName: >-
+            https://web.breitbart.com/_next/static/chunks/pages/_app-76e65e5c9b1e92f8.js
+          source: '    at https://web.breitbart.com/_next/static/chunks/pages/_app-76e65e5c9b1e92f8.js:43:15595'
+      type: Storage.LocalStorage
+      location: >-
+        https://web.breitbart.com/videos/virginians-donate-gather-supplies-to-help-hurricane-helene-victims-in-north-carolina-gaqc57bjegv9nhfp76vcsu

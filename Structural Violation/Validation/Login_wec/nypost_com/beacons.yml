@@ -1,0 +1,662 @@
+- url: https://stats.wp.com/e-202534.js
+  query: null
+  filter: '||stats.wp.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:55 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter ||stats.wp.com^
+  occurrances: 1
+- url: https://cdn.cookielaw.org/scripttemplates/202507.1.0/otBannerSdk.js
+  query: null
+  filter: /otBannerSdk.js
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:12:55 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with fanboy-annoyance.txt filter /otBannerSdk.js
+  occurrances: 1
+- url: >-
+    https://p.typekit.net/p.css?s=1&k=pyz4pvc&ht=tk&f=39500.39501&a=738589&app=typekit&e=css
+  query:
+    s: 1
+    k: pyz4pvc
+    ht: tk
+    f: 39500.39501
+    a: 738589
+    app: typekit
+    e: css
+  filter: '||p.typekit.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:55 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter ||p.typekit.net^
+  occurrances: 1
+- url: https://www.googletagmanager.com/gtm.js?id=GTM-TWX9Z9
+  query:
+    id: GTM-TWX9Z9
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:56 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: >-
+    https://pixel.wp.com/g.gif?v=ext&blog=163456144&post=36808284&tz=-4&srv=nypost.com&hp=vip&j=1%3A13.9.1&host=nypost.com&ref=&fcp=0&rand=0.17837824285796888
+  query:
+    v: ext
+    blog: 163456144
+    post: 36808284
+    tz: -4
+    srv: nypost.com
+    hp: vip
+    j: 1:13.9.1
+    host: nypost.com
+    ref: ''
+    fcp: 0
+    rand: 0.17837824285796888
+  filter: '||pixel.wp.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:56 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter ||pixel.wp.com^
+  occurrances: 1
+- url: https://www.cloudflare.com/cdn-cgi/trace
+  query: null
+  filter: >-
+    ||cloudflare.com/cdn-cgi/trace$third-party,domain=~isbgpsafeyet.com|~wyndhamdestinations.com
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:56 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter
+        ||cloudflare.com/cdn-cgi/trace$third-party,domain=~isbgpsafeyet.com|~wyndhamdestinations.com
+  occurrances: 1
+- url: >-
+    https://publisher-assets.spot.im/ad/event-tracking/pixel-ads-google-adsense.html
+  query: null
+  filter: /event-tracking/*$domain=~github.com
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:56 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter
+        /event-tracking/*$domain=~github.com
+  occurrances: 1
+- url: https://rum-static.pingdom.net/pa-558c5183abe53d92588740e8.js
+  query: null
+  filter: '||pingdom.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:56 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter ||pingdom.net^$third-party
+  occurrances: 1
+- url: >-
+    https://www.googletagmanager.com/gtag/js?id=G-0DZ7LHF5PZ&cx=c&gtm=45He58i1v71221804za200
+  query:
+    id: G-0DZ7LHF5PZ
+    cx: c
+    gtm: 45He58i1v71221804za200
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:56 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: >-
+    https://cdn-magiclinks.trackonomics.net/client/static/v2/nypost_01638_nypost.js
+  query: null
+  filter: '||trackonomics.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:56 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter ||trackonomics.net^$third-party
+  occurrances: 1
+- url: >-
+    https://cdn.p-n.io/pushly-sdk.min.js?domain_key=lGrO4sEYCy0zUu2DRBSBxuOWIGo8lGqPv8wE
+  query:
+    domain_key: lGrO4sEYCy0zUu2DRBSBxuOWIGo8lGqPv8wE
+  filter: /pushly-sdk.min.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:57 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter /pushly-sdk.min.js
+  occurrances: 2
+- url: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=6.5.6
+  query:
+    ver: 6.5.6
+  filter: '||sail-horizon.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:12:57 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with fanboy-annoyance.txt filter
+        ||sail-horizon.com^$third-party
+  occurrances: 1
+- url: >-
+    https://t.co/1/i/adsct?bci=4&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=3&event=%7B%7D&event_id=e71fa5e3-34cf-4622-bf26-e795c01f9a5a&integration=gtm&p_id=Twitter&p_user_id=0&pl_id=89359c15-59fa-41f6-a6c8-3722d51ac7ec&tw_document_href=https%3A%2F%2Fnypost.com%2F2025%2F08%2F12%2Flifestyle%2Famerican-airlines-viral-vaper-doubles-down-on-instagram%2F&tw_iframe_status=0&txn_id=p7svg&type=javascript&version=2.3.33
+  query:
+    bci: 4
+    dv: Europe/London&en-GB&Google Inc.&Win32&255&800&600&20&24&800&600&10&na
+    eci: 3
+    event: {}
+    event_id: e71fa5e3-34cf-4622-bf26-e795c01f9a5a
+    integration: gtm
+    p_id: Twitter
+    p_user_id: 0
+    pl_id: 89359c15-59fa-41f6-a6c8-3722d51ac7ec
+    tw_document_href: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+    tw_iframe_status: 0
+    txn_id: p7svg
+    type: javascript
+    version: 2.3.33
+  filter: /adsct?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:57 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter /adsct?
+  occurrances: 1
+- url: >-
+    https://analytics.twitter.com/1/i/adsct?bci=4&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=3&event=%7B%7D&event_id=e71fa5e3-34cf-4622-bf26-e795c01f9a5a&integration=gtm&p_id=Twitter&p_user_id=0&pl_id=89359c15-59fa-41f6-a6c8-3722d51ac7ec&tw_document_href=https%3A%2F%2Fnypost.com%2F2025%2F08%2F12%2Flifestyle%2Famerican-airlines-viral-vaper-doubles-down-on-instagram%2F&tw_iframe_status=0&txn_id=p7svg&type=javascript&version=2.3.33
+  query:
+    bci: 4
+    dv: Europe/London&en-GB&Google Inc.&Win32&255&800&600&20&24&800&600&10&na
+    eci: 3
+    event: {}
+    event_id: e71fa5e3-34cf-4622-bf26-e795c01f9a5a
+    integration: gtm
+    p_id: Twitter
+    p_user_id: 0
+    pl_id: 89359c15-59fa-41f6-a6c8-3722d51ac7ec
+    tw_document_href: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+    tw_iframe_status: 0
+    txn_id: p7svg
+    type: javascript
+    version: 2.3.33
+  filter: /adsct?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:57 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter /adsct?
+  occurrances: 1
+- url: https://widget.engageya.com/story_loader.js
+  query: null
+  filter: '||engageya.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:57 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter ||engageya.com^$third-party
+  occurrances: 1
+- url: https://widget.engageya.com/engageya_loader.js
+  query: null
+  filter: '||engageya.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:57 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter ||engageya.com^$third-party
+  occurrances: 1
+- url: https://secure.cdn.fastclick.net/js/pubcid/latest/pubcid.min.js
+  query: null
+  filter: /pubcid.min.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:57 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter /pubcid.min.js
+  occurrances: 2
+- url: https://cdn.id5-sync.com/api/1.0/id5-api.js
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:57 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter ||id5-sync.com^
+  occurrances: 2
+- url: >-
+    https://region1.analytics.google.com/g/collect?v=2&tid=G-0DZ7LHF5PZ&gtm=45je58i1v895130382za200zb71221804zd71221804&_p=1755702775621&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&tcfd=10000&tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813&cid=657739205.1755702778&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=&_s=1&sid=1755702777&sct=1&seg=0&dl=https%3A%2F%2Fnypost.com%2F2025%2F08%2F12%2Flifestyle%2Famerican-airlines-viral-vaper-doubles-down-on-instagram%2F&dt=American%20Airlines%27%20viral%20vaper%20doubles%20down%20following%20shouting%20match%20with%20flight%20attendant&en=page_view&_fv=1&_nsi=1&_ss=2&_ee=1&ep.tags=air%20travel%2C%2Ftravel&ep.byline=Ben%20Cost&ep.page_type=article&ep.display_template=standard&ep.title=American%20Airlines%27%20vaping%20passenger%20doubles%20down%20following%20viral%20incident%3A%20%27My%20privacy%20and%20dignity%20were%20violated%27&ep.short_title=&ep.original_title=American%20Airlines%27%20vaping%20passenger%20doubles%20down%20following%20viral%20incident%3A%20%27My%20privacy%20and%20dignity%20were%20violated%27&ep.publish_date=2025-08-12&ep.publish_time=11%3A%2018&epn.post_id=36808284&ep.section=lifestyle&ep.subsection=travel&ep.primary_tag=air%20travel&ep.outbrain_widgets=Outbrain%20Guarantee&epn.word_count=581&ep.has_comments=yes&ep.has_brightcove_player=no&ep.has_sendtonews_player=no&ep.redesign_viewer=true&ep.photo_display_type=In-line&ep.signed_in=No&tfd=2271
+  query:
+    v: 2
+    tid: G-0DZ7LHF5PZ
+    gtm: 45je58i1v895130382za200zb71221804zd71221804
+    _p: 1755702775621
+    _gaz: 1
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    dma: 0
+    tcfd: 10000
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813
+    cid: 657739205.1755702
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: ''
+    _s: 1
+    sid: 1755702777
+    sct: 1
+    seg: 0
+    dl: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+    dt: >-
+      American Airlines' viral vaper doubles down following shouting match with
+      flight attendant
+    en: page_view
+    _fv: 1
+    _nsi: 1
+    _ss: 2
+    _ee: 1
+    ep.tags: air travel,/travel
+    ep.byline: Ben Cost
+    ep.page_type: article
+    ep.display_template: standard
+    ep.title: >-
+      American Airlines' vaping passenger doubles down following viral incident:
+      'My privacy and dignity were violated'
+    ep.short_title: ''
+    ep.original_title: >-
+      American Airlines' vaping passenger doubles down following viral incident:
+      'My privacy and dignity were violated'
+    ep.publish_date: '2025-08-12'
+    ep.publish_time: '11: 18'
+    epn.post_id: 36808284
+    ep.section: lifestyle
+    ep.subsection: travel
+    ep.primary_tag: air travel
+    ep.outbrain_widgets: Outbrain Guarantee
+    epn.word_count: 581
+    ep.has_comments: 'yes'
+    ep.has_brightcove_player: 'no'
+    ep.has_sendtonews_player: 'no'
+    ep.redesign_viewer: true
+    ep.photo_display_type: In-line
+    ep.signed_in: 'No'
+    tfd: 2271
+  filter: '||analytics.google.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:57 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter
+        ||analytics.google.com^$third-party
+  occurrances: 1
+- url: >-
+    https://stats.g.doubleclick.net/g/collect?v=2&tid=G-0DZ7LHF5PZ&cid=657739205.1755702778&gtm=45je58i1v895130382za200zb71221804zd71221804&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813
+  query:
+    v: 2
+    tid: G-0DZ7LHF5PZ
+    cid: 657739205.1755702
+    gtm: 45je58i1v895130382za200zb71221804zd71221804
+    aip: 1
+    dma: 0
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    frm: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:57 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://cdn.confiant-integrations.net/33CYnLkVKFSMCUwC1MMcR-L4HeU/video/config.js
+  query: null
+  filter: '||confiant-integrations.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:57 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter ||confiant-integrations.net^
+  occurrances: 1
+- url: https://direct-events-collector.spot.im/api/v2/events?stream_name=init
+  query:
+    stream_name: init
+  filter: '||direct-events-collector.spot.im^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:58 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter
+        ||direct-events-collector.spot.im^
+  occurrances: 1
+- url: https://cdn.confiant-integrations.net/video/202508181115/wrap.js
+  query: null
+  filter: '||confiant-integrations.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:58 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter ||confiant-integrations.net^
+  occurrances: 1
+- url: >-
+    https://lit.connatix.com/d3b0f3d8-4d0c-4b6f-bc9c-f8aec655abae/accountBlockedDomains_4.bin
+  query: null
+  filter: '||lit.connatix.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:58 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter ||lit.connatix.com^
+  occurrances: 1
+- url: https://capi.connatix.com/rtb/g?v=604593&tier=1
+  query:
+    v: 604593
+    tier: 1
+  filter: '||connatix.com/rtb/'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:58 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter ||connatix.com/rtb/
+  occurrances: 1
+- url: https://capi.connatix.com/tr/ao?v=604593&tier=1
+  query:
+    v: 604593
+    tier: 1
+  filter: '||connatix.com/tr/'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:58 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter ||connatix.com/tr/
+  occurrances: 1
+- url: https://api-2-0.spot.im/v1.0.0/conversation/realtime/read
+  query: null
+  filter: '||spot.im/v1.0.0/conversation/realtime/read'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:59 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter
+        ||spot.im/v1.0.0/conversation/realtime/read
+  occurrances: 2
+- url: >-
+    https://placement-prd.jwpltx.com/v1/placement/ping.gif?h=-946159695&e=pll&n=3774929214089680&aid=wExvYnLyEeyygEIIgluVXw&lid=sv6fljcb0uw3&pgi=rqmb2d1hwapr&plv=0.42.0&pt=American%20Airlines%27%20viral%20vaper%20doubles%20down%20following%20shouting%20match%20with%20flight%20attendant&pu=https%3A%2F%2Fnypost.com%2F2025%2F08%2F12%2Flifestyle%2Famerican-airlines-viral-vaper-doubles-down-on-instagram%2F&tv=4.0.8&sa=1755702776867
+  query:
+    h: -946159695
+    e: pll
+    'n': 3774929214089680
+    aid: wExvYnLyEeyygEIIgluVXw
+    lid: sv6fljcb0uw3
+    pgi: rqmb2d1hwapr
+    plv: 0.42.0
+    pt: >-
+      American Airlines' viral vaper doubles down following shouting match with
+      flight attendant
+    pu: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+    tv: 4.0.8
+    sa: 1755702776867
+  filter: /ping.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:13:00 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter /ping.gif?
+  occurrances: 4
+- url: >-
+    https://csi.gstatic.com/csi?v=2&s=ima&dmc=8&puid=1~mek43qkv&c=5837365856&slotId=2918682928&eee=missing-element&bi=missing-id&vast_v=4.0&lima_p_ich=0&lima_p_icu=0
+  query:
+    v: 2
+    s: ima
+    dmc: 8
+    puid: 1~mek43qkv
+    c: 5837365856
+    slotId: 2918682928
+    eee: missing-element
+    bi: missing-id
+    vast_v: 4
+    lima_p_ich: 0
+    lima_p_icu: 0
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:13:00 GMT
+  stack:
+    - fileName: >-
+        https://imasdk.googleapis.com/js/core/bridge3.714.1_en.html?gdpr=1#fid=goog_150497476
+      source: >-
+        requested from
+        https://imasdk.googleapis.com/js/core/bridge3.714.1_en.html?gdpr=1#fid=goog_150497476
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 3
+- url: >-
+    https://api.sail-personalize.com/v1/personalize/simple?pageviews=1&isMobile=0
+  query:
+    pageviews: 1
+    isMobile: 0
+  filter: '?pageviews=$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:13:00 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter ?pageviews=$third-party
+  occurrances: 2
+- url: >-
+    https://rum-collector-2.pingdom.net/img/beacon.gif?id=558c5183abe53d92588740e8&sAW=800&sAH=600&bIW=1680&bIH=927&pD=24&dPR=1&or=portrait-primary&nT=0&rC=0&nS=0&cS=12&cE=49&dLE=12&dLS=12&fS=1&hS=29&rE=-1&rS=-1&reS=49&resS=66&resE=133&uEE=-1&uES=-1&dL=71&dI=778&dCLES=1223&dCLEE=1223&dC=4697&lES=4698&lEE=4741&s=nt&title=American%20Airlines%27%20viral%20vaper%20doubles%20down%20following%20shouting%20match%20with%20flight%20attendant&path=https%3A%2F%2Fnypost.com%2F2025%2F08%2F12%2Flifestyle%2Famerican-airlines-viral-vaper-doubles-down-on-instagram%2F&ref=&sId=1lohkdz1&sST=1755702780&sIS=1&rV=0&v=1.4.1
+  query:
+    id: 558c5183abe53d92588740e8
+    sAW: 800
+    sAH: 600
+    bIW: 1680
+    bIH: 927
+    pD: 24
+    dPR: 1
+    or: portrait-primary
+    nT: 0
+    rC: 0
+    nS: 0
+    cS: 12
+    cE: 49
+    dLE: 12
+    dLS: 12
+    fS: 1
+    hS: 29
+    rE: -1
+    rS: -1
+    reS: 49
+    resS: 66
+    resE: 133
+    uEE: -1
+    uES: -1
+    dL: 71
+    dI: 778
+    dCLES: 1223
+    dCLEE: 1223
+    dC: 4697
+    lES: 4698
+    lEE: 4741
+    s: nt
+    title: >-
+      American Airlines' viral vaper doubles down following shouting match with
+      flight attendant
+    path: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+    ref: ''
+    sId: 1lohkdz1
+    sST: 1755702780
+    sIS: 1
+    rV: 0
+    v: 1.4.1
+  filter: '||pingdom.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:13:00 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter ||pingdom.net^$third-party
+  occurrances: 1
+- url: >-
+    https://trx-hub.com/i/m/i.png?q=N4IghgLhBOD6BmB7aB3M0AmBLAdgcxAC5gBfAGhAFsBTCMDSMI0iiLS3A48kAV2gA2AZ2Y9IMWGAAOU6jgyiKUsHmqwYYAMbUiAbVBDE-bURAALKFKGEA9DZwBPKYiEQAdJsSUbAJgAMPgCsNn4AHDYAjD42Aljw1K4OAtQ2YDTQWJpgOAC0YFiCuAk5AG4FYAKl0tTQORhGAEbJQnWIKLmIubiuKtBpNiAU0NTx0MPQpoPgUHBIqOjY+KIkALoUmryuXrA0dIogmrFyEOrsOoQg-kE5YTn+ACoRgYQRAMyEfn5uACwA7ABsAC0pspVKcIMlTABBdKZbIAAihBViOASAHJ4WU+gJMdVoPD6rwmgkCW0cPCkAIBG1OPChGYjGx8PDKJBNGZ4SgsBAOfBYngLPDxHIGDgIFMsFgFBdJRgIr9AoFfgFfqE-H9AgAreBYKbUErHdROc4gdhSYZCIRYTpTDZbdKwKWmRzOVywPwRf6vUKwF0ucXrKVSCLOpz+92e722oM+UOu8UkIA
+  query:
+    q: >-
+      N4IghgLhBOD6BmB7aB3M0AmBLAdgcxAC5gBfAGhAFsBTCMDSMI0iiLS3A48kAV2gA2AZ2Y9IMWGAAOU6jgyiKUsHmqwYYAMbUiAbVBDE-bURAALKFKGEA9DZwBPKYiEQAdJsSUbAJgAMPgCsNn4AHDYAjD42Aljw1K4OAtQ2YDTQWJpgOAC0YFiCuAk5AG4FYAKl0tTQORhGAEbJQnWIKLmIubiuKtBpNiAU0NTx0MPQpoPgUHBIqOjY+KIkALoUmryuXrA0dIogmrFyEOrsOoQg-kE5YTn+ACoRgYQRAMyEfn5uACwA7ABsAC0pspVKcIMlTABBdKZbIAAihBViOASAHJ4WU+gJMdVoPD6rwmgkCW0cPCkAIBG1OPChGYjGx8PDKJBNGZ4SgsBAOfBYngLPDxHIGDgIFMsFgFBdJRgIr9AoFfgFfqE-H9AgAreBYKbUErHdROc4gdhSYZCIRYTpTDZbdKwKWmRzOVywPwRf6vUKwF0ucXrKVSCLOpz+92e722oM+UOu8UkIA
+  filter: '||trx-hub.com^$image'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:13:00 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter ||trx-hub.com^$image
+  occurrances: 1
+- url: https://capi.connatix.com/tr/abt?v=604593&tier=1
+  query:
+    v: 604593
+    tier: 1
+  filter: '||connatix.com/tr/'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:13:04 GMT
+  stack:
+    - fileName: >-
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+      source: >-
+        requested from
+        https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+        and matched with easyprivacy.txt filter ||connatix.com/tr/
+  occurrances: 1

@@ -1,0 +1,455 @@
+- name: demdex
+  domain: demdex.net
+  path: /
+  value: '20436184968108620604577307401762845654'
+  expires: 2026-02-16T14:17:11.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://dpm.demdex.net/id?d_rtbd=json&d_ver=2&d_orgid=10D31225525FF5790A490D4D@AdobeOrg
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://dpm.demdex.net/id?d_rtbd=json&d_ver=2&d_orgid=10D31225525FF5790A490D4D@AdobeOrg
+    type: Cookie.HTTP
+    location: >-
+      https://www.cbssports.com/watch/nhl/video/brad-marchand-shayne-gostisbehere-scrap-in-game-1
+  expiresDays: 180
+  session: false
+  firstPartyStorage: false
+- name: AWSALB
+  domain: sp.auth.adobe.com
+  path: /
+  value: >-
+    Naj2zCHsAqecP6k7Q0ZJprvkLX6ta3oUmR0GpjrJzFuQmugdCA02zg5g1bn6YB/sF+ZLuoQpQ3uaN6ym6fWA2BGqmNzlyHwNtD2rzOS4poltHX9psdX41Vq0SniS
+  expires: 2025-08-27T14:17:11.000Z
+  log:
+    stack:
+      - fileName: https://sp.auth.adobe.com/adobe-services/config/CBS_SPORTS
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sp.auth.adobe.com/adobe-services/config/CBS_SPORTS
+    type: Cookie.HTTP
+    location: >-
+      https://www.cbssports.com/watch/nhl/video/brad-marchand-shayne-gostisbehere-scrap-in-game-1
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: AWSALBCORS
+  domain: sp.auth.adobe.com
+  path: /
+  value: >-
+    Naj2zCHsAqecP6k7Q0ZJprvkLX6ta3oUmR0GpjrJzFuQmugdCA02zg5g1bn6YB/sF+ZLuoQpQ3uaN6ym6fWA2BGqmNzlyHwNtD2rzOS4poltHX9psdX41Vq0SniS
+  expires: 2025-08-27T14:17:11.000Z
+  log:
+    stack:
+      - fileName: https://sp.auth.adobe.com/adobe-services/config/CBS_SPORTS
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sp.auth.adobe.com/adobe-services/config/CBS_SPORTS
+    type: Cookie.HTTP
+    location: >-
+      https://www.cbssports.com/watch/nhl/video/brad-marchand-shayne-gostisbehere-scrap-in-game-1
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: test_cookie
+  domain: doubleclick.net
+  path: /
+  value: CheckForPermission
+  expires: 2025-08-20T14:32:10.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://securepubads.g.doubleclick.net/pagead/ima_ppub_config?ippd=https%3A%2F%2Fwww.cbssports.com%2Fwatch%2Fnhl%2Fvideo%2Fbrad-marchand-shayne-gostisbehere-scrap-in-game-1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://securepubads.g.doubleclick.net/pagead/ima_ppub_config?ippd=https%3A%2F%2Fwww.cbssports.com%2Fwatch%2Fnhl%2Fvideo%2Fbrad-marchand-shayne-gostisbehere-scrap-in-game-1
+    type: Cookie.HTTP
+    location: >-
+      https://www.cbssports.com/watch/nhl/video/brad-marchand-shayne-gostisbehere-scrap-in-game-1
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: OTGPPConsent
+  value: >-
+    DBABMA~CQWcqAAQWcqAAAcABBENB4FgAAAAAEsAACiQAAAThggwAKAAsACoAFwAOAAgABJACcAKAAVAAvABkADSAHgAegBFACOAEwAJwAUoAuAC8AGgAN4AcwA_ACEAENAIgAiQBHACVAFGAMMAZQA4ABzgD9AIQARYAjABHQCSgE_gK8Ar4BigDcAHEAPaAfwBEwCLwEiAJaAUmAqUBawC8wF9AL_AZAAyQBlgDPAG5gOLgdSB1QEAQIcgThAA.YAAACWAAAAAA
+  domain: cbssports.com
+  path: /
+  expires: 1787235431
+  size: 280
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:17:11.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 22308
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202409.1.0/otBannerSdk.js
+        functionName: _t.setCookie
+        source: '    at _t.setCookie (https://cdn.cookielaw.org/scripttemplates/202409.1.0/otBannerSdk.js:7:22308)'
+      - columnNumber: 358828
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202409.1.0/otBannerSdk.js
+        functionName: ti.writeGppCookies
+        source: '    at ti.writeGppCookies (https://cdn.cookielaw.org/scripttemplates/202409.1.0/otBannerSdk.js:7:358828)'
+    type: Cookie.JS
+    location: >-
+      https://www.cbssports.com/watch/nhl/video/brad-marchand-shayne-gostisbehere-scrap-in-game-1
+  firstPartyStorage: false
+- name: OptanonConsent
+  value: >-
+    isGpcEnabled=0&datestamp=Wed+Aug+20+2025+15%3A17%3A11+GMT%2B0100+(British+Summer+Time)&version=202409.1.0&browserGpcFlag=0&isIABGlobal=false&identifierType=Cookie+Unique+Id&hosts=&genVendors=V16%3A0%2CV10%3A0%2CV12%3A0%2CV9%3A0%2CV15%3A0%2CV6%3A0%2CV8%3A0%2CV5%3A0%2CV7%3A0%2CV11%3A0%2C&consentId=ba300d1c-0577-4892-909b-e92a8dc754c6&interactionCount=0&isAnonUser=1&landingPath=https%3A%2F%2Fwww.cbssports.com%2Fwatch%2Fnhl%2Fvideo%2Fbrad-marchand-shayne-gostisbehere-scrap-in-game-1&GPPCookiesCount=1&groups=1%3A1%2C2%3A0%2C3%3A0%2C4%3A0%2C5%3A0
+  domain: cbssports.com
+  path: /
+  expires: 1787235431
+  size: 560
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:17:11.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 22308
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202409.1.0/otBannerSdk.js
+        functionName: _t.setCookie
+        source: '    at _t.setCookie (https://cdn.cookielaw.org/scripttemplates/202409.1.0/otBannerSdk.js:7:22308)'
+      - columnNumber: 20588
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202409.1.0/otBannerSdk.js
+        functionName: _t.writeCookieParam
+        source: '    at _t.writeCookieParam (https://cdn.cookielaw.org/scripttemplates/202409.1.0/otBannerSdk.js:7:20588)'
+    type: Cookie.JS
+    location: >-
+      https://www.cbssports.com/watch/nhl/video/brad-marchand-shayne-gostisbehere-scrap-in-game-1
+  firstPartyStorage: false
+- name: utag_main
+  value: >-
+    v_id:0198c7d745e4005ceac210a82fe805069005b06100590$_sn:1$_se:3$_ss:0$_st:1755701231719$ses_id:1755699430891%3Bexp-session$_pn:1%3Bexp-session
+  domain: cbssports.com
+  path: /
+  expires: 1787235431
+  size: 150
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:17:11.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 16
+        lineNumber: 53
+        fileName: https://tags.tiqcdn.com/utag/cbsi/cbssportssite/prod/utag.js
+        functionName: Object.SC
+        source: '    at Object.SC (https://tags.tiqcdn.com/utag/cbsi/cbssportssite/prod/utag.js:53:16)'
+      - columnNumber: 86
+        lineNumber: 34
+        fileName: https://tags.tiqcdn.com/utag/cbsi/cbssportssite/prod/utag.js
+        functionName: Object.RDses
+        source: '    at Object.RDses (https://tags.tiqcdn.com/utag/cbsi/cbssportssite/prod/utag.js:34:86)'
+    type: Cookie.JS
+    location: >-
+      https://www.cbssports.com/watch/nhl/video/brad-marchand-shayne-gostisbehere-scrap-in-game-1
+  firstPartyStorage: false
+- name: userWebVitalsFlag
+  value: track
+  domain: cbssports.com
+  path: /
+  expires: 1758291431
+  size: 22
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T14:17:11.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 316752
+        lineNumber: 2
+        fileName: >-
+          https://www.cbssports.com/_next/static/chunks/pages/_app-c0c417d881d6756b.js
+        source: '    at https://www.cbssports.com/_next/static/chunks/pages/_app-c0c417d881d6756b.js:2:316752'
+      - columnNumber: 316874
+        lineNumber: 2
+        fileName: >-
+          https://www.cbssports.com/_next/static/chunks/pages/_app-c0c417d881d6756b.js
+        source: '    at https://www.cbssports.com/_next/static/chunks/pages/_app-c0c417d881d6756b.js:2:316874'
+    type: Cookie.JS
+    location: >-
+      https://www.cbssports.com/watch/nhl/video/brad-marchand-shayne-gostisbehere-scrap-in-game-1
+  firstPartyStorage: false
+- name: cwr_u
+  value: 9116a10d-0c6e-44f9-a8e7-59144338edee
+  domain: www.cbssports.com
+  path: /
+  expires: 1758291430
+  size: 41
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T14:17:10.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 52796
+        lineNumber: 2
+        fileName: https://client.rum.us-east-1.amazonaws.com/1.0.2/cwr.js
+        functionName: Z
+        source: '    at Z (https://client.rum.us-east-1.amazonaws.com/1.0.2/cwr.js:2:52796)'
+      - columnNumber: 55539
+        lineNumber: 2
+        fileName: https://client.rum.us-east-1.amazonaws.com/1.0.2/cwr.js
+        functionName: e.createOrRenewUserCookie
+        source: '    at e.createOrRenewUserCookie (https://client.rum.us-east-1.amazonaws.com/1.0.2/cwr.js:2:55539)'
+    type: Cookie.JS
+    location: >-
+      https://www.cbssports.com/watch/nhl/video/brad-marchand-shayne-gostisbehere-scrap-in-game-1
+  firstPartyStorage: false
+- name: bison_tracking
+  value: '{"userState":"non-authenticated","userType":"anon"}'
+  domain: cbssports.com
+  path: /
+  expires: 1755875830
+  size: 65
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-22T15:17:10.000Z
+  expiresDays: 2.04
+  log:
+    stack:
+      - columnNumber: 321794
+        lineNumber: 2
+        fileName: >-
+          https://www.cbssports.com/_next/static/chunks/pages/_app-c0c417d881d6756b.js
+        source: '    at https://www.cbssports.com/_next/static/chunks/pages/_app-c0c417d881d6756b.js:2:321794'
+      - columnNumber: 220490
+        lineNumber: 2
+        fileName: https://www.cbssports.com/_next/static/chunks/main-7db58d63ddf3527d.js
+        functionName: au
+        source: '    at au (https://www.cbssports.com/_next/static/chunks/main-7db58d63ddf3527d.js:2:220490)'
+    type: Cookie.JS
+    location: >-
+      https://www.cbssports.com/watch/nhl/video/brad-marchand-shayne-gostisbehere-scrap-in-game-1
+  firstPartyStorage: false
+- name: cwr_s
+  value: >-
+    eyJzZXNzaW9uSWQiOiIwMjdhZjdkOS0yNjJjLTQ3ZDktYmQ0MS1hOWE0NGQ5OTYzMzgiLCJyZWNvcmQiOmZhbHNlLCJldmVudENvdW50IjoxMywicGFnZSI6eyJwYWdlSWQiOiIvd2F0Y2gvbmhsL3ZpZGVvL2JyYWQtbWFyY2hhbmQtc2hheW5lLWdvc3Rpc2JlaGVyZS1zY3JhcC1pbi1nYW1lLTEiLCJpbnRlcmFjdGlvbiI6MCwic3RhcnQiOjE3NTU2OTk0MzA3OTd9fQ==
+  domain: www.cbssports.com
+  path: /
+  expires: 1755701231
+  size: 285
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:47:11.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 52796
+        lineNumber: 2
+        fileName: https://client.rum.us-east-1.amazonaws.com/1.0.2/cwr.js
+        functionName: Z
+        source: '    at Z (https://client.rum.us-east-1.amazonaws.com/1.0.2/cwr.js:2:52796)'
+      - columnNumber: 55421
+        lineNumber: 2
+        fileName: https://client.rum.us-east-1.amazonaws.com/1.0.2/cwr.js
+        functionName: e.createOrRenewSessionCookie
+        source: '    at e.createOrRenewSessionCookie (https://client.rum.us-east-1.amazonaws.com/1.0.2/cwr.js:2:55421)'
+    type: Cookie.JS
+    location: >-
+      https://www.cbssports.com/watch/nhl/video/brad-marchand-shayne-gostisbehere-scrap-in-game-1
+  firstPartyStorage: false
+- name: fly_device
+  value: desktop
+  domain: cbssports.com
+  path: /
+  expires: -1
+  size: 17
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: >-
+          https://www.cbssports.com/watch/nhl/video/brad-marchand-shayne-gostisbehere-scrap-in-game-1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.cbssports.com/watch/nhl/video/brad-marchand-shayne-gostisbehere-scrap-in-game-1
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: fly_geo
+  value: '{"countryCode":"gb","region":"cov","dma":"826042"}'
+  domain: cbssports.com
+  path: /
+  expires: -1
+  size: 57
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: >-
+          https://www.cbssports.com/watch/nhl/video/brad-marchand-shayne-gostisbehere-scrap-in-game-1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.cbssports.com/watch/nhl/video/brad-marchand-shayne-gostisbehere-scrap-in-game-1
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: fly_ab_uid
+  value: ce03431c-f079-4cb9-8255-8a394fe9e306
+  domain: cbssports.com
+  path: /
+  expires: -1
+  size: 46
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: >-
+          https://www.cbssports.com/watch/nhl/video/brad-marchand-shayne-gostisbehere-scrap-in-game-1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.cbssports.com/watch/nhl/video/brad-marchand-shayne-gostisbehere-scrap-in-game-1
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: randomGroup
+  value: '90'
+  domain: cbssports.com
+  path: /
+  expires: -1
+  size: 13
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 437
+        lineNumber: 103
+        fileName: https://tags.tiqcdn.com/utag/cbsi/cbssportssite/prod/utag.js
+        functionName: utag.handler.extend
+        source: '    at utag.handler.extend (https://tags.tiqcdn.com/utag/cbsi/cbssportssite/prod/utag.js:103:437)'
+      - columnNumber: 24
+        lineNumber: 76
+        fileName: https://tags.tiqcdn.com/utag/cbsi/cbssportssite/prod/utag.js
+        functionName: Object.RE
+        source: '    at Object.RE (https://tags.tiqcdn.com/utag/cbsi/cbssportssite/prod/utag.js:76:24)'
+    type: Cookie.JS
+    location: >-
+      https://www.cbssports.com/watch/nhl/video/brad-marchand-shayne-gostisbehere-scrap-in-game-1
+  firstPartyStorage: false
+- name: client_type
+  value: html5
+  domain: www.cbssports.com
+  path: /
+  expires: -1
+  size: 16
+  httpOnly: false
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 99177
+        lineNumber: 1
+        fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+        functionName: nt.setCookies
+        source: '    at nt.setCookies (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:99177)'
+      - columnNumber: 103020
+        lineNumber: 1
+        fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+        functionName: new nt
+        source: '    at new nt (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:103020)'
+    type: Cookie.JS
+    location: >-
+      https://www.cbssports.com/watch/nhl/video/brad-marchand-shayne-gostisbehere-scrap-in-game-1
+  firstPartyStorage: false
+- name: client_version
+  value: 4.7.1
+  domain: www.cbssports.com
+  path: /
+  expires: -1
+  size: 19
+  httpOnly: false
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 99177
+        lineNumber: 1
+        fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+        functionName: nt.setCookies
+        source: '    at nt.setCookies (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:99177)'
+      - columnNumber: 103020
+        lineNumber: 1
+        fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+        functionName: new nt
+        source: '    at new nt (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:103020)'
+    type: Cookie.JS
+    location: >-
+      https://www.cbssports.com/watch/nhl/video/brad-marchand-shayne-gostisbehere-scrap-in-game-1
+  firstPartyStorage: false

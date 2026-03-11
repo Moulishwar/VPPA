@@ -1,0 +1,895 @@
+- name: sp
+  domain: sp-gc.spiny.ai
+  path: /
+  value: 2e712b7a-6e18-4d28-a8ed-c81e7bdcf2b4
+  expires: 2026-08-20T11:25:07.000Z
+  log:
+    stack:
+      - fileName: https://sp-gc.spiny.ai/com.snowplowanalytics.snowplow/tp2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sp-gc.spiny.ai/com.snowplowanalytics.snowplow/tp2
+    type: Cookie.HTTP
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: opt_out
+  domain: postrelease.com
+  path: /
+  value: '1'
+  expires: 2026-08-20T11:25:06.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://jadserve.postrelease.com/t?ntv_mvi=&ntv_kv=type*collection%3Bcid*5897676%3Baid*5897676%3Bauthor*%3BcontentType*video-collection%3Bctype*video-collection%3Bprimarysection*world%3Bsections*world%3Btags*video%2Cworld%3Bneg*%3Bsearch*%3Bvidonpage*true%3Bapp*element&ntv_url=https%253A%252F%252Ftime.com%252Fcollection%252Fvideo%252F%253Fvid%253DJUqvBk9n
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://jadserve.postrelease.com/t?ntv_mvi=&ntv_kv=type*collection%3Bcid*5897676%3Baid*5897676%3Bauthor*%3BcontentType*video-collection%3Bctype*video-collection%3Bprimarysection*world%3Bsections*world%3Btags*video%2Cworld%3Bneg*%3Bsearch*%3Bvidonpage*true%3Bapp*element&ntv_url=https%253A%252F%252Ftime.com%252Fcollection%252Fvideo%252F%253Fvid%253DJUqvBk9n
+    type: Cookie.HTTP
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: id5
+  domain: id5-sync.com
+  path: /
+  value: 30280dca-be74-7f90-af77-30ee1a019fe0#1755689107116#1
+  expires: 2025-11-18T11:25:07.000Z
+  log:
+    stack:
+      - fileName: https://id5-sync.com/bounce
+        source: set in Set-Cookie HTTP response header for https://id5-sync.com/bounce
+    type: Cookie.HTTP
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: parsely_uuid
+  domain: time.com
+  path: /
+  value: undefined
+  expires: 2025-08-20T11:25:06.000Z
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/time.com/p.js?gtm_ver=3.1
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/time.com/p.js?gtm_ver=3.1:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/time.com/p.js?gtm_ver=3.1
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/time.com/p.js?gtm_ver=3.1:7:28423)'
+    type: Cookie.JS
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: _sp_id.eff1
+  value: >-
+    f7c1f759-e11f-4cd2-b04d-d5fa7b0e9b12.1755689108.1.1755689111..4ceb6789-ae17-40f2-bc06-8a3ad50fabf1..b192549d-2938-435d-a504-09f9045669a9.1755689108352.3
+  domain: time.com
+  path: /
+  expires: 1790249111.074598
+  size: 163
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:25:11.074Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 13239
+        lineNumber: 7
+        fileName: >-
+          https://cdn-ext.spiny.ai/lib/pa/tags/v1.7.13/sovereign/time/auto/dep.min.js
+        functionName: Q
+        source: '    at Q (https://cdn-ext.spiny.ai/lib/pa/tags/v1.7.13/sovereign/time/auto/dep.min.js:7:13239)'
+      - columnNumber: 28383
+        lineNumber: 7
+        fileName: >-
+          https://cdn-ext.spiny.ai/lib/pa/tags/v1.7.13/sovereign/time/auto/dep.min.js
+        functionName: nn
+        source: '    at nn (https://cdn-ext.spiny.ai/lib/pa/tags/v1.7.13/sovereign/time/auto/dep.min.js:7:28383)'
+    type: Cookie.JS
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  firstPartyStorage: false
+- name: _ketch_consent_v1_
+  value: >-
+    eyJlc3NlbnRpYWxfc2VydmljZXMiOnsic3RhdHVzIjoiZ3JhbnRlZCIsImNhbm9uaWNhbFB1cnBvc2VzIjpbImVzc2VudGlhbF9zZXJ2aWNlcyJdfX0%3D
+  domain: time.com
+  path: /
+  expires: 1790249108
+  size: 136
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:25:08.000Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 26292
+        lineNumber: 2
+        fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+        functionName: t.setCookie
+        source: '    at t.setCookie (https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:26292)'
+      - columnNumber: 113931
+        lineNumber: 2
+        fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+        source: '    at https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:113931'
+    type: Cookie.JS
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  firstPartyStorage: false
+- name: _swb
+  value: bdc85d42-cb3b-4d4b-9305-19e7e216f186
+  domain: time.com
+  path: /
+  expires: 1790249107.99616
+  size: 40
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:25:07.996Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 26292
+        lineNumber: 2
+        fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+        functionName: t.setCookie
+        source: '    at t.setCookie (https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:26292)'
+      - columnNumber: 146803
+        lineNumber: 2
+        fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+        source: '    at https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:146803'
+    type: Cookie.JS
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.2.1458746891.1755689107
+  domain: time.com
+  path: /
+  expires: 1790249107.035569
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:25:07.035Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 15
+        lineNumber: 70
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: ma
+        source: '    at ma (https://www.google-analytics.com/analytics.js:70:15)'
+    type: Cookie.JS
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  firstPartyStorage: false
+- name: _parsely_visitor
+  value: >-
+    {%22id%22:%22pid=05c68606-d4c5-468a-8f65-6fbd9cbffcd8%22%2C%22session_count%22:1%2C%22last_session_ts%22:1755689107376}
+  domain: time.com
+  path: /
+  expires: 1789853107
+  size: 135
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T21:25:07.000Z
+  expiresDays: 395.42
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/time.com/p.js?gtm_ver=3.1
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/time.com/p.js?gtm_ver=3.1:7:28147)'
+      - columnNumber: 28354
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/time.com/p.js?gtm_ver=3.1
+        functionName: n.extendExpiry
+        source: '    at n.extendExpiry (https://cdn.parsely.com/keys/time.com/p.js?gtm_ver=3.1:7:28354)'
+    type: Cookie.JS
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  firstPartyStorage: false
+- name: FCNEC
+  value: >-
+    %5B%5B%22AKsRol9z7O6fzvKxhVxsKJ_DohXMqC4weVTSByAqKw8Pvt48bor7L0L4tWFfzwPDsOj7_lHNcpe0cHknNRS20jX5j_6mTNwteZfrJNUrO82N2y1guA-qbNHcad30aCRqS2evo8GAJtN_FPmeELf26a5MpVuYUAyhxw%3D%3D%22%5D%5D
+  domain: time.com
+  path: /
+  expires: 1787225109
+  size: 191
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:25:09.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 248
+        lineNumber: 149
+        fileName: >-
+          /_/mss/boq-content-ads-contributor/_/js/k=boq-content-ads-contributor.ContributorServingResponseClientJs.en_GB.rg-TURO8Dbw.es5.O/d=1/rs=AJlcJMzMKdQ9ARduD2wn18yowYyFysjrcw/m=kernel_loader,loader_js_executable
+        functionName: _.m.set
+        source: '    at _.m.set (/_/mss/boq-content-ads-contributor/_/js/k=boq-content-ads-contributor.ContributorServingResponseClientJs.en_GB.rg-TURO8Dbw.es5.O/d=1/rs=AJlcJMzMKdQ9ARduD2wn18yowYyFysjrcw/m=kernel_loader,loader_js_executable:149:248)'
+      - columnNumber: 149
+        lineNumber: 129
+        fileName: >-
+          /_/mss/boq-content-ads-contributor/_/js/k=boq-content-ads-contributor.ContributorServingResponseClientJs.en_GB.rg-TURO8Dbw.es5.O/d=1/rs=AJlcJMzMKdQ9ARduD2wn18yowYyFysjrcw/m=kernel_loader,loader_js_executable
+        functionName: _.Cf
+        source: '    at _.Cf (/_/mss/boq-content-ads-contributor/_/js/k=boq-content-ads-contributor.ContributorServingResponseClientJs.en_GB.rg-TURO8Dbw.es5.O/d=1/rs=AJlcJMzMKdQ9ARduD2wn18yowYyFysjrcw/m=kernel_loader,loader_js_executable:129:149)'
+    type: Cookie.JS
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  firstPartyStorage: false
+- name: VISITOR_PRIVACY_METADATA
+  value: CgJHQhIEGgAgSg%3D%3D
+  domain: youtube.com
+  path: /
+  expires: 1771241108.525298
+  size: 44
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://time.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T11:25:08.525Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://www.youtube.com/iframe_api
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/iframe_api
+    type: Cookie.HTTP
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  firstPartyStorage: false
+- name: VISITOR_INFO1_LIVE
+  value: eOkn6IzHBx0
+  domain: youtube.com
+  path: /
+  expires: 1771241108.525248
+  size: 29
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://time.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T11:25:08.525Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://www.youtube.com/iframe_api
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/iframe_api
+    type: Cookie.HTTP
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  firstPartyStorage: false
+- name: __Secure-ROLLOUT_TOKEN
+  value: CL-juv7y4NywvAEQ0vbpzKOZjwMY0vbpzKOZjwM%3D
+  domain: youtube.com
+  path: /
+  expires: 1771241108.525158
+  size: 64
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://time.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T11:25:08.525Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://www.youtube.com/iframe_api
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/iframe_api
+    type: Cookie.HTTP
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  firstPartyStorage: false
+- name: _pubcid
+  value: e89c33ee-8292-485f-8465-f3d0e67ffaaa
+  domain: time.com
+  path: /
+  expires: 1771241107
+  size: 43
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T11:25:07.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  firstPartyStorage: false
+- name: _pubcid_cst
+  value: zix7LPQsHA%3D%3D
+  domain: time.com
+  path: /
+  expires: 1771241107
+  size: 27
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T11:25:07.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  firstPartyStorage: false
+- name: pbjs-unifiedid
+  value: >-
+    %7B%22TDID_LOOKUP%22%3A%22FALSE%22%2C%22TDID_CREATED_AT%22%3A%222025-08-20T11%3A25%3A07%22%7D
+  domain: time.com
+  path: /
+  expires: 1760873107
+  size: 107
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T11:25:07.000Z
+  expiresDays: 60
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  firstPartyStorage: false
+- name: pbjs-unifiedid_cst
+  value: zix7LPQsHA%3D%3D
+  domain: time.com
+  path: /
+  expires: 1760873107
+  size: 34
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T11:25:07.000Z
+  expiresDays: 60
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  firstPartyStorage: false
+- name: usprivacy
+  value: 1YYN
+  domain: time.com
+  path: /
+  expires: 1758281108
+  size: 13
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T11:25:08.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 290566
+        lineNumber: 1
+        fileName: https://cdn.ketchjs.com/plugins/v1/plugins.js
+        functionName: t.setCookie
+        source: '    at t.setCookie (https://cdn.ketchjs.com/plugins/v1/plugins.js:1:290566)'
+      - columnNumber: 45842
+        lineNumber: 1
+        fileName: https://cdn.ketchjs.com/plugins/v1/plugins.js
+        functionName: a
+        source: '    at a (https://cdn.ketchjs.com/plugins/v1/plugins.js:1:45842)'
+    type: Cookie.JS
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  firstPartyStorage: false
+- name: us_privacy
+  value: 1YYN
+  domain: time.com
+  path: /
+  expires: 1758281108
+  size: 14
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T11:25:08.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 290566
+        lineNumber: 1
+        fileName: https://cdn.ketchjs.com/plugins/v1/plugins.js
+        functionName: t.setCookie
+        source: '    at t.setCookie (https://cdn.ketchjs.com/plugins/v1/plugins.js:1:290566)'
+      - columnNumber: 45887
+        lineNumber: 1
+        fileName: https://cdn.ketchjs.com/plugins/v1/plugins.js
+        functionName: a
+        source: '    at a (https://cdn.ketchjs.com/plugins/v1/plugins.js:1:45887)'
+    type: Cookie.JS
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  firstPartyStorage: false
+- name: _swb_consent_
+  value: >-
+    eyJjb2xsZWN0ZWRBdCI6MTc1NTY4OTEwOSwiY29udGV4dCI6eyJjb25maWd1cmF0aW9uSWQiOiJkR2x0WlM5MGFXMWxYMk52YlM5d2NtOWtkV04wYVc5dUwyZGtjSEl2Wlc0dk1UYzFOVFl5TlRBd05nPT0iLCJzb3VyY2UiOiJsZWdhbEJhc2lzRGVmYXVsdCJ9LCJlbnZpcm9ubWVudENvZGUiOiJwcm9kdWN0aW9uIiwiaWRlbnRpdGllcyI6eyJzd2JfdGltZV9jb20iOiJiZGM4NWQ0Mi1jYjNiLTRkNGItOTMwNS0xOWU3ZTIxNmYxODYifSwianVyaXNkaWN0aW9uQ29kZSI6ImdkcHIiLCJwcm9wZXJ0eUNvZGUiOiJ0aW1lX2NvbSIsInB1cnBvc2VzIjp7ImVzc2VudGlhbF9zZXJ2aWNlcyI6eyJhbGxvd2VkIjoidHJ1ZSIsImxlZ2FsQmFzaXNDb2RlIjoibGVnaXRpbWF0ZWludGVyZXN0In19fQ%3D%3D
+  domain: time.com
+  path: /
+  expires: 1756293909
+  size: 541
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T11:25:09.000Z
+  expiresDays: 7
+  log:
+    stack:
+      - columnNumber: 26292
+        lineNumber: 2
+        fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+        functionName: t.setCookie
+        source: '    at t.setCookie (https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:26292)'
+      - columnNumber: 23047
+        lineNumber: 2
+        fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+        functionName: t.default.<anonymous>
+        source: '    at t.default.<anonymous> (https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:23047)'
+    type: Cookie.JS
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  firstPartyStorage: false
+- name: _gid
+  value: GA1.2.411593232.1755689107
+  domain: time.com
+  path: /
+  expires: 1755775507
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T11:25:07.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 401
+        lineNumber: 69
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: ma
+        source: '    at ma (https://www.google-analytics.com/analytics.js:69:401)'
+    type: Cookie.JS
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  firstPartyStorage: false
+- name: _sp_mis_id
+  value: jcgmfbym2fdr2ppvu2057q
+  domain: time.com
+  path: /
+  expires: 1755703514
+  size: 32
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:25:14.000Z
+  expiresDays: 0.17
+  log:
+    stack:
+      - columnNumber: 45812
+        lineNumber: 7
+        fileName: >-
+          https://cdn-ext.spiny.ai/lib/pa/tags/v1.7.13/sovereign/time/auto/dep.min.js
+        functionName: Object.o [as set]
+        source: '    at Object.o [as set] (https://cdn-ext.spiny.ai/lib/pa/tags/v1.7.13/sovereign/time/auto/dep.min.js:7:45812)'
+      - columnNumber: 44467
+        lineNumber: 1
+        fileName: >-
+          https://cdn-ext.spiny.ai/lib/pa/tags/v1.7.13/sovereign/time/auto/idep.min.js
+        functionName: Object.<anonymous>
+        source: '    at Object.<anonymous> (https://cdn-ext.spiny.ai/lib/pa/tags/v1.7.13/sovereign/time/auto/idep.min.js:1:44467)'
+    type: Cookie.JS
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  firstPartyStorage: false
+- name: sp_debug_s
+  value: 1yc46em0emetir4r1kgeu
+  domain: time.com
+  path: /
+  expires: 1755690914
+  size: 31
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:55:14.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 45812
+        lineNumber: 7
+        fileName: >-
+          https://cdn-ext.spiny.ai/lib/pa/tags/v1.7.13/sovereign/time/auto/dep.min.js
+        functionName: Object.o [as set]
+        source: '    at Object.o [as set] (https://cdn-ext.spiny.ai/lib/pa/tags/v1.7.13/sovereign/time/auto/dep.min.js:7:45812)'
+      - columnNumber: 44467
+        lineNumber: 1
+        fileName: >-
+          https://cdn-ext.spiny.ai/lib/pa/tags/v1.7.13/sovereign/time/auto/idep.min.js
+        functionName: Object.<anonymous>
+        source: '    at Object.<anonymous> (https://cdn-ext.spiny.ai/lib/pa/tags/v1.7.13/sovereign/time/auto/idep.min.js:1:44467)'
+    type: Cookie.JS
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  firstPartyStorage: false
+- name: _sp_ses.eff1
+  value: '*'
+  domain: time.com
+  path: /
+  expires: 1755690911
+  size: 13
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:55:11.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 13239
+        lineNumber: 7
+        fileName: >-
+          https://cdn-ext.spiny.ai/lib/pa/tags/v1.7.13/sovereign/time/auto/dep.min.js
+        functionName: Q
+        source: '    at Q (https://cdn-ext.spiny.ai/lib/pa/tags/v1.7.13/sovereign/time/auto/dep.min.js:7:13239)'
+      - columnNumber: 28383
+        lineNumber: 7
+        fileName: >-
+          https://cdn-ext.spiny.ai/lib/pa/tags/v1.7.13/sovereign/time/auto/dep.min.js
+        functionName: nn
+        source: '    at nn (https://cdn-ext.spiny.ai/lib/pa/tags/v1.7.13/sovereign/time/auto/dep.min.js:7:28383)'
+    type: Cookie.JS
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  firstPartyStorage: false
+- name: _parsely_session
+  value: >-
+    {%22sid%22:1%2C%22surl%22:%22https://time.com/collection/video/?vid=JUqvBk9n%22%2C%22sref%22:%22%22%2C%22sts%22:1755689107376%2C%22slts%22:0}
+  domain: time.com
+  path: /
+  expires: 1755690907
+  size: 157
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:55:07.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/time.com/p.js?gtm_ver=3.1
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/time.com/p.js?gtm_ver=3.1:7:28147)'
+      - columnNumber: 28354
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/time.com/p.js?gtm_ver=3.1
+        functionName: n.extendExpiry
+        source: '    at n.extendExpiry (https://cdn.parsely.com/keys/time.com/p.js?gtm_ver=3.1:7:28354)'
+    type: Cookie.JS
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  firstPartyStorage: false
+- name: lux_uid
+  value: '175568910654344197'
+  domain: time.com
+  path: /
+  expires: 1755690906.547477
+  size: 25
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:55:06.547Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 26982
+        lineNumber: 1
+        fileName: https://cdn.speedcurve.com/js/lux.js?id=4265275546
+        source: '    at https://cdn.speedcurve.com/js/lux.js?id=4265275546:1:26982'
+      - columnNumber: 27118
+        lineNumber: 1
+        fileName: https://cdn.speedcurve.com/js/lux.js?id=4265275546
+        functionName: Ce
+        source: '    at Ce (https://cdn.speedcurve.com/js/lux.js?id=4265275546:1:27118)'
+    type: Cookie.JS
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  firstPartyStorage: false
+- name: YSC
+  value: DNxhmfN9vuk
+  domain: youtube.com
+  path: /
+  expires: -1
+  size: 14
+  httpOnly: true
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://time.com
+    hasCrossSiteAncestor: true
+  log:
+    stack:
+      - fileName: https://www.youtube.com/iframe_api
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/iframe_api
+    type: Cookie.HTTP
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  firstPartyStorage: false
+- name: cookies.js_dtest
+  domain: time.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/time.com/p.js?gtm_ver=3.1
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/time.com/p.js?gtm_ver=3.1:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/time.com/p.js?gtm_ver=3.1
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/time.com/p.js?gtm_ver=3.1:7:28423)'
+    type: Cookie.JS
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  session: true
+  firstPartyStorage: false
+- name: _gd1755689107639_sharedId
+  domain: time.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  session: true
+  firstPartyStorage: false
+- name: _gd1755689107639_sharedId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  session: true
+  firstPartyStorage: false
+- name: _gd1755689107667_sharedId
+  domain: time.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  session: true
+  firstPartyStorage: false
+- name: _gd1755689107667_sharedId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  session: true
+  firstPartyStorage: false
+- name: _sp_root_domain_test_1755689108337
+  domain: time.com
+  path: /
+  value: _test_value_1755689108337
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 13239
+        lineNumber: 7
+        fileName: >-
+          https://cdn-ext.spiny.ai/lib/pa/tags/v1.7.13/sovereign/time/auto/dep.min.js
+        functionName: Q
+        source: '    at Q (https://cdn-ext.spiny.ai/lib/pa/tags/v1.7.13/sovereign/time/auto/dep.min.js:7:13239)'
+      - columnNumber: 25615
+        lineNumber: 7
+        fileName: >-
+          https://cdn-ext.spiny.ai/lib/pa/tags/v1.7.13/sovereign/time/auto/dep.min.js
+        source: '    at https://cdn-ext.spiny.ai/lib/pa/tags/v1.7.13/sovereign/time/auto/dep.min.js:7:25615'
+    type: Cookie.JS
+    location: https://time.com/collection/video/?vid=JUqvBk9n
+  session: true
+  firstPartyStorage: false

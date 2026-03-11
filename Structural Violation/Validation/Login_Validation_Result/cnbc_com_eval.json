@@ -1,0 +1,178 @@
+{
+  "url": "https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html",
+  "site_name": "cnbc_com",
+  "analysis_timestamp": "2025-08-20T15:18:27.395092",
+  "tracking_domains": {
+    "detected_domains": 24,
+    "wec_domains": 14,
+    "overlap": 10,
+    "detected_unique": 14,
+    "wec_unique": 4,
+    "overlap_rate": 35.714285714285715,
+    "detected_overlap": 41.66666666666667,
+    "wec_overlap": 71.42857142857143,
+    "coverage_score": 58.333333333333336,
+    "missing_rate": 28.57142857142857,
+    "overlap_domains": [
+      "vtrk.doubleverify.com",
+      "dpm.demdex.net",
+      "comcluster.cxense.com",
+      "geolocation.onetrust.com",
+      "sb.scorecardresearch.com",
+      "cdn.cxense.com",
+      "c2.piano.io",
+      "id.cxense.com",
+      "cdn.cookielaw.org",
+      "p1cluster.cxense.com"
+    ],
+    "detected_unique_domains": [
+      "dashboard.tinypass.com",
+      "config.aps.amazon-adsystem.com",
+      "www.gstatic.com",
+      "cdn.tinypass.com",
+      "sp.auth.adobe.com",
+      "buy.tinypass.com",
+      "pagead2.googlesyndication.com",
+      "securepubads.g.doubleclick.net",
+      "c.amazon-adsystem.com",
+      "entitlement.auth.adobe.com",
+      "www.google.com",
+      "micro.rubiconproject.com",
+      "pub.doubleverify.com",
+      "fonts.gstatic.com"
+    ],
+    "wec_unique_domains": [
+      "assets.adobedtm.com",
+      "www.nbcudigitaladops.com",
+      "prd.jwpltx.com",
+      "www.cnbc.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 25,
+    "wec_cookies": 28,
+    "overlap": 18,
+    "detected_unique": 7,
+    "wec_unique": 10,
+    "overlap_rate": 51.42857142857142,
+    "detected_overlap": 72.0,
+    "wec_overlap": 64.28571428571429,
+    "coverage_score": 28.000000000000004,
+    "missing_rate": 35.714285714285715,
+    "overlap_cookies": [
+      "__pat",
+      "test",
+      "__pvi",
+      "client_type",
+      "adops_master_kvs",
+      "_pcid",
+      "_pctx",
+      "OptanonConsent",
+      "cX_P",
+      "xbc",
+      "__tbc",
+      "client_version",
+      "usprivacy",
+      "BI_UI_RVAffiliateDocID",
+      "cX_G",
+      "_cookie_test",
+      "_dd_s",
+      "cookietest"
+    ],
+    "detected_unique_cookies": [
+      "userId",
+      "userSession",
+      "bedrocktrk",
+      "dd_cookie_test_46af1eb9-51a8-4aa1-97d4-c5f5f3d642c3",
+      "dsToken",
+      "userEmail",
+      "accessToken"
+    ],
+    "wec_unique_cookies": [
+      "AWSALB",
+      "akaas_CNBC_Audience_Segmentation",
+      "dd_cookie_test_4653d39c-2c33-4554-b6ca-5fb2156cda6d",
+      "mps_saved_location",
+      "adEdition",
+      "region",
+      "geoEdition",
+      "sess-id",
+      "AWSALBCORS",
+      "gckp"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 29,
+    "wec_storage": 30,
+    "overlap": 28,
+    "detected_unique": 1,
+    "wec_unique": 2,
+    "overlap_rate": 90.32258064516128,
+    "detected_overlap": 96.55172413793103,
+    "wec_overlap": 93.33333333333333,
+    "coverage_score": 3.4482758620689653,
+    "missing_rate": 6.666666666666667,
+    "overlap_storage": [
+      "regCode",
+      "BIConsole.uni_streamsense",
+      "BIConsole.bte_video_to_parsely",
+      "accessToken",
+      "BIConsole.watchlist",
+      "applicationRegistration",
+      "_cX_lastP1Time",
+      "BIConsole.loadMore",
+      "entitlementToken",
+      "__tp-gaAccount",
+      "BIConsole.market_banners_adobe",
+      "BIConsole.BTE",
+      "BIConsole.waitForObjAvailable",
+      "BIConsole.$t",
+      "BIConsole.Affiliate Links",
+      "canWrite",
+      "BIConsole.uni_jw",
+      "BIConsole.Nielsen DCR",
+      "BIConsole.uni_heartbeat",
+      "BIConsole.scroll linkcall",
+      "BIConsole.uni_core",
+      "BIConsole.OneTrust Init",
+      "BIConsole.uni_mparticle",
+      "_ls_ttl",
+      "BIConsole.ADB VisitorAPI",
+      "storageVersion",
+      "BIConsole.zephr",
+      "_cX_atfr"
+    ],
+    "detected_unique_storage": [
+      "_cX_check"
+    ],
+    "wec_unique_storage": [
+      "jwplayerLocalId",
+      "jwplayer.bandwidthEstimate"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 708,
+      "earliest_timestamp": 1755122815309,
+      "latest_timestamp": 1755122930098
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 41.66666666666667,
+    "tracking_coverage": 58.333333333333336,
+    "tracking_missing": 28.57142857142857,
+    "cookie_overlap": 72.0,
+    "cookie_coverage": 28.000000000000004,
+    "cookie_missing": 35.714285714285715,
+    "storage_overlap": 96.55172413793103,
+    "storage_coverage": 3.4482758620689653,
+    "storage_missing": 6.666666666666667,
+    "total_overlap_rate": 70.0727969348659,
+    "total_coverage_rate": 29.927203065134105,
+    "total_missing_rate": 23.65079365079365
+  }
+}

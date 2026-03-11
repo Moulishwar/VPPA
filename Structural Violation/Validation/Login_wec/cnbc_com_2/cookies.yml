@@ -1,0 +1,983 @@
+- name: _pctx
+  domain: cdn.cxense.com
+  path: /
+  value: '%7Bu%7DN4IgrgzgpgThIC4B2YA2qA05owMoBcBDfSREQpAeyRCwgEt8oBJAE0RXQF8g'
+  expires: 2026-09-19T14:18:41.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 27191
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: v
+        source: '    at v (https://cdn.cxense.com/cx.js:6:27191)'
+    type: Cookie.JS
+    location: https://www.cnbc.com
+  expiresDays: 395
+  session: false
+  firstPartyStorage: false
+- name: gckp
+  domain: cxense.com
+  path: /
+  value: 1ajajpqwo8m9g171mhnj6edlpq
+  expires: 2026-08-20T14:18:41.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://id.cxense.com/public/user/id?json=%7B%22identities%22%3A%5B%7B%22type%22%3A%22ckp%22%2C%22id%22%3A%22mek25vumraagdpfx%22%7D%2C%7B%22type%22%3A%22lst%22%2C%22id%22%3A%221q7wvlid3n9xf22qrefaiyx5f6%22%7D%2C%7B%22type%22%3A%22cst%22%2C%22id%22%3A%221q7wvlid3n9xf22qrefaiyx5f6%22%7D%5D%7D&callback=cXJsonpCB1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://id.cxense.com/public/user/id?json=%7B%22identities%22%3A%5B%7B%22type%22%3A%22ckp%22%2C%22id%22%3A%22mek25vumraagdpfx%22%7D%2C%7B%22type%22%3A%22lst%22%2C%22id%22%3A%221q7wvlid3n9xf22qrefaiyx5f6%22%7D%2C%7B%22type%22%3A%22cst%22%2C%22id%22%3A%221q7wvlid3n9xf22qrefaiyx5f6%22%7D%5D%7D&callback=cXJsonpCB1
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: AWSALB
+  domain: webql-redesign.cnbcfm.com
+  path: /
+  value: >-
+    GRQ5VlCNMajlvfNyfZxOT+BYmeD0x1gQ53pN5DOiCPY4AEYQ7FyO7fLl5R5uSP1tjjbUNq9exKAKrN8wquAv/FsuM3dw4RUrDZXAI3YLi7usa5LGWj4pvaKOd6ov
+  expires: 2025-08-27T14:18:40.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://webql-redesign.cnbcfm.com/graphql?variables=%7B%22id%22%3A108156613%2C%22count%22%3A6%2C%22url%22%3A%22https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F06%2F10%2Fwhy-elon-musk-opposes-trumps-bill.html%22%7D&extensions=%7B%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%2264c81c89950b02d44799d12f46c5c5adca791f775141e49bad44b6e3584a2498%22%7D%7D
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://webql-redesign.cnbcfm.com/graphql?variables=%7B%22id%22%3A108156613%2C%22count%22%3A6%2C%22url%22%3A%22https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F06%2F10%2Fwhy-elon-musk-opposes-trumps-bill.html%22%7D&extensions=%7B%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%2264c81c89950b02d44799d12f46c5c5adca791f775141e49bad44b6e3584a2498%22%7D%7D
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: AWSALBCORS
+  domain: webql-redesign.cnbcfm.com
+  path: /
+  value: >-
+    GRQ5VlCNMajlvfNyfZxOT+BYmeD0x1gQ53pN5DOiCPY4AEYQ7FyO7fLl5R5uSP1tjjbUNq9exKAKrN8wquAv/FsuM3dw4RUrDZXAI3YLi7usa5LGWj4pvaKOd6ov
+  expires: 2025-08-27T14:18:40.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://webql-redesign.cnbcfm.com/graphql?variables=%7B%22id%22%3A108156613%2C%22count%22%3A6%2C%22url%22%3A%22https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F06%2F10%2Fwhy-elon-musk-opposes-trumps-bill.html%22%7D&extensions=%7B%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%2264c81c89950b02d44799d12f46c5c5adca791f775141e49bad44b6e3584a2498%22%7D%7D
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://webql-redesign.cnbcfm.com/graphql?variables=%7B%22id%22%3A108156613%2C%22count%22%3A6%2C%22url%22%3A%22https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F06%2F10%2Fwhy-elon-musk-opposes-trumps-bill.html%22%7D&extensions=%7B%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%2264c81c89950b02d44799d12f46c5c5adca791f775141e49bad44b6e3584a2498%22%7D%7D
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: AWSALB
+  domain: geo.cnbc.com
+  path: /
+  value: >-
+    JytIcgW0UsrhFcZgGrMQ3Jc3N+/YcbGJ/fqfQ961ekwWrTFpxj4FpnViDf+ZMS6GOOtLT0wiJcyiLJqOBobVWUvKHvbpkQ3in43XQnR91lKMDfFva1AaqOgbPAsW
+  expires: 2025-08-27T14:18:39.000Z
+  log:
+    stack:
+      - fileName: https://geo.cnbc.com/info/
+        source: set in Set-Cookie HTTP response header for https://geo.cnbc.com/info/
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: AWSALBCORS
+  domain: geo.cnbc.com
+  path: /
+  value: >-
+    JytIcgW0UsrhFcZgGrMQ3Jc3N+/YcbGJ/fqfQ961ekwWrTFpxj4FpnViDf+ZMS6GOOtLT0wiJcyiLJqOBobVWUvKHvbpkQ3in43XQnR91lKMDfFva1AaqOgbPAsW
+  expires: 2025-08-27T14:18:39.000Z
+  log:
+    stack:
+      - fileName: https://geo.cnbc.com/info/
+        source: set in Set-Cookie HTTP response header for https://geo.cnbc.com/info/
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: AWSALB
+  domain: sp.auth.adobe.com
+  path: /
+  value: >-
+    S8gYSDZhDCoVzl1v6pZhSIMg7UELaOFy6OEkqTrt6JChjlnVi6xOwfSfCYz/GCxlgK2EO9Bdg7zjzkOQ2jVjmYkN+FFd6wJWPRuKhJCWWmhbhr2R/zUGsiB6YtnB
+  expires: 2025-08-27T14:18:39.000Z
+  log:
+    stack:
+      - fileName: https://sp.auth.adobe.com/adobe-services/config/cnbc
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sp.auth.adobe.com/adobe-services/config/cnbc
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: AWSALBCORS
+  domain: sp.auth.adobe.com
+  path: /
+  value: >-
+    S8gYSDZhDCoVzl1v6pZhSIMg7UELaOFy6OEkqTrt6JChjlnVi6xOwfSfCYz/GCxlgK2EO9Bdg7zjzkOQ2jVjmYkN+FFd6wJWPRuKhJCWWmhbhr2R/zUGsiB6YtnB
+  expires: 2025-08-27T14:18:39.000Z
+  log:
+    stack:
+      - fileName: https://sp.auth.adobe.com/adobe-services/config/cnbc
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sp.auth.adobe.com/adobe-services/config/cnbc
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: adEdition
+  domain: mps.cnbc.com
+  path: /request/page/json/params
+  value: uk
+  expires: 2025-08-21T14:18:39.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://mps.cnbc.com/request/page/json/params/?CALLBACK=mpsCallback&cat=CNBC%20TV%7CDigital%20Original%7CMarkets%20and%20Politics%20Digital%20Original%20Video&id=108156613&slug=Why%20Elon%20Musk%20turned%20against%20Trump%E2%80%99s%20%245%20trillion%20mega%20tax%20and%20spending%20bill&type=cnbcvideo&title=Why%20Elon%20Musk%20turned%20against%20Trump%E2%80%99s%20%245%20trillion%20mega%20tax%20and%20spending%20bill&headline=Trump%E2%80%99s%20mega%20tax%20and%20spending%20bill%20faces%20pushback%20from%20fiscal%20hawks%2C%20Musk&pubdate=1749568681&adunits=Top%20Banner%7CBox%20Rail%7CBox%20Inline%7CLogo%7CMid%20Responsive%7CCountdown%20Clock%7CSponsor%20Logo%7CNative%20Ultra%20Dense%7CNative%20Three%20Up%7CNative%20Ticker%7CBox%20Search&dateline=1749568681&nid=108156613&site=cnbc-web&content_id=108156613&path=%2Fid%2F108156613&cag%5Btemplate%5D=CNBC%20VideoDetail&is_sponsored=0&is_premium=0&cag%5Bsource%5D=CNBC%20US%20Source&cag%5Bbrand%5D=cnbc&cag%5Bcreator%5D=Emily%20Wilkins%7CLindsey%20Jacobson%7CAndrea%20Miller&cag%5Bteam%5D=Markets%20and%20Politics%20Digital%20Original%20Video%20%7CCNBC%20Digital%20Original%20Video%20&cag%5Bsection%5D=Markets%20and%20Politics%20Digital%20Original%20Video&cag%5Btags%5D=Government%20taxation%20and%20revenue%7CEconomy%7CNeutral%7CPolitics&cag%5Badditional_sections%5D=CNBC%20Digital%20Original%20Video%7CUS%20Economy%7CTaxes%7CPolitics%7CWealth&subtype=original_show&cag%5BdatePublished%5D=1749568681&cag%5BdateLastPublished%5D=1749568681&cag%5BdateFirstPublished%5D=1749568681&NOLOAD=mpstools&USE_OVERLAY=0&IRSOURCE=false&ASYNC=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://mps.cnbc.com/request/page/json/params/?CALLBACK=mpsCallback&cat=CNBC%20TV%7CDigital%20Original%7CMarkets%20and%20Politics%20Digital%20Original%20Video&id=108156613&slug=Why%20Elon%20Musk%20turned%20against%20Trump%E2%80%99s%20%245%20trillion%20mega%20tax%20and%20spending%20bill&type=cnbcvideo&title=Why%20Elon%20Musk%20turned%20against%20Trump%E2%80%99s%20%245%20trillion%20mega%20tax%20and%20spending%20bill&headline=Trump%E2%80%99s%20mega%20tax%20and%20spending%20bill%20faces%20pushback%20from%20fiscal%20hawks%2C%20Musk&pubdate=1749568681&adunits=Top%20Banner%7CBox%20Rail%7CBox%20Inline%7CLogo%7CMid%20Responsive%7CCountdown%20Clock%7CSponsor%20Logo%7CNative%20Ultra%20Dense%7CNative%20Three%20Up%7CNative%20Ticker%7CBox%20Search&dateline=1749568681&nid=108156613&site=cnbc-web&content_id=108156613&path=%2Fid%2F108156613&cag%5Btemplate%5D=CNBC%20VideoDetail&is_sponsored=0&is_premium=0&cag%5Bsource%5D=CNBC%20US%20Source&cag%5Bbrand%5D=cnbc&cag%5Bcreator%5D=Emily%20Wilkins%7CLindsey%20Jacobson%7CAndrea%20Miller&cag%5Bteam%5D=Markets%20and%20Politics%20Digital%20Original%20Video%20%7CCNBC%20Digital%20Original%20Video%20&cag%5Bsection%5D=Markets%20and%20Politics%20Digital%20Original%20Video&cag%5Btags%5D=Government%20taxation%20and%20revenue%7CEconomy%7CNeutral%7CPolitics&cag%5Badditional_sections%5D=CNBC%20Digital%20Original%20Video%7CUS%20Economy%7CTaxes%7CPolitics%7CWealth&subtype=original_show&cag%5BdatePublished%5D=1749568681&cag%5BdateLastPublished%5D=1749568681&cag%5BdateFirstPublished%5D=1749568681&NOLOAD=mpstools&USE_OVERLAY=0&IRSOURCE=false&ASYNC=1
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  expiresDays: 1
+  session: false
+  firstPartyStorage: false
+- name: geoEdition
+  domain: mps.cnbc.com
+  path: /request/page/json/params
+  value: uk
+  expires: 2025-08-21T14:18:39.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://mps.cnbc.com/request/page/json/params/?CALLBACK=mpsCallback&cat=CNBC%20TV%7CDigital%20Original%7CMarkets%20and%20Politics%20Digital%20Original%20Video&id=108156613&slug=Why%20Elon%20Musk%20turned%20against%20Trump%E2%80%99s%20%245%20trillion%20mega%20tax%20and%20spending%20bill&type=cnbcvideo&title=Why%20Elon%20Musk%20turned%20against%20Trump%E2%80%99s%20%245%20trillion%20mega%20tax%20and%20spending%20bill&headline=Trump%E2%80%99s%20mega%20tax%20and%20spending%20bill%20faces%20pushback%20from%20fiscal%20hawks%2C%20Musk&pubdate=1749568681&adunits=Top%20Banner%7CBox%20Rail%7CBox%20Inline%7CLogo%7CMid%20Responsive%7CCountdown%20Clock%7CSponsor%20Logo%7CNative%20Ultra%20Dense%7CNative%20Three%20Up%7CNative%20Ticker%7CBox%20Search&dateline=1749568681&nid=108156613&site=cnbc-web&content_id=108156613&path=%2Fid%2F108156613&cag%5Btemplate%5D=CNBC%20VideoDetail&is_sponsored=0&is_premium=0&cag%5Bsource%5D=CNBC%20US%20Source&cag%5Bbrand%5D=cnbc&cag%5Bcreator%5D=Emily%20Wilkins%7CLindsey%20Jacobson%7CAndrea%20Miller&cag%5Bteam%5D=Markets%20and%20Politics%20Digital%20Original%20Video%20%7CCNBC%20Digital%20Original%20Video%20&cag%5Bsection%5D=Markets%20and%20Politics%20Digital%20Original%20Video&cag%5Btags%5D=Government%20taxation%20and%20revenue%7CEconomy%7CNeutral%7CPolitics&cag%5Badditional_sections%5D=CNBC%20Digital%20Original%20Video%7CUS%20Economy%7CTaxes%7CPolitics%7CWealth&subtype=original_show&cag%5BdatePublished%5D=1749568681&cag%5BdateLastPublished%5D=1749568681&cag%5BdateFirstPublished%5D=1749568681&NOLOAD=mpstools&USE_OVERLAY=0&IRSOURCE=false&ASYNC=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://mps.cnbc.com/request/page/json/params/?CALLBACK=mpsCallback&cat=CNBC%20TV%7CDigital%20Original%7CMarkets%20and%20Politics%20Digital%20Original%20Video&id=108156613&slug=Why%20Elon%20Musk%20turned%20against%20Trump%E2%80%99s%20%245%20trillion%20mega%20tax%20and%20spending%20bill&type=cnbcvideo&title=Why%20Elon%20Musk%20turned%20against%20Trump%E2%80%99s%20%245%20trillion%20mega%20tax%20and%20spending%20bill&headline=Trump%E2%80%99s%20mega%20tax%20and%20spending%20bill%20faces%20pushback%20from%20fiscal%20hawks%2C%20Musk&pubdate=1749568681&adunits=Top%20Banner%7CBox%20Rail%7CBox%20Inline%7CLogo%7CMid%20Responsive%7CCountdown%20Clock%7CSponsor%20Logo%7CNative%20Ultra%20Dense%7CNative%20Three%20Up%7CNative%20Ticker%7CBox%20Search&dateline=1749568681&nid=108156613&site=cnbc-web&content_id=108156613&path=%2Fid%2F108156613&cag%5Btemplate%5D=CNBC%20VideoDetail&is_sponsored=0&is_premium=0&cag%5Bsource%5D=CNBC%20US%20Source&cag%5Bbrand%5D=cnbc&cag%5Bcreator%5D=Emily%20Wilkins%7CLindsey%20Jacobson%7CAndrea%20Miller&cag%5Bteam%5D=Markets%20and%20Politics%20Digital%20Original%20Video%20%7CCNBC%20Digital%20Original%20Video%20&cag%5Bsection%5D=Markets%20and%20Politics%20Digital%20Original%20Video&cag%5Btags%5D=Government%20taxation%20and%20revenue%7CEconomy%7CNeutral%7CPolitics&cag%5Badditional_sections%5D=CNBC%20Digital%20Original%20Video%7CUS%20Economy%7CTaxes%7CPolitics%7CWealth&subtype=original_show&cag%5BdatePublished%5D=1749568681&cag%5BdateLastPublished%5D=1749568681&cag%5BdateFirstPublished%5D=1749568681&NOLOAD=mpstools&USE_OVERLAY=0&IRSOURCE=false&ASYNC=1
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  expiresDays: 1
+  session: false
+  firstPartyStorage: false
+- name: dd_cookie_test_1d467960-6f7a-401e-97cb-9f9f631a5122
+  domain: www.cnbc.com
+  path: /
+  value: test
+  expires: 2025-08-20T14:19:38.000Z
+  log:
+    stack:
+      - columnNumber: 2322
+        lineNumber: 2
+        fileName: https://static-redesign.cnbcfm.com/dist/main-fedd9f33017e7c181ba0.js
+        functionName: l
+        source: '    at l (https://static-redesign.cnbcfm.com/dist/main-fedd9f33017e7c181ba0.js:2:2322)'
+      - columnNumber: 2694
+        lineNumber: 2
+        fileName: https://static-redesign.cnbcfm.com/dist/main-fedd9f33017e7c181ba0.js
+        functionName: h
+        source: '    at h (https://static-redesign.cnbcfm.com/dist/main-fedd9f33017e7c181ba0.js:2:2694)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: cxense.com
+  path: /
+  value: mek25wlril8v2
+  expires: 2025-08-20T14:19:11.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: https://www.cnbc.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: cdn.cxense.com
+  path: /
+  value: mek25wlril8v2
+  expires: 2025-08-20T14:19:11.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: https://www.cnbc.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: com
+  path: /
+  value: mek25vtfpu2otb
+  expires: 2025-08-20T14:19:10.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: cnbc.com
+  path: /
+  value: mek25vtfpu2otb
+  expires: 2025-08-20T14:19:10.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: xbc
+  value: '%7Bkpex%7D0QWiEV_4nWDiYC17xAEzlYVVQX6jXggFGTdHBGOMePg'
+  domain: cnbc.com
+  path: /
+  expires: 1790259520.561033
+  size: 56
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:18:40.561Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  firstPartyStorage: false
+- name: __tbc
+  value: '%7Bkpex%7DfaeOps8-_zLpfBJyn71q5pRxRlaQyqRoyrGkTE0DVEDJsfCktGHQ5oSCzxVt1YIE'
+  domain: cnbc.com
+  path: /
+  expires: 1790259520.555657
+  size: 79
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:18:40.555Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  firstPartyStorage: false
+- name: cX_G
+  value: cx%3A1gtqtqnyuxw8x2atq5mei55n5p%3A23czoxcm1msmz
+  domain: cnbc.com
+  path: /
+  expires: 1789827521
+  size: 51
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:18:41.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 52354
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.set
+        source: '    at Object.set (https://cdn.cxense.com/cx.js:6:52354)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  firstPartyStorage: false
+- name: _pctx
+  value: >-
+    %7Bu%7DN4IgrgzgpgThIC4B2YA2qA05owMoBcBDfSREQpAeyRCwgEt8oBJAEzIEYOAWABgA4AzPwBMg7iP68A7LwHSAnCAC%2BQA
+  domain: cnbc.com
+  path: /
+  expires: 1789827520
+  size: 105
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:18:40.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 61388
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: f
+        source: '    at f (https://cdn.tinypass.com/api/tinypass.min.js:1:61388)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  firstPartyStorage: false
+- name: _pcid
+  value: '%7B%22browserId%22%3A%22mek25vumraagdpfx%22%7D'
+  domain: cnbc.com
+  path: /
+  expires: 1789827520
+  size: 51
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:18:40.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 61388
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: f
+        source: '    at f (https://cdn.tinypass.com/api/tinypass.min.js:1:61388)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  firstPartyStorage: false
+- name: cX_P
+  value: mek25vumraagdpfx
+  domain: cnbc.com
+  path: /
+  expires: 1789827520
+  size: 20
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:18:40.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 52354
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.set
+        source: '    at Object.set (https://cdn.cxense.com/cx.js:6:52354)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  firstPartyStorage: false
+- name: usprivacy
+  value: 1---
+  domain: www.cnbc.com
+  path: /
+  expires: 1787235517
+  size: 13
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:18:37.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 20
+        lineNumber: 144
+        fileName: https://cdn.cookielaw.org/opt-out/otCCPAiab.js
+        functionName: createCookie
+        source: '    at createCookie (https://cdn.cookielaw.org/opt-out/otCCPAiab.js:144:20)'
+      - columnNumber: 4
+        lineNumber: 203
+        fileName: https://cdn.cookielaw.org/opt-out/otCCPAiab.js
+        functionName: Object.createPrivacyCookie [as create]
+        source: '    at Object.createPrivacyCookie [as create] (https://cdn.cookielaw.org/opt-out/otCCPAiab.js:203:4)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  firstPartyStorage: false
+- name: OptanonConsent
+  value: >-
+    isGpcEnabled=0&datestamp=Wed+Aug+20+2025+15%3A18%3A38+GMT%2B0100+(British+Summer+Time)&version=202309.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=86348fed-52a1-43a4-8339-21b12e390a5b&interactionCount=0&landingPath=https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F06%2F10%2Fwhy-elon-musk-opposes-trumps-bill.html&groups=1%3A1%2CUSP%3A1%2COOF%3A1%2C4%3A0%2C7%3A0%2C6%3A0%2CV2STACK42%3A0
+  domain: cnbc.com
+  path: /
+  expires: 1771251518
+  size: 405
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T14:18:38.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 21322
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js
+        functionName: Ht.setCookie
+        source: '    at Ht.setCookie (https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js:7:21322)'
+      - columnNumber: 19618
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js
+        functionName: Ht.writeCookieParam
+        source: '    at Ht.writeCookieParam (https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js:7:19618)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  firstPartyStorage: false
+- name: region
+  value: WORLD
+  domain: cnbc.com
+  path: /
+  expires: 1763475516.219884
+  size: 11
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T14:18:36.219Z
+  expiresDays: 90
+  log:
+    stack:
+      - fileName: >-
+          https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: adops_master_kvs
+  value: ''
+  domain: www.cnbc.com
+  path: /
+  expires: 1760883520
+  size: 16
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T14:18:40.000Z
+  expiresDays: 60
+  firstPartyStorage: false
+- name: __pat
+  value: '-14400000'
+  domain: cnbc.com
+  path: /
+  expires: 1758291520
+  size: 14
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T14:18:40.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  firstPartyStorage: false
+- name: akaas_CNBC_Audience_Segmentation
+  value: 1758291515~rv=58~id=4ea09259832c87bcba09f040d13917b4
+  domain: www.cnbc.com
+  path: /
+  expires: 1758291516.220066
+  size: 84
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T14:18:36.220Z
+  expiresDays: 30
+  log:
+    stack:
+      - fileName: >-
+          https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: AWSALBCORS
+  value: >-
+    P46o0U7iXSQA7cSecQNquhdYelyXgjU8LELy+x2t2pQ4ljrlGxvrXAiKAJvL5g1nx7txGI1I3nYAX6LWpxIZDku27OYLeQa0jlKHg7ED+qUiKR5UAhqSE+wquUeY
+  domain: www.cnbc.com
+  path: /
+  expires: 1756304318.49625
+  size: 134
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T14:18:38.496Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: https://www.cnbc.com/blaize/datalayer
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.cnbc.com/blaize/datalayer
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  firstPartyStorage: false
+- name: AWSALB
+  value: >-
+    P46o0U7iXSQA7cSecQNquhdYelyXgjU8LELy+x2t2pQ4ljrlGxvrXAiKAJvL5g1nx7txGI1I3nYAX6LWpxIZDku27OYLeQa0jlKHg7ED+qUiKR5UAhqSE+wquUeY
+  domain: www.cnbc.com
+  path: /
+  expires: 1756304318.496084
+  size: 130
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T14:18:38.496Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: https://www.cnbc.com/blaize/datalayer
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.cnbc.com/blaize/datalayer
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  firstPartyStorage: false
+- name: __pvi
+  value: >-
+    eyJpZCI6InYtbWVrMjV2dXVueTFrNzdxMiIsImRvbWFpbiI6Ii5jbmJjLmNvbSIsInRpbWUiOjE3NTU2OTk1MjA1NTl9
+  domain: cnbc.com
+  path: /
+  expires: 1755785920
+  size: 97
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:18:40.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  firstPartyStorage: false
+- name: geoEdition
+  value: uk
+  domain: mps.cnbc.com
+  path: /fetch/ext
+  expires: 1755785919.196056
+  size: 12
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:18:39.196Z
+  expiresDays: 1
+  log:
+    stack:
+      - fileName: https://mps.cnbc.com/fetch/ext/load-cnbc-web.js?nowrite=2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://mps.cnbc.com/fetch/ext/load-cnbc-web.js?nowrite=2
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  firstPartyStorage: false
+- name: adEdition
+  value: uk
+  domain: mps.cnbc.com
+  path: /fetch/ext
+  expires: 1755785919.195846
+  size: 11
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:18:39.195Z
+  expiresDays: 1
+  log:
+    stack:
+      - fileName: https://mps.cnbc.com/fetch/ext/load-cnbc-web.js?nowrite=2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://mps.cnbc.com/fetch/ext/load-cnbc-web.js?nowrite=2
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  firstPartyStorage: false
+- name: BI_UI_RVAffiliateDocID
+  value: '108156613'
+  domain: www.cnbc.com
+  path: /
+  expires: 1755701319
+  size: 31
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:48:39.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 25
+        lineNumber: 53
+        functionName: Object.write
+        source: '    at Object.write (<anonymous>:53:25)'
+      - columnNumber: 31
+        lineNumber: 86
+        functionName: Object.save
+        source: '    at Object.save (<anonymous>:86:31)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  firstPartyStorage: false
+- name: _dd_s
+  value: rum=0&expire=1755700426792
+  domain: www.cnbc.com
+  path: /
+  expires: 1755700427
+  size: 31
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:33:47.000Z
+  expiresDays: 0.01
+  log:
+    stack:
+      - columnNumber: 2322
+        lineNumber: 2
+        fileName: https://static-redesign.cnbcfm.com/dist/main-fedd9f33017e7c181ba0.js
+        functionName: l
+        source: '    at l (https://static-redesign.cnbcfm.com/dist/main-fedd9f33017e7c181ba0.js:2:2322)'
+      - columnNumber: 25883
+        lineNumber: 2
+        fileName: https://static-redesign.cnbcfm.com/dist/main-fedd9f33017e7c181ba0.js
+        functionName: n.persistSession
+        source: '    at n.persistSession (https://static-redesign.cnbcfm.com/dist/main-fedd9f33017e7c181ba0.js:2:25883)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  firstPartyStorage: false
+- name: client_type
+  value: html5
+  domain: www.cnbc.com
+  path: /
+  expires: -1
+  size: 16
+  httpOnly: false
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 99177
+        lineNumber: 1
+        fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+        functionName: nt.setCookies
+        source: '    at nt.setCookies (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:99177)'
+      - columnNumber: 103020
+        lineNumber: 1
+        fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+        functionName: new nt
+        source: '    at new nt (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:103020)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  firstPartyStorage: false
+- name: client_version
+  value: 4.7.1
+  domain: www.cnbc.com
+  path: /
+  expires: -1
+  size: 19
+  httpOnly: false
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 99177
+        lineNumber: 1
+        fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+        functionName: nt.setCookies
+        source: '    at nt.setCookies (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:99177)'
+      - columnNumber: 103020
+        lineNumber: 1
+        fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+        functionName: new nt
+        source: '    at new nt (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:103020)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  firstPartyStorage: false
+- name: test
+  domain: cnbc.com
+  path: /
+  value: cookie
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 14484
+        lineNumber: 10
+        functionName: Object.set
+        source: '    at Object.set (<anonymous>:10:14484)'
+      - columnNumber: 15031
+        lineNumber: 10
+        functionName: ee
+        source: '    at ee (<anonymous>:10:15031)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  session: true
+  firstPartyStorage: false
+- name: sess-id
+  domain: geo.cnbc.com
+  path: /info
+  value: '51644312'
+  expires: -1
+  log:
+    stack:
+      - fileName: https://geo.cnbc.com/info/
+        source: set in Set-Cookie HTTP response header for https://geo.cnbc.com/info/
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  session: true
+  firstPartyStorage: false
+- name: mps_saved_location
+  domain: mps.cnbc.com
+  path: /
+  value: >-
+    %2Frequest%2Fpage%2Fjson%2Fparams%2F%3FCALLBACK%3DmpsCallback%26cat%3DCNBC%2520TV%257CDigital%2520Original%257CMarkets%2520and%2520Politics%2520Digital%2520Original%2520Video%26id%3D108156613%26slug%3DWhy%2520Elon%2520Musk%2520turned%2520against%2520Trump%25E2%2580%2599s%2520%25245%2520trillion%2520mega%2520tax%2520and%2520spending%2520bill%26type%3Dcnbcvideo%26title%3DWhy%2520Elon%2520Musk%2520turned%2520against%2520Trump%25E2%2580%2599s%2520%25245%2520trillion%2520mega%2520tax%2520and%2520spending%2520bill%26headline%3DTrump%25E2%2580%2599s%2520mega%2520tax%2520and%2520spending%2520bill%2520faces%2520pushback%2520from%2520fiscal%2520hawks%252C%2520Musk%26pubdate%3D1749568681%26adunits%3DTop%2520Banner%257CBox%2520Rail%257CBox%2520Inline%257CLogo%257CMid%2520Responsive%257CCountdown%2520Clock%257CSponsor%2520Logo%257CNative%2520Ultra%2520Dense%257CNative%2520Three%2520Up%257CNative%2520Ticker%257CBox%2520Search%26dateline%3D1749568681%26nid%3D108156613%26site%3Dcnbc-web%26content_id%3D108156613%26path%3D%252Fid%252F108156613%26cag%255Btemplate%255D%3DCNBC%2520VideoDetail%26is_sponsored%3D0%26is_premium%3D0%26cag%255Bsource%255D%3DCNBC%2520US%2520Source%26cag%255Bbrand%255D%3Dcnbc%26cag%255Bcreator%255D%3DEmily%2520Wilkins%257CLindsey%2520Jacobson%257CAndrea%2520Miller%26cag%255Bteam%255D%3DMarkets%2520and%2520Politics%2520Digital%2520Original%2520Video%2520%257CCNBC%2520Digital%2520Original%2520Video%2520%26cag%255Bsection%255D%3DMarkets%2520and%2520Politics%2520Digital%2520Original%2520Video%26cag%255Btags%255D%3DGovernment%2520taxation%2520and%2520revenue%257CEconomy%257CNeutral%257CPolitics%26cag%255Badditional_sections%255D%3DCNBC%2520Digital%2520Original%2520Video%257CUS%2520Economy%257CTaxes%257CPolitics%257CWealth%26subtype%3Doriginal_show%26cag%255BdatePublished%255D%3D1749568681%26cag%255BdateLastPublished%255D%3D1749568681%26cag%255BdateFirstPublished%255D%3D1749568681%26NOLOAD%3Dmpstools%26USE_OVERLAY%3D0%26IRSOURCE%3Dfalse%26ASYNC%3D1
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://mps.cnbc.com/request/page/json/params/?CALLBACK=mpsCallback&cat=CNBC%20TV%7CDigital%20Original%7CMarkets%20and%20Politics%20Digital%20Original%20Video&id=108156613&slug=Why%20Elon%20Musk%20turned%20against%20Trump%E2%80%99s%20%245%20trillion%20mega%20tax%20and%20spending%20bill&type=cnbcvideo&title=Why%20Elon%20Musk%20turned%20against%20Trump%E2%80%99s%20%245%20trillion%20mega%20tax%20and%20spending%20bill&headline=Trump%E2%80%99s%20mega%20tax%20and%20spending%20bill%20faces%20pushback%20from%20fiscal%20hawks%2C%20Musk&pubdate=1749568681&adunits=Top%20Banner%7CBox%20Rail%7CBox%20Inline%7CLogo%7CMid%20Responsive%7CCountdown%20Clock%7CSponsor%20Logo%7CNative%20Ultra%20Dense%7CNative%20Three%20Up%7CNative%20Ticker%7CBox%20Search&dateline=1749568681&nid=108156613&site=cnbc-web&content_id=108156613&path=%2Fid%2F108156613&cag%5Btemplate%5D=CNBC%20VideoDetail&is_sponsored=0&is_premium=0&cag%5Bsource%5D=CNBC%20US%20Source&cag%5Bbrand%5D=cnbc&cag%5Bcreator%5D=Emily%20Wilkins%7CLindsey%20Jacobson%7CAndrea%20Miller&cag%5Bteam%5D=Markets%20and%20Politics%20Digital%20Original%20Video%20%7CCNBC%20Digital%20Original%20Video%20&cag%5Bsection%5D=Markets%20and%20Politics%20Digital%20Original%20Video&cag%5Btags%5D=Government%20taxation%20and%20revenue%7CEconomy%7CNeutral%7CPolitics&cag%5Badditional_sections%5D=CNBC%20Digital%20Original%20Video%7CUS%20Economy%7CTaxes%7CPolitics%7CWealth&subtype=original_show&cag%5BdatePublished%5D=1749568681&cag%5BdateLastPublished%5D=1749568681&cag%5BdateFirstPublished%5D=1749568681&NOLOAD=mpstools&USE_OVERLAY=0&IRSOURCE=false&ASYNC=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://mps.cnbc.com/request/page/json/params/?CALLBACK=mpsCallback&cat=CNBC%20TV%7CDigital%20Original%7CMarkets%20and%20Politics%20Digital%20Original%20Video&id=108156613&slug=Why%20Elon%20Musk%20turned%20against%20Trump%E2%80%99s%20%245%20trillion%20mega%20tax%20and%20spending%20bill&type=cnbcvideo&title=Why%20Elon%20Musk%20turned%20against%20Trump%E2%80%99s%20%245%20trillion%20mega%20tax%20and%20spending%20bill&headline=Trump%E2%80%99s%20mega%20tax%20and%20spending%20bill%20faces%20pushback%20from%20fiscal%20hawks%2C%20Musk&pubdate=1749568681&adunits=Top%20Banner%7CBox%20Rail%7CBox%20Inline%7CLogo%7CMid%20Responsive%7CCountdown%20Clock%7CSponsor%20Logo%7CNative%20Ultra%20Dense%7CNative%20Three%20Up%7CNative%20Ticker%7CBox%20Search&dateline=1749568681&nid=108156613&site=cnbc-web&content_id=108156613&path=%2Fid%2F108156613&cag%5Btemplate%5D=CNBC%20VideoDetail&is_sponsored=0&is_premium=0&cag%5Bsource%5D=CNBC%20US%20Source&cag%5Bbrand%5D=cnbc&cag%5Bcreator%5D=Emily%20Wilkins%7CLindsey%20Jacobson%7CAndrea%20Miller&cag%5Bteam%5D=Markets%20and%20Politics%20Digital%20Original%20Video%20%7CCNBC%20Digital%20Original%20Video%20&cag%5Bsection%5D=Markets%20and%20Politics%20Digital%20Original%20Video&cag%5Btags%5D=Government%20taxation%20and%20revenue%7CEconomy%7CNeutral%7CPolitics&cag%5Badditional_sections%5D=CNBC%20Digital%20Original%20Video%7CUS%20Economy%7CTaxes%7CPolitics%7CWealth&subtype=original_show&cag%5BdatePublished%5D=1749568681&cag%5BdateLastPublished%5D=1749568681&cag%5BdateFirstPublished%5D=1749568681&NOLOAD=mpstools&USE_OVERLAY=0&IRSOURCE=false&ASYNC=1
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  session: true
+  firstPartyStorage: false
+- name: cookietest
+  domain: www.cnbc.com
+  path: /video/2025/06/10
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 21
+        lineNumber: 519
+        fileName: https://mps.cnbc.com/fetch/ext/load-cnbc-web.js?nowrite=2
+        functionName: Object.c
+        source: '    at Object.c (https://mps.cnbc.com/fetch/ext/load-cnbc-web.js?nowrite=2:519:21)'
+      - columnNumber: 16
+        lineNumber: 539
+        fileName: https://mps.cnbc.com/fetch/ext/load-cnbc-web.js?nowrite=2
+        functionName: Object.r
+        source: '    at Object.r (https://mps.cnbc.com/fetch/ext/load-cnbc-web.js?nowrite=2:539:16)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  session: true
+  firstPartyStorage: false

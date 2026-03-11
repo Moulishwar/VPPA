@@ -1,0 +1,365 @@
+- name: DotMetrics.DeviceKey
+  domain: dotmetrics.net
+  path: /
+  value: DeviceID=
+  expires: 2026-08-20T14:13:09.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://uk-script.dotmetrics.net/SiteEvent.dotmetrics?r=1755699190402&v=eyJpZCI6MTE4NTQsImZsIjp0cnVlLCJkb20iOiJ3d3cuYmJjLmNvLnVrIiwibHNvIjpudWxsLCJ1cmwiOiJodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9jZHgwbjd5MjlrZG8iLCJydXJsIjoiIiwiZWNpZCI6IjAxYTdjNzBjLTU1NDQtNGE1Yi1iOGUwLWNkYzY4MjhiMDlmZiIsImRjIjoiMTBiZjgwNTktYjRjNy00Njk3LTkyMDctYTMzOTc3MTg1Njc5IiwidmVyIjozNDUsImRmcGgiOiIiLCJ0ek9mZnNldCI6LTYwLCJvc3MiOnRydWUsIm9zZXMiOnRydWV9
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://uk-script.dotmetrics.net/SiteEvent.dotmetrics?r=1755699190402&v=eyJpZCI6MTE4NTQsImZsIjp0cnVlLCJkb20iOiJ3d3cuYmJjLmNvLnVrIiwibHNvIjpudWxsLCJ1cmwiOiJodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9jZHgwbjd5MjlrZG8iLCJydXJsIjoiIiwiZWNpZCI6IjAxYTdjNzBjLTU1NDQtNGE1Yi1iOGUwLWNkYzY4MjhiMDlmZiIsImRjIjoiMTBiZjgwNTktYjRjNy00Njk3LTkyMDctYTMzOTc3MTg1Njc5IiwidmVyIjozNDUsImRmcGgiOiIiLCJ0ek9mZnNldCI6LTYwLCJvc3MiOnRydWUsIm9zZXMiOnRydWV9
+    type: Cookie.HTTP
+    location: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: DotMetrics.UniqueUserIdentityCookie
+  domain: dotmetrics.net
+  path: /
+  value: >-
+    UserID=00afbf0b-8143-4fdd-bc88-02e58be5a68d&Created=08/20/2025
+    14:13:09&UserMode=0&guid=9ba311cb-3e20-48bd-a561-5c0ef0919a58&ver=1
+  expires: 2026-08-20T14:13:09.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://uk-script.dotmetrics.net/SiteEvent.dotmetrics?r=1755699190402&v=eyJpZCI6MTE4NTQsImZsIjp0cnVlLCJkb20iOiJ3d3cuYmJjLmNvLnVrIiwibHNvIjpudWxsLCJ1cmwiOiJodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9jZHgwbjd5MjlrZG8iLCJydXJsIjoiIiwiZWNpZCI6IjAxYTdjNzBjLTU1NDQtNGE1Yi1iOGUwLWNkYzY4MjhiMDlmZiIsImRjIjoiMTBiZjgwNTktYjRjNy00Njk3LTkyMDctYTMzOTc3MTg1Njc5IiwidmVyIjozNDUsImRmcGgiOiIiLCJ0ek9mZnNldCI6LTYwLCJvc3MiOnRydWUsIm9zZXMiOnRydWV9
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://uk-script.dotmetrics.net/SiteEvent.dotmetrics?r=1755699190402&v=eyJpZCI6MTE4NTQsImZsIjp0cnVlLCJkb20iOiJ3d3cuYmJjLmNvLnVrIiwibHNvIjpudWxsLCJ1cmwiOiJodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9jZHgwbjd5MjlrZG8iLCJydXJsIjoiIiwiZWNpZCI6IjAxYTdjNzBjLTU1NDQtNGE1Yi1iOGUwLWNkYzY4MjhiMDlmZiIsImRjIjoiMTBiZjgwNTktYjRjNy00Njk3LTkyMDctYTMzOTc3MTg1Njc5IiwidmVyIjozNDUsImRmcGgiOiIiLCJ0ek9mZnNldCI6LTYwLCJvc3MiOnRydWUsIm9zZXMiOnRydWV9
+    type: Cookie.HTTP
+    location: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: _chartbeat4
+  domain: bbc.co.uk
+  path: /
+  value: t=BlCzItCn0TiCaLckBdcv_qkMEfK&E=0&x=0&c=0.06&y=6701&w=927
+  expires: 2025-08-20T14:14:13.000Z
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: DotMetricsTimeOnPage
+  domain: www.bbc.co.uk
+  path: /
+  value: 'null'
+  expires: 2025-08-20T14:13:11.000Z
+  log:
+    stack:
+      - columnNumber: 14581
+        lineNumber: 1
+        fileName: https://uk-script.dotmetrics.net/Scripts/script.js?v=345
+        functionName: w
+        source: '    at w (https://uk-script.dotmetrics.net/Scripts/script.js?v=345:1:14581)'
+      - columnNumber: 62852
+        lineNumber: 1
+        fileName: https://uk-script.dotmetrics.net/Scripts/script.js?v=345
+        source: '    at https://uk-script.dotmetrics.net/Scripts/script.js?v=345:1:62852'
+    type: Cookie.JS
+    location: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: atuserid
+  value: >-
+    %7B%22name%22%3A%22atuserid%22%2C%22val%22%3A%2285f76ba4-4df7-40f2-a08b-c92bc99175ba%22%2C%22options%22%3A%7B%22end%22%3A%222026-09-21T14%3A13%3A10.246Z%22%2C%22path%22%3A%22%2F%22%7D%7D
+  domain: bbc.co.uk
+  path: /
+  expires: 1789999990
+  size: 194
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-21T14:13:10.000Z
+  expiresDays: 397
+  log:
+    stack:
+      - columnNumber: 190387
+        lineNumber: 2
+        fileName: >-
+          https://mybbc-analytics.files.bbci.co.uk/echo-client-js/echo-13.3.1.min.js
+        functionName: r.setData
+        source: '    at r.setData (https://mybbc-analytics.files.bbci.co.uk/echo-client-js/echo-13.3.1.min.js:2:190387)'
+      - columnNumber: 190596
+        lineNumber: 2
+        fileName: >-
+          https://mybbc-analytics.files.bbci.co.uk/echo-client-js/echo-13.3.1.min.js
+        functionName: u
+        source: '    at u (https://mybbc-analytics.files.bbci.co.uk/echo-client-js/echo-13.3.1.min.js:2:190596)'
+    type: Cookie.JS
+    location: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+  firstPartyStorage: false
+- name: _cb
+  value: D_m6UiBgTGZVB7Utav
+  domain: bbc.co.uk
+  path: /
+  expires: 1789827190
+  size: 21
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:13:10.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+  firstPartyStorage: false
+- name: _chartbeat2
+  value: .1755699190146.1755699190146.1.DHn9EyBnS1kkC22GW_2s85XDEU8nk.1
+  domain: bbc.co.uk
+  path: /
+  expires: 1789827190
+  size: 73
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:13:10.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+  firstPartyStorage: false
+- name: DotMetrics.DomainCookie
+  value: '{"dc":"10bf8059-b4c7-4697-9207-a33977185679","ts":1755699190103}'
+  domain: www.bbc.co.uk
+  path: /
+  expires: 1787235190
+  size: 87
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:13:10.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 25
+        lineNumber: 240
+        fileName: >-
+          https://uk-script.dotmetrics.net/door.js?d=www.bbc.co.uk&t=newspsbusiness
+        functionName: updateDomainCookie
+        source: '    at updateDomainCookie (https://uk-script.dotmetrics.net/door.js?d=www.bbc.co.uk&t=newspsbusiness:240:25)'
+      - columnNumber: 9
+        lineNumber: 224
+        fileName: >-
+          https://uk-script.dotmetrics.net/door.js?d=www.bbc.co.uk&t=newspsbusiness
+        functionName: getDomainCookie
+        source: '    at getDomainCookie (https://uk-script.dotmetrics.net/door.js?d=www.bbc.co.uk&t=newspsbusiness:224:9)'
+    type: Cookie.JS
+    location: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+  firstPartyStorage: false
+- name: ckns_mvt
+  value: 0874e971-1524-4518-a377-01919ad2aedf
+  domain: bbc.co.uk
+  path: /
+  expires: 1787235189
+  size: 44
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:13:09.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 63028
+        lineNumber: 2
+        fileName: >-
+          https://static.files.bbci.co.uk/core/bundle-defaultVendors.63c88baef55e50124120.js
+        functionName: Object.o [as set]
+        source: '    at Object.o [as set] (https://static.files.bbci.co.uk/core/bundle-defaultVendors.63c88baef55e50124120.js:2:63028)'
+      - columnNumber: 286463
+        lineNumber: 1
+        fileName: >-
+          https://static.files.bbci.co.uk/core/bundle-website.cc7cb9735f129fb65114.js
+        functionName: o
+        source: '    at o (https://static.files.bbci.co.uk/core/bundle-website.cc7cb9735f129fb65114.js:1:286463)'
+    type: Cookie.JS
+    location: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+  firstPartyStorage: false
+- name: _cb_svref
+  value: external
+  domain: bbc.co.uk
+  path: /
+  expires: 1755700990
+  size: 17
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:43:10.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+  firstPartyStorage: false
+- name: DM_SitId1383
+  value: '1'
+  domain: www.bbc.co.uk
+  path: /
+  expires: -1
+  size: 13
+  httpOnly: false
+  secure: true
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 14581
+        lineNumber: 1
+        fileName: https://uk-script.dotmetrics.net/Scripts/script.js?v=345
+        functionName: w
+        source: '    at w (https://uk-script.dotmetrics.net/Scripts/script.js?v=345:1:14581)'
+      - columnNumber: 51382
+        lineNumber: 1
+        fileName: https://uk-script.dotmetrics.net/Scripts/script.js?v=345
+        functionName: Object.createStartData
+        source: '    at Object.createStartData (https://uk-script.dotmetrics.net/Scripts/script.js?v=345:1:51382)'
+    type: Cookie.JS
+    location: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+  firstPartyStorage: false
+- name: DM_SitId1383SecId11854
+  value: '1'
+  domain: www.bbc.co.uk
+  path: /
+  expires: -1
+  size: 23
+  httpOnly: false
+  secure: true
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 14581
+        lineNumber: 1
+        fileName: https://uk-script.dotmetrics.net/Scripts/script.js?v=345
+        functionName: w
+        source: '    at w (https://uk-script.dotmetrics.net/Scripts/script.js?v=345:1:14581)'
+      - columnNumber: 51438
+        lineNumber: 1
+        fileName: https://uk-script.dotmetrics.net/Scripts/script.js?v=345
+        functionName: Object.createStartData
+        source: '    at Object.createStartData (https://uk-script.dotmetrics.net/Scripts/script.js?v=345:1:51438)'
+    type: Cookie.JS
+    location: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+  firstPartyStorage: false
+- name: _cbt
+  domain: co.uk
+  path: /news/articles
+  value: _cbt
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 390
+        lineNumber: 16
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: Xa
+        source: '    at Xa (https://static.chartbeat.com/js/chartbeat.js:16:390)'
+      - columnNumber: 128
+        lineNumber: 34
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: Rb
+        source: '    at Rb (https://static.chartbeat.com/js/chartbeat.js:34:128)'
+    type: Cookie.JS
+    location: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+  session: true
+  firstPartyStorage: false
+- name: _cbt
+  domain: bbc.co.uk
+  path: /news/articles
+  value: _cbt
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 390
+        lineNumber: 16
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: Xa
+        source: '    at Xa (https://static.chartbeat.com/js/chartbeat.js:16:390)'
+      - columnNumber: 128
+        lineNumber: 34
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: Rb
+        source: '    at Rb (https://static.chartbeat.com/js/chartbeat.js:34:128)'
+    type: Cookie.JS
+    location: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+  session: true
+  firstPartyStorage: false

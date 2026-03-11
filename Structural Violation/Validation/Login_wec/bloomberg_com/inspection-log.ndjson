@@ -1,0 +1,36 @@
+{"level":"info","message":"No proxy configuration found.","timestamp":"2025-08-20T14:13:51.021Z"}
+{"level":"info","message":"Chromium called  with following options: ","timestamp":"2025-08-20T14:13:51.023Z"}
+{"level":"info","message":"Done: Creating puppeteer chrome session","timestamp":"2025-08-20T14:13:51.940Z"}
+{"level":"info","message":"Run testHttps","timestamp":"2025-08-20T14:13:51.941Z"}
+{"level":"error","message":"testHttps: HTTPError: Response code 403 (Forbidden)","timestamp":"2025-08-20T14:13:52.133Z"}
+{"error":{"code":"ERR_NON_2XX_3XX_RESPONSE","name":"HTTPError","options":{"agent":{},"allowGetBody":false,"cacheOptions":{},"context":{},"decompress":true,"enableUnixSockets":false,"followRedirect":false,"headers":{"accept-encoding":"gzip, deflate, br","user-agent":"got (https://github.com/sindresorhus/got)"},"hooks":{"afterResponse":[],"beforeError":[],"beforeRedirect":[],"beforeRequest":[],"beforeRetry":[],"init":[]},"http2":false,"https":{},"ignoreInvalidCookies":false,"isStream":false,"maxRedirects":10,"method":"GET","methodRewriting":false,"pagination":{"backoff":0,"countLimit":null,"requestLimit":10000,"stackAllItems":false},"password":"","prefixUrl":"","resolveBodyOnly":false,"responseType":"text","retry":{"backoffLimit":null,"errorCodes":["ETIMEDOUT","ECONNRESET","EADDRINUSE","ECONNREFUSED","EPIPE","ENOTFOUND","ENETUNREACH","EAI_AGAIN"],"limit":2,"methods":["GET","PUT","HEAD","DELETE","OPTIONS","TRACE"],"noise":100,"statusCodes":[408,413,429,500,502,503,504,521,522,524]},"setHost":true,"throwHttpErrors":true,"timeout":{},"url":"https://www.bloomberg.com/news/videos/2025-06-04/nides-the-war-in-middle-east-needs-to-end-video","username":""},"timings":{"connect":1755699231997,"end":1755699232131,"lookup":1755699231987,"phases":{"dns":29,"download":2,"firstByte":118,"request":0,"tcp":10,"tls":14,"total":175,"wait":2},"response":1755699232129,"secureConnect":1755699232011,"socket":1755699231958,"start":1755699231956,"upload":1755699232011}},"level":"error","message":"testHttps:","timestamp":"2025-08-20T14:13:52.133Z"}
+{"level":"error","message":"testHttps: HTTPError: Response code 403 (Forbidden)","timestamp":"2025-08-20T14:13:52.287Z"}
+{"error":{"code":"ERR_NON_2XX_3XX_RESPONSE","name":"HTTPError","options":{"agent":{},"allowGetBody":false,"cacheOptions":{},"context":{},"decompress":true,"enableUnixSockets":false,"followRedirect":true,"headers":{"accept-encoding":"gzip, deflate, br","user-agent":"got (https://github.com/sindresorhus/got)"},"hooks":{"afterResponse":[],"beforeError":[],"beforeRedirect":[],"beforeRequest":[],"beforeRetry":[],"init":[]},"http2":false,"https":{"rejectUnauthorized":false},"ignoreInvalidCookies":false,"isStream":false,"maxRedirects":10,"method":"GET","methodRewriting":false,"pagination":{"backoff":0,"countLimit":null,"requestLimit":10000,"stackAllItems":false},"password":"","prefixUrl":"","resolveBodyOnly":false,"responseType":"text","retry":{"backoffLimit":null,"errorCodes":["ETIMEDOUT","ECONNRESET","EADDRINUSE","ECONNREFUSED","EPIPE","ENOTFOUND","ENETUNREACH","EAI_AGAIN"],"limit":2,"methods":["GET","PUT","HEAD","DELETE","OPTIONS","TRACE"],"noise":100,"statusCodes":[408,413,429,500,502,503,504,521,522,524]},"setHost":true,"throwHttpErrors":true,"timeout":{},"url":"http://www.bloomberg.com/news/videos/2025-06-04/nides-the-war-in-middle-east-needs-to-end-video","username":""},"timings":{"connect":1755699232144,"end":1755699232286,"lookup":1755699232135,"phases":{"dns":1,"download":0,"firstByte":141,"request":1,"tcp":9,"total":152,"wait":0},"response":1755699232286,"socket":1755699232134,"start":1755699232134,"upload":1755699232145}},"level":"error","message":"testHttps:","timestamp":"2025-08-20T14:13:52.287Z"}
+{"level":"info","message":"Done: Testing connection using testHttps and testSSL","timestamp":"2025-08-20T14:13:52.288Z"}
+{"level":"info","message":"browsing now to https://www.bloomberg.com/news/videos/2025-06-04/nides-the-war-in-middle-east-needs-to-end-video","timestamp":"2025-08-20T14:13:52.288Z","type":"Browser"}
+{"level":"info","message":"LocalStorage filled with key(s) tk_1755699233246 for origin https://www.bloomberg.com.","timestamp":"2025-08-20T14:13:53.240Z"}
+{"level":"info","message":"LocalStorage filled with key(s) PX8FCGYgk4_px-ff for origin https://www.bloomberg.com.","timestamp":"2025-08-20T14:13:53.261Z"}
+{"level":"info","message":"LocalStorage filled with key(s) PX8FCGYgk4_px-ff for origin https://www.bloomberg.com.","timestamp":"2025-08-20T14:13:53.597Z"}
+{"level":"info","message":"Session Cookie (JS) set for host www.bloomberg.com with key _pxttld.","timestamp":"2025-08-20T14:13:53.597Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.bloomberg.com with key _pxttld.","timestamp":"2025-08-20T14:13:53.598Z"}
+{"level":"info","message":"Session Cookie (JS) set for host bloomberg.com with key _pxttld.","timestamp":"2025-08-20T14:13:53.598Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host bloomberg.com with key _pxttld.","timestamp":"2025-08-20T14:13:53.599Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host bloomberg.com with key _px2.","timestamp":"2025-08-20T14:13:53.599Z"}
+{"level":"info","message":"Session Cookie (JS) set for host bloomberg.com with key pxcts.","timestamp":"2025-08-20T14:13:53.599Z"}
+{"level":"info","message":"LocalStorage filled with key(s) PX8FCGYgk4_px_hvd for origin https://www.bloomberg.com.","timestamp":"2025-08-20T14:13:53.600Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host bloomberg.com with key _pxvid.","timestamp":"2025-08-20T14:13:53.600Z"}
+{"level":"info","message":"LocalStorage filled with key(s) PX8FCGYgk4_px-ff for origin https://www.bloomberg.com.","timestamp":"2025-08-20T14:13:53.637Z"}
+{"level":"info","message":"LocalStorage filled with key(s) PX8FCGYgk4_px-ff for origin https://www.bloomberg.com.","timestamp":"2025-08-20T14:13:53.638Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host bloomberg.com with key _pxde.","timestamp":"2025-08-20T14:13:53.638Z"}
+{"level":"info","message":"LocalStorage filled with key(s) PX8FCGYgk4_px_fp for origin https://www.bloomberg.com.","timestamp":"2025-08-20T14:13:54.405Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host bloomberg.com with key _px2.","timestamp":"2025-08-20T14:13:54.784Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host bloomberg.com with key _pxde.","timestamp":"2025-08-20T14:13:54.784Z"}
+{"level":"info","message":"Done: Loading page","timestamp":"2025-08-20T14:13:56.218Z"}
+{"level":"info","message":"Done: Collecting screenshots","timestamp":"2025-08-20T14:13:56.446Z"}
+{"level":"info","message":"Done: Collecting links","timestamp":"2025-08-20T14:13:56.452Z"}
+{"level":"info","message":"Done: Collecting forms","timestamp":"2025-08-20T14:13:56.453Z"}
+{"level":"info","message":"Done: Collecting cookies","timestamp":"2025-08-20T14:13:56.455Z"}
+{"level":"info","message":"Done: Collecting local storage","timestamp":"2025-08-20T14:13:56.456Z"}
+{"level":"info","message":"Done: Collecting websocket log","timestamp":"2025-08-20T14:13:56.456Z"}
+{"level":"info","message":"Done: Browsing samples","timestamp":"2025-08-20T14:13:56.457Z"}
+{"level":"info","message":"Done: Ending session","timestamp":"2025-08-20T14:13:56.757Z"}

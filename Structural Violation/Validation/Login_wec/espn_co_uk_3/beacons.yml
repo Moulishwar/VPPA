@@ -1,0 +1,85 @@
+- url: https://cdn.cookielaw.org/scripttemplates/202407.2.0/otBannerSdk.js
+  query: null
+  filter: /otBannerSdk.js
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:22:44 GMT
+  stack:
+    - fileName: https://www.espn.co.uk/video/clip/_/id/45973641
+      source: >-
+        requested from https://www.espn.co.uk/video/clip/_/id/45973641 and
+        matched with fanboy-annoyance.txt filter /otBannerSdk.js
+  occurrances: 1
+- url: >-
+    https://dcf.espn.com/privacy/v1/b/b.rnc?n=0&c=2750&i=66cx5d&p=prod&s=364&d=8EZ7InZlcnNpb24iOiIxLjAuMCIsImdhdGV3YXkiOiIyLjMuNzU2IiwiY2xpZW50SWQiOjI3NTAsInB1Ymxpc2hQYXRoIjoicHJvZCIsImluc3RhbmNlJwBgIjY2Y3g1FgDwCnBhY2tldCI6MCwibW9kZSI6ImVuZm9yY2VXAPAob29raWVzIjp7fSwiZW52aXJvbm1lbnQiOiJFU1BOIEVkaXRpb25zIEdEUFIgSUFCIiwiZG9jdSQA8BNSZWZlcnJlciI6IiIsInJlcXVlc3RzIjpbeyJkZXN0aW5hOwACHgAwdHlweQDwD2JpbGxpbmciLCJzdGFydCI6MTc1NTY5OTc2NTA1NoIAoGQiOi0xLCJzb3WhAAFaAGJzdGF0dXNIAGByZWFzb25lANRdLCJkYXRhUGF0dGVyEgDCbGlzdCI6W10sImlkXQDANjk5NzY1MDU2fV19
+  query:
+    'n': 0
+    c: 2750
+    i: 66cx5d
+    p: prod
+    s: 364
+    d: >-
+      8EZ7InZlcnNpb24iOiIxLjAuMCIsImdhdGV3YXkiOiIyLjMuNzU2IiwiY2xpZW50SWQiOjI3NTAsInB1Ymxpc2hQYXRoIjoicHJvZCIsImluc3RhbmNlJwBgIjY2Y3g1FgDwCnBhY2tldCI6MCwibW9kZSI6ImVuZm9yY2VXAPAob29raWVzIjp7fSwiZW52aXJvbm1lbnQiOiJFU1BOIEVkaXRpb25zIEdEUFIgSUFCIiwiZG9jdSQA8BNSZWZlcnJlciI6IiIsInJlcXVlc3RzIjpbeyJkZXN0aW5hOwACHgAwdHlweQDwD2JpbGxpbmciLCJzdGFydCI6MTc1NTY5OTc2NTA1NoIAoGQiOi0xLCJzb3WhAAFaAGJzdGF0dXNIAGByZWFzb25lANRdLCJkYXRhUGF0dGVyEgDCbGlzdCI6W10sImlkXQDANjk5NzY1MDU2fV19
+  filter: '||dcf.espn.com/privacy/'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:22:45 GMT
+  stack:
+    - fileName: https://www.espn.co.uk/video/clip/_/id/45973641
+      source: >-
+        requested from https://www.espn.co.uk/video/clip/_/id/45973641 and
+        matched with easyprivacy.txt filter ||dcf.espn.com/privacy/
+  occurrances: 3
+- url: >-
+    https://sinfo.dtcidev.co/b/ss/wdgespdcfespncomdev/0?c9=banner%20impression&events=event199&vid=175569977023862
+  query:
+    c9: banner impression
+    events: event199
+    vid: 175569977023862
+  filter: '||sinfo.dtcidev.co^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:22:50 GMT
+  stack:
+    - fileName: https://www.espn.co.uk/video/clip/_/id/45973641
+      source: >-
+        requested from https://www.espn.co.uk/video/clip/_/id/45973641 and
+        matched with easyprivacy.txt filter ||sinfo.dtcidev.co^
+  occurrances: 1
+- url: >-
+    https://disney.demdex.net/id?d_visid_ver=5.5.0&d_fieldgroup=MC&d_rtbd=json&d_ver=2&d_verify=1&d_orgid=EE0201AC512D2BE80A490D4C%40AdobeOrg&d_nsid=0&d_coppa=true&ts=1755699770469
+  query:
+    d_visid_ver: 5.5.0
+    d_fieldgroup: MC
+    d_rtbd: json
+    d_ver: 2
+    d_verify: 1
+    d_orgid: EE0201AC512D2BE80A490D4C@AdobeOrg
+    d_nsid: 0
+    d_coppa: true
+    ts: 1755699770469
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:22:50 GMT
+  stack:
+    - fileName: https://www.espn.co.uk/video/clip/_/id/45973641
+      source: >-
+        requested from https://www.espn.co.uk/video/clip/_/id/45973641 and
+        matched with easyprivacy.txt filter ||demdex.net^
+  occurrances: 1
+- url: >-
+    https://dcf.espn.com/privacy/v1/c/b.rnc?n=0&c=2750&i=8a2g6t&p=prod&s=350&d=9Cd7InZlcnNpb24iOiIxLjAuMCIsImdhdGV3YXkiOiIyLjMuNzU2IiwiY2xpZW50SWQiOjI3NTAQAPAcTmFtZSI6IlRXREMtRFRDSSIsInB1Ymxpc2hQYXRoIjoicHJvZCIsIm1vZCgAkHdoaXRlbGlzdFEA8Bdvb2tpZXMiOnt9LCJkdCI6MTc1NTY5OTc3MDQzNiwic2V0dGluZyEAAD8A8DZhbCI6ImVudGVycHJpc2UiLCJlbnZpcm9ubWVudCI6IkVTUE4gRWRpdGlvbnMgR0RQUiBJQUIiLCJkZWZhdWx0cyI6eyKoAMFfVmVuZG9yX0NvbnM7AJAwfX0sImV2ZW4kACJbewsAQSI6ImOhAGBDaGFuZ2XEAPAAQWRvYmUgQW5hbHl0aWNzMAEAXwANugDAImlzVGFnIjoxfV19
+  query:
+    'n': 0
+    c: 2750
+    i: 8a2g6t
+    p: prod
+    s: 350
+    d: >-
+      9Cd7InZlcnNpb24iOiIxLjAuMCIsImdhdGV3YXkiOiIyLjMuNzU2IiwiY2xpZW50SWQiOjI3NTAQAPAcTmFtZSI6IlRXREMtRFRDSSIsInB1Ymxpc2hQYXRoIjoicHJvZCIsIm1vZCgAkHdoaXRlbGlzdFEA8Bdvb2tpZXMiOnt9LCJkdCI6MTc1NTY5OTc3MDQzNiwic2V0dGluZyEAAD8A8DZhbCI6ImVudGVycHJpc2UiLCJlbnZpcm9ubWVudCI6IkVTUE4gRWRpdGlvbnMgR0RQUiBJQUIiLCJkZWZhdWx0cyI6eyKoAMFfVmVuZG9yX0NvbnM7AJAwfX0sImV2ZW4kACJbewsAQSI6ImOhAGBDaGFuZ2XEAPAAQWRvYmUgQW5hbHl0aWNzMAEAXwANugDAImlzVGFnIjoxfV19
+  filter: '||dcf.espn.com/privacy/'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:22:50 GMT
+  stack:
+    - fileName: https://www.espn.co.uk/video/clip/_/id/45973641
+      source: >-
+        requested from https://www.espn.co.uk/video/clip/_/id/45973641 and
+        matched with easyprivacy.txt filter ||dcf.espn.com/privacy/
+  occurrances: 1

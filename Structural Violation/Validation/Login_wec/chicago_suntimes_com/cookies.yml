@@ -1,0 +1,1800 @@
+- name: LANG
+  domain: undefined
+  path: /
+  value: en_US
+  expires: 2029-09-28T14:17:54.000Z
+  log:
+    stack:
+      - columnNumber: 14738
+        lineNumber: 1
+        fileName: >-
+          https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1:1:14738)'
+      - columnNumber: 13113
+        lineNumber: 1
+        fileName: >-
+          https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1
+        source: '    at https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1:1:13113'
+    type: Cookie.JS
+    location: https://chicago.suntimes.com
+  expiresDays: 1500
+  session: false
+  firstPartyStorage: false
+- name: _pctx
+  domain: cdn.cxense.com
+  path: /
+  value: '%7Bu%7DN4IgrgzgpgThIC4B2YA2qA05owMoBcBDfSREQpAeyRCwgEt8oBJAE0RXQF8g'
+  expires: 2026-09-19T14:17:54.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 27191
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: v
+        source: '    at v (https://cdn.cxense.com/cx.js:6:27191)'
+    type: Cookie.JS
+    location: https://chicago.suntimes.com
+  expiresDays: 395
+  session: false
+  firstPartyStorage: false
+- name: MUID
+  domain: clarity.ms
+  path: /
+  value: 0466905048C961493579861E4CC96F82
+  expires: 2026-09-14T14:17:54.000Z
+  log:
+    stack:
+      - fileName: https://c.clarity.ms/c.gif
+        source: set in Set-Cookie HTTP response header for https://c.clarity.ms/c.gif
+    type: Cookie.HTTP
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: MUID
+  domain: bing.com
+  path: /
+  value: 121090EF3FBD65DD396286A13EE564E7
+  expires: 2026-09-14T14:17:54.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=141C74C27B02460694813158C99A6C53&RedC=c.clarity.ms&MXFR=0466905048C961493579861E4CC96F82
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=141C74C27B02460694813158C99A6C53&RedC=c.clarity.ms&MXFR=0466905048C961493579861E4CC96F82
+    type: Cookie.HTTP
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: SRM_B
+  domain: c.bing.com
+  path: /
+  value: 121090EF3FBD65DD396286A13EE564E7
+  expires: 2026-09-14T14:17:54.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=141C74C27B02460694813158C99A6C53&RedC=c.clarity.ms&MXFR=0466905048C961493579861E4CC96F82
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=141C74C27B02460694813158C99A6C53&RedC=c.clarity.ms&MXFR=0466905048C961493579861E4CC96F82
+    type: Cookie.HTTP
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: gckp
+  domain: cxense.com
+  path: /
+  value: 292magrvdeft1w648h3ng23s3
+  expires: 2026-08-20T14:17:54.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://id.cxense.com/public/user/id?json=%7B%22identities%22%3A%5B%7B%22type%22%3A%22ckp%22%2C%22id%22%3A%22mek24uiqd7okk3rz%22%7D%2C%7B%22type%22%3A%22lst%22%2C%22id%22%3A%221127axdt62pbtmmkr4npl7i4p%22%7D%2C%7B%22type%22%3A%22cst%22%2C%22id%22%3A%221127axdt62pbtmmkr4npl7i4p%22%7D%5D%7D&callback=cXJsonpCB1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://id.cxense.com/public/user/id?json=%7B%22identities%22%3A%5B%7B%22type%22%3A%22ckp%22%2C%22id%22%3A%22mek24uiqd7okk3rz%22%7D%2C%7B%22type%22%3A%22lst%22%2C%22id%22%3A%221127axdt62pbtmmkr4npl7i4p%22%7D%2C%7B%22type%22%3A%22cst%22%2C%22id%22%3A%221127axdt62pbtmmkr4npl7i4p%22%7D%5D%7D&callback=cXJsonpCB1
+    type: Cookie.HTTP
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: CLID
+  domain: www.clarity.ms
+  path: /
+  value: 5ac6dcc943f540c48bbf1212a25efbd3.20250820.20260820
+  expires: 2026-08-20T14:17:50.000Z
+  log:
+    stack:
+      - fileName: https://www.clarity.ms/tag/lqxbvrm5ru
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.clarity.ms/tag/lqxbvrm5ru
+    type: Cookie.HTTP
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: MR
+  domain: c.bing.com
+  path: /
+  value: '0'
+  expires: 2025-08-27T14:17:54.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=141C74C27B02460694813158C99A6C53&RedC=c.clarity.ms&MXFR=0466905048C961493579861E4CC96F82
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=141C74C27B02460694813158C99A6C53&RedC=c.clarity.ms&MXFR=0466905048C961493579861E4CC96F82
+    type: Cookie.HTTP
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: LANG_CHANGED
+  domain: undefined
+  path: /
+  value: en_US
+  expires: 2025-08-21T14:17:54.000Z
+  log:
+    stack:
+      - columnNumber: 14738
+        lineNumber: 1
+        fileName: >-
+          https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1:1:14738)'
+      - columnNumber: 13140
+        lineNumber: 1
+        fileName: >-
+          https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1
+        source: '    at https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1:1:13140'
+    type: Cookie.JS
+    location: https://chicago.suntimes.com
+  expiresDays: 1
+  session: false
+  firstPartyStorage: false
+- name: __cf_bm
+  domain: js.ubembed.com
+  path: /
+  value: >-
+    Kj_t40Q.I2B.aZPP2gPUxOQffKwqbBZHAZ4yRfYhO9I-1755699471-1.0.1.1-4PLiRbNww2lXHD9uCCt.QrZL5ScSvLd.h81I0zzycM83LR_2_hk2W8QYWCt5uQJ8BGDiw5kQgwHhZ1zlmv42fu7JjRseBaAt3PazTHgQtMQ
+  expires: 2025-08-20T14:47:51.000Z
+  log:
+    stack:
+      - fileName: https://855626a777414bc9896211c44fd58c66.js.ubembed.com/
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://855626a777414bc9896211c44fd58c66.js.ubembed.com/
+    type: Cookie.HTTP
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  expiresDays: 0.02
+  session: false
+  firstPartyStorage: false
+- name: test_cookie
+  domain: doubleclick.net
+  path: /
+  value: CheckForPermission
+  expires: 2025-08-20T14:32:51.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://googleads.g.doubleclick.net/pagead/viewthroughconversion/712386318/?random=1755699471942&cv=11&fst=1755699471942&bg=ffffff&guid=ON&async=1&gtm=45be58i1h1z89103452528za200zb9103452528zd9103452528xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813&u_w=800&u_h=600&url=https%3A%2F%2Fchicago.suntimes.com%2F2023%2F7%2F20%2F23802300%2Fat-the-table-with-lynn-sweet&label=OYbCCNXP0_kDEI7O2NMC&hn=www.googleadservices.com&frm=0&tiba=At%20the%20Table%20with%20Lynn%20Sweet%20-%20Chicago%20Sun-Times&npa=0&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&_tu=Cg&rfmt=3&fmt=4
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://googleads.g.doubleclick.net/pagead/viewthroughconversion/712386318/?random=1755699471942&cv=11&fst=1755699471942&bg=ffffff&guid=ON&async=1&gtm=45be58i1h1z89103452528za200zb9103452528zd9103452528xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813&u_w=800&u_h=600&url=https%3A%2F%2Fchicago.suntimes.com%2F2023%2F7%2F20%2F23802300%2Fat-the-table-with-lynn-sweet&label=OYbCCNXP0_kDEI7O2NMC&hn=www.googleadservices.com&frm=0&tiba=At%20the%20Table%20with%20Lynn%20Sweet%20-%20Chicago%20Sun-Times&npa=0&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&_tu=Cg&rfmt=3&fmt=4
+    type: Cookie.HTTP
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: ANONCHK
+  domain: c.clarity.ms
+  path: /
+  value: '0'
+  expires: 2025-08-20T14:27:54.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://c.clarity.ms/c.gif?ctsa=mr&CtsSyncId=141C74C27B02460694813158C99A6C53&MUID=121090EF3FBD65DD396286A13EE564E7
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://c.clarity.ms/c.gif?ctsa=mr&CtsSyncId=141C74C27B02460694813158C99A6C53&MUID=121090EF3FBD65DD396286A13EE564E7
+    type: Cookie.HTTP
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: TESTCOOKIESENABLED
+  domain: www.youtube.com
+  path: /
+  value: '1'
+  expires: 2025-08-20T14:18:52.000Z
+  log:
+    stack:
+      - columnNumber: 471
+        lineNumber: 8317
+        fileName: >-
+          https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js
+        functionName: g.k.set
+        source: '    at g.k.set (https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js:8317:471)'
+      - columnNumber: 663
+        lineNumber: 8316
+        fileName: >-
+          https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js
+        functionName: g.k.isEnabled
+        source: '    at g.k.isEnabled (https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js:8316:663)'
+    type: Cookie.JS
+    location: https://chicago.suntimes.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: cxense.com
+  path: /
+  value: mek24wb248fqel
+  expires: 2025-08-20T14:18:24.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: https://chicago.suntimes.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: cdn.cxense.com
+  path: /
+  value: mek24wb248fqel
+  expires: 2025-08-20T14:18:24.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: https://chicago.suntimes.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: com
+  path: /
+  value: mek24uh1tei3mx
+  expires: 2025-08-20T14:18:21.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: suntimes.com
+  path: /
+  value: mek24uh1tei3mx
+  expires: 2025-08-20T14:18:21.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: parsely_uuid
+  domain: suntimes.com
+  path: /
+  value: undefined
+  expires: 2025-08-20T14:17:51.000Z
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/chicago.suntimes.com/p.js?gtm_ver=3.1
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/chicago.suntimes.com/p.js?gtm_ver=3.1:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/chicago.suntimes.com/p.js?gtm_ver=3.1
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/chicago.suntimes.com/p.js?gtm_ver=3.1:7:28423)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: _ga_K0F0MB46T8
+  value: GS2.1.s1755699472$o1$g0$t1755699472$j60$l0$h0
+  domain: suntimes.com
+  path: /
+  expires: 1790259472.859597
+  size: 59
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:17:52.859Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 503
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-K0F0MB46T8&cx=c&gtm=45He58i1v858910465za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-K0F0MB46T8&cx=c&gtm=45He58i1v858910465za200:503:273)'
+      - columnNumber: 239
+        lineNumber: 505
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-K0F0MB46T8&cx=c&gtm=45He58i1v858910465za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-K0F0MB46T8&cx=c&gtm=45He58i1v858910465za200:505:239)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: xbc
+  value: >-
+    %7Bkpex%7DAWKUR7nU7wUZ2ZBRuYvhTxCTuPn-4BB6FHJ6ArMYmu0JAl4HOppawpihgHpPTXlHFOhS6AXo8opltOH7f6g8XEI4w-ocrBsKe3MeVftxqoM
+  domain: suntimes.com
+  path: /
+  expires: 1790259472.696106
+  size: 120
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:17:52.696Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: __tbc
+  value: '%7Bkpex%7DDBwdY5Gg5hpiz86756_t33bbKBLMQTgfU2gVe2zdTXL4NRbUzOpKsQO2Bf4tGRU8'
+  domain: suntimes.com
+  path: /
+  expires: 1790259472.686977
+  size: 79
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:17:52.686Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: _ga_WNZJXCWVZQ
+  value: GS2.1.s1755699472$o1$g0$t1755699472$j60$l0$h0
+  domain: suntimes.com
+  path: /
+  expires: 1790259472.38533
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:17:52.385Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 422
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=G-WNZJXCWVZQ&cx=c&gtm=45He58i1v858910465za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/destination?id=G-WNZJXCWVZQ&cx=c&gtm=45He58i1v858910465za200:422:273)'
+      - columnNumber: 239
+        lineNumber: 424
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=G-WNZJXCWVZQ&cx=c&gtm=45He58i1v858910465za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/destination?id=G-WNZJXCWVZQ&cx=c&gtm=45He58i1v858910465za200:424:239)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.589631252.1755699472
+  domain: suntimes.com
+  path: /
+  expires: 1790259472.362939
+  size: 29
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:17:52.362Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 422
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=G-WNZJXCWVZQ&cx=c&gtm=45He58i1v858910465za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/destination?id=G-WNZJXCWVZQ&cx=c&gtm=45He58i1v858910465za200:422:273)'
+      - columnNumber: 239
+        lineNumber: 424
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=G-WNZJXCWVZQ&cx=c&gtm=45He58i1v858910465za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/destination?id=G-WNZJXCWVZQ&cx=c&gtm=45He58i1v858910465za200:424:239)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: _omappvp
+  value: >-
+    iRl1FTpyKbfCETk9KGgCSAHej4drDzpeOFcNCl2JHee2HPliiHQbPWHKJKeSmDOqeic3bEj7aqI2tNPFEjWCtzxY05Eu9CCP
+  domain: chicago.suntimes.com
+  path: /
+  expires: 1790259471.401575
+  size: 104
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:17:51.401Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 2469
+        lineNumber: 1
+        fileName: https://a.omappapi.com/app/js/api.min.js
+        functionName: r.create
+        source: '    at r.create (https://a.omappapi.com/app/js/api.min.js:1:2469)'
+      - columnNumber: 3353
+        lineNumber: 1
+        fileName: https://a.omappapi.com/app/js/api.min.js
+        functionName: r.setPersistent
+        source: '    at r.setPersistent (https://a.omappapi.com/app/js/api.min.js:1:3353)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: ABTasty
+  value: >-
+    uid=db5yj7sx5fmend02&fst=1755699472645&pst=-1&cst=1755699472645&ns=1&pvt=1&pvis=1&th=
+  domain: suntimes.com
+  path: /
+  expires: 1789913872
+  size: 92
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-20T14:17:52.000Z
+  expiresDays: 396
+  log:
+    stack:
+      - columnNumber: 6963
+        lineNumber: 1
+        fileName: https://try.abtasty.com/shared/commons.dd224728b868eaa6e015.js
+        functionName: Object.i [as set]
+        source: '    at Object.i [as set] (https://try.abtasty.com/shared/commons.dd224728b868eaa6e015.js:1:6963)'
+      - columnNumber: 101963
+        lineNumber: 1
+        fileName: >-
+          https://try.abtasty.com/d2852c94bf36ebe98db7e8fee48d0946/main.8652bdc8fa0eeff796dd.js
+        functionName: q.save
+        source: '    at q.save (https://try.abtasty.com/d2852c94bf36ebe98db7e8fee48d0946/main.8652bdc8fa0eeff796dd.js:1:101963)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: _parsely_visitor
+  value: >-
+    {%22id%22:%22pid=ec4b0f6e-61c7-4ca6-a1ab-01a22ef5cbce%22%2C%22session_count%22:1%2C%22last_session_ts%22:1755699472497}
+  domain: suntimes.com
+  path: /
+  expires: 1789863472
+  size: 135
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-20T00:17:52.000Z
+  expiresDays: 395.42
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/chicago.suntimes.com/p.js?gtm_ver=3.1
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/chicago.suntimes.com/p.js?gtm_ver=3.1:7:28147)'
+      - columnNumber: 28354
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/chicago.suntimes.com/p.js?gtm_ver=3.1
+        functionName: n.extendExpiry
+        source: '    at n.extendExpiry (https://cdn.parsely.com/keys/chicago.suntimes.com/p.js?gtm_ver=3.1:7:28354)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: cX_G
+  value: cx%3A3evvmlnvtu49m2xzrxtgxpbtdu%3A23ntcey16ldcf
+  domain: suntimes.com
+  path: /
+  expires: 1789827474
+  size: 51
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:17:54.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 52354
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.set
+        source: '    at Object.set (https://cdn.cxense.com/cx.js:6:52354)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: _awl
+  value: >-
+    3.1755699472.5-98c556340b3c1210105831e82a18759e-6763652d6575726f70652d7765737431-0
+  domain: chicago.suntimes.com
+  path: /
+  expires: 1789827473.017
+  size: 86
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:17:53.017Z
+  expiresDays: 395
+  firstPartyStorage: false
+- name: cX_P
+  value: mek24uiqd7okk3rz
+  domain: suntimes.com
+  path: /
+  expires: 1789827473
+  size: 20
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:17:53.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 52354
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.set
+        source: '    at Object.set (https://cdn.cxense.com/cx.js:6:52354)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: _pcus
+  value: >-
+    eyJ1c2VyU2VnbWVudHMiOnsiQ09NUE9TRVIxWCI6eyJzZWdtZW50cyI6WyJMVGM6OWEzN2RlMjk5MWFjNGQ5ZjQ5OGMxN2VmYTg4OTkxY2I4YjBkZTBmYzpub19zY29yZSIsIkxUcmV0dXJuOjJmNjhlOTQxZWFjNzM4NTI0YmNhZTVhMDEyMjRjN2M0MWIwNmFjYjA6bm9fc2NvcmUiLCJMVHM6ZmY3M2M5MmNjNWY1ZGQwNTlmZDRhN2U2NjA5NWI0NDVjOGM3NjhhMzpub19zY29yZSJdfX19
+  domain: suntimes.com
+  path: /
+  expires: 1789827472
+  size: 297
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:17:52.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 61388
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: f
+        source: '    at f (https://cdn.tinypass.com/api/tinypass.min.js:1:61388)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: _pctx
+  value: >-
+    %7Bu%7DN4IgrgzgpgThIC4B2YA2qA05owMoBcBDfSREQpAeyRCwgEt8oBJAEzIEYOAWADgDYAnAHZ%2BvAKzcATN3GDBUgAziQAXyA
+  domain: suntimes.com
+  path: /
+  expires: 1789827471
+  size: 107
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:17:51.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 61388
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: f
+        source: '    at f (https://cdn.tinypass.com/api/tinypass.min.js:1:61388)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: _pcid
+  value: '%7B%22browserId%22%3A%22mek24uiqd7okk3rz%22%7D'
+  domain: suntimes.com
+  path: /
+  expires: 1789827471
+  size: 51
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:17:51.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 61388
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: f
+        source: '    at f (https://cdn.tinypass.com/api/tinypass.min.js:1:61388)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: _zitok
+  value: 14857d5802cb695cdeae1755699474
+  domain: chicago.suntimes.com
+  path: /
+  expires: 1787235475
+  size: 36
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:17:55.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 6834
+        lineNumber: 1
+        fileName: https://js.zi-scripts.com/zi-tag.js
+        functionName: window.zitag.setCookie
+        source: '    at window.zitag.setCookie (https://js.zi-scripts.com/zi-tag.js:1:6834)'
+      - columnNumber: 7996
+        lineNumber: 1
+        fileName: https://js.zi-scripts.com/zi-tag.js
+        functionName: window.zitag.GetListOfEntitlements
+        source: '    at window.zitag.GetListOfEntitlements (https://js.zi-scripts.com/zi-tag.js:1:7996)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: pnespsdk_visitor
+  value: mek24uiqd7okk3rz
+  domain: chicago.suntimes.com
+  path: /
+  expires: 1787235474
+  size: 32
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:17:54.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 79996
+        lineNumber: 1
+        fileName: https://api-esp.piano.io/public/sdk/vx/sdk.js?v=xxx&i=19
+        functionName: y.setCookie
+        source: '    at y.setCookie (https://api-esp.piano.io/public/sdk/vx/sdk.js?v=xxx&i=19:1:79996)'
+      - columnNumber: 74059
+        lineNumber: 1
+        fileName: https://api-esp.piano.io/public/sdk/vx/sdk.js?v=xxx&i=19
+        source: '    at https://api-esp.piano.io/public/sdk/vx/sdk.js?v=xxx&i=19:1:74059'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: _pc_wbezemail
+  value: 'true'
+  domain: chicago.suntimes.com
+  path: /
+  expires: 1787235472
+  size: 17
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:17:52.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: _pc_daily_rundown
+  value: 'true'
+  domain: suntimes.com
+  path: /
+  expires: 1787235472
+  size: 21
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:17:52.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: _pc_external_newsletter
+  value: 'true'
+  domain: suntimes.com
+  path: /
+  expires: 1787235472
+  size: 27
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:17:52.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: fourdayvisitor
+  value: '2025-08-20'
+  domain: suntimes.com
+  path: /
+  expires: 1787235471
+  size: 24
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:17:51.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 495
+        lineNumber: 1
+        source: '    at <anonymous>:1:495'
+      - columnNumber: 57
+        lineNumber: 2
+        source: '    at <anonymous>:2:57'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: _clck
+  value: 12exj72%5E2%5Efym%5E0%5E2058
+  domain: suntimes.com
+  path: /
+  expires: 1787235471
+  size: 33
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:17:51.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 67965
+        lineNumber: 2
+        fileName: https://scripts.clarity.ms/0.8.25/clarity.js
+        functionName: fo
+        source: '    at fo (https://scripts.clarity.ms/0.8.25/clarity.js:2:67965)'
+      - columnNumber: 66374
+        lineNumber: 2
+        fileName: https://scripts.clarity.ms/0.8.25/clarity.js
+        functionName: io
+        source: '    at io (https://scripts.clarity.ms/0.8.25/clarity.js:2:66374)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: VISITOR_PRIVACY_METADATA
+  value: CgJHQhIEGgAgJQ%3D%3D
+  domain: youtube.com
+  path: /
+  expires: 1771251471.513338
+  size: 44
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://suntimes.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T14:17:51.513Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/dpLLO3wHolQ?enablejsapi=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/dpLLO3wHolQ?enablejsapi=1
+    type: Cookie.HTTP
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: VISITOR_INFO1_LIVE
+  value: c9BqukGlO_o
+  domain: youtube.com
+  path: /
+  expires: 1771251471.513272
+  size: 29
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://suntimes.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T14:17:51.513Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/dpLLO3wHolQ?enablejsapi=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/dpLLO3wHolQ?enablejsapi=1
+    type: Cookie.HTTP
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: __Secure-ROLLOUT_TOKEN
+  value: CMC95_X-yJzt3gEQ8JGymsqZjwMY8JGymsqZjwM%3D
+  domain: youtube.com
+  path: /
+  expires: 1771251471.513174
+  size: 64
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://suntimes.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T14:17:51.513Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/dpLLO3wHolQ?enablejsapi=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/dpLLO3wHolQ?enablejsapi=1
+    type: Cookie.HTTP
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: __pnahc
+  value: '0'
+  domain: chicago.suntimes.com
+  path: /
+  expires: 1763479072
+  size: 8
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T15:17:52.000Z
+  expiresDays: 90.04
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: _gcl_au
+  value: 1.1.220596764.1755699472
+  domain: suntimes.com
+  path: /
+  expires: 1763475472
+  size: 31
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T14:17:52.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 503
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-K0F0MB46T8&cx=c&gtm=45He58i1v858910465za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-K0F0MB46T8&cx=c&gtm=45He58i1v858910465za200:503:273)'
+      - columnNumber: 239
+        lineNumber: 505
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-K0F0MB46T8&cx=c&gtm=45He58i1v858910465za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-K0F0MB46T8&cx=c&gtm=45He58i1v858910465za200:505:239)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: cw-test-20250227-request-viewable-v7-90-10
+  value: control
+  domain: chicago.suntimes.com
+  path: /
+  expires: 1758291472
+  size: 49
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T14:17:52.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 94130
+        lineNumber: 2
+        fileName: >-
+          https://dn0qt3r0xannq.cloudfront.net/suntimesmedia-uwoh4jM1m5/chicago.suntimes.com/prebid-wrapper.js
+        functionName: Object.i [as set]
+        source: '    at Object.i [as set] (https://dn0qt3r0xannq.cloudfront.net/suntimesmedia-uwoh4jM1m5/chicago.suntimes.com/prebid-wrapper.js:2:94130)'
+      - columnNumber: 174438
+        lineNumber: 2
+        fileName: >-
+          https://dn0qt3r0xannq.cloudfront.net/suntimesmedia-uwoh4jM1m5/chicago.suntimes.com/prebid-wrapper.js
+        functionName: a
+        source: '    at a (https://dn0qt3r0xannq.cloudfront.net/suntimesmedia-uwoh4jM1m5/chicago.suntimes.com/prebid-wrapper.js:2:174438)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: cw-test-20250625-prebid-v2-test-1-99
+  value: control
+  domain: chicago.suntimes.com
+  path: /
+  expires: 1758291472
+  size: 43
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T14:17:52.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 94130
+        lineNumber: 2
+        fileName: >-
+          https://dn0qt3r0xannq.cloudfront.net/suntimesmedia-uwoh4jM1m5/chicago.suntimes.com/prebid-wrapper.js
+        functionName: Object.i [as set]
+        source: '    at Object.i [as set] (https://dn0qt3r0xannq.cloudfront.net/suntimesmedia-uwoh4jM1m5/chicago.suntimes.com/prebid-wrapper.js:2:94130)'
+      - columnNumber: 174438
+        lineNumber: 2
+        fileName: >-
+          https://dn0qt3r0xannq.cloudfront.net/suntimesmedia-uwoh4jM1m5/chicago.suntimes.com/prebid-wrapper.js
+        functionName: a
+        source: '    at a (https://dn0qt3r0xannq.cloudfront.net/suntimesmedia-uwoh4jM1m5/chicago.suntimes.com/prebid-wrapper.js:2:174438)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: __pid
+  value: .suntimes.com
+  domain: suntimes.com
+  path: /
+  expires: 1758291472
+  size: 18
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: High
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T14:17:52.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: __pat
+  value: '-18000000'
+  domain: suntimes.com
+  path: /
+  expires: 1758291472
+  size: 14
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T14:17:52.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: cw-test-htlbid-tude0-100
+  value: tude
+  domain: chicago.suntimes.com
+  path: /
+  expires: 1758291471
+  size: 28
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T14:17:51.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 7097
+        lineNumber: 2
+        fileName: >-
+          https://dn0qt3r0xannq.cloudfront.net/suntimesmedia-uwoh4jM1m5/chicago.suntimes.com/prebid-load.js
+        functionName: Object.i [as set]
+        source: '    at Object.i [as set] (https://dn0qt3r0xannq.cloudfront.net/suntimesmedia-uwoh4jM1m5/chicago.suntimes.com/prebid-load.js:2:7097)'
+      - columnNumber: 31606
+        lineNumber: 2
+        fileName: >-
+          https://dn0qt3r0xannq.cloudfront.net/suntimesmedia-uwoh4jM1m5/chicago.suntimes.com/prebid-load.js
+        functionName: eS
+        source: '    at eS (https://dn0qt3r0xannq.cloudfront.net/suntimesmedia-uwoh4jM1m5/chicago.suntimes.com/prebid-load.js:2:31606)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: _clsk
+  value: 1qxav81%5E1755699472471%5E1%5E0%5Es.clarity.ms%2Fcollect
+  domain: suntimes.com
+  path: /
+  expires: 1755785872
+  size: 61
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:17:52.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 68075
+        lineNumber: 2
+        fileName: https://scripts.clarity.ms/0.8.25/clarity.js
+        functionName: fo
+        source: '    at fo (https://scripts.clarity.ms/0.8.25/clarity.js:2:68075)'
+      - columnNumber: 66050
+        lineNumber: 2
+        fileName: https://scripts.clarity.ms/0.8.25/clarity.js
+        functionName: ao
+        source: '    at ao (https://scripts.clarity.ms/0.8.25/clarity.js:2:66050)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: __pvi
+  value: >-
+    eyJpZCI6InYtbWVrMjR1ajNzMjNyNHc1dSIsImRvbWFpbiI6Ii5zdW50aW1lcy5jb20iLCJ0aW1lIjoxNzU1Njk5NDcyNjkyfQ%3D%3D
+  domain: suntimes.com
+  path: /
+  expires: 1755785872
+  size: 109
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:17:52.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: _parsely_session
+  value: >-
+    {%22sid%22:1%2C%22surl%22:%22https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet%22%2C%22sref%22:%22%22%2C%22sts%22:1755699472497%2C%22slts%22:0}
+  domain: suntimes.com
+  path: /
+  expires: 1755701272
+  size: 186
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:47:52.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/chicago.suntimes.com/p.js?gtm_ver=3.1
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/chicago.suntimes.com/p.js?gtm_ver=3.1:7:28147)'
+      - columnNumber: 28354
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/chicago.suntimes.com/p.js?gtm_ver=3.1
+        functionName: n.extendExpiry
+        source: '    at n.extendExpiry (https://cdn.parsely.com/keys/chicago.suntimes.com/p.js?gtm_ver=3.1:7:28354)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: ABTastySession
+  value: >-
+    mrasn=&lp=https%253A%252F%252Fchicago.suntimes.com%252F2023%252F7%252F20%252F23802300%252Fat-the-table-with-lynn-sweet
+  domain: suntimes.com
+  path: /
+  expires: 1755701272
+  size: 132
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:47:52.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 6963
+        lineNumber: 1
+        fileName: https://try.abtasty.com/shared/commons.dd224728b868eaa6e015.js
+        functionName: Object.i [as set]
+        source: '    at Object.i [as set] (https://try.abtasty.com/shared/commons.dd224728b868eaa6e015.js:1:6963)'
+      - columnNumber: 112418
+        lineNumber: 1
+        fileName: >-
+          https://try.abtasty.com/d2852c94bf36ebe98db7e8fee48d0946/main.8652bdc8fa0eeff796dd.js
+        functionName: h.save
+        source: '    at h.save (https://try.abtasty.com/d2852c94bf36ebe98db7e8fee48d0946/main.8652bdc8fa0eeff796dd.js:1:112418)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: _omappvs
+  value: '1755699471383'
+  domain: chicago.suntimes.com
+  path: /
+  expires: 1755700671
+  size: 21
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:37:51.000Z
+  expiresDays: 0.01
+  log:
+    stack:
+      - columnNumber: 2469
+        lineNumber: 1
+        fileName: https://a.omappapi.com/app/js/api.min.js
+        functionName: r.create
+        source: '    at r.create (https://a.omappapi.com/app/js/api.min.js:1:2469)'
+      - columnNumber: 2520
+        lineNumber: 1
+        fileName: https://a.omappapi.com/app/js/api.min.js
+        functionName: r.sessionCreate
+        source: '    at r.sessionCreate (https://a.omappapi.com/app/js/api.min.js:1:2520)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: __adblocker
+  value: 'false'
+  domain: chicago.suntimes.com
+  path: /
+  expires: 1755699771
+  size: 16
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:22:51.000Z
+  expiresDays: 0
+  log:
+    stack:
+      - columnNumber: 900
+        lineNumber: 1
+        fileName: https://www.npttech.com/advertising.js
+        functionName: 'n'
+        source: '    at n (https://www.npttech.com/advertising.js:1:900)'
+      - columnNumber: 1033
+        lineNumber: 1
+        fileName: https://www.npttech.com/advertising.js
+        functionName: Array.c
+        source: '    at Array.c (https://www.npttech.com/advertising.js:1:1033)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: YSC
+  value: BPteBWXroHI
+  domain: youtube.com
+  path: /
+  expires: -1
+  size: 14
+  httpOnly: true
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://suntimes.com
+    hasCrossSiteAncestor: true
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/dpLLO3wHolQ?enablejsapi=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/dpLLO3wHolQ?enablejsapi=1
+    type: Cookie.HTTP
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: non_paid
+  value: is_non_paid
+  domain: suntimes.com
+  path: /
+  expires: -1
+  size: 19
+  httpOnly: false
+  secure: false
+  session: true
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: pnespsdk_ssn
+  value: '%7B%22%24s%22%3A1755699474240%2C%22visitNumber%22%3A1%7D'
+  domain: chicago.suntimes.com
+  path: /
+  expires: -1
+  size: 68
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 79996
+        lineNumber: 1
+        fileName: https://api-esp.piano.io/public/sdk/vx/sdk.js?v=xxx&i=19
+        functionName: y.setCookie
+        source: '    at y.setCookie (https://api-esp.piano.io/public/sdk/vx/sdk.js?v=xxx&i=19:1:79996)'
+      - columnNumber: 73393
+        lineNumber: 1
+        fileName: https://api-esp.piano.io/public/sdk/vx/sdk.js?v=xxx&i=19
+        functionName: Object.<anonymous>
+        source: '    at Object.<anonymous> (https://api-esp.piano.io/public/sdk/vx/sdk.js?v=xxx&i=19:1:73393)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  firstPartyStorage: false
+- name: cookies.js_dtest
+  domain: suntimes.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/chicago.suntimes.com/p.js?gtm_ver=3.1
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/chicago.suntimes.com/p.js?gtm_ver=3.1:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/chicago.suntimes.com/p.js?gtm_ver=3.1
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/chicago.suntimes.com/p.js?gtm_ver=3.1:7:28423)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  session: true
+  firstPartyStorage: false
+- name: ABTastyDomainTest
+  domain: suntimes.com
+  path: /
+  value: 'true'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 76023
+        lineNumber: 1
+        fileName: >-
+          https://try.abtasty.com/d2852c94bf36ebe98db7e8fee48d0946/main.8652bdc8fa0eeff796dd.js
+        functionName: A
+        source: '    at A (https://try.abtasty.com/d2852c94bf36ebe98db7e8fee48d0946/main.8652bdc8fa0eeff796dd.js:1:76023)'
+      - columnNumber: 76503
+        lineNumber: 1
+        fileName: >-
+          https://try.abtasty.com/d2852c94bf36ebe98db7e8fee48d0946/main.8652bdc8fa0eeff796dd.js
+        functionName: I
+        source: '    at I (https://try.abtasty.com/d2852c94bf36ebe98db7e8fee48d0946/main.8652bdc8fa0eeff796dd.js:1:76503)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  session: true
+  firstPartyStorage: false
+- name: LANG
+  domain: tinypass.com
+  path: /
+  value: en_US
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://buy.tinypass.com/checkout/template/cacheableShow.html?aid=FV0czWAOfe&templateId=OTCVVMBM6RUW&templateVariantId=OTV9BOXSG2DUE&offerId=fakeOfferId&experienceId=EXLOOV8B8790&iframeId=offer_988a8027f4f5dd3a28d6-0&displayMode=inline&pianoIdUrl=https%3A%2F%2Fauth.suntimes.com%2Fid%2F&widget=template&url=https%3A%2F%2Fchicago.suntimes.com%2F2023%2F7%2F20%2F23802300%2Fat-the-table-with-lynn-sweet
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://buy.tinypass.com/checkout/template/cacheableShow.html?aid=FV0czWAOfe&templateId=OTCVVMBM6RUW&templateVariantId=OTV9BOXSG2DUE&offerId=fakeOfferId&experienceId=EXLOOV8B8790&iframeId=offer_988a8027f4f5dd3a28d6-0&displayMode=inline&pianoIdUrl=https%3A%2F%2Fauth.suntimes.com%2Fid%2F&widget=template&url=https%3A%2F%2Fchicago.suntimes.com%2F2023%2F7%2F20%2F23802300%2Fat-the-table-with-lynn-sweet
+    type: Cookie.HTTP
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  session: true
+  firstPartyStorage: false
+- name: _cq_check
+  domain: chicago.suntimes.com
+  path: /2023/7/20/23802300
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 12687
+        lineNumber: 1
+        fileName: https://rock.defybrick.com/placement_invocation?id=65349&idx=0
+        functionName: oe
+        source: '    at oe (https://rock.defybrick.com/placement_invocation?id=65349&idx=0:1:12687)'
+      - columnNumber: 4211
+        lineNumber: 1
+        fileName: https://rock.defybrick.com/placement_invocation?id=65349&idx=0
+        functionName: tt
+        source: '    at tt (https://rock.defybrick.com/placement_invocation?id=65349&idx=0:1:4211)'
+    type: Cookie.JS
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  session: true
+  firstPartyStorage: false
+- name: weird_get_top_level_domain
+  domain: com
+  path: /
+  value: cookie
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 23250
+        lineNumber: 1
+        fileName: >-
+          https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1
+        functionName: Object.r [as getTopDomain]
+        source: '    at Object.r [as getTopDomain] (https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1:1:23250)'
+      - columnNumber: 14768
+        lineNumber: 1
+        fileName: >-
+          https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1:1:14768)'
+    type: Cookie.JS
+    location: https://chicago.suntimes.com
+  session: true
+  firstPartyStorage: false
+- name: weird_get_top_level_domain
+  domain: tinypass.com
+  path: /
+  value: cookie
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 23250
+        lineNumber: 1
+        fileName: >-
+          https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1
+        functionName: Object.r [as getTopDomain]
+        source: '    at Object.r [as getTopDomain] (https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1:1:23250)'
+      - columnNumber: 14768
+        lineNumber: 1
+        fileName: >-
+          https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1:1:14768)'
+    type: Cookie.JS
+    location: https://chicago.suntimes.com
+  session: true
+  firstPartyStorage: false
+- name: weird_get_top_level_domain
+  domain: buy.tinypass.com
+  path: /
+  value: cookie
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 23250
+        lineNumber: 1
+        fileName: >-
+          https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1
+        functionName: Object.r [as getTopDomain]
+        source: '    at Object.r [as getTopDomain] (https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1:1:23250)'
+      - columnNumber: 14768
+        lineNumber: 1
+        fileName: >-
+          https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1:1:14768)'
+    type: Cookie.JS
+    location: https://chicago.suntimes.com
+  session: true
+  firstPartyStorage: false
+- name: SM
+  domain: c.clarity.ms
+  path: /
+  value: T
+  expires: -1
+  log:
+    stack:
+      - fileName: https://c.clarity.ms/c.gif
+        source: set in Set-Cookie HTTP response header for https://c.clarity.ms/c.gif
+    type: Cookie.HTTP
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  session: true
+  firstPartyStorage: false
+- name: _cfuvid
+  domain: zoominfo.com
+  path: /
+  value: smFd5lPj5gfrjizo5bCmB6xw2raXn8jopaFqhhZg4So-1755699475192-0.0.1.1-604800000
+  expires: -1
+  log:
+    stack:
+      - fileName: https://ws.zoominfo.com/pixel/67f7bb8900c7df3bbbbbca0f/?iszitag=true
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ws.zoominfo.com/pixel/67f7bb8900c7df3bbbbbca0f/?iszitag=true
+    type: Cookie.HTTP
+    location: >-
+      https://chicago.suntimes.com/2023/7/20/23802300/at-the-table-with-lynn-sweet
+  session: true
+  firstPartyStorage: false

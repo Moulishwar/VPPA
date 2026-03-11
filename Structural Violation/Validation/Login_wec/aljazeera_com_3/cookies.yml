@@ -1,0 +1,359 @@
+- name: __cf_bm
+  domain: onesignal.com
+  path: /
+  value: >-
+    Ve0E08xlnvw0oOpDiPDLF1ejIdcC8R1QQKYGtvPhu.E-1755698434-1.0.1.1-AkpfOmTi_EEmCoWakleW1Ao8Mo_.vInmmt3n4p1Yaw53aNDWnOw8caBYkTvHzB1fNJLT4nb4w3j1Ee4X9Rhd9nIBGY546a9iyUhGp4Jaq4A
+  expires: 2025-08-20T14:30:34.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.es6.js?v=160502
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.es6.js?v=160502
+    type: Cookie.HTTP
+    location: >-
+      https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+  expiresDays: 0.02
+  session: false
+  firstPartyStorage: false
+- name: _chartbeat4
+  domain: aljazeera.com
+  path: /
+  value: t=R9GmbBbhrq_BbSRBc9Lr6NDqe0rj&E=0&x=511&c=0.05&y=1438&w=927
+  expires: 2025-08-20T14:01:37.000Z
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.1540766254.1755698434
+  domain: aljazeera.com
+  path: /
+  expires: 1790258434.172938
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:00:34.172Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 462
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-XN9JB9Q0M1
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-XN9JB9Q0M1:462:273)'
+      - columnNumber: 239
+        lineNumber: 464
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-XN9JB9Q0M1
+        functionName: ws
+        source: '    at ws (https://www.googletagmanager.com/gtag/js?id=G-XN9JB9Q0M1:464:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+  firstPartyStorage: false
+- name: _ga_XN9JB9Q0M1
+  value: GS2.1.s1755698434$o1$g0$t1755698434$j60$l0$h0
+  domain: aljazeera.com
+  path: /
+  expires: 1790258434.172276
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:00:34.172Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 462
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-XN9JB9Q0M1
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-XN9JB9Q0M1:462:273)'
+      - columnNumber: 239
+        lineNumber: 464
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-XN9JB9Q0M1
+        functionName: ws
+        source: '    at ws (https://www.googletagmanager.com/gtag/js?id=G-XN9JB9Q0M1:464:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+  firstPartyStorage: false
+- name: _cb
+  value: C7RNZDDBYOd3Buz-nN
+  domain: aljazeera.com
+  path: /
+  expires: 1789826434
+  size: 21
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:00:34.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+  firstPartyStorage: false
+- name: _chartbeat2
+  value: .1755698434438.1755698434438.1.y39bdF0coIHUBAQp69wxDTzs5h.1
+  domain: aljazeera.com
+  path: /
+  expires: 1789826434
+  size: 70
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:00:34.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+  firstPartyStorage: false
+- name: AMP_9e2bdeb55f
+  value: >-
+    JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjI4NTBkMWJlZC1jYzE2LTRkNWMtYjVhZC00ZDM0OWQxNmJmZjQlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzU1Njk4NDM0ODg3JTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlMkMlMjJsYXN0RXZlbnRUaW1lJTIyJTNBMTc1NTY5ODQzNTM0OCUyQyUyMmxhc3RFdmVudElkJTIyJTNBMSU3RA==
+  domain: aljazeera.com
+  path: /
+  expires: 1787234435
+  size: 262
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:00:35.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 29675
+        lineNumber: 1
+        fileName: https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz
+        functionName: e.<anonymous>
+        source: '    at e.<anonymous> (https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz:1:29675)'
+      - columnNumber: 2282
+        lineNumber: 1
+        fileName: https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz
+        source: '    at https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz:1:2282'
+    type: Cookie.JS
+    location: >-
+      https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+  firstPartyStorage: false
+- name: OptanonConsent
+  value: >-
+    isGpcEnabled=0&datestamp=Wed+Aug+20+2025+15%3A00%3A34+GMT%2B0100+(British+Summer+Time)&version=202503.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=138e91f5-c518-4090-9437-f611f65ab7a0&interactionCount=0&isAnonUser=1&landingPath=https%3A%2F%2Fwww.aljazeera.com%2Fvideo%2Fcounting-the-cost%2F2025%2F8%2F7%2Fis-trump-winning-the-trade-war-and-at-what-cost-to-the-economy&groups=C0001%3A1%2CC0007%3A1%2CC0002%3A0%2CC0003%3A0%2CC0004%3A0%2CC0005%3A0%2CV2STACK42%3A0
+  domain: aljazeera.com
+  path: /
+  expires: 1787234434
+  size: 485
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:00:34.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 36899
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202503.2.0/otBannerSdk.js
+        functionName: Dt.setCookie
+        source: '    at Dt.setCookie (https://cdn.cookielaw.org/scripttemplates/202503.2.0/otBannerSdk.js:7:36899)'
+      - columnNumber: 34820
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202503.2.0/otBannerSdk.js
+        functionName: Dt.writeCookieParam
+        source: '    at Dt.writeCookieParam (https://cdn.cookielaw.org/scripttemplates/202503.2.0/otBannerSdk.js:7:34820)'
+    type: Cookie.JS
+    location: >-
+      https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+  firstPartyStorage: false
+- name: _cb_svref
+  value: external
+  domain: aljazeera.com
+  path: /
+  expires: 1755700234
+  size: 17
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:30:34.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+  firstPartyStorage: false
+- name: _splunk_rum_sid
+  value: >-
+    %7B%22id%22%3A%22757bf081a123b6e51bf254b46433e6d4%22%2C%22startTime%22%3A1755698434450%7D
+  domain: www.aljazeera.com
+  path: /
+  expires: 1755699334.451557
+  size: 104
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:15:34.451Z
+  expiresDays: 0.01
+  log:
+    stack:
+      - columnNumber: 124926
+        lineNumber: 2
+        fileName: https://www.aljazeera.com/thirdparty/splunk-otel-web.min.js?v=0.19.1
+        functionName: Object.set
+        source: '    at Object.set (https://www.aljazeera.com/thirdparty/splunk-otel-web.min.js?v=0.19.1:2:124926)'
+      - columnNumber: 131507
+        lineNumber: 2
+        fileName: https://www.aljazeera.com/thirdparty/splunk-otel-web.min.js?v=0.19.1
+        functionName: ls
+        source: '    at ls (https://www.aljazeera.com/thirdparty/splunk-otel-web.min.js?v=0.19.1:2:131507)'
+    type: Cookie.JS
+    location: >-
+      https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+  firstPartyStorage: false
+- name: _cbt
+  domain: aljazeera.com
+  path: /video/counting-the-cost/2025/8/7
+  value: _cbt
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 390
+        lineNumber: 16
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: Xa
+        source: '    at Xa (https://static.chartbeat.com/js/chartbeat.js:16:390)'
+      - columnNumber: 128
+        lineNumber: 34
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: Rb
+        source: '    at Rb (https://static.chartbeat.com/js/chartbeat.js:34:128)'
+    type: Cookie.JS
+    location: >-
+      https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+  session: true
+  firstPartyStorage: false
+- name: AMP_TEST
+  domain: www.aljazeera.com
+  path: /
+  value: JTIyMTc1NTY5ODQzNDg3OSUyMg==
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 29675
+        lineNumber: 1
+        fileName: https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz
+        functionName: e.<anonymous>
+        source: '    at e.<anonymous> (https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz:1:29675)'
+      - columnNumber: 2282
+        lineNumber: 1
+        fileName: https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz
+        source: '    at https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz:1:2282'
+    type: Cookie.JS
+    location: >-
+      https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+  session: true
+  firstPartyStorage: false
+- name: AMP_TLDTEST
+  domain: aljazeera.com
+  path: /
+  value: MQ==
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 29675
+        lineNumber: 1
+        fileName: https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz
+        functionName: e.<anonymous>
+        source: '    at e.<anonymous> (https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz:1:29675)'
+      - columnNumber: 2282
+        lineNumber: 1
+        fileName: https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz
+        source: '    at https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz:1:2282'
+    type: Cookie.JS
+    location: >-
+      https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+  session: true
+  firstPartyStorage: false

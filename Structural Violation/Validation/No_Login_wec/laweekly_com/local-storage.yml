@@ -1,0 +1,41 @@
+https://www.laweekly.com:
+  il_cuid:
+    value: 7cf56845-521a-4a4b-b043-2d2d1f623831
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 160517
+          lineNumber: 1
+          fileName: https://resources.infolinks.com/js/2003.005-4.011/ice.js
+          functionName: n.gsdCallback
+          source: '    at n.gsdCallback (https://resources.infolinks.com/js/2003.005-4.011/ice.js:1:160517)'
+        - columnNumber: 7831
+          lineNumber: 1
+          fileName: https://resources.infolinks.com/js/2003.005-4.011/ice.js
+          functionName: n.fire
+          source: '    at n.fire (https://resources.infolinks.com/js/2003.005-4.011/ice.js:1:7831)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.laweekly.com/beyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la/
+  d3dsd2VsLm8:
+    value:
+      d: 1755688873343
+      vc: 1
+      pi: 1
+      ed: 1758280873343
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 151548
+          lineNumber: 1
+          fileName: https://resources.infolinks.com/js/2003.005-4.011/ice.js
+          functionName: n.saveToStorage
+          source: '    at n.saveToStorage (https://resources.infolinks.com/js/2003.005-4.011/ice.js:1:151548)'
+        - columnNumber: 150940
+          lineNumber: 1
+          fileName: https://resources.infolinks.com/js/2003.005-4.011/ice.js
+          functionName: n.prepareVisitCount
+          source: '    at n.prepareVisitCount (https://resources.infolinks.com/js/2003.005-4.011/ice.js:1:150940)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.laweekly.com/beyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la/

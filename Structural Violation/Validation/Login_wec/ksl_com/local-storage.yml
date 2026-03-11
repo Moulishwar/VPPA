@@ -1,0 +1,565 @@
+https://www.ksl.com:
+  ab.storage.triggers.08279373-5f4c-4539-9a3e-117896d5ed15:
+    value:
+      v: []
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 166
+          lineNumber: 97
+          fileName: https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js
+          functionName: mc.store
+          source: '    at mc.store (https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js:97:166)'
+        - columnNumber: 99
+          lineNumber: 95
+          fileName: https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js
+          functionName: P
+          source: '    at P (https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js:95:99)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ksl.com/article/51359329/body-camera-footage-captures-post-malones-accused-stalker-as-woman-awaits-court-hearing
+  tentacles_qkl66xymkwphf3pwr85uub9wk3jf6x10_useIngestionApi:
+    value: true
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 22293
+          lineNumber: 1
+          fileName: https://tentacles.smartocto.com/ten/tentacle.js
+          source: '    at https://tentacles.smartocto.com/ten/tentacle.js:1:22293'
+        - columnNumber: 27530
+          lineNumber: 1
+          fileName: https://tentacles.smartocto.com/ten/tentacle.js
+          functionName: n.onreadystatechange
+          source: '    at n.onreadystatechange (https://tentacles.smartocto.com/ten/tentacle.js:1:27530)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ksl.com/article/51359329/body-camera-footage-captures-post-malones-accused-stalker-as-woman-awaits-court-hearing
+  tentacles_qkl66xymkwphf3pwr85uub9wk3jf6x10_brand:
+    value: ksl
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 20608
+          lineNumber: 1
+          fileName: https://tentacles.smartocto.com/ten/tentacle.js
+          source: '    at https://tentacles.smartocto.com/ten/tentacle.js:1:20608'
+        - columnNumber: 27530
+          lineNumber: 1
+          fileName: https://tentacles.smartocto.com/ten/tentacle.js
+          functionName: n.onreadystatechange
+          source: '    at n.onreadystatechange (https://tentacles.smartocto.com/ten/tentacle.js:1:27530)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ksl.com/article/51359329/body-camera-footage-captures-post-malones-accused-stalker-as-woman-awaits-court-hearing
+  tentacles_qkl66xymkwphf3pwr85uub9wk3jf6x10_data_layer_config:
+    value:
+      - window:
+          mapping:
+            - inputField: brandId
+              outputField: brandId
+            - inputField: window.location.href
+              outputField: uri
+            - inputField: window._ain.title
+              outputField: title
+            - inputField: window._ain.postid
+              outputField: relationId
+            - inputField: window._ain.sections
+              outputField: section
+            - inputField: window._ain.authors
+              outputField: author
+            - inputField: window._ain.tags
+              outputField: tags
+            - inputField: window._ain.pubdate
+              outputField: timestamp
+            - inputField: window._ain.access_level
+              outputField: articleAccess
+            - inputField: window._ain.article_type
+              outputField: articleType
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 21654
+          lineNumber: 1
+          fileName: https://tentacles.smartocto.com/ten/tentacle.js
+          source: '    at https://tentacles.smartocto.com/ten/tentacle.js:1:21654'
+        - columnNumber: 27530
+          lineNumber: 1
+          fileName: https://tentacles.smartocto.com/ten/tentacle.js
+          functionName: n.onreadystatechange
+          source: '    at n.onreadystatechange (https://tentacles.smartocto.com/ten/tentacle.js:1:27530)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ksl.com/article/51359329/body-camera-footage-captures-post-malones-accused-stalker-as-woman-awaits-court-hearing
+  tentacles_qkl66xymkwphf3pwr85uub9wk3jf6x10_urls:
+    value: []
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 20490
+          lineNumber: 1
+          fileName: https://tentacles.smartocto.com/ten/tentacle.js
+          source: '    at https://tentacles.smartocto.com/ten/tentacle.js:1:20490'
+        - columnNumber: 27530
+          lineNumber: 1
+          fileName: https://tentacles.smartocto.com/ten/tentacle.js
+          functionName: n.onreadystatechange
+          source: '    at n.onreadystatechange (https://tentacles.smartocto.com/ten/tentacle.js:1:27530)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ksl.com/article/51359329/body-camera-footage-captures-post-malones-accused-stalker-as-woman-awaits-court-hearing
+  ab.storage.requestAttempts.08279373-5f4c-4539-9a3e-117896d5ed15:
+    value:
+      v:
+        data: 1
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 166
+          lineNumber: 97
+          fileName: https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js
+          functionName: mc.store
+          source: '    at mc.store (https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js:97:166)'
+        - columnNumber: 99
+          lineNumber: 95
+          fileName: https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js
+          functionName: P
+          source: '    at P (https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js:95:99)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ksl.com/article/51359329/body-camera-footage-captures-post-malones-accused-stalker-as-woman-awaits-court-hearing
+  tentacles_qkl66xymkwphf3pwr85uub9wk3jf6x10_page_urls:
+    value:
+      - https://www.ksl.com/
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 22413
+          lineNumber: 1
+          fileName: https://tentacles.smartocto.com/ten/tentacle.js
+          source: '    at https://tentacles.smartocto.com/ten/tentacle.js:1:22413'
+        - columnNumber: 27530
+          lineNumber: 1
+          fileName: https://tentacles.smartocto.com/ten/tentacle.js
+          functionName: n.onreadystatechange
+          source: '    at n.onreadystatechange (https://tentacles.smartocto.com/ten/tentacle.js:1:27530)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ksl.com/article/51359329/body-camera-footage-captures-post-malones-accused-stalker-as-woman-awaits-court-hearing
+  ab.storage.messagingSessionStart.08279373-5f4c-4539-9a3e-117896d5ed15:
+    value:
+      v: 1755700082164
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 166
+          lineNumber: 97
+          fileName: https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js
+          functionName: mc.store
+          source: '    at mc.store (https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js:97:166)'
+        - columnNumber: 99
+          lineNumber: 95
+          fileName: https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js
+          functionName: P
+          source: '    at P (https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js:95:99)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ksl.com/article/51359329/body-camera-footage-captures-post-malones-accused-stalker-as-woman-awaits-court-hearing
+  ab.storage.sessionId.08279373-5f4c-4539-9a3e-117896d5ed15:
+    value:
+      v: >-
+        g:b161a5d9-21fa-e4d2-9733-7a0f02e55768|e:1755701882164|c:1755700082164|l:1755700082164
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 166
+          lineNumber: 97
+          fileName: https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js
+          functionName: mc.store
+          source: '    at mc.store (https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js:97:166)'
+        - columnNumber: 373
+          lineNumber: 105
+          fileName: https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js
+          functionName: pc.store
+          source: '    at pc.store (https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js:105:373)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ksl.com/article/51359329/body-camera-footage-captures-post-malones-accused-stalker-as-woman-awaits-court-hearing
+  ab.storage.lastReqToEndpoint.08279373-5f4c-4539-9a3e-117896d5ed15:
+    value:
+      v:
+        data: 1755700082190
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 166
+          lineNumber: 97
+          fileName: https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js
+          functionName: mc.store
+          source: '    at mc.store (https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js:97:166)'
+        - columnNumber: 99
+          lineNumber: 95
+          fileName: https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js
+          functionName: P
+          source: '    at P (https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js:95:99)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ksl.com/article/51359329/body-camera-footage-captures-post-malones-accused-stalker-as-woman-awaits-court-hearing
+  ab.storage.device.08279373-5f4c-4539-9a3e-117896d5ed15:
+    value:
+      v:
+        browser: Unknown Browser
+        browser_version: Unknown Version
+        os_version: Windows
+        resolution: 800x600
+        locale: en-gb
+        time_zone: Europe/London
+        user_agent: >-
+          Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML,like Gecko)
+          Chrome/126.0.6478.126 Safari/537.36
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 166
+          lineNumber: 97
+          fileName: https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js
+          functionName: mc.store
+          source: '    at mc.store (https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js:97:166)'
+        - columnNumber: 99
+          lineNumber: 95
+          fileName: https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js
+          functionName: P
+          source: '    at P (https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js:95:99)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ksl.com/article/51359329/body-camera-footage-captures-post-malones-accused-stalker-as-woman-awaits-court-hearing
+  tentacles_qkl66xymkwphf3pwr85uub9wk3jf6x10_main_content:
+    value: h1#storyTitle, article#kslMainArticle
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 20656
+          lineNumber: 1
+          fileName: https://tentacles.smartocto.com/ten/tentacle.js
+          source: '    at https://tentacles.smartocto.com/ten/tentacle.js:1:20656'
+        - columnNumber: 27530
+          lineNumber: 1
+          fileName: https://tentacles.smartocto.com/ten/tentacle.js
+          functionName: n.onreadystatechange
+          source: '    at n.onreadystatechange (https://tentacles.smartocto.com/ten/tentacle.js:1:27530)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ksl.com/article/51359329/body-camera-footage-captures-post-malones-accused-stalker-as-woman-awaits-court-hearing
+  ab.storage.triggers.ts.08279373-5f4c-4539-9a3e-117896d5ed15:
+    value:
+      v: 1755700083302
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 166
+          lineNumber: 97
+          fileName: https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js
+          functionName: mc.store
+          source: '    at mc.store (https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js:97:166)'
+        - columnNumber: 99
+          lineNumber: 95
+          fileName: https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js
+          functionName: P
+          source: '    at P (https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js:95:99)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ksl.com/article/51359329/body-camera-footage-captures-post-malones-accused-stalker-as-woman-awaits-court-hearing
+  ab.storage.sdk_metadata.08279373-5f4c-4539-9a3e-117896d5ed15:
+    value:
+      v:
+        - wcd
+        - gg
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 166
+          lineNumber: 97
+          fileName: https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js
+          functionName: mc.store
+          source: '    at mc.store (https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js:97:166)'
+        - columnNumber: 99
+          lineNumber: 95
+          fileName: https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js
+          functionName: P
+          source: '    at P (https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js:95:99)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ksl.com/article/51359329/body-camera-footage-captures-post-malones-accused-stalker-as-woman-awaits-court-hearing
+  tentacles_qkl66xymkwphf3pwr85uub9wk3jf6x10_imageTesting:
+    value: true
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 22539
+          lineNumber: 1
+          fileName: https://tentacles.smartocto.com/ten/tentacle.js
+          source: '    at https://tentacles.smartocto.com/ten/tentacle.js:1:22539'
+        - columnNumber: 27530
+          lineNumber: 1
+          fileName: https://tentacles.smartocto.com/ten/tentacle.js
+          functionName: n.onreadystatechange
+          source: '    at n.onreadystatechange (https://tentacles.smartocto.com/ten/tentacle.js:1:27530)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ksl.com/article/51359329/body-camera-footage-captures-post-malones-accused-stalker-as-woman-awaits-court-hearing
+  tentacles_qkl66xymkwphf3pwr85uub9wk3jf6x10_features:
+    value:
+      - landingPages
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 22597
+          lineNumber: 1
+          fileName: https://tentacles.smartocto.com/ten/tentacle.js
+          source: '    at https://tentacles.smartocto.com/ten/tentacle.js:1:22597'
+        - columnNumber: 27530
+          lineNumber: 1
+          fileName: https://tentacles.smartocto.com/ten/tentacle.js
+          functionName: n.onreadystatechange
+          source: '    at n.onreadystatechange (https://tentacles.smartocto.com/ten/tentacle.js:1:27530)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ksl.com/article/51359329/body-camera-footage-captures-post-malones-accused-stalker-as-woman-awaits-court-hearing
+  tentacles_qkl66xymkwphf3pwr85uub9wk3jf6x10_urls_time:
+    value: Wed Aug 20 2025 15:28:34 GMT+0100 (British Summer Time)
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 27546
+          lineNumber: 1
+          fileName: https://tentacles.smartocto.com/ten/tentacle.js
+          functionName: n.onreadystatechange
+          source: '    at n.onreadystatechange (https://tentacles.smartocto.com/ten/tentacle.js:1:27546)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ksl.com/article/51359329/body-camera-footage-captures-post-malones-accused-stalker-as-woman-awaits-court-hearing
+  ab.storage.deviceId.08279373-5f4c-4539-9a3e-117896d5ed15:
+    value:
+      v: >-
+        g:6fdd8ff4-a008-639a-4a96-090aa6d3e298|e:undefined|c:1755700082170|l:1755700082170
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 166
+          lineNumber: 97
+          fileName: https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js
+          functionName: mc.store
+          source: '    at mc.store (https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js:97:166)'
+        - columnNumber: 373
+          lineNumber: 105
+          fileName: https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js
+          functionName: pc.store
+          source: '    at pc.store (https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js:105:373)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ksl.com/article/51359329/body-camera-footage-captures-post-malones-accused-stalker-as-woman-awaits-court-hearing
+  m-ksl-messages:
+    value:
+      unread: {}
+      listing-conversations: []
+      enabled: false
+      user: {}
+      populated: false
+      init-function: null
+      _:
+        updated:
+          enabled: Wed Aug 20 2025 15:28:03 GMT+0100 (British Summer Time)
+      time: 1755700083082
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 1009
+          lineNumber: 1
+          fileName: https://static.ksl.com/m-ksl-messages-twilio-client/messages.js
+          functionName: Object.save
+          source: '    at Object.save (https://static.ksl.com/m-ksl-messages-twilio-client/messages.js:1:1009)'
+        - columnNumber: 12141
+          lineNumber: 1
+          fileName: https://static.ksl.com/m-ksl-messages-twilio-client/messages.js
+          source: '    at https://static.ksl.com/m-ksl-messages-twilio-client/messages.js:1:12141'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ksl.com/article/51359329/body-camera-footage-captures-post-malones-accused-stalker-as-woman-awaits-court-hearing
+  tentacles_qkl66xymkwphf3pwr85uub9wk3jf6x10_domainregex:
+    value: /([0-9]{8,})
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 20553
+          lineNumber: 1
+          fileName: https://tentacles.smartocto.com/ten/tentacle.js
+          source: '    at https://tentacles.smartocto.com/ten/tentacle.js:1:20553'
+        - columnNumber: 27530
+          lineNumber: 1
+          fileName: https://tentacles.smartocto.com/ten/tentacle.js
+          functionName: n.onreadystatechange
+          source: '    at n.onreadystatechange (https://tentacles.smartocto.com/ten/tentacle.js:1:27530)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ksl.com/article/51359329/body-camera-footage-captures-post-malones-accused-stalker-as-woman-awaits-court-hearing
+  _gcl_ls:
+    value:
+      schema: gcl
+      version: 1
+      gcl_ctr:
+        value:
+          value: 0
+          creationTimeMs: 1755700084471
+        expires: 1763476084471
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 174
+          lineNumber: 369
+          fileName: >-
+            https://www.googletagmanager.com/gtag/js?id=GT-KT49CVZH&l=kslDataLayer&cx=c&gtm=45He58i1v71929427za200
+          functionName: Ur
+          source: '    at Ur (https://www.googletagmanager.com/gtag/js?id=GT-KT49CVZH&l=kslDataLayer&cx=c&gtm=45He58i1v71929427za200:369:174)'
+        - columnNumber: 929
+          lineNumber: 364
+          fileName: >-
+            https://www.googletagmanager.com/gtag/js?id=GT-KT49CVZH&l=kslDataLayer&cx=c&gtm=45He58i1v71929427za200
+          functionName: Sr
+          source: '    at Sr (https://www.googletagmanager.com/gtag/js?id=GT-KT49CVZH&l=kslDataLayer&cx=c&gtm=45He58i1v71929427za200:364:929)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ksl.com/article/51359329/body-camera-footage-captures-post-malones-accused-stalker-as-woman-awaits-court-hearing
+  ab.storage.session_id_for_cached_metadata.08279373-5f4c-4539-9a3e-117896d5ed15:
+    value:
+      v: b161a5d9-21fa-e4d2-9733-7a0f02e55768
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 166
+          lineNumber: 97
+          fileName: https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js
+          functionName: mc.store
+          source: '    at mc.store (https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js:97:166)'
+        - columnNumber: 99
+          lineNumber: 95
+          fileName: https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js
+          functionName: P
+          source: '    at P (https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js:95:99)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ksl.com/article/51359329/body-camera-footage-captures-post-malones-accused-stalker-as-woman-awaits-court-hearing
+  ab.storage.lastSdkReq.08279373-5f4c-4539-9a3e-117896d5ed15:
+    value:
+      v: 1755700082189
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 166
+          lineNumber: 97
+          fileName: https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js
+          functionName: mc.store
+          source: '    at mc.store (https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js:97:166)'
+        - columnNumber: 99
+          lineNumber: 95
+          fileName: https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js
+          functionName: P
+          source: '    at P (https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js:95:99)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ksl.com/article/51359329/body-camera-footage-captures-post-malones-accused-stalker-as-woman-awaits-court-hearing
+  tentacles_qkl66xymkwphf3pwr85uub9wk3jf6x10_reading_time:
+    value: true
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 21793
+          lineNumber: 1
+          fileName: https://tentacles.smartocto.com/ten/tentacle.js
+          source: '    at https://tentacles.smartocto.com/ten/tentacle.js:1:21793'
+        - columnNumber: 27530
+          lineNumber: 1
+          fileName: https://tentacles.smartocto.com/ten/tentacle.js
+          functionName: n.onreadystatechange
+          source: '    at n.onreadystatechange (https://tentacles.smartocto.com/ten/tentacle.js:1:27530)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ksl.com/article/51359329/body-camera-footage-captures-post-malones-accused-stalker-as-woman-awaits-court-hearing
+  ab.storage.serverConfig.08279373-5f4c-4539-9a3e-117896d5ed15:
+    value:
+      v:
+        s: 5.8.1
+        l: 1749651071
+        e:
+          - test
+        a: []
+        p: []
+        m: 21600
+        v: >-
+          BAFps0-mfGXXE1elPV-pbQxaCDl_TR7eEApoEb6rwCNrfjtNTg1X4wApHUaJ9_FyCTVOGrMHhb-EOTII5EttLLo=
+        c:
+          enabled: true
+          rate_limit:
+            capacity: 5
+            enabled: true
+            refill_rate: 180
+        f:
+          enabled: false
+        grl:
+          capacity: 30
+          enabled: true
+          endpoint_overrides:
+            content_cards/sync:
+              capacity: 5
+              refill_rate: 180
+            push/redeliver:
+              capacity: 1
+              refill_rate: 180
+          refill_rate: 30
+        b:
+          enabled: true
+          max_placements: 10
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 166
+          lineNumber: 97
+          fileName: https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js
+          functionName: mc.store
+          source: '    at mc.store (https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js:97:166)'
+        - columnNumber: 99
+          lineNumber: 95
+          fileName: https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js
+          functionName: P
+          source: '    at P (https://js.appboycdn.com/web-sdk/5.8/braze.no-amd.min.js:95:99)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ksl.com/article/51359329/body-camera-footage-captures-post-malones-accused-stalker-as-woman-awaits-court-hearing
+  DESERETDIGITAL_ENSIGHTEN_PRIVACY_TLD-www.ksl.com:
+    value: ksl.com
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 323
+          lineNumber: 233
+          fileName: https://www.ksl.com/ensighten_news
+          source: '    at https://www.ksl.com/ensighten_news:233:323'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ksl.com/article/51359329/body-camera-footage-captures-post-malones-accused-stalker-as-woman-awaits-court-hearing
+  tentacles_qkl66xymkwphf3pwr85uub9wk3jf6x10_domainsearchpath:
+    value: id|main_content
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 20371
+          lineNumber: 1
+          fileName: https://tentacles.smartocto.com/ten/tentacle.js
+          source: '    at https://tentacles.smartocto.com/ten/tentacle.js:1:20371'
+        - columnNumber: 27530
+          lineNumber: 1
+          fileName: https://tentacles.smartocto.com/ten/tentacle.js
+          functionName: n.onreadystatechange
+          source: '    at n.onreadystatechange (https://tentacles.smartocto.com/ten/tentacle.js:1:27530)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ksl.com/article/51359329/body-camera-footage-captures-post-malones-accused-stalker-as-woman-awaits-court-hearing

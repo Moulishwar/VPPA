@@ -1,0 +1,261 @@
+- url: https://cs/6035829/beacon.js
+  query: null
+  filter: /beacon.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:35:54 GMT
+  stack:
+    - fileName: >-
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+      source: >-
+        requested from
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+        and matched with easyprivacy.txt filter /beacon.js
+  occurrances: 1
+- url: >-
+    https://www.webmd.com/static/v/c?site=comscore&event=comscoreInitialCall&wcbType=undefined
+  query:
+    site: comscore
+    event: comscoreInitialCall
+    wcbType: undefined
+  filter: '||webmd.com/static/v/c?'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:35:54 GMT
+  stack:
+    - fileName: >-
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+      source: >-
+        requested from
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+        and matched with easyprivacy.txt filter ||webmd.com/static/v/c?
+  occurrances: 2
+- url: https://cdn.cookielaw.org/scripttemplates/202506.1.0/otBannerSdk.js
+  query: null
+  filter: /otBannerSdk.js
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:35:54 GMT
+  stack:
+    - fileName: >-
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+      source: >-
+        requested from
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+        and matched with fanboy-annoyance.txt filter /otBannerSdk.js
+  occurrances: 1
+- url: https://tranquilveranda.com/assets/js/o4w74ojf996i.index.js
+  query: null
+  filter: '||tranquilveranda.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:35:55 GMT
+  stack:
+    - fileName: >-
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+      source: >-
+        requested from
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+        and matched with easyprivacy.txt filter ||tranquilveranda.com^
+  occurrances: 1
+- url: https://www.googleadservices.com/pagead/conversion_async.js
+  query: null
+  filter: '||googleadservices.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:35:55 GMT
+  stack:
+    - fileName: >-
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+      source: >-
+        requested from
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+        and matched with easyprivacy.txt filter
+        ||googleadservices.com^$third-party
+  occurrances: 1
+- url: >-
+    https://privacy-policy.truste.com/privacy-seal/seal?rid=07326333-3522-463d-81bf-f00fd7171fff
+  query:
+    rid: 07326333-3522-463d-81bf-f00fd7171fff
+  filter: '||privacy-policy.truste.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:35:55 GMT
+  stack:
+    - fileName: >-
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+      source: >-
+        requested from
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+        and matched with easyprivacy.txt filter
+        ||privacy-policy.truste.com^$third-party
+  occurrances: 1
+- url: >-
+    https://ssl.o.webmd.com/ee/v1/interact?configId=24908b7e-fabd-41ed-af5a-cc9b0d16aa1d&requestId=87794295-9ebe-4af1-a301-1e9b0ad27d04
+  query:
+    configId: 24908b7e-fabd-41ed-af5a-cc9b0d16aa1d
+    requestId: 87794295-9ebe-4af1-a301-1e9b0ad27d04
+  filter: '||o.webmd.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:35:55 GMT
+  stack:
+    - fileName: >-
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+      source: >-
+        requested from
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+        and matched with easyprivacy.txt filter ||o.webmd.com^
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/2c8c1e17b98c/27339f98909a/8bcb2920fb22/RC841b65a8a8f74ec782de8c900d9414f6-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:35:55 GMT
+  stack:
+    - fileName: >-
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+      source: >-
+        requested from
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/2c8c1e17b98c/27339f98909a/8bcb2920fb22/RC34564fd372354706b56ce021f908ff09-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:35:55 GMT
+  stack:
+    - fileName: >-
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+      source: >-
+        requested from
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/2c8c1e17b98c/27339f98909a/8bcb2920fb22/RC0f81e4c98493492fa9d06b47be9398a0-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:35:55 GMT
+  stack:
+    - fileName: >-
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+      source: >-
+        requested from
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/2c8c1e17b98c/27339f98909a/8bcb2920fb22/RCccdf677c095b47d5b300071c86c39f45-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:35:56 GMT
+  stack:
+    - fileName: >-
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+      source: >-
+        requested from
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/2c8c1e17b98c/27339f98909a/8bcb2920fb22/RCedf519991b6c4bc0ab3a0ccb3f4b8542-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:35:56 GMT
+  stack:
+    - fileName: >-
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+      source: >-
+        requested from
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/2c8c1e17b98c/27339f98909a/8bcb2920fb22/RC80739046669846b498a66af70651ded8-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:35:56 GMT
+  stack:
+    - fileName: >-
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+      source: >-
+        requested from
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/2c8c1e17b98c/27339f98909a/8bcb2920fb22/RC1b7f83a8919b42da8f3779aaef0f4e8d-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:35:56 GMT
+  stack:
+    - fileName: >-
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+      source: >-
+        requested from
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://tranquilveranda.com/u/gabs4u8cw4lqujppix9og9a3
+  query: null
+  filter: '||tranquilveranda.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:35:56 GMT
+  stack:
+    - fileName: >-
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+      source: >-
+        requested from
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+        and matched with easyprivacy.txt filter ||tranquilveranda.com^
+  occurrances: 1
+- url: https://tranquilveranda.com/gamkk7q5rtlk49w98r1gewaj
+  query: null
+  filter: '||tranquilveranda.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:35:56 GMT
+  stack:
+    - fileName: >-
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+      source: >-
+        requested from
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+        and matched with easyprivacy.txt filter ||tranquilveranda.com^
+  occurrances: 1
+- url: https://tranquilveranda.com/gbixuc7kewkzxgfwe8csatbv
+  query: null
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:35:57 GMT
+  stack:
+    - fileName: >-
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+      source: >-
+        requested from
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/2c8c1e17b98c/27339f98909a/8bcb2920fb22/RCc89c68a4cbb744c9969c2098485eb20a-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:36:00 GMT
+  stack:
+    - fileName: >-
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+      source: >-
+        requested from
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1

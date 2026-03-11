@@ -1,0 +1,657 @@
+- url: https://www.google-analytics.com/analytics.js
+  query: null
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:40 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+        and matched with easyprivacy.txt filter
+        ||google-analytics.com^$third-party
+  occurrances: 1
+- url: >-
+    https://ats-wrapper.privacymanager.io/ats-modules/203e3874-5877-45ec-a8d4-5beaa84bab40/ats.js
+  query: null
+  filter: '||privacymanager.io^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:25:40 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+        and matched with fanboy-annoyance.txt filter
+        ||privacymanager.io^$third-party
+  occurrances: 1
+- url: https://experianmatch.info/log.js?publisherid=MP001
+  query:
+    publisherid: MP001
+  filter: '||experianmatch.info^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:40 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+        and matched with easyprivacy.txt filter ||experianmatch.info^
+  occurrances: 1
+- url: https://geo.privacymanager.io/
+  query: null
+  filter: '||privacymanager.io^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:25:41 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+        and matched with fanboy-annoyance.txt filter
+        ||privacymanager.io^$third-party
+  occurrances: 1
+- url: >-
+    https://dpm.demdex.net/id?d_visid_ver=4.4.0&d_fieldgroup=MC&d_rtbd=json&d_ver=2&d_orgid=28280C0F53DB09900A490D45%40AdobeOrg&d_nsid=0&ts=1755699941230
+  query:
+    d_visid_ver: 4.4.0
+    d_fieldgroup: MC
+    d_rtbd: json
+    d_ver: 2
+    d_orgid: 28280C0F53DB09900A490D45@AdobeOrg
+    d_nsid: 0
+    ts: 1755699941230
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:41 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+        and matched with easyprivacy.txt filter ||demdex.net^
+  occurrances: 1
+- url: >-
+    https://www.google-analytics.com/j/collect?v=1&_v=j102&a=986538014&t=pageview&_s=1&dl=https%3A%2F%2Fwww.independent.co.uk%2Ftv%2Fjason-momoa-ozzy-osbourne-chief-of-war-b2799513.html&ul=en-gb&dt=Jason%20Momoa%20on%20stripping%20down%20for%20Chief%20of%20War%20%7C%20Culture%20%7C%20Independent%20TV&sr=800x600&vp=1680x927&_u=IEBAAEABAAAAACAAI~&jid=1855586980&gjid=1277793584&cid=958457076.1755699941&tid=G-8S3D4JVXRW&_gid=214775664.1755699941&_r=1&_slc=1&z=2010711327
+  query:
+    v: 1
+    _v: j102
+    a: 986538014
+    t: pageview
+    _s: 1
+    dl: >-
+      https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+    ul: en-gb
+    dt: Jason Momoa on stripping down for Chief of War | Culture | Independent TV
+    sr: 800x600
+    vp: 1680x927
+    _u: IEBAAEABAAAAACAAI~
+    jid: 1855586980
+    gjid: 1277793584
+    cid: 958457076.17557
+    tid: G-8S3D4JVXRW
+    _gid: 214775664.17556998
+    _r: 1
+    _slc: 1
+    z: 2010711327
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:41 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+        and matched with easyprivacy.txt filter
+        ||google-analytics.com^$third-party
+  occurrances: 1
+- url: >-
+    https://experianmatch.info/log?pxl=1&fpid=&publisherid=MP001&dnt=null&domain=www.independent.co.uk&gdprApplies=true&tcString=CQWcqAAQWcqAAAGABCENB3FgAAAAAEPgAAwIAAARmgWAABgAUABYAFQALgAcABAACQAFQAMgAaAA9AB-AEUAJgATgAqgB-AEIAI4AcgA7gB4wEHAQgAiwBIgCUgGcANoAeoBMgCpQFWALWAXQAvMBjIDJAGWANoAbmA4ABywEEwIzADhIAIDcwoAsABQAKgAegBFAHiAQgA9QC6AGMgOWAjMPAGAABAAUACoAHoAPwAigBOAHiAeoBdADGQIzEIA4ACwAqgB-AHcASkA2gCrCYAUAAIBnAFrAMZAcAVAEAABAAUACoAIoC1gF0AMZAjMWgBADuAVYAAA.YAAAAAAAAAAA
+  query:
+    pxl: 1
+    fpid: ''
+    publisherid: MP001
+    dnt: null
+    domain: www.independent.co.uk
+    gdprApplies: true
+    tcString: >-
+      CQWcqAAQWcqAAAGABCENB3FgAAAAAEPgAAwIAAARmgWAABgAUABYAFQALgAcABAACQAFQAMgAaAA9AB-AEUAJgATgAqgB-AEIAI4AcgA7gB4wEHAQgAiwBIgCUgGcANoAeoBMgCpQFWALWAXQAvMBjIDJAGWANoAbmA4ABywEEwIzADhIAIDcwoAsABQAKgAegBFAHiAQgA9QC6AGMgOWAjMPAGAABAAUACoAHoAPwAigBOAHiAeoBdADGQIzEIA4ACwAqgB-AHcASkA2gCrCYAUAAIBnAFrAMZAcAVAEAABAAUACoAIoC1gF0AMZAjMWgBADuAVYAAA.YAAAAAAAAAAA
+  filter: '||experianmatch.info^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:41 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+        and matched with easyprivacy.txt filter ||experianmatch.info^
+  occurrances: 1
+- url: https://uk-script.dotmetrics.net/door.js?id=6669
+  query:
+    id: 6669
+  filter: '||dotmetrics.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:41 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+        and matched with easyprivacy.txt filter ||dotmetrics.net^$third-party
+  occurrances: 1
+- url: https://static.chartbeat.com/js/chartbeat_video.js
+  query: null
+  filter: '||chartbeat.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:41 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+        and matched with easyprivacy.txt filter ||chartbeat.com^$third-party
+  occurrances: 1
+- url: https://static.chartbeat.com/js/chartbeat_mab.js
+  query: null
+  filter: '||static.chartbeat.com/js/chartbeat_mab.js$script,redirect=chartbeat.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:41 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+        and matched with easyprivacy.txt filter
+        ||static.chartbeat.com/js/chartbeat_mab.js$script,redirect=chartbeat.js
+  occurrances: 1
+- url: >-
+    https://5d79bce7-5d2b-427e-a6c4-b89b6c7bf048.edge.permutive.app/0c92f3e4-292f-4236-9f6b-47069949b84b-web.js
+  query: null
+  filter: '||permutive.app^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:41 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+        and matched with easyprivacy.txt filter ||permutive.app^
+  occurrances: 1
+- url: >-
+    https://independent.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.independent.co.uk
+  query:
+    d_nsid: 0
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:41 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||demdex.net^
+  occurrances: 1
+- url: >-
+    https://ssc.independent.co.uk/id?d_visid_ver=4.4.0&d_fieldgroup=A&mcorgid=28280C0F53DB09900A490D45%40AdobeOrg&mid=30908697048852202982345998778623029339&ts=1755699941545
+  query:
+    d_visid_ver: 4.4.0
+    d_fieldgroup: A
+    mcorgid: 28280C0F53DB09900A490D45@AdobeOrg
+    mid: 3.09086970488522e+37
+    ts: 1755699941545
+  filter: /id?d_visid_
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:41 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+        and matched with easyprivacy.txt filter /id?d_visid_
+  occurrances: 1
+- url: >-
+    https://cm.everesttech.net/cm/dd?d_uuid=30931948375419290252343961683852133328
+  query:
+    d_uuid: 3.093194837541929e+37
+  filter: '||everesttech.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:41 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+        and matched with easyprivacy.txt filter ||everesttech.net^
+  occurrances: 1
+- url: >-
+    https://ssc.independent.co.uk/b/ss/indepdev/1/JS-2.20.0/s49299823616231?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2015%3A25%3A41%203%20-60&mid=30908697048852202982345998778623029339&aamlh=6&ce=UTF-8&cdp=3&pageName=tv%2Farticle2799513&g=https%3A%2F%2Fwww.independent.co.uk%2Ftv%2Fjason-momoa-ozzy-osbourne-chief-of-war-b2799513.html&c.&cm.&ssf=1&.cm&.c&cc=GBP&ch=tv&server=www.independent.co.uk&events=event7&aamb=6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y&c1=D%3Dv1&v1=tv&h1=tv&c2=D%3Dv2&v2=tv&c3=independent.co.uk&v3=independent.co.uk&c8=Video%20Article&v8=Video%20Article&c9=D%3Dv9&v9=2799513&c10=D%3Dv10&v10=12%3A01%3A45&c11=D%3Dv11&v11=Jason%20Momoa%20on%20moshing%20at%20Ozzy%20Osbourne%E2%80%99s%20final%20gig%20and%20stripping%20down%20for%20Chief%20of%20War&c12=jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html&v12=tv&c13=D%3Dv13&v13=Eliza%20Ketcher&c15=video&c16=Thursday%2C%2031%20July%202025&v16=%2Ftv%2Fjason-momoa-ozzy-osbourne-chief-of-war-b2799513.html&c19=D%3Dv19&v19=Video%20hub&c20=D%3Dv20&v20=Internal&c22=D%3Dv22&v22=163&c23=D%3Dv23&v23=6&c24=D%3Dv24&v24=A2%2CB5%2CB8%2CF1&c31=D%3Dv31&c36=D%3Dv36&v36=Native&c38=Jason%20Momoa%2COzzy%20Osbourne%2CBlack%20Sabbath%2CThe%20Independent%2CAquaman&c39=D%3Dv39&c40=D%3Dg&c49=D%3Dv49&v49=Independent%20Video%20Hub&c64=D%3Dv64&v64=main.04bb19763c4aca6725ac.js&c65=Thursday%2C%2031%20July%202025&c66=free&c69=D%3Dv69&v69=not%20logged%20in&c70=D%3Dv70&c71=D%3Dv71&c75=D%3Dv75&v75=anonymous&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=28280C0F53DB09900A490D45%40AdobeOrg&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 15:25:41 3 -60
+    mid: 3.09086970488522e+37
+    aamlh: 6
+    ce: UTF-8
+    cdp: 3
+    pageName: tv/article2799513
+    g: >-
+      https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+    c.: null
+    cm.: null
+    ssf: 1
+    .cm: null
+    .c: null
+    cc: GBP
+    ch: tv
+    server: www.independent.co.uk
+    events: event7
+    aamb: 6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y
+    c1: D=v1
+    v1: tv
+    h1: tv
+    c2: D=v2
+    v2: tv
+    c3: independent.co.uk
+    v3: independent.co.uk
+    c8: Video Article
+    v8: Video Article
+    c9: D=v9
+    v9: 2799513
+    c10: D=v10
+    v10: '12:01:45'
+    c11: D=v11
+    v11: >-
+      Jason Momoa on moshing at Ozzy Osbourne’s final gig and stripping down for
+      Chief of War
+    c12: jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+    v12: tv
+    c13: D=v13
+    v13: Eliza Ketcher
+    c15: video
+    c16: Thursday, 31 July 2025
+    v16: /tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+    c19: D=v19
+    v19: Video hub
+    c20: D=v20
+    v20: Internal
+    c22: D=v22
+    v22: 163
+    c23: D=v23
+    v23: 6
+    c24: D=v24
+    v24: A2,B5,B8,F1
+    c31: D=v31
+    c36: D=v36
+    v36: Native
+    c38: Jason Momoa,Ozzy Osbourne,Black Sabbath,The Independent,Aquaman
+    c39: D=v39
+    c40: D=g
+    c49: D=v49
+    v49: Independent Video Hub
+    c64: D=v64
+    v64: main.04bb19763c4aca6725ac.js
+    c65: Thursday, 31 July 2025
+    c66: free
+    c69: D=v69
+    v69: not logged in
+    c70: D=v70
+    c71: D=v71
+    c75: D=v75
+    v75: anonymous
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: 28280C0F53DB09900A490D45@AdobeOrg
+    AQE: 1
+  filter: /b/ss/*&events=
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:41 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+        and matched with easyprivacy.txt filter /b/ss/*&events=
+  occurrances: 1
+- url: https://dpm.demdex.net/ibs:dpid=411&dpuuid=aKXa5QAAANn3BwN-
+  query: null
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:41 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+        and matched with easyprivacy.txt filter ||demdex.net^
+  occurrances: 1
+- url: >-
+    https://dpm.demdex.net/demconf.jpg?et:ibs%7cdata:dpid=411&dpuuid=aKXa5QAAANn3BwN-
+  query:
+    et:ibs%7cdata:dpid: 411
+    dpuuid: aKXa5QAAANn3BwN-
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:41 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+        and matched with easyprivacy.txt filter ||demdex.net^
+  occurrances: 1
+- url: >-
+    https://mab.chartbeat.com/mab_strategy/headline_testing/get_strategy/?host=independent.co.uk&domain=independent.co.uk&path=%2Ftv%2Fjason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+  query:
+    host: independent.co.uk
+    domain: independent.co.uk
+    path: /tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+  filter: '||chartbeat.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:41 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+        and matched with easyprivacy.txt filter ||chartbeat.com^$third-party
+  occurrances: 1
+- url: >-
+    https://ping.chartbeat.net/ping?h=independent.co.uk&p=%2Ftv%2Fjason-momoa-ozzy-osbourne-chief-of-war-b2799513.html&u=D3s978B4T79fD7wIi4&d=independent.co.uk&g=62356&g0=mediatype_video%2Carticle-typenon-premium%2C%2Cindependent-tv%2Ctopic-jason-momoa%2Ctopic-ozzy-osbourne%2Ctopic-black-sabbath%2Ctopic-the-independent%2Ctopic-aquaman&g1=Eliza%20Ketcher&g7=1753963305000&n=1&f=00001&c=0&x=0&m=0&y=7106&o=1680&w=927&j=45&R=1&W=0&I=0&E=0&e=0&r=&PA=https%3A%2F%2Fwww.independent.co.uk%2Ftv%2Fjason-momoa-ozzy-osbourne-chief-of-war-b2799513.html&b=1371&_s=%7B%22l%22%3Anull%2C%22hashed_email%22%3Anull%7D&t=IoFc2d3swsBqm4J9DCXoyxDpNSRt&V=150&i=Jason%20Momoa%20on%20moshing%20at%20Ozzy%20Osbourne%E2%80%99s%20final%20gig%20and%20stripping%20down%20for%20Chief%20of%20War&tz=-60&_acct=anon&sn=1&sv=BqqQgXluG2fDr6cUDCDw_o5B0EFim&sr=external&sd=1&im=067b0fff&_
+  query:
+    h: independent.co.uk
+    p: /tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+    u: D3s978B4T79fD7wIi4
+    d: independent.co.uk
+    g: 62356
+    g0: >-
+      mediatype_video,article-typenon-premium,,independent-tv,topic-jason-momoa,topic-ozzy-osbourne,topic-black-sabbath,topic-the-independent,topic-aquaman
+    g1: Eliza Ketcher
+    g7: 1753963305000
+    'n': 1
+    f: '00001'
+    c: 0
+    x: 0
+    m: 0
+    'y': 7106
+    o: 1680
+    w: 927
+    j: 45
+    R: 1
+    W: 0
+    I: 0
+    E: 0
+    e: 0
+    r: ''
+    PA: >-
+      https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+    b: 1371
+    _s:
+      l: null
+      hashed_email: null
+    t: IoFc2d3swsBqm4J9DCXoyxDpNSRt
+    V: 150
+    i: >-
+      Jason Momoa on moshing at Ozzy Osbourne’s final gig and stripping down for
+      Chief of War
+    tz: -60
+    _acct: anon
+    sn: 1
+    sv: BqqQgXluG2fDr6cUDCDw_o5B0EFim
+    sr: external
+    sd: 1
+    im: 067b0fff
+    _: null
+  filter: /ping?h=
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:41 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+        and matched with easyprivacy.txt filter /ping?h=
+  occurrances: 1
+- url: >-
+    https://ssc.independent.co.uk/b/ss/indepdev/1/JS-2.20.0/s49148412996914?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2015%3A25%3A41%203%20-60&mid=30908697048852202982345998778623029339&aamlh=6&ce=UTF-8&cdp=3&pageName=tv%2Farticle2799513&g=https%3A%2F%2Fwww.independent.co.uk%2Ftv%2Fjason-momoa-ozzy-osbourne-chief-of-war-b2799513.html&cc=GBP&events=event111&c3=independent.co.uk&v16=%2Ftv%2Fjason-momoa-ozzy-osbourne-chief-of-war-b2799513.html&c36=D%3Dv36&v36=Native&pe=lnk_o&pev2=SourcePoint%20CMP%20Impression&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=28280C0F53DB09900A490D45%40AdobeOrg&lrt=48&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 15:25:41 3 -60
+    mid: 3.09086970488522e+37
+    aamlh: 6
+    ce: UTF-8
+    cdp: 3
+    pageName: tv/article2799513
+    g: >-
+      https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+    cc: GBP
+    events: event111
+    c3: independent.co.uk
+    v16: /tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+    c36: D=v36
+    v36: Native
+    pe: lnk_o
+    pev2: SourcePoint CMP Impression
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: 28280C0F53DB09900A490D45@AdobeOrg
+    lrt: 48
+    AQE: 1
+  filter: /b/ss/*&events=
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:41 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+        and matched with easyprivacy.txt filter /b/ss/*&events=
+  occurrances: 1
+- url: >-
+    https://uk-script.dotmetrics.net/hit.gif?id=6669&url=https%3A%2F%2Fwww.independent.co.uk%2Ftv%2Fjason-momoa-ozzy-osbourne-chief-of-war-b2799513.html&dom=www.independent.co.uk&r=1755699941807&pvs=1&ecid=316cac0c-5360-4e88-90a9-8b4dd2501da4&c=false&tzOffset=-60&doorUrl=http%3a%2f%2fuk-script.dotmetrics.net%2fdoor.js%3fid%3d6669&dfph=&ver=345
+  query:
+    id: 6669
+    url: >-
+      https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+    dom: www.independent.co.uk
+    r: 1755699941807
+    pvs: 1
+    ecid: 316cac0c-5360-4e88-90a9-8b4dd2501da4
+    c: false
+    tzOffset: -60
+    doorUrl: http://uk-script.dotmetrics.net/door.js?id=6669
+    dfph: ''
+    ver: 345
+  filter: '||dotmetrics.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:41 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+        and matched with easyprivacy.txt filter ||dotmetrics.net^$third-party
+  occurrances: 1
+- url: >-
+    https://rm-script.dotmetrics.net/hit.gif?id=6669&url=https%3A%2F%2Fwww.independent.co.uk%2Ftv%2Fjason-momoa-ozzy-osbourne-chief-of-war-b2799513.html&dom=www.independent.co.uk&r=1755699941807&pvs=1&pvid=316cac0c-5360-4e88-90a9-8b4dd2501da4&c=false&tzOffset=-60
+  query:
+    id: 6669
+    url: >-
+      https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+    dom: www.independent.co.uk
+    r: 1755699941807
+    pvs: 1
+    pvid: 316cac0c-5360-4e88-90a9-8b4dd2501da4
+    c: false
+    tzOffset: -60
+  filter: '||dotmetrics.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:41 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+        and matched with easyprivacy.txt filter ||dotmetrics.net^$third-party
+  occurrances: 1
+- url: >-
+    https://www.googletagmanager.com/gtag/js?id=G-S88XNXPY0X&cx=c&gtm=45He58i1v830666029za200
+  query:
+    id: G-S88XNXPY0X
+    cx: c
+    gtm: 45He58i1v830666029za200
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:42 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://uk-script.dotmetrics.net/Scripts/ncs-script.js?v=345
+  query:
+    v: 345
+  filter: '||dotmetrics.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:42 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+        and matched with easyprivacy.txt filter ||dotmetrics.net^$third-party
+  occurrances: 1
+- url: >-
+    https://region1.google-analytics.com/g/collect?v=2&tid=G-S88XNXPY0X&gtm=45je58i1v884986262z8830666029za200zb830666029zd830666029&_p=1755699941470&gcs=G101&gcd=13q3t3q3q5l1&npa=1&dma_cps=-&dma=1&tcfd=1065q&tag_exp=101509157~103116026~103200004~103233427~104527906~104528501~104630779~104630781~104684208~104684211~104948813~105102050&gdid=dMjkzMm&cid=958457076.1755699941&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=denied&_s=1&sid=1755699942&sct=1&seg=0&dl=https%3A%2F%2Fwww.independent.co.uk%2Ftv%2Fjason-momoa-ozzy-osbourne-chief-of-war-b2799513.html&dt=Jason%20Momoa%20on%20stripping%20down%20for%20Chief%20of%20War%20%7C%20Culture%20%7C%20Independent%20TV&_tu=CA&en=page_view&_fv=1&_ss=1&tfd=2282
+  query:
+    v: 2
+    tid: G-S88XNXPY0X
+    gtm: 45je58i1v884986262z8830666029za200zb830666029zd830666029
+    _p: 1755699941470
+    gcs: G101
+    gcd: 13q3t3q3q5l1
+    npa: 1
+    dma_cps: '-'
+    dma: 1
+    tcfd: 1065q
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527906~104528501~104630779~104630781~104684208~104684211~104948813~105102050
+    gdid: dMjkzMm
+    cid: 958457076.17557
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: denied
+    _s: 1
+    sid: 1755699942
+    sct: 1
+    seg: 0
+    dl: >-
+      https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+    dt: Jason Momoa on stripping down for Chief of War | Culture | Independent TV
+    _tu: CA
+    en: page_view
+    _fv: 1
+    _ss: 1
+    tfd: 2282
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:42 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+        and matched with easyprivacy.txt filter
+        ||google-analytics.com^$third-party
+  occurrances: 2
+- url: >-
+    https://ssc.independent.co.uk/b/ss/indepdev/1/JS-2.20.0/s43862253352608?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2015%3A25%3A43%203%20-60&mid=30908697048852202982345998778623029339&aamlh=6&ce=UTF-8&cdp=3&pageName=tv%2Farticle2799513&g=https%3A%2F%2Fwww.independent.co.uk%2Ftv%2Fjason-momoa-ozzy-osbourne-chief-of-war-b2799513.html&cc=GBP&c3=independent.co.uk&v16=%2Ftv%2Fjason-momoa-ozzy-osbourne-chief-of-war-b2799513.html&c24=D%3Dv24&v24=A1&c36=D%3Dv36&v36=Native&pe=lnk_o&pev2=Update%20components%20list&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=28280C0F53DB09900A490D45%40AdobeOrg&lrt=94&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 15:25:43 3 -60
+    mid: 3.09086970488522e+37
+    aamlh: 6
+    ce: UTF-8
+    cdp: 3
+    pageName: tv/article2799513
+    g: >-
+      https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+    cc: GBP
+    c3: independent.co.uk
+    v16: /tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+    c24: D=v24
+    v24: A1
+    c36: D=v36
+    v36: Native
+    pe: lnk_o
+    pev2: Update components list
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: 28280C0F53DB09900A490D45@AdobeOrg
+    lrt: 94
+    AQE: 1
+  filter: /b/ss/*/JS-
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:43 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html
+        and matched with easyprivacy.txt filter /b/ss/*/JS-
+  occurrances: 1

@@ -1,0 +1,225 @@
+- name: mid
+  domain: itv.com
+  path: /
+  value: '8446994092542825791'
+  expires: 2028-08-19T14:27:10.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://tom.itv.com/itv/lserver/hserver/size=hubsponsorbutton/collection=x/site=itv/area=itvplayer.video/os=x/random=1755700030549/chanbrand=x/category=drama.and.soaps/pm=free/dm=nli/supertag=dflt,itv.10_6597/progtitle=under.the.bridge/service=itv.x/appname=dotcom/appversion=2.395.1/respformat=html/hman=google/hmod=chrome
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://tom.itv.com/itv/lserver/hserver/size=hubsponsorbutton/collection=x/site=itv/area=itvplayer.video/os=x/random=1755700030549/chanbrand=x/category=drama.and.soaps/pm=free/dm=nli/supertag=dflt,itv.10_6597/progtitle=under.the.bridge/service=itv.x/appname=dotcom/appversion=2.395.1/respformat=html/hman=google/hmod=chrome
+    type: Cookie.HTTP
+    location: https://www.itv.com/watch/under-the-bridge/10a6597
+  expiresDays: 1095
+  session: false
+  firstPartyStorage: false
+- name: _ga_D6PQ6YDTQK
+  value: GS2.1.s1755700030$o1$g1$t1755700033$j57$l0$h0
+  domain: itv.com
+  path: /
+  expires: 1790260033.764474
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:27:13.764Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 492
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-D6PQ6YDTQK&cx=c&gtm=45He58i1v830813885za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-D6PQ6YDTQK&cx=c&gtm=45He58i1v830813885za200:492:273)'
+      - columnNumber: 239
+        lineNumber: 494
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-D6PQ6YDTQK&cx=c&gtm=45He58i1v830813885za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-D6PQ6YDTQK&cx=c&gtm=45He58i1v830813885za200:494:239)'
+    type: Cookie.JS
+    location: https://www.itv.com/watch/under-the-bridge/10a6597
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.1457862500.1755700031
+  domain: itv.com
+  path: /
+  expires: 1790260033.62537
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:27:13.625Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 478
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-K7KV5F0ST7&cx=c&gtm=45He58i1v830813885za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-K7KV5F0ST7&cx=c&gtm=45He58i1v830813885za200:478:273)'
+      - columnNumber: 239
+        lineNumber: 480
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-K7KV5F0ST7&cx=c&gtm=45He58i1v830813885za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-K7KV5F0ST7&cx=c&gtm=45He58i1v830813885za200:480:239)'
+    type: Cookie.JS
+    location: https://www.itv.com/watch/under-the-bridge/10a6597
+  firstPartyStorage: false
+- name: _ga_K7KV5F0ST7
+  value: GS2.1.s1755700033$o1$g0$t1755700033$j60$l0$h0
+  domain: itv.com
+  path: /
+  expires: 1790260033.624044
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:27:13.624Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 478
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-K7KV5F0ST7&cx=c&gtm=45He58i1v830813885za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-K7KV5F0ST7&cx=c&gtm=45He58i1v830813885za200:478:273)'
+      - columnNumber: 239
+        lineNumber: 480
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-K7KV5F0ST7&cx=c&gtm=45He58i1v830813885za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-K7KV5F0ST7&cx=c&gtm=45He58i1v830813885za200:480:239)'
+    type: Cookie.JS
+    location: https://www.itv.com/watch/under-the-bridge/10a6597
+  firstPartyStorage: false
+- name: Itv.Cid
+  value: 24366962-5e0d-478d-9fd0-a3e58f8f66b3
+  domain: itv.com
+  path: /
+  expires: 1790260030.509163
+  size: 43
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:27:10.509Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 660774
+        lineNumber: 1
+        fileName: >-
+          https://www.itv.com/hades-assets/_next/static/chunks/pages/_app-8e2e804c73b2f19b.js
+        functionName: e.value
+        source: '    at e.value (https://www.itv.com/hades-assets/_next/static/chunks/pages/_app-8e2e804c73b2f19b.js:1:660774)'
+      - columnNumber: 783797
+        lineNumber: 1
+        fileName: >-
+          https://www.itv.com/hades-assets/_next/static/chunks/pages/_app-8e2e804c73b2f19b.js
+        functionName: i
+        source: '    at i (https://www.itv.com/hades-assets/_next/static/chunks/pages/_app-8e2e804c73b2f19b.js:1:783797)'
+    type: Cookie.JS
+    location: https://www.itv.com/watch/under-the-bridge/10a6597
+  firstPartyStorage: false
+- name: _abck
+  value: >-
+    4C267E4815C23EA619A010FC5C252410~-1~YAAQRWkXAnz2AbiYAQAA7GPgxw5Ajvl0CMYld038qhxBr/Q70vEpP9onYfrkn/JC+4n/v2kPwdxN4G3V8Vh1+lcvWDk6BCQm5B0ufLuJPu2BNYEq+5P5k6Abq5dMTHvDAvPRCxg0+06HiGlV+WHi1KYvrAyeMkV7h/fs32QINjsxvZz9ciUmJsRGQ2BWflKHK97hbUTWNq7MqrpvufRCN9wRfke0aRuZ9dLpkMkLyQPPd0WTLyCNezbxLmZrbiwTJjeBUxjwE57FVgBJx1YJRrae9l+aX3Ld7GDxBkRjubYUl6452fjVLqkooMeWX3yccq8qKh1zmEzWhQol4ajj8yLsUaPfbI/UIzcFAvOr4AMHOSnpxXmxVNpK2DPI0KJtUpsDSJV0wRCypy8jaHfmeTwguO2YhdnlZVFPiesFwnYpIYRVhH9vDrxSZh7YfVVfKvIYMRFgHvNOX5S4RUR3V8kXFIiiKmbTzQgQRSMssVhtmCAl9JXOltbK1iHVM9gU0OfJakfl4ItuB+P+OYNO4omFXzLuxCrUy98aBbcS~-1~-1~-1
+  domain: itv.com
+  path: /
+  expires: 1787236028.784826
+  size: 602
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:27:08.784Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://www.itv.com/7LO7fZXg/EW6/E6T/_k2fGKDQ-Y/w3wQGfwGS2JQQbOa/BCxDFUhs/FG/YxRiwwAWEB
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.itv.com/7LO7fZXg/EW6/E6T/_k2fGKDQ-Y/w3wQGfwGS2JQQbOa/BCxDFUhs/FG/YxRiwwAWEB
+    type: Cookie.HTTP
+    location: https://www.itv.com/watch/under-the-bridge/10a6597
+  firstPartyStorage: false
+- name: bm_sz
+  value: >-
+    2F511F81608C3DA37B24E43BF03D9176~YAAQRWkXAiL2AbiYAQAAj2Pgxxz4mFpjYxaqRI6lbokYytnlMiqxKo2/lBwpNC7I5lvGO1bu+R3WQSvJ2ttxbfjF/9HXDBIjg9kONsYzBs4fBZT3ICnQvPyMZZTKGPSThGXG5TZGAOWtgDkMdkdAUyPqjBMbacQa4mfnP4fC642YL64A8+4KLlMtBi6J5Y0DXQNjn+H8COedE8o7DJIr44JQE+JczEk/5fGI8TVRfVYprtwHwprLU23vbJNoZ+NXLi+lD+Ug8j+K+p7OgCd254QwQLGmD+8okkSjtluQ+3OUn4swSCOfXIPNMWZG+a+2q4Rtq64vtBhTYp8U6xK5T6FzeyZvtHE6d0mAZuimufRXoJ1GZPNrx2ZzMOOOAZjT0v91fnyfWuZk~4338499~3228227
+  domain: itv.com
+  path: /
+  expires: 1755714428.680721
+  size: 450
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T18:27:08.680Z
+  expiresDays: 0.17
+  log:
+    stack:
+      - fileName: https://www.itv.com/watch/under-the-bridge/10a6597
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.itv.com/watch/under-the-bridge/10a6597
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: Itv.Session
+  value: '{"tokens":{},"sticky":false,"redirect":"/watch/under-the-bridge/10a6597"}'
+  domain: itv.com
+  path: /
+  expires: -1
+  size: 84
+  httpOnly: false
+  secure: true
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 755437
+        lineNumber: 1
+        fileName: >-
+          https://www.itv.com/hades-assets/_next/static/chunks/pages/_app-8e2e804c73b2f19b.js
+        functionName: en
+        source: '    at en (https://www.itv.com/hades-assets/_next/static/chunks/pages/_app-8e2e804c73b2f19b.js:1:755437)'
+      - columnNumber: 757380
+        lineNumber: 1
+        fileName: >-
+          https://www.itv.com/hades-assets/_next/static/chunks/pages/_app-8e2e804c73b2f19b.js
+        source: '    at https://www.itv.com/hades-assets/_next/static/chunks/pages/_app-8e2e804c73b2f19b.js:1:757380'
+    type: Cookie.JS
+    location: https://www.itv.com/watch/under-the-bridge/10a6597
+  firstPartyStorage: false

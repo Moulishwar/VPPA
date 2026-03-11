@@ -1,0 +1,178 @@
+{
+  "url": "https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html",
+  "site_name": "cnbc_com_2",
+  "analysis_timestamp": "2025-08-20T15:18:53.834021",
+  "tracking_domains": {
+    "detected_domains": 24,
+    "wec_domains": 14,
+    "overlap": 10,
+    "detected_unique": 14,
+    "wec_unique": 4,
+    "overlap_rate": 35.714285714285715,
+    "detected_overlap": 41.66666666666667,
+    "wec_overlap": 71.42857142857143,
+    "coverage_score": 58.333333333333336,
+    "missing_rate": 28.57142857142857,
+    "overlap_domains": [
+      "p1cluster.cxense.com",
+      "id.cxense.com",
+      "sb.scorecardresearch.com",
+      "cdn.cookielaw.org",
+      "c2.piano.io",
+      "vtrk.doubleverify.com",
+      "geolocation.onetrust.com",
+      "cdn.cxense.com",
+      "dpm.demdex.net",
+      "comcluster.cxense.com"
+    ],
+    "detected_unique_domains": [
+      "pagead2.googlesyndication.com",
+      "sp.auth.adobe.com",
+      "dashboard.tinypass.com",
+      "www.google.com",
+      "cdn.tinypass.com",
+      "config.aps.amazon-adsystem.com",
+      "securepubads.g.doubleclick.net",
+      "www.gstatic.com",
+      "pub.doubleverify.com",
+      "micro.rubiconproject.com",
+      "entitlement.auth.adobe.com",
+      "c.amazon-adsystem.com",
+      "buy.tinypass.com",
+      "fonts.gstatic.com"
+    ],
+    "wec_unique_domains": [
+      "prd.jwpltx.com",
+      "www.cnbc.com",
+      "assets.adobedtm.com",
+      "www.nbcudigitaladops.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 25,
+    "wec_cookies": 28,
+    "overlap": 18,
+    "detected_unique": 7,
+    "wec_unique": 10,
+    "overlap_rate": 51.42857142857142,
+    "detected_overlap": 72.0,
+    "wec_overlap": 64.28571428571429,
+    "coverage_score": 28.000000000000004,
+    "missing_rate": 35.714285714285715,
+    "overlap_cookies": [
+      "adops_master_kvs",
+      "cookietest",
+      "__tbc",
+      "client_type",
+      "_dd_s",
+      "xbc",
+      "__pvi",
+      "client_version",
+      "usprivacy",
+      "__pat",
+      "OptanonConsent",
+      "_pcid",
+      "_pctx",
+      "cX_G",
+      "cX_P",
+      "test",
+      "_cookie_test",
+      "BI_UI_RVAffiliateDocID"
+    ],
+    "detected_unique_cookies": [
+      "userId",
+      "accessToken",
+      "userSession",
+      "bedrocktrk",
+      "userEmail",
+      "dd_cookie_test_c3735d87-84fe-4753-967e-23ad88a706b8",
+      "dsToken"
+    ],
+    "wec_unique_cookies": [
+      "region",
+      "mps_saved_location",
+      "AWSALBCORS",
+      "AWSALB",
+      "geoEdition",
+      "dd_cookie_test_1d467960-6f7a-401e-97cb-9f9f631a5122",
+      "akaas_CNBC_Audience_Segmentation",
+      "gckp",
+      "sess-id",
+      "adEdition"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 29,
+    "wec_storage": 30,
+    "overlap": 28,
+    "detected_unique": 1,
+    "wec_unique": 2,
+    "overlap_rate": 90.32258064516128,
+    "detected_overlap": 96.55172413793103,
+    "wec_overlap": 93.33333333333333,
+    "coverage_score": 3.4482758620689653,
+    "missing_rate": 6.666666666666667,
+    "overlap_storage": [
+      "BIConsole.Nielsen DCR",
+      "entitlementToken",
+      "BIConsole.bte_video_to_parsely",
+      "BIConsole.OneTrust Init",
+      "BIConsole.uni_core",
+      "BIConsole.watchlist",
+      "_ls_ttl",
+      "BIConsole.uni_streamsense",
+      "BIConsole.market_banners_adobe",
+      "BIConsole.waitForObjAvailable",
+      "BIConsole.zephr",
+      "BIConsole.$t",
+      "BIConsole.scroll linkcall",
+      "BIConsole.loadMore",
+      "regCode",
+      "BIConsole.uni_jw",
+      "_cX_lastP1Time",
+      "accessToken",
+      "BIConsole.uni_mparticle",
+      "applicationRegistration",
+      "canWrite",
+      "_cX_atfr",
+      "BIConsole.ADB VisitorAPI",
+      "BIConsole.BTE",
+      "__tp-gaAccount",
+      "BIConsole.Affiliate Links",
+      "BIConsole.uni_heartbeat",
+      "storageVersion"
+    ],
+    "detected_unique_storage": [
+      "_cX_check"
+    ],
+    "wec_unique_storage": [
+      "jwplayer.bandwidthEstimate",
+      "jwplayerLocalId"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 495,
+      "earliest_timestamp": 1755532989401,
+      "latest_timestamp": 1755533103966
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 41.66666666666667,
+    "tracking_coverage": 58.333333333333336,
+    "tracking_missing": 28.57142857142857,
+    "cookie_overlap": 72.0,
+    "cookie_coverage": 28.000000000000004,
+    "cookie_missing": 35.714285714285715,
+    "storage_overlap": 96.55172413793103,
+    "storage_coverage": 3.4482758620689653,
+    "storage_missing": 6.666666666666667,
+    "total_overlap_rate": 70.0727969348659,
+    "total_coverage_rate": 29.927203065134105,
+    "total_missing_rate": 23.65079365079365
+  }
+}

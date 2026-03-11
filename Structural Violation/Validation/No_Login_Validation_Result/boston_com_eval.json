@@ -1,0 +1,169 @@
+{
+  "url": "https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/",
+  "site_name": "boston_com",
+  "analysis_timestamp": "2025-08-20T17:30:40.262775",
+  "tracking_domains": {
+    "detected_domains": 43,
+    "wec_domains": 26,
+    "overlap": 23,
+    "detected_unique": 20,
+    "wec_unique": 3,
+    "overlap_rate": 50.0,
+    "detected_overlap": 53.48837209302325,
+    "wec_overlap": 88.46153846153845,
+    "coverage_score": 46.51162790697674,
+    "missing_rate": 11.538461538461538,
+    "overlap_domains": [
+      "p.typekit.net",
+      "connect.facebook.net",
+      "geo.privacymanager.io",
+      "sb.scorecardresearch.com",
+      "cdn.cookielaw.org",
+      "launchpad-wrapper.privacymanager.io",
+      "js-agent.newrelic.com",
+      "fundingchoicesmessages.google.com",
+      "launchpad.privacymanager.io",
+      "cdn.cxense.com",
+      "assets.bounceexchange.com",
+      "pagead2.googlesyndication.com",
+      "p1cluster.cxense.com",
+      "tag.wknd.ai",
+      "www.google.com",
+      "www.google-analytics.com",
+      "bam.nr-data.net",
+      "www.facebook.com",
+      "region1.google-analytics.com",
+      "www.googletagmanager.com",
+      "id.cxense.com",
+      "aswpsdkus.com",
+      "comcluster.cxense.com"
+    ],
+    "detected_unique_domains": [
+      "ut.pubmatic.com",
+      "fonts.googleapis.com",
+      "fonts.gstatic.com",
+      "securepubads.g.doubleclick.net",
+      "geolocation.onetrust.com",
+      "p.teads.tv",
+      "config.aps.amazon-adsystem.com",
+      "d1zokzhal29fpg.cloudfront.net",
+      "t.pubmatic.com",
+      "ow.pubmatic.com",
+      "fastlane.rubiconproject.com",
+      "hbopenbid.pubmatic.com",
+      "c.amazon-adsystem.com",
+      "tlx.3lift.com",
+      "events.bouncex.net",
+      "prebid.media.net",
+      "check.analytics.rlcdn.com",
+      "aax.amazon-adsystem.com",
+      "ib.adnxs-simple.com",
+      "ads.pubmatic.com"
+    ],
+    "wec_unique_domains": [
+      "powa-ingest-prod-us-east-1.video-player.arcpublishing.com",
+      "bdc2020.o0bc.com",
+      "csi.gstatic.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 17,
+    "wec_cookies": 18,
+    "overlap": 17,
+    "detected_unique": 0,
+    "wec_unique": 1,
+    "overlap_rate": 94.44444444444444,
+    "detected_overlap": 100.0,
+    "wec_overlap": 94.44444444444444,
+    "coverage_score": 0.0,
+    "missing_rate": 5.555555555555555,
+    "overlap_cookies": [
+      "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/",
+      "__tbc",
+      "cX_P",
+      "cX_G",
+      "_gcl_au",
+      "_fbp",
+      "_pprv",
+      "_ga_QDFJMXQEEB",
+      "_pctx",
+      "_ga",
+      "OptanonConsent",
+      "_gid",
+      "__pvi",
+      "_cookie_test",
+      "__pat",
+      "xbc",
+      "_gat_powa"
+    ],
+    "detected_unique_cookies": [],
+    "wec_unique_cookies": [
+      "gckp"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 20,
+    "wec_storage": 19,
+    "overlap": 17,
+    "detected_unique": 3,
+    "wec_unique": 2,
+    "overlap_rate": 77.27272727272727,
+    "detected_overlap": 85.0,
+    "wec_overlap": 89.47368421052632,
+    "coverage_score": 15.0,
+    "missing_rate": 10.526315789473683,
+    "overlap_storage": [
+      "ada-embed-manifest-cache",
+      "ada-functional-storage",
+      "NRBA_SESSION",
+      "lastExternalReferrerTime",
+      "lastExternalReferrer",
+      "gdprString",
+      "_ls_ttl",
+      "bounceClientVisit5494v",
+      "gdprApplies",
+      "geo-location",
+      "__tp-gaAccount",
+      "ada-embed_chat-manifest-cache",
+      "_cX_atfr",
+      "ada-embed-assigned-version",
+      "_gcl_ls",
+      "ada-embed_chat-assigned-version",
+      "_cX_lastP1Time"
+    ],
+    "detected_unique_storage": [
+      "bxtest",
+      "_cX_check",
+      "bounceClientVisit5494"
+    ],
+    "wec_unique_storage": [
+      "topicsLastReferenceTime",
+      "loglevel"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 426,
+      "earliest_timestamp": 1755521585907,
+      "latest_timestamp": 1755521699063
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 53.48837209302325,
+    "tracking_coverage": 46.51162790697674,
+    "tracking_missing": 11.538461538461538,
+    "cookie_overlap": 100.0,
+    "cookie_coverage": 0.0,
+    "cookie_missing": 5.555555555555555,
+    "storage_overlap": 85.0,
+    "storage_coverage": 15.0,
+    "storage_missing": 10.526315789473683,
+    "total_overlap_rate": 79.49612403100775,
+    "total_coverage_rate": 30.75581395348837,
+    "total_missing_rate": 9.206777627830258
+  }
+}

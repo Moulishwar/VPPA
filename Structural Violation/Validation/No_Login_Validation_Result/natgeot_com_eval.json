@@ -1,0 +1,88 @@
+{
+  "url": "https://www.natgeotv.com/uk/shows/natgeo/lost-ships-of-ww2/videos/lost-ships-of-ww2-sundays-8pm",
+  "site_name": "natgeot_com",
+  "analysis_timestamp": "2025-08-20T17:34:51.808788",
+  "tracking_domains": {
+    "detected_domains": 5,
+    "wec_domains": 1,
+    "overlap": 1,
+    "detected_unique": 4,
+    "wec_unique": 0,
+    "overlap_rate": 20.0,
+    "detected_overlap": 20.0,
+    "wec_overlap": 100.0,
+    "coverage_score": 80.0,
+    "missing_rate": 0.0,
+    "overlap_domains": [
+      "www.googletagmanager.com"
+    ],
+    "detected_unique_domains": [
+      "cdn.cookielaw.org",
+      "fonts.googleapis.com",
+      "ajax.googleapis.com",
+      "geolocation.onetrust.com"
+    ],
+    "wec_unique_domains": []
+  },
+  "cookies": {
+    "detected_cookies": 4,
+    "wec_cookies": 1,
+    "overlap": 1,
+    "detected_unique": 3,
+    "wec_unique": 0,
+    "overlap_rate": 25.0,
+    "detected_overlap": 25.0,
+    "wec_overlap": 100.0,
+    "coverage_score": 75.0,
+    "missing_rate": 0.0,
+    "overlap_cookies": [
+      "OptanonConsent"
+    ],
+    "detected_unique_cookies": [
+      "s_ecid",
+      "AMCV_CC0A3704532E6FD70A490D44%40AdobeOrg",
+      "s_fid"
+    ],
+    "wec_unique_cookies": []
+  },
+  "local_storage": {
+    "detected_storage": 0,
+    "wec_storage": 0,
+    "overlap": 0,
+    "detected_unique": 0,
+    "wec_unique": 0,
+    "overlap_rate": 0.0,
+    "detected_overlap": 0.0,
+    "wec_overlap": 0.0,
+    "coverage_score": 0.0,
+    "missing_rate": 0.0,
+    "overlap_storage": [],
+    "detected_unique_storage": [],
+    "wec_unique_storage": []
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 25,
+      "earliest_timestamp": 1755531960844,
+      "latest_timestamp": 1755531961222
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 20.0,
+    "tracking_coverage": 80.0,
+    "tracking_missing": 0.0,
+    "cookie_overlap": 25.0,
+    "cookie_coverage": 75.0,
+    "cookie_missing": 0.0,
+    "storage_overlap": 0.0,
+    "storage_coverage": 0.0,
+    "storage_missing": 0.0,
+    "total_overlap_rate": 22.5,
+    "total_coverage_rate": 77.5,
+    "total_missing_rate": 0
+  }
+}

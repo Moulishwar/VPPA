@@ -1,0 +1,2684 @@
+- url: https://www.msnbc.com/akam/13/64c89a9f
+  query: null
+  filter: /akam/13/*
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:27 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter /akam/13/*
+  occurrances: 1
+- url: >-
+    https://dpm.demdex.net/id?d_visid_ver=4.4.0&d_fieldgroup=MC&d_rtbd=json&d_ver=2&d_orgid=A8AB776A5245B4220A490D44%40AdobeOrg&d_nsid=0&ts=1755688948791
+  query:
+    d_visid_ver: 4.4.0
+    d_fieldgroup: MC
+    d_rtbd: json
+    d_ver: 2
+    d_orgid: A8AB776A5245B4220A490D44@AdobeOrg
+    d_nsid: 0
+    ts: 1755688948791
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:28 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||demdex.net^
+  occurrances: 1
+- url: https://www.googletagmanager.com/gtag/js?id=DC-8168974
+  query:
+    id: DC-8168974
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:28 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://cdn.parsely.com/keys/msnbc.com/p.js
+  query: null
+  filter: '||parsely.com/keys/$script,third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:28 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter
+        ||parsely.com/keys/$script,third-party
+  occurrances: 1
+- url: https://cdn.branch.io/branch-latest.min.js
+  query: null
+  filter: '||branch.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:28 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||branch.io^$third-party
+  occurrances: 1
+- url: >-
+    https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d
+  query:
+    aid: nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d
+  filter: '||tvpixel.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:28 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||tvpixel.com^
+  occurrances: 1
+- url: https://sb.scorecardresearch.com/beacon.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:28 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/0c702136bee3/dc3aba0aa07c/RC852bad559c7347888bafb150624adc65-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://nbcuni.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.msnbc.com
+  query:
+    d_nsid: 0
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||demdex.net^
+  occurrances: 1
+- url: >-
+    https://aamt.msnbc.com/id?d_visid_ver=4.4.0&d_fieldgroup=A&mcorgid=A8AB776A5245B4220A490D44%40AdobeOrg&mid=40965237800527045594238822955433589526&ts=1755688949074
+  query:
+    d_visid_ver: 4.4.0
+    d_fieldgroup: A
+    mcorgid: A8AB776A5245B4220A490D44@AdobeOrg
+    mid: 4.0965237800527046e+37
+    ts: 1755688949074
+  filter: '||aamt.msnbc.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||aamt.msnbc.com^
+  occurrances: 1
+- url: https://nbcu.demdex.net/event?d_dil_ver=9.3&_ts=1755688949276
+  query:
+    d_dil_ver: 9.3
+    _ts: 1755688949276
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||demdex.net^
+  occurrances: 5
+- url: >-
+    https://aamt.msnbc.com/b/ss/msnbcdotcom/1/JS-2.17.0/s37155900160866?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2012%3A22%3A29%203%20-60&mid=40965237800527045594238822955433589526&aamlh=6&ce=UTF-8&ns=msnbc&pageName=msnbc%3Acanonical%20video%3Amusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669&g=https%3A%2F%2Fwww.msnbc.com%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669&c.&news.&date=8%2F20%2F2025&day=Wednesday&hour=12%3A00&minute=12%3A22&mparticleid=not%20available&multitest=not%20available&omnitureid=40965237800527045594238822955433589526&pagename=msnbc%3Acanonical%20video%3Amusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669&pageurl=https%3A%2F%2Fwww.msnbc.com%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669&platform=Web&previouspage=not%20available&referrer=no%20referrer%20url&scrollcount=1&server=msnbc.com&sessionnumber=1&timezone=1&uxexperiment=rv%3D86&featureflag=not%20available&homepagecurtain=not%20available&appversion=5.667.0&webnotification=default&contenttype=canonical%20video&contentcategory=video&subcat1=not%20available&nativesponsor=not%20available&subverticalname=not%20available&templatename=not%20available&verticalname=msnbc&gatedcontentenabled=false&hyphenenabled=false&jsonld=1&modpagepublishdate=2025-06-04%2000%3A11%3A58%20Z&origpagepublishdate=2025-06-04%2000%3A10%3A56%20Z&identityauth=not%20available&.news&tve.&did=demdex%20cookie%20not%20set&.tve&.c&aamb=6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=A8AB776A5245B4220A490D44%40AdobeOrg&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 12:22:29 3 -60
+    mid: 4.0965237800527046e+37
+    aamlh: 6
+    ce: UTF-8
+    ns: msnbc
+    pageName: >-
+      msnbc:canonical
+      video:musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+    g: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+    c.: null
+    news.: null
+    date: 8/20/2025
+    day: Wednesday
+    hour: '12:00'
+    minute: '12:22'
+    mparticleid: not available
+    multitest: not available
+    omnitureid: 4.0965237800527046e+37
+    pagename: >-
+      msnbc:canonical
+      video:musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+    pageurl: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+    platform: Web
+    previouspage: not available
+    referrer: no referrer url
+    scrollcount: 1
+    server: msnbc.com
+    sessionnumber: 1
+    timezone: 1
+    uxexperiment: rv=86
+    featureflag: not available
+    homepagecurtain: not available
+    appversion: 5.667.0
+    webnotification: default
+    contenttype: canonical video
+    contentcategory: video
+    subcat1: not available
+    nativesponsor: not available
+    subverticalname: not available
+    templatename: not available
+    verticalname: msnbc
+    gatedcontentenabled: false
+    hyphenenabled: false
+    jsonld: 1
+    modpagepublishdate: '2025-06-04 00:11:58 Z'
+    origpagepublishdate: '2025-06-04 00:10:56 Z'
+    identityauth: not available
+    .news: null
+    tve.: null
+    did: demdex cookie not set
+    .tve: null
+    .c: null
+    aamb: 6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: A8AB776A5245B4220A490D44@AdobeOrg
+    AQE: 1
+  filter: '||aamt.msnbc.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||aamt.msnbc.com^
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/0c702136bee3/dc3aba0aa07c/RCdf7269b5b385427d9fdd96e9e3419cef-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://cdn.taboola.com/libtrc/nbcuniversal-msnbc/loader.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://app.link/_r?sdk=web2.86.4&branch_key=key_live_fxpFNYyMpPYm3bpk1qrZRgcfrtent4bR&callback=branch_callback__0
+  query:
+    sdk: web2.86.4
+    branch_key: key_live_fxpFNYyMpPYm3bpk1qrZRgcfrtent4bR
+    callback: branch_callback__0
+  filter: '||app.link/_r?$script,third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter
+        ||app.link/_r?$script,third-party
+  occurrances: 1
+- url: >-
+    https://sb.scorecardresearch.com/b?c1=2&c2=6035083&cs_it=b1&cv=4.13.0%2B2504041036&ns__t=1755688949433&ns_c=UTF-8&cs_cfg=1001110&cs_ucfr=&c7=https%3A%2F%2Fwww.msnbc.com%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669&c8=Musk%20turns%20on%20GOP%2C%20suggests%20%E2%80%98we%20fire%20all%20politicians%27%20who%20voted%20for%20MAGA%20bill&c9=
+  query:
+    c1: 2
+    c2: 6035083
+    cs_it: b1
+    cv: 4.13.0+2504041036
+    ns__t: 1755688949433
+    ns_c: UTF-8
+    cs_cfg: 1001110
+    cs_ucfr: ''
+    c7: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+    c8: >-
+      Musk turns on GOP, suggests ‘we fire all politicians' who voted for MAGA
+      bill
+    c9: ''
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location/dnsfeed
+  query: null
+  filter: '||onetrust.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with fanboy-annoyance.txt filter ||onetrust.com^$third-party
+  occurrances: 1
+- url: >-
+    https://www.google.com/ccm/collect?tid=DC-8168974&en=page_view&dl=https%3A%2F%2Fwww.msnbc.com%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669&scrsrc=www.googletagmanager.com&frm=0&rnd=300843178.1755688950&dt=Musk%20turns%20on%20GOP%2C%20suggests%20%E2%80%98we%20fire%20all%20politicians%27%20who%20voted%20for%20MAGA%20bill&auid=1730444160.1755688950&navt=n&npa=0&us_privacy=error&gtm=45fe58i1v9190897070za200zd9190897070&gcd=13l3l3l3l1l1&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105102050&tft=1755688949511&tfd=1961&apve=1&apvf=f
+  query:
+    tid: DC-8168974
+    en: page_view
+    dl: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+    scrsrc: www.googletagmanager.com
+    frm: 0
+    rnd: 300843178.1755689
+    dt: >-
+      Musk turns on GOP, suggests ‘we fire all politicians' who voted for MAGA
+      bill
+    auid: 1730444160.1755688
+    navt: 'n'
+    npa: 0
+    us_privacy: error
+    gtm: 45fe58i1v9190897070za200zd9190897070
+    gcd: 13l3l3l3l1l1
+    dma: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105102050
+    tft: 1755688949511
+    tfd: 1961
+    apve: 1
+    apvf: f
+  filter: /collect?tid=
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter /collect?tid=
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/0c702136bee3/dc3aba0aa07c/RCf845abe17eca4a688dd53f4939801fe6-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://aswpsdkus.com/notify/v1/ua-sdk.min.js
+  query: null
+  filter: '||aswpsdkus.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||aswpsdkus.com^
+  occurrances: 2
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/0c702136bee3/dc3aba0aa07c/RCf40dcbae22844be99d2beff56e2c5541-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://www.msnbc.com/akam/13/pixel_64c89a9f
+  query: null
+  filter: /akam/*/pixel_
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter /akam/*/pixel_
+  occurrances: 1
+- url: https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js
+  query: null
+  filter: /otBannerSdk.js
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with fanboy-annoyance.txt filter /otBannerSdk.js
+  occurrances: 1
+- url: https://e12872de91aaca7a39095801bdf5f168d87912fa.cws.conviva.com/0/wsg
+  query: null
+  filter: '||cws.conviva.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||cws.conviva.com^
+  occurrances: 2
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/0c702136bee3/dc3aba0aa07c/RC08ff7f657938422d812eb30b1da0fa60-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://js.adsrvr.org/up_loader.1.1.0.js
+  query: null
+  filter: '||adsrvr.org^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://8168974.fls.doubleclick.net/activityi;dc_pre=CJvEi4GjmY8DFX4IVQgdFcILTg;src=8168974;type=msnbc0;cat=msnbc0;ord=6035067976281;npa=0;auiddc=1730444160.1755688950;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Windows;uapv=;uaw=0;frm=0;_tu=IFA;gtm=45fe58i1v9190897070za200zd9190897070;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105102050;epver=2;dc_random=zk1rTCzJBFtKmpzZ7lBrVcWVChyXVkEElg;_dc_test=1;~oref=https%3A%2F%2Fwww.msnbc.com%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669?
+      source: >-
+        requested from
+        https://8168974.fls.doubleclick.net/activityi;dc_pre=CJvEi4GjmY8DFX4IVQgdFcILTg;src=8168974;type=msnbc0;cat=msnbc0;ord=6035067976281;npa=0;auiddc=1730444160.1755688950;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Windows;uapv=;uaw=0;frm=0;_tu=IFA;gtm=45fe58i1v9190897070za200zd9190897070;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105102050;epver=2;dc_random=zk1rTCzJBFtKmpzZ7lBrVcWVChyXVkEElg;_dc_test=1;~oref=https%3A%2F%2Fwww.msnbc.com%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669?
+        and matched with easyprivacy.txt filter ||adsrvr.org^$third-party
+  occurrances: 1
+- url: >-
+    https://adservice.google.com/ddm/fls/z/dc_pre=CJvEi4GjmY8DFX4IVQgdFcILTg;src=8168974;type=msnbc0;cat=msnbc0;ord=6035067976281;npa=0;auiddc=*;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Windows;uapv=;uaw=0;frm=0;_tu=IFA;gtm=45fe58i1v9190897070za200zd9190897070;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105102050;epver=2;dc_random=zk1rTCzJBFtKmpzZ7lBrVcWVChyXVkEElg;_dc_test=1;~oref=https%3A%2F%2Fwww.msnbc.com%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  query: null
+  filter: '||adservice.google.'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://8168974.fls.doubleclick.net/activityi;dc_pre=CJvEi4GjmY8DFX4IVQgdFcILTg;src=8168974;type=msnbc0;cat=msnbc0;ord=6035067976281;npa=0;auiddc=1730444160.1755688950;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Windows;uapv=;uaw=0;frm=0;_tu=IFA;gtm=45fe58i1v9190897070za200zd9190897070;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105102050;epver=2;dc_random=zk1rTCzJBFtKmpzZ7lBrVcWVChyXVkEElg;_dc_test=1;~oref=https%3A%2F%2Fwww.msnbc.com%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669?
+      source: >-
+        requested from
+        https://8168974.fls.doubleclick.net/activityi;dc_pre=CJvEi4GjmY8DFX4IVQgdFcILTg;src=8168974;type=msnbc0;cat=msnbc0;ord=6035067976281;npa=0;auiddc=1730444160.1755688950;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Windows;uapv=;uaw=0;frm=0;_tu=IFA;gtm=45fe58i1v9190897070za200zd9190897070;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105102050;epver=2;dc_random=zk1rTCzJBFtKmpzZ7lBrVcWVChyXVkEElg;_dc_test=1;~oref=https%3A%2F%2Fwww.msnbc.com%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669?
+        and matched with easyprivacy.txt filter ||adservice.google.
+  occurrances: 1
+- url: https://pm-widget.taboola.com/nbcuniversal-msnbc/load.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://gum.criteo.com/sync?c=72&r=2&j=TRC.getRTUS&us_privacy=1---&gdpr=0&gdpr_consent=&gdpr_pd=
+  query:
+    c: 72
+    r: 2
+    j: TRC.getRTUS
+    us_privacy: 1---
+    gdpr: 0
+    gdpr_consent: ''
+    gdpr_pd: ''
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||criteo.com^$third-party
+  occurrances: 1
+- url: >-
+    https://beacon.taboola.com/?ab=trecs&pub=nbcuniversal-msnbc&trecsImpl=before&start=0&end=0
+  query:
+    ab: trecs
+    pub: nbcuniversal-msnbc
+    trecsImpl: before
+    start: 0
+    end: 0
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://trc.taboola.com/nbcuniversal-msnbc/trc/3/json?llvl=2&tim=12%3A22%3A29.911&lti=trecs&pubit=i&t=1&data=%7B%22id%22%3A%22107%22%2C%22sd%22%3A%22%22%2C%22ui%22%3A%22%22%2C%22ii%22%3A%22%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669%22%2C%22it%22%3A%22video%22%2C%22vi%22%3A1755688949911%2C%22cv%22%3A%2220250819-5-RELEASE%22%2C%22uiv%22%3A%22default%22%2C%22u%22%3A%22https%3A%2F%2Fwww.msnbc.com%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669%22%2C%22qs%22%3A%22%22%2C%22bv%22%3A%220%22%2C%22btv%22%3A%220%22%2C%22ul%22%3A%5B%22en-GB%22%5D%2C%22ccpa_ps%22%3A%221---%22%2C%22cos%22%3A%224g%22%2C%22bu%22%3A%22https%3A%2F%2Fwww.msnbc.com%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669%22%2C%22vpi%22%3A%22%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669%22%2C%22bad%22%3A-1%2C%22sw%22%3A800%2C%22sh%22%3A600%2C%22bw%22%3A1680%2C%22bh%22%3A927%2C%22dw%22%3A1680%2C%22dh%22%3A2896%2C%22sde%22%3A%221.000%22%2C%22lt%22%3A%22trecs%22%2C%22r%22%3A%5B%7B%22li%22%3A%22rbox-v2m%22%2C%22uip%22%3A%22Below%20Video%20Taboola%20Feed%22%2C%22orig_uip%22%3A%22Below%20Video%20Taboola%20Feed%22%2C%22s%22%3A4%2C%22uim%22%3A%22thumbnails-feed%3Aabp%3D0%22%2C%22cd%22%3A2595.94%2C%22mw%22%3A1240%7D%5D%2C%22uad%22%3A%7B%22mobile%22%3Afalse%2C%22model%22%3A%22%22%2C%22platform%22%3A%22Windows%22%2C%22platformVersion%22%3A%22%22%2C%22uaFullVersion%22%3A%22%22%7D%2C%22cacheKey%22%3A%22video%3D%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669%2CBelow%20Video%20Taboola%20Feed%3Dthumbnails-feed%3Aabp%3D0%22%2C%22_cn%22%3A%22tions_1%22%2C%22lbt%22%3A1755593883643%2C%22wc%22%3Atrue%7D&tbu=37d1bda8-b976-4a8b-9db3-c942ab273a13
+  query:
+    llvl: 2
+    tim: '12:22:29.911'
+    lti: trecs
+    pubit: i
+    t: 1
+    data:
+      id: '107'
+      sd: ''
+      ui: ''
+      ii: >-
+        /all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      it: video
+      vi: 1755688949911
+      cv: 20250819-5-RELEASE
+      uiv: default
+      u: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      qs: ''
+      bv: '0'
+      btv: '0'
+      ul:
+        - en-GB
+      ccpa_ps: 1---
+      cos: 4g
+      bu: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      vpi: >-
+        /all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      bad: -1
+      sw: 800
+      sh: 600
+      bw: 1680
+      bh: 927
+      dw: 1680
+      dh: 2896
+      sde: '1.000'
+      lt: trecs
+      r:
+        - li: rbox-v2m
+          uip: Below Video Taboola Feed
+          orig_uip: Below Video Taboola Feed
+          s: 4
+          uim: thumbnails-feed:abp=0
+          cd: 2595.94
+          mw: 1240
+      uad:
+        mobile: false
+        model: ''
+        platform: Windows
+        platformVersion: ''
+        uaFullVersion: ''
+      cacheKey: >-
+        video=/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669,Below
+        Video Taboola Feed=thumbnails-feed:abp=0
+      _cn: tions_1
+      lbt: 1755593883643
+      wc: true
+    tbu: 37d1bda8-b976-4a8b-9db3-c942ab273a13
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 4
+- url: https://ak.sail-horizon.com/spm/spm.v1.min.js
+  query: null
+  filter: '||sail-horizon.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with fanboy-annoyance.txt filter
+        ||sail-horizon.com^$third-party
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/0c702136bee3/dc3aba0aa07c/RC21de3706d2eb4658b4ba560d849aa90b-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/0c702136bee3/dc3aba0aa07c/RC77325929824f499c813b371ca5344ecc-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/0c702136bee3/dc3aba0aa07c/RCcb132dc6c2c04cd49cf7b86db5db7811-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/0c702136bee3/dc3aba0aa07c/RC79998c3c04624e018a31d9fb91198aaf-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/0c702136bee3/dc3aba0aa07c/RC85124e70e8b14d2ea04bdcc8d04faffc-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/0c702136bee3/dc3aba0aa07c/RC54dd4c147236497895c96d07bb7b8e84-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:29 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://insight.adsrvr.org/track/cei?advertiser_id=q1zyl8o&cookie_sync=1&upv=3.0.0&upid=lex463p&paapi=1&ref=https://www.msnbc.com/
+  query:
+    advertiser_id: q1zyl8o
+    cookie_sync: 1
+    upv: 3.0.0
+    upid: lex463p
+    paapi: 1
+    ref: https://www.msnbc.com/
+  filter: '||adsrvr.org^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||adsrvr.org^$third-party
+  occurrances: 1
+- url: https://p.tvpixel.com/com.snowplowanalytics.snowplow/tp2
+  query: null
+  filter: '||tvpixel.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||tvpixel.com^
+  occurrances: 2
+- url: https://pm-widget.taboola.com/nbcuniversal-msnbc/pmk-20220605.5.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://api2.branch.io/v1/open
+  query: null
+  filter: '||branch.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||branch.io^$third-party
+  occurrances: 1
+- url: >-
+    https://match.adsrvr.org/track/cei?advertiser_id=q1zyl8o&cookie_sync=1&upv=3.0.0&upid=lex463p&paapi=1&ref=https%3a%2f%2fwww.msnbc.com%2f&redirect=1
+  query:
+    advertiser_id: q1zyl8o
+    cookie_sync: 1
+    upv: 3.0.0
+    upid: lex463p
+    paapi: 1
+    ref: https://www.msnbc.com/
+    redirect: 1
+  filter: '||adsrvr.org^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||adsrvr.org^$third-party
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/0c702136bee3/dc3aba0aa07c/RC5253be5ca58840bea782be55fa0efecf-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://tag.researchnow.com/t/beacon?adn=13&ca=direct&pl=https%3A%2F%2Fwww.msnbc.com%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669&pr=286896&si=MSNBC
+  query:
+    adn: 13
+    ca: direct
+    pl: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+    pr: 286896
+    si: MSNBC
+  filter: '||researchnow.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||researchnow.com^$third-party
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/0c702136bee3/dc3aba0aa07c/RC8a9f77140f524121977cce01395f4a38-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://api.sail-personalize.com/v1/personalize/simple?pageviews=1&isMobile=0
+  query:
+    pageviews: 1
+    isMobile: 0
+  filter: '?pageviews=$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ?pageviews=$third-party
+  occurrances: 2
+- url: https://tru.am/scripts/custom/nbcuniversal.js
+  query: null
+  filter: '||tru.am^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||tru.am^
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/0c702136bee3/dc3aba0aa07c/RC249da32525c84bb594f5ce798a1f782a-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/0c702136bee3/dc3aba0aa07c/RC37bea0527d274413b6ebb2c658f1f954-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://tiresomethunder.com/v2znlteIZnoEyN1Xn1XevOaF9IMZ2e3H3FE4uFN_Kk9miUMK-f7grshKjziKlP28dZw
+  query: null
+  filter: '||tiresomethunder.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||tiresomethunder.com^
+  occurrances: 1
+- url: >-
+    https://www.lightboxcdn.com/vendor/697e200c-8291-4ee7-8cb5-8219de9dd9db/lightbox_speed.js
+  query: null
+  filter: '||lightboxcdn.com/vendor/$script,third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with fanboy-annoyance.txt filter
+        ||lightboxcdn.com/vendor/$script,third-party
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/0c702136bee3/dc3aba0aa07c/RC20a98d1b07d24e9fa2b68152449ec3fa-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/0c702136bee3/dc3aba0aa07c/RCd3c1a5e3ebff4906a7d6272ea48b94cd-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://tru.am/scripts/ta-pagesocial-sdk.js
+  query: null
+  filter: '||tru.am^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||tru.am^
+  occurrances: 1
+- url: https://e12872de91aaca7a39095801bdf5f168d87912fa.ipv4.cws.conviva.com/0/wsg
+  query: null
+  filter: '||cws.conviva.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||cws.conviva.com^
+  occurrances: 2
+- url: https://e12872de91aaca7a39095801bdf5f168d87912fa.ipv6.cws.conviva.com/0/wsg
+  query: null
+  filter: '||cws.conviva.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||cws.conviva.com^
+  occurrances: 2
+- url: https://beacon.tru.am/beacon
+  query: null
+  filter: '||tru.am^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||tru.am^
+  occurrances: 1
+- url: >-
+    https://www.lightboxcdn.com/vendor/697e200c-8291-4ee7-8cb5-8219de9dd9db/user.js?cb=638866381708372173
+  query:
+    cb: 638866381708372200
+  filter: '||lightboxcdn.com/vendor/$script,third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with fanboy-annoyance.txt filter
+        ||lightboxcdn.com/vendor/$script,third-party
+  occurrances: 1
+- url: >-
+    https://www.lightboxcdn.com/vendor/697e200c-8291-4ee7-8cb5-8219de9dd9db/custom.js?cb=720CD706313BB91DF4E36635A0D96B28
+  query:
+    cb: 720CD706313BB91DF4E36635A0D96B28
+  filter: '||lightboxcdn.com/vendor/$script,third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with fanboy-annoyance.txt filter
+        ||lightboxcdn.com/vendor/$script,third-party
+  occurrances: 1
+- url: >-
+    https://www.lightboxcdn.com/vendor/697e200c-8291-4ee7-8cb5-8219de9dd9db/main.js?cb=73C62D98BC406B982E50FEC46DDDE694
+  query:
+    cb: 73C62D98BC406B982E50FEC46DDDE694
+  filter: '||lightboxcdn.com/vendor/$script,third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with fanboy-annoyance.txt filter
+        ||lightboxcdn.com/vendor/$script,third-party
+  occurrances: 1
+- url: https://cdn.taboola.com/scripts/fraud-detect.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://cdn.taboola.com/scripts/cds-pips.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://vidstat.taboola.com/lite-unit/5.4.6/UnitInstreamDesktop.min.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://vidstat.taboola.com/lite-unit/5.4.6/UnitFeedManagerDesktop.min.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://am-trc-events.taboola.com/nbcuniversal-msnbc/log/2/debug?type=warn&msg=Placements%20With%20no%20Content%3A%20Below%20Video%20Taboola%20Feed%20%7C%20Card%205&lt=trecs&tvi48=14791&tvi50=26642&tim=12%3A22%3A30.568&id=54696&cv=20250819-5-RELEASE&llvl=2
+  query:
+    type: warn
+    msg: 'Placements With no Content: Below Video Taboola Feed | Card 5'
+    lt: trecs
+    tvi48: 14791
+    tvi50: 26642
+    tim: '12:22:30.568'
+    id: 54696
+    cv: 20250819-5-RELEASE
+    llvl: 2
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 2
+- url: >-
+    https://am-trc-events.taboola.com/nbcuniversal-msnbc/log/3/social?lti=trecs&ri=531f4d13ece3b6c9fd03c627bba4a1cf&sd=v2_ae054da4c59bf86a8a4c49aac7befa61_257df00f-6f03-4344-87ca-fb8e35cf9b9e-tuctf9f3575_1755688949_1755688949_CNawjgYQ8-I9GJex3bmMMyABKAEwTTin8g1AvowQSIqL2ANQ____________AVgAYABo3JCBjIHaxJ7uAXAAgAEA&ui=257df00f-6f03-4344-87ca-fb8e35cf9b9e-tuctf9f3575&pi=%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669&wi=-2214077296910527076&pt=video&vi=1755688949911&st=social-available&d=%7B%22data%22%3A%5B%7B%22i%22%3A%22ctx%22%2C%22ism%22%3Afalse%2C%22srx%22%3A800%2C%22sry%22%3A600%2C%22pd%22%3Anull%2C%22tpl%22%3A%22%22%2C%22url%22%3A%22https%3A%2F%2Fwww.msnbc.com%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669%22%2C%22rref%22%3A%22%22%2C%22sref%22%3A%22_sessionPending_%22%2C%22hdl%22%3A%22Musk%20turns%20on%20GOP%2C%20suggests%20%E2%80%98we%20fire%20all%20politicians%27%20who%20voted%20for%20MAGA%20bill%22%2C%22sec%22%3A%22all-in%22%2C%22aut%22%3A%5B%22MSNBC%22%5D%2C%22img%22%3A%22https%3A%2F%2Fmedia-cldnry.s-nbcnews.com%2Fimage%2Fupload%2Ft_fit-1500w%2Cf_auto%2Cq_auto%3Abest%2Fmpx%2F2704722219%2F2025_06%2F1748995845641_n_hayes_musk_250603_1920x1080-3hv7w3.jpg%22%2C%22v%22%3A15%2C%22pw%22%3Afalse%7D%5D%7D
+  query:
+    lti: trecs
+    ri: 531f4d13ece3b6c9fd03c627bba4a1cf
+    sd: >-
+      v2_ae054da4c59bf86a8a4c49aac7befa61_257df00f-6f03-4344-87ca-fb8e35cf9b9e-tuctf9f3575_1755688949_1755688949_CNawjgYQ8-I9GJex3bmMMyABKAEwTTin8g1AvowQSIqL2ANQ____________AVgAYABo3JCBjIHaxJ7uAXAAgAEA
+    ui: 257df00f-6f03-4344-87ca-fb8e35cf9b9e-tuctf9f3575
+    pi: >-
+      /all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+    wi: -2214077296910527000
+    pt: video
+    vi: 1755688949911
+    st: social-available
+    d:
+      data:
+        - i: ctx
+          ism: false
+          srx: 800
+          sry: 600
+          pd: null
+          tpl: ''
+          url: >-
+            https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+          rref: ''
+          sref: _sessionPending_
+          hdl: >-
+            Musk turns on GOP, suggests ‘we fire all politicians' who voted for
+            MAGA bill
+          sec: all-in
+          aut:
+            - MSNBC
+          img: >-
+            https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2025_06/1748995845641_n_hayes_musk_250603_1920x1080-3hv7w3.jpg
+          v: 15
+          pw: false
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 4
+- url: >-
+    https://ad.doubleclick.net/ddm/trackimp/N131602.3977541TABOOLA./B33358171.419414613;dc_trk_aid=611480193;dc_trk_cid=226651344;ord=2025-08-20+11%3A22%3A29;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=1;gdpr_consent=;ltd=;dc_tdv=1?;dc_ref=msnbc.com
+  query:
+    ;dc_ref: msnbc.com
+  filter: .doubleclick.net/$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter .doubleclick.net/$image
+  occurrances: 1
+- url: >-
+    https://ad.doubleclick.net/ddm/trackimp/N131602.3977541TABOOLA./B33358171.419414613;dc_pre=CNjLy4GjmY8DFeWbJwId_kUbaA;dc_trk_aid=611480193;dc_trk_cid=226651344;ord=2025-08-20+11%3A22%3A29;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=1;gdpr_consent=;ltd=;dc_tdv=1?;dc_ref=msnbc.com
+  query:
+    ;dc_ref: msnbc.com
+  filter: .doubleclick.net/$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter .doubleclick.net/$image
+  occurrances: 1
+- url: https://api2.branch.io/v1/pageview
+  query: null
+  filter: '||branch.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||branch.io^$third-party
+  occurrances: 1
+- url: https://sync.taboola.com/sg/temurtbnative-network/1/rtb/
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: about:blank
+      source: >-
+        requested from about:blank and matched with easyprivacy.txt filter
+        ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_350%2Cw_700%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.taboola.com/libtrc/static/thumbnails/8345165e5893f1dfad744623725f40b1.jpeg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_350%2Cw_700%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.taboola.com/libtrc/static/thumbnails/f5346d65fdc174b90701b64c6f2148da.jpeg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/h_360%2Cw_360%2Cc_pad,b_auto/http%3A//cdn.taboola.com/libtrc/static/thumbnails/3d948e4a89119563ca38ea1a0ccf8958.png
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_360%2Cw_360%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/http%3A//cdn.taboola.com/libtrc/static/thumbnails/2b73e08304f0cba25ed7a3c1e0b8f2dc.png
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/h_360%2Cw_360%2Cc_pad,b_auto/https%3A//cdn.taboola.com/libtrc/static/thumbnails/8221ab2c6e0affdd5be688cdeffa6dd0
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/c_crop%2Cf_jpg%2Cq_auto%2Ce_sharpen%2Car_1.0000%2Cw_400%2Cx_99%2Cy_0/https%3A//cdn.taboola.com/libtrc/static/thumbnails/98f76a25442f0bda4e6bd7fe40221627.jpg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://prd.jwpltx.com/v1/jwplayer6/ping.gif?h=-1401343600&e=pa&n=5424417754339351&abc=0&aid=Ex1syh3xEeeGbwY3v_uBow&amp=0&ask=12345&at=1&c=2&ccp=0&cp=0&d=0&eb=0&ed=6&emi=fca9y3h90ya7&i=0&lid=1nfztz11shjr&lsa=set&mt=1&pbd=1&pbr=1&pgi=v17h6n1b12g3&ph=0&pii=0&pl=683&plc=1&pli=fx9epy1tagwv&pp=hlsjs&ppm=VOD&prc=1&ps=4&pss=1&pt=Musk%20turns%20on%20GOP%2C%20suggests%20%E2%80%98we%20fire%20all%20politicians%27%20who%20voted%20for%20MAGA%20bill&pu=https%3A%2F%2Fwww.msnbc.com%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669&pv=8.30.1&pyc=0&s=0&sdk=0&stc=1&stpe=0&t=&tv=4.0.9&vb=1&vi=1&vl=90&wd=1215&ab=1&cme=0&flc=1&lng=en&mu=https%3A%2F%2Fprodamdnewsencoding.akamaized.net%2FNBC_News_Digital%2Fn_hayes_musk_250603%2F1%2Fabs%2Findex.m3u8&pd=2&pdr=&plng=en&pni=0&pogt=Musk%20turns%20on%20GOP%2C%20suggests%20%E2%80%98we%20fire%20all%20politicians%27%20who%20voted%20for%20MAGA%20bill&pr=4&tb=0&vd=505&sa=1755688949797
+  query:
+    h: -1401343600
+    e: pa
+    'n': 5424417754339351
+    abc: 0
+    aid: Ex1syh3xEeeGbwY3v_uBow
+    amp: 0
+    ask: 12345
+    at: 1
+    c: 2
+    ccp: 0
+    cp: 0
+    d: 0
+    eb: 0
+    ed: 6
+    emi: fca9y3h90ya7
+    i: 0
+    lid: 1nfztz11shjr
+    lsa: set
+    mt: 1
+    pbd: 1
+    pbr: 1
+    pgi: v17h6n1b12g3
+    ph: 0
+    pii: 0
+    pl: 683
+    plc: 1
+    pli: fx9epy1tagwv
+    pp: hlsjs
+    ppm: VOD
+    prc: 1
+    ps: 4
+    pss: 1
+    pt: >-
+      Musk turns on GOP, suggests ‘we fire all politicians' who voted for MAGA
+      bill
+    pu: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+    pv: 8.30.1
+    pyc: 0
+    s: 0
+    sdk: 0
+    stc: 1
+    stpe: 0
+    t: ''
+    tv: 4.0.9
+    vb: 1
+    vi: 1
+    vl: 90
+    wd: 1215
+    ab: 1
+    cme: 0
+    flc: 1
+    lng: en
+    mu: >-
+      https://prodamdnewsencoding.akamaized.net/NBC_News_Digital/n_hayes_musk_250603/1/abs/index.m3u8
+    pd: 2
+    pdr: ''
+    plng: en
+    pni: 0
+    pogt: >-
+      Musk turns on GOP, suggests ‘we fire all politicians' who voted for MAGA
+      bill
+    pr: 4
+    tb: 0
+    vd: 505
+    sa: 1755688949797
+  filter: /ping.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter /ping.gif?
+  occurrances: 2
+- url: >-
+    https://prd.jwpltx.com/v1/clienta/ping.gif?h=2005907985&e=ar&n=7821458930239908&abc=0&aid=Ex1syh3xEeeGbwY3v_uBow&amp=0&ask=12345&at=1&c=2&ccp=0&cp=0&d=0&eb=0&ed=6&emi=fca9y3h90ya7&i=0&lid=1nfztz11shjr&lsa=set&mt=1&pbd=1&pbr=1&pgi=v17h6n1b12g3&ph=0&pii=0&pl=683&plc=1&pli=fx9epy1tagwv&pp=hlsjs&ppm=VOD&prc=1&ps=4&pss=1&pt=Musk%20turns%20on%20GOP%2C%20suggests%20%E2%80%98we%20fire%20all%20politicians%27%20who%20voted%20for%20MAGA%20bill&pu=https%3A%2F%2Fwww.msnbc.com%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669&pv=8.30.1&pyc=0&s=0&sdk=0&stc=1&stpe=0&t=&tv=4.0.9&vb=1&vi=1&vl=90&wd=1215&ab=1&awi=1&awc=1&p=-1&pc=0&pi=0&pr=4&rtp=%7B%7D&sa=1755688950839
+  query:
+    h: 2005907985
+    e: ar
+    'n': 7821458930239908
+    abc: 0
+    aid: Ex1syh3xEeeGbwY3v_uBow
+    amp: 0
+    ask: 12345
+    at: 1
+    c: 2
+    ccp: 0
+    cp: 0
+    d: 0
+    eb: 0
+    ed: 6
+    emi: fca9y3h90ya7
+    i: 0
+    lid: 1nfztz11shjr
+    lsa: set
+    mt: 1
+    pbd: 1
+    pbr: 1
+    pgi: v17h6n1b12g3
+    ph: 0
+    pii: 0
+    pl: 683
+    plc: 1
+    pli: fx9epy1tagwv
+    pp: hlsjs
+    ppm: VOD
+    prc: 1
+    ps: 4
+    pss: 1
+    pt: >-
+      Musk turns on GOP, suggests ‘we fire all politicians' who voted for MAGA
+      bill
+    pu: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+    pv: 8.30.1
+    pyc: 0
+    s: 0
+    sdk: 0
+    stc: 1
+    stpe: 0
+    t: ''
+    tv: 4.0.9
+    vb: 1
+    vi: 1
+    vl: 90
+    wd: 1215
+    ab: 1
+    awi: 1
+    awc: 1
+    p: -1
+    pc: 0
+    pi: 0
+    pr: 4
+    rtp: {}
+    sa: 1755688950839
+  filter: /ping.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter /ping.gif?
+  occurrances: 1
+- url: https://insight.adsrvr.org/track/realtimeconversion
+  query: null
+  filter: '||adsrvr.org^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:30 GMT
+  stack:
+    - fileName: >-
+        https://8168974.fls.doubleclick.net/activityi;dc_pre=CJvEi4GjmY8DFX4IVQgdFcILTg;src=8168974;type=msnbc0;cat=msnbc0;ord=6035067976281;npa=0;auiddc=1730444160.1755688950;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Windows;uapv=;uaw=0;frm=0;_tu=IFA;gtm=45fe58i1v9190897070za200zd9190897070;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105102050;epver=2;dc_random=zk1rTCzJBFtKmpzZ7lBrVcWVChyXVkEElg;_dc_test=1;~oref=https%3A%2F%2Fwww.msnbc.com%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669?
+      source: >-
+        requested from
+        https://8168974.fls.doubleclick.net/activityi;dc_pre=CJvEi4GjmY8DFX4IVQgdFcILTg;src=8168974;type=msnbc0;cat=msnbc0;ord=6035067976281;npa=0;auiddc=1730444160.1755688950;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Windows;uapv=;uaw=0;frm=0;_tu=IFA;gtm=45fe58i1v9190897070za200zd9190897070;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105102050;epver=2;dc_random=zk1rTCzJBFtKmpzZ7lBrVcWVChyXVkEElg;_dc_test=1;~oref=https%3A%2F%2Fwww.msnbc.com%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669?
+        and matched with easyprivacy.txt filter ||adsrvr.org^$third-party
+  occurrances: 1
+- url: https://tiresomethunder.com/post/q11tao5_ir7gazspde8gi3fve3is42jpps09xij3smc
+  query: null
+  filter: '||tiresomethunder.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:31 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||tiresomethunder.com^
+  occurrances: 1
+- url: https://tiresomethunder.com/q124y8q_ys8onof6nkp7cvdwi3ozkxauuf96m5pkn1g
+  query: null
+  filter: '||tiresomethunder.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:31 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||tiresomethunder.com^
+  occurrances: 1
+- url: >-
+    https://am-match.taboola.com/sync?dast=V9NekCABYDAMDpjNgUjYSZBADA6YzYFI2EmQUAAAAABgYAawcAJLKb-CaW2cQt3Kwsa9HK41krbCbLWuGxmDwr18phW0yGAEAiu4lvYplN3MLNyrIWrTyetcJmsqwVHovJs3KtHLbFZAoAH8ZymQxqgYRl9vsOsqbJ5TeIGha_3-wwyFgukxsA9NB0Onyue73u97urPXeLx67xu_0Ks9mttPt1D9PH6Fe7Pl-36HW5e956u1vnN7w1r5_P5Tl93rqXW-a0vNwKs9kt-JudpqfH6bB73rqj3y37m14mt8xveasdPodb4jSb3ZLRYLgZzSbL2Ww5BwAAAACAB4D___9_CAAAAACACAAAAAAACQAAAAAACoCACoB_CwCBCwAAAAAADID___9_DQAAcQ4AhPHbXnbT5fkPAAAAAAAQAAAAAAASAAAAAIASAAAAAIATgP__________GIAB-swbGYD_____GwCDHgCABx8AgAchAAAAgIshAMtR5f1pdQV4IgAAgRHIIgBGAAAAAAAfzQ4LRwCTADoBoAKwqAL4___vtwIAuAIAAAjAPL6xEssC0B2UeAsDAAAAGBgDWKCHxe83O-wav9tlAP__________ZgD_ZwD_aABCUa4UaQC_vCj2agC_gAAAawC_gAAAbADhBvD__wYgAAcQdgAAAAAAdwD_____egAg4TKsRiOHaeNaTmzG2cK4MG1My4XD45u4bA7bYnsA5VDg-NeX0EZ9ABXWNLn8BknLZTYoKH7byyBjuUz2A5iwxWg1mWyWw9lyMRkMR8PRaH8AAzGZDRCAoiWL1XK42k0Wo81iMVnuhqPJBAEoWjSYrEajyWIyXI0mq9lysdttEICiVavZaDMYrmaT2W63Gg6Gy9EIASZsMVpNJpvlcLZcTAbD0XA0GiIAjKx2I5thMHPLZobNWrQZjdbC3cbhllmMK89qY3NOnCu36PUx3Zwzz2q32iKAYMDhXiRPi3SimRgmrplp5Vg4jMvBaDhx7XYjx2wy2diGs93KORFLNCeLdCK77Bsuw2o0cpg2ruXEZpwtjAvTxrRcODy-icvmsC32ldVuZDMMZm7ZzLBZizaj0Vq42zjcMotx5VltbM6Jc-UWvT6mm3PmWe1W-8ZutZoNh8vRct_YrVaz4XA5Wu47dIbv6nM2imslc0dlGT8Tt5vNfFC4DBbvVGrajTvHgvb3PTpNxpmyoDP6_X6_3-_3-_1-v0HrOZgNCt8z5VCoTiLDeOWtHsQGg-dgMShiieAincgtHtfdaXtZPg-zW-25WzwWsURpukgneoXZ7Fba_bqH6WP0q12fr1v0utw9b73drfMb3prXz-fynD5v3cstc1peboXZ7Bb8zU7T0-N02D1v3dHvlv1NL5Nb5re81Q6fwy1xms1uyWgw3Ixmk-VstpyIJYLTRTqRPU0uv0X9RwCGWcwlg9VcMZorFqsEAAAAAAAAAACwBLAJAAAAAMAJEADLBQB4iJvTBfgRv1UmCT2q2gUINyJo4yar4DwGkHCLx3V32l6Wz8PsVnvuFo-VAQAeyrqYATYDfAYgiLVaLWsAAAAAAWwAAACAMm4A3QDGAQAAAMjoAQAAANb2AYCkNMKPXCn2-AEKZDYbTfYPACBAIdZqtbrdWKvVCggoiMVwtJlAwP___z9BAAAAAAAAAJoEQoDAtpsQUCHAYIiWv9vlhYAOAZzheqy3-fLMDwEAAAGYxzdYlxMBB2O7DDQLuykC_v___ysCCpJBYUwG!&excid=22&docw=0&cijs=1&nlb=false
+  query:
+    dast: >-
+      V9NekCABYDAMDpjNgUjYSZBADA6YzYFI2EmQUAAAAABgYAawcAJLKb-CaW2cQt3Kwsa9HK41krbCbLWuGxmDwr18phW0yGAEAiu4lvYplN3MLNyrIWrTyetcJmsqwVHovJs3KtHLbFZAoAH8ZymQxqgYRl9vsOsqbJ5TeIGha_3-wwyFgukxsA9NB0Onyue73u97urPXeLx67xu_0Ks9mttPt1D9PH6Fe7Pl-36HW5e956u1vnN7w1r5_P5Tl93rqXW-a0vNwKs9kt-JudpqfH6bB73rqj3y37m14mt8xveasdPodb4jSb3ZLRYLgZzSbL2Ww5BwAAAACAB4D___9_CAAAAACACAAAAAAACQAAAAAACoCACoB_CwCBCwAAAAAADID___9_DQAAcQ4AhPHbXnbT5fkPAAAAAAAQAAAAAAASAAAAAIASAAAAAIATgP__________GIAB-swbGYD_____GwCDHgCABx8AgAchAAAAgIshAMtR5f1pdQV4IgAAgRHIIgBGAAAAAAAfzQ4LRwCTADoBoAKwqAL4___vtwIAuAIAAAjAPL6xEssC0B2UeAsDAAAAGBgDWKCHxe83O-wav9tlAP__________ZgD_ZwD_aABCUa4UaQC_vCj2agC_gAAAawC_gAAAbADhBvD__wYgAAcQdgAAAAAAdwD_____egAg4TKsRiOHaeNaTmzG2cK4MG1My4XD45u4bA7bYnsA5VDg-NeX0EZ9ABXWNLn8BknLZTYoKH7byyBjuUz2A5iwxWg1mWyWw9lyMRkMR8PRaH8AAzGZDRCAoiWL1XK42k0Wo81iMVnuhqPJBAEoWjSYrEajyWIyXI0mq9lysdttEICiVavZaDMYrmaT2W63Gg6Gy9EIASZsMVpNJpvlcLZcTAbD0XA0GiIAjKx2I5thMHPLZobNWrQZjdbC3cbhllmMK89qY3NOnCu36PUx3Zwzz2q32iKAYMDhXiRPi3SimRgmrplp5Vg4jMvBaDhx7XYjx2wy2diGs93KORFLNCeLdCK77Bsuw2o0cpg2ruXEZpwtjAvTxrRcODy-icvmsC32ldVuZDMMZm7ZzLBZizaj0Vq42zjcMotx5VltbM6Jc-UWvT6mm3PmWe1W-8ZutZoNh8vRct_YrVaz4XA5Wu47dIbv6nM2imslc0dlGT8Tt5vNfFC4DBbvVGrajTvHgvb3PTpNxpmyoDP6_X6_3-_3-_1-v0HrOZgNCt8z5VCoTiLDeOWtHsQGg-dgMShiieAincgtHtfdaXtZPg-zW-25WzwWsURpukgneoXZ7Fba_bqH6WP0q12fr1v0utw9b73drfMb3prXz-fynD5v3cstc1peboXZ7Bb8zU7T0-N02D1v3dHvlv1NL5Nb5re81Q6fwy1xms1uyWgw3Ixmk-VstpyIJYLTRTqRPU0uv0X9RwCGWcwlg9VcMZorFqsEAAAAAAAAAACwBLAJAAAAAMAJEADLBQB4iJvTBfgRv1UmCT2q2gUINyJo4yar4DwGkHCLx3V32l6Wz8PsVnvuFo-VAQAeyrqYATYDfAYgiLVaLWsAAAAAAWwAAACAMm4A3QDGAQAAAMjoAQAAANb2AYCkNMKPXCn2-AEKZDYbTfYPACBAIdZqtbrdWKvVCggoiMVwtJlAwP___z9BAAAAAAAAAJoEQoDAtpsQUCHAYIiWv9vlhYAOAZzheqy3-fLMDwEAAAGYxzdYlxMBB2O7DDQLuykC_v___ysCCpJBYUwG!
+    excid: 22
+    docw: 0
+    cijs: 1
+    nlb: false
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:31 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||taboola.com^$third-party
+  occurrances: 2
+- url: >-
+    https://wf.taboola.com/VideoBidRequestHandlerServlet?oid=15&width=624&height=350&pubid=169497&tagid=953497&crid=-1&noaop=12&sortOrderType=0&cb=1755688951196&mimes=5,10,11,12&isvideo=0&plmd=2&mindur=1&maxdur=210&minbr=1&maxbr=10000&st=0&seq=1&pv=1783&pt=2063676225&tz=60&viewable=true&ddast=V9NekCABYDAMDpjNgUjYSZBADA6YzYFI2EmQUAAAAABgYAawcAJLKb-CaW2cQt3Kwsa9HK41krbCbLWuGxmDwr18phW0yGAEAiu4lvYplN3MLNyrIWrTyetcJmsqwVHovJs3KtHLbFZAoAH8ZymQxqgYRl9vsOsqbJ5TeIGha_3-wwyFgukxsA9NB0Onyue73u97urPXeLx67xu_0Ks9mttPt1D9PH6Fe7Pl-36HW5e956u1vnN7w1r5_P5Tl93rqXW-a0vNwKs9kt-JudpqfH6bB73rqj3y37m14mt8xveasdPodb4jSb3ZLRYLgZzSbL2Ww5BwAAAACAB4D___9_CAAAAACACAAAAAAACQAAAAAACoCACoB_CwCBCwAAAAAADID___9_DQAAcQ4AhPHbXnbT5fkPAAAAAAAQAAAAAAASAAAAAIASAAAAAIATgP__________GIAB-swbGYD_____GwCDHgCABx8AgAchAAAAgIshAMtR5f1pdQV4IgAAgRHIIgBGAAAAAAAfzQ4LRwCTADoBoAKwqAL4___vtwIAuAIAAAjAPL6xEssC0B2UeAsDAAAAGBgDWKCHxe83O-wav9tlAP__________ZgD_ZwD_aABCUa4UaQC_vCj2agC_gAAAawC_gAAAbADhBvD__wYgAAcQdgAAAAAAdwD_____egAg4TKsRiOHaeNaTmzG2cK4MG1My4XD45u4bA7bYnsA5VDg-NeX0EZ9ABXWNLn8BknLZTYoKH7byyBjuUz2A5iwxWg1mWyWw9lyMRkMR8PRaH8AAzGZDRCAoiWL1XK42k0Wo81iMVnuhqPJBAEoWjSYrEajyWIyXI0mq9lysdttEICiVavZaDMYrmaT2W63Gg6Gy9EIASZsMVpNJpvlcLZcTAbD0XA0GiIAjKx2I5thMHPLZobNWrQZjdbC3cbhllmMK89qY3NOnCu36PUx3Zwzz2q32iKAYMDhXiRPi3SimRgmrplp5Vg4jMvBaDhx7XYjx2wy2diGs93KORFLNCeLdCK77Bsuw2o0cpg2ruXEZpwtjAvTxrRcODy-icvmsC32ldVuZDMMZm7ZzLBZizaj0Vq42zjcMotx5VltbM6Jc-UWvT6mm3PmWe1W-8ZutZoNh8vRct_YrVaz4XA5Wu47dIbv6nM2imslc0dlGT8Tt5vNfFC4DBbvVGrajTvHgvb3PTpNxpmyoDP6_X6_3-_3-_1-v0HrOZgNCt8z5VCoTiLDeOWtHsQGg-dgMShiieAincgtHtfdaXtZPg-zW-25WzwWsURpukgneoXZ7Fba_bqH6WP0q12fr1v0utw9b73drfMb3prXz-fynD5v3cstc1peboXZ7Bb8zU7T0-N02D1v3dHvlv1NL5Nb5re81Q6fwy1xms1uyWgw3Ixmk-VstpyIJYLTRTqRPU0uv0X9RwCGWcwlg9VcMZorFqsEAAAAAAAAAACwBLAJAAAAAMAJEADLBQB4iJvTBfgRv1UmCT2q2gUINyJo4yar4DwGkHCLx3V32l6Wz8PsVnvuFo-VAQAeyrqYATYDfAYgiLVaLWsAAAAAAWwAAACAMm4A3QDGAQAAAMjoAQAAANb2AYCkNMKPXCn2-AEKZDYbTfYPACBAIdZqtbrdWKvVCggoiMVwtJlAwP___z9BAAAAAAAAAJoEQoDAtpsQUCHAYIiWv9vlhYAOAZzheqy3-fLMDwEAAAGYxzdYlxMBB2O7DDQLuykC_v___ysCCpJBYUwG!&proto=2,3,5,6&encoded=1&pstn=vforce2&callback=&wfv=1&amp=0&qsz=15&ft=0&pb=0&pagg=101&sd=undefined&ctsldr=0&ioovp=true&distance=1669&abtst=adxsub-out_vA!adxsub-out_vB!strpl2_vA!strpl2_vB!strpl2_vC&mPre=0.033&cirf=https%3A%2F%2Fwww.msnbc.com&en=1
+  query:
+    oid: 15
+    width: 624
+    height: 350
+    pubid: 169497
+    tagid: 953497
+    crid: -1
+    noaop: 12
+    sortOrderType: 0
+    cb: 1755688951196
+    mimes: 5,10,11,12
+    isvideo: 0
+    plmd: 2
+    mindur: 1
+    maxdur: 210
+    minbr: 1
+    maxbr: 10000
+    st: 0
+    seq: 1
+    pv: 1783
+    pt: 2063676225
+    tz: 60
+    viewable: true
+    ddast: >-
+      V9NekCABYDAMDpjNgUjYSZBADA6YzYFI2EmQUAAAAABgYAawcAJLKb-CaW2cQt3Kwsa9HK41krbCbLWuGxmDwr18phW0yGAEAiu4lvYplN3MLNyrIWrTyetcJmsqwVHovJs3KtHLbFZAoAH8ZymQxqgYRl9vsOsqbJ5TeIGha_3-wwyFgukxsA9NB0Onyue73u97urPXeLx67xu_0Ks9mttPt1D9PH6Fe7Pl-36HW5e956u1vnN7w1r5_P5Tl93rqXW-a0vNwKs9kt-JudpqfH6bB73rqj3y37m14mt8xveasdPodb4jSb3ZLRYLgZzSbL2Ww5BwAAAACAB4D___9_CAAAAACACAAAAAAACQAAAAAACoCACoB_CwCBCwAAAAAADID___9_DQAAcQ4AhPHbXnbT5fkPAAAAAAAQAAAAAAASAAAAAIASAAAAAIATgP__________GIAB-swbGYD_____GwCDHgCABx8AgAchAAAAgIshAMtR5f1pdQV4IgAAgRHIIgBGAAAAAAAfzQ4LRwCTADoBoAKwqAL4___vtwIAuAIAAAjAPL6xEssC0B2UeAsDAAAAGBgDWKCHxe83O-wav9tlAP__________ZgD_ZwD_aABCUa4UaQC_vCj2agC_gAAAawC_gAAAbADhBvD__wYgAAcQdgAAAAAAdwD_____egAg4TKsRiOHaeNaTmzG2cK4MG1My4XD45u4bA7bYnsA5VDg-NeX0EZ9ABXWNLn8BknLZTYoKH7byyBjuUz2A5iwxWg1mWyWw9lyMRkMR8PRaH8AAzGZDRCAoiWL1XK42k0Wo81iMVnuhqPJBAEoWjSYrEajyWIyXI0mq9lysdttEICiVavZaDMYrmaT2W63Gg6Gy9EIASZsMVpNJpvlcLZcTAbD0XA0GiIAjKx2I5thMHPLZobNWrQZjdbC3cbhllmMK89qY3NOnCu36PUx3Zwzz2q32iKAYMDhXiRPi3SimRgmrplp5Vg4jMvBaDhx7XYjx2wy2diGs93KORFLNCeLdCK77Bsuw2o0cpg2ruXEZpwtjAvTxrRcODy-icvmsC32ldVuZDMMZm7ZzLBZizaj0Vq42zjcMotx5VltbM6Jc-UWvT6mm3PmWe1W-8ZutZoNh8vRct_YrVaz4XA5Wu47dIbv6nM2imslc0dlGT8Tt5vNfFC4DBbvVGrajTvHgvb3PTpNxpmyoDP6_X6_3-_3-_1-v0HrOZgNCt8z5VCoTiLDeOWtHsQGg-dgMShiieAincgtHtfdaXtZPg-zW-25WzwWsURpukgneoXZ7Fba_bqH6WP0q12fr1v0utw9b73drfMb3prXz-fynD5v3cstc1peboXZ7Bb8zU7T0-N02D1v3dHvlv1NL5Nb5re81Q6fwy1xms1uyWgw3Ixmk-VstpyIJYLTRTqRPU0uv0X9RwCGWcwlg9VcMZorFqsEAAAAAAAAAACwBLAJAAAAAMAJEADLBQB4iJvTBfgRv1UmCT2q2gUINyJo4yar4DwGkHCLx3V32l6Wz8PsVnvuFo-VAQAeyrqYATYDfAYgiLVaLWsAAAAAAWwAAACAMm4A3QDGAQAAAMjoAQAAANb2AYCkNMKPXCn2-AEKZDYbTfYPACBAIdZqtbrdWKvVCggoiMVwtJlAwP___z9BAAAAAAAAAJoEQoDAtpsQUCHAYIiWv9vlhYAOAZzheqy3-fLMDwEAAAGYxzdYlxMBB2O7DDQLuykC_v___ysCCpJBYUwG!
+    proto: 2,3,5,6
+    encoded: 1
+    pstn: vforce2
+    callback: ''
+    wfv: 1
+    amp: 0
+    qsz: 15
+    ft: 0
+    pb: 0
+    pagg: 101
+    sd: undefined
+    ctsldr: 0
+    ioovp: true
+    distance: 1669
+    abtst: adxsub-out_vA!adxsub-out_vB!strpl2_vA!strpl2_vB!strpl2_vC
+    mPre: 0.033
+    cirf: https://www.msnbc.com
+    en: 1
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:31 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 4
+- url: >-
+    https://am-vid-events.taboola.com/st?cijs=convusmp&ttype=45&cisd=convusmp&cipid=66361655&crid=-1&dast=V9NekCABYDAMDpjNgUjYSZBADA6YzYFI2EmQUAAAAABgYAawcAJLKb-CaW2cQt3Kwsa9HK41krbCbLWuGxmDwr18phW0yGAEAiu4lvYplN3MLNyrIWrTyetcJmsqwVHovJs3KtHLbFZAoAH8ZymQxqgYRl9vsOsqbJ5TeIGha_3-wwyFgukxsA9NB0Onyue73u97urPXeLx67xu_0Ks9mttPt1D9PH6Fe7Pl-36HW5e956u1vnN7w1r5_P5Tl93rqXW-a0vNwKs9kt-JudpqfH6bB73rqj3y37m14mt8xveasdPodb4jSb3ZLRYLgZzSbL2Ww5BwAAAACAB4D___9_CAAAAACACAAAAAAACQAAAAAACoCACoB_CwCBCwAAAAAADID___9_DQAAcQ4AhPHbXnbT5fkPAAAAAAAQAAAAAAASAAAAAIASAAAAAIATgP__________GIAB-swbGYD_____GwCDHgCABx8AgAchAAAAgIshAMtR5f1pdQV4IgAAgRHIIgBGAAAAAAAfzQ4LRwCTADoBoAKwqAL4___vtwIAuAIAAAjAPL6xEssC0B2UeAsDAAAAGBgDWKCHxe83O-wav9tlAP__________ZgD_ZwD_aABCUa4UaQC_vCj2agC_gAAAawC_gAAAbADhBvD__wYgAAcQdgAAAAAAdwD_____egAg4TKsRiOHaeNaTmzG2cK4MG1My4XD45u4bA7bYnsA5VDg-NeX0EZ9ABXWNLn8BknLZTYoKH7byyBjuUz2A5iwxWg1mWyWw9lyMRkMR8PRaH8AAzGZDRCAoiWL1XK42k0Wo81iMVnuhqPJBAEoWjSYrEajyWIyXI0mq9lysdttEICiVavZaDMYrmaT2W63Gg6Gy9EIASZsMVpNJpvlcLZcTAbD0XA0GiIAjKx2I5thMHPLZobNWrQZjdbC3cbhllmMK89qY3NOnCu36PUx3Zwzz2q32iKAYMDhXiRPi3SimRgmrplp5Vg4jMvBaDhx7XYjx2wy2diGs93KORFLNCeLdCK77Bsuw2o0cpg2ruXEZpwtjAvTxrRcODy-icvmsC32ldVuZDMMZm7ZzLBZizaj0Vq42zjcMotx5VltbM6Jc-UWvT6mm3PmWe1W-8ZutZoNh8vRct_YrVaz4XA5Wu47dIbv6nM2imslc0dlGT8Tt5vNfFC4DBbvVGrajTvHgvb3PTpNxpmyoDP6_X6_3-_3-_1-v0HrOZgNCt8z5VCoTiLDeOWtHsQGg-dgMShiieAincgtHtfdaXtZPg-zW-25WzwWsURpukgneoXZ7Fba_bqH6WP0q12fr1v0utw9b73drfMb3prXz-fynD5v3cstc1peboXZ7Bb8zU7T0-N02D1v3dHvlv1NL5Nb5re81Q6fwy1xms1uyWgw3Ixmk-VstpyIJYLTRTqRPU0uv0X9RwCGWcwlg9VcMZorFqsEAAAAAAAAAACwBLAJAAAAAMAJEADLBQB4iJvTBfgRv1UmCT2q2gUINyJo4yar4DwGkHCLx3V32l6Wz8PsVnvuFo-VAQAeyrqYATYDfAYgiLVaLWsAAAAAAWwAAACAMm4A3QDGAQAAAMjoAQAAANb2AYCkNMKPXCn2-AEKZDYbTfYPACBAIdZqtbrdWKvVCggoiMVwtJlAwP___z9BAAAAAAAAAJoEQoDAtpsQUCHAYIiWv9vlhYAOAZzheqy3-fLMDwEAAAGYxzdYlxMBB2O7DDQLuykC_v___ysCCpJBYUwG!&cmcv=&pix=31589837&cb=1755688951188&uv=3579&tms=1755688951188&abt=adxsub-out_vA!adxsub-out_vB!strpl2_vA!strpl2_vB!strpl2_vC&ft=0&unm=INSTREAM&mntl=101
+  query:
+    cijs: convusmp
+    ttype: 45
+    cisd: convusmp
+    cipid: 66361655
+    crid: -1
+    dast: >-
+      V9NekCABYDAMDpjNgUjYSZBADA6YzYFI2EmQUAAAAABgYAawcAJLKb-CaW2cQt3Kwsa9HK41krbCbLWuGxmDwr18phW0yGAEAiu4lvYplN3MLNyrIWrTyetcJmsqwVHovJs3KtHLbFZAoAH8ZymQxqgYRl9vsOsqbJ5TeIGha_3-wwyFgukxsA9NB0Onyue73u97urPXeLx67xu_0Ks9mttPt1D9PH6Fe7Pl-36HW5e956u1vnN7w1r5_P5Tl93rqXW-a0vNwKs9kt-JudpqfH6bB73rqj3y37m14mt8xveasdPodb4jSb3ZLRYLgZzSbL2Ww5BwAAAACAB4D___9_CAAAAACACAAAAAAACQAAAAAACoCACoB_CwCBCwAAAAAADID___9_DQAAcQ4AhPHbXnbT5fkPAAAAAAAQAAAAAAASAAAAAIASAAAAAIATgP__________GIAB-swbGYD_____GwCDHgCABx8AgAchAAAAgIshAMtR5f1pdQV4IgAAgRHIIgBGAAAAAAAfzQ4LRwCTADoBoAKwqAL4___vtwIAuAIAAAjAPL6xEssC0B2UeAsDAAAAGBgDWKCHxe83O-wav9tlAP__________ZgD_ZwD_aABCUa4UaQC_vCj2agC_gAAAawC_gAAAbADhBvD__wYgAAcQdgAAAAAAdwD_____egAg4TKsRiOHaeNaTmzG2cK4MG1My4XD45u4bA7bYnsA5VDg-NeX0EZ9ABXWNLn8BknLZTYoKH7byyBjuUz2A5iwxWg1mWyWw9lyMRkMR8PRaH8AAzGZDRCAoiWL1XK42k0Wo81iMVnuhqPJBAEoWjSYrEajyWIyXI0mq9lysdttEICiVavZaDMYrmaT2W63Gg6Gy9EIASZsMVpNJpvlcLZcTAbD0XA0GiIAjKx2I5thMHPLZobNWrQZjdbC3cbhllmMK89qY3NOnCu36PUx3Zwzz2q32iKAYMDhXiRPi3SimRgmrplp5Vg4jMvBaDhx7XYjx2wy2diGs93KORFLNCeLdCK77Bsuw2o0cpg2ruXEZpwtjAvTxrRcODy-icvmsC32ldVuZDMMZm7ZzLBZizaj0Vq42zjcMotx5VltbM6Jc-UWvT6mm3PmWe1W-8ZutZoNh8vRct_YrVaz4XA5Wu47dIbv6nM2imslc0dlGT8Tt5vNfFC4DBbvVGrajTvHgvb3PTpNxpmyoDP6_X6_3-_3-_1-v0HrOZgNCt8z5VCoTiLDeOWtHsQGg-dgMShiieAincgtHtfdaXtZPg-zW-25WzwWsURpukgneoXZ7Fba_bqH6WP0q12fr1v0utw9b73drfMb3prXz-fynD5v3cstc1peboXZ7Bb8zU7T0-N02D1v3dHvlv1NL5Nb5re81Q6fwy1xms1uyWgw3Ixmk-VstpyIJYLTRTqRPU0uv0X9RwCGWcwlg9VcMZorFqsEAAAAAAAAAACwBLAJAAAAAMAJEADLBQB4iJvTBfgRv1UmCT2q2gUINyJo4yar4DwGkHCLx3V32l6Wz8PsVnvuFo-VAQAeyrqYATYDfAYgiLVaLWsAAAAAAWwAAACAMm4A3QDGAQAAAMjoAQAAANb2AYCkNMKPXCn2-AEKZDYbTfYPACBAIdZqtbrdWKvVCggoiMVwtJlAwP___z9BAAAAAAAAAJoEQoDAtpsQUCHAYIiWv9vlhYAOAZzheqy3-fLMDwEAAAGYxzdYlxMBB2O7DDQLuykC_v___ysCCpJBYUwG!
+    cmcv: ''
+    pix: 31589837
+    cb: 1755688951188
+    uv: 3579
+    tms: 1755688951188
+    abt: adxsub-out_vA!adxsub-out_vB!strpl2_vA!strpl2_vB!strpl2_vC
+    ft: 0
+    unm: INSTREAM
+    mntl: 101
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:31 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 5
+- url: >-
+    https://imprammp.taboola.com/st?cijs=convusmp&ttype=0&cisd=convusmp&cipid=66361655&crid=-1&dast=V9NekCABYDAMDpjNgUjYSZBADA6YzYFI2EmQUAAAAABgYAawcAJLKb-CaW2cQt3Kwsa9HK41krbCbLWuGxmDwr18phW0yGAEAiu4lvYplN3MLNyrIWrTyetcJmsqwVHovJs3KtHLbFZAoAH8ZymQxqgYRl9vsOsqbJ5TeIGha_3-wwyFgukxsA9NB0Onyue73u97urPXeLx67xu_0Ks9mttPt1D9PH6Fe7Pl-36HW5e956u1vnN7w1r5_P5Tl93rqXW-a0vNwKs9kt-JudpqfH6bB73rqj3y37m14mt8xveasdPodb4jSb3ZLRYLgZzSbL2Ww5BwAAAACAB4D___9_CAAAAACACAAAAAAACQAAAAAACoCACoB_CwCBCwAAAAAADID___9_DQAAcQ4AhPHbXnbT5fkPAAAAAAAQAAAAAAASAAAAAIASAAAAAIATgP__________GIAB-swbGYD_____GwCDHgCABx8AgAchAAAAgIshAMtR5f1pdQV4IgAAgRHIIgBGAAAAAAAfzQ4LRwCTADoBoAKwqAL4___vtwIAuAIAAAjAPL6xEssC0B2UeAsDAAAAGBgDWKCHxe83O-wav9tlAP__________ZgD_ZwD_aABCUa4UaQC_vCj2agC_gAAAawC_gAAAbADhBvD__wYgAAcQdgAAAAAAdwD_____egAg4TKsRiOHaeNaTmzG2cK4MG1My4XD45u4bA7bYnsA5VDg-NeX0EZ9ABXWNLn8BknLZTYoKH7byyBjuUz2A5iwxWg1mWyWw9lyMRkMR8PRaH8AAzGZDRCAoiWL1XK42k0Wo81iMVnuhqPJBAEoWjSYrEajyWIyXI0mq9lysdttEICiVavZaDMYrmaT2W63Gg6Gy9EIASZsMVpNJpvlcLZcTAbD0XA0GiIAjKx2I5thMHPLZobNWrQZjdbC3cbhllmMK89qY3NOnCu36PUx3Zwzz2q32iKAYMDhXiRPi3SimRgmrplp5Vg4jMvBaDhx7XYjx2wy2diGs93KORFLNCeLdCK77Bsuw2o0cpg2ruXEZpwtjAvTxrRcODy-icvmsC32ldVuZDMMZm7ZzLBZizaj0Vq42zjcMotx5VltbM6Jc-UWvT6mm3PmWe1W-8ZutZoNh8vRct_YrVaz4XA5Wu47dIbv6nM2imslc0dlGT8Tt5vNfFC4DBbvVGrajTvHgvb3PTpNxpmyoDP6_X6_3-_3-_1-v0HrOZgNCt8z5VCoTiLDeOWtHsQGg-dgMShiieAincgtHtfdaXtZPg-zW-25WzwWsURpukgneoXZ7Fba_bqH6WP0q12fr1v0utw9b73drfMb3prXz-fynD5v3cstc1peboXZ7Bb8zU7T0-N02D1v3dHvlv1NL5Nb5re81Q6fwy1xms1uyWgw3Ixmk-VstpyIJYLTRTqRPU0uv0X9RwCGWcwlg9VcMZorFqsEAAAAAAAAAACwBLAJAAAAAMAJEADLBQB4iJvTBfgRv1UmCT2q2gUINyJo4yar4DwGkHCLx3V32l6Wz8PsVnvuFo-VAQAeyrqYATYDfAYgiLVaLWsAAAAAAWwAAACAMm4A3QDGAQAAAMjoAQAAANb2AYCkNMKPXCn2-AEKZDYbTfYPACBAIdZqtbrdWKvVCggoiMVwtJlAwP___z9BAAAAAAAAAJoEQoDAtpsQUCHAYIiWv9vlhYAOAZzheqy3-fLMDwEAAAGYxzdYlxMBB2O7DDQLuykC_v___ysCCpJBYUwG!&cmcv=&pix=undefined&cb=1755688951188&uv=3579&tms=1755688951188&abt=adxsub-out_vA!adxsub-out_vB!strpl2_vA!strpl2_vB!strpl2_vC&ft=0&unm=INSTREAM&aure=false&agl=101&cirid=27b7b26b-83e2-4ec3-afd2-acbd3e5ea612&excid=e22lLINE_ITEM_ID_WILL_BE_HERE_ON_SERVINGc&tst=1&docw=0&cs=false
+  query:
+    cijs: convusmp
+    ttype: 0
+    cisd: convusmp
+    cipid: 66361655
+    crid: -1
+    dast: >-
+      V9NekCABYDAMDpjNgUjYSZBADA6YzYFI2EmQUAAAAABgYAawcAJLKb-CaW2cQt3Kwsa9HK41krbCbLWuGxmDwr18phW0yGAEAiu4lvYplN3MLNyrIWrTyetcJmsqwVHovJs3KtHLbFZAoAH8ZymQxqgYRl9vsOsqbJ5TeIGha_3-wwyFgukxsA9NB0Onyue73u97urPXeLx67xu_0Ks9mttPt1D9PH6Fe7Pl-36HW5e956u1vnN7w1r5_P5Tl93rqXW-a0vNwKs9kt-JudpqfH6bB73rqj3y37m14mt8xveasdPodb4jSb3ZLRYLgZzSbL2Ww5BwAAAACAB4D___9_CAAAAACACAAAAAAACQAAAAAACoCACoB_CwCBCwAAAAAADID___9_DQAAcQ4AhPHbXnbT5fkPAAAAAAAQAAAAAAASAAAAAIASAAAAAIATgP__________GIAB-swbGYD_____GwCDHgCABx8AgAchAAAAgIshAMtR5f1pdQV4IgAAgRHIIgBGAAAAAAAfzQ4LRwCTADoBoAKwqAL4___vtwIAuAIAAAjAPL6xEssC0B2UeAsDAAAAGBgDWKCHxe83O-wav9tlAP__________ZgD_ZwD_aABCUa4UaQC_vCj2agC_gAAAawC_gAAAbADhBvD__wYgAAcQdgAAAAAAdwD_____egAg4TKsRiOHaeNaTmzG2cK4MG1My4XD45u4bA7bYnsA5VDg-NeX0EZ9ABXWNLn8BknLZTYoKH7byyBjuUz2A5iwxWg1mWyWw9lyMRkMR8PRaH8AAzGZDRCAoiWL1XK42k0Wo81iMVnuhqPJBAEoWjSYrEajyWIyXI0mq9lysdttEICiVavZaDMYrmaT2W63Gg6Gy9EIASZsMVpNJpvlcLZcTAbD0XA0GiIAjKx2I5thMHPLZobNWrQZjdbC3cbhllmMK89qY3NOnCu36PUx3Zwzz2q32iKAYMDhXiRPi3SimRgmrplp5Vg4jMvBaDhx7XYjx2wy2diGs93KORFLNCeLdCK77Bsuw2o0cpg2ruXEZpwtjAvTxrRcODy-icvmsC32ldVuZDMMZm7ZzLBZizaj0Vq42zjcMotx5VltbM6Jc-UWvT6mm3PmWe1W-8ZutZoNh8vRct_YrVaz4XA5Wu47dIbv6nM2imslc0dlGT8Tt5vNfFC4DBbvVGrajTvHgvb3PTpNxpmyoDP6_X6_3-_3-_1-v0HrOZgNCt8z5VCoTiLDeOWtHsQGg-dgMShiieAincgtHtfdaXtZPg-zW-25WzwWsURpukgneoXZ7Fba_bqH6WP0q12fr1v0utw9b73drfMb3prXz-fynD5v3cstc1peboXZ7Bb8zU7T0-N02D1v3dHvlv1NL5Nb5re81Q6fwy1xms1uyWgw3Ixmk-VstpyIJYLTRTqRPU0uv0X9RwCGWcwlg9VcMZorFqsEAAAAAAAAAACwBLAJAAAAAMAJEADLBQB4iJvTBfgRv1UmCT2q2gUINyJo4yar4DwGkHCLx3V32l6Wz8PsVnvuFo-VAQAeyrqYATYDfAYgiLVaLWsAAAAAAWwAAACAMm4A3QDGAQAAAMjoAQAAANb2AYCkNMKPXCn2-AEKZDYbTfYPACBAIdZqtbrdWKvVCggoiMVwtJlAwP___z9BAAAAAAAAAJoEQoDAtpsQUCHAYIiWv9vlhYAOAZzheqy3-fLMDwEAAAGYxzdYlxMBB2O7DDQLuykC_v___ysCCpJBYUwG!
+    cmcv: ''
+    pix: undefined
+    cb: 1755688951188
+    uv: 3579
+    tms: 1755688951188
+    abt: adxsub-out_vA!adxsub-out_vB!strpl2_vA!strpl2_vB!strpl2_vC
+    ft: 0
+    unm: INSTREAM
+    aure: false
+    agl: 101
+    cirid: 27b7b26b-83e2-4ec3-afd2-acbd3e5ea612
+    excid: e22lLINE_ITEM_ID_WILL_BE_HERE_ON_SERVINGc
+    tst: 1
+    docw: 0
+    cs: false
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:31 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 2
+- url: >-
+    https://usasync01.admantx.com/admantx/service?request=%7B%22decorator%22%3A%22template.nbc_template%22%2C%22key%22%3A%2262263fff3cc1d07f85c7f8261a0c8f7dc096b35f59c82a713f20a9db8d562ff2%22%2C%22method%22%3A%22descriptor%22%2C%22filter%22%3A%22default%22%2C%22mode%22%3A%22async%22%2C%22type%22%3A%22URL%22%2C%22body%22%3A%22https%3A%2F%2Fwww.msnbc.com%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669%22%7D
+  query:
+    request:
+      decorator: template.nbc_template
+      key: 62263fff3cc1d07f85c7f8261a0c8f7dc096b35f59c82a713f20a9db8d562ff2
+      method: descriptor
+      filter: default
+      mode: async
+      type: URL
+      body: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  filter: '||admantx.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:31 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||admantx.com^$third-party
+  occurrances: 1
+- url: https://vidstat.taboola.com/vpaid/units/35_7_9/infra/cmTagINSTREAM.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:31 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://vidstat.taboola.com/vpaid/vPlayer/player/v17.8.3/OvaMediaPlayer.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:31 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://trc.taboola.com/nbcuniversal-msnbc/log/3/pubs-generic?route=AM%3AAM%3AV&lti=trecs&ri=531f4d13ece3b6c9fd03c627bba4a1cf&sd=v2_ae054da4c59bf86a8a4c49aac7befa61_257df00f-6f03-4344-87ca-fb8e35cf9b9e-tuctf9f3575_1755688949_1755688949_CNawjgYQ8-I9GJex3bmMMyABKAEwTTin8g1AvowQSIqL2ANQ____________AVgAYABo3JCBjIHaxJ7uAXAAgAEA&ui=257df00f-6f03-4344-87ca-fb8e35cf9b9e-tuctf9f3575&pi=%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669&wi=-2214077296910527076&pt=video&vi=1755688949911&tim=12%3A22%3A31.508&id=43095&llvl=2&cv=20250819-5-RELEASE&d=%7B%22data%22%3A%22%5C%22%5C%22%22%2C%22type%22%3A%22videoReel-visible_1_OC%22%7D
+  query:
+    route: AM:AM:V
+    lti: trecs
+    ri: 531f4d13ece3b6c9fd03c627bba4a1cf
+    sd: >-
+      v2_ae054da4c59bf86a8a4c49aac7befa61_257df00f-6f03-4344-87ca-fb8e35cf9b9e-tuctf9f3575_1755688949_1755688949_CNawjgYQ8-I9GJex3bmMMyABKAEwTTin8g1AvowQSIqL2ANQ____________AVgAYABo3JCBjIHaxJ7uAXAAgAEA
+    ui: 257df00f-6f03-4344-87ca-fb8e35cf9b9e-tuctf9f3575
+    pi: >-
+      /all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+    wi: -2214077296910527000
+    pt: video
+    vi: 1755688949911
+    tim: '12:22:31.508'
+    id: 43095
+    llvl: 2
+    cv: 20250819-5-RELEASE
+    d:
+      data: '""'
+      type: videoReel-visible_1_OC
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:31 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 2
+- url: https://vidstatb.taboola.com/vid/blackScreen5.mp4
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:31 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://trc.taboola.com/nbcuniversal-msnbc/log/3/bulk?route=AM%3AAM%3AV&lti=trecs&tvi48=14791&tvi50=26642&cv=20250819-5-RELEASE&bulkSize=13
+  query:
+    route: AM:AM:V
+    lti: trecs
+    tvi48: 14791
+    tvi50: 26642
+    cv: 20250819-5-RELEASE
+    bulkSize: 13
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:31 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 2
+- url: >-
+    https://cdn.taboola.com/libtrc/static/thumbnails/f539211219b796ffbb49949997c764f0.png
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:31 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://vidstat.taboola.com/block-data/block_data.json_202508200330
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:31 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 2
+- url: https://vidstat.taboola.com/vpaid/units/35_7_9/infra/cmAdService.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:31 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://jssdkcdns.mparticle.com/js/v2/4c6f61ee9fa74942a781c3ecf77b926e/mparticle.js
+  query: null
+  filter: '||mparticle.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:31 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||mparticle.com^$third-party
+  occurrances: 1
+- url: https://geo.privacymanager.io/
+  query: null
+  filter: '||privacymanager.io^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:22:32 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with fanboy-annoyance.txt filter
+        ||privacymanager.io^$third-party
+  occurrances: 1
+- url: https://platform.iteratehq.com/loader.js
+  query: null
+  filter: '||platform.iteratehq.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:32 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||platform.iteratehq.com^
+  occurrances: 1
+- url: >-
+    https://nbcume.hb.omtrdc.net/settings/a8ab776a5245b4220a490d44-adobeorg.xml?r=1755688952052
+  query:
+    r: 1755688952052
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:32 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: https://aamt.msnbc.com/b/ss/msnbcdotcom/1/JS-2.17.0/s37806516580508
+  query: null
+  filter: '||aamt.msnbc.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:32 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||aamt.msnbc.com^
+  occurrances: 1
+- url: https://platform.iteratehq.com/match-prod-d8d3a28dbf24d5fb1ed8.js
+  query: null
+  filter: '||platform.iteratehq.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:32 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||platform.iteratehq.com^
+  occurrances: 1
+- url: https://tiresomethunder.com/q10iodr_qn2iw9as8odh2znqy2ty8nj5770n6xt8exw
+  query: null
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:32 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://vtrk.doubleverify.com/?ec=dvtag&ea=ad-request&ctx=24187061&cmp=DV1473088&cd111=success&cm106=0&cm107=2&cd112=modern&cd115=&cm116=0&cd102=847a954&cd103=&cd107=0de952fa-aee4-4e46-91ea-9d8774dda65c&cd109=modern&cd108=&cd105=24187061&cd106=DV1473088&cd104=www.msnbc.com&cd101=ad-request&cm101=1&cid=c8838c4d-229b-449d-be79-14468bfa504f&t=event&v=1&z=c8838c4d-229b-449d-be79-14468bfa504f&cd160=c8838c4d-229b-449d-be79-14468bfa504f
+  query:
+    ec: dvtag
+    ea: ad-request
+    ctx: 24187061
+    cmp: DV1473088
+    cd111: success
+    cm106: 0
+    cm107: 2
+    cd112: modern
+    cd115: ''
+    cm116: 0
+    cd102: 847a954
+    cd103: ''
+    cd107: 0de952fa-aee4-4e46-91ea-9d8774dda65c
+    cd109: modern
+    cd108: ''
+    cd105: 24187061
+    cd106: DV1473088
+    cd104: www.msnbc.com
+    cd101: ad-request
+    cm101: 1
+    cid: c8838c4d-229b-449d-be79-14468bfa504f
+    t: event
+    v: 1
+    z: c8838c4d-229b-449d-be79-14468bfa504f
+    cd160: c8838c4d-229b-449d-be79-14468bfa504f
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:32 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://nbcume.hb.omtrdc.net/?s:sc:rsid=msnbcdotcom&s:sc:tracking_server=aamt.msnbc.com&h:sc:ssl=1&s:user:mid=40965237800527045594238822955433589526&s:aam:blob=6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y&l:aam:loc_hint=6&s:sp:ovp=unknown&s:sp:sdk=8.30.1%2Bcommercial_master.549.hls.js%401.4.10.jwplayer%40mono.jwplayer-ads-dai%40mono.jwplayer-ads-freewheel%40mono.jwplayer-ads-googima%40mono.jwplayer-ads-header-bidding%40github%3Ajwplayer%2Fjwplayer-ads-header-bidding%23v7.4.5.jwplayer-ads-vast%40mono.jwplayer-analytics%40github%3Ajwplayer%2Fjwplayer-analytics%233.43.x.jwplayer-analytics-kraken%40v0.0.4.jwplayer-plugin-gapro%40mono&s:sp:channel=On-domain&s:sp:player_name=JW%20Player&s:sp:hb_version=js-2.0.1.88-c8c0b1&l:sp:hb_api_lvl=4&s:event:sid=1755688952056305748157&s:event:type=start&l:event:duration=1&l:event:playhead=0&l:event:ts=1755688952077&l:event:prev_ts=-1&s:asset:type=main&s:asset:name=Musk%20turns%20on%20GOP%2C%20suggests%20%E2%80%98we%20fire%20all%20politicians%27%20who%20voted%20for%20MAGA%20bill&s:asset:video_id=n_hayes_musk_250603&s:asset:publisher=A8AB776A5245B4220A490D44%40AdobeOrg&l:asset:length=505&s:stream:type=vod&l:stream:bitrate=0&l:stream:fps=0&l:stream:dropped_frames=0&l:stream:startup_time=1&s:meta:videoappname=ramen&s:meta:videoappversion=5.667.0&s:meta:videodomain=not%20available&s:meta:videocliptype=broadcast&s:meta:videocontentsource=All%20In&s:meta:videocontenttype=Video&s:meta:videodate=8%2F20%2F2025&s:meta:videoday=Wednesday&s:meta:videoexperience=not%20available&s:meta:videoguid=n_hayes_musk_250603&s:meta:videohour=12&s:meta:videoinitiate=Auto&s:meta:videoitemnumber=not%20available&s:meta:videominute=22&s:meta:videompxid=240834629669&s:meta:videonetwork=msnbc&s:meta:videopagecontentcategory=not%20available&s:meta:videopagename=msnbc%3Acanonical%20video%3Amusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669&s:meta:videopagetype=canonical%20video&s:meta:videoplatform=Web&s:meta:videoplayerstyle=Canonical&s:meta:videoplayertech=JW%20Player&s:meta:videoplayerurl=https%3A%2F%2Fwww.msnbc.com%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669&s:meta:videoplaylist=All%20In&s:meta:videoplaylistid=mmlsnnd_51362794-nnd&s:meta:videoprogram=All%20In&s:meta:videopublishdate=6%2F4%2F2025&s:meta:videoscreen=Normal&s:meta:videostatus=Unrestricted&s:meta:videosubcat1=not%20available&s:meta:videosubcat2=not%20available&s:meta:videotitle=Musk%20turns%20on%20GOP%2C%20suggests%20%E2%80%98we%20fire%20all%20politicians%27%20who%20voted%20for%20MAGA%20bill&s:meta:videomutestate=muted&s:meta:playerVersion=8.30.1%2Bcommercial_master.549.hls.js%401.4.10.jwplayer%40mono.jwplayer-ads-dai%40mono.jwplayer-ads-freewheel%40mono.jwplayer-ads-googima%40mono.jwplayer-ads-header-bidding%40github%3Ajwplayer%2Fjwplayer-ads-header-bidding%23v7.4.5.jwplayer-ads-vast%40mono.jwplayer-analytics%40github%3Ajwplayer%2Fjwplayer-analytics%233.43.x.jwplayer-analytics-kraken%40v0.0.4.jwplayer-plugin-gapro%40mono&s:meta:videoadblockerdetection=not%20available&s:meta:videonativesponsor=not%20available&s:meta:videopagestorylines=not%20available&s:meta:videoplayertestvalue=not%20available&s:meta:videostreamcount=1&s:meta:videovideocontenttype=VOD%20Clip&s:meta:videocontentrating=neutral&s:meta:videovisitorid=40965237800527045594238822955433589526&s:meta:videoscrollcount=1&s:meta:videosessionnumber=1&s:meta:videoplayercount=not%20available&s:meta:news.uxexperiment=rv%3D86&s:meta:videopagesubverticalname=not%20available&s:meta:videopagetemplatename=not%20available&s:meta:videopageverticalname=msnbc&s:meta:videoadditionaltaxonomy=not%20available&s:meta:subtype=vod
+  query:
+    s:sc:rsid: msnbcdotcom
+    s:sc:tracking_server: aamt.msnbc.com
+    h:sc:ssl: 1
+    s:user:mid: 4.0965237800527046e+37
+    s:aam:blob: 6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y
+    l:aam:loc_hint: 6
+    s:sp:ovp: unknown
+    s:sp:sdk: >-
+      8.30.1+commercial_master.549.hls.js@1.4.10.jwplayer@mono.jwplayer-ads-dai@mono.jwplayer-ads-freewheel@mono.jwplayer-ads-googima@mono.jwplayer-ads-header-bidding@github:jwplayer/jwplayer-ads-header-bidding#v7.4.5.jwplayer-ads-vast@mono.jwplayer-analytics@github:jwplayer/jwplayer-analytics#3.43.x.jwplayer-analytics-kraken@v0.0.4.jwplayer-plugin-gapro@mono
+    s:sp:channel: On-domain
+    s:sp:player_name: JW Player
+    s:sp:hb_version: js-2.0.1.88-c8c0b1
+    l:sp:hb_api_lvl: 4
+    s:event:sid: 1.7556889520563057e+21
+    s:event:type: start
+    l:event:duration: 1
+    l:event:playhead: 0
+    l:event:ts: 1755688952077
+    l:event:prev_ts: -1
+    s:asset:type: main
+    s:asset:name: >-
+      Musk turns on GOP, suggests ‘we fire all politicians' who voted for MAGA
+      bill
+    s:asset:video_id: n_hayes_musk_250603
+    s:asset:publisher: A8AB776A5245B4220A490D44@AdobeOrg
+    l:asset:length: 505
+    s:stream:type: vod
+    l:stream:bitrate: 0
+    l:stream:fps: 0
+    l:stream:dropped_frames: 0
+    l:stream:startup_time: 1
+    s:meta:videoappname: ramen
+    s:meta:videoappversion: 5.667.0
+    s:meta:videodomain: not available
+    s:meta:videocliptype: broadcast
+    s:meta:videocontentsource: All In
+    s:meta:videocontenttype: Video
+    s:meta:videodate: 8/20/2025
+    s:meta:videoday: Wednesday
+    s:meta:videoexperience: not available
+    s:meta:videoguid: n_hayes_musk_250603
+    s:meta:videohour: 12
+    s:meta:videoinitiate: Auto
+    s:meta:videoitemnumber: not available
+    s:meta:videominute: 22
+    s:meta:videompxid: 240834629669
+    s:meta:videonetwork: msnbc
+    s:meta:videopagecontentcategory: not available
+    s:meta:videopagename: >-
+      msnbc:canonical
+      video:musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+    s:meta:videopagetype: canonical video
+    s:meta:videoplatform: Web
+    s:meta:videoplayerstyle: Canonical
+    s:meta:videoplayertech: JW Player
+    s:meta:videoplayerurl: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+    s:meta:videoplaylist: All In
+    s:meta:videoplaylistid: mmlsnnd_51362794-nnd
+    s:meta:videoprogram: All In
+    s:meta:videopublishdate: 6/4/2025
+    s:meta:videoscreen: Normal
+    s:meta:videostatus: Unrestricted
+    s:meta:videosubcat1: not available
+    s:meta:videosubcat2: not available
+    s:meta:videotitle: >-
+      Musk turns on GOP, suggests ‘we fire all politicians' who voted for MAGA
+      bill
+    s:meta:videomutestate: muted
+    s:meta:playerVersion: >-
+      8.30.1+commercial_master.549.hls.js@1.4.10.jwplayer@mono.jwplayer-ads-dai@mono.jwplayer-ads-freewheel@mono.jwplayer-ads-googima@mono.jwplayer-ads-header-bidding@github:jwplayer/jwplayer-ads-header-bidding#v7.4.5.jwplayer-ads-vast@mono.jwplayer-analytics@github:jwplayer/jwplayer-analytics#3.43.x.jwplayer-analytics-kraken@v0.0.4.jwplayer-plugin-gapro@mono
+    s:meta:videoadblockerdetection: not available
+    s:meta:videonativesponsor: not available
+    s:meta:videopagestorylines: not available
+    s:meta:videoplayertestvalue: not available
+    s:meta:videostreamcount: 1
+    s:meta:videovideocontenttype: VOD Clip
+    s:meta:videocontentrating: neutral
+    s:meta:videovisitorid: 4.0965237800527046e+37
+    s:meta:videoscrollcount: 1
+    s:meta:videosessionnumber: 1
+    s:meta:videoplayercount: not available
+    s:meta:news.uxexperiment: rv=86
+    s:meta:videopagesubverticalname: not available
+    s:meta:videopagetemplatename: not available
+    s:meta:videopageverticalname: msnbc
+    s:meta:videoadditionaltaxonomy: not available
+    s:meta:subtype: vod
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:32 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 3
+- url: >-
+    https://sb.scorecardresearch.com/p2?c1=19&c2=6035083&ns_ap_an=NBC%20News%20undefined&ns_ap_pn=js&ns_ap_pv=unknown&c12=9362896a1050f81bafb90427fa69c456-cs72&name=foreground&ns_ap_ec=1&ns_ap_ev=start&ns_ap_device=unknown&ns_ap_id=1755688954414&ns_ap_csf=1&ns_ap_bi=unknown&ns_ap_pfm=unknown&ns_ap_pfv=unknown&ns_ap_ver=unknown&ns_ap_sv=7.8.0%2B2310050509&ns_ap_bv=7.8.0%2B2310050509&ns_ap_smv=6.4&ns_type=view&ns_ap_gs=1755688949410&ns_ts=1755688949410&ns_ap_cfg=11101010-110-3C-7D0-A-1F-1E-1E-12C-A&ns_ap_env=0-0-2&ns_ap_ut=60000&ns_ap_ar=unknown&ns_ap_cs=1&ns_ap_fg=1&ns_ap_dft=0&ns_ap_dbt=0&ns_ap_dit=0&ns_ap_as=1&ns_ap_das=0&ns_ap_usage=0&ns_radio=unknown&ns_ap_install=1755688949410&ns_ap_ft=0&ns_ap_bt=0&ns_ap_it=0&ns_ap_res=0x0&ns_ap_sd=0x0&ns_ap_po=0x0&ns_ap_lang=unknown&ns_ap_jb=unknown
+  query:
+    c1: 19
+    c2: 6035083
+    ns_ap_an: NBC News undefined
+    ns_ap_pn: js
+    ns_ap_pv: unknown
+    c12: 9362896a1050f81bafb90427fa69c456-cs72
+    name: foreground
+    ns_ap_ec: 1
+    ns_ap_ev: start
+    ns_ap_device: unknown
+    ns_ap_id: 1755688954414
+    ns_ap_csf: 1
+    ns_ap_bi: unknown
+    ns_ap_pfm: unknown
+    ns_ap_pfv: unknown
+    ns_ap_ver: unknown
+    ns_ap_sv: 7.8.0+2310050509
+    ns_ap_bv: 7.8.0+2310050509
+    ns_ap_smv: 6.4
+    ns_type: view
+    ns_ap_gs: 1755688949410
+    ns_ts: 1755688949410
+    ns_ap_cfg: 11101010-110-3C-7D0-A-1F-1E-1E-12C-A
+    ns_ap_env: 0-0-2
+    ns_ap_ut: 60000
+    ns_ap_ar: unknown
+    ns_ap_cs: 1
+    ns_ap_fg: 1
+    ns_ap_dft: 0
+    ns_ap_dbt: 0
+    ns_ap_dit: 0
+    ns_ap_as: 1
+    ns_ap_das: 0
+    ns_ap_usage: 0
+    ns_radio: unknown
+    ns_ap_install: 1755688949410
+    ns_ap_ft: 0
+    ns_ap_bt: 0
+    ns_ap_it: 0
+    ns_ap_res: '0x0'
+    ns_ap_sd: '0x0'
+    ns_ap_po: '0x0'
+    ns_ap_lang: unknown
+    ns_ap_jb: unknown
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:34 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 2
+- url: >-
+    https://am-wf.taboola.com/VideoBidRequestHandlerServlet?oid=15&width=1160&height=753&pubid=165757&tagid=946347&crid=-1&noaop=12&sortOrderType=0&cb=1755688956780&mimes=5,10,11,12&isvideo=0&plmd=2&mindur=1&maxdur=210&minbr=1&maxbr=10000&st=0&seq=3&pv=1783&pt=2063676225&tz=60&viewable=true&ddast=V9NekCABYDAMDpjNgUjYSZBADA6YzYFI2EmQUAAAAABgYAawcAJLKb-CaW2cQt3Kwsa9HK41krbCbLWuGxmDwr18phW0yGAEAiu4lvYplN3MLNyrIWrTyetcJmsqwVHovJs3KtHLbFZAoAH8ZymQxqgYRl9vsOsqbJ5TeIGha_3-wwyFgukxsA9NB0Onyue73u97urPXeLx67xu_0Ks9mttPt1D9PH6Fe7Pl-36HW5e956u1vnN7w1r5_P5Tl93rqXW-a0vNwKs9kt-JudpqfH6bB73rqj3y37m14mt8xveasdPodb4jSb3ZLRYLgZzSbL2Ww5BwAAAACAB4D___9_CAAAAACACAAAAAAACQAAAAAACoCACoB_CwCBCwAAAAAADID___9_DQAAcQ4AhPHbXnbT5fkPAAAAAAAQAAAAAAASAAAAAIASAAAAAIATgP__________GIAB-swbGYD_____GwCDHgCABx8AgAchAAAAgIshAMtR5f1pdQV4IgAAgRHIIgBGAAAAAAAfzQ4LRwCTADoBoAKwqAL4___vtwIAuAIAAAjAPL6xEssC0B2UeAsDAAAAGBgDWKCHxe83O-wav9tlAP__________ZgD_ZwD_aABCUa4UaQC_vCj2agC_gAAAawC_gAAAbADhBvD__wYgAAcQdgAAAAAAdwD_____egAg4TKsRiOHaeNaTmzG2cK4MG1My4XD45u4bA7bYnsA5VDg-NeX0EZ9ABXWNLn8BknLZTYoKH7byyBjuUz2A5iwxWg1mWyWw9lyMRkMR8PRaH8AAzGZDRCAoiWL1XK42k0Wo81iMVnuhqPJBAEoWjSYrEajyWIyXI0mq9lysdttEICiVavZaDMYrmaT2W63Gg6Gy9EIASZsMVpNJpvlcLZcTAbD0XA0GiIAjKx2I5thMHPLZobNWrQZjdbC3cbhllmMK89qY3NOnCu36PUx3Zwzz2q32iKAYMDhXiRPi3SimRgmrplp5Vg4jMvBaDhx7XYjx2wy2diGs93KORFLNCeLdCK77Bsuw2o0cpg2ruXEZpwtjAvTxrRcODy-icvmsC32ldVuZDMMZm7ZzLBZizaj0Vq42zjcMotx5VltbM6Jc-UWvT6mm3PmWe1W-8ZutZoNh8vRct_YrVaz4XA5Wu47dIbv6nM2imslc0dlGT8Tt5vNfFC4DBbvVGrajTvHgvb3PTpNxpmyoDP6_X6_3-_3-_1-v0HrOZgNCt8z5VCoTiLDeOWtHsQGg-dgMShiieAincgtHtfdaXtZPg-zW-25WzwWsURpukgneoXZ7Fba_bqH6WP0q12fr1v0utw9b73drfMb3prXz-fynD5v3cstc1peboXZ7Bb8zU7T0-N02D1v3dHvlv1NL5Nb5re81Q6fwy1xms1uyWgw3Ixmk-VstpyIJYLTRTqRPU0uv0X9RwCGWcwlg9VcMZorFqsEAAAAAAAAAACwBLAJAAAAAMAJEADLBQB4iJvTBfgRv1UmCT2q2gUINyJo4yar4DwGkHCLx3V32l6Wz8PsVnvuFo-VAQAeyrqYATYDfAYgiLVaLWsAAAAAAWwAAACAMm4A3QDGAQAAAMjoAQAAANb2AYCkNMKPXCn2-AEKZDYbTfYPACBAIdZqtbrdWKvVCggoiMVwtJlAwP___z9BAAAAAAAAAJoEQoDAtpsQUCHAYIiWv9vlhYAOAZzheqy3-fLMDwEAAAGYxzdYlxMBB2O7DDQLuykC_v___ysCCpJBYUwG!&proto=2,3,5,6&encoded=1&pstn=vforce2&callback=&wfv=1&amp=0&qsz=15&ft=0&pb=0&pagg=101&sd=undefined&ctsldr=0&ioovp=true&distance=1669&abtst=adxsub-out_vA!adxsub-out_vB!strpl2_vA!strpl2_vB!strpl2_vC&mPre=0.033&cirf=https%3A%2F%2Fwww.msnbc.com&en=1
+  query:
+    oid: 15
+    width: 1160
+    height: 753
+    pubid: 165757
+    tagid: 946347
+    crid: -1
+    noaop: 12
+    sortOrderType: 0
+    cb: 1755688956780
+    mimes: 5,10,11,12
+    isvideo: 0
+    plmd: 2
+    mindur: 1
+    maxdur: 210
+    minbr: 1
+    maxbr: 10000
+    st: 0
+    seq: 3
+    pv: 1783
+    pt: 2063676225
+    tz: 60
+    viewable: true
+    ddast: >-
+      V9NekCABYDAMDpjNgUjYSZBADA6YzYFI2EmQUAAAAABgYAawcAJLKb-CaW2cQt3Kwsa9HK41krbCbLWuGxmDwr18phW0yGAEAiu4lvYplN3MLNyrIWrTyetcJmsqwVHovJs3KtHLbFZAoAH8ZymQxqgYRl9vsOsqbJ5TeIGha_3-wwyFgukxsA9NB0Onyue73u97urPXeLx67xu_0Ks9mttPt1D9PH6Fe7Pl-36HW5e956u1vnN7w1r5_P5Tl93rqXW-a0vNwKs9kt-JudpqfH6bB73rqj3y37m14mt8xveasdPodb4jSb3ZLRYLgZzSbL2Ww5BwAAAACAB4D___9_CAAAAACACAAAAAAACQAAAAAACoCACoB_CwCBCwAAAAAADID___9_DQAAcQ4AhPHbXnbT5fkPAAAAAAAQAAAAAAASAAAAAIASAAAAAIATgP__________GIAB-swbGYD_____GwCDHgCABx8AgAchAAAAgIshAMtR5f1pdQV4IgAAgRHIIgBGAAAAAAAfzQ4LRwCTADoBoAKwqAL4___vtwIAuAIAAAjAPL6xEssC0B2UeAsDAAAAGBgDWKCHxe83O-wav9tlAP__________ZgD_ZwD_aABCUa4UaQC_vCj2agC_gAAAawC_gAAAbADhBvD__wYgAAcQdgAAAAAAdwD_____egAg4TKsRiOHaeNaTmzG2cK4MG1My4XD45u4bA7bYnsA5VDg-NeX0EZ9ABXWNLn8BknLZTYoKH7byyBjuUz2A5iwxWg1mWyWw9lyMRkMR8PRaH8AAzGZDRCAoiWL1XK42k0Wo81iMVnuhqPJBAEoWjSYrEajyWIyXI0mq9lysdttEICiVavZaDMYrmaT2W63Gg6Gy9EIASZsMVpNJpvlcLZcTAbD0XA0GiIAjKx2I5thMHPLZobNWrQZjdbC3cbhllmMK89qY3NOnCu36PUx3Zwzz2q32iKAYMDhXiRPi3SimRgmrplp5Vg4jMvBaDhx7XYjx2wy2diGs93KORFLNCeLdCK77Bsuw2o0cpg2ruXEZpwtjAvTxrRcODy-icvmsC32ldVuZDMMZm7ZzLBZizaj0Vq42zjcMotx5VltbM6Jc-UWvT6mm3PmWe1W-8ZutZoNh8vRct_YrVaz4XA5Wu47dIbv6nM2imslc0dlGT8Tt5vNfFC4DBbvVGrajTvHgvb3PTpNxpmyoDP6_X6_3-_3-_1-v0HrOZgNCt8z5VCoTiLDeOWtHsQGg-dgMShiieAincgtHtfdaXtZPg-zW-25WzwWsURpukgneoXZ7Fba_bqH6WP0q12fr1v0utw9b73drfMb3prXz-fynD5v3cstc1peboXZ7Bb8zU7T0-N02D1v3dHvlv1NL5Nb5re81Q6fwy1xms1uyWgw3Ixmk-VstpyIJYLTRTqRPU0uv0X9RwCGWcwlg9VcMZorFqsEAAAAAAAAAACwBLAJAAAAAMAJEADLBQB4iJvTBfgRv1UmCT2q2gUINyJo4yar4DwGkHCLx3V32l6Wz8PsVnvuFo-VAQAeyrqYATYDfAYgiLVaLWsAAAAAAWwAAACAMm4A3QDGAQAAAMjoAQAAANb2AYCkNMKPXCn2-AEKZDYbTfYPACBAIdZqtbrdWKvVCggoiMVwtJlAwP___z9BAAAAAAAAAJoEQoDAtpsQUCHAYIiWv9vlhYAOAZzheqy3-fLMDwEAAAGYxzdYlxMBB2O7DDQLuykC_v___ysCCpJBYUwG!
+    proto: 2,3,5,6
+    encoded: 1
+    pstn: vforce2
+    callback: ''
+    wfv: 1
+    amp: 0
+    qsz: 15
+    ft: 0
+    pb: 0
+    pagg: 101
+    sd: undefined
+    ctsldr: 0
+    ioovp: true
+    distance: 1669
+    abtst: adxsub-out_vA!adxsub-out_vB!strpl2_vA!strpl2_vB!strpl2_vC
+    mPre: 0.033
+    cirf: https://www.msnbc.com
+    en: 1
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:36 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://aamt.msnbc.com/b/ss/msnbcdotcom/1/JS-2.17.0/s35486633962183
+  query: null
+  filter: '||aamt.msnbc.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:36 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||aamt.msnbc.com^
+  occurrances: 1
+- url: https://aamt.msnbc.com/b/ss/msnbcdotcom/1/JS-2.17.0/s33857233277332
+  query: null
+  filter: '||aamt.msnbc.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:36 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||aamt.msnbc.com^
+  occurrances: 1
+- url: https://aamt.msnbc.com/b/ss/msnbcdotcom/1/JS-2.17.0/s3530294933466
+  query: null
+  filter: '||aamt.msnbc.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:36 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||aamt.msnbc.com^
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_350%2Cw_700%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.taboola.com/libtrc/static/thumbnails/ed4812e7dfc81e6a9301da1041c44845.png
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:36 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/c_crop%2Cf_jpg%2Cq_auto%2Ce_sharpen%2Car_2.0000%2Cw_600%2Cx_0%2Cy_16/https%3A//cdn.taboola.com/libtrc/static/thumbnails/e228babe57c5c67ea654461c1bb11de7.jpg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:36 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_360%2Cw_360%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/http%3A//cdn.taboola.com/libtrc/static/thumbnails/204ba6780ba8bbc16e37f8838863b93c.jpg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:36 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/c_crop%2Cf_jpg%2Cq_auto%2Ce_sharpen%2Car_1.0000%2Cw_936%2Cx_366%2Cy_0/http%3A//cdn.taboola.com/libtrc/static/thumbnails/STABLE_DIFFUSION_OUTCROP/ESD/759b68fc-3d0c-47c2-9789-d398a96c0caf__Sq4NWUnH.jpg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:36 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_360%2Cw_360%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.taboola.com/libtrc/static/thumbnails/3de8070486be516a19faa6d2b22e285e.jpg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:36 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/h_360%2Cw_360%2Cc_pad,b_auto/https%3A//cdn.taboola.com/libtrc/static/thumbnails/9ccca6689962ad2f7b8bca098efe8f62.jpg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:36 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_350%2Cw_700%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.taboola.com/libtrc/static/thumbnails/6ad0610d2c8c505c44595fffcec3803d.jpg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:36 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_350%2Cw_700%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/http%3A//cdn.taboola.com/libtrc/static/thumbnails/0a1c21e5f96e3dff9355fea4e2c97caa.jpg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:36 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_350%2Cw_700%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630%2Cf_auto%2Cq_auto%3Abest/mpx/2704722219/2025_08/1755659015525_n_lw_a2_250819_1920x1080-dp1fen.jpg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:36 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_360%2Cw_360%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630%2Cf_auto%2Cq_auto%3Abest/mpx/2704722219/2025_08/1755634787960_n_wh_deadline_approval_250819_1920x1080-1lpsyi.jpg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:36 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_360%2Cw_360%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630%2Cf_auto%2Cq_auto%3Abest/mpx/2704722219/2025_08/1755218199020_n_hayes_epstein_250814_1920x1080-cw7zee.jpg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:36 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/c_crop%2Cf_jpg%2Cq_auto%2Ce_sharpen%2Car_2.0000%2Cw_1408%2Cx_0%2Cy_217/http%3A//cdn.taboola.com/libtrc/static/thumbnails/6e77374fd11ef70f9240870466f69c4b.jpg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:36 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_350%2Cw_700%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.taboola.com/libtrc/static/thumbnails/397c017fb3b5237cee10919b2f496bc9.jpg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:36 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_350%2Cw_700%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.taboola.com/libtrc/static/thumbnails/8607026a48f0354a40a55184e5ce978c.jpg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:36 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_350%2Cw_700%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/http%3A//cdn.taboola.com/libtrc/static/thumbnails/b2b5189dd65fce5a3868c3a5e0b715a7.png
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:36 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_350%2Cw_700%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630%2Cf_auto%2Cq_auto%3Abest/mpx/2704722219/2025_08/n_msvert_stefanik_250819-5hmysq.jpg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:36 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_360%2Cw_360%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630%2Cf_auto%2Cq_auto%3Abest/mpx/2704722219/2025_08/1755651240537_n_hayes_gavinnewsom_250819_1920x1080-yl93z1.jpg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:36 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_360%2Cw_360%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630%2Cf_auto%2Cq_auto%3Abest/mpx/2704722219/2025_08/1755687505586_n_mj_first_250820_1920x1080-mklbut.jpg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:36 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://cdn.taboola.com/static/91/9117a6d9-cbf1-4ea6-8caa-7461ce6554bc.gif
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:36 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://vidstat.taboola.com/vpaid/units/35_7_9/infra/cmTagFEED_MANAGER.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:37 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_350%2Cw_700%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/http%3A//cdn.taboola.com/libtrc/static/thumbnails/e917008400f0e352ac22b32ece0f7ede.png
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:37 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_350%2Cw_700%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/http%3A//cdn.taboola.com/libtrc/static/thumbnails/36547b753ae9a63a46b719ee941db849.jpg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:37 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_350%2Cw_700%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/http%3A//cdn.taboola.com/libtrc/static/thumbnails/1ca88ce65d932f8250ba9c5acf30a97a.jpg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:37 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/h_350%2Cw_700%2Cc_pad,b_auto/https%3A//cdn.taboola.com/libtrc/static/thumbnails/e2c6be14901a73117cf50c1b2e65ae07.jpg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:37 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_350%2Cw_700%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630%2Cf_auto%2Cq_auto%3Abest/mpx/2704722219/2025_08/1755465039393_n_witt_michaels_epstein_survivors_subpoenas_maxwell_congress_depositions_250817_1920x1080-j9drkw.jpg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:37 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_360%2Cw_360%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630%2Cf_auto%2Cq_auto%3Abest/mpx/2704722219/2025_08/1755683125832_n_waytooearly_colliins_250820_1920x1080-jpki6s.jpg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:37 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_360%2Cw_360%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630%2Cf_auto%2Cq_auto%3Abest/mpx/2704722219/2025_08/1755619051446_n_cabrera_state_rep_nicole_collier_speaks_out_after_refusing_law_enforcement_escort_250819_1920x1080-ooxpzn.jpg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:37 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://aamt.msnbc.com/b/ss/msnbcdotcom/1/JS-2.17.0/s31177294215262
+  query: null
+  filter: '||aamt.msnbc.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:39 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||aamt.msnbc.com^
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_350%2Cw_700%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/http%3A//cdn.taboola.com/libtrc/static/thumbnails/ae1d6d65af321f81086d54a736b69a67.jpeg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:39 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/c_crop%2Cf_jpg%2Cq_auto%2Ce_sharpen%2Car_2.0000%2Cw_1000%2Cx_0%2Cy_25/http%3A//cdn.taboola.com/libtrc/static/thumbnails/6c50e2c715e2c51b0bc2be3fc2581d19.jpg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:39 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_350%2Cw_700%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/http%3A//cdn.taboola.com/libtrc/static/thumbnails/fb539daf63fd05d060f0278ddf9d0b43.png
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:39 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_350%2Cw_700%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.taboola.com/libtrc/static/thumbnails/df25210ff3410def5f47fcd9e77906b4.jpg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:39 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_350%2Cw_700%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630%2Cf_auto%2Cq_auto%3Abest/mpx/2704722219/2025_08/1755660066217_n_psaki_clownshow_250819_1920x1080-qp9h8i.jpg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:39 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_360%2Cw_360%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630%2Cf_auto%2Cq_auto%3Abest/mpx/2704722219/2025_08/1755575525991_n_11thhour_a_250818_1920x1080-hvw1bn.jpg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:39 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_360%2Cw_360%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630%2Cf_auto%2Cq_auto%3Abest/mpx/2704722219/2025_08/1755475829978_n_weekend_prime_6C_250817_1920x1080-9obcou.jpg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:39 GMT
+  stack:
+    - fileName: >-
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+      source: >-
+        requested from
+        https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1

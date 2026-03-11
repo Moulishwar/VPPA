@@ -1,0 +1,312 @@
+- name: _ga
+  value: GA1.1.1124459590.1755702864
+  domain: pbs.org
+  path: /
+  expires: 1790262864.194559
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:14:24.194Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 470
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=G-NRJXYGH3RW&l=GTMDataLayer&cx=c&gtm=45je58i1v896547955za200zb6416832
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/destination?id=G-NRJXYGH3RW&l=GTMDataLayer&cx=c&gtm=45je58i1v896547955za200zb6416832:470:273)'
+      - columnNumber: 239
+        lineNumber: 472
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=G-NRJXYGH3RW&l=GTMDataLayer&cx=c&gtm=45je58i1v896547955za200zb6416832
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/destination?id=G-NRJXYGH3RW&l=GTMDataLayer&cx=c&gtm=45je58i1v896547955za200zb6416832:472:239)'
+    type: Cookie.JS
+    location: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+  firstPartyStorage: false
+- name: _ga_NRJXYGH3RW
+  value: GS2.1.s1755702864$o1$g0$t1755702864$j60$l0$h0
+  domain: pbs.org
+  path: /
+  expires: 1790262864.192987
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:14:24.192Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 470
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=G-NRJXYGH3RW&l=GTMDataLayer&cx=c&gtm=45je58i1v896547955za200zb6416832
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/destination?id=G-NRJXYGH3RW&l=GTMDataLayer&cx=c&gtm=45je58i1v896547955za200zb6416832:470:273)'
+      - columnNumber: 239
+        lineNumber: 472
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=G-NRJXYGH3RW&l=GTMDataLayer&cx=c&gtm=45je58i1v896547955za200zb6416832
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/destination?id=G-NRJXYGH3RW&l=GTMDataLayer&cx=c&gtm=45je58i1v896547955za200zb6416832:472:239)'
+    type: Cookie.JS
+    location: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+  firstPartyStorage: false
+- name: _swb
+  value: 515e75bc-7ceb-437f-83aa-ad01448b2fb9
+  domain: pbs.org
+  path: /
+  expires: 1790262864.082939
+  size: 40
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:14:24.082Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 26292
+        lineNumber: 2
+        fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+        functionName: t.setCookie
+        source: '    at t.setCookie (https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:26292)'
+      - columnNumber: 146803
+        lineNumber: 2
+        fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+        source: '    at https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:146803'
+    type: Cookie.JS
+    location: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+  firstPartyStorage: false
+- name: _ketch_consent_v1_
+  value: >-
+    eyJlc3NlbnRpYWxfc2VydmljZXMiOnsic3RhdHVzIjoiZ3JhbnRlZCIsImNhbm9uaWNhbFB1cnBvc2VzIjpbImVzc2VudGlhbF9zZXJ2aWNlcyJdfSwicGVyZm9ybWFuY2UiOnsic3RhdHVzIjoiZ3JhbnRlZCJ9fQ%3D%3D
+  domain: pbs.org
+  path: /
+  expires: 1790262864
+  size: 186
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:14:24.000Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 26292
+        lineNumber: 2
+        fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+        functionName: t.setCookie
+        source: '    at t.setCookie (https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:26292)'
+      - columnNumber: 113931
+        lineNumber: 2
+        fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+        source: '    at https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:113931'
+    type: Cookie.JS
+    location: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+  firstPartyStorage: false
+- name: _ga_QCNNW9XL0J
+  value: GS2.1.s1755702863$o1$g0$t1755702863$j60$l0$h0
+  domain: pbs.org
+  path: /
+  expires: 1790262863.876761
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:14:23.876Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 501
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-QCNNW9XL0J&l=GTMDataLayer&cx=c&gtm=45He58i1v6416832za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-QCNNW9XL0J&l=GTMDataLayer&cx=c&gtm=45He58i1v6416832za200:501:273)'
+      - columnNumber: 239
+        lineNumber: 503
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-QCNNW9XL0J&l=GTMDataLayer&cx=c&gtm=45He58i1v6416832za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-QCNNW9XL0J&l=GTMDataLayer&cx=c&gtm=45He58i1v6416832za200:503:239)'
+    type: Cookie.JS
+    location: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+  firstPartyStorage: false
+- name: django_language
+  value: en
+  domain: www.pbs.org
+  path: /
+  expires: 1787238869.447661
+  size: 17
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:14:29.447Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: https://www.pbs.org/wgbh/nova/labs/?_rsc=hsf16
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.pbs.org/wgbh/nova/labs/?_rsc=hsf16
+    type: Cookie.HTTP
+    location: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+  firstPartyStorage: false
+- name: muxData
+  value: >-
+    =undefined&mux_viewer_id=9b4c12e4-a79c-4305-be52-268bc80bb25c&msn=0.17589579450012638&sid=633db29e-8ef0-40d0-bbea-51b3c80bb265&sst=1755702866533&sex=1755704366533
+  domain: player.pbs.org
+  path: /
+  expires: 1787238866
+  size: 169
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:14:26.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 39761
+        lineNumber: 6
+        fileName: https://src.litix.io/videojs/4/videojs-mux.js
+        functionName: r [as set]
+        source: '    at r [as set] (https://src.litix.io/videojs/4/videojs-mux.js:6:39761)'
+      - columnNumber: 40758
+        lineNumber: 6
+        fileName: https://src.litix.io/videojs/4/videojs-mux.js
+        functionName: et
+        source: '    at et (https://src.litix.io/videojs/4/videojs-mux.js:6:40758)'
+    type: Cookie.JS
+    location: https://www.pbs.org
+  firstPartyStorage: false
+- name: pbsol.user_is_unlocalized
+  value: 'true'
+  domain: pbs.org
+  path: /
+  expires: 1786288454.189735
+  size: 29
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-09T15:14:14.189Z
+  expiresDays: 354
+  log:
+    stack:
+      - fileName: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: _swb_consent_
+  value: >-
+    eyJjb2xsZWN0ZWRBdCI6MTc1NTcwMjg2NCwiY29udGV4dCI6eyJjb25maWd1cmF0aW9uSWQiOiJjR0p6TDNkbFluTnBkR1ZmYzIxaGNuUmZkR0ZuTDNCeWIyUjFZM1JwYjI0dloyUndjaTlsYmk4eE56VTFOamt5TmprMCIsInNvdXJjZSI6ImxlZ2FsQmFzaXNEZWZhdWx0In0sImVudmlyb25tZW50Q29kZSI6InByb2R1Y3Rpb24iLCJpZGVudGl0aWVzIjp7InN3Yl93ZWJzaXRlX3NtYXJ0X3RhZyI6IjUxNWU3NWJjLTdjZWItNDM3Zi04M2FhLWFkMDE0NDhiMmZiOSJ9LCJqdXJpc2RpY3Rpb25Db2RlIjoiZ2RwciIsInByb3BlcnR5Q29kZSI6IndlYnNpdGVfc21hcnRfdGFnIiwicHVycG9zZXMiOnsiZXNzZW50aWFsX3NlcnZpY2VzIjp7ImFsbG93ZWQiOiJ0cnVlIiwibGVnYWxCYXNpc0NvZGUiOiJsZWdpdGltYXRlaW50ZXJlc3QifSwicGVyZm9ybWFuY2UiOnsiYWxsb3dlZCI6InRydWUiLCJsZWdhbEJhc2lzQ29kZSI6ImxlZ2Fsb2JsaWdhdGlvbnMifX19
+  domain: pbs.org
+  path: /
+  expires: 1756307664
+  size: 661
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T15:14:24.000Z
+  expiresDays: 7
+  log:
+    stack:
+      - columnNumber: 26292
+        lineNumber: 2
+        fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+        functionName: t.setCookie
+        source: '    at t.setCookie (https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:26292)'
+      - columnNumber: 23047
+        lineNumber: 2
+        fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+        functionName: t.default.<anonymous>
+        source: '    at t.default.<anonymous> (https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:23047)'
+    type: Cookie.JS
+    location: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+  firstPartyStorage: false
+- name: FCCDCF
+  domain: www.pbs.org
+  path: /
+  value: 'true'
+  expires: 1970-01-01T00:00:01.000Z
+  log:
+    stack:
+      - fileName: https://www.pbs.org/wgbh/nova/labs/?_rsc=hsf16
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.pbs.org/wgbh/nova/labs/?_rsc=hsf16
+    type: Cookie.HTTP
+    location: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+  expiresDays: -20320.64
+  session: false
+  firstPartyStorage: false
+- name: pbsol.country_id
+  value: GB
+  domain: www.pbs.org
+  path: /
+  expires: -1
+  size: 18
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 8093
+        lineNumber: 1
+        fileName: https://www.pbs.org/_next/static/chunks/7003-480429c0cea50a09.js
+        functionName: Object.o [as set]
+        source: '    at Object.o [as set] (https://www.pbs.org/_next/static/chunks/7003-480429c0cea50a09.js:1:8093)'
+      - columnNumber: 7635
+        lineNumber: 1
+        fileName: https://www.pbs.org/_next/static/chunks/5568-eea55d6bc2203d45.js
+        source: '    at https://www.pbs.org/_next/static/chunks/5568-eea55d6bc2203d45.js:1:7635'
+    type: Cookie.JS
+    location: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+  firstPartyStorage: false

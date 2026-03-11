@@ -1,0 +1,652 @@
+- url: https://www.google-analytics.com/analytics.js
+  query: null
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:55 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+        and matched with easyprivacy.txt filter
+        ||google-analytics.com^$third-party
+  occurrances: 1
+- url: >-
+    https://ats-wrapper.privacymanager.io/ats-modules/203e3874-5877-45ec-a8d4-5beaa84bab40/ats.js
+  query: null
+  filter: '||privacymanager.io^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:25:56 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+        and matched with fanboy-annoyance.txt filter
+        ||privacymanager.io^$third-party
+  occurrances: 1
+- url: https://experianmatch.info/log.js?publisherid=MP001
+  query:
+    publisherid: MP001
+  filter: '||experianmatch.info^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:56 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+        and matched with easyprivacy.txt filter ||experianmatch.info^
+  occurrances: 1
+- url: >-
+    https://www.google-analytics.com/j/collect?v=1&_v=j102&a=1524188569&t=pageview&_s=1&dl=https%3A%2F%2Fwww.independent.co.uk%2Ftv%2Facfc%2Fliverpool-jeremie-frimpong-signing-premier-league-b2761833.html&ul=en-gb&dt=The%20real%20reason%20Liverpool%20signed%20Jeremie%20Frimpong%20%7C%20ACFC%20%7C%20Independent%20TV&sr=800x600&vp=1680x927&_u=IEBAAEABAAAAACAAI~&jid=737890600&gjid=1712526126&cid=2135909059.1755699956&tid=G-8S3D4JVXRW&_gid=1767855413.1755699956&_r=1&_slc=1&z=30875221
+  query:
+    v: 1
+    _v: j102
+    a: 1524188569
+    t: pageview
+    _s: 1
+    dl: >-
+      https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+    ul: en-gb
+    dt: The real reason Liverpool signed Jeremie Frimpong | ACFC | Independent TV
+    sr: 800x600
+    vp: 1680x927
+    _u: IEBAAEABAAAAACAAI~
+    jid: 737890600
+    gjid: 1712526126
+    cid: 2135909059.17557
+    tid: G-8S3D4JVXRW
+    _gid: 1767855413.17557
+    _r: 1
+    _slc: 1
+    z: 30875221
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:56 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+        and matched with easyprivacy.txt filter
+        ||google-analytics.com^$third-party
+  occurrances: 1
+- url: https://geo.privacymanager.io/
+  query: null
+  filter: '||privacymanager.io^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:25:56 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+        and matched with fanboy-annoyance.txt filter
+        ||privacymanager.io^$third-party
+  occurrances: 1
+- url: >-
+    https://dpm.demdex.net/id?d_visid_ver=4.4.0&d_fieldgroup=MC&d_rtbd=json&d_ver=2&d_orgid=28280C0F53DB09900A490D45%40AdobeOrg&d_nsid=0&ts=1755699956701
+  query:
+    d_visid_ver: 4.4.0
+    d_fieldgroup: MC
+    d_rtbd: json
+    d_ver: 2
+    d_orgid: 28280C0F53DB09900A490D45@AdobeOrg
+    d_nsid: 0
+    ts: 1755699956701
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:56 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+        and matched with easyprivacy.txt filter ||demdex.net^
+  occurrances: 1
+- url: >-
+    https://experianmatch.info/log?pxl=1&fpid=&publisherid=MP001&dnt=null&domain=www.independent.co.uk&gdprApplies=true&tcString=CQWcqAAQWcqAAAGABCENB3FgAAAAAEPgAAwIAAARmgWAABgAUABYAFQALgAcABAACQAFQAMgAaAA9AB-AEUAJgATgAqgB-AEIAI4AcgA7gB4wEHAQgAiwBIgCUgGcANoAeoBMgCpQFWALWAXQAvMBjIDJAGWANoAbmA4ABywEEwIzADhIAIDcwoAsABQAKgAegBFAHiAQgA9QC6AGMgOWAjMPAGAABAAUACoAHoAPwAigBOAHiAeoBdADGQIzEIA4ACwAqgB-AHcASkA2gCrCYAUAAIBnAFrAMZAcAVAEAABAAUACoAIoC1gF0AMZAjMWgBADuAVYAAA.YAAAAAAAAAAA
+  query:
+    pxl: 1
+    fpid: ''
+    publisherid: MP001
+    dnt: null
+    domain: www.independent.co.uk
+    gdprApplies: true
+    tcString: >-
+      CQWcqAAQWcqAAAGABCENB3FgAAAAAEPgAAwIAAARmgWAABgAUABYAFQALgAcABAACQAFQAMgAaAA9AB-AEUAJgATgAqgB-AEIAI4AcgA7gB4wEHAQgAiwBIgCUgGcANoAeoBMgCpQFWALWAXQAvMBjIDJAGWANoAbmA4ABywEEwIzADhIAIDcwoAsABQAKgAegBFAHiAQgA9QC6AGMgOWAjMPAGAABAAUACoAHoAPwAigBOAHiAeoBdADGQIzEIA4ACwAqgB-AHcASkA2gCrCYAUAAIBnAFrAMZAcAVAEAABAAUACoAIoC1gF0AMZAjMWgBADuAVYAAA.YAAAAAAAAAAA
+  filter: '||experianmatch.info^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:56 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+        and matched with easyprivacy.txt filter ||experianmatch.info^
+  occurrances: 1
+- url: https://uk-script.dotmetrics.net/door.js?id=6669
+  query:
+    id: 6669
+  filter: '||dotmetrics.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:56 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+        and matched with easyprivacy.txt filter ||dotmetrics.net^$third-party
+  occurrances: 1
+- url: https://static.chartbeat.com/js/chartbeat_video.js
+  query: null
+  filter: '||chartbeat.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:56 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+        and matched with easyprivacy.txt filter ||chartbeat.com^$third-party
+  occurrances: 1
+- url: https://static.chartbeat.com/js/chartbeat_mab.js
+  query: null
+  filter: '||static.chartbeat.com/js/chartbeat_mab.js$script,redirect=chartbeat.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:56 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+        and matched with easyprivacy.txt filter
+        ||static.chartbeat.com/js/chartbeat_mab.js$script,redirect=chartbeat.js
+  occurrances: 1
+- url: >-
+    https://5d79bce7-5d2b-427e-a6c4-b89b6c7bf048.edge.permutive.app/0c92f3e4-292f-4236-9f6b-47069949b84b-web.js
+  query: null
+  filter: '||permutive.app^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:56 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+        and matched with easyprivacy.txt filter ||permutive.app^
+  occurrances: 1
+- url: >-
+    https://independent.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.independent.co.uk
+  query:
+    d_nsid: 0
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:57 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||demdex.net^
+  occurrances: 1
+- url: >-
+    https://ssc.independent.co.uk/id?d_visid_ver=4.4.0&d_fieldgroup=A&mcorgid=28280C0F53DB09900A490D45%40AdobeOrg&mid=30951320479678620213086944794251189635&ts=1755699957047
+  query:
+    d_visid_ver: 4.4.0
+    d_fieldgroup: A
+    mcorgid: 28280C0F53DB09900A490D45@AdobeOrg
+    mid: 3.095132047967862e+37
+    ts: 1755699957047
+  filter: /id?d_visid_
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:57 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+        and matched with easyprivacy.txt filter /id?d_visid_
+  occurrances: 1
+- url: >-
+    https://cm.everesttech.net/cm/dd?d_uuid=30978739973419372943089119843306450440
+  query:
+    d_uuid: 3.097873997341937e+37
+  filter: '||everesttech.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:57 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+        and matched with easyprivacy.txt filter ||everesttech.net^
+  occurrances: 1
+- url: >-
+    https://mab.chartbeat.com/mab_strategy/headline_testing/get_strategy/?host=independent.co.uk&domain=independent.co.uk&path=%2Ftv%2Facfc%2Fliverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+  query:
+    host: independent.co.uk
+    domain: independent.co.uk
+    path: /tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+  filter: '||chartbeat.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:57 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+        and matched with easyprivacy.txt filter ||chartbeat.com^$third-party
+  occurrances: 1
+- url: >-
+    https://ping.chartbeat.net/ping?h=independent.co.uk&p=%2Ftv%2Facfc%2Fliverpool-jeremie-frimpong-signing-premier-league-b2761833.html&u=DLeOYnDQbT-iHK12z&d=independent.co.uk&g=62356&g0=mediatype_video%2Carticle-typenon-premium%2C%2Cindependent-tv%2Cacfc%2Ctopic-liverpool%2Ctopic-trent-alexander-arnold&g1=Adam%20Clery&g7=1748853400000&n=1&f=00001&c=0&x=0&m=0&y=6981&o=1680&w=927&j=45&R=1&W=0&I=0&E=0&e=0&r=&PA=https%3A%2F%2Fwww.independent.co.uk%2Ftv%2Facfc%2Fliverpool-jeremie-frimpong-signing-premier-league-b2761833.html&b=1550&_s=%7B%22l%22%3Anull%2C%22hashed_email%22%3Anull%7D&t=BO9ZpLDOdI4oRGWJDQHCshDvRBl2&V=150&i=The%20real%20reason%20Liverpool%20signed%20Jeremie%20Frimpong&tz=-60&_acct=anon&sn=1&sv=CHqwVhClr7TUBbMu1DXTNSxCGd9ru&sr=external&sd=1&im=067b0fff&_
+  query:
+    h: independent.co.uk
+    p: /tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+    u: DLeOYnDQbT-iHK12z
+    d: independent.co.uk
+    g: 62356
+    g0: >-
+      mediatype_video,article-typenon-premium,,independent-tv,acfc,topic-liverpool,topic-trent-alexander-arnold
+    g1: Adam Clery
+    g7: 1748853400000
+    'n': 1
+    f: '00001'
+    c: 0
+    x: 0
+    m: 0
+    'y': 6981
+    o: 1680
+    w: 927
+    j: 45
+    R: 1
+    W: 0
+    I: 0
+    E: 0
+    e: 0
+    r: ''
+    PA: >-
+      https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+    b: 1550
+    _s:
+      l: null
+      hashed_email: null
+    t: BO9ZpLDOdI4oRGWJDQHCshDvRBl2
+    V: 150
+    i: The real reason Liverpool signed Jeremie Frimpong
+    tz: -60
+    _acct: anon
+    sn: 1
+    sv: CHqwVhClr7TUBbMu1DXTNSxCGd9ru
+    sr: external
+    sd: 1
+    im: 067b0fff
+    _: null
+  filter: /ping?h=
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:57 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+        and matched with easyprivacy.txt filter /ping?h=
+  occurrances: 1
+- url: >-
+    https://ssc.independent.co.uk/b/ss/indepdev/1/JS-2.20.0/s43404691021637?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2015%3A25%3A57%203%20-60&mid=30951320479678620213086944794251189635&aamlh=6&ce=UTF-8&cdp=3&pageName=tv%2Facfc%2Farticle2761833&g=https%3A%2F%2Fwww.independent.co.uk%2Ftv%2Facfc%2Fliverpool-jeremie-frimpong-signing-premier-league-b2761833.html&c.&cm.&ssf=1&.cm&.c&cc=GBP&ch=tv&server=www.independent.co.uk&events=event7&aamb=6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y&c1=D%3Dv1&v1=tv%3Aacfc&h1=tv%2Cacfc&c2=D%3Dv2&v2=tv%3Aacfc&c3=independent.co.uk&v3=independent.co.uk&c8=Video%20Article&v8=Video%20Article&c9=D%3Dv9&v9=2761833&c10=D%3Dv10&v10=08%3A36%3A40&c11=D%3Dv11&v11=The%20real%20reason%20Liverpool%20signed%20Jeremie%20Frimpong&c12=liverpool-jeremie-frimpong-signing-premier-league-b2761833.html&v12=tv%3Aacfc&c13=D%3Dv13&v13=Adam%20Clery&c15=video&c16=Monday%2C%202%20June%202025&v16=%2Ftv%2Facfc%2Fliverpool-jeremie-frimpong-signing-premier-league-b2761833.html&c19=D%3Dv19&v19=Video%20hub&c20=D%3Dv20&v20=Internal&c22=D%3Dv22&v22=44&c23=D%3Dv23&v23=2&c24=D%3Dv24&v24=A2%2CB5%2CB8%2CF1&c31=D%3Dv31&c36=D%3Dv36&v36=Native&c38=Liverpool%2CTrent%20Alexander-Arnold&c39=D%3Dv39&c40=D%3Dg&c49=D%3Dv49&v49=Independent%20Video%20Hub&c64=D%3Dv64&v64=main.04bb19763c4aca6725ac.js&c65=Monday%2C%202%20June%202025&c66=free&c69=D%3Dv69&v69=not%20logged%20in&c70=D%3Dv70&c71=D%3Dv71&c75=D%3Dv75&v75=anonymous&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=28280C0F53DB09900A490D45%40AdobeOrg&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 15:25:57 3 -60
+    mid: 3.095132047967862e+37
+    aamlh: 6
+    ce: UTF-8
+    cdp: 3
+    pageName: tv/acfc/article2761833
+    g: >-
+      https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+    c.: null
+    cm.: null
+    ssf: 1
+    .cm: null
+    .c: null
+    cc: GBP
+    ch: tv
+    server: www.independent.co.uk
+    events: event7
+    aamb: 6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y
+    c1: D=v1
+    v1: tv:acfc
+    h1: tv,acfc
+    c2: D=v2
+    v2: tv:acfc
+    c3: independent.co.uk
+    v3: independent.co.uk
+    c8: Video Article
+    v8: Video Article
+    c9: D=v9
+    v9: 2761833
+    c10: D=v10
+    v10: '08:36:40'
+    c11: D=v11
+    v11: The real reason Liverpool signed Jeremie Frimpong
+    c12: liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+    v12: tv:acfc
+    c13: D=v13
+    v13: Adam Clery
+    c15: video
+    c16: Monday, 2 June 2025
+    v16: /tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+    c19: D=v19
+    v19: Video hub
+    c20: D=v20
+    v20: Internal
+    c22: D=v22
+    v22: 44
+    c23: D=v23
+    v23: 2
+    c24: D=v24
+    v24: A2,B5,B8,F1
+    c31: D=v31
+    c36: D=v36
+    v36: Native
+    c38: Liverpool,Trent Alexander-Arnold
+    c39: D=v39
+    c40: D=g
+    c49: D=v49
+    v49: Independent Video Hub
+    c64: D=v64
+    v64: main.04bb19763c4aca6725ac.js
+    c65: Monday, 2 June 2025
+    c66: free
+    c69: D=v69
+    v69: not logged in
+    c70: D=v70
+    c71: D=v71
+    c75: D=v75
+    v75: anonymous
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: 28280C0F53DB09900A490D45@AdobeOrg
+    AQE: 1
+  filter: /b/ss/*&events=
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:57 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+        and matched with easyprivacy.txt filter /b/ss/*&events=
+  occurrances: 1
+- url: >-
+    https://uk-script.dotmetrics.net/hit.gif?id=6669&url=https%3A%2F%2Fwww.independent.co.uk%2Ftv%2Facfc%2Fliverpool-jeremie-frimpong-signing-premier-league-b2761833.html&dom=www.independent.co.uk&r=1755699957279&pvs=1&ecid=8cf9cc04-2d7e-4d48-85d9-14a7173312d5&c=false&tzOffset=-60&doorUrl=http%3a%2f%2fuk-script.dotmetrics.net%2fdoor.js%3fid%3d6669&dfph=&ver=345
+  query:
+    id: 6669
+    url: >-
+      https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+    dom: www.independent.co.uk
+    r: 1755699957279
+    pvs: 1
+    ecid: 8cf9cc04-2d7e-4d48-85d9-14a7173312d5
+    c: false
+    tzOffset: -60
+    doorUrl: http://uk-script.dotmetrics.net/door.js?id=6669
+    dfph: ''
+    ver: 345
+  filter: '||dotmetrics.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:57 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+        and matched with easyprivacy.txt filter ||dotmetrics.net^$third-party
+  occurrances: 1
+- url: >-
+    https://rm-script.dotmetrics.net/hit.gif?id=6669&url=https%3A%2F%2Fwww.independent.co.uk%2Ftv%2Facfc%2Fliverpool-jeremie-frimpong-signing-premier-league-b2761833.html&dom=www.independent.co.uk&r=1755699957279&pvs=1&pvid=8cf9cc04-2d7e-4d48-85d9-14a7173312d5&c=false&tzOffset=-60
+  query:
+    id: 6669
+    url: >-
+      https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+    dom: www.independent.co.uk
+    r: 1755699957279
+    pvs: 1
+    pvid: 8cf9cc04-2d7e-4d48-85d9-14a7173312d5
+    c: false
+    tzOffset: -60
+  filter: '||dotmetrics.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:57 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+        and matched with easyprivacy.txt filter ||dotmetrics.net^$third-party
+  occurrances: 1
+- url: >-
+    https://ssc.independent.co.uk/b/ss/indepdev/1/JS-2.20.0/s42143233008641?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2015%3A25%3A57%203%20-60&mid=30951320479678620213086944794251189635&aamlh=6&ce=UTF-8&cdp=3&pageName=tv%2Facfc%2Farticle2761833&g=https%3A%2F%2Fwww.independent.co.uk%2Ftv%2Facfc%2Fliverpool-jeremie-frimpong-signing-premier-league-b2761833.html&cc=GBP&events=event111&c3=independent.co.uk&v16=%2Ftv%2Facfc%2Fliverpool-jeremie-frimpong-signing-premier-league-b2761833.html&c36=D%3Dv36&v36=Native&pe=lnk_o&pev2=SourcePoint%20CMP%20Impression&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=28280C0F53DB09900A490D45%40AdobeOrg&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 15:25:57 3 -60
+    mid: 3.095132047967862e+37
+    aamlh: 6
+    ce: UTF-8
+    cdp: 3
+    pageName: tv/acfc/article2761833
+    g: >-
+      https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+    cc: GBP
+    events: event111
+    c3: independent.co.uk
+    v16: /tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+    c36: D=v36
+    v36: Native
+    pe: lnk_o
+    pev2: SourcePoint CMP Impression
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: 28280C0F53DB09900A490D45@AdobeOrg
+    AQE: 1
+  filter: /b/ss/*&events=
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:57 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+        and matched with easyprivacy.txt filter /b/ss/*&events=
+  occurrances: 1
+- url: https://dpm.demdex.net/ibs:dpid=411&dpuuid=aKXa9QAAACA0QANx
+  query: null
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:57 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+        and matched with easyprivacy.txt filter ||demdex.net^
+  occurrances: 1
+- url: >-
+    https://www.googletagmanager.com/gtag/js?id=G-S88XNXPY0X&cx=c&gtm=45He58i1v830666029za200
+  query:
+    id: G-S88XNXPY0X
+    cx: c
+    gtm: 45He58i1v830666029za200
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:57 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: >-
+    https://dpm.demdex.net/demconf.jpg?et:ibs%7cdata:dpid=411&dpuuid=aKXa9QAAACA0QANx
+  query:
+    et:ibs%7cdata:dpid: 411
+    dpuuid: aKXa9QAAACA0QANx
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:57 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+        and matched with easyprivacy.txt filter ||demdex.net^
+  occurrances: 1
+- url: https://uk-script.dotmetrics.net/Scripts/ncs-script.js?v=345
+  query:
+    v: 345
+  filter: '||dotmetrics.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:57 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+        and matched with easyprivacy.txt filter ||dotmetrics.net^$third-party
+  occurrances: 1
+- url: >-
+    https://region1.google-analytics.com/g/collect?v=2&tid=G-S88XNXPY0X&gtm=45je58i1v884986262z8830666029za200zb830666029zd830666029&_p=1755699956959&gcs=G101&gcd=13q3t3q3q5l1&npa=1&dma_cps=-&dma=1&tcfd=1065q&tag_exp=101509157~103116026~103200004~103233427~104527906~104528501~104684208~104684211~104782879~104948813&gdid=dMjkzMm&cid=2135909059.1755699956&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=denied&_s=1&sid=1755699957&sct=1&seg=0&dl=https%3A%2F%2Fwww.independent.co.uk%2Ftv%2Facfc%2Fliverpool-jeremie-frimpong-signing-premier-league-b2761833.html&dt=The%20real%20reason%20Liverpool%20signed%20Jeremie%20Frimpong%20%7C%20ACFC%20%7C%20Independent%20TV&_tu=CA&en=page_view&_fv=1&_ss=1&tfd=2578
+  query:
+    v: 2
+    tid: G-S88XNXPY0X
+    gtm: 45je58i1v884986262z8830666029za200zb830666029zd830666029
+    _p: 1755699956959
+    gcs: G101
+    gcd: 13q3t3q3q5l1
+    npa: 1
+    dma_cps: '-'
+    dma: 1
+    tcfd: 1065q
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527906~104528501~104684208~104684211~104782879~104948813
+    gdid: dMjkzMm
+    cid: 2135909059.17557
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: denied
+    _s: 1
+    sid: 1755699957
+    sct: 1
+    seg: 0
+    dl: >-
+      https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+    dt: The real reason Liverpool signed Jeremie Frimpong | ACFC | Independent TV
+    _tu: CA
+    en: page_view
+    _fv: 1
+    _ss: 1
+    tfd: 2578
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:58 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+        and matched with easyprivacy.txt filter
+        ||google-analytics.com^$third-party
+  occurrances: 2
+- url: >-
+    https://ssc.independent.co.uk/b/ss/indepdev/1/JS-2.20.0/s41755132411431?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2015%3A25%3A59%203%20-60&mid=30951320479678620213086944794251189635&aamlh=6&ce=UTF-8&cdp=3&pageName=tv%2Facfc%2Farticle2761833&g=https%3A%2F%2Fwww.independent.co.uk%2Ftv%2Facfc%2Fliverpool-jeremie-frimpong-signing-premier-league-b2761833.html&cc=GBP&c3=independent.co.uk&v16=%2Ftv%2Facfc%2Fliverpool-jeremie-frimpong-signing-premier-league-b2761833.html&c24=D%3Dv24&v24=A1&c36=D%3Dv36&v36=Native&pe=lnk_o&pev2=Update%20components%20list&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=28280C0F53DB09900A490D45%40AdobeOrg&lrt=158&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 15:25:59 3 -60
+    mid: 3.095132047967862e+37
+    aamlh: 6
+    ce: UTF-8
+    cdp: 3
+    pageName: tv/acfc/article2761833
+    g: >-
+      https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+    cc: GBP
+    c3: independent.co.uk
+    v16: /tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+    c24: D=v24
+    v24: A1
+    c36: D=v36
+    v36: Native
+    pe: lnk_o
+    pev2: Update components list
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: 28280C0F53DB09900A490D45@AdobeOrg
+    lrt: 158
+    AQE: 1
+  filter: /b/ss/*/JS-
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:25:59 GMT
+  stack:
+    - fileName: >-
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+      source: >-
+        requested from
+        https://www.independent.co.uk/tv/acfc/liverpool-jeremie-frimpong-signing-premier-league-b2761833.html
+        and matched with easyprivacy.txt filter /b/ss/*/JS-
+  occurrances: 1

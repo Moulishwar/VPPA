@@ -1,0 +1,983 @@
+- name: _pctx
+  domain: cdn.cxense.com
+  path: /
+  value: '%7Bu%7DN4IgrgzgpgThIC4B2YA2qA05owMoBcBDfSREQpAeyRCwgEt8oBJAE0RXQF8g'
+  expires: 2026-09-19T14:19:05.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 27191
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: v
+        source: '    at v (https://cdn.cxense.com/cx.js:6:27191)'
+    type: Cookie.JS
+    location: https://www.cnbc.com
+  expiresDays: 395
+  session: false
+  firstPartyStorage: false
+- name: gckp
+  domain: cxense.com
+  path: /
+  value: 2c1p5bqovc0kl3lilu18gnrg6j
+  expires: 2026-08-20T14:19:05.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://id.cxense.com/public/user/id?json=%7B%22identities%22%3A%5B%7B%22type%22%3A%22ckp%22%2C%22id%22%3A%22mek26f0g3rkw60fp%22%7D%2C%7B%22type%22%3A%22lst%22%2C%22id%22%3A%223rdmatbpgh2rr23myu3bpm90ih%22%7D%2C%7B%22type%22%3A%22cst%22%2C%22id%22%3A%223rdmatbpgh2rr23myu3bpm90ih%22%7D%5D%7D&callback=cXJsonpCB1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://id.cxense.com/public/user/id?json=%7B%22identities%22%3A%5B%7B%22type%22%3A%22ckp%22%2C%22id%22%3A%22mek26f0g3rkw60fp%22%7D%2C%7B%22type%22%3A%22lst%22%2C%22id%22%3A%223rdmatbpgh2rr23myu3bpm90ih%22%7D%2C%7B%22type%22%3A%22cst%22%2C%22id%22%3A%223rdmatbpgh2rr23myu3bpm90ih%22%7D%5D%7D&callback=cXJsonpCB1
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: AWSALB
+  domain: webql-redesign.cnbcfm.com
+  path: /
+  value: >-
+    fvK6qIrGNnHcxFog0LGc7Kt8M8NiAlp65CAaxFzOlUNkBJ3TQ+Hn1+ietp7BDYFxFtTbJ0nJ6TPFosCBm8eDS+Dzh6+3itW2MxEeyXozJJupwh1q5ot7w+VfcL9H
+  expires: 2025-08-27T14:19:05.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://webql-redesign.cnbcfm.com/graphql?variables=%7B%22id%22%3A108180872%2C%22count%22%3A6%2C%22url%22%3A%22https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F08%2F04%2Fno-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html%22%7D&extensions=%7B%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%2264c81c89950b02d44799d12f46c5c5adca791f775141e49bad44b6e3584a2498%22%7D%7D
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://webql-redesign.cnbcfm.com/graphql?variables=%7B%22id%22%3A108180872%2C%22count%22%3A6%2C%22url%22%3A%22https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F08%2F04%2Fno-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html%22%7D&extensions=%7B%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%2264c81c89950b02d44799d12f46c5c5adca791f775141e49bad44b6e3584a2498%22%7D%7D
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: AWSALBCORS
+  domain: webql-redesign.cnbcfm.com
+  path: /
+  value: >-
+    fvK6qIrGNnHcxFog0LGc7Kt8M8NiAlp65CAaxFzOlUNkBJ3TQ+Hn1+ietp7BDYFxFtTbJ0nJ6TPFosCBm8eDS+Dzh6+3itW2MxEeyXozJJupwh1q5ot7w+VfcL9H
+  expires: 2025-08-27T14:19:05.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://webql-redesign.cnbcfm.com/graphql?variables=%7B%22id%22%3A108180872%2C%22count%22%3A6%2C%22url%22%3A%22https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F08%2F04%2Fno-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html%22%7D&extensions=%7B%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%2264c81c89950b02d44799d12f46c5c5adca791f775141e49bad44b6e3584a2498%22%7D%7D
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://webql-redesign.cnbcfm.com/graphql?variables=%7B%22id%22%3A108180872%2C%22count%22%3A6%2C%22url%22%3A%22https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F08%2F04%2Fno-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html%22%7D&extensions=%7B%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%2264c81c89950b02d44799d12f46c5c5adca791f775141e49bad44b6e3584a2498%22%7D%7D
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: AWSALB
+  domain: geo.cnbc.com
+  path: /
+  value: >-
+    2AESpJkOwX/3PyYwhpTsXHIjBWcbQksDm+gScsdn1LGR0r1sPu2l90OFZ1pa5DpTMWUfR0tJQS2SlKL19cidqTD+NOPX7nGsDhQSANXlCT8Bf50kVhwAgCqbFX3a
+  expires: 2025-08-27T14:19:04.000Z
+  log:
+    stack:
+      - fileName: https://geo.cnbc.com/info/
+        source: set in Set-Cookie HTTP response header for https://geo.cnbc.com/info/
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: AWSALBCORS
+  domain: geo.cnbc.com
+  path: /
+  value: >-
+    2AESpJkOwX/3PyYwhpTsXHIjBWcbQksDm+gScsdn1LGR0r1sPu2l90OFZ1pa5DpTMWUfR0tJQS2SlKL19cidqTD+NOPX7nGsDhQSANXlCT8Bf50kVhwAgCqbFX3a
+  expires: 2025-08-27T14:19:04.000Z
+  log:
+    stack:
+      - fileName: https://geo.cnbc.com/info/
+        source: set in Set-Cookie HTTP response header for https://geo.cnbc.com/info/
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: AWSALB
+  domain: sp.auth.adobe.com
+  path: /
+  value: >-
+    YbVVPfi2vQ5x8g0c21ZjjP7NyotWbHCEJxpzJpReygBNSENiN8YOQilhHNJB1HWHyL2Z9uXaf44GSD0qlMJq042nQYDvldt9WMdIAQLzl+FeGJElvyJ+XbRJworD
+  expires: 2025-08-27T14:19:04.000Z
+  log:
+    stack:
+      - fileName: https://sp.auth.adobe.com/adobe-services/config/cnbc
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sp.auth.adobe.com/adobe-services/config/cnbc
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: AWSALBCORS
+  domain: sp.auth.adobe.com
+  path: /
+  value: >-
+    YbVVPfi2vQ5x8g0c21ZjjP7NyotWbHCEJxpzJpReygBNSENiN8YOQilhHNJB1HWHyL2Z9uXaf44GSD0qlMJq042nQYDvldt9WMdIAQLzl+FeGJElvyJ+XbRJworD
+  expires: 2025-08-27T14:19:04.000Z
+  log:
+    stack:
+      - fileName: https://sp.auth.adobe.com/adobe-services/config/cnbc
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sp.auth.adobe.com/adobe-services/config/cnbc
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: adEdition
+  domain: mps.cnbc.com
+  path: /request/page/json/params
+  value: uk
+  expires: 2025-08-21T14:19:04.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://mps.cnbc.com/request/page/json/params/?CALLBACK=mpsCallback&cat=CNBC%20TV%7CInternational%20Shows%7CAsia%3A%20Squawk%20Box&id=108180872&slug=Trump%27s%20tariffs%20are%20%27damaging%27%20the%20very%20companies%20it%27s%20trying%20to%20protect%3A%20Economist%201754267680&type=cnbcvideo&title=Unlikely%20to%20see%20tariff-driven%20trade%20diversion%20as%20no%20economy%20really%20has%20a%20tariff%20advantage%3A%20Economist&headline=Unlikely%20to%20see%20tariff-driven%20trade%20diversion%20as%20no%20economy%20really%20has%20a%20tariff%20advantage%3A%20Economist&pubdate=1754273068&adunits=Top%20Banner%7CBox%20Rail%7CBox%20Inline%7CLogo%7CMid%20Responsive%7CCountdown%20Clock%7CSponsor%20Logo%7CNative%20Ultra%20Dense%7CNative%20Three%20Up%7CNative%20Ticker%7CBox%20Search&dateline=1754273068&nid=108180872&site=cnbc-web&content_id=108180872&path=%2Fid%2F108180872&cag%5Btemplate%5D=CNBC%20VideoDetail&is_sponsored=0&is_premium=0&cag%5Bsource%5D=CNBC%20Asia%20Source&cag%5Bbrand%5D=cnbc&cag%5Bsection%5D=Asia%3A%20Squawk%20Box&cag%5Btags%5D=Emerging%20markets%7CTrade%7CPolitics%7CAsia%20Economy%7CNeutral&cag%5Badditional_sections%5D=Asia%20Markets%7CAsia%20Economy%7CUS%20Economy%7CU.S.%20Markets%7CPolicy%7CPolitics%7CTrade%7CEmerging%20Markets&subtype=news_show&cag%5BdatePublished%5D=1754273068&cag%5BdateLastPublished%5D=1754273068&cag%5BdateFirstPublished%5D=1754273068&NOLOAD=mpstools&USE_OVERLAY=0&IRSOURCE=false&ASYNC=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://mps.cnbc.com/request/page/json/params/?CALLBACK=mpsCallback&cat=CNBC%20TV%7CInternational%20Shows%7CAsia%3A%20Squawk%20Box&id=108180872&slug=Trump%27s%20tariffs%20are%20%27damaging%27%20the%20very%20companies%20it%27s%20trying%20to%20protect%3A%20Economist%201754267680&type=cnbcvideo&title=Unlikely%20to%20see%20tariff-driven%20trade%20diversion%20as%20no%20economy%20really%20has%20a%20tariff%20advantage%3A%20Economist&headline=Unlikely%20to%20see%20tariff-driven%20trade%20diversion%20as%20no%20economy%20really%20has%20a%20tariff%20advantage%3A%20Economist&pubdate=1754273068&adunits=Top%20Banner%7CBox%20Rail%7CBox%20Inline%7CLogo%7CMid%20Responsive%7CCountdown%20Clock%7CSponsor%20Logo%7CNative%20Ultra%20Dense%7CNative%20Three%20Up%7CNative%20Ticker%7CBox%20Search&dateline=1754273068&nid=108180872&site=cnbc-web&content_id=108180872&path=%2Fid%2F108180872&cag%5Btemplate%5D=CNBC%20VideoDetail&is_sponsored=0&is_premium=0&cag%5Bsource%5D=CNBC%20Asia%20Source&cag%5Bbrand%5D=cnbc&cag%5Bsection%5D=Asia%3A%20Squawk%20Box&cag%5Btags%5D=Emerging%20markets%7CTrade%7CPolitics%7CAsia%20Economy%7CNeutral&cag%5Badditional_sections%5D=Asia%20Markets%7CAsia%20Economy%7CUS%20Economy%7CU.S.%20Markets%7CPolicy%7CPolitics%7CTrade%7CEmerging%20Markets&subtype=news_show&cag%5BdatePublished%5D=1754273068&cag%5BdateLastPublished%5D=1754273068&cag%5BdateFirstPublished%5D=1754273068&NOLOAD=mpstools&USE_OVERLAY=0&IRSOURCE=false&ASYNC=1
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  expiresDays: 1
+  session: false
+  firstPartyStorage: false
+- name: geoEdition
+  domain: mps.cnbc.com
+  path: /request/page/json/params
+  value: uk
+  expires: 2025-08-21T14:19:04.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://mps.cnbc.com/request/page/json/params/?CALLBACK=mpsCallback&cat=CNBC%20TV%7CInternational%20Shows%7CAsia%3A%20Squawk%20Box&id=108180872&slug=Trump%27s%20tariffs%20are%20%27damaging%27%20the%20very%20companies%20it%27s%20trying%20to%20protect%3A%20Economist%201754267680&type=cnbcvideo&title=Unlikely%20to%20see%20tariff-driven%20trade%20diversion%20as%20no%20economy%20really%20has%20a%20tariff%20advantage%3A%20Economist&headline=Unlikely%20to%20see%20tariff-driven%20trade%20diversion%20as%20no%20economy%20really%20has%20a%20tariff%20advantage%3A%20Economist&pubdate=1754273068&adunits=Top%20Banner%7CBox%20Rail%7CBox%20Inline%7CLogo%7CMid%20Responsive%7CCountdown%20Clock%7CSponsor%20Logo%7CNative%20Ultra%20Dense%7CNative%20Three%20Up%7CNative%20Ticker%7CBox%20Search&dateline=1754273068&nid=108180872&site=cnbc-web&content_id=108180872&path=%2Fid%2F108180872&cag%5Btemplate%5D=CNBC%20VideoDetail&is_sponsored=0&is_premium=0&cag%5Bsource%5D=CNBC%20Asia%20Source&cag%5Bbrand%5D=cnbc&cag%5Bsection%5D=Asia%3A%20Squawk%20Box&cag%5Btags%5D=Emerging%20markets%7CTrade%7CPolitics%7CAsia%20Economy%7CNeutral&cag%5Badditional_sections%5D=Asia%20Markets%7CAsia%20Economy%7CUS%20Economy%7CU.S.%20Markets%7CPolicy%7CPolitics%7CTrade%7CEmerging%20Markets&subtype=news_show&cag%5BdatePublished%5D=1754273068&cag%5BdateLastPublished%5D=1754273068&cag%5BdateFirstPublished%5D=1754273068&NOLOAD=mpstools&USE_OVERLAY=0&IRSOURCE=false&ASYNC=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://mps.cnbc.com/request/page/json/params/?CALLBACK=mpsCallback&cat=CNBC%20TV%7CInternational%20Shows%7CAsia%3A%20Squawk%20Box&id=108180872&slug=Trump%27s%20tariffs%20are%20%27damaging%27%20the%20very%20companies%20it%27s%20trying%20to%20protect%3A%20Economist%201754267680&type=cnbcvideo&title=Unlikely%20to%20see%20tariff-driven%20trade%20diversion%20as%20no%20economy%20really%20has%20a%20tariff%20advantage%3A%20Economist&headline=Unlikely%20to%20see%20tariff-driven%20trade%20diversion%20as%20no%20economy%20really%20has%20a%20tariff%20advantage%3A%20Economist&pubdate=1754273068&adunits=Top%20Banner%7CBox%20Rail%7CBox%20Inline%7CLogo%7CMid%20Responsive%7CCountdown%20Clock%7CSponsor%20Logo%7CNative%20Ultra%20Dense%7CNative%20Three%20Up%7CNative%20Ticker%7CBox%20Search&dateline=1754273068&nid=108180872&site=cnbc-web&content_id=108180872&path=%2Fid%2F108180872&cag%5Btemplate%5D=CNBC%20VideoDetail&is_sponsored=0&is_premium=0&cag%5Bsource%5D=CNBC%20Asia%20Source&cag%5Bbrand%5D=cnbc&cag%5Bsection%5D=Asia%3A%20Squawk%20Box&cag%5Btags%5D=Emerging%20markets%7CTrade%7CPolitics%7CAsia%20Economy%7CNeutral&cag%5Badditional_sections%5D=Asia%20Markets%7CAsia%20Economy%7CUS%20Economy%7CU.S.%20Markets%7CPolicy%7CPolitics%7CTrade%7CEmerging%20Markets&subtype=news_show&cag%5BdatePublished%5D=1754273068&cag%5BdateLastPublished%5D=1754273068&cag%5BdateFirstPublished%5D=1754273068&NOLOAD=mpstools&USE_OVERLAY=0&IRSOURCE=false&ASYNC=1
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  expiresDays: 1
+  session: false
+  firstPartyStorage: false
+- name: dd_cookie_test_0e82650e-44e1-46d7-b08c-8fe8a3379006
+  domain: www.cnbc.com
+  path: /
+  value: test
+  expires: 2025-08-20T14:20:03.000Z
+  log:
+    stack:
+      - columnNumber: 2322
+        lineNumber: 2
+        fileName: https://static-redesign.cnbcfm.com/dist/main-fedd9f33017e7c181ba0.js
+        functionName: l
+        source: '    at l (https://static-redesign.cnbcfm.com/dist/main-fedd9f33017e7c181ba0.js:2:2322)'
+      - columnNumber: 2694
+        lineNumber: 2
+        fileName: https://static-redesign.cnbcfm.com/dist/main-fedd9f33017e7c181ba0.js
+        functionName: h
+        source: '    at h (https://static-redesign.cnbcfm.com/dist/main-fedd9f33017e7c181ba0.js:2:2694)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: cxense.com
+  path: /
+  value: mek26flwhilfb5
+  expires: 2025-08-20T14:19:35.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: https://www.cnbc.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: cdn.cxense.com
+  path: /
+  value: mek26flwhilfb5
+  expires: 2025-08-20T14:19:35.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: https://www.cnbc.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: com
+  path: /
+  value: mek26eyw5ppofg
+  expires: 2025-08-20T14:19:34.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: cnbc.com
+  path: /
+  value: mek26eyw5ppofg
+  expires: 2025-08-20T14:19:34.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: xbc
+  value: '%7Bkpex%7DJASPe_7WVurUgALW2I7MYYVVQX6jXggFGTdHBGOMePg'
+  domain: cnbc.com
+  path: /
+  expires: 1790259545.24507
+  size: 56
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:19:05.245Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  firstPartyStorage: false
+- name: __tbc
+  value: '%7Bkpex%7DS5mWHBybBVW6n4G7QZ0umwqVbhr1bwUH1Uvtoi14SFfJsfCktGHQ5oSCzxVt1YIE'
+  domain: cnbc.com
+  path: /
+  expires: 1790259545.240351
+  size: 79
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:19:05.240Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  firstPartyStorage: false
+- name: cX_G
+  value: cx%3Aa8htaj5wvtx11fzjru2dpjlxl%3A9cbf0ox7trlc
+  domain: cnbc.com
+  path: /
+  expires: 1789827546
+  size: 49
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:19:06.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 52354
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.set
+        source: '    at Object.set (https://cdn.cxense.com/cx.js:6:52354)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  firstPartyStorage: false
+- name: cX_P
+  value: mek26f0g3rkw60fp
+  domain: cnbc.com
+  path: /
+  expires: 1789827545
+  size: 20
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:19:05.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 52354
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.set
+        source: '    at Object.set (https://cdn.cxense.com/cx.js:6:52354)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  firstPartyStorage: false
+- name: _pctx
+  value: >-
+    %7Bu%7DN4IgrgzgpgThIC4B2YA2qA05owMoBcBDfSREQpAeyRCwgEt8oBJAEzIEYOAWABgA4AzPwBMg7iP68A7LwHSAnCAC%2BQA
+  domain: cnbc.com
+  path: /
+  expires: 1789827544
+  size: 105
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:19:04.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 61388
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: f
+        source: '    at f (https://cdn.tinypass.com/api/tinypass.min.js:1:61388)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  firstPartyStorage: false
+- name: _pcid
+  value: '%7B%22browserId%22%3A%22mek26f0g3rkw60fp%22%7D'
+  domain: cnbc.com
+  path: /
+  expires: 1789827544
+  size: 51
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:19:04.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 61388
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: f
+        source: '    at f (https://cdn.tinypass.com/api/tinypass.min.js:1:61388)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  firstPartyStorage: false
+- name: usprivacy
+  value: 1---
+  domain: www.cnbc.com
+  path: /
+  expires: 1787235543
+  size: 13
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:19:03.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 20
+        lineNumber: 144
+        fileName: https://cdn.cookielaw.org/opt-out/otCCPAiab.js
+        functionName: createCookie
+        source: '    at createCookie (https://cdn.cookielaw.org/opt-out/otCCPAiab.js:144:20)'
+      - columnNumber: 4
+        lineNumber: 203
+        fileName: https://cdn.cookielaw.org/opt-out/otCCPAiab.js
+        functionName: Object.createPrivacyCookie [as create]
+        source: '    at Object.createPrivacyCookie [as create] (https://cdn.cookielaw.org/opt-out/otCCPAiab.js:203:4)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  firstPartyStorage: false
+- name: OptanonConsent
+  value: >-
+    isGpcEnabled=0&datestamp=Wed+Aug+20+2025+15%3A19%3A03+GMT%2B0100+(British+Summer+Time)&version=202309.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=da18efe3-0bbc-41f3-878d-880d3c180bc3&interactionCount=0&landingPath=https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F08%2F04%2Fno-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html&groups=1%3A1%2CUSP%3A1%2COOF%3A1%2C4%3A0%2C7%3A0%2C6%3A0%2CV2STACK42%3A0
+  domain: cnbc.com
+  path: /
+  expires: 1771251543
+  size: 441
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T14:19:03.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 21322
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js
+        functionName: Ht.setCookie
+        source: '    at Ht.setCookie (https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js:7:21322)'
+      - columnNumber: 19618
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js
+        functionName: Ht.writeCookieParam
+        source: '    at Ht.writeCookieParam (https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js:7:19618)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  firstPartyStorage: false
+- name: region
+  value: WORLD
+  domain: cnbc.com
+  path: /
+  expires: 1763475542.761515
+  size: 11
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T14:19:02.761Z
+  expiresDays: 90
+  log:
+    stack:
+      - fileName: >-
+          https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: adops_master_kvs
+  value: ''
+  domain: www.cnbc.com
+  path: /
+  expires: 1760883545
+  size: 16
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T14:19:05.000Z
+  expiresDays: 60
+  firstPartyStorage: false
+- name: __pat
+  value: '-14400000'
+  domain: cnbc.com
+  path: /
+  expires: 1758291545
+  size: 14
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T14:19:05.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  firstPartyStorage: false
+- name: akaas_CNBC_Audience_Segmentation
+  value: 1758291542~rv=74~id=929524ac437e01caed38a15efc15db7c
+  domain: www.cnbc.com
+  path: /
+  expires: 1758291542.761723
+  size: 84
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T14:19:02.761Z
+  expiresDays: 30
+  log:
+    stack:
+      - fileName: >-
+          https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: AWSALBCORS
+  value: >-
+    BZEoMbQMS8ImPECEgrh+zdDVB5gI5tjYJrLCeg2AHxT0ZLDYgKXee5BvyscTqoEwtBDVoi14L4JEg1MU/0Tf4+z09QUpGS8Gt0+AiIVWnIW8nZp25Klzi7gTQR2r
+  domain: www.cnbc.com
+  path: /
+  expires: 1756304343.673853
+  size: 134
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T14:19:03.673Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: https://www.cnbc.com/blaize/datalayer
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.cnbc.com/blaize/datalayer
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  firstPartyStorage: false
+- name: AWSALB
+  value: >-
+    BZEoMbQMS8ImPECEgrh+zdDVB5gI5tjYJrLCeg2AHxT0ZLDYgKXee5BvyscTqoEwtBDVoi14L4JEg1MU/0Tf4+z09QUpGS8Gt0+AiIVWnIW8nZp25Klzi7gTQR2r
+  domain: www.cnbc.com
+  path: /
+  expires: 1756304343.673773
+  size: 130
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T14:19:03.673Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: https://www.cnbc.com/blaize/datalayer
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.cnbc.com/blaize/datalayer
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  firstPartyStorage: false
+- name: __pvi
+  value: >-
+    eyJpZCI6InYtbWVrMjZmMHhqdmd1b2VwYyIsImRvbWFpbiI6Ii5jbmJjLmNvbSIsInRpbWUiOjE3NTU2OTk1NDUyNDN9
+  domain: cnbc.com
+  path: /
+  expires: 1755785945
+  size: 97
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:19:05.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  firstPartyStorage: false
+- name: geoEdition
+  value: uk
+  domain: mps.cnbc.com
+  path: /fetch/ext
+  expires: 1755785944.039235
+  size: 12
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:19:04.039Z
+  expiresDays: 1
+  log:
+    stack:
+      - fileName: https://mps.cnbc.com/fetch/ext/load-cnbc-web.js?nowrite=2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://mps.cnbc.com/fetch/ext/load-cnbc-web.js?nowrite=2
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  firstPartyStorage: false
+- name: adEdition
+  value: uk
+  domain: mps.cnbc.com
+  path: /fetch/ext
+  expires: 1755785944.039032
+  size: 11
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:19:04.039Z
+  expiresDays: 1
+  log:
+    stack:
+      - fileName: https://mps.cnbc.com/fetch/ext/load-cnbc-web.js?nowrite=2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://mps.cnbc.com/fetch/ext/load-cnbc-web.js?nowrite=2
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  firstPartyStorage: false
+- name: BI_UI_RVAffiliateDocID
+  value: '108180872'
+  domain: www.cnbc.com
+  path: /
+  expires: 1755701344
+  size: 31
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:49:04.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 25
+        lineNumber: 53
+        functionName: Object.write
+        source: '    at Object.write (<anonymous>:53:25)'
+      - columnNumber: 31
+        lineNumber: 86
+        functionName: Object.save
+        source: '    at Object.save (<anonymous>:86:31)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  firstPartyStorage: false
+- name: _dd_s
+  value: rum=0&expire=1755700451070
+  domain: www.cnbc.com
+  path: /
+  expires: 1755700451
+  size: 31
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:34:11.000Z
+  expiresDays: 0.01
+  log:
+    stack:
+      - columnNumber: 2322
+        lineNumber: 2
+        fileName: https://static-redesign.cnbcfm.com/dist/main-fedd9f33017e7c181ba0.js
+        functionName: l
+        source: '    at l (https://static-redesign.cnbcfm.com/dist/main-fedd9f33017e7c181ba0.js:2:2322)'
+      - columnNumber: 25883
+        lineNumber: 2
+        fileName: https://static-redesign.cnbcfm.com/dist/main-fedd9f33017e7c181ba0.js
+        functionName: n.persistSession
+        source: '    at n.persistSession (https://static-redesign.cnbcfm.com/dist/main-fedd9f33017e7c181ba0.js:2:25883)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  firstPartyStorage: false
+- name: client_type
+  value: html5
+  domain: www.cnbc.com
+  path: /
+  expires: -1
+  size: 16
+  httpOnly: false
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 99177
+        lineNumber: 1
+        fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+        functionName: nt.setCookies
+        source: '    at nt.setCookies (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:99177)'
+      - columnNumber: 103020
+        lineNumber: 1
+        fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+        functionName: new nt
+        source: '    at new nt (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:103020)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  firstPartyStorage: false
+- name: client_version
+  value: 4.7.1
+  domain: www.cnbc.com
+  path: /
+  expires: -1
+  size: 19
+  httpOnly: false
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 99177
+        lineNumber: 1
+        fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+        functionName: nt.setCookies
+        source: '    at nt.setCookies (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:99177)'
+      - columnNumber: 103020
+        lineNumber: 1
+        fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+        functionName: new nt
+        source: '    at new nt (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:103020)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  firstPartyStorage: false
+- name: test
+  domain: cnbc.com
+  path: /
+  value: cookie
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 14484
+        lineNumber: 10
+        functionName: Object.set
+        source: '    at Object.set (<anonymous>:10:14484)'
+      - columnNumber: 15031
+        lineNumber: 10
+        functionName: ee
+        source: '    at ee (<anonymous>:10:15031)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  session: true
+  firstPartyStorage: false
+- name: sess-id
+  domain: geo.cnbc.com
+  path: /info
+  value: '49973754'
+  expires: -1
+  log:
+    stack:
+      - fileName: https://geo.cnbc.com/info/
+        source: set in Set-Cookie HTTP response header for https://geo.cnbc.com/info/
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  session: true
+  firstPartyStorage: false
+- name: mps_saved_location
+  domain: mps.cnbc.com
+  path: /
+  value: >-
+    %2Frequest%2Fpage%2Fjson%2Fparams%2F%3FCALLBACK%3DmpsCallback%26cat%3DCNBC%2520TV%257CInternational%2520Shows%257CAsia%253A%2520Squawk%2520Box%26id%3D108180872%26slug%3DTrump%2527s%2520tariffs%2520are%2520%2527damaging%2527%2520the%2520very%2520companies%2520it%2527s%2520trying%2520to%2520protect%253A%2520Economist%25201754267680%26type%3Dcnbcvideo%26title%3DUnlikely%2520to%2520see%2520tariff-driven%2520trade%2520diversion%2520as%2520no%2520economy%2520really%2520has%2520a%2520tariff%2520advantage%253A%2520Economist%26headline%3DUnlikely%2520to%2520see%2520tariff-driven%2520trade%2520diversion%2520as%2520no%2520economy%2520really%2520has%2520a%2520tariff%2520advantage%253A%2520Economist%26pubdate%3D1754273068%26adunits%3DTop%2520Banner%257CBox%2520Rail%257CBox%2520Inline%257CLogo%257CMid%2520Responsive%257CCountdown%2520Clock%257CSponsor%2520Logo%257CNative%2520Ultra%2520Dense%257CNative%2520Three%2520Up%257CNative%2520Ticker%257CBox%2520Search%26dateline%3D1754273068%26nid%3D108180872%26site%3Dcnbc-web%26content_id%3D108180872%26path%3D%252Fid%252F108180872%26cag%255Btemplate%255D%3DCNBC%2520VideoDetail%26is_sponsored%3D0%26is_premium%3D0%26cag%255Bsource%255D%3DCNBC%2520Asia%2520Source%26cag%255Bbrand%255D%3Dcnbc%26cag%255Bsection%255D%3DAsia%253A%2520Squawk%2520Box%26cag%255Btags%255D%3DEmerging%2520markets%257CTrade%257CPolitics%257CAsia%2520Economy%257CNeutral%26cag%255Badditional_sections%255D%3DAsia%2520Markets%257CAsia%2520Economy%257CUS%2520Economy%257CU.S.%2520Markets%257CPolicy%257CPolitics%257CTrade%257CEmerging%2520Markets%26subtype%3Dnews_show%26cag%255BdatePublished%255D%3D1754273068%26cag%255BdateLastPublished%255D%3D1754273068%26cag%255BdateFirstPublished%255D%3D1754273068%26NOLOAD%3Dmpstools%26USE_OVERLAY%3D0%26IRSOURCE%3Dfalse%26ASYNC%3D1
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://mps.cnbc.com/request/page/json/params/?CALLBACK=mpsCallback&cat=CNBC%20TV%7CInternational%20Shows%7CAsia%3A%20Squawk%20Box&id=108180872&slug=Trump%27s%20tariffs%20are%20%27damaging%27%20the%20very%20companies%20it%27s%20trying%20to%20protect%3A%20Economist%201754267680&type=cnbcvideo&title=Unlikely%20to%20see%20tariff-driven%20trade%20diversion%20as%20no%20economy%20really%20has%20a%20tariff%20advantage%3A%20Economist&headline=Unlikely%20to%20see%20tariff-driven%20trade%20diversion%20as%20no%20economy%20really%20has%20a%20tariff%20advantage%3A%20Economist&pubdate=1754273068&adunits=Top%20Banner%7CBox%20Rail%7CBox%20Inline%7CLogo%7CMid%20Responsive%7CCountdown%20Clock%7CSponsor%20Logo%7CNative%20Ultra%20Dense%7CNative%20Three%20Up%7CNative%20Ticker%7CBox%20Search&dateline=1754273068&nid=108180872&site=cnbc-web&content_id=108180872&path=%2Fid%2F108180872&cag%5Btemplate%5D=CNBC%20VideoDetail&is_sponsored=0&is_premium=0&cag%5Bsource%5D=CNBC%20Asia%20Source&cag%5Bbrand%5D=cnbc&cag%5Bsection%5D=Asia%3A%20Squawk%20Box&cag%5Btags%5D=Emerging%20markets%7CTrade%7CPolitics%7CAsia%20Economy%7CNeutral&cag%5Badditional_sections%5D=Asia%20Markets%7CAsia%20Economy%7CUS%20Economy%7CU.S.%20Markets%7CPolicy%7CPolitics%7CTrade%7CEmerging%20Markets&subtype=news_show&cag%5BdatePublished%5D=1754273068&cag%5BdateLastPublished%5D=1754273068&cag%5BdateFirstPublished%5D=1754273068&NOLOAD=mpstools&USE_OVERLAY=0&IRSOURCE=false&ASYNC=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://mps.cnbc.com/request/page/json/params/?CALLBACK=mpsCallback&cat=CNBC%20TV%7CInternational%20Shows%7CAsia%3A%20Squawk%20Box&id=108180872&slug=Trump%27s%20tariffs%20are%20%27damaging%27%20the%20very%20companies%20it%27s%20trying%20to%20protect%3A%20Economist%201754267680&type=cnbcvideo&title=Unlikely%20to%20see%20tariff-driven%20trade%20diversion%20as%20no%20economy%20really%20has%20a%20tariff%20advantage%3A%20Economist&headline=Unlikely%20to%20see%20tariff-driven%20trade%20diversion%20as%20no%20economy%20really%20has%20a%20tariff%20advantage%3A%20Economist&pubdate=1754273068&adunits=Top%20Banner%7CBox%20Rail%7CBox%20Inline%7CLogo%7CMid%20Responsive%7CCountdown%20Clock%7CSponsor%20Logo%7CNative%20Ultra%20Dense%7CNative%20Three%20Up%7CNative%20Ticker%7CBox%20Search&dateline=1754273068&nid=108180872&site=cnbc-web&content_id=108180872&path=%2Fid%2F108180872&cag%5Btemplate%5D=CNBC%20VideoDetail&is_sponsored=0&is_premium=0&cag%5Bsource%5D=CNBC%20Asia%20Source&cag%5Bbrand%5D=cnbc&cag%5Bsection%5D=Asia%3A%20Squawk%20Box&cag%5Btags%5D=Emerging%20markets%7CTrade%7CPolitics%7CAsia%20Economy%7CNeutral&cag%5Badditional_sections%5D=Asia%20Markets%7CAsia%20Economy%7CUS%20Economy%7CU.S.%20Markets%7CPolicy%7CPolitics%7CTrade%7CEmerging%20Markets&subtype=news_show&cag%5BdatePublished%5D=1754273068&cag%5BdateLastPublished%5D=1754273068&cag%5BdateFirstPublished%5D=1754273068&NOLOAD=mpstools&USE_OVERLAY=0&IRSOURCE=false&ASYNC=1
+    type: Cookie.HTTP
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  session: true
+  firstPartyStorage: false
+- name: cookietest
+  domain: www.cnbc.com
+  path: /video/2025/08/04
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 21
+        lineNumber: 519
+        fileName: https://mps.cnbc.com/fetch/ext/load-cnbc-web.js?nowrite=2
+        functionName: Object.c
+        source: '    at Object.c (https://mps.cnbc.com/fetch/ext/load-cnbc-web.js?nowrite=2:519:21)'
+      - columnNumber: 16
+        lineNumber: 539
+        fileName: https://mps.cnbc.com/fetch/ext/load-cnbc-web.js?nowrite=2
+        functionName: Object.r
+        source: '    at Object.r (https://mps.cnbc.com/fetch/ext/load-cnbc-web.js?nowrite=2:539:16)'
+    type: Cookie.JS
+    location: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+  session: true
+  firstPartyStorage: false

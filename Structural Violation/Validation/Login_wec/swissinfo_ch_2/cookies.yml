@@ -1,0 +1,650 @@
+- name: wteid_292330999892453
+  domain: srf.ch
+  path: /
+  value: '4175570345900407912'
+  expires: 2026-02-16T15:24:19.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://data.srf.ch/292330999892453/wt?p=457,swi.eng.web.swissinfo.ch.swissinfo.climate-solutions.permafrost-thawing%3A-protecting-endangered-mountain-infrastructure-in-the-swiss-alps.89616382,1,800x600,24,1,1755703459381,0,800x600,0&la=en&cg1=SWI&cg2=web&cg3=swissinfo.ch&cg5=Permafrost-thawing%3A-protecting-endangered-mountain-infrastructure-in-the-Swiss-Alps&cg10=89616382&cg11=Swissinfo&cg12=climate-solutions&mc=ignore%253Dignore&cp1=Video&cp5=beat-Climate-solutions%3Bbeat-Glaciers-%2526amp--permafrost%3Bbeat-Climate-adaptation%3Bglobal-change%3Bglobal-warming%3Bmountains%3BSci-%2526amp--Tech%3Bscience%3Bvertical-video-9x16&cp8=explainer&cp10=Simon-Bradley%3BMichele-Andina&cp14=Swissinfo&cp15=climate-solutions&cp16=archive&cp32=2025.07.16&cp36=2025.07.16&cp53=Explainer&cp54=282&cp55=swissinfo.ch&cp56=Original&cp62=eng&cp70=beat-Climate-solutions_beat-Glaciers-%2526amp--permafrost_beat-Climate-adaptation_global-change_global-warming_mountains_Sci-%2526amp--Tech_science_vertical-video-9x16&cs16=no_login&np=&pu=https%3A%2F%2Fwww.swissinfo.ch%2Feng%2Fclimate-solutions%2Fstabilising-permafrost-in-the-swiss-alps%2F89616382
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://data.srf.ch/292330999892453/wt?p=457,swi.eng.web.swissinfo.ch.swissinfo.climate-solutions.permafrost-thawing%3A-protecting-endangered-mountain-infrastructure-in-the-swiss-alps.89616382,1,800x600,24,1,1755703459381,0,800x600,0&la=en&cg1=SWI&cg2=web&cg3=swissinfo.ch&cg5=Permafrost-thawing%3A-protecting-endangered-mountain-infrastructure-in-the-Swiss-Alps&cg10=89616382&cg11=Swissinfo&cg12=climate-solutions&mc=ignore%253Dignore&cp1=Video&cp5=beat-Climate-solutions%3Bbeat-Glaciers-%2526amp--permafrost%3Bbeat-Climate-adaptation%3Bglobal-change%3Bglobal-warming%3Bmountains%3BSci-%2526amp--Tech%3Bscience%3Bvertical-video-9x16&cp8=explainer&cp10=Simon-Bradley%3BMichele-Andina&cp14=Swissinfo&cp15=climate-solutions&cp16=archive&cp32=2025.07.16&cp36=2025.07.16&cp53=Explainer&cp54=282&cp55=swissinfo.ch&cp56=Original&cp62=eng&cp70=beat-Climate-solutions_beat-Glaciers-%2526amp--permafrost_beat-Climate-adaptation_global-change_global-warming_mountains_Sci-%2526amp--Tech_science_vertical-video-9x16&cs16=no_login&np=&pu=https%3A%2F%2Fwww.swissinfo.ch%2Feng%2Fclimate-solutions%2Fstabilising-permafrost-in-the-swiss-alps%2F89616382
+    type: Cookie.HTTP
+    location: >-
+      https://www.swissinfo.ch/eng/climate-solutions/stabilising-permafrost-in-the-swiss-alps/89616382
+  expiresDays: 180
+  session: false
+  firstPartyStorage: false
+- name: _chartbeat4
+  domain: swissinfo.ch
+  path: /
+  value: t=C0O2LkBUlCYKBAIeA0DMFsMmiEOw1&E=0&x=2977&c=0.06&y=3904&w=927
+  expires: 2025-08-20T15:25:23.000Z
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/climate-solutions/stabilising-permafrost-in-the-swiss-alps/89616382
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _v__cb_cp
+  domain: swissinfo.ch
+  path: /
+  value: CepP0aC3hTK2C2qNO5BuqJiMBZrJOD
+  expires: 2025-08-20T15:25:23.000Z
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/climate-solutions/stabilising-permafrost-in-the-swiss-alps/89616382
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _ga_LHZLTNFJ0B
+  value: GS2.1.s1755703459$o1$g0$t1755703462$j57$l0$h0
+  domain: swissinfo.ch
+  path: /
+  expires: 1790263462.579621
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:24:22.579Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 522
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-LHZLTNFJ0B
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-LHZLTNFJ0B:522:273)'
+      - columnNumber: 239
+        lineNumber: 524
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-LHZLTNFJ0B
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-LHZLTNFJ0B:524:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/climate-solutions/stabilising-permafrost-in-the-swiss-alps/89616382
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.789654692.1755703460
+  domain: swissinfo.ch
+  path: /
+  expires: 1790263459.820114
+  size: 29
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:24:19.820Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 522
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-LHZLTNFJ0B
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-LHZLTNFJ0B:522:273)'
+      - columnNumber: 239
+        lineNumber: 524
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-LHZLTNFJ0B
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-LHZLTNFJ0B:524:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/climate-solutions/stabilising-permafrost-in-the-swiss-alps/89616382
+  firstPartyStorage: false
+- name: srf:analytics:uuid
+  value: 0d043092-9e6e-43fc-8d5b-73bf8af026c1
+  domain: swissinfo.ch
+  path: /
+  expires: 1790263459.680057
+  size: 54
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:24:19.680Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 11704
+        lineNumber: 11
+        fileName: >-
+          https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2
+        functionName: tC.setCookie
+        source: '    at tC.setCookie (https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2:11:11704)'
+      - columnNumber: 4
+        lineNumber: 176
+        fileName: https://colibri-js.akamaized.net/penguin/tc_SRGGD_11.js
+        source: '    at https://colibri-js.akamaized.net/penguin/tc_SRGGD_11.js:176:4'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/climate-solutions/stabilising-permafrost-in-the-swiss-alps/89616382
+  firstPartyStorage: false
+- name: undefined
+  value: 4c573c0c-9923-46bb-a07b-70457ecfb4cb
+  domain: www.swissinfo.ch
+  path: /
+  expires: 1790263459.446984
+  size: 45
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:24:19.446Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 773
+        lineNumber: 103
+        fileName: >-
+          https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2
+        functionName: extendUUIDCookieLifetime
+        source: '    at extendUUIDCookieLifetime (https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2:103:773)'
+      - columnNumber: 63
+        lineNumber: 104
+        fileName: >-
+          https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2
+        functionName: getOrCreateUUID
+        source: '    at getOrCreateUUID (https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2:104:63)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/climate-solutions/stabilising-permafrost-in-the-swiss-alps/89616382
+  firstPartyStorage: false
+- name: advanced_ads_page_impressions
+  value: '%7B%22expires%22%3A2071063458%2C%22data%22%3A1%7D'
+  domain: www.swissinfo.ch
+  path: /
+  expires: 1790263458.423139
+  size: 78
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:24:18.423Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 2175
+        lineNumber: 7
+        fileName: >-
+          https://www.swissinfo.ch/eng/_static/??-eJyNjl0KAjEMhC9kN6tYfRLPUpuwpPTPpt3F21tlxX0SYSAMM/MRWLLiaH1DEnBd90blsZ4hcByc7OBXSQWeiqm0LdsUK8UK2beJo4DB2URLqAwK5HbzbMGIUH3jPum/BJVLgpCwedoEMwvXVF5L5Mqpj/rP8LUr/hou+7M+6nE8nLR7AozoX0E=
+        functionName: Object.set_cookie_sec
+        source: '    at Object.set_cookie_sec (https://www.swissinfo.ch/eng/_static/??-eJyNjl0KAjEMhC9kN6tYfRLPUpuwpPTPpt3F21tlxX0SYSAMM/MRWLLiaH1DEnBd90blsZ4hcByc7OBXSQWeiqm0LdsUK8UK2beJo4DB2URLqAwK5HbzbMGIUH3jPum/BJVLgpCwedoEMwvXVF5L5Mqpj/rP8LUr/hou+7M+6nE8nLR7AozoX0E=:7:2175)'
+      - columnNumber: 379
+        lineNumber: 8
+        fileName: >-
+          https://www.swissinfo.ch/eng/_static/??-eJyNjl0KAjEMhC9kN6tYfRLPUpuwpPTPpt3F21tlxX0SYSAMM/MRWLLiaH1DEnBd90blsZ4hcByc7OBXSQWeiqm0LdsUK8UK2beJo4DB2URLqAwK5HbzbMGIUH3jPum/BJVLgpCwedoEMwvXVF5L5Mqpj/rP8LUr/hou+7M+6nE8nLR7AozoX0E=
+        functionName: i.save
+        source: '    at i.save (https://www.swissinfo.ch/eng/_static/??-eJyNjl0KAjEMhC9kN6tYfRLPUpuwpPTPpt3F21tlxX0SYSAMM/MRWLLiaH1DEnBd90blsZ4hcByc7OBXSQWeiqm0LdsUK8UK2beJo4DB2URLqAwK5HbzbMGIUH3jPum/BJVLgpCwedoEMwvXVF5L5Mqpj/rP8LUr/hou+7M+6nE8nLR7AozoX0E=:8:379)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/climate-solutions/stabilising-permafrost-in-the-swiss-alps/89616382
+  firstPartyStorage: false
+- name: _cb
+  value: BNoWM0B0LSgWDY6flM
+  domain: swissinfo.ch
+  path: /
+  expires: 1789831459
+  size: 21
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:24:19.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/climate-solutions/stabilising-permafrost-in-the-swiss-alps/89616382
+  firstPartyStorage: false
+- name: _chartbeat2
+  value: .1755703459899.1755703459899.1.B4144_CHfE68BWz4DyB8_zUzc0lyb.1
+  domain: swissinfo.ch
+  path: /
+  expires: 1789831459
+  size: 73
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:24:19.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/climate-solutions/stabilising-permafrost-in-the-swiss-alps/89616382
+  firstPartyStorage: false
+- name: _v__chartbeat3
+  value: 12WG1DKluBttIsMW
+  domain: swissinfo.ch
+  path: /
+  expires: 1789831459
+  size: 30
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:24:19.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/climate-solutions/stabilising-permafrost-in-the-swiss-alps/89616382
+  firstPartyStorage: false
+- name: vip-go-seg
+  value: ''
+  domain: www.swissinfo.ch
+  path: /
+  expires: 1787239459.106547
+  size: 10
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:24:19.106Z
+  expiresDays: 365
+  firstPartyStorage: false
+- name: _hjSessionUser_2771467
+  value: >-
+    eyJpZCI6Ijg4M2MyYThiLTNlMTItNTkzNS05NWFiLTAwMWYzMWQ4YzFkOSIsImNyZWF0ZWQiOjE3NTU3MDM0NTk3NjYsImV4aXN0aW5nIjpmYWxzZX0=
+  domain: swissinfo.ch
+  path: /
+  expires: 1787239459
+  size: 138
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:24:19.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 228224
+        lineNumber: 4
+        fileName: https://script.hotjar.com/modules.79484904679daf64371c.js
+        functionName: Object.o [as set]
+        source: '    at Object.o [as set] (https://script.hotjar.com/modules.79484904679daf64371c.js:4:228224)'
+      - columnNumber: 209358
+        lineNumber: 4
+        fileName: https://script.hotjar.com/modules.79484904679daf64371c.js
+        functionName: u._setCookie
+        source: '    at u._setCookie (https://script.hotjar.com/modules.79484904679daf64371c.js:4:209358)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/climate-solutions/stabilising-permafrost-in-the-swiss-alps/89616382
+  firstPartyStorage: false
+- name: cs_fpid
+  value: '1755703459676_100833587'
+  domain: swissinfo.ch
+  path: /
+  expires: 1771255459
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T15:24:19.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 16
+        lineNumber: 224
+        fileName: https://colibri-js.akamaized.net/penguin/tc_SRGGD_11.js
+        source: '    at https://colibri-js.akamaized.net/penguin/tc_SRGGD_11.js:224:16'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/climate-solutions/stabilising-permafrost-in-the-swiss-alps/89616382
+  firstPartyStorage: false
+- name: advanced_ads_visitor
+  value: '%7B%22browser_width%22%3A1680%7D'
+  domain: www.swissinfo.ch
+  path: /
+  expires: 1758295459
+  size: 52
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:24:19.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 2175
+        lineNumber: 7
+        fileName: >-
+          https://www.swissinfo.ch/eng/_static/??-eJyNjl0KAjEMhC9kN6tYfRLPUpuwpPTPpt3F21tlxX0SYSAMM/MRWLLiaH1DEnBd90blsZ4hcByc7OBXSQWeiqm0LdsUK8UK2beJo4DB2URLqAwK5HbzbMGIUH3jPum/BJVLgpCwedoEMwvXVF5L5Mqpj/rP8LUr/hou+7M+6nE8nLR7AozoX0E=
+        functionName: Object.set_cookie_sec
+        source: '    at Object.set_cookie_sec (https://www.swissinfo.ch/eng/_static/??-eJyNjl0KAjEMhC9kN6tYfRLPUpuwpPTPpt3F21tlxX0SYSAMM/MRWLLiaH1DEnBd90blsZ4hcByc7OBXSQWeiqm0LdsUK8UK2beJo4DB2URLqAwK5HbzbMGIUH3jPum/BJVLgpCwedoEMwvXVF5L5Mqpj/rP8LUr/hou+7M+6nE8nLR7AozoX0E=:7:2175)'
+      - columnNumber: 2038
+        lineNumber: 7
+        fileName: >-
+          https://www.swissinfo.ch/eng/_static/??-eJyNjl0KAjEMhC9kN6tYfRLPUpuwpPTPpt3F21tlxX0SYSAMM/MRWLLiaH1DEnBd90blsZ4hcByc7OBXSQWeiqm0LdsUK8UK2beJo4DB2URLqAwK5HbzbMGIUH3jPum/BJVLgpCwedoEMwvXVF5L5Mqpj/rP8LUr/hou+7M+6nE8nLR7AozoX0E=
+        functionName: Object.set_cookie
+        source: '    at Object.set_cookie (https://www.swissinfo.ch/eng/_static/??-eJyNjl0KAjEMhC9kN6tYfRLPUpuwpPTPpt3F21tlxX0SYSAMM/MRWLLiaH1DEnBd90blsZ4hcByc7OBXSQWeiqm0LdsUK8UK2beJo4DB2URLqAwK5HbzbMGIUH3jPum/BJVLgpCwedoEMwvXVF5L5Mqpj/rP8LUr/hou+7M+6nE8nLR7AozoX0E=:7:2038)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/climate-solutions/stabilising-permafrost-in-the-swiss-alps/89616382
+  firstPartyStorage: false
+- name: _hjSession_2771467
+  value: >-
+    eyJpZCI6IjU2OWRkZjgyLWYwM2QtNDA0NS04OTJhLWI2YWQ1MzdjM2M5NiIsImMiOjE3NTU3MDM0NTk3NjgsInMiOjAsInIiOjAsInNiIjowLCJzciI6MCwic2UiOjAsImZzIjoxLCJzcCI6MH0=
+  domain: swissinfo.ch
+  path: /
+  expires: 1755705259
+  size: 166
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:54:19.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 228224
+        lineNumber: 4
+        fileName: https://script.hotjar.com/modules.79484904679daf64371c.js
+        functionName: Object.o [as set]
+        source: '    at Object.o [as set] (https://script.hotjar.com/modules.79484904679daf64371c.js:4:228224)'
+      - columnNumber: 209358
+        lineNumber: 4
+        fileName: https://script.hotjar.com/modules.79484904679daf64371c.js
+        functionName: u._setCookie
+        source: '    at u._setCookie (https://script.hotjar.com/modules.79484904679daf64371c.js:4:209358)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/climate-solutions/stabilising-permafrost-in-the-swiss-alps/89616382
+  firstPartyStorage: false
+- name: _cb_svref
+  value: external
+  domain: swissinfo.ch
+  path: /
+  expires: 1755705259
+  size: 17
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:54:19.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/climate-solutions/stabilising-permafrost-in-the-swiss-alps/89616382
+  firstPartyStorage: false
+- name: wt_rla
+  value: 292330999892453%2C1%2C1755703459383
+  domain: swissinfo.ch
+  path: /
+  expires: -1
+  size: 41
+  httpOnly: false
+  secure: false
+  session: true
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 741
+        lineNumber: 92
+        fileName: >-
+          https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2
+        functionName: c
+        source: '    at c (https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2:92:741'
+      - columnNumber: 741
+        lineNumber: 92
+        fileName: >-
+          https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2
+        functionName: a.setCookie
+        source: '    at a.setCookie (https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2:92:741'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/climate-solutions/stabilising-permafrost-in-the-swiss-alps/89616382
+  firstPartyStorage: false
+- name: _pc_c
+  domain: swi.overlay.yepnews.eu
+  path: /
+  value: bb024bb6-bae0-4d7a-86a9-f09506ebf890
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 39
+        lineNumber: 54
+        fileName: >-
+          https://swi.overlay.yepnews.eu/event.html?page=event&type=article_read&source=SWI&id=ebu_news_tracker_article_read&article_id=89616382&language=en&sampling_rate=100&page_uri=aHR0cHMlM0ElMkYlMkZ3d3cuc3dpc3NpbmZvLmNoJTJGZW5nJTJGY2xpbWF0ZS1zb2x1dGlvbnMlMkZzdGFiaWxpc2luZy1wZXJtYWZyb3N0LWluLXRoZS1zd2lzcy1hbHBzJTJGODk2MTYzODI=&cnst=true
+        functionName: createEvent
+        source: '    at createEvent (https://swi.overlay.yepnews.eu/event.html?page=event&type=article_read&source=SWI&id=ebu_news_tracker_article_read&article_id=89616382&language=en&sampling_rate=100&page_uri=aHR0cHMlM0ElMkYlMkZ3d3cuc3dpc3NpbmZvLmNoJTJGZW5nJTJGY2xpbWF0ZS1zb2x1dGlvbnMlMkZzdGFiaWxpc2luZy1wZXJtYWZyb3N0LWluLXRoZS1zd2lzcy1hbHBzJTJGODk2MTYzODI=&cnst=true:54:39)'
+      - columnNumber: 39
+        lineNumber: 103
+        fileName: >-
+          https://swi.overlay.yepnews.eu/event.html?page=event&type=article_read&source=SWI&id=ebu_news_tracker_article_read&article_id=89616382&language=en&sampling_rate=100&page_uri=aHR0cHMlM0ElMkYlMkZ3d3cuc3dpc3NpbmZvLmNoJTJGZW5nJTJGY2xpbWF0ZS1zb2x1dGlvbnMlMkZzdGFiaWxpc2luZy1wZXJtYWZyb3N0LWluLXRoZS1zd2lzcy1hbHBzJTJGODk2MTYzODI=&cnst=true
+        functionName: sendEvent
+        source: '    at sendEvent (https://swi.overlay.yepnews.eu/event.html?page=event&type=article_read&source=SWI&id=ebu_news_tracker_article_read&article_id=89616382&language=en&sampling_rate=100&page_uri=aHR0cHMlM0ElMkYlMkZ3d3cuc3dpc3NpbmZvLmNoJTJGZW5nJTJGY2xpbWF0ZS1zb2x1dGlvbnMlMkZzdGFiaWxpc2luZy1wZXJtYWZyb3N0LWluLXRoZS1zd2lzcy1hbHBzJTJGODk2MTYzODI=&cnst=true:103:39)'
+    type: Cookie.JS
+    location: https://www.swissinfo.ch
+  session: true
+  firstPartyStorage: false
+- name: tc_test_cookie
+  domain: swissinfo.ch
+  path: /
+  value: j1l2yuvsk
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 12432
+        lineNumber: 11
+        fileName: https://colibri-js.akamaized.net/penguin/tc_SRGGD_11.js
+        functionName: tC.cookieCheck
+        source: '    at tC.cookieCheck (https://colibri-js.akamaized.net/penguin/tc_SRGGD_11.js:11:12432)'
+      - columnNumber: 13309
+        lineNumber: 11
+        fileName: >-
+          https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2
+        functionName: tC.domain
+        source: '    at tC.domain (https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2:11:13309)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/climate-solutions/stabilising-permafrost-in-the-swiss-alps/89616382
+  session: true
+  firstPartyStorage: false
+- name: tc_test_cookie
+  domain: www.swissinfo.ch
+  path: /
+  value: lxqx1ibxr
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 12432
+        lineNumber: 11
+        fileName: https://colibri-js.akamaized.net/penguin/tc_SRGGD_11.js
+        functionName: tC.cookieCheck
+        source: '    at tC.cookieCheck (https://colibri-js.akamaized.net/penguin/tc_SRGGD_11.js:11:12432)'
+      - columnNumber: 12804
+        lineNumber: 11
+        fileName: >-
+          https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2
+        functionName: tC.isSameSiteContext
+        source: '    at tC.isSameSiteContext (https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2:11:12804)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/climate-solutions/stabilising-permafrost-in-the-swiss-alps/89616382
+  session: true
+  firstPartyStorage: false
+- name: _hjTLDTest
+  domain: swissinfo.ch
+  path: /
+  value: .swissinfo.ch
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 228224
+        lineNumber: 4
+        fileName: https://script.hotjar.com/modules.79484904679daf64371c.js
+        functionName: Object.o [as set]
+        source: '    at Object.o [as set] (https://script.hotjar.com/modules.79484904679daf64371c.js:4:228224)'
+      - columnNumber: 113617
+        lineNumber: 4
+        fileName: https://script.hotjar.com/modules.79484904679daf64371c.js
+        source: '    at https://script.hotjar.com/modules.79484904679daf64371c.js:4:113617'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/climate-solutions/stabilising-permafrost-in-the-swiss-alps/89616382
+  session: true
+  firstPartyStorage: false
+- name: wtsid_292330999892453
+  domain: srf.ch
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://data.srf.ch/292330999892453/wt?p=457,swi.eng.web.swissinfo.ch.swissinfo.climate-solutions.permafrost-thawing%3A-protecting-endangered-mountain-infrastructure-in-the-swiss-alps.89616382,1,800x600,24,1,1755703459381,0,800x600,0&la=en&cg1=SWI&cg2=web&cg3=swissinfo.ch&cg5=Permafrost-thawing%3A-protecting-endangered-mountain-infrastructure-in-the-Swiss-Alps&cg10=89616382&cg11=Swissinfo&cg12=climate-solutions&mc=ignore%253Dignore&cp1=Video&cp5=beat-Climate-solutions%3Bbeat-Glaciers-%2526amp--permafrost%3Bbeat-Climate-adaptation%3Bglobal-change%3Bglobal-warming%3Bmountains%3BSci-%2526amp--Tech%3Bscience%3Bvertical-video-9x16&cp8=explainer&cp10=Simon-Bradley%3BMichele-Andina&cp14=Swissinfo&cp15=climate-solutions&cp16=archive&cp32=2025.07.16&cp36=2025.07.16&cp53=Explainer&cp54=282&cp55=swissinfo.ch&cp56=Original&cp62=eng&cp70=beat-Climate-solutions_beat-Glaciers-%2526amp--permafrost_beat-Climate-adaptation_global-change_global-warming_mountains_Sci-%2526amp--Tech_science_vertical-video-9x16&cs16=no_login&np=&pu=https%3A%2F%2Fwww.swissinfo.ch%2Feng%2Fclimate-solutions%2Fstabilising-permafrost-in-the-swiss-alps%2F89616382
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://data.srf.ch/292330999892453/wt?p=457,swi.eng.web.swissinfo.ch.swissinfo.climate-solutions.permafrost-thawing%3A-protecting-endangered-mountain-infrastructure-in-the-swiss-alps.89616382,1,800x600,24,1,1755703459381,0,800x600,0&la=en&cg1=SWI&cg2=web&cg3=swissinfo.ch&cg5=Permafrost-thawing%3A-protecting-endangered-mountain-infrastructure-in-the-Swiss-Alps&cg10=89616382&cg11=Swissinfo&cg12=climate-solutions&mc=ignore%253Dignore&cp1=Video&cp5=beat-Climate-solutions%3Bbeat-Glaciers-%2526amp--permafrost%3Bbeat-Climate-adaptation%3Bglobal-change%3Bglobal-warming%3Bmountains%3BSci-%2526amp--Tech%3Bscience%3Bvertical-video-9x16&cp8=explainer&cp10=Simon-Bradley%3BMichele-Andina&cp14=Swissinfo&cp15=climate-solutions&cp16=archive&cp32=2025.07.16&cp36=2025.07.16&cp53=Explainer&cp54=282&cp55=swissinfo.ch&cp56=Original&cp62=eng&cp70=beat-Climate-solutions_beat-Glaciers-%2526amp--permafrost_beat-Climate-adaptation_global-change_global-warming_mountains_Sci-%2526amp--Tech_science_vertical-video-9x16&cs16=no_login&np=&pu=https%3A%2F%2Fwww.swissinfo.ch%2Feng%2Fclimate-solutions%2Fstabilising-permafrost-in-the-swiss-alps%2F89616382
+    type: Cookie.HTTP
+    location: >-
+      https://www.swissinfo.ch/eng/climate-solutions/stabilising-permafrost-in-the-swiss-alps/89616382
+  session: true
+  firstPartyStorage: false
+- name: _cbt
+  domain: swissinfo.ch
+  path: /eng/climate-solutions/stabilising-permafrost-in-the-swiss-alps
+  value: _cbt
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 211
+        lineNumber: 18
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: mb
+        source: '    at mb (https://static.chartbeat.com/js/chartbeat_video.js:18:211)'
+      - columnNumber: 128
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: jc
+        source: '    at jc (https://static.chartbeat.com/js/chartbeat_video.js:36:128)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/climate-solutions/stabilising-permafrost-in-the-swiss-alps/89616382
+  session: true
+  firstPartyStorage: false

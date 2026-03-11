@@ -1,0 +1,423 @@
+- name: ajs_anonymous_id
+  domain: substack.com
+  path: /
+  value: '%228da5a1bf-adb1-4023-af79-3557e08f87f6%22'
+  expires: 2026-08-20T14:47:17.000Z
+  log:
+    stack:
+      - columnNumber: 917
+        lineNumber: 1
+        fileName: https://substackcdn.com/bundle/static/js/4017.ba5337ed.js
+        functionName: r [as set]
+        source: '    at r [as set] (https://substackcdn.com/bundle/static/js/4017.ba5337ed.js:1:917)'
+      - columnNumber: 1074
+        lineNumber: 1
+        fileName: https://substackcdn.com/bundle/static/js/7680.d23c752d.js
+        functionName: _
+        source: '    at _ (https://substackcdn.com/bundle/static/js/7680.d23c752d.js:1:1074)'
+    type: Cookie.JS
+    location: https://www.meidasplus.com
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: ajs_anonymous_id
+  domain: www.meidasplus.com
+  path: /
+  value: '%2279c64c4e-7acc-4233-b20a-6c281b7df23a%22'
+  expires: 2026-08-20T14:47:16.000Z
+  log:
+    stack:
+      - columnNumber: 1227
+        lineNumber: 1
+        fileName: https://substackcdn.com/bundle/static/js/9078.11db29a3.js
+        functionName: i [as set]
+        source: '    at i [as set] (https://substackcdn.com/bundle/static/js/9078.11db29a3.js:1:1227)'
+      - columnNumber: 2778
+        lineNumber: 1
+        fileName: https://substackcdn.com/bundle/static/js/5126.1bcd6c3a.js
+        functionName: u
+        source: '    at u (https://substackcdn.com/bundle/static/js/5126.1bcd6c3a.js:1:2778)'
+    type: Cookie.JS
+    location: https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: ab_experiment_sampled
+  domain: substack.com
+  path: /
+  value: '%22false%22'
+  expires: 2026-08-20T14:47:16.000Z
+  log:
+    stack:
+      - fileName: https://substack.com/channel-frame
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/channel-frame
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: ab_testing_id
+  domain: substack.com
+  path: /
+  value: '%220921397b-4528-4239-a451-605803d2b1a6%22'
+  expires: 2026-08-20T14:47:16.000Z
+  log:
+    stack:
+      - fileName: https://substack.com/channel-frame
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/channel-frame
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: ab_experiment_sampled
+  domain: www.meidasplus.com
+  path: /
+  value: '%22false%22'
+  expires: 2026-08-20T14:47:14.000Z
+  log:
+    stack:
+      - fileName: https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek
+    type: Cookie.HTTP
+    location: about:blank
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: ab_testing_id
+  domain: www.meidasplus.com
+  path: /
+  value: '%224e4940cd-fb3c-497b-8aed-17a744ad3195%22'
+  expires: 2026-08-20T14:47:14.000Z
+  log:
+    stack:
+      - fileName: https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek
+    type: Cookie.HTTP
+    location: about:blank
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: cookie_storage_key
+  domain: substack.com
+  path: /
+  value: 2319379e-7e3e-4980-ba84-84b9e4f50fc4
+  expires: 2025-11-18T14:47:16.000Z
+  log:
+    stack:
+      - fileName: https://substack.com/channel-frame
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/channel-frame
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: substack.lli
+  domain: substack.com
+  path: /
+  value: '0'
+  expires: 2025-11-18T14:47:16.000Z
+  log:
+    stack:
+      - fileName: https://substack.com/session-attribution-frame
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/session-attribution-frame
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: AWSALBTG
+  domain: substack.com
+  path: /
+  value: >-
+    CFvrfOTAn4Zn8qABOp/Gq/evbPyS/vZH/9b7HKK/fsZZzrWyRjjAB0ldaH3TTQ+G9UnS9H581wcQ7VX5/NvjEWRYG1enmDUpwRZzijNuMEPSTBrVyR5VksbxK8n+H4OtEbKGNMlWT4wnFVffvPpqM8DGv2JVdlPUvLpackAWCIDK
+  expires: 2025-08-27T14:47:16.000Z
+  log:
+    stack:
+      - fileName: https://substack.com/channel-frame
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/channel-frame
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: AWSALBTGCORS
+  domain: substack.com
+  path: /
+  value: >-
+    CFvrfOTAn4Zn8qABOp/Gq/evbPyS/vZH/9b7HKK/fsZZzrWyRjjAB0ldaH3TTQ+G9UnS9H581wcQ7VX5/NvjEWRYG1enmDUpwRZzijNuMEPSTBrVyR5VksbxK8n+H4OtEbKGNMlWT4wnFVffvPpqM8DGv2JVdlPUvLpackAWCIDK
+  expires: 2025-08-27T14:47:16.000Z
+  log:
+    stack:
+      - fileName: https://substack.com/channel-frame
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/channel-frame
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: __cf_bm
+  domain: substack.com
+  path: /
+  value: >-
+    5gygEHlT6Nlbjwnj8wuufZk.HIy5kBEFHS5TjEZ7qTc-1755701236-1.0.1.1-s8U40MBX9pr__eI898hLhThs_TUJiK9gmc3zDPR3ciWcfUCwkoQ_7lpI0wW9K8GaHuzHDp8xwHd3BlFL1CiXUlX23jLSSz4aJ_uN7cw3dBY
+  expires: 2025-08-20T15:17:16.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://substack.com/cdn-cgi/challenge-platform/h/b/jsd/r/0.44575092177516007:1755699934:kiit-wIviSubriFlAeWJy6hCt2qTeg4LfZWq0LTfa6o/9722af573e4ecca2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/cdn-cgi/challenge-platform/h/b/jsd/r/0.44575092177516007:1755699934:kiit-wIviSubriFlAeWJy6hCt2qTeg4LfZWq0LTfa6o/9722af573e4ecca2
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek
+  expiresDays: 0.02
+  session: false
+  firstPartyStorage: false
+- name: muxData
+  value: sid=602d6a64-575f-4443-89a5-621e9ca9dcd6&sst=1755701243477&sex=1755702746533
+  domain: www.meidasplus.com
+  path: /
+  expires: 1790261246.533846
+  size: 83
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:47:26.533Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 950
+        lineNumber: 11
+        fileName: https://substackcdn.com/bundle/static/js/async/5590.c6b3d056.js
+        functionName: a [as set]
+        source: '    at a [as set] (https://substackcdn.com/bundle/static/js/async/5590.c6b3d056.js:11:950)'
+      - columnNumber: 26279
+        lineNumber: 5
+        fileName: https://substackcdn.com/bundle/static/js/async/5590.c6b3d056.js
+        functionName: ec
+        source: '    at ec (https://substackcdn.com/bundle/static/js/async/5590.c6b3d056.js:5:26279)'
+    type: Cookie.JS
+    location: https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek
+  firstPartyStorage: false
+- name: cf_clearance
+  value: >-
+    RZoWlLziSB8rOzx7KTkWZvKAQJuZMei8IVJTsVeeUoE-1755701237-1.2.1.1-3zvcQuy9Y65cj6bIZ.syVZz2WJ5JO3oMy9eldSypat3n.z92HNnENT54Arw.opwrbngi_oJLNRoJlVONWRprSWvM0a_eu_ihukVeqL.rey7rINS46O9bv8NuZIMEAAIC3w5GRNR7egsvFlDJuYQRTJXDOyxx2rPvhSBJlX1Tcm_ovYdRCh6Mtbf.4h6bC9GIhJXmoRl335DHb1V9c5UuP18wAaRPfkutS77DfTssq.w
+  domain: substack.com
+  path: /
+  expires: 1787237237.564311
+  size: 310
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://meidasplus.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-08-20T14:47:17.564Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://substack.com/cdn-cgi/challenge-platform/h/b/jsd/r/0.44575092177516007:1755699934:kiit-wIviSubriFlAeWJy6hCt2qTeg4LfZWq0LTfa6o/9722af573e4ecca2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/cdn-cgi/challenge-platform/h/b/jsd/r/0.44575092177516007:1755699934:kiit-wIviSubriFlAeWJy6hCt2qTeg4LfZWq0LTfa6o/9722af573e4ecca2
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek
+  firstPartyStorage: false
+- name: cookie_storage_key
+  value: e9e977a0-942f-4db1-b609-b302483d2f74
+  domain: www.meidasplus.com
+  path: /
+  expires: 1763477237.674939
+  size: 54
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T14:47:17.674Z
+  expiresDays: 90
+  log:
+    stack:
+      - fileName: https://www.meidasplus.com/api/v1/post/170988809/facepile
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.meidasplus.com/api/v1/post/170988809/facepile
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek
+  firstPartyStorage: false
+- name: AWSALBTGCORS
+  value: >-
+    Xi/V0FGNZmmtYDjChhA2FjRDRy7ygy8Vrowi4nRfRalrEfAYEqOMlSMEmYyLiUQbZFzNlwYBc2IgyG1fMDfF5Mhy1UepLZjCdYjea+bo24okqhBq0ytC6v2r6A2/N0sxa047zCe9JOSuRj8zHalWJNcZ/1DFzlTpusyy1WiplJvO
+  domain: www.meidasplus.com
+  path: /
+  expires: 1756306043.323509
+  size: 184
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T14:47:23.323Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: >-
+          https://www.meidasplus.com/api/v1/video/upload/a19cd4bb-ccdd-456b-be88-e4a589ec9b00/src?override_publication_id=3078900&preview=false&type=hls
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.meidasplus.com/api/v1/video/upload/a19cd4bb-ccdd-456b-be88-e4a589ec9b00/src?override_publication_id=3078900&preview=false&type=hls
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek
+  firstPartyStorage: false
+- name: AWSALBTG
+  value: >-
+    Xi/V0FGNZmmtYDjChhA2FjRDRy7ygy8Vrowi4nRfRalrEfAYEqOMlSMEmYyLiUQbZFzNlwYBc2IgyG1fMDfF5Mhy1UepLZjCdYjea+bo24okqhBq0ytC6v2r6A2/N0sxa047zCe9JOSuRj8zHalWJNcZ/1DFzlTpusyy1WiplJvO
+  domain: www.meidasplus.com
+  path: /
+  expires: 1756306043.323316
+  size: 180
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T14:47:23.323Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: >-
+          https://www.meidasplus.com/api/v1/video/upload/a19cd4bb-ccdd-456b-be88-e4a589ec9b00/src?override_publication_id=3078900&preview=false&type=hls
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.meidasplus.com/api/v1/video/upload/a19cd4bb-ccdd-456b-be88-e4a589ec9b00/src?override_publication_id=3078900&preview=false&type=hls
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek
+  firstPartyStorage: false
+- name: __cf_bm
+  value: >-
+    iCpfOsJoRIUB1bX_nUc7ksv8L5AXqwjnYleNcpQRw64-1755701234-1.0.1.1-VWgqQTFxo6IBNIixA3iG2YyVnUarDlcd_ZltsEnBC9en7_D0ZOufP44NTPyVczH5uaILtNxiQk559Keog6FLFWSw6CWKwqH5xgQOYGvXxiw
+  domain: www.meidasplus.com
+  path: /
+  expires: 1755703035.258256
+  size: 177
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:17:15.258Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - fileName: https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: disable_experiments
+  value: '1'
+  domain: www.meidasplus.com
+  path: /
+  expires: -1
+  size: 20
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: https://www.meidasplus.com/api/v1/post/170988809/facepile
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.meidasplus.com/api/v1/post/170988809/facepile
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek
+  firstPartyStorage: false
+- name: disable_html_pixels
+  domain: substack.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - fileName: https://substack.com/channel-frame
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/channel-frame
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek
+  session: true
+  firstPartyStorage: false
+- name: disable_experiments
+  domain: substack.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - fileName: https://substack.com/channel-frame
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/channel-frame
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek
+  session: true
+  firstPartyStorage: false
+- name: disable_html_pixels
+  domain: www.meidasplus.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - fileName: https://www.meidasplus.com/api/v1/recent_posts?episodes_only=true
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.meidasplus.com/api/v1/recent_posts?episodes_only=true
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/flipping-deep-red-iowa-josh-turek
+  session: true
+  firstPartyStorage: false

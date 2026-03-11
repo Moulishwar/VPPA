@@ -1,0 +1,113 @@
+{
+  "url": "https://www.breitbart.com/videos/v/8yLdU2ud/",
+  "site_name": "breitbart_com_2",
+  "analysis_timestamp": "2025-08-20T15:15:18.700869",
+  "tracking_domains": {
+    "detected_domains": 12,
+    "wec_domains": 4,
+    "overlap": 3,
+    "detected_unique": 9,
+    "wec_unique": 1,
+    "overlap_rate": 23.076923076923077,
+    "detected_overlap": 25.0,
+    "wec_overlap": 75.0,
+    "coverage_score": 75.0,
+    "missing_rate": 25.0,
+    "overlap_domains": [
+      "ssl.p.jwpcdn.com",
+      "prd.jwpltx.com",
+      "www.googletagmanager.com"
+    ],
+    "detected_unique_domains": [
+      "entitlements.jwplayer.com",
+      "fonts.gstatic.com",
+      "ajax.googleapis.com",
+      "assets-jpcust.jwpsrv.com",
+      "fonts.googleapis.com",
+      "cdn.cookielaw.org",
+      "geolocation.onetrust.com",
+      "cdnjs.cloudflare.com",
+      "cdn.jwplayer.com"
+    ],
+    "wec_unique_domains": [
+      "region1.google-analytics.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 2,
+    "wec_cookies": 1,
+    "overlap": 1,
+    "detected_unique": 1,
+    "wec_unique": 0,
+    "overlap_rate": 50.0,
+    "detected_overlap": 50.0,
+    "wec_overlap": 100.0,
+    "coverage_score": 50.0,
+    "missing_rate": 0.0,
+    "overlap_cookies": [
+      "OptanonConsent"
+    ],
+    "detected_unique_cookies": [
+      "bnnPREMat"
+    ],
+    "wec_unique_cookies": []
+  },
+  "local_storage": {
+    "detected_storage": 14,
+    "wec_storage": 14,
+    "overlap": 13,
+    "detected_unique": 1,
+    "wec_unique": 1,
+    "overlap_rate": 86.66666666666667,
+    "detected_overlap": 92.85714285714286,
+    "wec_overlap": 92.85714285714286,
+    "coverage_score": 7.142857142857142,
+    "missing_rate": 7.142857142857142,
+    "overlap_storage": [
+      "bnnIPGEO1",
+      "__storejs_ex_bnPVStart",
+      "bnnConsents",
+      "bnPVS",
+      "bnPVStart",
+      "bnnAdBlock",
+      "__storejs_ex_bnnGRP",
+      "__storejs_ex_bnnIPGEObk1",
+      "__storejs_ex_bnnAdBlock",
+      "bnnGRP",
+      "__storejs_ex_bnnIPGEO1",
+      "__storejs_ex_bnPVS",
+      "bnnIPGEObk1"
+    ],
+    "detected_unique_storage": [
+      "__storejs__test__"
+    ],
+    "wec_unique_storage": [
+      "jwplayer.bandwidthEstimate"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 39,
+      "earliest_timestamp": 1755536296092,
+      "latest_timestamp": 1755536359023
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 25.0,
+    "tracking_coverage": 75.0,
+    "tracking_missing": 25.0,
+    "cookie_overlap": 50.0,
+    "cookie_coverage": 50.0,
+    "cookie_missing": 0.0,
+    "storage_overlap": 92.85714285714286,
+    "storage_coverage": 7.142857142857142,
+    "storage_missing": 7.142857142857142,
+    "total_overlap_rate": 55.952380952380956,
+    "total_coverage_rate": 44.047619047619044,
+    "total_missing_rate": 16.07142857142857
+  }
+}

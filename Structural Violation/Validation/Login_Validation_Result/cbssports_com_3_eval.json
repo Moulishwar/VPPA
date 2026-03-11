@@ -1,0 +1,132 @@
+{
+  "url": "https://www.cbssports.com/watch/nhl/video/west-semifinals-highlights-stars-at-jets-game-5",
+  "site_name": "cbssports_com_3",
+  "analysis_timestamp": "2025-08-20T15:17:41.721568",
+  "tracking_domains": {
+    "detected_domains": 17,
+    "wec_domains": 3,
+    "overlap": 2,
+    "detected_unique": 15,
+    "wec_unique": 1,
+    "overlap_rate": 11.11111111111111,
+    "detected_overlap": 11.76470588235294,
+    "wec_overlap": 66.66666666666666,
+    "coverage_score": 88.23529411764706,
+    "missing_rate": 33.33333333333333,
+    "overlap_domains": [
+      "client.rum.us-east-1.amazonaws.com",
+      "csi.gstatic.com"
+    ],
+    "detected_unique_domains": [
+      "cognito-identity.us-east-1.amazonaws.com",
+      "b.ns1p.net",
+      "7f077.v.fwmrm.net",
+      "s0.2mdn.net",
+      "geolocation.onetrust.com",
+      "sts.us-east-1.amazonaws.com",
+      "imasdk.googleapis.com",
+      "securepubads.g.doubleclick.net",
+      "pagead2.googlesyndication.com",
+      "cdn.cookielaw.org",
+      "sp.auth.adobe.com",
+      "entitlement.auth.adobe.com",
+      "tags.tiqcdn.com",
+      "cdnjs.cloudflare.com",
+      "api.auth.adobe.com"
+    ],
+    "wec_unique_domains": [
+      "dpm.demdex.net"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 10,
+    "wec_cookies": 17,
+    "overlap": 9,
+    "detected_unique": 1,
+    "wec_unique": 8,
+    "overlap_rate": 50.0,
+    "detected_overlap": 90.0,
+    "wec_overlap": 52.94117647058824,
+    "coverage_score": 10.0,
+    "missing_rate": 47.05882352941176,
+    "overlap_cookies": [
+      "bison_tracking",
+      "cwr_u",
+      "randomGroup",
+      "client_version",
+      "OptanonConsent",
+      "client_type",
+      "utag_main",
+      "cwr_s",
+      "OTGPPConsent"
+    ],
+    "detected_unique_cookies": [
+      "userWebVitalsFlag "
+    ],
+    "wec_unique_cookies": [
+      "AWSALBCORS",
+      "demdex",
+      "AWSALB",
+      "fly_device",
+      "userWebVitalsFlag",
+      "test_cookie",
+      "fly_geo",
+      "fly_ab_uid"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 12,
+    "wec_storage": 13,
+    "overlap": 12,
+    "detected_unique": 0,
+    "wec_unique": 1,
+    "overlap_rate": 92.3076923076923,
+    "detected_overlap": 100.0,
+    "wec_overlap": 92.3076923076923,
+    "coverage_score": 0.0,
+    "missing_rate": 7.6923076923076925,
+    "overlap_storage": [
+      "canWrite",
+      "GppSidData",
+      "entitlementToken",
+      "applicationRegistration",
+      "storageVersion",
+      "csaiFmsCookie",
+      "_BB.bs",
+      "PrivacyConsentData",
+      "cwr_c",
+      "GppData",
+      "accessToken",
+      "regCode"
+    ],
+    "detected_unique_storage": [],
+    "wec_unique_storage": [
+      "d_mid"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 132,
+      "earliest_timestamp": 1755537739431,
+      "latest_timestamp": 1755537764867
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 11.76470588235294,
+    "tracking_coverage": 88.23529411764706,
+    "tracking_missing": 33.33333333333333,
+    "cookie_overlap": 90.0,
+    "cookie_coverage": 10.0,
+    "cookie_missing": 47.05882352941176,
+    "storage_overlap": 100.0,
+    "storage_coverage": 0.0,
+    "storage_missing": 7.6923076923076925,
+    "total_overlap_rate": 67.25490196078431,
+    "total_coverage_rate": 49.11764705882353,
+    "total_missing_rate": 29.361488185017592
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "url": "https://timesofsandiego.com/sports/2014/04/11/u-s-womens-soccer-team-beats-china-3-0-qualcomm/",
+  "site_name": "timesofsandiego_com",
+  "analysis_timestamp": "2025-08-20T17:37:04.057581",
+  "tracking_domains": {
+    "detected_domains": 27,
+    "wec_domains": 10,
+    "overlap": 8,
+    "detected_unique": 19,
+    "wec_unique": 2,
+    "overlap_rate": 27.586206896551722,
+    "detected_overlap": 29.629629629629626,
+    "wec_overlap": 80.0,
+    "coverage_score": 70.37037037037037,
+    "missing_rate": 20.0,
+    "overlap_domains": [
+      "s0.wp.com",
+      "pixel.wp.com",
+      "api.pinterest.com",
+      "play.google.com",
+      "cdn.privacy-mgmt.com",
+      "pagead2.googlesyndication.com",
+      "cdn.parsely.com",
+      "www.youtube.com"
+    ],
+    "detected_unique_domains": [
+      "stats.wp.com",
+      "cdn-images.mailchimp.com",
+      "fonts.googleapis.com",
+      "www.google.com",
+      "c0.wp.com",
+      "i.ytimg.com",
+      "yt3.ggpht.com",
+      "googleads.g.doubleclick.net",
+      "d.pub.network",
+      "fonts.gstatic.com",
+      "securepubads.g.doubleclick.net",
+      "i0.wp.com",
+      "www.googletagmanager.com",
+      "p1.parsely.com",
+      "region1.google-analytics.com",
+      "s3.amazonaws.com",
+      "a.pub.network",
+      "jnn-pa.googleapis.com",
+      "static.doubleclick.net"
+    ],
+    "wec_unique_domains": [
+      "csi.gstatic.com",
+      "timesofsandiego.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 12,
+    "wec_cookies": 11,
+    "overlap": 5,
+    "detected_unique": 7,
+    "wec_unique": 6,
+    "overlap_rate": 27.77777777777778,
+    "detected_overlap": 41.66666666666667,
+    "wec_overlap": 45.45454545454545,
+    "coverage_score": 58.333333333333336,
+    "missing_rate": 54.54545454545454,
+    "overlap_cookies": [
+      "_parsely_visitor",
+      "parsely_uuid",
+      "consentUUID",
+      "_parsely_session",
+      "cookies.js_dtest"
+    ],
+    "detected_unique_cookies": [
+      "tk_aip",
+      "newspack-cid",
+      "tk_ai",
+      "_ga_JWS0YGFPV6",
+      "_ga_MVNZTJ74GZ",
+      "_ga",
+      "tk_tc"
+    ],
+    "wec_unique_cookies": [
+      "_ir",
+      "__Secure-ROLLOUT_TOKEN",
+      "VISITOR_PRIVACY_METADATA",
+      "VISITOR_INFO1_LIVE",
+      "YSC",
+      "TESTCOOKIESENABLED"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 9,
+    "wec_storage": 3,
+    "overlap": 3,
+    "detected_unique": 6,
+    "wec_unique": 0,
+    "overlap_rate": 33.33333333333333,
+    "detected_overlap": 33.33333333333333,
+    "wec_overlap": 100.0,
+    "coverage_score": 66.66666666666666,
+    "missing_rate": 0.0,
+    "overlap_storage": [
+      "_sp_local_state",
+      "_sp_user_consent_39944",
+      "_sp_non_keyed_local_state"
+    ],
+    "detected_unique_storage": [
+      "np_reader_1_reader",
+      "np_reader_1__unsynced",
+      "np_reader_1_pageviews",
+      "np_reader_1_article_view_per_month",
+      "np_reader_1_article_view_per_week",
+      "np_reader_1_activity"
+    ],
+    "wec_unique_storage": []
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 60,
+      "earliest_timestamp": 1755525357495,
+      "latest_timestamp": 1755525419898
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 29.629629629629626,
+    "tracking_coverage": 70.37037037037037,
+    "tracking_missing": 20.0,
+    "cookie_overlap": 41.66666666666667,
+    "cookie_coverage": 58.333333333333336,
+    "cookie_missing": 54.54545454545454,
+    "storage_overlap": 33.33333333333333,
+    "storage_coverage": 66.66666666666666,
+    "storage_missing": 0.0,
+    "total_overlap_rate": 34.876543209876544,
+    "total_coverage_rate": 65.12345679012346,
+    "total_missing_rate": 37.272727272727266
+  }
+}

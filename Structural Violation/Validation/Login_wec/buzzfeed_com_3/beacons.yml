@@ -1,0 +1,266 @@
+- url: https://www.google-analytics.com/analytics.js
+  query: null
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:16:34 GMT
+  stack:
+    - fileName: https://www.buzzfeed.com/watch/video/65442
+      source: >-
+        requested from https://www.buzzfeed.com/watch/video/65442 and matched
+        with easyprivacy.txt filter ||google-analytics.com^$third-party
+  occurrances: 1
+- url: https://pixiedust.buzzfeed.com/events
+  query: null
+  filter: '||pixiedust.buzzfeed.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:16:34 GMT
+  stack:
+    - fileName: https://www.buzzfeed.com/watch/video/65442
+      source: >-
+        requested from https://www.buzzfeed.com/watch/video/65442 and matched
+        with easyprivacy.txt filter ||pixiedust.buzzfeed.com^
+  occurrances: 2
+- url: >-
+    https://www.google-analytics.com/j/collect?v=1&_v=j102&aip=1&a=618957278&t=pageview&_s=1&dl=https%3A%2F%2Fwww.buzzfeed.com%2Fwatch%2Fvideo%2F65442&ul=en-gb&dt=We%20Tried%20Changing%20Hair%20Color%20Instantly%20Like%20%22The%20Craft%22&sr=800x600&vp=1680x927&_u=aEBAAEABEAAAACgAI~&jid=1556605826&gjid=854639509&cid=1920724738.1755699395&tid=UA-1740781-1&_gid=964724599.1755699395&_r=1&_slc=1&cd1=bf_videos_ui&z=2055902414
+  query:
+    v: 1
+    _v: j102
+    aip: 1
+    a: 618957278
+    t: pageview
+    _s: 1
+    dl: https://www.buzzfeed.com/watch/video/65442
+    ul: en-gb
+    dt: We Tried Changing Hair Color Instantly Like "The Craft"
+    sr: 800x600
+    vp: 1680x927
+    _u: aEBAAEABEAAAACgAI~
+    jid: 1556605826
+    gjid: 854639509
+    cid: 1920724738.17557
+    tid: UA-1740781-1
+    _gid: 964724599.1755699
+    _r: 1
+    _slc: 1
+    cd1: bf_videos_ui
+    z: 2055902414
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:16:35 GMT
+  stack:
+    - fileName: https://www.buzzfeed.com/watch/video/65442
+      source: >-
+        requested from https://www.buzzfeed.com/watch/video/65442 and matched
+        with easyprivacy.txt filter ||google-analytics.com^$third-party
+  occurrances: 1
+- url: https://www.googletagmanager.com/gtag/js?id=G-LHKZPVTNWC&cx=c&_slc=1
+  query:
+    id: G-LHKZPVTNWC
+    cx: c
+    _slc: 1
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:16:35 GMT
+  stack:
+    - fileName: https://www.buzzfeed.com/watch/video/65442
+      source: >-
+        requested from https://www.buzzfeed.com/watch/video/65442 and matched
+        with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://cdn.cookielaw.org/scripttemplates/202507.1.0/otBannerSdk.js
+  query: null
+  filter: /otBannerSdk.js
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:16:35 GMT
+  stack:
+    - fileName: https://www.buzzfeed.com/watch/video/65442
+      source: >-
+        requested from https://www.buzzfeed.com/watch/video/65442 and matched
+        with fanboy-annoyance.txt filter /otBannerSdk.js
+  occurrances: 1
+- url: >-
+    https://region1.analytics.google.com/g/collect?v=2&tid=G-LHKZPVTNWC&gtm=45je58i1v9165143153za200&_p=1755699395158&_gaz=1&gcd=13l3l3l3l2l1&npa=0&dma=0&tcfd=10000&tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105102050&ul=en-gb&sr=800x600&cid=1920724738.1755699395&_ng=1&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=&_eu=ABAI&_s=1&dl=https%3A%2F%2Fwww.buzzfeed.com%2Fwatch%2Fvideo%2F65442&dt=We%20Tried%20Changing%20Hair%20Color%20Instantly%20Like%20%22The%20Craft%22&sid=1755699395&sct=1&seg=0&_tu=wAQ&en=page_view&_fv=1&_ss=1&_ee=1&ep.ua_dimension_1=bf_videos_ui&tfd=1757
+  query:
+    v: 2
+    tid: G-LHKZPVTNWC
+    gtm: 45je58i1v9165143153za200
+    _p: 1755699395158
+    _gaz: 1
+    gcd: 13l3l3l3l2l1
+    npa: 0
+    dma: 0
+    tcfd: 10000
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105102050
+    ul: en-gb
+    sr: 800x600
+    cid: 1920724738.17557
+    _ng: 1
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: ''
+    _eu: ABAI
+    _s: 1
+    dl: https://www.buzzfeed.com/watch/video/65442
+    dt: We Tried Changing Hair Color Instantly Like "The Craft"
+    sid: 1755699395
+    sct: 1
+    seg: 0
+    _tu: wAQ
+    en: page_view
+    _fv: 1
+    _ss: 1
+    _ee: 1
+    ep.ua_dimension_1: bf_videos_ui
+    tfd: 1757
+  filter: '||analytics.google.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:16:35 GMT
+  stack:
+    - fileName: https://www.buzzfeed.com/watch/video/65442
+      source: >-
+        requested from https://www.buzzfeed.com/watch/video/65442 and matched
+        with easyprivacy.txt filter ||analytics.google.com^$third-party
+  occurrances: 1
+- url: >-
+    https://stats.g.doubleclick.net/g/collect?v=2&_ng=1&tid=G-LHKZPVTNWC&cid=1920724738.1755699395&gtm=45je58i1v9165143153za200&aip=1&dma=0&gcd=13l3l3l3l2l1&npa=0&frm=0&tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105102050
+  query:
+    v: 2
+    _ng: 1
+    tid: G-LHKZPVTNWC
+    cid: 1920724738.17557
+    gtm: 45je58i1v9165143153za200
+    aip: 1
+    dma: 0
+    gcd: 13l3l3l3l2l1
+    npa: 0
+    frm: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105102050
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:16:35 GMT
+  stack:
+    - fileName: https://www.buzzfeed.com/watch/video/65442
+      source: >-
+        requested from https://www.buzzfeed.com/watch/video/65442 and matched
+        with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://www.youtube.com/api/stats/qoe?fmt=134&cpn=Ib0dJAsCd1xNWUgG&el=embedded&ns=yt&fexp=v1%2C24004644%2C27005591%2C53408%2C34656%2C106030%2C18644%2C14869%2C75925%2C26895%2C1844%2C7408%2C3479%2C12458%2C572%2C6258%2C16948%2C15179%2C2%2C20220%2C31598%2C27594%2C5345%2C700%2C64%2C4324%2C2314%2C3082%2C5385%2C16586%2C2381%2C1863%2C3131%2C1098%2C2130%2C1176%2C868%2C1059%2C7110%2C2164%2C1373%2C2380%2C1982%2C229%2C226%2C629%2C336%2C3374%2C4856%2C738%2C3189%2C801%2C567%2C596%2C586%2C530%2C1823%2C2%2C417%2C1582%2C222%2C1066%2C65%2C2038%2C1496&cl=795142196&seq=1&docid=My05O0qE6C4&ei=w9ilaOP7LP2Jp-oPj_u3kQc&event=streamingstats&plid=AAY8zJ7RBTt2gwvc&cbr=Chrome&cbrver=126.0.6478.126&c=WEB_EMBEDDED_PLAYER&cver=1.20250817.00.00&cplayer=UNIPLAYER&cos=X11&cplatform=DESKTOP&vps=0.000:N,0.012:B,0.172:B,0.172:B&cat=streaming&cmt=0.012:0.000,0.172:0.000&vfs=0.172:134:134::r&view=0.172:944:531&bwe=0.172:625869&bat=0.172:0.67:1&vis=0.172:0&bh=0.172:0.000&qclc=ChBJYjBkSkFzQ2QxeE5XVWdHEAE
+  query:
+    fmt: 134
+    cpn: Ib0dJAsCd1xNWUgG
+    el: embedded
+    ns: yt
+    fexp: >-
+      v1,24004644,27005591,53408,34656,106030,18644,14869,75925,26895,1844,7408,3479,12458,572,6258,16948,15179,2,20220,31598,27594,5345,700,64,4324,2314,3082,5385,16586,2381,1863,3131,1098,2130,1176,868,1059,7110,2164,1373,2380,1982,229,226,629,336,3374,4856,738,3189,801,567,596,586,530,1823,2,417,1582,222,1066,65,2038,1496
+    cl: 795142196
+    seq: 1
+    docid: My05O0qE6C4
+    ei: w9ilaOP7LP2Jp-oPj_u3kQc
+    event: streamingstats
+    plid: AAY8zJ7RBTt2gwvc
+    cbr: Chrome
+    cbrver: 126.0.6478.126
+    c: WEB_EMBEDDED_PLAYER
+    cver: 1.20250817.00.00
+    cplayer: UNIPLAYER
+    cos: X11
+    cplatform: DESKTOP
+    vps: 0.000:N,0.012:B,0.172:B,0.172:B
+    cat: streaming
+    cmt: 0.012:0.000,0.172:0.000
+    vfs: 0.172:134:134::r
+    view: 0.172:944:531
+    bwe: 0.172:625869
+    bat: 0.172:0.67:1
+    vis: 0.172:0
+    bh: 0.172:0.000
+    qclc: ChBJYjBkSkFzQ2QxeE5XVWdHEAE
+  filter: '||youtube.com/api/stats/qoe?'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:16:36 GMT
+  stack:
+    - fileName: >-
+        https://www.youtube.com/embed/My05O0qE6C4?autoplay=1&cc_load_policy=0&controls=1&disablekb=0&enablejsapi=1&fs=1&hl=en&iv_load_policy=1&loop=0&modestbranding=0&playsinline=1&rel=0&showinfo=0&embed_config=%7B%22adsConfig%22%3A%7B%22nonPersonalizedAd%22%3Atrue%7D%7D&origin=https%3A%2F%2Fwww.buzzfeed.com&widgetid=1&forigin=https%3A%2F%2Fwww.buzzfeed.com%2Fwatch%2Fvideo%2F65442&aoriginsup=1&vf=6
+      source: >-
+        requested from
+        https://www.youtube.com/embed/My05O0qE6C4?autoplay=1&cc_load_policy=0&controls=1&disablekb=0&enablejsapi=1&fs=1&hl=en&iv_load_policy=1&loop=0&modestbranding=0&playsinline=1&rel=0&showinfo=0&embed_config=%7B%22adsConfig%22%3A%7B%22nonPersonalizedAd%22%3Atrue%7D%7D&origin=https%3A%2F%2Fwww.buzzfeed.com&widgetid=1&forigin=https%3A%2F%2Fwww.buzzfeed.com%2Fwatch%2Fvideo%2F65442&aoriginsup=1&vf=6
+        and matched with easyprivacy.txt filter ||youtube.com/api/stats/qoe?
+  occurrances: 1
+- url: https://www.youtube.com/generate_204?U7IojQ
+  query:
+    U7IojQ: null
+  filter: /generate_204?$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:16:36 GMT
+  stack:
+    - fileName: >-
+        https://www.youtube.com/embed/My05O0qE6C4?autoplay=1&cc_load_policy=0&controls=1&disablekb=0&enablejsapi=1&fs=1&hl=en&iv_load_policy=1&loop=0&modestbranding=0&playsinline=1&rel=0&showinfo=0&embed_config=%7B%22adsConfig%22%3A%7B%22nonPersonalizedAd%22%3Atrue%7D%7D&origin=https%3A%2F%2Fwww.buzzfeed.com&widgetid=1&forigin=https%3A%2F%2Fwww.buzzfeed.com%2Fwatch%2Fvideo%2F65442&aoriginsup=1&vf=6
+      source: >-
+        requested from
+        https://www.youtube.com/embed/My05O0qE6C4?autoplay=1&cc_load_policy=0&controls=1&disablekb=0&enablejsapi=1&fs=1&hl=en&iv_load_policy=1&loop=0&modestbranding=0&playsinline=1&rel=0&showinfo=0&embed_config=%7B%22adsConfig%22%3A%7B%22nonPersonalizedAd%22%3Atrue%7D%7D&origin=https%3A%2F%2Fwww.buzzfeed.com&widgetid=1&forigin=https%3A%2F%2Fwww.buzzfeed.com%2Fwatch%2Fvideo%2F65442&aoriginsup=1&vf=6
+        and matched with easyprivacy.txt filter /generate_204?$image
+  occurrances: 1
+- url: https://play.google.com/log?hasfast=true&authuser=0&format=json
+  query:
+    hasfast: true
+    authuser: 0
+    format: json
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:16:36 GMT
+  stack:
+    - fileName: >-
+        https://www.youtube.com/embed/My05O0qE6C4?autoplay=1&cc_load_policy=0&controls=1&disablekb=0&enablejsapi=1&fs=1&hl=en&iv_load_policy=1&loop=0&modestbranding=0&playsinline=1&rel=0&showinfo=0&embed_config=%7B%22adsConfig%22%3A%7B%22nonPersonalizedAd%22%3Atrue%7D%7D&origin=https%3A%2F%2Fwww.buzzfeed.com&widgetid=1&forigin=https%3A%2F%2Fwww.buzzfeed.com%2Fwatch%2Fvideo%2F65442&aoriginsup=1&vf=6
+      source: >-
+        requested from
+        https://www.youtube.com/embed/My05O0qE6C4?autoplay=1&cc_load_policy=0&controls=1&disablekb=0&enablejsapi=1&fs=1&hl=en&iv_load_policy=1&loop=0&modestbranding=0&playsinline=1&rel=0&showinfo=0&embed_config=%7B%22adsConfig%22%3A%7B%22nonPersonalizedAd%22%3Atrue%7D%7D&origin=https%3A%2F%2Fwww.buzzfeed.com&widgetid=1&forigin=https%3A%2F%2Fwww.buzzfeed.com%2Fwatch%2Fvideo%2F65442&aoriginsup=1&vf=6
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: https://www.youtube.com/youtubei/v1/log_event?alt=json
+  query:
+    alt: json
+  filter: '||youtube.com/youtubei/v1/log_event?'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:16:36 GMT
+  stack:
+    - fileName: >-
+        https://www.youtube.com/embed/My05O0qE6C4?autoplay=1&cc_load_policy=0&controls=1&disablekb=0&enablejsapi=1&fs=1&hl=en&iv_load_policy=1&loop=0&modestbranding=0&playsinline=1&rel=0&showinfo=0&embed_config=%7B%22adsConfig%22%3A%7B%22nonPersonalizedAd%22%3Atrue%7D%7D&origin=https%3A%2F%2Fwww.buzzfeed.com&widgetid=1&forigin=https%3A%2F%2Fwww.buzzfeed.com%2Fwatch%2Fvideo%2F65442&aoriginsup=1&vf=6
+      source: >-
+        requested from
+        https://www.youtube.com/embed/My05O0qE6C4?autoplay=1&cc_load_policy=0&controls=1&disablekb=0&enablejsapi=1&fs=1&hl=en&iv_load_policy=1&loop=0&modestbranding=0&playsinline=1&rel=0&showinfo=0&embed_config=%7B%22adsConfig%22%3A%7B%22nonPersonalizedAd%22%3Atrue%7D%7D&origin=https%3A%2F%2Fwww.buzzfeed.com&widgetid=1&forigin=https%3A%2F%2Fwww.buzzfeed.com%2Fwatch%2Fvideo%2F65442&aoriginsup=1&vf=6
+        and matched with easyprivacy.txt filter
+        ||youtube.com/youtubei/v1/log_event?
+  occurrances: 2
+- url: >-
+    https://www.youtube.com/ptracking?html5=1&video_id=My05O0qE6C4&cpn=Ib0dJAsCd1xNWUgG&ei=w9ilaOP7LP2Jp-oPj_u3kQc&ptk=youtube_single&oid=OdLR6oB9TBelPRzH4-GsgA&ptchn=ay_OLhWtf9iklq8zg_or0g&pltype=content
+  query:
+    html5: 1
+    video_id: My05O0qE6C4
+    cpn: Ib0dJAsCd1xNWUgG
+    ei: w9ilaOP7LP2Jp-oPj_u3kQc
+    ptk: youtube_single
+    oid: OdLR6oB9TBelPRzH4-GsgA
+    ptchn: ay_OLhWtf9iklq8zg_or0g
+    pltype: content
+  filter: '||youtube.com/ptracking?'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:16:37 GMT
+  stack:
+    - fileName: >-
+        https://www.youtube.com/embed/My05O0qE6C4?autoplay=1&cc_load_policy=0&controls=1&disablekb=0&enablejsapi=1&fs=1&hl=en&iv_load_policy=1&loop=0&modestbranding=0&playsinline=1&rel=0&showinfo=0&embed_config=%7B%22adsConfig%22%3A%7B%22nonPersonalizedAd%22%3Atrue%7D%7D&origin=https%3A%2F%2Fwww.buzzfeed.com&widgetid=1&forigin=https%3A%2F%2Fwww.buzzfeed.com%2Fwatch%2Fvideo%2F65442&aoriginsup=1&vf=6
+      source: >-
+        requested from
+        https://www.youtube.com/embed/My05O0qE6C4?autoplay=1&cc_load_policy=0&controls=1&disablekb=0&enablejsapi=1&fs=1&hl=en&iv_load_policy=1&loop=0&modestbranding=0&playsinline=1&rel=0&showinfo=0&embed_config=%7B%22adsConfig%22%3A%7B%22nonPersonalizedAd%22%3Atrue%7D%7D&origin=https%3A%2F%2Fwww.buzzfeed.com&widgetid=1&forigin=https%3A%2F%2Fwww.buzzfeed.com%2Fwatch%2Fvideo%2F65442&aoriginsup=1&vf=6
+        and matched with easyprivacy.txt filter ||youtube.com/ptracking?
+  occurrances: 1

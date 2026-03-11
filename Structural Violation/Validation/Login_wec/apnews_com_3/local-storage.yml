@@ -1,0 +1,968 @@
+https://apnews.com:
+  iiq:
+    value:
+      pcid: 4ea05f8f-b1a9-44d7-9df3-670400e54ab7
+      pcidDate: 1755698497690
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 118569
+          lineNumber: 2
+          fileName: https://s.ntv.io/serve/load.js
+          functionName: a.setItem
+          source: '    at a.setItem (https://s.ntv.io/serve/load.js:2:118569)'
+        - columnNumber: 118973
+          lineNumber: 2
+          fileName: https://s.ntv.io/serve/load.js
+          functionName: Object.setItem
+          source: '    at Object.setItem (https://s.ntv.io/serve/load.js:2:118973)'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  pageType:
+    value: Video
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 144398
+          lineNumber: 2
+          fileName: >-
+            https://assets.apnews.com/resource/00000188-2a81-d28a-a1fd-7bfb6ccb0000/styles/default/All.min.b0b1cd6198633997098da0b67bf12646.gz.js
+          source: '    at https://assets.apnews.com/resource/00000188-2a81-d28a-a1fd-7bfb6ccb0000/styles/default/All.min.b0b1cd6198633997098da0b67bf12646.gz.js:2:144398'
+        - columnNumber: 319390
+          lineNumber: 2
+          fileName: >-
+            https://assets.apnews.com/resource/00000188-2a81-d28a-a1fd-7bfb6ccb0000/styles/default/All.min.b0b1cd6198633997098da0b67bf12646.gz.js
+          source: '    at https://assets.apnews.com/resource/00000188-2a81-d28a-a1fd-7bfb6ccb0000/styles/default/All.min.b0b1cd6198633997098da0b67bf12646.gz.js:2:319390'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  vf.analytics.section:
+    value: 00000000-0000-4000-8000-3caf4df03307
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 8306
+          lineNumber: 1
+          fileName: https://cdn.viafoura.net/entry/index.js
+          source: '    at https://cdn.viafoura.net/entry/index.js:1:8306'
+        - columnNumber: 8319
+          lineNumber: 1
+          fileName: https://cdn.viafoura.net/entry/index.js
+          functionName: L
+          source: '    at L (https://cdn.viafoura.net/entry/index.js:1:8319)'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  id5id_exp:
+    value: Tue, 18 Nov 2025 14:01:39 GMT
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 114104
+          lineNumber: 1
+          fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+          source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114104'
+        - columnNumber: 113448
+          lineNumber: 1
+          fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+          functionName: i
+          source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  permutive-consent:
+    value:
+      opt_in: false
+      token: ''
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 86361
+          lineNumber: 1
+          fileName: >-
+            https://507b28fb-2ef1-4c34-8bda-ba32030bb199.edge.permutive.app/507b28fb-2ef1-4c34-8bda-ba32030bb199-web.js
+          functionName: c.put
+          source: '    at c.put (https://507b28fb-2ef1-4c34-8bda-ba32030bb199.edge.permutive.app/507b28fb-2ef1-4c34-8bda-ba32030bb199-web.js:1:86361)'
+        - columnNumber: 209675
+          lineNumber: 1
+          fileName: >-
+            https://507b28fb-2ef1-4c34-8bda-ba32030bb199.edge.permutive.app/507b28fb-2ef1-4c34-8bda-ba32030bb199-web.js
+          source: '    at https://507b28fb-2ef1-4c34-8bda-ba32030bb199.edge.permutive.app/507b28fb-2ef1-4c34-8bda-ba32030bb199-web.js:1:209675'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  _vf_bootstrap:
+    value:
+      user:
+        id: 0
+        uuid: 00000000-0000-4000-8000-000000000000
+        type: user
+        subscriber_count: 0
+        comments_made: 0
+        plain_comments_made: 0
+        picture_comments_made: 0
+        video_comments_made: 0
+        comments_received: 0
+        likes_made: 0
+        likes_received: 0
+        dislikes_made: 0
+        dislikes_received: 0
+        rating: 0
+        date_created: 0
+        badge_trusted: 0
+        social_login_provider: ''
+        social_login_id: ''
+        rank_overall: 0
+        rank_likes_made: 0
+        rank_likes_received: 0
+        rank_subscriber_count: 0
+        rank_comments_made: 0
+        rank_comments_received: 0
+        subscribed: false
+        name: Guest
+        processing_status: completed
+        user_privilege: guest
+        username_moderation_status: none
+        avatar_moderation_status: none
+        email_verification_status: none
+      settings:
+        pixel_threshold_standalone: 0
+        badging_connected_display: 1
+        comment_max_length: 1800
+        trending_conversations_ad_integration: none
+        pixel_threshold_conversations: 0
+        badging_connected_tag: Insightful
+        walls_use_vf_auth: 1
+        authprovider_oauth2_key: viafoura
+        authprovider_google_enabled: 0
+        livestories_content_max_length: 1800
+        badging_engaged_days: 30
+        authprovider_oauth2_display_name: OAuth 2.0
+        promo_interval_conversations: 6
+        livecommenting_switch_date: 0
+        authprovider_linkedin_key: s14idl50chtv
+        enable_sharebar: 0
+        badging_active_days: 7
+        akismet_auto_checking: 0
+        badging_engaged_likesmade: 100
+        badging_trusted_display: 1
+        enable_comment_video: 0
+        enable_username_premoderation: 0
+        disable_cookie_avatars: 1
+        enable_comment_images: 1
+        version: 339
+        site_ad_id: ''
+        sharebar_networks_desktop:
+          - facebook
+          - twitter
+          - google-plus
+          - email
+          - linkedin
+          - pinterest
+          - reddit
+          - stumbleupon
+          - link
+        enable_replies_by_default: 0
+        badging_authoritative_days: 90
+        liveblog_ad_integration: none
+        show_more_character_limit: 500
+        enable_email_verification: 0
+        moderation_smartmod_enabled: 1
+        enable_reporting_reasons: 1
+        first_promo_position_conversations: 1
+        premoderate_text_comments: 0
+        authprovider_gigya_poll: 0
+        enable_top_comments_scoring: 0
+        feedback_survey_sdk_url: ''
+        badging_authoritative_tag: Respected
+        reporting_reasons_terms_service_enabled: 0
+        comment_thread_replies: 2
+        minimum_ios_sdk_version: 0.0.10
+        enable_avatar_premoderation: 0
+        reporting_reasons_enable_user_disagree: 0
+        livestories_enable_content_editing: 0
+        enable_user_comment_editing: 1
+        badging_active_commentsmade: 1
+        authprovider_janrain_full_name_display: 0
+        walls_url_locations: ''
+        standalone_ad_integration_alternative: none
+        client_opt_in_url: ''
+        legacy_comments_readonly: 0
+        livechat_message_max_length: 240
+        viafoura_branding: 1
+        walls_warn_num_posts_remaining_reg: 1
+        enable_livechat: 0
+        sharebar_networks_mobile:
+          - facebook
+          - twitter
+          - google-plus
+          - whatsapp
+          - email
+          - linkedin
+          - pinterest
+          - reddit
+          - stumbleupon
+          - link
+        livestories_smartmod_enabled: 1
+        enable_reporting_reasons_custom_1: 0
+        feedback_survey_sdk_enabled: 0
+        enable_reporting_reasons_custom_2: 0
+        livestories_enable_content_premoderation: 0
+        authprovider_janrain_enabled: 0
+        commenting_sort: newest
+        walls_min_num_comments: 2
+        show_ads_on_empty_widget: 1
+        enable_realtime: 1
+        minimum_android_sdk_version: 0.0.10
+        require_user_authentication_to_vote: 0
+        top_comment_enable_reply_previews: 0
+        badging_engaged_tag: Attentive
+        enable_recaptcha: 1
+        authprovider_custom_cookie_name: blaize_session
+        sdk_enabled: 0
+        authprovider_twitter_enabled: 0
+        feedback_survey_web_url: ''
+        enable_google_analytics: 1
+        badging_trusted_tag: Trusted
+        premoderate_media_content: 0
+        ingest_tracking_throttle: 100
+        enable_tray_trending_articles: 1
+        reporting_reasons_custom_1_name: ''
+        conversation_starter_site_ad_id_2: ''
+        enable_ratings_reviews_for_this_site: 1
+        enable_top_comments_filtering: 0
+        require_user_authentication_to_see_results: 1
+        authprovider_oauth_enabled: 0
+        badging_authoritative_display: 1
+        authprovider_loginradius_app_name: ''
+        authprovider_linkedin_enabled: 0
+        ad_integration_alternative: none
+        reporting_reasons_custom_2_name: ''
+        disable_comments_after_a_time: 0
+        enable_commenting: 1
+        livechat_smartmod_perspective_enabled: 0
+        pixel_threshold_trending_carousel: 0
+        walls_reset_days: 30
+        badging_active_display: 1
+        authprovider_windowslive_enabled: 0
+        authprovider_janrain_endpoint: '0'
+        authprovider_google_client_id: ''
+        poool_app_id: ''
+        enable_tray_notifications: 1
+        trending_conversations_site_ad_id_2: ''
+        authprovider_windowslive_client_id: 00000000480BD940
+        enable_anonymous_comments: 0
+        enable_dislikes: 1
+        authprovider_backplane_v1_2_enabled: 0
+        site_ad_id_2: ''
+        trending_conversations_site_ad_id: ''
+        badging_active_tag: Active
+        sharebar_site_name: ''
+        standalone_ad_integration: none
+        enable_integrated_loginradius: 0
+        tcf_api_cmp_integration: 0
+        livecomments_smartmod_enabled: 1
+        enable_ads: 0
+        enable_push_notifications: 0
+        badging_connected_days: 30
+        review_sort: newest
+        badging_moderator_tag: Mod
+        reporting_reasons_custom_1_description: ''
+        sharebar_twitter_hashtag: ''
+        standalone_site_ad_id_2: ''
+        enable_comment_sorting: 1
+        reporting_reasons_custom_2_description: ''
+        authprovider_header_value1: '0'
+        authprovider_header_value2: '0'
+        internal_link_decorator: >-
+          utm_source=viafoura&amp;utm_medium=VIAFOURA_PRODUCT&amp;utm_content=VIAFOURA_FEATURE
+        badging_connected_repliesmade: 150
+        walls_target_reg_users: 0
+        authprovider_facebook_enabled: 0
+        enable_livequestions_for_this_site: 0
+        enable_muting: 1
+        user_comment_edit_timeout: '300'
+        comment_preview_length_by_line: 5
+        enable_page_rating: 1
+        sharebar_protocol: 'http:'
+        authprovider_apple_enabled: 0
+        walls_lookback_days: 30
+        badging_engaged_commentsmade: 150
+        enable_ads_replies: 0
+        badging_engaged_display: 1
+        authprovider_header_key2: '0'
+        client_notification_image: []
+        authprovider_header_key1: '0'
+        promo_interval_replies_conversations: 6
+        authprovider_twitter_key: FZfXQhOXrbn2qIpZ1wffDQ
+        walls_target_anon_users: 1
+        disable_widget_logins: 1
+        badging_moderator_display: 1
+        disable_cookie_displayname: 1
+        live_questions_smartmod_enabled: 1
+        livestories_enable_content_removal: 0
+        enable_custom_badge_sort: 0
+        enable_livestories: 0
+        enable_ingest_tracking: 1
+        enable_polls_for_this_site: 1
+        badging_authoritative_repliesreceived: 20
+        authprovider_backplane_v2_enabled: 0
+        disable_email_notifications: 0
+        standalone_site_ad_id: ''
+        liveblog_site_ad_id_2: ''
+        livestories_content_editing_duration: '300'
+        authprovider_yahoo_key: >-
+          dj0yJmk9aXZWYThFOFJHWWoyJmQ9WVdrOVlXRXhUazF0Tm1zbWNHbzlNVGcxTURjNE56azJNZy0tJnM9Y29uc3VtZXJzZWNyZXQmeD0wOQ--
+        smartmod_perspective_enabled: 0
+        authprovider_oauth2_enabled: 0
+        enable_site_sections: 0
+        livechat_smartmod_enabled: 0
+        conversation_starter_site_ad_id: ''
+        trending_conversations_ad_integration_alternative: none
+        ab_test_names: ''
+        ad_integration: none
+        authprovider_loginradius_api_key: ''
+        walls_num_post_to_wall_reg: 10
+        reporting_reasons_community_guidelines_enabled: 0
+        ratings_reviews_smartmod_enabled: 1
+        enable_comments_trending_articles: 0
+        reporting_reasons_community_guidelines_url: ''
+        authprovider_backplane_v1_2_client_id: ''
+        authprovider_yahoo_enabled: 0
+        recaptcha_site_key: ''
+        enable_livecommenting: 0
+        badging_authoritative_likesreceived: 180
+        mute_limit: 100
+        enable_poool_integration: 0
+        liveblog_site_ad_id: ''
+        conversation_starter_ad_integration: none
+        pixel_threshold_liveblogs: 0
+        authprovider_oauth_key: viafoura
+        authprovider_facebook_client_id: '261534180557793'
+        sharebar_twitter_related: ''
+        authprovider_viafoura_enabled: 1
+        conversation_starter_ad_integration_alternative: none
+        lang: en
+        authprovider_oidc_enabled: 0
+        reporting_reasons_terms_service_url: ''
+        authprovider_oauth_display_name: OAuth
+        enable_ab_testing: 0
+        pixel_threshold_conversation_starter: 0
+        liveblog_ad_integration_alternative: none
+        time_zone: '-05US/Eastern'
+        authprovider_loginradius_enabled: 0
+        feedback_survey_web_enabled: 0
+        livechat_enable_content_premoderation: 0
+        enable_user_comment_remove: 1
+        enable_internal_link_decorator: 0
+        sharebar_twitter_via: ''
+        defaults_version: 375
+        site_id: 66723624530695
+        site_uuid: 00000000-0000-4000-8000-3caf4df03307
+        site_group_id: 272960497825727
+        site_group_uuid: 00000000-0000-4000-8000-f8419182b7bf
+        section_id: 66723624530695
+        server_time: 1755698496
+        daylightSavings: 1
+      sectionTree:
+        section_id: 66723624530695
+        name: root
+        description: Whole site
+        vector_clock: 0
+        processing_status: 1
+        ancestors: []
+        descendants: []
+        parent_section_id: false
+        parent_section_name: null
+      dataTime: 1755698497167
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 46786
+          lineNumber: 1
+          fileName: https://cdn.viafoura.net/entry/index.js
+          functionName: t
+          source: '    at t (https://cdn.viafoura.net/entry/index.js:1:46786)'
+        - columnNumber: 43742
+          lineNumber: 1
+          fileName: https://cdn.viafoura.net/entry/index.js
+          functionName: async
+          source: '    at async https://cdn.viafoura.net/entry/index.js:1:43742'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  vf.analytics.bc.id:
+    value: 022e3bfa-5952-47d5-968d-550f3d4e8582
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 37114
+          lineNumber: 1
+          fileName: https://cdn.viafoura.net/entry/index.js
+          source: '    at https://cdn.viafoura.net/entry/index.js:1:37114'
+        - columnNumber: 34199
+          lineNumber: 1
+          fileName: https://cdn.viafoura.net/entry/index.js
+          functionName: ot
+          source: '    at ot (https://cdn.viafoura.net/entry/index.js:1:34199)'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  _aQS02MkZDMTY2OUVDRDMxRTI4MjE4MjlFQjQtMQ:
+    value:
+      lgk: []
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 15111
+          lineNumber: 1
+          fileName: >-
+            https://kidpowers.com/bundles/bb03d3f/a00151298_1fa75cdf984da956d22a7806c18cf6.v1.js
+          functionName: un
+          source: '    at un (https://kidpowers.com/bundles/bb03d3f/a00151298_1fa75cdf984da956d22a7806c18cf6.v1.js:1:15111)'
+        - columnNumber: 15864
+          lineNumber: 1
+          fileName: >-
+            https://kidpowers.com/bundles/bb03d3f/a00151298_1fa75cdf984da956d22a7806c18cf6.v1.js
+          functionName: t.set
+          source: '    at t.set (https://kidpowers.com/bundles/bb03d3f/a00151298_1fa75cdf984da956d22a7806c18cf6.v1.js:1:15864)'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  id5id:
+    value: >-
+      %7B%22created_at%22%3A%222025-08-20T14%3A01%3A38.96867355Z%22%2C%22id5_consent%22%3Afalse%2C%22original_uid%22%3A%220%22%2C%22universal_uid%22%3A%220%22%2C%22link_type%22%3A0%2C%22cascade_needed%22%3Afalse%2C%22privacy%22%3A%7B%22jurisdiction%22%3A%22gdpr%22%2C%22id5_consent%22%3Afalse%7D%2C%22ext%22%3A%7B%22linkType%22%3A0%2C%22pba%22%3A%22ZcnDfdQD6F%2FW%2B7zzl2qSL1MbjtfBB37FaBynN65MBIGFgCiASfIBKoON%2FwmoAjpO%22%7D%2C%22ids%22%3A%7B%22id5id%22%3A%7B%22eid%22%3A%7B%22source%22%3A%22id5-sync.com%22%2C%22uids%22%3A%5B%7B%22id%22%3A%220%22%2C%22atype%22%3A1%2C%22ext%22%3A%7B%22linkType%22%3A0%2C%22pba%22%3A%22ZcnDfdQD6F%2FW%2B7zzl2qSL1MbjtfBB37FaBynN65MBIGFgCiASfIBKoON%2FwmoAjpO%22%7D%7D%5D%7D%7D%7D%7D
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 114104
+          lineNumber: 1
+          fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+          source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114104'
+        - columnNumber: 113448
+          lineNumber: 1
+          fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+          functionName: i
+          source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  os_pageViews:
+    value: 1
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 80370
+          lineNumber: 1
+          fileName: >-
+            https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.es6.js?v=160502
+          functionName: uo
+          source: '    at uo (https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.es6.js?v=160502:1:80370)'
+        - columnNumber: 81
+          lineNumber: 2
+          fileName: >-
+            https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.es6.js?v=160502
+          functionName: po
+          source: '    at po (https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.es6.js?v=160502:2:81)'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  jwplayer.bandwidthEstimate:
+    value: 52711867.2144169
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 13865
+          lineNumber: 10
+          fileName: https://cdn.jwplayer.com/libraries/50SWS5j1.js
+          functionName: T.<anonymous>
+          source: '    at T.<anonymous> (https://cdn.jwplayer.com/libraries/50SWS5j1.js:10:13865)'
+        - columnNumber: 50658
+          lineNumber: 10
+          fileName: https://cdn.jwplayer.com/libraries/50SWS5j1.js
+          functionName: o
+          source: '    at o (https://cdn.jwplayer.com/libraries/50SWS5j1.js:10:50658)'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  IH_LGCL_TS:
+    value: Wed, 27 Aug 2025 14:01:37 GMT
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 114104
+          lineNumber: 1
+          fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+          source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114104'
+        - columnNumber: 113448
+          lineNumber: 1
+          fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+          functionName: i
+          source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  vf.analytics.us:
+    value:
+      vts:
+        - 1755698496
+      pvs:
+        - t: 1755698496
+          v: 1
+      tics: []
+      toss: []
+      lmcs: []
+      l_cld: []
+      l_cpr: []
+      l_cs: []
+      l_oc: []
+      l_vp: []
+      l_tf: []
+      n_cc: 0
+      vct: 1755698496
+      vpt: 1755698496
+      r: 0
+      f: 1
+      v: 1
+      rtic: 0
+      rtos: 0
+      rlmc: 0
+      n_roc: 0
+      n_rcs: 0
+      n_rtf: 0
+      n_rvp: 0
+      n_rcld: 0
+      n_rcpr: 0
+      isAE: false
+      isAS: false
+      isCU: false
+      isUGC: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 304760
+          lineNumber: 3
+          fileName: https://cdn.viafoura.net/vf-v2.js
+          functionName: I
+          source: '    at I (https://cdn.viafoura.net/vf-v2.js:3:304760)'
+        - columnNumber: 262218
+          lineNumber: 3
+          fileName: https://cdn.viafoura.net/vf-v2.js
+          functionName: Lt.track
+          source: '    at Lt.track (https://cdn.viafoura.net/vf-v2.js:3:262218)'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  _vf_skeleton_view_analytics:
+    value:
+      domain: apnews.com
+      siteUuid: 00000000-0000-4000-8000-3caf4df03307
+      pageViews: 1
+      outgoing: 10
+      sessionStart: 1755698496
+      isRecirculation: false
+      uniqueId: 4167369b-3a34-467a-9d88-d9044a769b0c
+      firstVisit: 1755698496
+      previousVisit: 1755698496
+      currentVisit: 1755698496
+      visitCount: 1
+      referrerStart: 1755698496
+      refVisitCount: 1
+      ref:
+        medium: direct
+        source: ''
+        sharer_uuid: ''
+        terms: ''
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 38801
+          lineNumber: 1
+          fileName: https://cdn.viafoura.net/entry/index.js
+          source: '    at https://cdn.viafoura.net/entry/index.js:1:38801'
+        - columnNumber: 38979
+          lineNumber: 1
+          fileName: https://cdn.viafoura.net/entry/index.js
+          functionName: Pt
+          source: '    at Pt (https://cdn.viafoura.net/entry/index.js:1:38979)'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  ntv_tapi:
+    value: ''
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 118569
+          lineNumber: 2
+          fileName: https://s.ntv.io/serve/load.js
+          functionName: a.setItem
+          source: '    at a.setItem (https://s.ntv.io/serve/load.js:2:118569)'
+        - columnNumber: 118973
+          lineNumber: 2
+          fileName: https://s.ntv.io/serve/load.js
+          functionName: Object.setItem
+          source: '    at Object.setItem (https://s.ntv.io/serve/load.js:2:118973)'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  vf.analytics.ppid:
+    value: d2799c43857305acd968472d3b8ebd4e400707b18ff1c60bc758791587e4c1dc
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 36399
+          lineNumber: 1
+          fileName: https://cdn.viafoura.net/entry/index.js
+          source: '    at https://cdn.viafoura.net/entry/index.js:1:36399'
+        - columnNumber: 36424
+          lineNumber: 1
+          fileName: https://cdn.viafoura.net/entry/index.js
+          source: '    at https://cdn.viafoura.net/entry/index.js:1:36424'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  vf.analytics.up:
+    value: guest
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 252269
+          lineNumber: 3
+          fileName: https://cdn.viafoura.net/vf-v2.js
+          source: '    at https://cdn.viafoura.net/vf-v2.js:3:252269'
+        - columnNumber: 252293
+          lineNumber: 3
+          fileName: https://cdn.viafoura.net/vf-v2.js
+          functionName: Ot
+          source: '    at Ot (https://cdn.viafoura.net/vf-v2.js:3:252293)'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  _iiq_fdata:
+    value:
+      pcid: 4ea05f8f-b1a9-44d7-9df3-670400e54ab7
+      pcidDate: 1755698497690
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 4537
+          lineNumber: 1
+          fileName: >-
+            https://agent.intentiq.com/Agent/GA/UniversalID-Sync/IIQUniversalID-sync.js
+          functionName: IntentIqSyncObject.storeData
+          source: '    at IntentIqSyncObject.storeData (https://agent.intentiq.com/Agent/GA/UniversalID-Sync/IIQUniversalID-sync.js:1:4537)'
+        - columnNumber: 3724
+          lineNumber: 1
+          fileName: >-
+            https://agent.intentiq.com/Agent/GA/UniversalID-Sync/IIQUniversalID-sync.js
+          functionName: IntentIqSyncObject.loadOrCreateFirstPartyData
+          source: '    at IntentIqSyncObject.loadOrCreateFirstPartyData (https://agent.intentiq.com/Agent/GA/UniversalID-Sync/IIQUniversalID-sync.js:1:3724)'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  vf.analytics.tcdata:
+    value:
+      gdprApplies: true
+      tcString: >-
+        CQWcqAAQWcqAAAcABBENB4FwAAAAAAAAACiQAAAAAAGBINYAC4AKAAqABwADwAIIAXgBqADwAJgAVQA3gB-AEJAIYAiQBHACaAFaAMAAYcAygDLAGyAOeAdwB3wD2APiAfYB-gEAAIpARcBGICNAI5ASIBJYCfgKDAVABVwC5gF6AMUAaIA2gBuADiAHtAQ7Aj0CRQE7AKHAUeApEBTYC2AFyALsAXeAvMBhsDIwMkAZOAy4BmYDOYGrgayA2MBtADbwG5gN1AcmA5cB44D4wH_AQEAgmBBgCEMELQQvgh6CH4EfQJFQSYBJkCWYEt4JfAmBBMsEzAJnATVAmwBNwCcwE6QJ3ATwgoOChAFCwKKgUlApcBTICngFQAKjAVKAqcBV0CtgFbwK-AWFAscBZUIAxAAcACQAI4AnACDgEpAJoAg8BKwCZQE2gKQgU-BUICwgFiALcAXMAvIBfoC_wGIAMWAZCA0YBqYDbgG6AN-AcJA-QD5QIGAQRAhWBDwCKYEqQJmgTUAm6BPSCfoJ_AUZAo-BSECl4FbQK4gWEAsyOg_AALgAoACoAHAAQQAuADUAHgATAApgBVgC4ALoAbwA_QCGAIkARwAmgBOACjAFaAMAAYYAygBogDZAHPAO4A74B7AHxAPsA_YCKAIxARwBJYCfgKDAVEBVwCxAFzgLyAvQBigDaAG4gOIA4wB7QD7AIQAQ6AicBF8CPQJFATIAnYBQ8CjwKQAUnApoCmwFWALFAWwAt0BcAC5IF2AXaAu8BeYC-gGGgMegZGBkkDJwMqgZYBlwDMwGcgNNAarA1cDWAG0ANvAbqA4sByYDlwHjgPjAfWA-4B_YD_gIAgQEAgwBC0CHoEdgI-gSEAkUBJkCVcEswS0Al1BL4EwIJlgmYBM4CaoE2AJuATeAnCBOYCdME7QTuAngBPMCgwFCAKFgUSAoqBSUClwFPAKjAVKAqdBVwFXQK2AVvAsGBZMCyo4CtAA4ADwALgAkACOAFAANAAfAByADoAIBAQcBCACUgE0AKgAdIBB4CVgExAJlATaAqEBUoCuwFiALUAWyAtwBcwC_QF_gMQAYsAyEBkwDRgGpgNeAbYA26BuYG6AOEAceA5aBzoHPgPiAfKA-0B-wEDAIHgQRAg2BCsCHgEUwI3gSNgkiCSQEqQJcQTBBMMCZoE1AJtgTdAnKBPSCfoJ_AUFAoOBQwCjIFHwKSAUvApkBUACqYFVgKyAVtgrgCuIFdALCAWOAsyQgdAALAAoAC4AGoAVQAuABvAD8AMAAc8A7gDvAIoARwAlIBQYCogKuAXMAxQBtADjAIdAROAj0BScCmgKbAVYAsUBaIC4AFyALsAZGAycBnIDVQHjgPjAf2BAQCDAELQIegSEAkUBLoCZwE2AJzATuAngBPMCgwFFQKSgUuAqUBV8CwRABWAA8ANAA5ACxAIPATaAsQBeQC_QGeANGAamA2wBtwDdAHLAOfAfEA_YCB4EGwIVgQzAimBG-CSIJJATDAmaBNsCboE5QJ6QT9BP4CgoFHwKSAVTAqsBWkCtsFcAVxAroBXklBFAAWABQADgAPAAmABVAC5AIYAiQBHACjAFaAMAAbIA7wB-AEcgKiAq4BcwDFAIQAQ6Ai-BHoEigKPAUnApoCmwFigLYAXYAvOBkYGSAMnAZYAzkBrADbwHxgQBAgIBA8CDAEIQIegR9AkUBJUCVYEugJfATMAmcBNUCbgE4QJzQTtBO4CeAE8wKKgUlApcBUYCpQFTgK2AVvgsECwYFiwLKkgEgAFwAVABHAD4AO4AgABBwCoAIPASsAmIBNoCpQFuALmAX6Av8BiwDPAG5AN0AcsA_YCCIEMwJJATNAm2BN0CcoE_gKZAVcArSBW2CuAK4lIM4AC4AKAAqABwAEEAMgA0AB4AEwAKoAfoBDAESAI4AUYArQBgADKAGiANkAc4A74B9gH6ARYAjEBHAElAKDAVEBVwC5gF5AMUAbQA3ABxgD2gH2AQ6AicBF8CPQJFATsAocBSACk4FNAU2AqwBYoC2AFwALkgXYBdoC8wF9AMNgZGBkgDJ4GWAZcAzmBrAGsgNvAbqA5MB4oDxwHxgP7Af8BAQCCYEGAIQgQtAhmBDkCOwEfQJFQSYBJkCVYEswJdQS-BMCCZYJmATOAmqBNgCbwE5oJ2gncBPACeYFCwKKgUlApcBTwCowFSgKnAVsAreBYICwoFiwLJgWVKASgALgAkABcAEcAKAAfABOADkAHcAQAAg4BKQCxAGvAO2Af-BB4EIAJiATaAp-BUgFSwKyArsBagC3AFzALyAX6AxYBkIDJgGeANGAamA16BuYG6AOWAfEA-UB9oD9gIGAQPAg2BCsCF4EPAIpgRrAkbBJEEkgJKgSpAmaBNQCbYE3QJwgTlgn6CfwFBAKGAUkApeBUACpYFVoKuAq6BWkCtoFcAK6AV5AsIBY4tAZABqAMAAdwBHAC9AH2AUPApoCmwFWALsAZmA8cCAgEPQJmATYAm4BOYCdwE8AKSAUuAqUBYUCxJYAgAMsBB4CPQExAJtAX6AyEBowDUwG6AOWAmaBN0CfoFGQK4A.YAAAAAAAAAAA
+      pubCC: US
+      overallPC: {}
+      vc: {}
+      vli: {}
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 237926
+          lineNumber: 3
+          fileName: https://cdn.viafoura.net/vf-v2.js
+          functionName: ae
+          source: '    at ae (https://cdn.viafoura.net/vf-v2.js:3:237926)'
+        - columnNumber: 108252
+          lineNumber: 7
+          fileName: https://cdn.cookielaw.org/scripttemplates/202504.1.0/otBannerSdk.js
+          functionName: n.overrideTCData [as callback]
+          source: '    at n.overrideTCData [as callback] (https://cdn.cookielaw.org/scripttemplates/202504.1.0/otBannerSdk.js:7:108252)'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  vf_root_domain:
+    value: apnews.com
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 24472
+          lineNumber: 1
+          fileName: https://cdn.viafoura.net/entry/index.js
+          functionName: Object.set
+          source: '    at Object.set (https://cdn.viafoura.net/entry/index.js:1:24472)'
+        - columnNumber: 24858
+          lineNumber: 1
+          fileName: https://cdn.viafoura.net/entry/index.js
+          functionName: ge
+          source: '    at ge (https://cdn.viafoura.net/entry/index.js:1:24858)'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  vf.consent_acquired:
+    value: 1
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 38358
+          lineNumber: 1
+          fileName: https://cdn.viafoura.net/entry/index.js
+          functionName: Pt
+          source: '    at Pt (https://cdn.viafoura.net/entry/index.js:1:38358)'
+        - columnNumber: 47526
+          lineNumber: 1
+          fileName: https://cdn.viafoura.net/entry/index.js
+          functionName: t
+          source: '    at t (https://cdn.viafoura.net/entry/index.js:1:47526)'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  ntv_eids_v2:
+    value:
+      - source: pubcid.org
+        uids:
+          - id: 7b8e80b5-7d8d-4007-b011-bde0c4283c1b
+            atype: 1
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 118569
+          lineNumber: 2
+          fileName: https://s.ntv.io/serve/load.js
+          functionName: a.setItem
+          source: '    at a.setItem (https://s.ntv.io/serve/load.js:2:118569)'
+        - columnNumber: 118973
+          lineNumber: 2
+          fileName: https://s.ntv.io/serve/load.js
+          functionName: Object.setItem
+          source: '    at Object.setItem (https://s.ntv.io/serve/load.js:2:118973)'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  id5id_privacy:
+    value:
+      jurisdiction: gdpr
+      id5_consent: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 34439
+          lineNumber: 7
+          fileName: https://cdn.id5-sync.com/api/1.0/id5PrebidModule.js
+          functionName: Xe.setItem
+          source: '    at Xe.setItem (https://cdn.id5-sync.com/api/1.0/id5PrebidModule.js:7:34439)'
+        - columnNumber: 35152
+          lineNumber: 7
+          fileName: https://cdn.id5-sync.com/api/1.0/id5PrebidModule.js
+          functionName: ze.setItem
+          source: '    at ze.setItem (https://cdn.id5-sync.com/api/1.0/id5PrebidModule.js:7:35152)'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  id5id_cst:
+    value: zix7LPQsHA==
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 114104
+          lineNumber: 1
+          fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+          source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114104'
+        - columnNumber: 113448
+          lineNumber: 1
+          fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+          functionName: i
+          source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  id5id_last:
+    value: Wed, 20 Aug 2025 14:01:39 GMT
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 114104
+          lineNumber: 1
+          fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+          source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114104'
+        - columnNumber: 113448
+          lineNumber: 1
+          fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+          functionName: i
+          source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  jwplayerLocalId:
+    value: dde79111vi3w
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 44814
+          lineNumber: 1
+          fileName: https://ssl.p.jwpcdn.com/player/services/jwpsrv/v/4/index.js
+          functionName: Pa
+          source: '    at Pa (https://ssl.p.jwpcdn.com/player/services/jwpsrv/v/4/index.js:1:44814)'
+        - columnNumber: 45872
+          lineNumber: 1
+          fileName: https://ssl.p.jwpcdn.com/player/services/jwpsrv/v/4/index.js
+          functionName: a.initPlacementState
+          source: '    at a.initPlacementState (https://ssl.p.jwpcdn.com/player/services/jwpsrv/v/4/index.js:1:45872)'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  _iiq_sync_456059511:
+    value: 1755698497691
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 4537
+          lineNumber: 1
+          fileName: >-
+            https://agent.intentiq.com/Agent/GA/UniversalID-Sync/IIQUniversalID-sync.js
+          functionName: IntentIqSyncObject.storeData
+          source: '    at IntentIqSyncObject.storeData (https://agent.intentiq.com/Agent/GA/UniversalID-Sync/IIQUniversalID-sync.js:1:4537)'
+        - columnNumber: 5173
+          lineNumber: 1
+          fileName: >-
+            https://agent.intentiq.com/Agent/GA/UniversalID-Sync/IIQUniversalID-sync.js
+          functionName: IntentIqSyncObject.pixelSync
+          source: '    at IntentIqSyncObject.pixelSync (https://agent.intentiq.com/Agent/GA/UniversalID-Sync/IIQUniversalID-sync.js:1:5173)'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  jwplacementLocalId:
+    value: bkiee1y3ffvn
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 35732
+          lineNumber: 4
+          fileName: https://cdn.jwplayer.com/v2/sites/vJHGNSbp/placements/embed.js
+          source: '    at https://cdn.jwplayer.com/v2/sites/vJHGNSbp/placements/embed.js:4:35732'
+        - columnNumber: 35746
+          lineNumber: 4
+          fileName: https://cdn.jwplayer.com/v2/sites/vJHGNSbp/placements/embed.js
+          source: '    at https://cdn.jwplayer.com/v2/sites/vJHGNSbp/placements/embed.js:4:35746'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  geoData:
+    value:
+      data:
+        country: GB
+        subdivision: SCT
+      timestamp: 1755698496101
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 30781
+          lineNumber: 4
+          fileName: https://cdn.jwplayer.com/v2/sites/vJHGNSbp/placements/embed.js
+          source: '    at https://cdn.jwplayer.com/v2/sites/vJHGNSbp/placements/embed.js:4:30781'
+        - columnNumber: 30821
+          lineNumber: 4
+          fileName: https://cdn.jwplayer.com/v2/sites/vJHGNSbp/placements/embed.js
+          source: '    at https://cdn.jwplayer.com/v2/sites/vJHGNSbp/placements/embed.js:4:30821'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  user-agent-data:
+    value: >-
+      {"brands":[{"brand":"Chromium","version":"137"},{"brand":"Not/A)Brand","version":"24"}],"mobile":false,"model":"","platform":"Windows","platformVersion":"","uaFullVersion":""}__s__1756303297291
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 351439
+          lineNumber: 1
+          fileName: https://cdn.taboola.com/libtrc/associatedpress-apnews/loader.js
+          functionName: v
+          source: '    at v (https://cdn.taboola.com/libtrc/associatedpress-apnews/loader.js:1:351439)'
+        - columnNumber: 361813
+          lineNumber: 1
+          fileName: https://cdn.taboola.com/libtrc/associatedpress-apnews/loader.js
+          source: '    at https://cdn.taboola.com/libtrc/associatedpress-apnews/loader.js:1:361813'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  id5id_privacy_exp:
+    value: Fri, 19 Sep 2025 14:01:39 GMT
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 34439
+          lineNumber: 7
+          fileName: https://cdn.id5-sync.com/api/1.0/id5PrebidModule.js
+          functionName: Xe.setItem
+          source: '    at Xe.setItem (https://cdn.id5-sync.com/api/1.0/id5PrebidModule.js:7:34439)'
+        - columnNumber: 35152
+          lineNumber: 7
+          fileName: https://cdn.id5-sync.com/api/1.0/id5PrebidModule.js
+          functionName: ze.setItem
+          source: '    at ze.setItem (https://cdn.id5-sync.com/api/1.0/id5PrebidModule.js:7:35152)'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  vf.analytics.tcsent:
+    value: true
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 275834
+          lineNumber: 3
+          fileName: https://cdn.viafoura.net/vf-v2.js
+          source: '    at https://cdn.viafoura.net/vf-v2.js:3:275834'
+        - columnNumber: 275927
+          lineNumber: 3
+          fileName: https://cdn.viafoura.net/vf-v2.js
+          functionName: Lt.hasAnalytics
+          source: '    at Lt.hasAnalytics (https://cdn.viafoura.net/vf-v2.js:3:275927)'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  jwplayer.mediaIds:
+    value:
+      tQRiVuTT: 1756303298354
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 39105
+          lineNumber: 10
+          fileName: https://ssl.p.jwpcdn.com/player/v/8.38.3/related.js
+          functionName: ue.updateLocalStorage
+          source: '    at ue.updateLocalStorage (https://ssl.p.jwpcdn.com/player/v/8.38.3/related.js:10:39105)'
+        - columnNumber: 39723
+          lineNumber: 10
+          fileName: https://ssl.p.jwpcdn.com/player/v/8.38.3/related.js
+          functionName: ue.addItem
+          source: '    at ue.addItem (https://ssl.p.jwpcdn.com/player/v/8.38.3/related.js:10:39723)'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  bounceClientVisit5127v:
+    value: >-
+      N4IgNgDiBcIBYBcEQM4FIDMBBNAmAYnvgIYQB2ApgO4oB0AxgPYC2RAbgJYAmFjRcAVwBOQjvWKUAtBVFlJVCsQDWFMikkJGk8QgoBzRkICekjJOLqAZoYriUuoeqrEOCSdaGSyhhHGdCuDWE5SwAGUK4AI0sAdgwAVgBGLi4AFnpLXGJEgA4U8UjE+njU3CLcEAAaECEYECqQCgAPGESY+PiY8NwAThicvoBfIA
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 145162
+          lineNumber: 2
+          fileName: >-
+            https://assets.bounceexchange.com/assets/smart-tag/versioned/main-v2_cd42c22817422807ea45ea253b56a1a3.br.js
+          functionName: s.setBounceVisitFPLocalStorage [as setBounceVisitCookie]
+          source: '    at s.setBounceVisitFPLocalStorage [as setBounceVisitCookie] (https://assets.bounceexchange.com/assets/smart-tag/versioned/main-v2_cd42c22817422807ea45ea253b56a1a3.br.js:2:145162)'
+        - columnNumber: 402915
+          lineNumber: 2
+          fileName: >-
+            https://assets.bounceexchange.com/assets/smart-tag/versioned/main-v2_cd42c22817422807ea45ea253b56a1a3.br.js
+          functionName: Object.init_visit_cookie
+          source: '    at Object.init_visit_cookie (https://assets.bounceexchange.com/assets/smart-tag/versioned/main-v2_cd42c22817422807ea45ea253b56a1a3.br.js:2:402915)'
+      type: Storage.LocalStorage
+      location: >-
+        https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2

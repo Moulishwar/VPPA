@@ -1,0 +1,356 @@
+- url: >-
+    https://usawatchdog.com/wp-content/plugins/google-analyticator/external-tracking.min.js?ver=6.5.7
+  query:
+    ver: 6.5.7
+  filter: /external-tracking.min.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:58 GMT
+  stack:
+    - fileName: >-
+        https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+      source: >-
+        requested from
+        https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+        and matched with easyprivacy.txt filter /external-tracking.min.js
+  occurrances: 1
+- url: https://forms.aweber.com/form/displays.htm?id=jBzszIzsbGxsrA==
+  query:
+    id: jBzszIzsbGxsrA==
+  filter: '||aweber.com/form/displays.htm?$image'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:58 GMT
+  stack:
+    - fileName: >-
+        https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+      source: >-
+        requested from
+        https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+        and matched with easyprivacy.txt filter
+        ||aweber.com/form/displays.htm?$image
+  occurrances: 1
+- url: https://www.google-analytics.com/analytics.js
+  query: null
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:58 GMT
+  stack:
+    - fileName: >-
+        https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+      source: >-
+        requested from
+        https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+        and matched with easyprivacy.txt filter
+        ||google-analytics.com^$third-party
+  occurrances: 1
+- url: >-
+    https://www.google-analytics.com/j/collect?v=1&_v=j102&a=2084505838&t=pageview&_s=1&dl=https%3A%2F%2Fusawatchdog.com%2Ftrump-must-take-out-deep-state-now-larry-klayman%2F&ul=en-gb&dt=Trump%20Must%20Take%20Out%20Deep%20State%20Now%20%E2%80%93%20Larry%20Klayman%20%7C%20Greg%20Hunter%E2%80%99s%20USAWatchdog&sr=800x600&vp=1680x927&_u=IEBAAEABAAAAACAAI~&jid=2072623643&gjid=439600443&cid=189536866.1755689159&tid=UA-10422324-1&_gid=15717651.1755689159&_r=1&_slc=1&z=1371253436
+  query:
+    v: 1
+    _v: j102
+    a: 2084505838
+    t: pageview
+    _s: 1
+    dl: https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+    ul: en-gb
+    dt: >-
+      Trump Must Take Out Deep State Now – Larry Klayman | Greg Hunter’s
+      USAWatchdog
+    sr: 800x600
+    vp: 1680x927
+    _u: IEBAAEABAAAAACAAI~
+    jid: 2072623643
+    gjid: 439600443
+    cid: 189536866.1755689
+    tid: UA-10422324-1
+    _gid: 15717651.175568916
+    _r: 1
+    _slc: 1
+    z: 1371253436
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:58 GMT
+  stack:
+    - fileName: >-
+        https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+      source: >-
+        requested from
+        https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+        and matched with easyprivacy.txt filter
+        ||google-analytics.com^$third-party
+  occurrances: 1
+- url: https://www.googletagmanager.com/gtag/js?id=G-Q2WYH8MZDW&cx=c&_slc=1
+  query:
+    id: G-Q2WYH8MZDW
+    cx: c
+    _slc: 1
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:59 GMT
+  stack:
+    - fileName: >-
+        https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+      source: >-
+        requested from
+        https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 2
+- url: >-
+    https://apis.google.com/u/0/se/0/_/+1/fastbutton?usegapi=1&size=medium&origin=https%3A%2F%2Fusawatchdog.com&url=https%3A%2F%2Fusawatchdog.com%2Ftrump-must-take-out-deep-state-now-larry-klayman%2F&gsrc=3p&ic=1&jsh=m%3B%2F_%2Fscs%2Fabc-static%2F_%2Fjs%2Fk%3Dgapi.lb.en.PLtFj_-5DjQ.O%2Fd%3D1%2Frs%3DAHpOoo-J85zQk73PCqZPyWTydWEIq3_4KA%2Fm%3D__features__#_methods=onPlusOne%2C_ready%2C_close%2C_open%2C_resizeMe%2C_renderstart%2Concircled%2Cdrefresh%2Cerefresh&id=I0_1755689159054&_gfid=I0_1755689159054&parent=https%3A%2F%2Fusawatchdog.com&pfname=&rpctoken=49051182
+  query:
+    usegapi: 1
+    size: medium
+    origin: https://usawatchdog.com
+    url: https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+    gsrc: 3p
+    ic: 1
+    jsh: >-
+      m;/_/scs/abc-static/_/js/k=gapi.lb.en.PLtFj_-5DjQ.O/d=1/rs=AHpOoo-J85zQk73PCqZPyWTydWEIq3_4KA/m=__features__
+  filter: '||google.com^*/fastbutton?$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:25:59 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with fanboy-annoyance.txt
+        filter ||google.com^*/fastbutton?$third-party
+  occurrances: 1
+- url: >-
+    https://region1.google-analytics.com/g/collect?v=2&tid=G-Q2WYH8MZDW&gtm=45je58i1v9135366720za200&_p=1755689159026&gcd=13l3l3l3l2l1&npa=0&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948813~105102050&ul=en-gb&sr=800x600&cid=189536866.1755689159&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=&_eu=ABAI&_s=1&dl=https%3A%2F%2Fusawatchdog.com%2Ftrump-must-take-out-deep-state-now-larry-klayman%2F&dt=Trump%20Must%20Take%20Out%20Deep%20State%20Now%20%E2%80%93%20Larry%20Klayman%20%7C%20Greg%20Hunter%E2%80%99s%20USAWatchdog&sid=1755689159&sct=1&seg=0&_tu=wAQ&en=page_view&_fv=1&_ss=1&_ee=1&tfd=1763
+  query:
+    v: 2
+    tid: G-Q2WYH8MZDW
+    gtm: 45je58i1v9135366720za200
+    _p: 1755689159026
+    gcd: 13l3l3l3l2l1
+    npa: 0
+    dma: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948813~105102050
+    ul: en-gb
+    sr: 800x600
+    cid: 189536866.1755689
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: ''
+    _eu: ABAI
+    _s: 1
+    dl: https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+    dt: >-
+      Trump Must Take Out Deep State Now – Larry Klayman | Greg Hunter’s
+      USAWatchdog
+    sid: 1755689159
+    sct: 1
+    seg: 0
+    _tu: wAQ
+    en: page_view
+    _fv: 1
+    _ss: 1
+    _ee: 1
+    tfd: 1763
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:59 GMT
+  stack:
+    - fileName: >-
+        https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+      source: >-
+        requested from
+        https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+        and matched with easyprivacy.txt filter
+        ||google-analytics.com^$third-party
+  occurrances: 1
+- url: https://platform.twitter.com/js/button.856debeac157d9669cf51e73a08fbc93.js
+  query: null
+  filter: '||platform.twitter.com/js/button.$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:25:59 GMT
+  stack:
+    - fileName: >-
+        https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+      source: >-
+        requested from
+        https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+        and matched with fanboy-annoyance.txt filter
+        ||platform.twitter.com/js/button.$third-party
+  occurrances: 1
+- url: >-
+    https://syndication.twitter.com/i/jot/embeds?l=%7B%22widget_origin%22%3A%22https%3A%2F%2Fusawatchdog.com%2Ftrump-must-take-out-deep-state-now-larry-klayman%2F%22%2C%22widget_frame%22%3Afalse%2C%22language%22%3A%22en%22%2C%22message%22%3A%22m%3Anocount%3A%22%2C%22_category_%22%3A%22tfw_client_event%22%2C%22triggered_on%22%3A1755689159742%2C%22dnt%22%3Afalse%2C%22client_version%22%3A%222615f7e52b7e0%3A1702314776716%22%2C%22format_version%22%3A1%2C%22event_namespace%22%3A%7B%22client%22%3A%22tfw%22%2C%22page%22%3A%22button%22%2C%22section%22%3A%22share%22%2C%22action%22%3A%22impression%22%7D%7D&session_id=6740416f37bd766dd61ac7b38d001ba38ddbbce3
+  query:
+    l:
+      widget_origin: >-
+        https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+      widget_frame: false
+      language: en
+      message: 'm:nocount:'
+      _category_: tfw_client_event
+      triggered_on: 1755689159742
+      dnt: false
+      client_version: 2615f7e52b7e0:1702314776716
+      format_version: 1
+      event_namespace:
+        client: tfw
+        page: button
+        section: share
+        action: impression
+    session_id: 6740416f37bd766dd61ac7b38d001ba38ddbbce3
+  filter: '||twitter.com/i/jot'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:59 GMT
+  stack:
+    - fileName: >-
+        https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+      source: >-
+        requested from
+        https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+        and matched with easyprivacy.txt filter ||twitter.com/i/jot
+  occurrances: 2
+- url: >-
+    https://rumble.com/l/view...6v6i0g.ne7jtf?p=2.3&r=150094579&ref=https%3A%2F%2Fusawatchdog.com%2Ftrump-must-take-out-deep-state-now-larry-klayman%2F&gt=2
+  query:
+    p: 2.3
+    r: 150094579
+    ref: https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+    gt: 2
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:59 GMT
+  stack:
+    - fileName: >-
+        https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+      source: >-
+        requested from
+        https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://region1.analytics.google.com/g/collect?v=2&tid=G-PRRJGSG9MK&gtm=45je58i1v9128792090za200zb9135366720&_p=1755689159026&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&tag_exp=101509157~102015666~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813&cid=189536866.1755689159&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=&_s=1&sid=1755689160&sct=1&seg=0&dl=https%3A%2F%2Fusawatchdog.com%2Ftrump-must-take-out-deep-state-now-larry-klayman%2F&dt=Trump%20Must%20Take%20Out%20Deep%20State%20Now%20%E2%80%93%20Larry%20Klayman%20%7C%20Greg%20Hunter%E2%80%99s%20USAWatchdog&_tu=wAQ&en=page_view&_fv=1&_ss=1&_ee=1&tfd=2426
+  query:
+    v: 2
+    tid: G-PRRJGSG9MK
+    gtm: 45je58i1v9128792090za200zb9135366720
+    _p: 1755689159026
+    _gaz: 1
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    dma: 0
+    tag_exp: >-
+      101509157~102015666~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813
+    cid: 189536866.1755689
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: ''
+    _s: 1
+    sid: 1755689160
+    sct: 1
+    seg: 0
+    dl: https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+    dt: >-
+      Trump Must Take Out Deep State Now – Larry Klayman | Greg Hunter’s
+      USAWatchdog
+    _tu: wAQ
+    en: page_view
+    _fv: 1
+    _ss: 1
+    _ee: 1
+    tfd: 2426
+  filter: '||analytics.google.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:26:00 GMT
+  stack:
+    - fileName: >-
+        https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+      source: >-
+        requested from
+        https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+        and matched with easyprivacy.txt filter
+        ||analytics.google.com^$third-party
+  occurrances: 2
+- url: >-
+    https://stats.g.doubleclick.net/g/collect?v=2&tid=G-PRRJGSG9MK&cid=189536866.1755689159&gtm=45je58i1v9128792090za200zb9135366720&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=101509157~102015666~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813
+  query:
+    v: 2
+    tid: G-PRRJGSG9MK
+    cid: 189536866.1755689
+    gtm: 45je58i1v9128792090za200zb9135366720
+    aip: 1
+    dma: 0
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    frm: 0
+    tag_exp: >-
+      101509157~102015666~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:26:00 GMT
+  stack:
+    - fileName: >-
+        https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+      source: >-
+        requested from
+        https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://rumble.com/l/a..gdmvn.gdmvn.6v6i0g.c.mw.1dogzct?p=2.3&r=150094579&ref=https%3A%2F%2Fusawatchdog.com%2Ftrump-must-take-out-deep-state-now-larry-klayman%2F&t=6&a=0&art=0&atype=0&et=764&gt=2
+  query:
+    p: 2.3
+    r: 150094579
+    ref: https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+    t: 6
+    a: 0
+    art: 0
+    atype: 0
+    et: 764
+    gt: 2
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:26:00 GMT
+  stack:
+    - fileName: >-
+        https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+      source: >-
+        requested from
+        https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 2
+- url: >-
+    https://www.facebook.com/plugins/like.php?app_id=136911316406581&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Dfa38e3b366bc39f95%26domain%3Dusawatchdog.com%26is_canvas%3Dfalse%26origin%3Dhttps%253A%252F%252Fusawatchdog.com%252Ffa4a706302b08c45c%26relation%3Dparent.parent&container_width=92&href=https%3A%2F%2Fusawatchdog.com%2Ftrump-must-take-out-deep-state-now-larry-klayman%2F&layout=button_count&locale=en_US&sdk=joey&send=false&show_faces=false&width=150
+  query:
+    app_id: 136911316406581
+    channel: >-
+      https://staticxx.facebook.com/x/connect/xd_arbiter/?version=46#cb=fa38e3b366bc39f95&domain=usawatchdog.com&is_canvas=false&origin=https%3A%2F%2Fusawatchdog.com%2Ffa4a706302b08c45c&relation=parent.parent
+    container_width: 92
+    href: https://usawatchdog.com/trump-must-take-out-deep-state-now-larry-klayman/
+    layout: button_count
+    locale: en_US
+    sdk: joey
+    send: false
+    show_faces: false
+    width: 150
+  filter: '||facebook.com/plugins/like.php?$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:26:00 GMT
+  stack:
+    - fileName: about:blank
+      source: >-
+        requested from about:blank and matched with fanboy-annoyance.txt filter
+        ||facebook.com/plugins/like.php?$third-party
+  occurrances: 1

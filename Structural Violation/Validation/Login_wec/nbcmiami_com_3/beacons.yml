@@ -1,0 +1,1026 @@
+- url: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534
+  query:
+    ver: 202534
+  filter: '||sail-horizon.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:08:30 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with fanboy-annoyance.txt filter
+        ||sail-horizon.com^$third-party
+  occurrances: 1
+- url: https://cdn.parsely.com/keys/nbcmiami.com/p.js?ver=3.20.6
+  query:
+    ver: 3.20.6
+  filter: '||parsely.com/keys/$script,third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:30 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter
+        ||parsely.com/keys/$script,third-party
+  occurrances: 1
+- url: https://stats.wp.com/e-202534.js
+  query: null
+  filter: '||stats.wp.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:30 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||stats.wp.com^
+  occurrances: 1
+- url: >-
+    https://api.sail-personalize.com/v1/personalize/simple?pageviews=1&isMobile=0
+  query:
+    pageviews: 1
+    isMobile: 0
+  filter: '?pageviews=$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:31 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ?pageviews=$third-party
+  occurrances: 2
+- url: https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location/dnsfeed
+  query: null
+  filter: '||onetrust.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:08:31 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with fanboy-annoyance.txt filter ||onetrust.com^$third-party
+  occurrances: 1
+- url: https://sb.scorecardresearch.com/beacon.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:31 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://cdn.taboola.com/libtrc/nbcots-network/loader.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:31 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://c2.taboola.com/nr/nbcots-wtvj/newsroom.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:31 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://cdn.branch.io/branch-latest.min.js
+  query: null
+  filter: '||branch.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:31 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||branch.io^$third-party
+  occurrances: 1
+- url: https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js
+  query: null
+  filter: /otBannerSdk.js
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:08:31 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with fanboy-annoyance.txt filter /otBannerSdk.js
+  occurrances: 1
+- url: >-
+    https://dpm.demdex.net/id?d_visid_ver=5.3.0&d_fieldgroup=MC&d_rtbd=json&d_ver=2&d_orgid=A8AB776A5245B4220A490D44%40AdobeOrg&d_nsid=0&ts=1755702511730
+  query:
+    d_visid_ver: 5.3.0
+    d_fieldgroup: MC
+    d_rtbd: json
+    d_ver: 2
+    d_orgid: A8AB776A5245B4220A490D44@AdobeOrg
+    d_nsid: 0
+    ts: 1755702511730
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:31 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||demdex.net^
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/extensions/EPb56e12d7054b4acea984e91c910051cc/AppMeasurement.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:31 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/extensions/EPb56e12d7054b4acea984e91c910051cc/AppMeasurement_Module_ActivityMap.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:31 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://static.criteo.net/js/ld/publishertag.js
+  query: null
+  filter: '||criteo.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:31 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||criteo.net^$third-party
+  occurrances: 1
+- url: https://match.adsrvr.org/track/rid?ttd_pid=casale&fmt=json&p=185796
+  query:
+    ttd_pid: casale
+    fmt: json
+    p: 185796
+  filter: '||adsrvr.org^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:31 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||adsrvr.org^$third-party
+  occurrances: 1
+- url: >-
+    https://id.sv.rkdms.com/identity/?vendor=idsv2&sv_cid=5274_04512&sv_pubid=NBCLOCAL&sv_domain=www.nbcmiami.com
+  query:
+    vendor: idsv2
+    sv_cid: '5274_04512'
+    sv_pubid: NBCLOCAL
+    sv_domain: www.nbcmiami.com
+  filter: '||rkdms.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:31 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||rkdms.com^
+  occurrances: 1
+- url: >-
+    https://pixel.wp.com/g.gif?v=ext&blog=165596159&post=3601778&tz=-4&srv=www.nbcmiami.com&hp=vip&j=1%3A14.5&host=www.nbcmiami.com&ref=&fcp=900&rand=0.21337939574987008
+  query:
+    v: ext
+    blog: 165596159
+    post: 3601778
+    tz: -4
+    srv: www.nbcmiami.com
+    hp: vip
+    j: '1:14.5'
+    host: www.nbcmiami.com
+    ref: ''
+    fcp: 900
+    rand: 0.21337939574987008
+  filter: '||pixel.wp.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:31 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||pixel.wp.com^
+  occurrances: 1
+- url: >-
+    https://sb.scorecardresearch.com/b?c1=2&c2=6035083&cs_it=b1&cv=4.13.0%2B2504041036&ns__t=1755702511870&ns_c=UTF-8&cs_cfg=1001110&cs_ucfr=&c7=https%3A%2F%2Fwww.nbcmiami.com%2Fvideo%2Fon-air%2Fas-seen-on%2Fwhat-can-you-do-to-prepare-for-a-possible-recession%2F3601778%2F&c8=What%20can%20you%20do%20to%20prepare%20for%20a%20possible%20recession%3F%20%E2%80%93%20NBC%206%20South%20Florida&c9=
+  query:
+    c1: 2
+    c2: 6035083
+    cs_it: b1
+    cv: 4.13.0+2504041036
+    ns__t: 1755702511870
+    ns_c: UTF-8
+    cs_cfg: 1001110
+    cs_ucfr: ''
+    c7: >-
+      https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+    c8: What can you do to prepare for a possible recession? – NBC 6 South Florida
+    c9: ''
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:31 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://pm-widget.taboola.com/nbcots-network/load.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:31 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://gum.criteo.com/sync?c=72&r=2&j=TRC.getRTUS&us_privacy=1---&gdpr=0&gdpr_consent=&gdpr_pd=
+  query:
+    c: 72
+    r: 2
+    j: TRC.getRTUS
+    us_privacy: 1---
+    gdpr: 0
+    gdpr_consent: ''
+    gdpr_pd: ''
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:31 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||criteo.com^$third-party
+  occurrances: 1
+- url: >-
+    https://beacon.taboola.com/?ab=trecs&pub=nbcots-wtvj&trecsImpl=before&start=0&end=0
+  query:
+    ab: trecs
+    pub: nbcots-wtvj
+    trecsImpl: before
+    start: 0
+    end: 0
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:31 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://nbcuni.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.nbcmiami.com
+  query:
+    d_nsid: 0
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:32 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||demdex.net^
+  occurrances: 1
+- url: >-
+    https://jssdkcdns.mparticle.com/js/v2/us1-36d67c9e4d591d4bb1bc1fa6c82ffcb9/mparticle.js?env=0
+  query:
+    env: 0
+  filter: '||mparticle.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:32 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||mparticle.com^$third-party
+  occurrances: 1
+- url: >-
+    https://app.link/_r?sdk=web2.86.4&branch_key=key_live_hl1G1ttqMQewtG9drqHZ2cmnFCoKCG4Z&callback=branch_callback__0
+  query:
+    sdk: web2.86.4
+    branch_key: key_live_hl1G1ttqMQewtG9drqHZ2cmnFCoKCG4Z
+    callback: branch_callback__0
+  filter: '||app.link/_r?$script,third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:32 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter
+        ||app.link/_r?$script,third-party
+  occurrances: 1
+- url: https://pm-widget.taboola.com/nbcots-network/pmk-20220605.44.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:32 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s55659335910002
+  query: null
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:32 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: https://nbcu.demdex.net/event?d_dil_ver=9.5&_ts=1755702512245
+  query:
+    d_dil_ver: 9.5
+    _ts: 1755702512245
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:32 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||demdex.net^
+  occurrances: 7
+- url: https://bidder.criteo.com/cdb?ptv=162&profileId=154&cb=92847219786
+  query:
+    ptv: 162
+    profileId: 154
+    cb: 92847219786
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:32 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||criteo.com^$third-party
+  occurrances: 1
+- url: https://api2.branch.io/v1/open
+  query: null
+  filter: '||branch.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:32 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||branch.io^$third-party
+  occurrances: 1
+- url: https://js-agent.newrelic.com/nr-rum-1.295.0.min.js
+  query: null
+  filter: '||newrelic.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:32 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||newrelic.com^$third-party
+  occurrances: 1
+- url: >-
+    https://gum.criteo.com/syncframe?origin=publishertag&topUrl=www.nbcmiami.com#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22nbcmiami.com%22,%22topUrl%22:%22www.nbcmiami.com%22,%22version%22:162,%22origin%22:%22publishertag%22,%22requestId%22:%220.6528705127460822%22}
+  query:
+    origin: publishertag
+    topUrl: www.nbcmiami.com
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:32 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||criteo.com^$third-party
+  occurrances: 1
+- url: https://bidder.criteo.com/csm/events
+  query: null
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:32 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: https://api2.branch.io/v1/pageview
+  query: null
+  filter: '||branch.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:32 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||branch.io^$third-party
+  occurrances: 1
+- url: >-
+    https://bam.nr-data.net/1/53cef82690?a=189190456&v=1.295.0&to=YVBXYBEFVkZSU00NVlgadFcXDVdbHEdLBUlGUEc%3D&rst=2206&ck=0&s=e5c88d84ad37e1c1&ref=https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/&ptid=2ff8d70b20ac5ffc&ap=2775&be=157&fe=1924&dc=1069&at=TRdAFlkfRRkRURteQktI&fsh=1&perf=%7B%22timing%22:%7B%22of%22:1755702510584,%22n%22:0,%22f%22:1,%22dn%22:13,%22dne%22:13,%22c%22:13,%22s%22:74,%22ce%22:95,%22rq%22:95,%22rp%22:158,%22rpe%22:354,%22di%22:1117,%22ds%22:1211,%22de%22:1226,%22dc%22:2061,%22l%22:2064,%22le%22:2081%7D,%22navigation%22:%7B%7D%7D&fp=804&fcp=900
+  query:
+    a: 189190456
+    v: 1.295.0
+    to: YVBXYBEFVkZSU00NVlgadFcXDVdbHEdLBUlGUEc=
+    rst: 2206
+    ck: 0
+    s: e5c88d84ad37e1c1
+    ref: >-
+      https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+    ptid: 2ff8d70b20ac5ffc
+    ap: 2775
+    be: 157
+    fe: 1924
+    dc: 1069
+    at: TRdAFlkfRRkRURteQktI
+    fsh: 1
+    perf:
+      timing:
+        of: 1755702510584
+        'n': 0
+        f: 1
+        dn: 13
+        dne: 13
+        c: 13
+        s: 74
+        ce: 95
+        rq: 95
+        rp: 158
+        rpe: 354
+        di: 1117
+        ds: 1211
+        de: 1226
+        dc: 2061
+        l: 2064
+        le: 2081
+      navigation: {}
+    fp: 804
+    fcp: 900
+  filter: '||nr-data.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:32 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||nr-data.net^$third-party
+  occurrances: 1
+- url: https://ep2.adtrafficquality.google/generate_204?dDiF2g
+  query:
+    dDiF2g: null
+  filter: /generate_204?$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:33 GMT
+  stack:
+    - fileName: https://ep2.adtrafficquality.google/sodar/sodar2/237/runner.html
+      source: >-
+        requested from
+        https://ep2.adtrafficquality.google/sodar/sodar2/237/runner.html and
+        matched with easyprivacy.txt filter /generate_204?$image
+  occurrances: 1
+- url: https://events.launchdarkly.com/events/diagnostic/61e73e52574f7e16d1e36e36
+  query: null
+  filter: '||events.launchdarkly.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:34 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter
+        ||events.launchdarkly.com^$third-party
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s5851392173685?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2016%3A8%3A34%203%20-60&mid=27003725779549763813107309805284880760&aamlh=6&ce=UTF-8&pageName=on-air%3Adetail%20content%20page&g=https%3A%2F%2Fwww.nbcmiami.com%2Fvideo%2Fon-air%2Fas-seen-on%2Fwhat-can-you-do-to-prepare-for-a-possible-recession%2F3601778%2F&c.&actionmodule=identity%20state%20change&actionname=identity%20state%20change&.c&cc=USD&c1=on-air&c2=video%20landing&c3=as-seen-on&c8=nbc&c9=ami&c10=WTVJ&c20=nbcuotsdivisiontotal&c21=10103601778&c22=What%20can%20you%20do%20to%20prepare%20for%20a%20possible%20recession&c23=video%20hub&c48=desktop&c52=on-air%3Adetail%20content%20page&c53=identity%20state%20change&c54=on-air%3Adetail%20content%20page%20%7C%20identity%20state%20change&c55=identity%20state%20change&v123=unauthenticated&pe=lnk_o&pev2=identity%20state%20change&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=A8AB776A5245B4220A490D44%40AdobeOrg&lrt=152&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 16:8:34 3 -60
+    mid: 2.700372577954976e+37
+    aamlh: 6
+    ce: UTF-8
+    pageName: on-air:detail content page
+    g: >-
+      https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+    c.: null
+    actionmodule: identity state change
+    actionname: identity state change
+    .c: null
+    cc: USD
+    c1: on-air
+    c2: video landing
+    c3: as-seen-on
+    c8: nbc
+    c9: ami
+    c10: WTVJ
+    c20: nbcuotsdivisiontotal
+    c21: 10103601778
+    c22: What can you do to prepare for a possible recession
+    c23: video hub
+    c48: desktop
+    c52: on-air:detail content page
+    c53: identity state change
+    c54: on-air:detail content page | identity state change
+    c55: identity state change
+    v123: unauthenticated
+    pe: lnk_o
+    pev2: identity state change
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: A8AB776A5245B4220A490D44@AdobeOrg
+    lrt: 152
+    AQE: 1
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:34 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s58660254710358?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2016%3A8%3A34%203%20-60&mid=27003725779549763813107309805284880760&aamlh=6&ce=UTF-8&pageName=on-air%3Adetail%20content%20page&g=https%3A%2F%2Fwww.nbcmiami.com%2Fvideo%2Fon-air%2Fas-seen-on%2Fwhat-can-you-do-to-prepare-for-a-possible-recession%2F3601778%2F&c.&actionmodule=identity%20state%20change&actionname=identity%20state%20change&.c&cc=USD&c1=on-air&c2=video%20landing&c3=as-seen-on&c8=nbc&c9=ami&c10=WTVJ&c20=nbcuotsdivisiontotal&c21=10103601778&c22=What%20can%20you%20do%20to%20prepare%20for%20a%20possible%20recession&c23=video%20hub&c48=desktop&c52=on-air%3Adetail%20content%20page&c53=identity%20state%20change&c54=on-air%3Adetail%20content%20page%20%7C%20identity%20state%20change&c55=identity%20state%20change&v123=unauthenticated&pe=lnk_o&pev2=identity%20state%20change&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=A8AB776A5245B4220A490D44%40AdobeOrg&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 16:8:34 3 -60
+    mid: 2.700372577954976e+37
+    aamlh: 6
+    ce: UTF-8
+    pageName: on-air:detail content page
+    g: >-
+      https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+    c.: null
+    actionmodule: identity state change
+    actionname: identity state change
+    .c: null
+    cc: USD
+    c1: on-air
+    c2: video landing
+    c3: as-seen-on
+    c8: nbc
+    c9: ami
+    c10: WTVJ
+    c20: nbcuotsdivisiontotal
+    c21: 10103601778
+    c22: What can you do to prepare for a possible recession
+    c23: video hub
+    c48: desktop
+    c52: on-air:detail content page
+    c53: identity state change
+    c54: on-air:detail content page | identity state change
+    c55: identity state change
+    v123: unauthenticated
+    pe: lnk_o
+    pev2: identity state change
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: A8AB776A5245B4220A490D44@AdobeOrg
+    AQE: 1
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:34 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s52370293281251?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2016%3A8%3A34%203%20-60&mid=27003725779549763813107309805284880760&aamlh=6&ce=UTF-8&pageName=on-air%3Adetail%20content%20page&g=https%3A%2F%2Fwww.nbcmiami.com%2Fvideo%2Fon-air%2Fas-seen-on%2Fwhat-can-you-do-to-prepare-for-a-possible-recession%2F3601778%2F&c.&actionmodule=identity%20state%20change&actionname=identity%20state%20change&.c&cc=USD&c1=on-air&c2=video%20landing&c3=as-seen-on&c8=nbc&c9=ami&c10=WTVJ&c20=nbcuotsdivisiontotal&c21=10103601778&c22=What%20can%20you%20do%20to%20prepare%20for%20a%20possible%20recession&c23=video%20hub&c48=desktop&c52=on-air%3Adetail%20content%20page&c53=identity%20state%20change&c54=on-air%3Adetail%20content%20page%20%7C%20identity%20state%20change&c55=identity%20state%20change&v123=unauthenticated&pe=lnk_o&pev2=identity%20state%20change&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=A8AB776A5245B4220A490D44%40AdobeOrg&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 16:8:34 3 -60
+    mid: 2.700372577954976e+37
+    aamlh: 6
+    ce: UTF-8
+    pageName: on-air:detail content page
+    g: >-
+      https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+    c.: null
+    actionmodule: identity state change
+    actionname: identity state change
+    .c: null
+    cc: USD
+    c1: on-air
+    c2: video landing
+    c3: as-seen-on
+    c8: nbc
+    c9: ami
+    c10: WTVJ
+    c20: nbcuotsdivisiontotal
+    c21: 10103601778
+    c22: What can you do to prepare for a possible recession
+    c23: video hub
+    c48: desktop
+    c52: on-air:detail content page
+    c53: identity state change
+    c54: on-air:detail content page | identity state change
+    c55: identity state change
+    v123: unauthenticated
+    pe: lnk_o
+    pev2: identity state change
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: A8AB776A5245B4220A490D44@AdobeOrg
+    AQE: 1
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:34 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s58027583591314?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2016%3A8%3A34%203%20-60&mid=27003725779549763813107309805284880760&aamlh=6&ce=UTF-8&pageName=on-air%3Adetail%20content%20page&g=https%3A%2F%2Fwww.nbcmiami.com%2Fvideo%2Fon-air%2Fas-seen-on%2Fwhat-can-you-do-to-prepare-for-a-possible-recession%2F3601778%2F&c.&actionmodule=identity%20state%20change&actionname=identity%20state%20change&.c&cc=USD&c1=on-air&c2=video%20landing&c3=as-seen-on&c8=nbc&c9=ami&c10=WTVJ&c20=nbcuotsdivisiontotal&c21=10103601778&c22=What%20can%20you%20do%20to%20prepare%20for%20a%20possible%20recession&c23=video%20hub&c48=desktop&c52=on-air%3Adetail%20content%20page&c53=identity%20state%20change&c54=on-air%3Adetail%20content%20page%20%7C%20identity%20state%20change&c55=identity%20state%20change&v123=unauthenticated&pe=lnk_o&pev2=identity%20state%20change&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=A8AB776A5245B4220A490D44%40AdobeOrg&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 16:8:34 3 -60
+    mid: 2.700372577954976e+37
+    aamlh: 6
+    ce: UTF-8
+    pageName: on-air:detail content page
+    g: >-
+      https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+    c.: null
+    actionmodule: identity state change
+    actionname: identity state change
+    .c: null
+    cc: USD
+    c1: on-air
+    c2: video landing
+    c3: as-seen-on
+    c8: nbc
+    c9: ami
+    c10: WTVJ
+    c20: nbcuotsdivisiontotal
+    c21: 10103601778
+    c22: What can you do to prepare for a possible recession
+    c23: video hub
+    c48: desktop
+    c52: on-air:detail content page
+    c53: identity state change
+    c54: on-air:detail content page | identity state change
+    c55: identity state change
+    v123: unauthenticated
+    pe: lnk_o
+    pev2: identity state change
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: A8AB776A5245B4220A490D44@AdobeOrg
+    AQE: 1
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:34 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.hb.omtrdc.net/settings/a8ab776a5245b4220a490d44-adobeorg.xml?r=1755702515406
+  query:
+    r: 1755702515406
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:35 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s51528261759419
+  query: null
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:35 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.hb.omtrdc.net/?s:sc:rsid=nbcuotsdivisiontotal&s:sc:tracking_server=nbcume.sc.omtrdc.net&h:sc:ssl=1&s:sp:ovp=jwplayer&s:sp:sdk=8.30.1%2Bcommercial_master.549.hls.js%401.4.10.jwplayer%40mono.jwplayer-ads-dai%40mono.jwplayer-ads-freewheel%40mono.jwplayer-ads-googima%40mono.jwplayer-ads-header-bidding%40github%3Ajwplayer%2Fjwplayer-ads-header-bidding%23v7.4.5.jwplayer-ads-vast%40mono.jwplayer-analytics%40github%3Ajwplayer%2Fjwplayer-analytics%233.43.x.jwplayer-analytics-kraken%40v0.0.4.jwplayer-plugin-gapro%40mono&s:sp:channel=WTVJ&s:sp:player_name=jw%20player&s:sp:hb_version=js-2.1.1.192-0bfddc&l:sp:hb_api_lvl=4&s:event:sid=1755702515409733560878&s:event:type=start&l:event:duration=0&l:event:playhead=0&l:event:ts=1755702515429&l:event:prev_ts=-1&s:asset:type=main&s:asset:name=What%20can%20you%20do%20to%20prepare%20for%20a%20possible%20recession%3F&s:asset:video_id=e0GgqHP07PIg&s:asset:publisher=A8AB776A5245B4220A490D44%40AdobeOrg&l:asset:length=123&s:stream:type=vod&l:stream:bitrate=50000&l:stream:fps=29&l:stream:dropped_frames=0&l:stream:startup_time=0&s:meta:a.media.asset=e0GgqHP07PIg&s:meta:ovp=html5&s:meta:player_type=fullplayer&s:meta:network=nbc&s:meta:videomarketorigination=WTVJ&s:meta:videocontentsource=nbc&s:meta:minute=16%3A08&s:meta:hour=16%3A00&s:meta:day=Wednesday&s:meta:date=08%2F20%2F2025&s:meta:videompxid=2423960131947&s:meta:platform=desktop&s:meta:businessunit=ami&s:meta:videopageurl=https%3A%2F%2Fwww.nbcmiami.com%2Fvideo%2Fon-air%2Fas-seen-on%2Fwhat-can-you-do-to-prepare-for-a-possible-recession%2F3601778%2F&s:meta:continuousplay=first%20play&s:meta:videotag=economy%2C%20on-air%2C%20as-seen%20on&s:meta:videocollection=as%20seen%20on%2C%20local%20ott%20video%20content%2C%20responds
+  query:
+    s:sc:rsid: nbcuotsdivisiontotal
+    s:sc:tracking_server: nbcume.sc.omtrdc.net
+    h:sc:ssl: 1
+    s:sp:ovp: jwplayer
+    s:sp:sdk: >-
+      8.30.1+commercial_master.549.hls.js@1.4.10.jwplayer@mono.jwplayer-ads-dai@mono.jwplayer-ads-freewheel@mono.jwplayer-ads-googima@mono.jwplayer-ads-header-bidding@github:jwplayer/jwplayer-ads-header-bidding#v7.4.5.jwplayer-ads-vast@mono.jwplayer-analytics@github:jwplayer/jwplayer-analytics#3.43.x.jwplayer-analytics-kraken@v0.0.4.jwplayer-plugin-gapro@mono
+    s:sp:channel: WTVJ
+    s:sp:player_name: jw player
+    s:sp:hb_version: js-2.1.1.192-0bfddc
+    l:sp:hb_api_lvl: 4
+    s:event:sid: 1.7557025154097336e+21
+    s:event:type: start
+    l:event:duration: 0
+    l:event:playhead: 0
+    l:event:ts: 1755702515429
+    l:event:prev_ts: -1
+    s:asset:type: main
+    s:asset:name: What can you do to prepare for a possible recession?
+    s:asset:video_id: e0GgqHP07PIg
+    s:asset:publisher: A8AB776A5245B4220A490D44@AdobeOrg
+    l:asset:length: 123
+    s:stream:type: vod
+    l:stream:bitrate: 50000
+    l:stream:fps: 29
+    l:stream:dropped_frames: 0
+    l:stream:startup_time: 0
+    s:meta:a.media.asset: e0GgqHP07PIg
+    s:meta:ovp: html5
+    s:meta:player_type: fullplayer
+    s:meta:network: nbc
+    s:meta:videomarketorigination: WTVJ
+    s:meta:videocontentsource: nbc
+    s:meta:minute: '16:08'
+    s:meta:hour: '16:00'
+    s:meta:day: Wednesday
+    s:meta:date: 08/20/2025
+    s:meta:videompxid: 2423960131947
+    s:meta:platform: desktop
+    s:meta:businessunit: ami
+    s:meta:videopageurl: >-
+      https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+    s:meta:continuousplay: first play
+    s:meta:videotag: economy, on-air, as-seen on
+    s:meta:videocollection: as seen on, local ott video content, responds
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:35 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 2
+- url: >-
+    https://prd.jwpltx.com/v1/jwplayer6/ping.gif?h=1948157271&e=pa&n=4644394599705064&abc=0&aid=NZmKqxH6Ee6MGB6nOJnC5g&amp=0&at=1&c=2&ccp=0&cp=1&d=1&eb=0&ed=6&emi=1b705qki6wdc&i=0&lid=1kxna24pw5i2&lsa=set&mt=1&pbd=1&pbr=1&pgi=138l2tz12uvw&ph=0&pii=0&pl=0&plc=1&pli=196a1mpbyozh&pp=hlsjs&ppm=VOD&prc=1&ps=3&pss=1&pt=What%20can%20you%20do%20to%20prepare%20for%20a%20possible%20recession%3F%20%E2%80%93%20NBC%206%20South%20Florida&pu=https%3A%2F%2Fwww.nbcmiami.com%2Fvideo%2Fon-air%2Fas-seen-on%2Fwhat-can-you-do-to-prepare-for-a-possible-recession%2F3601778%2F&pv=8.30.1&pyc=0&s=0&sdk=0&stc=1&stpe=0&tv=4.0.9&vb=0&vi=0&vl=90&wd=836&ab=1&cme=0&flc=0&lng=en-US&mu=https%3A%2F%2Fprodamdlim.akamaized.net%2Fout%2Fv1%2F5aaf8ce143214eff83ab366031c121d4%2F2bb150785d0e46878b849fb4f8add1c9%2Fd81eee37923941738ba5c009f69b18ec%2Findex.m3u8&pd=2&pdr=&plng=en-US&pni=0&pogt=What%20can%20you%20do%20to%20prepare%20for%20a%20possible%20recession%3F&pr=2&tb=0&vd=123&sa=1755702515435
+  query:
+    h: 1948157271
+    e: pa
+    'n': 4644394599705064
+    abc: 0
+    aid: NZmKqxH6Ee6MGB6nOJnC5g
+    amp: 0
+    at: 1
+    c: 2
+    ccp: 0
+    cp: 1
+    d: 1
+    eb: 0
+    ed: 6
+    emi: 1b705qki6wdc
+    i: 0
+    lid: 1kxna24pw5i2
+    lsa: set
+    mt: 1
+    pbd: 1
+    pbr: 1
+    pgi: 138l2tz12uvw
+    ph: 0
+    pii: 0
+    pl: 0
+    plc: 1
+    pli: 196a1mpbyozh
+    pp: hlsjs
+    ppm: VOD
+    prc: 1
+    ps: 3
+    pss: 1
+    pt: What can you do to prepare for a possible recession? – NBC 6 South Florida
+    pu: >-
+      https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+    pv: 8.30.1
+    pyc: 0
+    s: 0
+    sdk: 0
+    stc: 1
+    stpe: 0
+    tv: 4.0.9
+    vb: 0
+    vi: 0
+    vl: 90
+    wd: 836
+    ab: 1
+    cme: 0
+    flc: 0
+    lng: en-US
+    mu: >-
+      https://prodamdlim.akamaized.net/out/v1/5aaf8ce143214eff83ab366031c121d4/2bb150785d0e46878b849fb4f8add1c9/d81eee37923941738ba5c009f69b18ec/index.m3u8
+    pd: 2
+    pdr: ''
+    plng: en-US
+    pni: 0
+    pogt: What can you do to prepare for a possible recession?
+    pr: 2
+    tb: 0
+    vd: 123
+    sa: 1755702515435
+  filter: /ping.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:35 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter /ping.gif?
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s53581508788932?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2016%3A8%3A36%203%20-60&mid=27003725779549763813107309805284880760&aamlh=6&ce=UTF-8&pageName=on-air%3Adetail%20content%20page&g=https%3A%2F%2Fwww.nbcmiami.com%2Fvideo%2Fon-air%2Fas-seen-on%2Fwhat-can-you-do-to-prepare-for-a-possible-recession%2F3601778%2F&cc=USD&events=event1&v120=%23page%7C0.19%7C1680%7Cwww.nbcmiami.com%3Fp%3D3601778&pe=lnk_o&pev2=CLS&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=A8AB776A5245B4220A490D44%40AdobeOrg&lrt=70&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 16:8:36 3 -60
+    mid: 2.700372577954976e+37
+    aamlh: 6
+    ce: UTF-8
+    pageName: on-air:detail content page
+    g: >-
+      https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+    cc: USD
+    events: event1
+    v120: '#page|0.19|1680|www.nbcmiami.com?p=3601778'
+    pe: lnk_o
+    pev2: CLS
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: A8AB776A5245B4220A490D44@AdobeOrg
+    lrt: 70
+    AQE: 1
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:36 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: https://prebid-a.rubiconproject.com/event
+  query: null
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:08:36 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/on-air/as-seen-on/what-can-you-do-to-prepare-for-a-possible-recession/3601778/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1

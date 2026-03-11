@@ -1,0 +1,179 @@
+{"level":"info","message":"No proxy configuration found.","timestamp":"2025-08-20T14:21:58.872Z"}
+{"level":"info","message":"Chromium called  with following options: ","timestamp":"2025-08-20T14:21:58.874Z"}
+{"level":"info","message":"Done: Creating puppeteer chrome session","timestamp":"2025-08-20T14:21:59.650Z"}
+{"level":"info","message":"Run testHttps","timestamp":"2025-08-20T14:21:59.650Z"}
+{"level":"error","message":"testHttps: HTTPError: Response code 403 (Forbidden)","timestamp":"2025-08-20T14:22:00.116Z"}
+{"error":{"code":"ERR_NON_2XX_3XX_RESPONSE","name":"HTTPError","options":{"agent":{},"allowGetBody":false,"cacheOptions":{},"context":{},"decompress":true,"enableUnixSockets":false,"followRedirect":false,"headers":{"accept-encoding":"gzip, deflate, br","user-agent":"got (https://github.com/sindresorhus/got)"},"hooks":{"afterResponse":[],"beforeError":[],"beforeRedirect":[],"beforeRequest":[],"beforeRetry":[],"init":[]},"http2":false,"https":{},"ignoreInvalidCookies":false,"isStream":false,"maxRedirects":10,"method":"GET","methodRewriting":false,"pagination":{"backoff":0,"countLimit":null,"requestLimit":10000,"stackAllItems":false},"password":"","prefixUrl":"","resolveBodyOnly":false,"responseType":"text","retry":{"backoffLimit":null,"errorCodes":["ETIMEDOUT","ECONNRESET","EADDRINUSE","ECONNREFUSED","EPIPE","ENOTFOUND","ENETUNREACH","EAI_AGAIN"],"limit":2,"methods":["GET","PUT","HEAD","DELETE","OPTIONS","TRACE"],"noise":100,"statusCodes":[408,413,429,500,502,503,504,521,522,524]},"setHost":true,"throwHttpErrors":true,"timeout":{},"url":"https://www.espn.co.uk/video/clip/_/id/45954573","username":""},"timings":{"connect":1755699720024,"end":1755699720113,"lookup":1755699720011,"phases":{"dns":348,"download":1,"firstByte":14,"request":1,"tcp":13,"tls":73,"total":451,"wait":1},"response":1755699720112,"secureConnect":1755699720097,"socket":1755699719663,"start":1755699719662,"upload":1755699720098}},"level":"error","message":"testHttps:","timestamp":"2025-08-20T14:22:00.116Z"}
+{"level":"error","message":"testHttps: HTTPError: Response code 403 (Forbidden)","timestamp":"2025-08-20T14:22:00.269Z"}
+{"error":{"code":"ERR_NON_2XX_3XX_RESPONSE","name":"HTTPError","options":{"agent":{},"allowGetBody":false,"cacheOptions":{},"context":{},"decompress":true,"enableUnixSockets":false,"followRedirect":true,"headers":{"accept-encoding":"gzip, deflate, br","user-agent":"got (https://github.com/sindresorhus/got)"},"hooks":{"afterResponse":[],"beforeError":[],"beforeRedirect":[],"beforeRequest":[],"beforeRetry":[],"init":[]},"http2":false,"https":{"rejectUnauthorized":false},"ignoreInvalidCookies":false,"isStream":false,"maxRedirects":10,"method":"GET","methodRewriting":false,"pagination":{"backoff":0,"countLimit":null,"requestLimit":10000,"stackAllItems":false},"password":"","prefixUrl":"","resolveBodyOnly":false,"responseType":"text","retry":{"backoffLimit":null,"errorCodes":["ETIMEDOUT","ECONNRESET","EADDRINUSE","ECONNREFUSED","EPIPE","ENOTFOUND","ENETUNREACH","EAI_AGAIN"],"limit":2,"methods":["GET","PUT","HEAD","DELETE","OPTIONS","TRACE"],"noise":100,"statusCodes":[408,413,429,500,502,503,504,521,522,524]},"setHost":true,"throwHttpErrors":true,"timeout":{},"url":"http://www.espn.co.uk/video/clip/_/id/45954573","username":""},"timings":{"connect":1755699720186,"end":1755699720268,"lookup":1755699720118,"phases":{"dns":1,"download":0,"firstByte":82,"request":0,"tcp":68,"total":151,"wait":0},"response":1755699720268,"socket":1755699720117,"start":1755699720117,"upload":1755699720186}},"level":"error","message":"testHttps:","timestamp":"2025-08-20T14:22:00.269Z"}
+{"level":"info","message":"Done: Testing connection using testHttps and testSSL","timestamp":"2025-08-20T14:22:00.270Z"}
+{"level":"info","message":"browsing now to https://www.espn.co.uk/video/clip/_/id/45954573","timestamp":"2025-08-20T14:22:00.270Z","type":"Browser"}
+{"level":"info","message":"LocalStorage filled with key(s) testlocalkey for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:01.314Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.espn.co.uk with key s_ensNR.","timestamp":"2025-08-20T14:22:01.346Z"}
+{"level":"info","message":"Session Cookie (JS) set for host www.espn.co.uk with key s_ensCDS.","timestamp":"2025-08-20T14:22:01.352Z"}
+{"level":"info","message":"Session Cookie (JS) set for host www.espn.co.uk with key _dcf.","timestamp":"2025-08-20T14:22:01.353Z"}
+{"level":"info","message":"Session Cookie (JS) set for host www.espn.co.uk with key s_ensRegion.","timestamp":"2025-08-20T14:22:01.353Z"}
+{"level":"info","message":"Session Cookie (JS) set for host www.espn.co.uk with key s_ensNonIab.","timestamp":"2025-08-20T14:22:01.700Z"}
+{"level":"info","message":"LocalStorage filled with key(s) 1755699721980 for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:01.984Z"}
+{"level":"info","message":"Session Cookie (JS) set for host espn.co.uk with key block.check.","timestamp":"2025-08-20T14:22:02.366Z"}
+{"level":"info","message":"LocalStorage filled with key(s) storage_feature_test for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:02.400Z"}
+{"level":"info","message":"LocalStorage filled with key(s) storage_feature_test for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:02.401Z"}
+{"level":"info","message":"LocalStorage filled with key(s)  for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:02.415Z"}
+{"level":"info","message":"LocalStorage filled with key(s) recent-favs-key for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:02.416Z"}
+{"level":"info","message":"LocalStorage filled with key(s) geo for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:02.454Z"}
+{"level":"info","message":"Session Cookie (JS) set for host www.espn.co.uk with key country.","timestamp":"2025-08-20T14:22:02.455Z"}
+{"level":"info","message":"Session Cookie (JS) set for host espn.co.uk with key userZip.","timestamp":"2025-08-20T14:22:02.455Z"}
+{"level":"info","message":"Session Cookie (JS) set for host espn.co.uk with key country.","timestamp":"2025-08-20T14:22:02.456Z"}
+{"level":"info","message":"Session Cookie (JS) set for host espn.co.uk with key hashedIp.","timestamp":"2025-08-20T14:22:02.456Z"}
+{"level":"info","message":"Session Cookie (JS) set for host espn.co.uk with key userZip.","timestamp":"2025-08-20T14:22:02.456Z"}
+{"level":"info","message":"Session Cookie (JS) set for host espn.co.uk with key country.","timestamp":"2025-08-20T14:22:02.457Z"}
+{"level":"info","message":"Session Cookie (JS) set for host espn.co.uk with key hashedIp.","timestamp":"2025-08-20T14:22:02.457Z"}
+{"level":"info","message":"LocalStorage filled with key(s) TWDC-DTCI_ENSIGHTEN_PRIVACY_TLD-www.espn.co.uk for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:02.464Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host espn.co.uk with key OptanonConsent.","timestamp":"2025-08-20T14:22:02.559Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host espn.co.uk with key OptanonConsent.","timestamp":"2025-08-20T14:22:02.560Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host espn.co.uk with key OptanonConsent.","timestamp":"2025-08-20T14:22:02.561Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host espn.co.uk with key OptanonConsent.","timestamp":"2025-08-20T14:22:02.615Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host espn.co.uk with key OptanonConsent.","timestamp":"2025-08-20T14:22:02.653Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host espn.co.uk with key OptanonConsent.","timestamp":"2025-08-20T14:22:02.653Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host espn.co.uk with key OptanonConsent.","timestamp":"2025-08-20T14:22:02.654Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host espn.co.uk with key OptanonConsent.","timestamp":"2025-08-20T14:22:02.655Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host espn.co.uk with key OptanonConsent.","timestamp":"2025-08-20T14:22:02.738Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host espn.co.uk with key OptanonConsent.","timestamp":"2025-08-20T14:22:02.740Z"}
+{"level":"info","message":"LocalStorage filled with key(s) ESPNWatchSDK.Client.partner for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:02.889Z"}
+{"level":"info","message":"LocalStorage filled with key(s) ESPNWatchSDK.Client.platform for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:02.890Z"}
+{"level":"info","message":"LocalStorage filled with key(s) ESPNWatchSDK.Client.version for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:02.891Z"}
+{"level":"info","message":"LocalStorage filled with key(s) ESPNWatchSDK.Client.deviceId for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:02.891Z"}
+{"level":"info","message":"LocalStorage filled with key(s) canWrite for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:03.523Z"}
+{"level":"info","message":"LocalStorage filled with key(s) canWrite for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:03.524Z"}
+{"level":"info","message":"LocalStorage filled with key(s) storageVersion for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:03.524Z"}
+{"level":"info","message":"LocalStorage filled with key(s) canWrite for origin https://sp.auth.adobe.com.","timestamp":"2025-08-20T14:22:03.527Z"}
+{"level":"info","message":"LocalStorage filled with key(s) storageVersion for origin https://sp.auth.adobe.com.","timestamp":"2025-08-20T14:22:03.549Z"}
+{"level":"info","message":"LocalStorage filled with key(s) canWrite for origin https://sp.auth.adobe.com.","timestamp":"2025-08-20T14:22:03.550Z"}
+{"level":"info","message":"LocalStorage filled with key(s) applicationRegistration for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:03.561Z"}
+{"level":"info","message":"LocalStorage filled with key(s) accessToken for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:03.562Z"}
+{"level":"info","message":"LocalStorage filled with key(s) regCode for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:03.562Z"}
+{"level":"info","message":"LocalStorage filled with key(s) entitlementToken for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:03.562Z"}
+{"level":"info","message":"Session Cookie (JS) set for host www.espn.co.uk with key client_type.","timestamp":"2025-08-20T14:22:03.563Z"}
+{"level":"info","message":"Session Cookie (JS) set for host www.espn.co.uk with key client_version.","timestamp":"2025-08-20T14:22:03.563Z"}
+{"level":"info","message":"LocalStorage filled with key(s) canWrite for origin https://sp.auth.adobe.com.","timestamp":"2025-08-20T14:22:03.565Z"}
+{"level":"info","message":"LocalStorage filled with key(s) entitlementToken for origin https://sp.auth.adobe.com.","timestamp":"2025-08-20T14:22:03.566Z"}
+{"level":"info","message":"LocalStorage filled with key(s) FanManager.anonSwid for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:03.592Z"}
+{"level":"info","message":"LocalStorage filled with key(s) iconLoaderFitt for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:03.714Z"}
+{"level":"info","message":"LocalStorage filled with key(s) __bam_sdk_serverTime for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:03.846Z"}
+{"level":"info","message":"LocalStorage filled with key(s) __bam_sdk_device_grant--espn-a9b93989_prod for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:03.846Z"}
+{"level":"info","message":"LocalStorage filled with key(s) __bam_sdk_access--espn-a9b93989_prod for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:03.847Z"}
+{"level":"warn","message":"WebSocket opened with url wss://espn.connections.edge.bamgrid.com/dfcc3f/connection?X-Application-Version=0.0.1&X-BAMSDK-Client-ID=espn-a9b93989&X-BAMSDK-Platform=javascript/linux/chrome&X-BAMSDK-Version=32.5&X-DSS-Edge-Accept=vnd.dss.edge+json;%20version=2&X-Request-ID=eea0a3f3-2b2a-499f-9d91-cf6f8b2be76c","timestamp":"2025-08-20T14:22:03.850Z","type":"WebSocket"}
+{"level":"info","message":"LocalStorage filled with key(s) __bam_sdk_session_info--espn-a9b93989_prod for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:03.851Z"}
+{"level":"info","message":"LocalStorage filled with key(s) __bam_sdk_feature_flags--espn-a9b93989_prod for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:03.851Z"}
+{"level":"info","message":"LocalStorage filled with key(s) __bam_sdk_device_grant--espn-a9b93989_prod for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:03.851Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.espn.co.uk with key __fitt-sess-device.prod.","timestamp":"2025-08-20T14:22:03.854Z"}
+{"level":"info","message":"Session Cookie (JS) set for host espn.co.uk with key dtcAuth.","timestamp":"2025-08-20T14:22:03.917Z"}
+{"level":"info","message":"LocalStorage filled with key(s) rc::a for origin https://www.google.com.","timestamp":"2025-08-20T14:22:03.985Z"}
+{"level":"info","message":"LocalStorage filled with key(s) applicationRegistration for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:04.200Z"}
+{"level":"info","message":"Session Cookie (JS) set for host www.espn.co.uk with key client_type.","timestamp":"2025-08-20T14:22:04.201Z"}
+{"level":"info","message":"Session Cookie (JS) set for host www.espn.co.uk with key client_version.","timestamp":"2025-08-20T14:22:04.201Z"}
+{"level":"info","message":"LocalStorage filled with key(s) accessToken for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:04.424Z"}
+{"level":"info","message":"Session Cookie (JS) set for host www.espn.co.uk with key client_type.","timestamp":"2025-08-20T14:22:04.424Z"}
+{"level":"info","message":"Session Cookie (JS) set for host www.espn.co.uk with key client_version.","timestamp":"2025-08-20T14:22:04.425Z"}
+{"level":"info","message":"LocalStorage filled with key(s) Conviva.sdkConfig for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:04.484Z"}
+{"level":"info","message":"LocalStorage filled with key(s) canWrite for origin https://sp.auth.adobe.com.","timestamp":"2025-08-20T14:22:04.556Z"}
+{"level":"info","message":"LocalStorage filled with key(s) watchsdk.web_adobe_pass_authenticator.state for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:04.770Z"}
+{"level":"info","message":"LocalStorage filled with key(s)  for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:04.770Z"}
+{"level":"info","message":"LocalStorage filled with key(s) watchsdk.web_adobe_pass_authenticator.state for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:04.770Z"}
+{"level":"info","message":"LocalStorage filled with key(s) watchsdk.web_adobe_pass_authenticator.state for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:04.770Z"}
+{"level":"info","message":"Session Cookie (JS) set for host espn.co.uk with key block.check.","timestamp":"2025-08-20T14:22:04.771Z"}
+{"level":"info","message":"Session Cookie (JS) set for host espn.co.uk with key espn-prev-page.","timestamp":"2025-08-20T14:22:04.772Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host espn.co.uk with key espn-nav-item.","timestamp":"2025-08-20T14:22:04.772Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host espn.co.uk with key espn-nav-layer.","timestamp":"2025-08-20T14:22:04.773Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host espn.co.uk with key espn-nav-item.","timestamp":"2025-08-20T14:22:04.773Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host espn.co.uk with key espn-nav-layer.","timestamp":"2025-08-20T14:22:04.773Z"}
+{"level":"info","message":"LocalStorage filled with key(s) excludeIds for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:04.888Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.espn.co.uk with key tvid.","timestamp":"2025-08-20T14:22:05.320Z"}
+{"level":"info","message":"Session Cookie (JS) set for host espn.co.uk with key tvid.","timestamp":"2025-08-20T14:22:05.322Z"}
+{"level":"info","message":"Session Cookie (JS) set for host www.espn.co.uk with key tvid.","timestamp":"2025-08-20T14:22:05.323Z"}
+{"level":"info","message":"Session Cookie (JS) set for host www.espn.co.uk with key s_ensNonIab.","timestamp":"2025-08-20T14:22:05.345Z"}
+{"level":"info","message":"LocalStorage filled with key(s) TWDC-DTCI_ENSIGHTEN_ALLOWED_URLS for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.407Z"}
+{"level":"info","message":"LocalStorage filled with key(s) TWDC-DTCI_ENSIGHTEN_BLOCKED_URLS for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.407Z"}
+{"level":"info","message":"Session Cookie (JS) set for host co.uk with key TEST_AMCV_COOKIE_WRITE.","timestamp":"2025-08-20T14:22:05.412Z"}
+{"level":"info","message":"Session Cookie (JS) set for host espn.co.uk with key TEST_AMCV_COOKIE_WRITE.","timestamp":"2025-08-20T14:22:05.413Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host espn.co.uk with key TEST_AMCV_COOKIE_WRITE.","timestamp":"2025-08-20T14:22:05.414Z"}
+{"level":"info","message":"Session Cookie (JS) set for host co.uk with key TEST_AMCV_COOKIE_WRITE.","timestamp":"2025-08-20T14:22:05.416Z"}
+{"level":"info","message":"Session Cookie (JS) set for host espn.co.uk with key TEST_AMCV_COOKIE_WRITE.","timestamp":"2025-08-20T14:22:05.417Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host espn.co.uk with key TEST_AMCV_COOKIE_WRITE.","timestamp":"2025-08-20T14:22:05.418Z"}
+{"level":"info","message":"Session Cookie (JS) set for host co.uk with key TEST_AMCV_COOKIE_WRITE.","timestamp":"2025-08-20T14:22:05.419Z"}
+{"level":"info","message":"Session Cookie (JS) set for host espn.co.uk with key TEST_AMCV_COOKIE_WRITE.","timestamp":"2025-08-20T14:22:05.419Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host espn.co.uk with key TEST_AMCV_COOKIE_WRITE.","timestamp":"2025-08-20T14:22:05.421Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host espn.co.uk with key AMCV_EE0201AC512D2BE80A490D4C%40AdobeOrg.","timestamp":"2025-08-20T14:22:05.424Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host espn.co.uk with key AMCV_EE0201AC512D2BE80A490D4C%40AdobeOrg.","timestamp":"2025-08-20T14:22:05.438Z"}
+{"level":"info","message":"LocalStorage filled with key(s) __storage_test__ for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.541Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionAnonId for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.541Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.542Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.542Z"}
+{"level":"info","message":"LocalStorage filled with key(s) __storage_test__ for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.542Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.543Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.543Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.544Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.545Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.545Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionEvents for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.546Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.546Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.546Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionEvents for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.546Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.547Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.547Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionEvents for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.547Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.548Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.548Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionEvents for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.548Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.548Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.549Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionEvents for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.549Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.549Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.549Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionEvents for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.550Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.550Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.550Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionEvents for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.550Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.551Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.551Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionEvents for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.551Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.552Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.552Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionEvents for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:05.552Z"}
+{"level":"info","message":"LocalStorage filled with key(s) canWrite for origin https://sp.auth.adobe.com.","timestamp":"2025-08-20T14:22:05.558Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host espn.co.uk with key AMCV_EE0201AC512D2BE80A490D4C%40AdobeOrg.","timestamp":"2025-08-20T14:22:05.576Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host espn.co.uk with key AMCV_EE0201AC512D2BE80A490D4C%40AdobeOrg.","timestamp":"2025-08-20T14:22:05.577Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host espn.co.uk with key AMCV_EE0201AC512D2BE80A490D4C%40AdobeOrg.","timestamp":"2025-08-20T14:22:05.578Z"}
+{"level":"info","message":"Session Cookie (JS) set for host espn.co.uk with key AMCVS_EE0201AC512D2BE80A490D4C%40AdobeOrg.","timestamp":"2025-08-20T14:22:05.579Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host espn.co.uk with key AMCV_EE0201AC512D2BE80A490D4C%40AdobeOrg.","timestamp":"2025-08-20T14:22:05.580Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host espn.co.uk with key AMCV_EE0201AC512D2BE80A490D4C%40AdobeOrg.","timestamp":"2025-08-20T14:22:05.583Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host espn.co.uk with key AMCV_EE0201AC512D2BE80A490D4C%40AdobeOrg.","timestamp":"2025-08-20T14:22:05.681Z"}
+{"level":"info","message":"Session Cookie (JS) set for host uk with key s_ac.","timestamp":"2025-08-20T14:22:05.683Z"}
+{"level":"info","message":"Session Cookie (JS) set for host co.uk with key s_ac.","timestamp":"2025-08-20T14:22:05.683Z"}
+{"level":"info","message":"Session Cookie (JS) set for host espn.co.uk with key s_ac.","timestamp":"2025-08-20T14:22:05.684Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host espn.co.uk with key s_ac.","timestamp":"2025-08-20T14:22:05.684Z"}
+{"level":"info","message":"Session Cookie (JS) set for host espn.co.uk with key s_cc.","timestamp":"2025-08-20T14:22:05.685Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host espn.co.uk with key AMCV_EE0201AC512D2BE80A490D4C%40AdobeOrg.","timestamp":"2025-08-20T14:22:05.690Z"}
+{"level":"info","message":"LocalStorage filled with key(s) canWrite for origin https://sp.auth.adobe.com.","timestamp":"2025-08-20T14:22:06.564Z"}
+{"level":"warn","message":"WebSocket opened with url wss://espn.connections.edge.bamgrid.com/dfcc3f/connection?X-Application-Version=0.0.1&X-BAMSDK-Client-ID=espn-a9b93989&X-BAMSDK-Platform=javascript/linux/chrome&X-BAMSDK-Version=32.5&X-DSS-Edge-Accept=vnd.dss.edge+json;%20version=2&X-Request-ID=5df663ac-eaff-4ebc-ad93-0c274bd5eae5","timestamp":"2025-08-20T14:22:06.869Z","type":"WebSocket"}
+{"level":"info","message":"Done: Loading page","timestamp":"2025-08-20T14:22:07.478Z"}
+{"level":"info","message":"LocalStorage filled with key(s) canWrite for origin https://sp.auth.adobe.com.","timestamp":"2025-08-20T14:22:07.606Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:07.854Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:07.855Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:07.856Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:07.857Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:07.857Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:07.858Z"}
+{"level":"info","message":"LocalStorage filled with key(s) __disney_web_player_local_storage for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:07.880Z"}
+{"level":"info","message":"Done: Collecting screenshots","timestamp":"2025-08-20T14:22:08.102Z"}
+{"level":"info","message":"Done: Collecting links","timestamp":"2025-08-20T14:22:08.113Z"}
+{"level":"info","message":"Done: Collecting forms","timestamp":"2025-08-20T14:22:08.116Z"}
+{"level":"info","message":"Done: Collecting cookies","timestamp":"2025-08-20T14:22:08.119Z"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T14:22:08.126Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T14:22:08.133Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T14:22:08.134Z","type":"Browser"}
+{"level":"info","message":"Done: Collecting local storage","timestamp":"2025-08-20T14:22:08.135Z"}
+{"level":"info","message":"Done: Collecting websocket log","timestamp":"2025-08-20T14:22:08.135Z"}
+{"level":"info","message":"Done: Browsing samples","timestamp":"2025-08-20T14:22:08.135Z"}
+{"level":"info","message":"LocalStorage filled with key(s) visionSession for origin https://www.espn.co.uk.","timestamp":"2025-08-20T14:22:08.198Z"}
+{"level":"info","message":"Done: Ending session","timestamp":"2025-08-20T14:22:08.476Z"}

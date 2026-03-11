@@ -1,0 +1,1090 @@
+- url: https://cadmus.script.ac/d275im4r3zngba/script.js
+  query: null
+  filter: '||script.ac^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:15 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||script.ac^
+  occurrances: 1
+- url: https://global.ketchcdn.com/web/v3/config/newsweek/website_smart_tag/boot.js
+  query: null
+  filter: '||ketchcdn.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:12:15 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        fanboy-annoyance.txt filter ||ketchcdn.com^$third-party
+  occurrances: 1
+- url: https://www.googletagmanager.com/gtm.js?id=GTM-TVS8NW5
+  query:
+    id: GTM-TVS8NW5
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:15 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://ak.sail-horizon.com/spm/spm.v1.min.js
+  query: null
+  filter: '||sail-horizon.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:12:15 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        fanboy-annoyance.txt filter ||sail-horizon.com^$third-party
+  occurrances: 1
+- url: >-
+    https://ats-wrapper.privacymanager.io/ats-modules/6fbf74f5-22f0-45ea-952c-e066909dd9f1/ats.js
+  query: null
+  filter: '||privacymanager.io^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:12:15 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        fanboy-annoyance.txt filter ||privacymanager.io^$third-party
+  occurrances: 1
+- url: https://silo43.p7cloud.net/as1.js?uri=https://www.newsweek.com
+  query:
+    uri: https://www.newsweek.com
+  filter: '||p7cloud.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:15 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||p7cloud.net^
+  occurrances: 1
+- url: https://try.abtasty.com/c4a0dd092c4ac5e3805ceba21d391d38.js
+  query: null
+  filter: '||try.abtasty.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:15 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||try.abtasty.com^
+  occurrances: 1
+- url: https://gc.newsweek.com/front/js/counter.js
+  query: null
+  filter: '||gc.newsweek.com/front/js/counter.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:15 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||gc.newsweek.com/front/js/counter.js
+  occurrances: 1
+- url: >-
+    https://stats.newsweek.com/counter/article?ack=sys_callback&site_id=7&c_what=section&a_id=0&r_id=0&c_id=0&c_url=/&referer=&device=desktop&a_editor=1&c_country=GB&xz=5&c_uque=1&c_ruque=1&c_visits=1
+  query:
+    ack: sys_callback
+    site_id: 7
+    c_what: section
+    a_id: 0
+    r_id: 0
+    c_id: 0
+    c_url: /
+    referer: ''
+    device: desktop
+    a_editor: 1
+    c_country: GB
+    xz: 5
+    c_uque: 1
+    c_ruque: 1
+    c_visits: 1
+  filter: '||stats.newsweek.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:16 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||stats.newsweek.com^
+  occurrances: 1
+- url: >-
+    https://vtrk.doubleverify.com/?ec=dvtag&ea=ad-request&ctx=17474756&cmp=DV1575293&cd111=queue-timeout&cm106=0&cm107=1165&cd112=modern&cd115=&cm116=1&cd102=847a954&cd103=&cd107=2dda9917-fe27-4b13-82f8-3007198e6aa0&cd109=modern&cd108=&cd105=17474756&cd106=DV1575293&cd104=www.newsweek.com&cd101=ad-request&cm101=1&cid=d6af183f-a25e-4c55-8b4c-8ac050278512&t=event&v=1&z=d6af183f-a25e-4c55-8b4c-8ac050278512&cd160=d6af183f-a25e-4c55-8b4c-8ac050278512
+  query:
+    ec: dvtag
+    ea: ad-request
+    ctx: 17474756
+    cmp: DV1575293
+    cd111: queue-timeout
+    cm106: 0
+    cm107: 1165
+    cd112: modern
+    cd115: ''
+    cm116: 1
+    cd102: 847a954
+    cd103: ''
+    cd107: 2dda9917-fe27-4b13-82f8-3007198e6aa0
+    cd109: modern
+    cd108: ''
+    cd105: 17474756
+    cd106: DV1575293
+    cd104: www.newsweek.com
+    cd101: ad-request
+    cm101: 1
+    cid: d6af183f-a25e-4c55-8b4c-8ac050278512
+    t: event
+    v: 1
+    z: d6af183f-a25e-4c55-8b4c-8ac050278512
+    cd160: d6af183f-a25e-4c55-8b4c-8ac050278512
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:16 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter $ping,third-party
+  occurrances: 3
+- url: https://secure.cdn.fastclick.net/js/pubcid/latest/pubcid.min.js
+  query: null
+  filter: /pubcid.min.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:16 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter /pubcid.min.js
+  occurrances: 1
+- url: https://tags.crwdcntrl.net/lt/c/16576/sync.min.js
+  query: null
+  filter: '||crwdcntrl.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:16 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||crwdcntrl.net^
+  occurrances: 1
+- url: >-
+    https://cdn.hadronid.net/hadron.js?url=https%3A%2F%2Fwww.newsweek.com%2F&ref=&_it=amazon&partner_id=883
+  query:
+    url: https://www.newsweek.com/
+    ref: ''
+    _it: amazon
+    partner_id: 883
+  filter: '||hadronid.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:16 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||hadronid.net^$third-party
+  occurrances: 1
+- url: https://static.anonymised.io/light/loader.js
+  query: null
+  filter: '||anonymised.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:16 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||anonymised.io^$third-party
+  occurrances: 1
+- url: >-
+    https://www.googletagmanager.com/gtag/js?id=G-2PP6KZK9B2&cx=c&gtm=45He58i1v811978935za200
+  query:
+    id: G-2PP6KZK9B2
+    cx: c
+    gtm: 45He58i1v811978935za200
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:16 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://sb.scorecardresearch.com/cs/6972086/beacon.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:16 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://cdn.ketchjs.com/lanyard/v2/lanyard.js
+  query: null
+  filter: '||ketchjs.com/lanyard/'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:12:16 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        fanboy-annoyance.txt filter ||ketchjs.com/lanyard/
+  occurrances: 1
+- url: https://api.assertcom.de/pageview
+  query: null
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:16 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter $ping,third-party
+  occurrances: 2
+- url: https://geo.privacymanager.io/
+  query: null
+  filter: '||privacymanager.io^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:12:16 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        fanboy-annoyance.txt filter ||privacymanager.io^$third-party
+  occurrances: 2
+- url: >-
+    https://api.sail-personalize.com/v1/personalize/simple?pageviews=1&isMobile=0&okv=%7B%22page_type%22%3A%22homepage%22%2C%22trsource%22%3A%22Direct%22%2C%22platform_type%22%3A%22other%22%7D
+  query:
+    pageviews: 1
+    isMobile: 0
+    okv:
+      page_type: homepage
+      trsource: Direct
+      platform_type: other
+  filter: '?pageviews=$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:16 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ?pageviews=$third-party
+  occurrances: 2
+- url: https://try.abtasty.com/shared/commons.12c836eb88fdf410d455.js
+  query: null
+  filter: '||try.abtasty.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:16 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||try.abtasty.com^
+  occurrances: 1
+- url: >-
+    https://try.abtasty.com/c4a0dd092c4ac5e3805ceba21d391d38/main.05fbf5c9aaeeb0545577.js
+  query: null
+  filter: '||try.abtasty.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:16 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||try.abtasty.com^
+  occurrances: 1
+- url: https://try.abtasty.com/shared/me.e0c994d88b13c5a52123.js
+  query: null
+  filter: '||try.abtasty.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:16 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||try.abtasty.com^
+  occurrances: 1
+- url: https://cdn.cxense.com/cx.cce.js
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:16 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: https://sb.scorecardresearch.com/internal-cs/default/beacon.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:16 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: >-
+    https://silo43.p7cloud.net/if.html?gdpr=false&gdprConsent=false&tpd=true&md=false
+  query:
+    gdpr: false
+    gdprConsent: false
+    tpd: true
+    md: false
+  filter: '||p7cloud.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:16 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||p7cloud.net^
+  occurrances: 1
+- url: https://js.adsrvr.org/up_loader.1.1.0.js
+  query: null
+  filter: '||adsrvr.org^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:16 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||adsrvr.org^$third-party
+  occurrances: 1
+- url: https://try.abtasty.com/shared/analytics.247c52c79c553b46c927.js
+  query: null
+  filter: '||try.abtasty.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:17 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||try.abtasty.com^
+  occurrances: 1
+- url: https://ua.p7cloud.net/asp?aspan=YXJjc3Bhbi11c2VyOmFyY3NwYW4tZHJvd3NzYXA
+  query:
+    aspan: YXJjc3Bhbi11c2VyOmFyY3NwYW4tZHJvd3NzYXA
+  filter: '||p7cloud.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:17 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||p7cloud.net^
+  occurrances: 1
+- url: https://location.p7cloud.net/locdot
+  query: null
+  filter: '||p7cloud.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:17 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||p7cloud.net^
+  occurrances: 1
+- url: https://connect.facebook.net/en_US/fbevents.js
+  query: null
+  filter: /fbevents.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:17 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter /fbevents.js
+  occurrances: 1
+- url: >-
+    https://pixel.tapad.com/idsync/ex/receive?partner_id=3416&partner_device_id=3dd04224-a5e5-4c40-9439-041ac32d4e0d
+  query:
+    partner_id: 3416
+    partner_device_id: 3dd04224-a5e5-4c40-9439-041ac32d4e0d
+  filter: '||tapad.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:17 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||tapad.com^$third-party
+  occurrances: 1
+- url: https://www.facebook.com/tr?id=496391994180701&ev=PageView&noscript=1
+  query:
+    id: 496391994180701
+    ev: PageView
+    noscript: 1
+  filter: .facebook.com/tr?$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:17 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter .facebook.com/tr?$image
+  occurrances: 3
+- url: >-
+    https://silo43.p7cloud.net/p.png?visit=custom&arcid=3dd04224-a5e5-4c40-9439-041ac32d4e0d&ed={%22v%22:294,%22sid%22:%221j340je4k0d9f73634718ef%22,%22PageCustom%22:{%22browserLanguage%22:null,%22contentType%22:null,%22entityBundle%22:null,%22entityId%22:null,%22pageName%22:null,%22pageType%22:%22homepage%22,%22paragraphBucket%22:null,%22section%22:null,%22team%22:null,%22topics%22:null,%22totalAds%22:4,%22video%22:false,%22wordCount%22:null,%22writer%22:null}}&cb=1755702737071
+  query:
+    visit: custom
+    arcid: 3dd04224-a5e5-4c40-9439-041ac32d4e0d
+    ed:
+      v: 294
+      sid: 1j340je4k0d9f73634718ef
+      PageCustom:
+        browserLanguage: null
+        contentType: null
+        entityBundle: null
+        entityId: null
+        pageName: null
+        pageType: homepage
+        paragraphBucket: null
+        section: null
+        team: null
+        topics: null
+        totalAds: 4
+        video: false
+        wordCount: null
+        writer: null
+    cb: 1755702737071
+  filter: '||p7cloud.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:17 GMT
+  stack:
+    - fileName: >-
+        https://silo43.p7cloud.net/if.html?gdpr=false&gdprConsent=false&tpd=true&md=false
+      source: >-
+        requested from
+        https://silo43.p7cloud.net/if.html?gdpr=false&gdprConsent=false&tpd=true&md=false
+        and matched with easyprivacy.txt filter ||p7cloud.net^
+  occurrances: 2
+- url: >-
+    https://region1.analytics.google.com/g/collect?v=2&tid=G-2PP6KZK9B2&gtm=45je58i1v9105243044z8811978935za200zb811978935zd811978935&_p=1755702735095&_gaz=1&gcs=G111&gcd=13t3t3t3l5l1&npa=0&dma=0&tcfd=1000g&tag_exp=101509157~103116026~103200004~103233427~104527906~104528501~104684208~104684211~104948813&gdid=dN2JhM2&cid=1812720737.1755702737&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=&_s=1&dl=https%3A%2F%2Fwww.newsweek.com%2F&sid=1755702737&sct=1&seg=0&dt=Newsweek%20-%20News%2C%20Analysis%2C%20Politics%2C%20Business%2C%20Technology&en=page_view&_fv=1&_nsi=1&_ss=1&ep.author=&ep.section=&ep.adblock=N&ep.content_channel=n%2Fa&ep.page_type=homepage&ep.platform=web&ep.NoPassFQ=ndef&ep.fq_used=Y&ep.login_status=anon&ep.wordcount=0&ep.trsource=Direct&ep.con_type=4g&ep.brtype=web&ep.emlhs=N&ep.idl_env=N&epn.abt=1&ep.subsection=&ep.cdepl=no_label&ep.cdepl_group=no_label&ep.highval=0&ep.uid2=N&tfd=2310
+  query:
+    v: 2
+    tid: G-2PP6KZK9B2
+    gtm: 45je58i1v9105243044z8811978935za200zb811978935zd811978935
+    _p: 1755702735095
+    _gaz: 1
+    gcs: G111
+    gcd: 13t3t3t3l5l1
+    npa: 0
+    dma: 0
+    tcfd: 1000g
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527906~104528501~104684208~104684211~104948813
+    gdid: dN2JhM2
+    cid: 1812720737.1755702
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: ''
+    _s: 1
+    dl: https://www.newsweek.com/
+    sid: 1755702737
+    sct: 1
+    seg: 0
+    dt: Newsweek - News, Analysis, Politics, Business, Technology
+    en: page_view
+    _fv: 1
+    _nsi: 1
+    _ss: 1
+    ep.author: ''
+    ep.section: ''
+    ep.adblock: 'N'
+    ep.content_channel: n/a
+    ep.page_type: homepage
+    ep.platform: web
+    ep.NoPassFQ: ndef
+    ep.fq_used: 'Y'
+    ep.login_status: anon
+    ep.wordcount: 0
+    ep.trsource: Direct
+    ep.con_type: 4g
+    ep.brtype: web
+    ep.emlhs: 'N'
+    ep.idl_env: 'N'
+    epn.abt: 1
+    ep.subsection: ''
+    ep.cdepl: no_label
+    ep.cdepl_group: no_label
+    ep.highval: 0
+    ep.uid2: 'N'
+    tfd: 2310
+  filter: '||analytics.google.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:17 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||analytics.google.com^$third-party
+  occurrances: 2
+- url: >-
+    https://stats.g.doubleclick.net/g/collect?v=2&tid=G-2PP6KZK9B2&cid=1812720737.1755702737&gtm=45je58i1v9105243044z8811978935za200zb811978935zd811978935&aip=1&dma=0&gcs=G111&gcd=13t3t3t3l5l1&npa=0&frm=0&tag_exp=101509157~103116026~103200004~103233427~104527906~104528501~104684208~104684211~104948813
+  query:
+    v: 2
+    tid: G-2PP6KZK9B2
+    cid: 1812720737.1755702
+    gtm: 45je58i1v9105243044z8811978935za200zb811978935zd811978935
+    aip: 1
+    dma: 0
+    gcs: G111
+    gcd: 13t3t3t3l5l1
+    npa: 0
+    frm: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527906~104528501~104684208~104684211~104948813
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:17 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: https://static.anonymised.io/light/publisher.js?v=1.3.30
+  query:
+    v: 1.3.30
+  filter: '||anonymised.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:17 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||anonymised.io^$third-party
+  occurrances: 1
+- url: >-
+    https://pixel.tapad.com/idsync/ex/receive/check?partner_id=3416&partner_device_id=3dd04224-a5e5-4c40-9439-041ac32d4e0d
+  query:
+    partner_id: 3416
+    partner_device_id: 3dd04224-a5e5-4c40-9439-041ac32d4e0d
+  filter: '||tapad.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:17 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||tapad.com^$third-party
+  occurrances: 1
+- url: https://global.ketchcdn.com/web/v3/ip
+  query: null
+  filter: '||ketchcdn.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:12:17 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        fanboy-annoyance.txt filter ||ketchcdn.com^$third-party
+  occurrances: 1
+- url: >-
+    https://sb.scorecardresearch.com/b?c1=2&c2=6972086&cs_it=b1&cv=4.13.0%2B2504041036&ns__t=1755702737395&ns_c=UTF-8&cs_cfg=1101110&c7=https%3A%2F%2Fwww.newsweek.com%2F&c8=Newsweek%20-%20News%2C%20Analysis%2C%20Politics%2C%20Business%2C%20Technology&c9=
+  query:
+    c1: 2
+    c2: 6972086
+    cs_it: b1
+    cv: 4.13.0+2504041036
+    ns__t: 1755702737395
+    ns_c: UTF-8
+    cs_cfg: 1101110
+    c7: https://www.newsweek.com/
+    c8: Newsweek - News, Analysis, Politics, Business, Technology
+    c9: ''
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:17 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://cdn.cxense.com/cx.js
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:17 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||cxense.com^
+  occurrances: 2
+- url: >-
+    https://connect.facebook.net/signals/config/496391994180701?v=2.9.225&r=stable&domain=www.newsweek.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137
+  query:
+    v: 2.9.225
+    r: stable
+    domain: www.newsweek.com
+    hme: 3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8
+    ex_m: >-
+      84,145,126,18,119,59,40,120,65,58,133,73,13,83,26,114,105,63,66,113,130,92,135,7,3,4,6,5,2,74,82,136,210,157,53,215,212,213,46,172,25,62,219,218,160,28,52,8,55,78,79,80,85,109,27,24,112,108,107,127,64,129,128,42,110,51,102,12,132,37,201,203,167,21,22,23,15,16,36,33,34,69,75,77,90,118,121,38,91,19,17,96,60,31,123,122,124,115,20,30,50,89,131,29,182,153,259,199,143,185,178,87,111,68,100,45,39,98,99,104,49,14,106,97,56,41,93,44,47,0,81,134,1,103,11,101,9,48,76,54,125,57,95,72,71,43,116,70,67,61,94,86,35,117,32,88,10,137
+  filter: '||connect.facebook.net/signals/$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:17 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||connect.facebook.net/signals/$third-party
+  occurrances: 1
+- url: >-
+    https://global.ketchcdn.com/web/v3/config/newsweek/website_smart_tag/production/gdpr/en/config.json?hash=4130503545199366466
+  query:
+    hash: 4130503545199366700
+  filter: '||ketchcdn.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:12:17 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        fanboy-annoyance.txt filter ||ketchcdn.com^$third-party
+  occurrances: 1
+- url: https://api.anonymised.io/v3/tag/configs
+  query: null
+  filter: '||anonymised.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:17 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||anonymised.io^$third-party
+  occurrances: 1
+- url: https://aegis.anonymised.io/health
+  query: null
+  filter: '||anonymised.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:17 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||anonymised.io^$third-party
+  occurrances: 1
+- url: >-
+    https://global.ketchcdn.com/web/v2/log?hasConsent=false&url=https%3A%2F%2Fwww.newsweek.com%2F&property=website_smart_tag&environment=production&jurisdiction=gdpr&tenant=newsweek&dver=1751371346&event_type=once_identities&ids=eyJzd2Jfd2Vic2l0ZV9zbWFydF90YWciOiJhNmQ1YjBhNy1kZDY1LTQ2MTEtOWRjZi01NThkNDhmMzI4NDIifQ%3D%3D&region=GB
+  query:
+    hasConsent: false
+    url: https://www.newsweek.com/
+    property: website_smart_tag
+    environment: production
+    jurisdiction: gdpr
+    tenant: newsweek
+    dver: 1751371346
+    event_type: once_identities
+    ids: >-
+      eyJzd2Jfd2Vic2l0ZV9zbWFydF90YWciOiJhNmQ1YjBhNy1kZDY1LTQ2MTEtOWRjZi01NThkNDhmMzI4NDIifQ==
+    region: GB
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:17 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter $ping,third-party
+  occurrances: 4
+- url: https://global.ketchcdn.com/gvl/eu/vendor-list.json
+  query: null
+  filter: '||ketchcdn.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:12:17 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        fanboy-annoyance.txt filter ||ketchcdn.com^$third-party
+  occurrances: 2
+- url: https://global.ketchcdn.com/web/v3/consent/newsweek/get
+  query: null
+  filter: '||ketchcdn.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:12:17 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        fanboy-annoyance.txt filter ||ketchcdn.com^$third-party
+  occurrances: 1
+- url: >-
+    https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek42tumlwsxymcr&sid=5860722672874437612&loc=https%3A%2F%2Fwww.newsweek.com%2F&new=1&arf=0&ltm=1755702737549&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek42ujhq3a1l7gy&ckp=mek42tumw22nfkl0&glb=&cp_userState=anon
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:17 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||cxense.com^
+  occurrances: 1
+- url: >-
+    https://www.facebook.com/privacy_sandbox/pixel/register/trigger/?id=496391994180701&ev=PageView&dl=https%3A%2F%2Fwww.newsweek.com%2F&rl=&if=false&ts=1755702737808&sw=800&sh=600&v=2.9.225&r=stable&ec=0&o=4126&fbp=fb.1.1755702737803.846314720816717775&eid=ob3_plugin-set_84acad0871bae19b5a7904805170e2ba85fcc8e859b6815b08eea93eb8f2b6be&ler=empty&pmd[title]=Newsweek%20-%20News%2C%20Analysis%2C%20Politics%2C%20Business%2C%20Technology&plt=788.5999999642372&it=1755702737451&coo=false&cdl=&exp=q1&rqm=FGET
+  query:
+    id: 496391994180701
+    ev: PageView
+    dl: https://www.newsweek.com/
+    rl: ''
+    if: false
+    ts: 1755702737808
+    sw: 800
+    sh: 600
+    v: 2.9.225
+    r: stable
+    ec: 0
+    o: 4126
+    fbp: fb.1.1755702737803.846314720816717775
+    eid: >-
+      ob3_plugin-set_84acad0871bae19b5a7904805170e2ba85fcc8e859b6815b08eea93eb8f2b6be
+    ler: empty
+    pmd[title]: Newsweek - News, Analysis, Politics, Business, Technology
+    plt: 788.5999999642372
+    it: 1755702737451
+    coo: false
+    cdl: ''
+    exp: q1
+    rqm: FGET
+  filter: '&ev=PageView&'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:17 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter &ev=PageView&
+  occurrances: 1
+- url: https://p1cluster.cxense.com/p1.js
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:17 GMT
+  stack:
+    - fileName: >-
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek42tumlwsxymcr&sid=5860722672874437612&loc=https%3A%2F%2Fwww.newsweek.com%2F&new=1&arf=0&ltm=1755702737549&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek42ujhq3a1l7gy&ckp=mek42tumw22nfkl0&glb=&cp_userState=anon
+      source: >-
+        requested from
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek42tumlwsxymcr&sid=5860722672874437612&loc=https%3A%2F%2Fwww.newsweek.com%2F&new=1&arf=0&ltm=1755702737549&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek42ujhq3a1l7gy&ckp=mek42tumw22nfkl0&glb=&cp_userState=anon
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: https://global.ketchcdn.com/web/v3/consent/newsweek/update
+  query: null
+  filter: '||ketchcdn.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:12:17 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        fanboy-annoyance.txt filter ||ketchcdn.com^$third-party
+  occurrances: 1
+- url: >-
+    https://comcluster.cxense.com/Repo/rep.gif?ver=3.1.6&typ=pgv&rnd=mek42tumlwsxymcr&sid=5860722672874437612&loc=https%3A%2F%2Fwww.newsweek.com%2F&new=1&arf=0&ltm=1755702737549&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek42ujhq3a1l7gy&ckp=mek42tumw22nfkl0&glb=&cp_userState=anon&cst=2x724tsdfo5f9otzhvw4d2p7d
+  query:
+    ver: 3.1.6
+    typ: pgv
+    rnd: mek42tumlwsxymcr
+    sid: 5860722672874438000
+    loc: https://www.newsweek.com/
+    new: 1
+    arf: 0
+    ltm: 1755702737549
+    ref: ''
+    tzo: -60
+    wsz: 1680x927
+    res: 800x600
+    dpr: 1
+    col: 24
+    bln: en-GB
+    chs: UTF-8
+    cks: mek42ujhq3a1l7gy
+    ckp: mek42tumw22nfkl0
+    glb: ''
+    cp_userState: anon
+    cst: 2x724tsdfo5f9otzhvw4d2p7d
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:18 GMT
+  stack:
+    - fileName: >-
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek42tumlwsxymcr&sid=5860722672874437612&loc=https%3A%2F%2Fwww.newsweek.com%2F&new=1&arf=0&ltm=1755702737549&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek42ujhq3a1l7gy&ckp=mek42tumw22nfkl0&glb=&cp_userState=anon
+      source: >-
+        requested from
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek42tumlwsxymcr&sid=5860722672874437612&loc=https%3A%2F%2Fwww.newsweek.com%2F&new=1&arf=0&ltm=1755702737549&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek42ujhq3a1l7gy&ckp=mek42tumw22nfkl0&glb=&cp_userState=anon
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: >-
+    https://id.cxense.com/public/user/id?json=%7B%22identities%22%3A%5B%7B%22type%22%3A%22ckp%22%2C%22id%22%3A%22mek42tumw22nfkl0%22%7D%2C%7B%22type%22%3A%22lst%22%2C%22id%22%3A%222x724tsdfo5f9otzhvw4d2p7d%22%7D%2C%7B%22type%22%3A%22cst%22%2C%22id%22%3A%222x724tsdfo5f9otzhvw4d2p7d%22%7D%5D%7D&callback=cXJsonpCB1
+  query:
+    json:
+      identities:
+        - type: ckp
+          id: mek42tumw22nfkl0
+        - type: lst
+          id: 2x724tsdfo5f9otzhvw4d2p7d
+        - type: cst
+          id: 2x724tsdfo5f9otzhvw4d2p7d
+    callback: cXJsonpCB1
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:18 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: >-
+    https://live.rezync.com/sync?c=0aa2530f29e4f4a05b5d5d9bb35d60c2&p=93c1662463a616a7155169889dd99651&pid=
+  query:
+    c: 0aa2530f29e4f4a05b5d5d9bb35d60c2
+    p: 93c1662463a616a7155169889dd99651
+    pid: ''
+  filter: '||rezync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:18 GMT
+  stack:
+    - fileName: >-
+        https://i.liadm.com/sync-container?duid=01a1b5c576a3--01k340ke4cfxwk62ddhz661kbe&appId=a-08dr&euns=0&s=&version=v3.13.1&cd=.newsweek.com&pv=18438eae-304c-46ae-bd45-453c131d8fa6
+      source: >-
+        requested from
+        https://i.liadm.com/sync-container?duid=01a1b5c576a3--01k340ke4cfxwk62ddhz661kbe&appId=a-08dr&euns=0&s=&version=v3.13.1&cd=.newsweek.com&pv=18438eae-304c-46ae-bd45-453c131d8fa6
+        and matched with easyprivacy.txt filter ||rezync.com^
+  occurrances: 1
+- url: >-
+    https://match.adsrvr.org/track/cmf/generic?ttd_pid=liveintent&ttd_tpi=1&gdpr=0
+  query:
+    ttd_pid: liveintent
+    ttd_tpi: 1
+    gdpr: 0
+  filter: '||adsrvr.org^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:18 GMT
+  stack:
+    - fileName: >-
+        https://i.liadm.com/sync-container?duid=01a1b5c576a3--01k340ke4cfxwk62ddhz661kbe&appId=a-08dr&euns=0&s=&version=v3.13.1&cd=.newsweek.com&pv=18438eae-304c-46ae-bd45-453c131d8fa6
+      source: >-
+        requested from
+        https://i.liadm.com/sync-container?duid=01a1b5c576a3--01k340ke4cfxwk62ddhz661kbe&appId=a-08dr&euns=0&s=&version=v3.13.1&cd=.newsweek.com&pv=18438eae-304c-46ae-bd45-453c131d8fa6
+        and matched with easyprivacy.txt filter ||adsrvr.org^$third-party
+  occurrances: 1
+- url: >-
+    https://d.turn.com/r/dd/id/L21rdC8xOTcxL2NpZC8xNzQ5ODczMjc1L3QvMg/url/https://i.liadm.com/s/53233?bidder_id=183658&bidder_uuid=$!%7BTURN_UUID%7D
+  query:
+    bidder_id: 183658
+    bidder_uuid: $!{TURN_UUID}
+  filter: '||turn.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:18 GMT
+  stack:
+    - fileName: >-
+        https://i.liadm.com/sync-container?duid=01a1b5c576a3--01k340ke4cfxwk62ddhz661kbe&appId=a-08dr&euns=0&s=&version=v3.13.1&cd=.newsweek.com&pv=18438eae-304c-46ae-bd45-453c131d8fa6
+      source: >-
+        requested from
+        https://i.liadm.com/sync-container?duid=01a1b5c576a3--01k340ke4cfxwk62ddhz661kbe&appId=a-08dr&euns=0&s=&version=v3.13.1&cd=.newsweek.com&pv=18438eae-304c-46ae-bd45-453c131d8fa6
+        and matched with easyprivacy.txt filter ||turn.com^$third-party
+  occurrances: 1
+- url: >-
+    https://dis.criteo.com/dis/usersync.aspx?r=77&p=311&cp=liveintent&cu=1&url=https://i.liadm.com/s/28292?bidder_id%3D71340%26bidder_uuid%3D@@CRITEO_USERID@@
+  query:
+    bidder_id%3D71340%26bidder_uuid%3D@@CRITEO_USERID@@: null
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:18 GMT
+  stack:
+    - fileName: >-
+        https://i.liadm.com/sync-container?duid=01a1b5c576a3--01k340ke4cfxwk62ddhz661kbe&appId=a-08dr&euns=0&s=&version=v3.13.1&cd=.newsweek.com&pv=18438eae-304c-46ae-bd45-453c131d8fa6
+      source: >-
+        requested from
+        https://i.liadm.com/sync-container?duid=01a1b5c576a3--01k340ke4cfxwk62ddhz661kbe&appId=a-08dr&euns=0&s=&version=v3.13.1&cd=.newsweek.com&pv=18438eae-304c-46ae-bd45-453c131d8fa6
+        and matched with easyprivacy.txt filter ||criteo.com^$third-party
+  occurrances: 1
+- url: https://dpm.demdex.net/ibs:dpid=127444&dpuuid=
+  query: null
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:18 GMT
+  stack:
+    - fileName: >-
+        https://i.liadm.com/sync-container?duid=01a1b5c576a3--01k340ke4cfxwk62ddhz661kbe&appId=a-08dr&euns=0&s=&version=v3.13.1&cd=.newsweek.com&pv=18438eae-304c-46ae-bd45-453c131d8fa6
+      source: >-
+        requested from
+        https://i.liadm.com/sync-container?duid=01a1b5c576a3--01k340ke4cfxwk62ddhz661kbe&appId=a-08dr&euns=0&s=&version=v3.13.1&cd=.newsweek.com&pv=18438eae-304c-46ae-bd45-453c131d8fa6
+        and matched with easyprivacy.txt filter ||demdex.net^
+  occurrances: 1
+- url: https://dpm.demdex.net/demconf.jpg?et:ibs%7cdata:dpid=127444&dpuuid=
+  query:
+    et:ibs%7cdata:dpid: 127444
+    dpuuid: ''
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:18 GMT
+  stack:
+    - fileName: >-
+        https://i.liadm.com/sync-container?duid=01a1b5c576a3--01k340ke4cfxwk62ddhz661kbe&appId=a-08dr&euns=0&s=&version=v3.13.1&cd=.newsweek.com&pv=18438eae-304c-46ae-bd45-453c131d8fa6
+      source: >-
+        requested from
+        https://i.liadm.com/sync-container?duid=01a1b5c576a3--01k340ke4cfxwk62ddhz661kbe&appId=a-08dr&euns=0&s=&version=v3.13.1&cd=.newsweek.com&pv=18438eae-304c-46ae-bd45-453c131d8fa6
+        and matched with easyprivacy.txt filter ||demdex.net^
+  occurrances: 1
+- url: >-
+    https://live.rezync.com/pixel?c=bd8618c307ae9885a12561b7191e2cea&cid=5134455430564373811&referrer={encSite}&forward=https%3A%2F%2Fidsync.rlcdn.com%2F501709.gif%3Fpartner_uid%3D12cb4844-2763-4647-8bd7-1f10b9892dd0%253A1755702738.2573287%26_%3D1755702738.2588782
+  query:
+    c: bd8618c307ae9885a12561b7191e2cea
+    cid: 5134455430564374000
+    referrer: '{encSite}'
+    forward: >-
+      https://idsync.rlcdn.com/501709.gif?partner_uid=12cb4844-2763-4647-8bd7-1f10b9892dd0%3A1755702738.2573287&_=1755702738.2588782
+  filter: '||rezync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:18 GMT
+  stack:
+    - fileName: >-
+        https://i.liadm.com/sync-container?duid=01a1b5c576a3--01k340ke4cfxwk62ddhz661kbe&appId=a-08dr&euns=0&s=&version=v3.13.1&cd=.newsweek.com&pv=18438eae-304c-46ae-bd45-453c131d8fa6
+      source: >-
+        requested from
+        https://i.liadm.com/sync-container?duid=01a1b5c576a3--01k340ke4cfxwk62ddhz661kbe&appId=a-08dr&euns=0&s=&version=v3.13.1&cd=.newsweek.com&pv=18438eae-304c-46ae-bd45-453c131d8fa6
+        and matched with easyprivacy.txt filter ||rezync.com^
+  occurrances: 1
+- url: https://static.anonymised.io/light/retargeting.js
+  query: null
+  filter: '||anonymised.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:19 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||anonymised.io^$third-party
+  occurrances: 1
+- url: https://api.anonymised.io/v3/anon/interest-scores
+  query: null
+  filter: '||anonymised.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:19 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||anonymised.io^$third-party
+  occurrances: 1
+- url: >-
+    https://insight.adsrvr.org/track/cei?advertiser_id=q7s1kvv&cookie_sync=1&upv=3.0.0&upid=s52vhdi&gdpr=1&gdpr_consent=CQWcqAAQWcqAAFUABAENB4FgAEPgAEPgAAwILaNR_G__bWlr-b73aftkeYxP9_hr7sQxBgbJk24FzLvW_JwWx2E5NAzatqIKmRIAu3TBIQNlHJDURVCgKIgVryDMaEyUoTNKJ6BkiFMRI2JYCFxvm4tjeQCY5vr99lc1mB-N7dr82dzyy4hHn3a5_2S1WJCdIYetDfv8ZBKT-9IEd_x8v4v4_F7pE2-eS1n_pGvp6D9-Yns_dBm99_baffzPn__rl_e7X_vf_n37v943H77v____f8FsAATDQqIIyyIEQiUDCCBAAoKwgAoEAQAAJA0QEAJgwKcgYALrCZACAFAAMEAIAAQYAAgAAEgAQiACgAgEAAEAgUAAYAEAQEADAwABgAsRAIAAQHQMUwIIBAsAEjMqg0wJQAEggJbKhBIAgQVwhCLPAIIERMFAAACAAUBAAA8FgISSAlYkEAXEE0AABAAAFECBAikbMAQUBmi0F4Mn0ZGmAYPmCZJTIMgCYIyMk2ITfhMPHIUQoIcgAAAA.aHwACHwAAAAA&paapi=1&ref=https://www.newsweek.com/
+  query:
+    advertiser_id: q7s1kvv
+    cookie_sync: 1
+    upv: 3.0.0
+    upid: s52vhdi
+    gdpr: 1
+    gdpr_consent: >-
+      CQWcqAAQWcqAAFUABAENB4FgAEPgAEPgAAwILaNR_G__bWlr-b73aftkeYxP9_hr7sQxBgbJk24FzLvW_JwWx2E5NAzatqIKmRIAu3TBIQNlHJDURVCgKIgVryDMaEyUoTNKJ6BkiFMRI2JYCFxvm4tjeQCY5vr99lc1mB-N7dr82dzyy4hHn3a5_2S1WJCdIYetDfv8ZBKT-9IEd_x8v4v4_F7pE2-eS1n_pGvp6D9-Yns_dBm99_baffzPn__rl_e7X_vf_n37v943H77v____f8FsAATDQqIIyyIEQiUDCCBAAoKwgAoEAQAAJA0QEAJgwKcgYALrCZACAFAAMEAIAAQYAAgAAEgAQiACgAgEAAEAgUAAYAEAQEADAwABgAsRAIAAQHQMUwIIBAsAEjMqg0wJQAEggJbKhBIAgQVwhCLPAIIERMFAAACAAUBAAA8FgISSAlYkEAXEE0AABAAAFECBAikbMAQUBmi0F4Mn0ZGmAYPmCZJTIMgCYIyMk2ITfhMPHIUQoIcgAAAA.aHwACHwAAAAA
+    paapi: 1
+    ref: https://www.newsweek.com/
+  filter: '||adsrvr.org^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:19 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||adsrvr.org^$third-party
+  occurrances: 1
+- url: >-
+    https://match.adsrvr.org/track/cei?advertiser_id=q7s1kvv&cookie_sync=1&upv=3.0.0&upid=s52vhdi&gdpr=1&gdpr_consent=CQWcqAAQWcqAAFUABAENB4FgAEPgAEPgAAwILaNR_G__bWlr-b73aftkeYxP9_hr7sQxBgbJk24FzLvW_JwWx2E5NAzatqIKmRIAu3TBIQNlHJDURVCgKIgVryDMaEyUoTNKJ6BkiFMRI2JYCFxvm4tjeQCY5vr99lc1mB-N7dr82dzyy4hHn3a5_2S1WJCdIYetDfv8ZBKT-9IEd_x8v4v4_F7pE2-eS1n_pGvp6D9-Yns_dBm99_baffzPn__rl_e7X_vf_n37v943H77v____f8FsAATDQqIIyyIEQiUDCCBAAoKwgAoEAQAAJA0QEAJgwKcgYALrCZACAFAAMEAIAAQYAAgAAEgAQiACgAgEAAEAgUAAYAEAQEADAwABgAsRAIAAQHQMUwIIBAsAEjMqg0wJQAEggJbKhBIAgQVwhCLPAIIERMFAAACAAUBAAA8FgISSAlYkEAXEE0AABAAAFECBAikbMAQUBmi0F4Mn0ZGmAYPmCZJTIMgCYIyMk2ITfhMPHIUQoIcgAAAA.aHwACHwAAAAA&paapi=1&ref=https%3a%2f%2fwww.newsweek.com%2f&redirect=1
+  query:
+    advertiser_id: q7s1kvv
+    cookie_sync: 1
+    upv: 3.0.0
+    upid: s52vhdi
+    gdpr: 1
+    gdpr_consent: >-
+      CQWcqAAQWcqAAFUABAENB4FgAEPgAEPgAAwILaNR_G__bWlr-b73aftkeYxP9_hr7sQxBgbJk24FzLvW_JwWx2E5NAzatqIKmRIAu3TBIQNlHJDURVCgKIgVryDMaEyUoTNKJ6BkiFMRI2JYCFxvm4tjeQCY5vr99lc1mB-N7dr82dzyy4hHn3a5_2S1WJCdIYetDfv8ZBKT-9IEd_x8v4v4_F7pE2-eS1n_pGvp6D9-Yns_dBm99_baffzPn__rl_e7X_vf_n37v943H77v____f8FsAATDQqIIyyIEQiUDCCBAAoKwgAoEAQAAJA0QEAJgwKcgYALrCZACAFAAMEAIAAQYAAgAAEgAQiACgAgEAAEAgUAAYAEAQEADAwABgAsRAIAAQHQMUwIIBAsAEjMqg0wJQAEggJbKhBIAgQVwhCLPAIIERMFAAACAAUBAAA8FgISSAlYkEAXEE0AABAAAFECBAikbMAQUBmi0F4Mn0ZGmAYPmCZJTIMgCYIyMk2ITfhMPHIUQoIcgAAAA.aHwACHwAAAAA
+    paapi: 1
+    ref: https://www.newsweek.com/
+    redirect: 1
+  filter: '||adsrvr.org^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:19 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||adsrvr.org^$third-party
+  occurrances: 1
+- url: https://insight.adsrvr.org/track/realtimeconversion
+  query: null
+  filter: '||adsrvr.org^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:20 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter ||adsrvr.org^$third-party
+  occurrances: 1
+- url: https://match.adsrvr.org/track/rid?ttd_pid=ww6qwsf&fmt=json
+  query:
+    ttd_pid: ww6qwsf
+    fmt: json
+  filter: '||adsrvr.org^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:22 GMT
+  stack:
+    - fileName: https://videos.newsweek.com/share/625604?autostart=0
+      source: >-
+        requested from https://videos.newsweek.com/share/625604?autostart=0 and
+        matched with easyprivacy.txt filter ||adsrvr.org^$third-party
+  occurrances: 1
+- url: >-
+    https://comcluster.cxense.com/activity/push?ver=3.1.6&rnd=mek42tumlwsxymcr&ckp=mek42tumw22nfkl0&loc=https%3A%2F%2Fwww.newsweek.com%2F&sid=5860722672874437612&glb=cx%3A377lm3p8t40n531rnchnxk4i13%3A3uqjh9l9qq9ws&altm=1755702737549&arnd=mek42tumlwsxymcr&aatm=4&axtl=&awsz=1680x927&amvw=1680x7436&ascp=100x7436&aclk=0&ause=8
+  query:
+    ver: 3.1.6
+    rnd: mek42tumlwsxymcr
+    ckp: mek42tumw22nfkl0
+    loc: https://www.newsweek.com/
+    sid: 5860722672874438000
+    glb: cx:377lm3p8t40n531rnchnxk4i13:3uqjh9l9qq9ws
+    altm: 1755702737549
+    arnd: mek42tumlwsxymcr
+    aatm: 4
+    axtl: ''
+    awsz: 1680x927
+    amvw: 1680x7436
+    ascp: 100x7436
+    aclk: 0
+    ause: 8
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:12:22 GMT
+  stack:
+    - fileName: https://www.newsweek.com/
+      source: >-
+        requested from https://www.newsweek.com/ and matched with
+        easyprivacy.txt filter $ping,third-party
+  occurrances: 1

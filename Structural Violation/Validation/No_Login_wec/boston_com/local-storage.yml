@@ -1,0 +1,383 @@
+https://www.boston.com:
+  ada-embed-manifest-cache:
+    value: >-
+      {"versions":[{"tag":"stable","hash":"a21b3af987f65293c218b17bd1b8122fc36c6d0c","weight":1}]}
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 512
+          lineNumber: 1
+          fileName: https://static.ada.support/embed2.js
+          functionName: Object.setItem
+          source: '    at Object.setItem (https://static.ada.support/embed2.js:1:512)'
+        - columnNumber: 1959
+          lineNumber: 1
+          fileName: https://static.ada.support/embed2.js
+          functionName: c
+          source: '    at c (https://static.ada.support/embed2.js:1:1959)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  ada-embed_chat-manifest-cache:
+    value: >-
+      {"versions":[{"tag":"stable","hash":"45b3c4665681e6c335d1db4a3a62012ff3c407f9","weight":1}]}
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 502
+          lineNumber: 1
+          fileName: https://static.ada.support/embed2.a21b3af.js
+          functionName: Object.setItem
+          source: '    at Object.setItem (https://static.ada.support/embed2.a21b3af.js:1:502)'
+        - columnNumber: 143393
+          lineNumber: 1
+          fileName: https://static.ada.support/embed2.a21b3af.js
+          source: '    at https://static.ada.support/embed2.a21b3af.js:1:143393'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  NRBA_SESSION:
+    value:
+      value: 7531f9fe12c7de6d
+      inactiveAt: 1755690496074
+      expiresAt: 1755703096074
+      updatedAt: 1755688696407
+      sessionReplayMode: 0
+      sessionReplaySentFirstChunk: false
+      sessionTraceMode: 0
+      traceHarvestStarted: false
+      loggingMode: 0
+      serverTimeDiff: 619
+      custom: {}
+      numOfResets: 0
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 27703
+          lineNumber: 2
+          fileName: https://js-agent.newrelic.com/nr-rum-1.295.0.min.js
+          functionName: P.set
+          source: '    at P.set (https://js-agent.newrelic.com/nr-rum-1.295.0.min.js:2:27703)'
+        - columnNumber: 26241
+          lineNumber: 2
+          fileName: https://js-agent.newrelic.com/nr-rum-1.295.0.min.js
+          functionName: F.write
+          source: '    at F.write (https://js-agent.newrelic.com/nr-rum-1.295.0.min.js:2:26241)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  _cX_lastP1Time:
+    value: 1755688694888
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 3001
+          lineNumber: 6
+          fileName: https://cdn.cxense.com/cx.js
+          functionName: set
+          source: '    at set (https://cdn.cxense.com/cx.js:6:3001)'
+        - columnNumber: 50844
+          lineNumber: 6
+          fileName: https://cdn.cxense.com/cx.js
+          functionName: Object.set
+          source: '    at Object.set (https://cdn.cxense.com/cx.js:6:50844)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  geo-location:
+    value:
+      data: '{"country":"GB","region":"SCT"}'
+      expire: 1755775095789
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 22
+          lineNumber: 1841
+          fileName: https://launchpad.privacymanager.io/latest/launchpad.bundle.js
+          functionName: writeToLocalStorage
+          source: '    at writeToLocalStorage (https://launchpad.privacymanager.io/latest/launchpad.bundle.js:1841:22)'
+        - columnNumber: 10
+          lineNumber: 1872
+          fileName: https://launchpad.privacymanager.io/latest/launchpad.bundle.js
+          functionName: writeData
+          source: '    at writeData (https://launchpad.privacymanager.io/latest/launchpad.bundle.js:1872:10)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  topicsLastReferenceTime:
+    value: 1755688693291
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 234
+          lineNumber: 55
+          fileName: >-
+            https://connect.facebook.net/signals/config/989222871864976?v=2.9.225&r=stable&domain=www.boston.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137
+          functionName: d
+          source: '    at d (https://connect.facebook.net/signals/config/989222871864976?v=2.9.225&r=stable&domain=www.boston.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137:55:234)'
+        - columnNumber: 1246
+          lineNumber: 111
+          fileName: >-
+            https://connect.facebook.net/signals/config/989222871864976?v=2.9.225&r=stable&domain=www.boston.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137
+          functionName: z
+          source: '    at z (https://connect.facebook.net/signals/config/989222871864976?v=2.9.225&r=stable&domain=www.boston.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137:111:1246)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  _ls_ttl:
+    value:
+      _cX_lastP1Time: metvstpk
+      __tp-gaAccount: melb5s8i
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 2205
+          lineNumber: 6
+          fileName: https://cdn.cxense.com/cx.js
+          functionName: r
+          source: '    at r (https://cdn.cxense.com/cx.js:6:2205)'
+        - columnNumber: 2954
+          lineNumber: 6
+          fileName: https://cdn.cxense.com/cx.js
+          source: '    at https://cdn.cxense.com/cx.js:6:2954'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  _gcl_ls:
+    value:
+      schema: gcl
+      version: 1
+      gcl_ctr:
+        value:
+          value: 0
+          creationTimeMs: 1755688692927
+        expires: 1763464692927
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 174
+          lineNumber: 377
+          fileName: https://www.googletagmanager.com/gtag/js?id=DC-11164343
+          functionName: Vr
+          source: '    at Vr (https://www.googletagmanager.com/gtag/js?id=DC-11164343:377:174)'
+        - columnNumber: 929
+          lineNumber: 372
+          fileName: https://www.googletagmanager.com/gtag/js?id=DC-11164343
+          functionName: Tr
+          source: '    at Tr (https://www.googletagmanager.com/gtag/js?id=DC-11164343:372:929)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  bounceClientVisit5494v:
+    value: >-
+      N4IgNgDiBcIBYBcEQM4FIDMBBNAmAYnvgO6kB0ARgPYoJUB2ZAxlQLZH0Cmx6BYVTAIZgAtFx5FcABlwBWIlIBskgCxFighEzgjBrQQC8GIgCacwASwBunAE4BPEVcH0RQrXE4oRAMwu3OEQtXBE4TEWILMEs9bwQAV3ouUSF4lGCAcxFQ1ggqW0EHN34UeICiEAAaEFsYECqQTgAPGABGAHZZWUUATikVHpVFAA5WgF8gA
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 145162
+          lineNumber: 2
+          fileName: >-
+            https://assets.bounceexchange.com/assets/smart-tag/versioned/main-v2_cd42c22817422807ea45ea253b56a1a3.br.js
+          functionName: s.setBounceVisitFPLocalStorage [as setBounceVisitCookie]
+          source: '    at s.setBounceVisitFPLocalStorage [as setBounceVisitCookie] (https://assets.bounceexchange.com/assets/smart-tag/versioned/main-v2_cd42c22817422807ea45ea253b56a1a3.br.js:2:145162)'
+        - columnNumber: 402915
+          lineNumber: 2
+          fileName: >-
+            https://assets.bounceexchange.com/assets/smart-tag/versioned/main-v2_cd42c22817422807ea45ea253b56a1a3.br.js
+          functionName: Object.init_visit_cookie
+          source: '    at Object.init_visit_cookie (https://assets.bounceexchange.com/assets/smart-tag/versioned/main-v2_cd42c22817422807ea45ea253b56a1a3.br.js:2:402915)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  ada-embed_chat-assigned-version:
+    value: 45b3c4665681e6c335d1db4a3a62012ff3c407f9
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 502
+          lineNumber: 1
+          fileName: https://static.ada.support/embed2.a21b3af.js
+          functionName: Object.setItem
+          source: '    at Object.setItem (https://static.ada.support/embed2.a21b3af.js:1:502)'
+        - columnNumber: 143342
+          lineNumber: 1
+          fileName: https://static.ada.support/embed2.a21b3af.js
+          source: '    at https://static.ada.support/embed2.a21b3af.js:1:143342'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  loglevel:
+    value: WARN
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 206057
+          lineNumber: 2
+          fileName: >-
+            https://d1zokzhal29fpg.cloudfront.net/prod/org/bostonglobe.js?org=bostonglobe
+          source: '    at https://d1zokzhal29fpg.cloudfront.net/prod/org/bostonglobe.js?org=bostonglobe:2:206057'
+        - columnNumber: 206142
+          lineNumber: 2
+          fileName: >-
+            https://d1zokzhal29fpg.cloudfront.net/prod/org/bostonglobe.js?org=bostonglobe
+          functionName: r.setLevel
+          source: '    at r.setLevel (https://d1zokzhal29fpg.cloudfront.net/prod/org/bostonglobe.js?org=bostonglobe:2:206142)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  lastExternalReferrerTime:
+    value: 1755688693037
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 234
+          lineNumber: 55
+          fileName: >-
+            https://connect.facebook.net/signals/config/989222871864976?v=2.9.225&r=stable&domain=www.boston.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137
+          functionName: d
+          source: '    at d (https://connect.facebook.net/signals/config/989222871864976?v=2.9.225&r=stable&domain=www.boston.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137:55:234)'
+        - columnNumber: 1130
+          lineNumber: 95
+          fileName: >-
+            https://connect.facebook.net/signals/config/989222871864976?v=2.9.225&r=stable&domain=www.boston.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137
+          functionName: a.plugin
+          source: '    at a.plugin (https://connect.facebook.net/signals/config/989222871864976?v=2.9.225&r=stable&domain=www.boston.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137:95:1130)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  lastExternalReferrer:
+    value: empty
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 234
+          lineNumber: 55
+          fileName: >-
+            https://connect.facebook.net/signals/config/989222871864976?v=2.9.225&r=stable&domain=www.boston.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137
+          functionName: d
+          source: '    at d (https://connect.facebook.net/signals/config/989222871864976?v=2.9.225&r=stable&domain=www.boston.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137:55:234)'
+        - columnNumber: 1013
+          lineNumber: 95
+          fileName: >-
+            https://connect.facebook.net/signals/config/989222871864976?v=2.9.225&r=stable&domain=www.boston.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137
+          functionName: a.plugin
+          source: '    at a.plugin (https://connect.facebook.net/signals/config/989222871864976?v=2.9.225&r=stable&domain=www.boston.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137:95:1013)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  ada-embed-assigned-version:
+    value: a21b3af987f65293c218b17bd1b8122fc36c6d0c
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 512
+          lineNumber: 1
+          fileName: https://static.ada.support/embed2.js
+          functionName: Object.setItem
+          source: '    at Object.setItem (https://static.ada.support/embed2.js:1:512)'
+        - columnNumber: 1959
+          lineNumber: 1
+          fileName: https://static.ada.support/embed2.js
+          functionName: c
+          source: '    at c (https://static.ada.support/embed2.js:1:1959)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  gdprString:
+    value: >-
+      CQWcqAAQWcqAAAcABBENB4FwAAAAAEPgACiQAAAW8ABMNCogjLIgRCJQMIIEACgrCACgQBAAAkDRAQAmDApyBgAusJkAIAUAAwQAgABBgACAAASABCIAKACAQAAQCBQABgAQBAQAMDAAGACxEAgABAdAxTAggECwASMyqDTAlAASCAlsqEEgGBBXCEIs8AggREwUAAAIABQEAADwWAhJICViQQBcQTQAAEAAAUQIECKRswBBQGaLQXgyfRkaYBg-YJklMgyAJgjIyTYhN-Ew8chRCghyE2AA.YAAACHwAAAAA
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 19
+          lineNumber: 69
+          fileName: >-
+            https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+          functionName: setLocalStorageItem
+          source: '    at setLocalStorageItem (https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/:69:19)'
+        - columnNumber: 9
+          lineNumber: 162
+          fileName: >-
+            https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+          source: '    at https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/:162:9'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  gdprApplies:
+    value: true
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 19
+          lineNumber: 69
+          fileName: >-
+            https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+          functionName: setLocalStorageItem
+          source: '    at setLocalStorageItem (https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/:69:19)'
+        - columnNumber: 9
+          lineNumber: 161
+          fileName: >-
+            https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+          source: '    at https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/:161:9'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  ada-functional-storage:
+    value:
+      rolloutGroup:
+        bostondotcom: B
+      rolloutLastValue:
+        bostondotcom: 1
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 502
+          lineNumber: 1
+          fileName: https://static.ada.support/embed2.a21b3af.js
+          functionName: Object.setItem
+          source: '    at Object.setItem (https://static.ada.support/embed2.a21b3af.js:1:502)'
+        - columnNumber: 895
+          lineNumber: 1
+          fileName: https://static.ada.support/embed2.a21b3af.js
+          functionName: Object.setFnItem
+          source: '    at Object.setFnItem (https://static.ada.support/embed2.a21b3af.js:1:895)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  __tp-gaAccount:
+    value: disabled
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 37088
+          lineNumber: 1
+          fileName: https://auth.boston.com/api/tinypass.min.js
+          functionName: set
+          source: '    at set (https://auth.boston.com/api/tinypass.min.js:1:37088)'
+        - columnNumber: 75379
+          lineNumber: 1
+          fileName: https://auth.boston.com/api/tinypass.min.js
+          functionName: Object.set
+          source: '    at Object.set (https://auth.boston.com/api/tinypass.min.js:1:75379)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+  _cX_atfr:
+    value: >-
+      &altm=1755688694820&arnd=mejvpusim47novuf&aatm=6&axtl=&awsz=1680x927&amvw=1680x3003&ascp=100x3003&aclk=0&ause=8
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 3001
+          lineNumber: 6
+          fileName: https://cdn.cxense.com/cx.js
+          functionName: set
+          source: '    at set (https://cdn.cxense.com/cx.js:6:3001)'
+        - columnNumber: 50844
+          lineNumber: 6
+          fileName: https://cdn.cxense.com/cx.js
+          functionName: Object.set
+          source: '    at Object.set (https://cdn.cxense.com/cx.js:6:50844)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/

@@ -1,0 +1,77 @@
+{"level":"info","message":"No proxy configuration found.","timestamp":"2025-08-20T11:21:10.327Z"}
+{"level":"info","message":"Chromium called  with following options: ","timestamp":"2025-08-20T11:21:10.328Z"}
+{"level":"info","message":"Done: Creating puppeteer chrome session","timestamp":"2025-08-20T11:21:11.027Z"}
+{"level":"info","message":"Run testHttps","timestamp":"2025-08-20T11:21:11.027Z"}
+{"level":"error","message":"testHttps: HTTPError: Response code 403 (Forbidden)","timestamp":"2025-08-20T11:21:11.373Z"}
+{"error":{"code":"ERR_NON_2XX_3XX_RESPONSE","name":"HTTPError","options":{"agent":{},"allowGetBody":false,"cacheOptions":{},"context":{},"decompress":true,"enableUnixSockets":false,"followRedirect":false,"headers":{"accept-encoding":"gzip, deflate, br","user-agent":"got (https://github.com/sindresorhus/got)"},"hooks":{"afterResponse":[],"beforeError":[],"beforeRedirect":[],"beforeRequest":[],"beforeRetry":[],"init":[]},"http2":false,"https":{},"ignoreInvalidCookies":false,"isStream":false,"maxRedirects":10,"method":"GET","methodRewriting":false,"pagination":{"backoff":0,"countLimit":null,"requestLimit":10000,"stackAllItems":false},"password":"","prefixUrl":"","resolveBodyOnly":false,"responseType":"text","retry":{"backoffLimit":null,"errorCodes":["ETIMEDOUT","ECONNRESET","EADDRINUSE","ECONNREFUSED","EPIPE","ENOTFOUND","ENETUNREACH","EAI_AGAIN"],"limit":2,"methods":["GET","PUT","HEAD","DELETE","OPTIONS","TRACE"],"noise":100,"statusCodes":[408,413,429,500,502,503,504,521,522,524]},"setHost":true,"throwHttpErrors":true,"timeout":{},"url":"https://www.laweekly.com/beyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la/","username":""},"timings":{"connect":1755688871195,"end":1755688871363,"lookup":1755688871181,"phases":{"dns":143,"download":9,"firstByte":78,"request":1,"tcp":14,"tls":80,"total":326,"wait":1},"response":1755688871354,"secureConnect":1755688871275,"socket":1755688871038,"start":1755688871037,"upload":1755688871276}},"level":"error","message":"testHttps:","timestamp":"2025-08-20T11:21:11.374Z"}
+{"level":"error","message":"testHttps: HTTPError: Response code 403 (Forbidden)","timestamp":"2025-08-20T11:21:11.530Z"}
+{"error":{"code":"ERR_NON_2XX_3XX_RESPONSE","name":"HTTPError","options":{"agent":{},"allowGetBody":false,"cacheOptions":{},"context":{},"decompress":true,"enableUnixSockets":false,"followRedirect":true,"headers":{"accept-encoding":"gzip, deflate, br","user-agent":"got (https://github.com/sindresorhus/got)"},"hooks":{"afterResponse":[],"beforeError":[],"beforeRedirect":[],"beforeRequest":[],"beforeRetry":[],"init":[]},"http2":false,"https":{"rejectUnauthorized":false},"ignoreInvalidCookies":false,"isStream":false,"maxRedirects":10,"method":"GET","methodRewriting":false,"pagination":{"backoff":0,"countLimit":null,"requestLimit":10000,"stackAllItems":false},"password":"","prefixUrl":"","resolveBodyOnly":false,"responseType":"text","retry":{"backoffLimit":null,"errorCodes":["ETIMEDOUT","ECONNRESET","EADDRINUSE","ECONNREFUSED","EPIPE","ENOTFOUND","ENETUNREACH","EAI_AGAIN"],"limit":2,"methods":["GET","PUT","HEAD","DELETE","OPTIONS","TRACE"],"noise":100,"statusCodes":[408,413,429,500,502,503,504,521,522,524]},"setHost":true,"throwHttpErrors":true,"timeout":{},"url":"http://www.laweekly.com/beyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la/","username":""},"timings":{"connect":1755688871446,"end":1755688871528,"lookup":1755688871379,"phases":{"dns":1,"download":1,"firstByte":81,"request":0,"tcp":67,"total":151,"wait":1},"response":1755688871527,"socket":1755688871378,"start":1755688871377,"upload":1755688871446}},"level":"error","message":"testHttps:","timestamp":"2025-08-20T11:21:11.531Z"}
+{"level":"info","message":"Done: Testing connection using testHttps and testSSL","timestamp":"2025-08-20T11:21:11.532Z"}
+{"level":"info","message":"browsing now to https://www.laweekly.com/beyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la/","timestamp":"2025-08-20T11:21:11.532Z","type":"Browser"}
+{"level":"info","message":"LocalStorage filled with key(s) modernizr for origin https://www.laweekly.com.","timestamp":"2025-08-20T11:21:12.662Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host laweekly.com with key _ga_HM7YVDE60T.","timestamp":"2025-08-20T11:21:12.876Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host laweekly.com with key _ga_HM7YVDE60T.","timestamp":"2025-08-20T11:21:12.877Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host laweekly.com with key _ga.","timestamp":"2025-08-20T11:21:12.878Z"}
+{"level":"info","message":"Session Cookie (JS) set for host www.laweekly.com with key logglytrackingsession.","timestamp":"2025-08-20T11:21:13.002Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.laweekly.com with key advanced_ads_visitor.","timestamp":"2025-08-20T11:21:13.202Z"}
+{"level":"info","message":"LocalStorage filled with key(s) modernizr for origin https://www.laweekly.com.","timestamp":"2025-08-20T11:21:13.216Z"}
+{"level":"info","message":"LocalStorage filled with key(s) il_cuid for origin https://www.laweekly.com.","timestamp":"2025-08-20T11:21:13.324Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host laweekly.com with key pv.","timestamp":"2025-08-20T11:21:13.326Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host laweekly.com with key fc.","timestamp":"2025-08-20T11:21:13.326Z"}
+{"level":"info","message":"LocalStorage filled with key(s) d3dsd2VsLm8 for origin https://www.laweekly.com.","timestamp":"2025-08-20T11:21:13.343Z"}
+{"level":"info","message":"LocalStorage filled with key(s) d3dsd2VsLm8 for origin https://www.laweekly.com.","timestamp":"2025-08-20T11:21:13.345Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.laweekly.com with key gCStest.","timestamp":"2025-08-20T11:21:13.346Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.laweekly.com with key gCStest.","timestamp":"2025-08-20T11:21:13.347Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.laweekly.com with key FCNEC.","timestamp":"2025-08-20T11:21:13.687Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.laweekly.com with key FCNEC.","timestamp":"2025-08-20T11:21:13.689Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host laweekly.com with key FCNEC.","timestamp":"2025-08-20T11:21:13.690Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host laweekly.com with key __eoi.","timestamp":"2025-08-20T11:21:13.993Z"}
+{"level":"info","message":"LocalStorage filled with key(s) rc::a for origin https://www.google.com.","timestamp":"2025-08-20T11:21:14.154Z"}
+{"level":"info","message":"LocalStorage filled with key(s) __sak for origin https://www.youtube.com.","timestamp":"2025-08-20T11:21:14.469Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.youtube.com with key TESTCOOKIESENABLED.","timestamp":"2025-08-20T11:21:14.516Z"}
+{"level":"info","message":"LocalStorage filled with key(s) __sak for origin https://www.youtube.com.","timestamp":"2025-08-20T11:21:14.519Z"}
+{"level":"info","message":"LocalStorage filled with key(s) __sak for origin https://www.youtube.com.","timestamp":"2025-08-20T11:21:14.638Z"}
+{"level":"info","message":"LocalStorage filled with key(s) yt-remote-device-id for origin https://www.youtube.com.","timestamp":"2025-08-20T11:21:14.639Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host youtube.com with key remote_sid.","timestamp":"2025-08-20T11:21:14.640Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host youtube.com with key remote_sid.","timestamp":"2025-08-20T11:21:14.648Z"}
+{"level":"info","message":"LocalStorage filled with key(s) yt-remote-connected-devices for origin https://www.youtube.com.","timestamp":"2025-08-20T11:21:14.649Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.youtube.com with key LAST_RESULT_ENTRY_KEY.","timestamp":"2025-08-20T11:21:14.651Z"}
+{"level":"info","message":"LocalStorage filled with key(s) ytidb::LAST_RESULT_ENTRY_KEY for origin https://www.youtube.com.","timestamp":"2025-08-20T11:21:14.652Z"}
+{"level":"info","message":"LocalStorage filled with key(s) __storage_test__fz01b98w7z for origin https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com.","timestamp":"2025-08-20T11:21:14.981Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host googlesyndication.com with key dv0qai26lg6v2y6kl7yyc36brextd0sz6dzf7xvy.","timestamp":"2025-08-20T11:21:14.993Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host safeframe.googlesyndication.com with key dv0qai26lg6v2y6kl7yyc36brextd0sz6dzf7xvy.","timestamp":"2025-08-20T11:21:14.994Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host 749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com with key dv0qai26lg6v2y6kl7yyc36brextd0sz6dzf7xvy.","timestamp":"2025-08-20T11:21:14.994Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host 749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com with key dv0qai26lg6v2y6kl7yyc36brextdzoora3zycu.","timestamp":"2025-08-20T11:21:14.995Z"}
+{"level":"info","message":"LocalStorage filled with key(s) __storage_test__v0qa8t9k6hn for origin https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com.","timestamp":"2025-08-20T11:21:14.995Z"}
+{"level":"info","message":"LocalStorage filled with key(s) __storage_test__ahk7cv9ufy9 for origin https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com.","timestamp":"2025-08-20T11:21:15.852Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host googlesyndication.com with key dv0qai26lg6v2y6kl7yyc36brextdj7ce576gog9.","timestamp":"2025-08-20T11:21:15.853Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host safeframe.googlesyndication.com with key dv0qai26lg6v2y6kl7yyc36brextdj7ce576gog9.","timestamp":"2025-08-20T11:21:15.853Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host 749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com with key dv0qai26lg6v2y6kl7yyc36brextdj7ce576gog9.","timestamp":"2025-08-20T11:21:15.853Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host 749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com with key dv0qai26lg6v2y6kl7yyc36brextdvwde1u3o6mk.","timestamp":"2025-08-20T11:21:15.854Z"}
+{"level":"info","message":"LocalStorage filled with key(s) __storage_test__tsvwk9glg0n for origin https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com.","timestamp":"2025-08-20T11:21:15.855Z"}
+{"level":"info","message":"LocalStorage filled with key(s) __storage_test__v8r1zchm0r for origin https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com.","timestamp":"2025-08-20T11:21:15.883Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host googlesyndication.com with key dv0qai26lg6v2y6kl7yyc36brextd336jl89dixj.","timestamp":"2025-08-20T11:21:15.884Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host safeframe.googlesyndication.com with key dv0qai26lg6v2y6kl7yyc36brextd336jl89dixj.","timestamp":"2025-08-20T11:21:15.884Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host 749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com with key dv0qai26lg6v2y6kl7yyc36brextd336jl89dixj.","timestamp":"2025-08-20T11:21:15.885Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host 749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com with key dv0qai26lg6v2y6kl7yyc36brextdgavrse47gi.","timestamp":"2025-08-20T11:21:15.886Z"}
+{"level":"info","message":"LocalStorage filled with key(s) __storage_test__q4ubphxsxwa for origin https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com.","timestamp":"2025-08-20T11:21:15.887Z"}
+{"level":"info","message":"LocalStorage filled with key(s) __sak for origin https://www.youtube.com.","timestamp":"2025-08-20T11:21:19.066Z"}
+{"level":"info","message":"Done: Loading page","timestamp":"2025-08-20T11:21:19.542Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host laweekly.com with key _ga_HM7YVDE60T.","timestamp":"2025-08-20T11:21:19.792Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host laweekly.com with key _ga_HM7YVDE60T.","timestamp":"2025-08-20T11:21:19.793Z"}
+{"level":"info","message":"Done: Collecting screenshots","timestamp":"2025-08-20T11:21:20.764Z"}
+{"level":"info","message":"Done: Collecting links","timestamp":"2025-08-20T11:21:20.778Z"}
+{"level":"info","message":"Done: Collecting forms","timestamp":"2025-08-20T11:21:20.780Z"}
+{"level":"info","message":"Done: Collecting cookies","timestamp":"2025-08-20T11:21:20.782Z"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T11:21:20.785Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T11:21:20.786Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T11:21:20.786Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T11:21:20.787Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T11:21:20.788Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T11:21:20.789Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T11:21:20.789Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T11:21:20.790Z","type":"Browser"}
+{"level":"info","message":"Done: Collecting local storage","timestamp":"2025-08-20T11:21:20.790Z"}
+{"level":"info","message":"Done: Collecting websocket log","timestamp":"2025-08-20T11:21:20.790Z"}
+{"level":"info","message":"Done: Browsing samples","timestamp":"2025-08-20T11:21:20.791Z"}
+{"level":"info","message":"Done: Ending session","timestamp":"2025-08-20T11:21:21.031Z"}

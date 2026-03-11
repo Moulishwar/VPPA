@@ -1,0 +1,299 @@
+# Consent Mechanism Tool
+
+A comprehensive tool for detecting consent banners, extracting privacy policies, and analyzing VPPA (Video Privacy Protection Act) compliance using advanced LLM integration.
+
+## Overview
+
+This tool implements a two-stage analysis pipeline:
+
+1. **Banner Scraper**: Detects and extracts consent banners and privacy policies
+2. **LLM Integration**: Analyzes extracted content for VPPA compliance using DeepSeek R1-0528
+
+## Features
+
+### Banner Scraper Capabilities
+
+- **Smart Waiting**: Intelligent timing optimization for banner loading
+- **Consent-O-Matic Integration**: Uses established CMP detection rules
+- **Iframe Detection**: Handles consent banners in iframes (Sourcepoint, etc.)
+- **Privacy Policy Extraction**: Scrapes and analyzes privacy policy content
+- **Confidence Scoring**: Provides detection confidence levels
+- **Batch Processing**: Efficient handling of multiple URLs
+
+### LLM Integration Features
+
+- **VPPA Compliance Analysis**: Legal framework analysis using IRAC methodology
+- **DeepSeek R1-0528**: Advanced LLM for legal analysis
+- **Structured Output**: JSON-formatted compliance reports
+- **Evidence-Based Analysis**: Cites specific text evidence for determinations
+- **Risk Assessment**: Categorizes compliance risk levels
+- **Legal Recommendations**: Provides actionable compliance guidance
+
+## Installation
+
+### Prerequisites
+
+- Python 3.8 or higher
+- Firefox browser (for Playwright)
+- OpenRouter API key (for LLM analysis)
+
+### Setup
+
+1. **Clone or download the project files**
+
+2. **Install Python dependencies**:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Install Playwright browsers**:
+   ```bash
+   playwright install firefox
+   ```
+
+4. **Set up Consent-O-Matic rules** (optional):
+   Place CMP detection rules in the `rules/` directory for enhanced banner detection
+
+## Usage
+
+### Stage 1: Banner Scraping
+
+#### Single URL Scraping
+
+```bash
+python Banner_Scraper.py --url "https://example.com" --output result.json
+```
+
+#### Batch URL Scraping
+
+```bash
+python Banner_Scraper.py --batch urls.txt --output results_folder/
+```
+
+#### Command Line Options for Banner Scraper
+
+- `--url`: Single URL to scrape
+- `--batch`: Text file containing URLs (one per line)
+- `--output`: Output filename or directory for results
+
+### Stage 2: VPPA Compliance Analysis
+
+#### Single File Analysis
+
+```bash
+python LLM_Integration.py --file result.json --output analysis.json
+```
+
+#### Batch Directory Analysis
+
+```bash
+python LLM_Integration.py --folder results_folder/ --output VPPA_Results/
+```
+
+#### Command Line Options for LLM Integration
+
+- `--file` or `-f`: Process a single JSON file from banner scraper
+- `--folder` or `-d`: Process all JSON files in a directory
+- `--output` or `-o`: Output filename or directory for results
+
+## Output Structure
+
+### Banner Scraper Output
+
+```json
+{
+  "url": "https://example.com",
+  "status": "success",
+  "consent_banner": {
+    "banner_text": "We use cookies to enhance your experience...",
+    "privacy_links": [
+      {
+        "text": "Privacy Policy",
+        "url": "https://example.com/privacy",
+        "type": "privacy_policy"
+      }
+    ],
+    "confidence_score": 0.85,
+    "confidence": "high",
+    "platform": "onetrust"
+  },
+  "privacy_links": [
+    {
+      "text": "Privacy Policy",
+      "url": "https://example.com/privacy",
+      "type": "privacy_policy",
+      "source": "banner_detection"
+    }
+  ],
+  "policy_content": {
+    "Privacy Policy": {
+      "url": "https://example.com/privacy",
+      "title": "Privacy Policy - Example.com",
+      "content": "This Privacy Policy describes how we collect...",
+      "content_length": 15420
+    }
+  },
+  "rules_used": 45
+}
+```
+
+### LLM Integration Output
+
+```json
+{
+  "domain": "https://example.com",
+  "vppa_analysis": {
+    "legal_framework_analysis": {
+      "issue_identification": ["Data retention practices without specific duration"],
+      "applicable_rules": ["VPPA § 2710(b)(2)(B) for video data disclosure consent"],
+      "fact_pattern_analysis": ["General data retention mentioned but no specific timeframes"]
+    },
+    "consent_duration": {
+      "general_data_retention_found": true,
+      "general_retention_statements": ["We retain your data for as long as necessary"],
+      "general_retention_sources": ["privacy_policy"],
+      "general_retention_duration": "not_specified",
+      "general_retention_months": null,
+      "consent_withdrawal_mechanism": false,
+      "consent_withdrawal_statements": [],
+      "consent_withdrawal_sources": [],
+      "legal_risk_factors": ["Indefinite data retention without consent withdrawal"]
+    },
+    "video_sharing": {
+      "general_data_sharing_present": true,
+      "general_data_sharing_statement": ["We share data with third-party partners"],
+      "general_data_sharing_sources": ["privacy_policy"],
+      "video_sharing_consent": false,
+      "video_disclosure_consent_statement": [],
+      "video_disclosure_consent_source": [],
+      "legal_risk_factors": ["Video data sharing without explicit consent"]
+    },
+    "overall_assessment": {
+      "key_findings": ["Indefinite data retention", "No video-specific consent mechanism"],
+      "legal_recommendations": ["Implement 24-month consent duration", "Add video data consent"],
+      "requires_legal_review": true,
+      "evidence_quality": "moderate"
+    },
+    "evidence_analysis": {
+      "explicit_statements_found": true,
+      "inference_level": "direct_evidence",
+      "source_reliability": "high",
+      "missing_critical_information": ["Specific retention periods", "Video data consent"]
+    }
+  }
+}
+```
+
+## Detection Methods
+
+### Banner Detection Strategies
+
+1. **Rule-Based Detection**: Uses Consent-O-Matic rules for known CMPs
+2. **Iframe Detection**: Handles consent banners in iframes (Sourcepoint, etc.)
+3. **Ketch-Specific Detection**: Specialized detection for Ketch consent management
+4. **Heuristic Detection**: Pattern-based detection as fallback
+5. **Smart Waiting**: Intelligent timing for banner loading
+
+### VPPA Analysis Framework
+
+1. **IRAC Methodology**: Issue, Rule, Application, Conclusion framework
+2. **Keyword Analysis**: Pre-analysis keyword validation
+3. **Evidence Extraction**: Specific text evidence citation
+4. **Risk Assessment**: Compliance risk categorization
+5. **Legal Recommendations**: Actionable compliance guidance
+
+## Technical Details
+
+### Banner Detection Algorithms
+
+- **Multi-Strategy Waiting**: Network idle, DOM stability, script loading
+- **Content Validation**: Text length, consent keywords, button presence
+- **Confidence Scoring**: Method-specific confidence calculation
+- **Privacy Link Extraction**: Prioritized link identification
+
+### LLM Analysis Features
+
+- **Content Prioritization**: VPPA-relevant content prioritization
+- **Character Limits**: Optimized content length for analysis
+- **Structured Prompts**: IRAC framework integration
+- **Error Handling**: Robust API error management
+- **Validation**: Response parsing and validation
+
+## File Structure
+
+```
+Consent Mechanism/
+├── Banner_Scraper.py           # Consent banner detection and scraping
+├── LLM_Integration.py          # VPPA compliance analysis
+├── requirements.txt            # Python dependencies
+├── ReadME                      # This documentation
+├── Install_guide.md            # Installation instructions
+├── urls.txt                    # Input URLs file
+└── rules/                      # Consent-O-Matic rules directory
+    ├── onetrust.json
+    ├── cookiebot.json
+    └── ...
+```
+
+## Configuration
+
+### Banner Scraper Configuration
+
+```python
+config = {
+    'headless': True,
+    'scrape_policies': True,
+    'delay_between_requests': 2,
+    'smart_waiting': True,
+    'max_wait_time': 30,
+    'auto_consent': False,
+    'consent_preferences': {
+        'D': True,  # Information Storage and Access
+        'A': True,  # Preferences and Functionality  
+        'B': True,  # Performance and Analytics
+        'E': True,  # Content selection, delivery, reporting
+        'F': True,  # Ad selection, delivery, reporting
+        'X': True   # Other Purposes
+    }
+}
+```
+
+### LLM Integration Configuration
+
+- **Model**: DeepSeek R1-0528 (free tier)
+- **API**: OpenRouter integration
+- **Timeout**: 120 seconds with retry logic
+- **Content Limits**: Optimized for VPPA analysis
+- **Output Format**: Structured JSON with legal framework
+
+## Limitations
+
+- Requires JavaScript-enabled browser automation
+- LLM analysis depends on API availability and rate limits
+- Detection accuracy varies by CMP implementation
+- Some advanced obfuscation techniques may evade detection
+- Legal analysis is for research purposes only
+
+## Troubleshooting
+
+### Common Issues
+
+1. **API timeout errors**: Check network connectivity and API key
+2. **Banner detection failures**: Verify CMP rules in `rules/` directory
+3. **Content extraction errors**: Check website accessibility and structure
+
+### Performance Tips
+
+- Use headless mode for batch processing
+- Adjust wait times based on site complexity
+- Consider using SSD storage for large batch operations
+- Monitor API rate limits for LLM analysis
+
+## Legal and Ethical Use
+
+This tool is designed for:
+- VPPA compliance auditing and assessment
+- Consent mechanism analysis and evaluation
+- Privacy policy content analysis
+
+

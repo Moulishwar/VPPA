@@ -1,0 +1,439 @@
+- name: m
+  domain: m.stripe.com
+  path: /
+  value: 25ecfd24-7c47-4c7b-b144-1507ca4ecfd303e1f4
+  expires: 2027-08-20T15:12:39.000Z
+  log:
+    stack:
+      - fileName: https://m.stripe.com/6
+        source: set in Set-Cookie HTTP response header for https://m.stripe.com/6
+    type: Cookie.HTTP
+    location: >-
+      https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+  expiresDays: 730
+  session: false
+  firstPartyStorage: false
+- name: dd_cookie_test_3e334787-17f3-4530-9fd2-5c0963c72d01
+  domain: www.npr.org
+  path: /
+  value: test
+  expires: 2025-08-20T15:13:38.000Z
+  log:
+    stack:
+      - columnNumber: 296361
+        lineNumber: 8
+        fileName: >-
+          https://prod-eks-bundles.npr.org/dist/bundles/1.19f0fc8248364c5956b7.chunk.js
+        functionName: ve
+        source: '    at ve (https://prod-eks-bundles.npr.org/dist/bundles/1.19f0fc8248364c5956b7.chunk.js:8:296361)'
+      - columnNumber: 298223
+        lineNumber: 8
+        fileName: >-
+          https://prod-eks-bundles.npr.org/dist/bundles/1.19f0fc8248364c5956b7.chunk.js
+        source: '    at https://prod-eks-bundles.npr.org/dist/bundles/1.19f0fc8248364c5956b7.chunk.js:8:298223'
+    type: Cookie.JS
+    location: >-
+      https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: org
+  path: /
+  value: mek43a4d8i1y53
+  expires: 2025-08-20T15:13:07.000Z
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.piano.io/api/tinypass.min.js
+        functionName: t
+        source: '    at t (https://cdn.piano.io/api/tinypass.min.js:1:34896)'
+      - columnNumber: 35655
+        lineNumber: 1
+        fileName: https://cdn.piano.io/api/tinypass.min.js
+        functionName: Object.u [as getTopLevelDomain]
+        source: '    at Object.u [as getTopLevelDomain] (https://cdn.piano.io/api/tinypass.min.js:1:35655)'
+    type: Cookie.JS
+    location: >-
+      https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: npr.org
+  path: /
+  value: mek43a4d8i1y53
+  expires: 2025-08-20T15:13:07.000Z
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.piano.io/api/tinypass.min.js
+        functionName: t
+        source: '    at t (https://cdn.piano.io/api/tinypass.min.js:1:34896)'
+      - columnNumber: 35655
+        lineNumber: 1
+        fileName: https://cdn.piano.io/api/tinypass.min.js
+        functionName: Object.u [as getTopLevelDomain]
+        source: '    at Object.u [as getTopLevelDomain] (https://cdn.piano.io/api/tinypass.min.js:1:35655)'
+    type: Cookie.JS
+    location: >-
+      https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: xbc
+  value: >-
+    %7Bkpex%7DO4Fr5cJvlsW_K2MZyUzCEmgMdXI2rB7iz0Dxepn2RlfoakYT-qxgqXGXsbO_yW7T794YAdgwntukQuIDFO1Q-V0avETEJgjO7e2gI02bdusF1IzQx7_a3azZe46HIN_n9DXtx0NdqBbP6YBxuI9Uubkz7gp2iNy5GIycTTgs0w4w0KAsP1139rvo27T1FBFtsnC_mGUyqSPBJPhHvohYKRVMerMDD3dNiH4l77YxVUWUNUKcx_d8R9SI7Jw5Kq6p
+  domain: npr.org
+  path: /
+  expires: 1790262762.856562
+  size: 269
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:12:42.856Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.piano.io/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.piano.io/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.piano.io/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.piano.io/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+  firstPartyStorage: false
+- name: __tbc
+  value: '%7Bkpex%7DSi3EoqTSgGCInA0Cs0uMM2mcrOcOzouPumolWrBgc9J8y2eQyEZfdjUIVBhTOnEF'
+  domain: npr.org
+  path: /
+  expires: 1790262762.853199
+  size: 79
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:12:42.853Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.piano.io/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.piano.io/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.piano.io/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.piano.io/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+  firstPartyStorage: false
+- name: _pctx
+  value: >-
+    %7Bu%7DN4IgrgzgpgThIC4B2YA2qA05owMoBcBDfSREQpAeyRCwgEt8oBJAEzIBYB2AZgAYATFwECArAE4AHFw4dxPAIwiQAXyA
+  domain: npr.org
+  path: /
+  expires: 1789830758
+  size: 104
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:12:38.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.piano.io/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.piano.io/api/tinypass.min.js:1:34896)'
+      - columnNumber: 61388
+        lineNumber: 1
+        fileName: https://cdn.piano.io/api/tinypass.min.js
+        functionName: f
+        source: '    at f (https://cdn.piano.io/api/tinypass.min.js:1:61388)'
+    type: Cookie.JS
+    location: >-
+      https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+  firstPartyStorage: false
+- name: _pprv
+  value: >-
+    eyJjb25zZW50Ijp7IjAiOnsibW9kZSI6Im9wdC1vdXQifSwiMSI6eyJtb2RlIjoib3B0LW91dCJ9LCIyIjp7Im1vZGUiOiJvcHQtb3V0In0sIjMiOnsibW9kZSI6Im9wdC1vdXQifSwiNCI6eyJtb2RlIjoib3B0LW91dCJ9LCI1Ijp7Im1vZGUiOiJvcHQtb3V0In0sIjYiOnsibW9kZSI6Im9wdC1vdXQifSwiNyI6eyJtb2RlIjoib3B0LW91dCJ9fSwicHVycG9zZXMiOm51bGx9
+  domain: npr.org
+  path: /
+  expires: 1789830758
+  size: 289
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:12:38.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.piano.io/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.piano.io/api/tinypass.min.js:1:34896)'
+      - columnNumber: 61388
+        lineNumber: 1
+        fileName: https://cdn.piano.io/api/tinypass.min.js
+        functionName: f
+        source: '    at f (https://cdn.piano.io/api/tinypass.min.js:1:61388)'
+    type: Cookie.JS
+    location: >-
+      https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+  firstPartyStorage: false
+- name: __stripe_mid
+  value: 7532db9f-e2a3-4b93-88ec-2666993e9055325741
+  domain: www.npr.org
+  path: /
+  expires: 1787238760
+  size: 54
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:12:40.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 241337
+        lineNumber: 1
+        fileName: https://js.stripe.com/v3/
+        functionName: te
+        source: '    at te (https://js.stripe.com/v3/:1:241337)'
+      - columnNumber: 247893
+        lineNumber: 1
+        fileName: https://js.stripe.com/v3/
+        functionName: e.value
+        source: '    at e.value (https://js.stripe.com/v3/:1:247893)'
+    type: Cookie.JS
+    location: >-
+      https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+  firstPartyStorage: false
+- name: usprivacy
+  value: 1---
+  domain: www.npr.org
+  path: /
+  expires: 1787238757
+  size: 13
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:12:37.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 20
+        lineNumber: 144
+        fileName: https://cdn.cookielaw.org/opt-out/otCCPAiab.js
+        functionName: createCookie
+        source: '    at createCookie (https://cdn.cookielaw.org/opt-out/otCCPAiab.js:144:20)'
+      - columnNumber: 4
+        lineNumber: 203
+        fileName: https://cdn.cookielaw.org/opt-out/otCCPAiab.js
+        functionName: Object.createPrivacyCookie [as create]
+        source: '    at Object.createPrivacyCookie [as create] (https://cdn.cookielaw.org/opt-out/otCCPAiab.js:203:4)'
+    type: Cookie.JS
+    location: >-
+      https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+  firstPartyStorage: false
+- name: OptanonConsent
+  value: >-
+    isGpcEnabled=0&datestamp=Wed+Aug+20+2025+16%3A12%3A37+GMT%2B0100+(British+Summer+Time)&version=202405.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=f0236fa9-0400-4407-ba9d-88ec2bb3121c&interactionCount=0&isAnonUser=1&landingPath=https%3A%2F%2Fwww.npr.org%2F2019%2F08%2F07%2F748289553%2Fdavid-crosby-the-lighthouse-band-tiny-desk-concert&groups=C0001%3A1%2CC0002%3A0%2CC0003%3A0%2CC0004%3A0%2CV2STACK42%3A0
+  domain: npr.org
+  path: /
+  expires: 1787238757
+  size: 429
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:12:37.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 22060
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202405.1.0/otBannerSdk.js
+        functionName: _t.setCookie
+        source: '    at _t.setCookie (https://cdn.cookielaw.org/scripttemplates/202405.1.0/otBannerSdk.js:7:22060)'
+      - columnNumber: 20356
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202405.1.0/otBannerSdk.js
+        functionName: _t.writeCookieParam
+        source: '    at _t.writeCookieParam (https://cdn.cookielaw.org/scripttemplates/202405.1.0/otBannerSdk.js:7:20356)'
+    type: Cookie.JS
+    location: >-
+      https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+  firstPartyStorage: false
+- name: bm_sv
+  value: >-
+    0901EBE64644D8FD7674E21F5359F49E~YAAQEIR7XHnQXK+YAQAAeQ0KyBxndgrl56safSclPMGUApKzqkYMHdn6czKCvz+Lih82/9yJ0rrhk+DrfbibYHsIUHGi17wIw7HB2kuen0SjLhxqf5rbsub+3vvWJM4hCfOfuTFji0ydkBSb1RD/Ksul8HWqaVo7sG0dbFsGPmq0pwWdabOq4hYUX7KV9g1AK7iEHW6aEiNBRg2RbnWwfZMoRbG3/2vnVVgHLwCLVig7sSWSbiXlnks0ZYxK~1
+  domain: npr.org
+  path: /
+  expires: 1755709959.125782
+  size: 292
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T17:12:39.125Z
+  expiresDays: 0.08
+  log:
+    stack:
+      - fileName: >-
+          https://www.npr.org/proxy/recommendations/endofstory?storyId=748289553&previouslyReadStoryIds=[%22748289553%22]
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.npr.org/proxy/recommendations/endofstory?storyId=748289553&previouslyReadStoryIds=[%22748289553%22]
+    type: Cookie.HTTP
+    location: >-
+      https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+  firstPartyStorage: false
+- name: ak_bmsc
+  value: >-
+    F1B9CF0304653F80D444C366C5D06D39~000000000000000000000000000000~YAAQEIR7XIvPXK+YAQAA1AUKyBx02t8uTEGqRccF5jCscdiQBNiEA61sAXiSaK1vCxH7teHsq2Kwc9kBeYS1NgnwBWeaUgi1Qjj/AsfRCLtaCMOjMGUrVvcBnIQtwfm8aXwyoMkE94c44/8ab1XITnRR4g6Y6OJ3tv1rnKyn47FHdsQG6ghuSuKAjETyS2BuDTt78Uh4CwkZeUciagANqndh3f1xhGoQMP6OWbuDTkhWPC+DIGOu0Xlmcmt5hVdL5pcHjEKq4naZi6Mx1OcaqfCqyqP42ucSUdg/MVPlB1VXFZ/bvNZME0SIudO6dMIkpOu5A4gV9KJGtmPgBuMB+n9VpSgTTI6HBkXB1NsjMZZAxJhfnV3cm9pQ4UWWfobUCtjYsJC6hUE=
+  domain: npr.org
+  path: /
+  expires: 1755709957.168282
+  size: 467
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T17:12:37.168Z
+  expiresDays: 0.08
+  log:
+    stack:
+      - fileName: >-
+          https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: __stripe_sid
+  value: 46ad0c96-6219-47a9-8413-34d90b5cf864ed3e26
+  domain: www.npr.org
+  path: /
+  expires: 1755704560
+  size: 54
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:42:40.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 241337
+        lineNumber: 1
+        fileName: https://js.stripe.com/v3/
+        functionName: te
+        source: '    at te (https://js.stripe.com/v3/:1:241337)'
+      - columnNumber: 248150
+        lineNumber: 1
+        fileName: https://js.stripe.com/v3/
+        functionName: e.value
+        source: '    at e.value (https://js.stripe.com/v3/:1:248150)'
+    type: Cookie.JS
+    location: >-
+      https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+  firstPartyStorage: false
+- name: _ce.cch
+  domain: npr.org
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 120783
+        lineNumber: 2
+        fileName: >-
+          https://script.crazyegg.com/pages/versioned/common-scripts/3de1523d84f0813a40597871762c910b.js
+        functionName: Object.write
+        source: '    at Object.write (https://script.crazyegg.com/pages/versioned/common-scripts/3de1523d84f0813a40597871762c910b.js:2:120783)'
+      - columnNumber: 114112
+        lineNumber: 2
+        fileName: >-
+          https://script.crazyegg.com/pages/versioned/common-scripts/3de1523d84f0813a40597871762c910b.js
+        functionName: _
+        source: '    at _ (https://script.crazyegg.com/pages/versioned/common-scripts/3de1523d84f0813a40597871762c910b.js:2:114112)'
+    type: Cookie.JS
+    location: >-
+      https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+  session: true
+  firstPartyStorage: false
+- name: LANG
+  domain: tinypass.com
+  path: /
+  value: en_US
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://buy.tinypass.com/checkout/template/cacheableShow.html?aid=9ENxKQ58pu&templateId=OT4UTNK1DRXV&templateVariantId=OTV81YERQPMXE&offerId=fakeOfferId&experienceId=EX88MX45B98K&iframeId=offer_94f5cc270967d844c104-0&displayMode=modal&pianoIdUrl=https%3A%2F%2Fid.tinypass.com%2Fid%2F&widget=template&url=https%3A%2F%2Fwww.npr.org%2F2019%2F08%2F07%2F748289553%2Fdavid-crosby-the-lighthouse-band-tiny-desk-concert
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://buy.tinypass.com/checkout/template/cacheableShow.html?aid=9ENxKQ58pu&templateId=OT4UTNK1DRXV&templateVariantId=OTV81YERQPMXE&offerId=fakeOfferId&experienceId=EX88MX45B98K&iframeId=offer_94f5cc270967d844c104-0&displayMode=modal&pianoIdUrl=https%3A%2F%2Fid.tinypass.com%2Fid%2F&widget=template&url=https%3A%2F%2Fwww.npr.org%2F2019%2F08%2F07%2F748289553%2Fdavid-crosby-the-lighthouse-band-tiny-desk-concert
+    type: Cookie.HTTP
+    location: >-
+      https://www.npr.org/2019/08/07/748289553/david-crosby-the-lighthouse-band-tiny-desk-concert
+  session: true
+  firstPartyStorage: false

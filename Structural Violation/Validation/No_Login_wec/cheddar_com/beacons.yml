@@ -1,0 +1,605 @@
+- url: https://s.go-mpulse.net/boomerang/CESMB-GXGRG-FSC4B-C6842-V4WDK
+  query: null
+  filter: '||go-mpulse.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:53 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with easyprivacy.txt filter ||go-mpulse.net^
+  occurrances: 1
+- url: https://www.googletagmanager.com/gtm.js?id=GTM-5RQV298
+  query:
+    id: GTM-5RQV298
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:54 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: >-
+    https://c.go-mpulse.net/api/config.json?key=CESMB-GXGRG-FSC4B-C6842-V4WDK&d=www.cheddar.com&t=5852296&v=1.720.0&sl=0&si=20a0b23b-7d46-4145-90b8-2077554f899e-t1ai3h&plugins=AK,ConfigOverride,Continuity,PageParams,IFrameDelay,AutoXHR,SPA,History,Angular,Backbone,Ember,RT,CrossDomain,BW,PaintTiming,NavigationTiming,ResourceTiming,Memory,CACHE_RELOAD,Errors,TPAnalytics,UserTiming,Akamai,Early,EventTiming,LOGN&acao=&ak.ai=1034873
+  query:
+    key: CESMB-GXGRG-FSC4B-C6842-V4WDK
+    d: www.cheddar.com
+    t: 5852296
+    v: 1.720.0
+    sl: 0
+    si: 20a0b23b-7d46-4145-90b8-2077554f899e-t1ai3h
+    plugins: >-
+      AK,ConfigOverride,Continuity,PageParams,IFrameDelay,AutoXHR,SPA,History,Angular,Backbone,Ember,RT,CrossDomain,BW,PaintTiming,NavigationTiming,ResourceTiming,Memory,CACHE_RELOAD,Errors,TPAnalytics,UserTiming,Akamai,Early,EventTiming,LOGN
+    acao: ''
+    ak.ai: 1034873
+  filter: '||go-mpulse.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:54 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with easyprivacy.txt filter ||go-mpulse.net^
+  occurrances: 1
+- url: >-
+    https://www.googletagmanager.com/gtag/js?id=G-3EZV6ENW4H&cx=c&gtm=45He58i1v831106168za200
+  query:
+    id: G-3EZV6ENW4H
+    cx: c
+    gtm: 45He58i1v831106168za200
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:54 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://www.google-analytics.com/analytics.js
+  query: null
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:54 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with easyprivacy.txt filter
+        ||google-analytics.com^$third-party
+  occurrances: 1
+- url: https://www.redditstatic.com/ads/pixel.js
+  query: null
+  filter: '||redditstatic.com/ads/pixel.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:54 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with easyprivacy.txt filter ||redditstatic.com/ads/pixel.js
+  occurrances: 1
+- url: https://cdn.parsely.com/keys/cheddar.com/p.js?gtm_ver=3.1
+  query:
+    gtm_ver: 3.1
+  filter: '||parsely.com/keys/$script,third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:54 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with easyprivacy.txt filter
+        ||parsely.com/keys/$script,third-party
+  occurrances: 1
+- url: https://connect.facebook.net/en_US/fbevents.js
+  query: null
+  filter: /fbevents.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:54 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with easyprivacy.txt filter /fbevents.js
+  occurrances: 1
+- url: >-
+    https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=C03JQO5SDURFOPG0JC8G&lib=ttq
+  query:
+    sdkid: C03JQO5SDURFOPG0JC8G
+    lib: ttq
+  filter: '://analytics.*/event'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:54 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with easyprivacy.txt filter ://analytics.*/event
+  occurrances: 1
+- url: https://ak.sail-horizon.com/spm/spm.v1.min.js
+  query: null
+  filter: '||sail-horizon.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:18:54 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with fanboy-annoyance.txt filter
+        ||sail-horizon.com^$third-party
+  occurrances: 1
+- url: https://snap.licdn.com/li.lms-analytics/insight.min.js
+  query: null
+  filter: /li.lms-analytics/insight.min.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:54 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with easyprivacy.txt filter /li.lms-analytics/insight.min.js
+  occurrances: 1
+- url: https://my.hellobar.com/9f75c34058e995736d0b35bff7ec597f1b77cfdd.js
+  query: null
+  filter: '||hellobar.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:18:54 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with fanboy-annoyance.txt filter ||hellobar.com^$third-party
+  occurrances: 1
+- url: https://fundingchoicesmessages.google.com/i/114235265?ers=3
+  query:
+    ers: 3
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:18:55 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: >-
+    https://www.googletagmanager.com/gtag/destination?id=G-3EZV6ENW4H&cx=c&gtm=45He58i1v831106168za200
+  query:
+    id: G-3EZV6ENW4H
+    cx: c
+    gtm: 45He58i1v831106168za200
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:55 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: >-
+    https://alb.reddit.com/rp.gif?ts=1755688735201&id=t2_30r39ltz&event=PageVisit&m.itemCount=&m.value=&m.valueDecimal=&m.currency=&m.transactionId=&m.customEventName=&m.products=&m.conversionId=&uuid=4f915951-62b5-48f5-a8a3-fa109118187e&aaid=&em=&pn=&external_id=&idfa=&integration=reddit&partner=&partner_version=&opt_out=0&sh=800&sw=600&v=rdt_646b36ad&dpm=&dpcc=&dprc=
+  query:
+    ts: 1755688735201
+    id: t2_30r39ltz
+    event: PageVisit
+    m.itemCount: ''
+    m.value: ''
+    m.valueDecimal: ''
+    m.currency: ''
+    m.transactionId: ''
+    m.customEventName: ''
+    m.products: ''
+    m.conversionId: ''
+    uuid: 4f915951-62b5-48f5-a8a3-fa109118187e
+    aaid: ''
+    em: ''
+    pn: ''
+    external_id: ''
+    idfa: ''
+    integration: reddit
+    partner: ''
+    partner_version: ''
+    opt_out: 0
+    sh: 800
+    sw: 600
+    v: rdt_646b36ad
+    dpm: ''
+    dpcc: ''
+    dprc: ''
+  filter: '||alb.reddit.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:55 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with easyprivacy.txt filter ||alb.reddit.com^
+  occurrances: 1
+- url: >-
+    https://t.co/i/adsct?bci=3&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=2&event_id=58fd64c5-2f5a-4728-832a-a71c1c13bebf&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=536e490b-5b51-4920-9401-1e26692c56a9&tw_document_href=https%3A%2F%2Fwww.cheddar.com%2Fmedia%2Fopenai-releases-new-model%2F&tw_iframe_status=0&tw_order_quantity=0&tw_sale_amount=0&txn_id=o4w1l&type=javascript&version=2.3.33
+  query:
+    bci: 3
+    dv: Europe/London&en-GB&Google Inc.&Win32&255&800&600&20&24&800&600&10&na
+    eci: 2
+    event_id: 58fd64c5-2f5a-4728-832a-a71c1c13bebf
+    events:
+      - - pageview
+        - {}
+    integration: advertiser
+    p_id: Twitter
+    p_user_id: 0
+    pl_id: 536e490b-5b51-4920-9401-1e26692c56a9
+    tw_document_href: https://www.cheddar.com/media/openai-releases-new-model/
+    tw_iframe_status: 0
+    tw_order_quantity: 0
+    tw_sale_amount: 0
+    txn_id: o4w1l
+    type: javascript
+    version: 2.3.33
+  filter: /adsct?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:55 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with easyprivacy.txt filter /adsct?
+  occurrances: 1
+- url: >-
+    https://analytics.twitter.com/i/adsct?bci=3&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=2&event_id=58fd64c5-2f5a-4728-832a-a71c1c13bebf&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=536e490b-5b51-4920-9401-1e26692c56a9&tw_document_href=https%3A%2F%2Fwww.cheddar.com%2Fmedia%2Fopenai-releases-new-model%2F&tw_iframe_status=0&tw_order_quantity=0&tw_sale_amount=0&txn_id=o4w1l&type=javascript&version=2.3.33
+  query:
+    bci: 3
+    dv: Europe/London&en-GB&Google Inc.&Win32&255&800&600&20&24&800&600&10&na
+    eci: 2
+    event_id: 58fd64c5-2f5a-4728-832a-a71c1c13bebf
+    events:
+      - - pageview
+        - {}
+    integration: advertiser
+    p_id: Twitter
+    p_user_id: 0
+    pl_id: 536e490b-5b51-4920-9401-1e26692c56a9
+    tw_document_href: https://www.cheddar.com/media/openai-releases-new-model/
+    tw_iframe_status: 0
+    tw_order_quantity: 0
+    tw_sale_amount: 0
+    txn_id: o4w1l
+    type: javascript
+    version: 2.3.33
+  filter: /adsct?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:55 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with easyprivacy.txt filter /adsct?
+  occurrances: 1
+- url: >-
+    https://connect.facebook.net/signals/config/1883966898594973?v=2.9.225&r=stable&domain=www.cheddar.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137
+  query:
+    v: 2.9.225
+    r: stable
+    domain: www.cheddar.com
+    hme: 3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8
+    ex_m: >-
+      84,145,126,18,119,59,40,120,65,58,133,73,13,83,26,114,105,63,66,113,130,92,135,7,3,4,6,5,2,74,82,136,210,157,53,215,212,213,46,172,25,62,219,218,160,28,52,8,55,78,79,80,85,109,27,24,112,108,107,127,64,129,128,42,110,51,102,12,132,37,201,203,167,21,22,23,15,16,36,33,34,69,75,77,90,118,121,38,91,19,17,96,60,31,123,122,124,115,20,30,50,89,131,29,182,153,259,199,143,185,178,87,111,68,100,45,39,98,99,104,49,14,106,97,56,41,93,44,47,0,81,134,1,103,11,101,9,48,76,54,125,57,95,72,71,43,116,70,67,61,94,86,35,117,32,88,10,137
+  filter: '||connect.facebook.net/signals/$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:55 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with easyprivacy.txt filter
+        ||connect.facebook.net/signals/$third-party
+  occurrances: 1
+- url: >-
+    https://api.sail-personalize.com/v1/personalize/simple?pageviews=1&isMobile=0
+  query:
+    pageviews: 1
+    isMobile: 0
+  filter: '?pageviews=$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:55 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with easyprivacy.txt filter ?pageviews=$third-party
+  occurrances: 2
+- url: https://analytics.tiktok.com/i18n/pixel/static/main.MWIyN2JhN2U2MA.js
+  query: null
+  filter: '||analytics.tiktok.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:55 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with easyprivacy.txt filter ||analytics.tiktok.com^
+  occurrances: 1
+- url: >-
+    https://www.google-analytics.com/j/collect?v=1&_v=j102&a=2100391878&t=pageview&_s=1&dl=https%3A%2F%2Fwww.cheddar.com%2Fmedia%2Fopenai-releases-new-model%2F&ul=en-gb&dt=OpenAI%20Releases%20New%20Model&sr=800x600&vp=1680x927&_u=YEBAAEABAAAAACAAI~&jid=287312017&gjid=757379714&cid=44448297.1755688735&tid=UA-74718514-3&_gid=685154032.1755688735&_r=1&_slc=1&gtm=45He58i1n815RQV298v831106168za200zd831106168&gcd=13l3l3l3l1l1&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813&z=705193065
+  query:
+    v: 1
+    _v: j102
+    a: 2100391878
+    t: pageview
+    _s: 1
+    dl: https://www.cheddar.com/media/openai-releases-new-model/
+    ul: en-gb
+    dt: OpenAI Releases New Model
+    sr: 800x600
+    vp: 1680x927
+    _u: YEBAAEABAAAAACAAI~
+    jid: 287312017
+    gjid: 757379714
+    cid: 44448297.17556887
+    tid: UA-74718514-3
+    _gid: 685154032.1755688
+    _r: 1
+    _slc: 1
+    gtm: 45He58i1n815RQV298v831106168za200zd831106168
+    gcd: 13l3l3l3l1l1
+    dma: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813
+    z: 705193065
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:55 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with easyprivacy.txt filter
+        ||google-analytics.com^$third-party
+  occurrances: 1
+- url: https://my.hellobar.com/modules-v2.js
+  query: null
+  filter: '||hellobar.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:18:55 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with fanboy-annoyance.txt filter ||hellobar.com^$third-party
+  occurrances: 1
+- url: >-
+    https://px.ads.linkedin.com/collect?v=2&fmt=js&pid=1101065&time=1755688735436&url=https%3A%2F%2Fwww.cheddar.com%2Fmedia%2Fopenai-releases-new-model%2F
+  query:
+    v: 2
+    fmt: js
+    pid: 1101065
+    time: 1755688735436
+    url: https://www.cheddar.com/media/openai-releases-new-model/
+  filter: /collect?v=
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:55 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with easyprivacy.txt filter /collect?v=
+  occurrances: 1
+- url: https://analytics.tiktok.com/i18n/pixel/static/identify_aab09985.js
+  query: null
+  filter: '||analytics.tiktok.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:55 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with easyprivacy.txt filter ||analytics.tiktok.com^
+  occurrances: 1
+- url: https://analytics-ipv6.tiktokw.us/ipv6/enrich_ipv6
+  query: null
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:55 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: https://analytics.tiktok.com/api/v2/pixel
+  query: null
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:55 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://fundingchoicesmessages.google.com/el/AGSKWxUOdqTHHQt4wYl8g8m0bnN1xHcVanPyx5FRi3JWgGQYkG0Nyx4Pvqonlc_TjtZptMkDAZwYGCP2fZ-H9fq0boeEuKSkWJPU__yI3n12LgRX3TdA__gIMSn-9g4xa9ZtuD2MHupjGQ==
+  query: null
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:18:55 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: >-
+    https://fundingchoicesmessages.google.com/f/AGSKWxXb1uBbbmxAELKW055SJUtfVHctMTZl5g662oyRxgQJ-xQq8Zlk9aHbpN2Sdsv6cM5i7tnbU1XHKXNqhOya_VD0cTaSngtYDEld2_djghv5qMhilXHKUyMnEPyjLL0KtftoS75zOg==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1Njg4NzM1LDU4ODAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly93d3cuY2hlZGRhci5jb20vbWVkaWEvb3BlbmFpLXJlbGVhc2VzLW5ldy1tb2RlbC8iLG51bGwsW1s4LCJyZy1UVVJPOERidyJdLFs5LCJlbi1HQiJdLFsxNiwiWzAsMCwwXSJdLFsxOSwiMiJdLFsyNCwiIl0sWzI1LCJbWzk1MzQwMjUyLDk1MzQwMjU0XV0iXSxbMjksImZhbHNlIl1dXQ
+  query:
+    fccs: >-
+      W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1Njg4NzM1LDU4ODAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly93d3cuY2hlZGRhci5jb20vbWVkaWEvb3BlbmFpLXJlbGVhc2VzLW5ldy1tb2RlbC8iLG51bGwsW1s4LCJyZy1UVVJPOERidyJdLFs5LCJlbi1HQiJdLFsxNiwiWzAsMCwwXSJdLFsxOSwiMiJdLFsyNCwiIl0sWzI1LCJbWzk1MzQwMjUyLDk1MzQwMjU0XV0iXSxbMjksImZhbHNlIl1dXQ
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:18:55 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: >-
+    https://www.facebook.com/tr/?id=1883966898594973&ev=PageView&dl=https%3A%2F%2Fwww.cheddar.com%2Fmedia%2Fopenai-releases-new-model%2F&rl=&if=false&ts=1755688735653&sw=800&sh=600&v=2.9.225&r=stable&a=tmgoogletagmanager&ec=0&o=4126&fbp=fb.1.1755688735649.3614903581903389&cs_est=true&ler=empty&pmd[title]=OpenAI%20Releases%20New%20Model&plt=986.0999999642372&it=1755688735267&coo=false&cdl=&rqm=GET
+  query:
+    id: 1883966898594973
+    ev: PageView
+    dl: https://www.cheddar.com/media/openai-releases-new-model/
+    rl: ''
+    if: false
+    ts: 1755688735653
+    sw: 800
+    sh: 600
+    v: 2.9.225
+    r: stable
+    a: tmgoogletagmanager
+    ec: 0
+    o: 4126
+    fbp: fb.1.1755688735649.3614903581903389
+    cs_est: true
+    ler: empty
+    pmd[title]: OpenAI Releases New Model
+    plt: 986.0999999642372
+    it: 1755688735267
+    coo: false
+    cdl: ''
+    rqm: GET
+  filter: .facebook.com/tr/$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:55 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with easyprivacy.txt filter .facebook.com/tr/$image
+  occurrances: 1
+- url: >-
+    https://www.facebook.com/privacy_sandbox/pixel/register/trigger/?id=1883966898594973&ev=PageView&dl=https%3A%2F%2Fwww.cheddar.com%2Fmedia%2Fopenai-releases-new-model%2F&rl=&if=false&ts=1755688735653&sw=800&sh=600&v=2.9.225&r=stable&a=tmgoogletagmanager&ec=0&o=4126&fbp=fb.1.1755688735649.3614903581903389&cs_est=true&ler=empty&pmd[title]=OpenAI%20Releases%20New%20Model&plt=986.0999999642372&it=1755688735267&coo=false&cdl=&rqm=FGET
+  query:
+    id: 1883966898594973
+    ev: PageView
+    dl: https://www.cheddar.com/media/openai-releases-new-model/
+    rl: ''
+    if: false
+    ts: 1755688735653
+    sw: 800
+    sh: 600
+    v: 2.9.225
+    r: stable
+    a: tmgoogletagmanager
+    ec: 0
+    o: 4126
+    fbp: fb.1.1755688735649.3614903581903389
+    cs_est: true
+    ler: empty
+    pmd[title]: OpenAI Releases New Model
+    plt: 986.0999999642372
+    it: 1755688735267
+    coo: false
+    cdl: ''
+    rqm: FGET
+  filter: '&ev=PageView&'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:55 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with easyprivacy.txt filter &ev=PageView&
+  occurrances: 1
+- url: https://powa-ingest-prod-us-east-1.video-player.arcpublishing.com/beacon
+  query: null
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:55 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: https://my.hellobar.com/clever_ads.js
+  query: null
+  filter: '||hellobar.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:18:55 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with fanboy-annoyance.txt filter ||hellobar.com^$third-party
+  occurrances: 1
+- url: >-
+    https://fundingchoicesmessages.google.com/f/AGSKWxXB1V-g7D7Q0puqMeKJIQcnDSnxfJqq6kmjRnjrZsZvtskd1xWZaVAh6N9dkRYqdwGox_PP_t_mNzXBRtii19Sv9Vc9e2SpCESSgbRlPtgRknSNme09uCJXLz553e7DEOZNpC8a7g==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1Njg4NzM1LDc5MTAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzcsMTBdXSwiaHR0cHM6Ly93d3cuY2hlZGRhci5jb20vbWVkaWEvb3BlbmFpLXJlbGVhc2VzLW5ldy1tb2RlbC8iLG51bGwsW1s4LCJyZy1UVVJPOERidyJdLFs5LCJlbi1HQiJdLFsxNiwiWzAsMCwwXSJdLFsxOSwiMiJdLFsyNCwiIl0sWzI1LCJbWzk1MzQwMjUyLDk1MzQwMjU0XV0iXSxbMjksImZhbHNlIl1dXQ
+  query:
+    fccs: >-
+      W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1Njg4NzM1LDc5MTAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzcsMTBdXSwiaHR0cHM6Ly93d3cuY2hlZGRhci5jb20vbWVkaWEvb3BlbmFpLXJlbGVhc2VzLW5ldy1tb2RlbC8iLG51bGwsW1s4LCJyZy1UVVJPOERidyJdLFs5LCJlbi1HQiJdLFsxNiwiWzAsMCwwXSJdLFsxOSwiMiJdLFsyNCwiIl0sWzI1LCJbWzk1MzQwMjUyLDk1MzQwMjU0XV0iXSxbMjksImZhbHNlIl1dXQ
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:18:55 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: >-
+    https://my.hellobar.com/image_uploads/images/000/273/174/large/Need2Know-Newsletter-Header.jpg?1710184983
+  query:
+    '1710184983': null
+  filter: '||hellobar.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:18:55 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with fanboy-annoyance.txt filter ||hellobar.com^$third-party
+  occurrances: 1
+- url: https://analytics.tiktok.com/api/v2/pixel/act
+  query: null
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:55 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: https://684dd313.akstat.io/
+  query: null
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:56 GMT
+  stack:
+    - fileName: https://www.cheddar.com/media/openai-releases-new-model/
+      source: >-
+        requested from https://www.cheddar.com/media/openai-releases-new-model/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: https://ep2.adtrafficquality.google/generate_204?c67dWw
+  query:
+    c67dWw: null
+  filter: /generate_204?$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:57 GMT
+  stack:
+    - fileName: https://ep2.adtrafficquality.google/sodar/sodar2/237/runner.html
+      source: >-
+        requested from
+        https://ep2.adtrafficquality.google/sodar/sodar2/237/runner.html and
+        matched with easyprivacy.txt filter /generate_204?$image
+  occurrances: 1

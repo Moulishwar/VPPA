@@ -1,0 +1,25 @@
+- name: GUCS
+  value: AXko8LHD
+  domain: yahoo.com
+  path: /
+  expires: 1755701635.539552
+  size: 12
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:53:55.539Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - fileName: >-
+          https://finance.yahoo.com/video/apples-us-manufacturing-promises-uneconomic-153611552.html
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://finance.yahoo.com/video/apples-us-manufacturing-promises-uneconomic-153611552.html
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false

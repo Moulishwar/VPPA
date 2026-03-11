@@ -1,0 +1,110 @@
+{
+  "url": "https://www.dailymotion.com/video/x95r2as",
+  "site_name": "dailymotion_com",
+  "analysis_timestamp": "2025-08-20T15:20:57.859971",
+  "tracking_domains": {
+    "detected_domains": 8,
+    "wec_domains": 4,
+    "overlap": 2,
+    "detected_unique": 6,
+    "wec_unique": 2,
+    "overlap_rate": 20.0,
+    "detected_overlap": 25.0,
+    "wec_overlap": 50.0,
+    "coverage_score": 75.0,
+    "missing_rate": 50.0,
+    "overlap_domains": [
+      "webed.dm-event.net",
+      "pebed.dm-event.net"
+    ],
+    "detected_unique_domains": [
+      "pagead2.googlesyndication.com",
+      "imasdk.googleapis.com",
+      "securepubads.g.doubleclick.net",
+      "fonts.googleapis.com",
+      "accounts.google.com",
+      "s0.2mdn.net"
+    ],
+    "wec_unique_domains": [
+      "cdn.hubvisor.io",
+      "consent.dailymotion.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 6,
+    "wec_cookies": 9,
+    "overlap": 6,
+    "detected_unique": 0,
+    "wec_unique": 3,
+    "overlap_rate": 66.66666666666666,
+    "detected_overlap": 100.0,
+    "wec_overlap": 66.66666666666666,
+    "coverage_score": 0.0,
+    "missing_rate": 33.33333333333333,
+    "overlap_cookies": [
+      "usprivacy",
+      "ff",
+      "client_token",
+      "lang",
+      "_TEST_",
+      "consentUUID"
+    ],
+    "detected_unique_cookies": [],
+    "wec_unique_cookies": [
+      "v1st",
+      "test_cookie",
+      "ts"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 6,
+    "wec_storage": 6,
+    "overlap": 4,
+    "detected_unique": 2,
+    "wec_unique": 2,
+    "overlap_rate": 50.0,
+    "detected_overlap": 66.66666666666666,
+    "wec_overlap": 66.66666666666666,
+    "coverage_score": 33.33333333333333,
+    "missing_rate": 33.33333333333333,
+    "overlap_storage": [
+      "_sp_local_state",
+      "STORE_VISIT",
+      "_sp_non_keyed_local_state",
+      "_sp_user_consent_34227"
+    ],
+    "detected_unique_storage": [
+      "__storejs__",
+      "localStorage"
+    ],
+    "wec_unique_storage": [
+      "dmp_volume_all",
+      "inlined_view_id"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 50,
+      "earliest_timestamp": 1755447518547,
+      "latest_timestamp": 1755447526112
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 25.0,
+    "tracking_coverage": 75.0,
+    "tracking_missing": 50.0,
+    "cookie_overlap": 100.0,
+    "cookie_coverage": 0.0,
+    "cookie_missing": 33.33333333333333,
+    "storage_overlap": 66.66666666666666,
+    "storage_coverage": 33.33333333333333,
+    "storage_missing": 33.33333333333333,
+    "total_overlap_rate": 63.888888888888886,
+    "total_coverage_rate": 54.166666666666664,
+    "total_missing_rate": 38.888888888888886
+  }
+}

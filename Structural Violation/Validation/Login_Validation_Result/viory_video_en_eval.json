@@ -1,0 +1,119 @@
+{
+  "url": "https://www.viory.video/en/videos/a3433_10082025/no-excuse-for-animal-abuse-activists-protest-outside-nuremberg-zoo-after-staff-fed-culled-primates-to-lions",
+  "site_name": "viory_video_en",
+  "analysis_timestamp": "2025-08-20T16:29:35.426728",
+  "tracking_domains": {
+    "detected_domains": 4,
+    "wec_domains": 5,
+    "overlap": 4,
+    "detected_unique": 0,
+    "wec_unique": 1,
+    "overlap_rate": 80.0,
+    "detected_overlap": 100.0,
+    "wec_overlap": 80.0,
+    "coverage_score": 0.0,
+    "missing_rate": 20.0,
+    "overlap_domains": [
+      "mc.yandex.ru",
+      "mc.yandex.com",
+      "snap.licdn.com",
+      "px.ads.linkedin.com"
+    ],
+    "detected_unique_domains": [],
+    "wec_unique_domains": [
+      "sentry.ops.viory.team"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 8,
+    "wec_cookies": 19,
+    "overlap": 6,
+    "detected_unique": 2,
+    "wec_unique": 13,
+    "overlap_rate": 28.57142857142857,
+    "detected_overlap": 75.0,
+    "wec_overlap": 31.57894736842105,
+    "coverage_score": 25.0,
+    "missing_rate": 68.42105263157895,
+    "overlap_cookies": [
+      "metrika_enabled",
+      "user_timezone",
+      "_ym_visorc",
+      "_ym_d",
+      "_ym_uid",
+      "_ym_isad"
+    ],
+    "detected_unique_cookies": [
+      "remember_user_token",
+      "project_tv_app_session"
+    ],
+    "wec_unique_cookies": [
+      "NEXT_LOCALE",
+      "ymex",
+      "sync_cookie_csrf",
+      "yabs-sid",
+      "yuidss",
+      "i",
+      "bcookie",
+      "sync_cookie_csrf_secondary",
+      "bh",
+      "yandexuid",
+      "li_gc",
+      "lidc",
+      "receive-cookie-deprecation"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 11,
+    "wec_storage": 8,
+    "overlap": 8,
+    "detected_unique": 3,
+    "wec_unique": 0,
+    "overlap_rate": 72.72727272727273,
+    "detected_overlap": 72.72727272727273,
+    "wec_overlap": 100.0,
+    "coverage_score": 27.27272727272727,
+    "missing_rate": 0.0,
+    "overlap_storage": [
+      "_ym99954645:0_reqNum",
+      "i18nextLng",
+      "_ym_synced",
+      "_ym_uid",
+      "breaking_alerts_autodisplay",
+      "_ym99954645_lsid",
+      "_ym_retryReqs",
+      "_ym_wv2rf:99954645:0"
+    ],
+    "detected_unique_storage": [
+      "_ym99954645_lastHit",
+      "_ymBRC",
+      "i18next.translate.boo"
+    ],
+    "wec_unique_storage": []
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 87,
+      "earliest_timestamp": 1755122073497,
+      "latest_timestamp": 1755122179674
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 100.0,
+    "tracking_coverage": 0.0,
+    "tracking_missing": 20.0,
+    "cookie_overlap": 75.0,
+    "cookie_coverage": 25.0,
+    "cookie_missing": 68.42105263157895,
+    "storage_overlap": 72.72727272727273,
+    "storage_coverage": 27.27272727272727,
+    "storage_missing": 0.0,
+    "total_overlap_rate": 82.57575757575758,
+    "total_coverage_rate": 26.136363636363633,
+    "total_missing_rate": 44.21052631578947
+  }
+}

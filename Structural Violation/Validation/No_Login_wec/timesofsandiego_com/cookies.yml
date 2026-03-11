@@ -1,0 +1,297 @@
+- name: TESTCOOKIESENABLED
+  domain: www.youtube.com
+  path: /
+  value: '1'
+  expires: 2025-08-20T11:25:48.000Z
+  log:
+    stack:
+      - columnNumber: 471
+        lineNumber: 8317
+        fileName: >-
+          https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js
+        functionName: g.k.set
+        source: '    at g.k.set (https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js:8317:471)'
+      - columnNumber: 663
+        lineNumber: 8316
+        fileName: >-
+          https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js
+        functionName: g.k.isEnabled
+        source: '    at g.k.isEnabled (https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js:8316:663)'
+    type: Cookie.JS
+    location: https://timesofsandiego.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: parsely_uuid
+  domain: timesofsandiego.com
+  path: /
+  value: undefined
+  expires: 2025-08-20T11:24:46.000Z
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/timesofsandiego.com/p.js?ver=3.20.6
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/timesofsandiego.com/p.js?ver=3.20.6:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/timesofsandiego.com/p.js?ver=3.20.6
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/timesofsandiego.com/p.js?ver=3.20.6:7:28423)'
+    type: Cookie.JS
+    location: >-
+      https://timesofsandiego.com/sports/2014/04/11/u-s-womens-soccer-team-beats-china-3-0-qualcomm/
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: _parsely_visitor
+  value: >-
+    {%22id%22:%22pid=19ea8eff-64fd-4e1a-9cb8-fe311d0906b3%22%2C%22session_count%22:1%2C%22last_session_ts%22:1755689087856}
+  domain: timesofsandiego.com
+  path: /
+  expires: 1789853087
+  size: 135
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T21:24:47.000Z
+  expiresDays: 395.42
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/timesofsandiego.com/p.js?ver=3.20.6
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/timesofsandiego.com/p.js?ver=3.20.6:7:28147)'
+      - columnNumber: 28354
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/timesofsandiego.com/p.js?ver=3.20.6
+        functionName: n.extendExpiry
+        source: '    at n.extendExpiry (https://cdn.parsely.com/keys/timesofsandiego.com/p.js?ver=3.20.6:7:28354)'
+    type: Cookie.JS
+    location: >-
+      https://timesofsandiego.com/sports/2014/04/11/u-s-womens-soccer-team-beats-china-3-0-qualcomm/
+  firstPartyStorage: false
+- name: consentUUID
+  value: 1b6940da-b423-438d-b485-96775c833c57
+  domain: timesofsandiego.com
+  path: /
+  expires: 1787225088.463107
+  size: 47
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:24:48.463Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 10552
+        lineNumber: 1
+        fileName: >-
+          https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js
+        functionName: t.setCookiesAction
+        source: '    at t.setCookiesAction (https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js:1:10552)'
+      - columnNumber: 9539
+        lineNumber: 1
+        fileName: >-
+          https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js
+        source: '    at https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js:1:9539'
+    type: Cookie.JS
+    location: >-
+      https://timesofsandiego.com/sports/2014/04/11/u-s-womens-soccer-team-beats-china-3-0-qualcomm/
+  firstPartyStorage: false
+- name: __Secure-ROLLOUT_TOKEN
+  value: CL_z5fvjpbqMNxDgtefCo5mPAxjgtefCo5mPAw%3D%3D
+  domain: youtube.com
+  path: /
+  expires: 1771241087.563386
+  size: 66
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://timesofsandiego.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T11:24:47.563Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/_qVpRPgAWzc?feature=oembed
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/_qVpRPgAWzc?feature=oembed
+    type: Cookie.HTTP
+    location: >-
+      https://timesofsandiego.com/sports/2014/04/11/u-s-womens-soccer-team-beats-china-3-0-qualcomm/
+  firstPartyStorage: false
+- name: VISITOR_PRIVACY_METADATA
+  value: CgJHQhIEGgAgMQ%3D%3D
+  domain: youtube.com
+  path: /
+  expires: 1771241087.563353
+  size: 44
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://timesofsandiego.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T11:24:47.563Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/_qVpRPgAWzc?feature=oembed
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/_qVpRPgAWzc?feature=oembed
+    type: Cookie.HTTP
+    location: >-
+      https://timesofsandiego.com/sports/2014/04/11/u-s-womens-soccer-team-beats-china-3-0-qualcomm/
+  firstPartyStorage: false
+- name: VISITOR_INFO1_LIVE
+  value: D4tTEuz8uUk
+  domain: youtube.com
+  path: /
+  expires: 1771241087.56332
+  size: 29
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://timesofsandiego.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T11:24:47.563Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/_qVpRPgAWzc?feature=oembed
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/_qVpRPgAWzc?feature=oembed
+    type: Cookie.HTTP
+    location: >-
+      https://timesofsandiego.com/sports/2014/04/11/u-s-womens-soccer-team-beats-china-3-0-qualcomm/
+  firstPartyStorage: false
+- name: _parsely_session
+  value: >-
+    {%22sid%22:1%2C%22surl%22:%22https://timesofsandiego.com/sports/2014/04/11/u-s-womens-soccer-team-beats-china-3-0-qualcomm/%22%2C%22sref%22:%22%22%2C%22sts%22:1755689087856%2C%22slts%22:0}
+  domain: timesofsandiego.com
+  path: /
+  expires: 1755690887
+  size: 204
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:54:47.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/timesofsandiego.com/p.js?ver=3.20.6
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/timesofsandiego.com/p.js?ver=3.20.6:7:28147)'
+      - columnNumber: 28354
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/timesofsandiego.com/p.js?ver=3.20.6
+        functionName: n.extendExpiry
+        source: '    at n.extendExpiry (https://cdn.parsely.com/keys/timesofsandiego.com/p.js?ver=3.20.6:7:28354)'
+    type: Cookie.JS
+    location: >-
+      https://timesofsandiego.com/sports/2014/04/11/u-s-womens-soccer-team-beats-china-3-0-qualcomm/
+  firstPartyStorage: false
+- name: YSC
+  value: kjEjcX_t6Qk
+  domain: youtube.com
+  path: /
+  expires: -1
+  size: 14
+  httpOnly: true
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://timesofsandiego.com
+    hasCrossSiteAncestor: true
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/_qVpRPgAWzc?feature=oembed
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/_qVpRPgAWzc?feature=oembed
+    type: Cookie.HTTP
+    location: >-
+      https://timesofsandiego.com/sports/2014/04/11/u-s-womens-soccer-team-beats-china-3-0-qualcomm/
+  firstPartyStorage: false
+- name: cookies.js_dtest
+  domain: timesofsandiego.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/timesofsandiego.com/p.js?ver=3.20.6
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/timesofsandiego.com/p.js?ver=3.20.6:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/timesofsandiego.com/p.js?ver=3.20.6
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/timesofsandiego.com/p.js?ver=3.20.6:7:28423)'
+    type: Cookie.JS
+    location: >-
+      https://timesofsandiego.com/sports/2014/04/11/u-s-womens-soccer-team-beats-china-3-0-qualcomm/
+  session: true
+  firstPartyStorage: false
+- name: _ir
+  domain: api.pinterest.com
+  path: /
+  value: '0'
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://api.pinterest.com/v1/urls/count.json?callback=WPCOMSharing.update_pinterest_count&url=https%3A%2F%2Ftimesofsandiego.com%2Fsports%2F2014%2F04%2F11%2Fu-s-womens-soccer-team-beats-china-3-0-qualcomm%2F
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://api.pinterest.com/v1/urls/count.json?callback=WPCOMSharing.update_pinterest_count&url=https%3A%2F%2Ftimesofsandiego.com%2Fsports%2F2014%2F04%2F11%2Fu-s-womens-soccer-team-beats-china-3-0-qualcomm%2F
+    type: Cookie.HTTP
+    location: >-
+      https://timesofsandiego.com/sports/2014/04/11/u-s-womens-soccer-team-beats-china-3-0-qualcomm/
+  session: true
+  firstPartyStorage: false

@@ -1,0 +1,226 @@
+- url: https://www.googletagmanager.com/gtm.js?id=GTM-TWTDGH&l=GTMDataLayer
+  query:
+    id: GTM-TWTDGH
+    l: GTMDataLayer
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:14:14 GMT
+  stack:
+    - fileName: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+      source: >-
+        requested from
+        https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/ and
+        matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: >-
+    https://o260369.ingest.us.sentry.io/api/4508015423193088/envelope/?sentry_version=7&sentry_key=288f494e62479c514a3e89974e97e130&sentry_client=sentry.javascript.nextjs%2F8.55.0
+  query:
+    sentry_version: 7
+    sentry_key: 288f494e62479c514a3e89974e97e130
+    sentry_client: sentry.javascript.nextjs/8.55.0
+  filter: '||sentry.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:14:14 GMT
+  stack:
+    - fileName: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+      source: >-
+        requested from
+        https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/ and
+        matched with easyprivacy.txt filter ||sentry.io^$third-party
+  occurrances: 2
+- url: https://global.ketchcdn.com/web/v3/config/pbs/website_smart_tag/boot.js
+  query: null
+  filter: '||ketchcdn.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:14:23 GMT
+  stack:
+    - fileName: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+      source: >-
+        requested from
+        https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/ and
+        matched with fanboy-annoyance.txt filter ||ketchcdn.com^$third-party
+  occurrances: 1
+- url: >-
+    https://www.googletagmanager.com/gtag/destination?id=G-QCNNW9XL0J&l=GTMDataLayer&cx=c&gtm=45He58i1v6416832za200
+  query:
+    id: G-QCNNW9XL0J
+    l: GTMDataLayer
+    cx: c
+    gtm: 45He58i1v6416832za200
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:14:23 GMT
+  stack:
+    - fileName: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+      source: >-
+        requested from
+        https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/ and
+        matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 2
+- url: >-
+    https://www.googletagmanager.com/gtag/js?id=G-QCNNW9XL0J&l=GTMDataLayer&cx=c&gtm=45He58i1v6416832za200
+  query:
+    id: G-QCNNW9XL0J
+    l: GTMDataLayer
+    cx: c
+    gtm: 45He58i1v6416832za200
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:14:23 GMT
+  stack:
+    - fileName: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+      source: >-
+        requested from
+        https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/ and
+        matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 2
+- url: https://cdn.ketchjs.com/lanyard/v2/lanyard.js
+  query: null
+  filter: '||ketchjs.com/lanyard/'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:14:23 GMT
+  stack:
+    - fileName: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+      source: >-
+        requested from
+        https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/ and
+        matched with fanboy-annoyance.txt filter ||ketchjs.com/lanyard/
+  occurrances: 1
+- url: >-
+    https://region1.google-analytics.com/g/collect?v=2&tid=G-QCNNW9XL0J&gtm=45je58i1v896547955z86416832za200zb6416832zd6416832&_p=1755702863343&gcd=13l3l3l3l1l1&npa=0&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527906~104528501~104573694~104630776~104630778~104684208~104684211~104948813&cid=1124459590.1755702864&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=&_prs=gs.wg&_s=1&sid=1755702863&sct=1&seg=0&dl=https%3A%2F%2Fwww.pbs.org%2Fvideo%2Fwhen-whales-could-walk-spanish-dub-auah3j%2F&dt=NOVA%20%7C%20When%20Whales%20Could%20Walk%20(Espa%C3%B1ol)%20%7C%20PBS&en=page_view&_fv=1&_nsi=1&_ss=2&ep.hostname=www.pbs.org&ep.pbs_platform=GA%20Web%20GTM&ep.gtm_settings=GTM-TWTDGH%20%7C%20680&ep.gtm_tag_name=GA4%20-%20PBS%20-%20Configuration%20Tag&tfd=12939
+  query:
+    v: 2
+    tid: G-QCNNW9XL0J
+    gtm: 45je58i1v896547955z86416832za200zb6416832zd6416832
+    _p: 1755702863343
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    dma: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527906~104528501~104573694~104630776~104630778~104684208~104684211~104948813
+    cid: 1124459590.1755702
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: ''
+    _prs: gs.wg
+    _s: 1
+    sid: 1755702863
+    sct: 1
+    seg: 0
+    dl: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+    dt: NOVA | When Whales Could Walk (Español) | PBS
+    en: page_view
+    _fv: 1
+    _nsi: 1
+    _ss: 2
+    ep.hostname: www.pbs.org
+    ep.pbs_platform: GA Web GTM
+    ep.gtm_settings: GTM-TWTDGH | 680
+    ep.gtm_tag_name: GA4 - PBS - Configuration Tag
+    tfd: 12939
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:14:23 GMT
+  stack:
+    - fileName: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+      source: >-
+        requested from
+        https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/ and
+        matched with easyprivacy.txt filter ||google-analytics.com^$third-party
+  occurrances: 3
+- url: https://global.ketchcdn.com/web/v3/ip
+  query: null
+  filter: '||ketchcdn.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:14:23 GMT
+  stack:
+    - fileName: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+      source: >-
+        requested from
+        https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/ and
+        matched with fanboy-annoyance.txt filter ||ketchcdn.com^$third-party
+  occurrances: 1
+- url: >-
+    https://global.ketchcdn.com/web/v3/config/pbs/website_smart_tag/production/gdpr/en/config.json?hash=1859416667726297973
+  query:
+    hash: 1859416667726297900
+  filter: '||ketchcdn.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:14:24 GMT
+  stack:
+    - fileName: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+      source: >-
+        requested from
+        https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/ and
+        matched with fanboy-annoyance.txt filter ||ketchcdn.com^$third-party
+  occurrances: 1
+- url: >-
+    https://global.ketchcdn.com/web/v2/log?hasConsent=false&url=https%3A%2F%2Fwww.pbs.org%2Fvideo%2Fwhen-whales-could-walk-spanish-dub-auah3j%2F&property=website_smart_tag&environment=production&jurisdiction=gdpr&tenant=pbs&dver=1752848057&event_type=once_identities&ids=eyJzd2Jfd2Vic2l0ZV9zbWFydF90YWciOiI1MTVlNzViYy03Y2ViLTQzN2YtODNhYS1hZDAxNDQ4YjJmYjkifQ%3D%3D&region=GB
+  query:
+    hasConsent: false
+    url: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+    property: website_smart_tag
+    environment: production
+    jurisdiction: gdpr
+    tenant: pbs
+    dver: 1752848057
+    event_type: once_identities
+    ids: >-
+      eyJzd2Jfd2Vic2l0ZV9zbWFydF90YWciOiI1MTVlNzViYy03Y2ViLTQzN2YtODNhYS1hZDAxNDQ4YjJmYjkifQ==
+    region: GB
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:14:24 GMT
+  stack:
+    - fileName: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+      source: >-
+        requested from
+        https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/ and
+        matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 2
+- url: https://global.ketchcdn.com/web/v3/consent/pbs/get
+  query: null
+  filter: '||ketchcdn.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:14:24 GMT
+  stack:
+    - fileName: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+      source: >-
+        requested from
+        https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/ and
+        matched with fanboy-annoyance.txt filter ||ketchcdn.com^$third-party
+  occurrances: 1
+- url: https://global.ketchcdn.com/web/v3/consent/pbs/update
+  query: null
+  filter: '||ketchcdn.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:14:24 GMT
+  stack:
+    - fileName: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+      source: >-
+        requested from
+        https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/ and
+        matched with fanboy-annoyance.txt filter ||ketchcdn.com^$third-party
+  occurrances: 1
+- url: https://global.ketchcdn.com/gvl/eu/vendor-list.json
+  query: null
+  filter: '||ketchcdn.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:14:24 GMT
+  stack:
+    - fileName: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+      source: >-
+        requested from
+        https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/ and
+        matched with fanboy-annoyance.txt filter ||ketchcdn.com^$third-party
+  occurrances: 1

@@ -1,0 +1,109 @@
+{
+  "url": "https://www.rte.ie/video/id/27038/",
+  "site_name": "rte_ie_3",
+  "analysis_timestamp": "2025-08-20T16:19:35.125851",
+  "tracking_domains": {
+    "detected_domains": 9,
+    "wec_domains": 1,
+    "overlap": 0,
+    "detected_unique": 9,
+    "wec_unique": 1,
+    "overlap_rate": 0.0,
+    "detected_overlap": 0.0,
+    "wec_overlap": 0.0,
+    "coverage_score": 100.0,
+    "missing_rate": 100.0,
+    "overlap_domains": [],
+    "detected_unique_domains": [
+      "cdn.cookielaw.org",
+      "geolocation.onetrust.com",
+      "fonts.googleapis.com",
+      "fonts.gstatic.com",
+      "cdnjs.cloudflare.com",
+      "tag.aticdn.net",
+      "infinity-c32.youboranqs01.com",
+      "cdns.eu1.gigya.com",
+      "lma.npaw.com"
+    ],
+    "wec_unique_domains": [
+      "logws1309.ati-host.net"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 7,
+    "wec_cookies": 13,
+    "overlap": 6,
+    "detected_unique": 1,
+    "wec_unique": 7,
+    "overlap_rate": 42.857142857142854,
+    "detected_overlap": 85.71428571428571,
+    "wec_overlap": 46.15384615384615,
+    "coverage_score": 14.285714285714285,
+    "missing_rate": 53.84615384615385,
+    "overlap_cookies": [
+      "atidvisitor",
+      "_pcid",
+      "OptanonConsent",
+      "gig_bootstrap_3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi",
+      "atuserid",
+      "pa_privacy"
+    ],
+    "detected_unique_cookies": [
+      "rteuserid"
+    ],
+    "wec_unique_cookies": [
+      "mpx_token",
+      "gig_canary",
+      "hasGmid",
+      "gmid",
+      "gig3pctest",
+      "_cookie_test",
+      "ucid"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 2,
+    "wec_storage": 1,
+    "overlap": 0,
+    "detected_unique": 2,
+    "wec_unique": 1,
+    "overlap_rate": 0.0,
+    "detected_overlap": 0.0,
+    "wec_overlap": 0.0,
+    "coverage_score": 100.0,
+    "missing_rate": 100.0,
+    "overlap_storage": [],
+    "detected_unique_storage": [
+      "__storage_test__",
+      "_gig_localStorage_test"
+    ],
+    "wec_unique_storage": [
+      "3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi_gig"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 49,
+      "earliest_timestamp": 1755539779440,
+      "latest_timestamp": 1755539781129
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 0.0,
+    "tracking_coverage": 100.0,
+    "tracking_missing": 100.0,
+    "cookie_overlap": 85.71428571428571,
+    "cookie_coverage": 14.285714285714285,
+    "cookie_missing": 53.84615384615385,
+    "storage_overlap": 0.0,
+    "storage_coverage": 100.0,
+    "storage_missing": 100.0,
+    "total_overlap_rate": 85.71428571428571,
+    "total_coverage_rate": 71.42857142857143,
+    "total_missing_rate": 84.61538461538461
+  }
+}

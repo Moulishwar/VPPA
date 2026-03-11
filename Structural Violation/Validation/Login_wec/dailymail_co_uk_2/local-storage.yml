@@ -1,0 +1,786 @@
+https://www.dailymail.co.uk:
+  mol.ads.mvt.tests.ozoneDmgID.selected:
+    value: on_chrome
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 50589
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          functionName: l
+          source: '    at l (https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50589)'
+        - columnNumber: 50992
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          source: '    at https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50992'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  rta3|t.dailymail.co.uk:
+    value:
+      pt: 1755699613891
+      sample: 0
+      phid: report-mek27w77-5e1653lzavk-h8rwy-sqn0f
+      u:
+        id: 31129507698
+        ar: direct
+        ts: 1755699613891
+        vh:
+          - hf6fw
+        vc: 1
+      v:
+        id: 74452594825
+        lr: direct
+        pg:
+          channel: video
+          subchannel: news
+          site: mailonline
+          type: channel
+          fqChannel: video/news
+          url: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+        nv: 1
+        ts: 1755699613891
+        en: 1755699613891
+      r:
+        parsedPage:
+          channel: video
+          subchannel: news
+          site: mailonline
+          type: channel
+          fqChannel: video/news
+          url: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+        parsedReferrer:
+          type: other
+          url: ''
+        referrerName: direct
+      l:
+        - 3es
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 63
+          lineNumber: 167
+          fileName: https://www.dailymail.co.uk/rta2/v2-mol-3.13.2.js
+          functionName: writeIDs
+          source: '    at writeIDs (https://www.dailymail.co.uk/rta2/v2-mol-3.13.2.js:167:63)'
+        - columnNumber: 25
+          lineNumber: 168
+          fileName: https://www.dailymail.co.uk/rta2/v2-mol-3.13.2.js
+          functionName: RTA3.xhr.onreadystatechange
+          source: '    at RTA3.xhr.onreadystatechange (https://www.dailymail.co.uk/rta2/v2-mol-3.13.2.js:168:25)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  mol.ads.mvt.tests.scheduler2.selected:
+    value: async
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 50589
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          functionName: l
+          source: '    at l (https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50589)'
+        - columnNumber: 50992
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          source: '    at https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50992'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  loglevel:
+    value: ERROR
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 142315
+          lineNumber: 2
+          fileName: >-
+            https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js
+          functionName: u
+          source: '    at u (https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js:2:142315)'
+        - columnNumber: 143013
+          lineNumber: 2
+          fileName: >-
+            https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js
+          functionName: c.setLevel
+          source: '    at c.setLevel (https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js:2:143013)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  mol.ads.mvt.tests.control_user.probabilityDraw:
+    value: 0.31571421674826117
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 50178
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          source: '    at https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50178'
+        - columnNumber: 50197
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          functionName: l
+          source: '    at l (https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50197)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  mol.ads.mvt.tests.TAM_video_size.probabilityDraw:
+    value: 0.25860924145919273
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 50178
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          source: '    at https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50178'
+        - columnNumber: 50197
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          functionName: l
+          source: '    at l (https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50197)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  volume:
+    value: 0.7
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 48932
+          lineNumber: 1
+          fileName: >-
+            https://www.dailymail.co.uk/static/videoplayer/7.12.0/scripts/mol-fe-videoplayer.min.js
+          functionName: vjs.setLocalStorage
+          source: '    at vjs.setLocalStorage (https://www.dailymail.co.uk/static/videoplayer/7.12.0/scripts/mol-fe-videoplayer.min.js:1:48932)'
+        - columnNumber: 76579
+          lineNumber: 1
+          fileName: >-
+            https://www.dailymail.co.uk/static/videoplayer/7.12.0/scripts/mol-fe-videoplayer.min.js
+          functionName: vjs.Player.volume
+          source: '    at vjs.Player.volume (https://www.dailymail.co.uk/static/videoplayer/7.12.0/scripts/mol-fe-videoplayer.min.js:1:76579)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  mol.ads.mvt.tests.stackAdaptPixel.selected:
+    value: 'on'
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 50589
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          functionName: l
+          source: '    at l (https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50589)'
+        - columnNumber: 50992
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          source: '    at https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50992'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  mol.ads.mvt.tests.paywall.probabilityDraw:
+    value: 0.2668332206945734
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 50178
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          source: '    at https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50178'
+        - columnNumber: 50197
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          functionName: l
+          source: '    at l (https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50197)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  mol-fe-tracking-lastNonInternalReferrer:
+    value: undefined
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 169801
+          lineNumber: 2
+          fileName: >-
+            https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js
+          functionName: Me
+          source: '    at Me (https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js:2:169801)'
+        - columnNumber: 170217
+          lineNumber: 2
+          fileName: >-
+            https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js
+          functionName: De.setItem
+          source: '    at De.setItem (https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js:2:170217)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  mol.ads.mvt.tests.ozoneDmgID_uk.probabilityDraw:
+    value: 0.05945061479368807
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 50178
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          source: '    at https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50178'
+        - columnNumber: 50197
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          functionName: l
+          source: '    at l (https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50197)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  mol-fe-tracking-referrer-session:
+    value:
+      createdAt: 1755699613134
+      referrerGroup: Direct
+      referrerType: Direct
+      updatedAt: 1755699613138
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 169801
+          lineNumber: 2
+          fileName: >-
+            https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js
+          functionName: Me
+          source: '    at Me (https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js:2:169801)'
+        - columnNumber: 170217
+          lineNumber: 2
+          fileName: >-
+            https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js
+          functionName: De.setItem
+          source: '    at De.setItem (https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js:2:170217)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  mol.ads.mvt.tests.paywall.selected:
+    value: campagin_3
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 50589
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          functionName: l
+          source: '    at l (https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50589)'
+        - columnNumber: 50992
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          source: '    at https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50992'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  vwoSn:
+    value:
+      cu: >-
+        https%3A%2F%2Fwww.dailymail.co.uk%2Fvideo%2Fnews%2Fvideo-3493467%2FHoward-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+      r: ''
+      lt: '1755699615'
+      v: 0.1.0
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 151945
+          lineNumber: 2
+          functionName: Object._setItem
+          source: '    at Object._setItem (<anonymous>:2:151945)'
+        - columnNumber: 64335
+          lineNumber: 2
+          functionName: Object.set
+          source: '    at Object.set (<anonymous>:2:64335)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  _vwo_nls_q_1072524:
+    value: []
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 151945
+          lineNumber: 2
+          functionName: Object._setItem
+          source: '    at Object._setItem (<anonymous>:2:151945)'
+        - columnNumber: 64335
+          lineNumber: 2
+          functionName: Object.set
+          source: '    at Object.set (<anonymous>:2:64335)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  mol.ads.mvt.tests.controlUser.probabilityDraw:
+    value: 0.8479998706126478
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 50178
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          source: '    at https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50178'
+        - columnNumber: 50197
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          functionName: l
+          source: '    at l (https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50197)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  mol.ads.mvt.tests.iasPerformance.probabilityDraw:
+    value: 0.04442978995110325
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 50178
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          source: '    at https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50178'
+        - columnNumber: 50197
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          functionName: l
+          source: '    at l (https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50197)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  rta3|ted.dailymail.co.uk:
+    value:
+      pt: 1755699613893
+      sample: 0
+      phid: report-mek27w79-2udl0497fll-hag37-97k6q5
+      u:
+        id: 15474429871
+        ar: direct
+        ts: 1755699613893
+        vh:
+          - hf6fw
+        vc: 1
+      v:
+        id: 50395104699
+        lr: direct
+        pg:
+          channel: video
+          subchannel: news
+          site: mailonline
+          type: channel
+          fqChannel: video/news
+          url: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+        nv: 1
+        ts: 1755699613893
+        en: 1755699613893
+      r:
+        parsedPage:
+          channel: video
+          subchannel: news
+          site: mailonline
+          type: channel
+          fqChannel: video/news
+          url: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+        parsedReferrer:
+          type: other
+          url: ''
+        referrerName: direct
+      l:
+        - 3es
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 63
+          lineNumber: 167
+          fileName: https://www.dailymail.co.uk/rta2/v2-mol-3.13.2.js
+          functionName: writeIDs
+          source: '    at writeIDs (https://www.dailymail.co.uk/rta2/v2-mol-3.13.2.js:167:63)'
+        - columnNumber: 25
+          lineNumber: 168
+          fileName: https://www.dailymail.co.uk/rta2/v2-mol-3.13.2.js
+          functionName: RTA3.xhr.onreadystatechange
+          source: '    at RTA3.xhr.onreadystatechange (https://www.dailymail.co.uk/rta2/v2-mol-3.13.2.js:168:25)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  mol.ads.mvt.tests.browser_audience_uk.probabilityDraw:
+    value: 0.21957231660763177
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 50178
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          source: '    at https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50178'
+        - columnNumber: 50197
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          functionName: l
+          source: '    at l (https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50197)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  mol.ads.mvt.tests.TAM_video_size.selected:
+    value: 'on'
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 50589
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          functionName: l
+          source: '    at l (https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50589)'
+        - columnNumber: 50992
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          source: '    at https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50992'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  mol-fe-multivariant-numbers:
+    value:
+      autoPuffNews: 906766
+      morePaywalledRelatedReplace: 110414
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 168611
+          lineNumber: 2
+          fileName: >-
+            https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js
+          source: '    at https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js:2:168611'
+        - columnNumber: 168662
+          lineNumber: 2
+          fileName: >-
+            https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js
+          functionName: Ae
+          source: '    at Ae (https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js:2:168662)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  MOL-FE-WEB-PUSH_NOTIFICATION_CLICKS:
+    value: []
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 6534
+          lineNumber: 1
+          fileName: >-
+            https://hulkprod.anm.co.uk/api/web-push-notification/v1/static/latest/mol-fe-web-push-browser-register/register.js
+          functionName: t.set
+          source: '    at t.set (https://hulkprod.anm.co.uk/api/web-push-notification/v1/static/latest/mol-fe-web-push-browser-register/register.js:1:6534)'
+        - columnNumber: 57625
+          lineNumber: 1
+          fileName: >-
+            https://hulkprod.anm.co.uk/api/web-push-notification/v1/static/latest/mol-fe-web-push-browser-register/register.js
+          functionName: e.deleteOldClickRecords
+          source: '    at e.deleteOldClickRecords (https://hulkprod.anm.co.uk/api/web-push-notification/v1/static/latest/mol-fe-web-push-browser-register/register.js:1:57625)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  mol-fe-tracking-referrer-external-session:
+    value:
+      createdAt: 1755699613134
+      referrerGroup: Direct
+      referrerType: Direct
+      updatedAt: 1755699613134
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 169801
+          lineNumber: 2
+          fileName: >-
+            https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js
+          functionName: Me
+          source: '    at Me (https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js:2:169801)'
+        - columnNumber: 170217
+          lineNumber: 2
+          fileName: >-
+            https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js
+          functionName: De.setItem
+          source: '    at De.setItem (https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js:2:170217)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  mol-fe-previous-render-platform:
+    value: desktop
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 234574
+          lineNumber: 2
+          fileName: >-
+            https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js
+          source: '    at https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js:2:234574'
+        - columnNumber: 234600
+          lineNumber: 2
+          fileName: >-
+            https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js
+          functionName: _i
+          source: '    at _i (https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js:2:234600)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  dmg.cmp.uuid:
+    value: 869a3a43-fc9e-4660-b67f-a6e5d03f5c0c
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 2126631
+          lineNumber: 2
+          fileName: >-
+            https://www.dailymail.co.uk/static/mol-adverts/10.19.0/mol-adverts-delayed.js
+          functionName: p
+          source: '    at p (https://www.dailymail.co.uk/static/mol-adverts/10.19.0/mol-adverts-delayed.js:2:2126631)'
+        - columnNumber: 2125919
+          lineNumber: 2
+          fileName: >-
+            https://www.dailymail.co.uk/static/mol-adverts/10.19.0/mol-adverts-delayed.js
+          source: '    at https://www.dailymail.co.uk/static/mol-adverts/10.19.0/mol-adverts-delayed.js:2:2125919'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  MOL-FE-WEB-PULL_NOTIFICATION_CLICKS:
+    value: []
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 6534
+          lineNumber: 1
+          fileName: >-
+            https://hulkprod.anm.co.uk/api/web-push-notification/v1/static/latest/mol-fe-web-push-browser-register/register.js
+          functionName: t.set
+          source: '    at t.set (https://hulkprod.anm.co.uk/api/web-push-notification/v1/static/latest/mol-fe-web-push-browser-register/register.js:1:6534)'
+        - columnNumber: 40967
+          lineNumber: 1
+          fileName: >-
+            https://hulkprod.anm.co.uk/api/web-push-notification/v1/static/latest/mol-fe-web-push-browser-register/register.js
+          functionName: e.deleteOldClickRecords
+          source: '    at e.deleteOldClickRecords (https://hulkprod.anm.co.uk/api/web-push-notification/v1/static/latest/mol-fe-web-push-browser-register/register.js:1:40967)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  mol.ads.mvt.tests.ozoneDmgID.probabilityDraw:
+    value: 0.80405180563739
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 50178
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          source: '    at https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50178'
+        - columnNumber: 50197
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          functionName: l
+          source: '    at l (https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50197)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  _vwo_nlsCache:
+    value:
+      hm_root_monitoring_sent: 'true'
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 27290
+          lineNumber: 1
+          fileName: >-
+            https://dev.visualwebsiteoptimizer.com/cdn/analysis/4.0/opaEv-05af2c1a6a6fe3fb6714db9e51cff30fbr.js
+          functionName: P.setItem
+          source: '    at P.setItem (https://dev.visualwebsiteoptimizer.com/cdn/analysis/4.0/opaEv-05af2c1a6a6fe3fb6714db9e51cff30fbr.js:1:27290)'
+        - columnNumber: 169859
+          lineNumber: 1
+          fileName: >-
+            https://dev.visualwebsiteoptimizer.com/cdn/analysis/4.0/opaEv-05af2c1a6a6fe3fb6714db9e51cff30fbr.js
+          functionName: ho
+          source: '    at ho (https://dev.visualwebsiteoptimizer.com/cdn/analysis/4.0/opaEv-05af2c1a6a6fe3fb6714db9e51cff30fbr.js:1:169859)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  hulk_pull-notification_shown_campaigns:
+    value: {}
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 6534
+          lineNumber: 1
+          fileName: >-
+            https://hulkprod.anm.co.uk/api/web-push-notification/v1/static/latest/mol-fe-web-push-browser-register/register.js
+          functionName: t.set
+          source: '    at t.set (https://hulkprod.anm.co.uk/api/web-push-notification/v1/static/latest/mol-fe-web-push-browser-register/register.js:1:6534)'
+        - columnNumber: 72573
+          lineNumber: 1
+          fileName: >-
+            https://hulkprod.anm.co.uk/api/web-push-notification/v1/static/latest/mol-fe-web-push-browser-register/register.js
+          functionName: t.syncHash
+          source: '    at t.syncHash (https://hulkprod.anm.co.uk/api/web-push-notification/v1/static/latest/mol-fe-web-push-browser-register/register.js:1:72573)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  _vwo_1072524_config:
+    value: {}
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 295817
+          lineNumber: 2
+          functionName: Ew
+          source: '    at Ew (<anonymous>:2:295817)'
+        - columnNumber: 301700
+          lineNumber: 2
+          source: '    at <anonymous>:2:301700'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  mol-fe-segmentation.data:
+    value:
+      segments:
+        a:
+          weight: 10
+        b:
+          weight: 10
+        c:
+          weight: 80
+      shuffleNumber: 2
+      defaultSegment: default
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 203987
+          lineNumber: 2
+          fileName: >-
+            https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js
+          functionName: Object.setItem
+          source: '    at Object.setItem (https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js:2:203987)'
+        - columnNumber: 205353
+          lineNumber: 2
+          fileName: >-
+            https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js
+          functionName: Object.run
+          source: '    at Object.run (https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js:2:205353)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  mol.ads.mvt.tests.scheduler2.probabilityDraw:
+    value: 0.2504612751587736
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 50178
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          source: '    at https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50178'
+        - columnNumber: 50197
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          functionName: l
+          source: '    at l (https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50197)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  mol-fe-cookie-reinforcer:
+    value: {}
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 292702
+          lineNumber: 2
+          fileName: >-
+            https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js
+          functionName: zl
+          source: '    at zl (https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js:2:292702)'
+        - columnNumber: 292784
+          lineNumber: 2
+          fileName: >-
+            https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js
+          source: '    at https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js:2:292784'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  mol.ads.mvt.tests.fraud2.probabilityDraw:
+    value: 0.770236726770081
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 50178
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          source: '    at https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50178'
+        - columnNumber: 50197
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          functionName: l
+          source: '    at l (https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50197)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  mol.ads.mvt.tests.iasPerformance.selected:
+    value: control2
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 50589
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          functionName: l
+          source: '    at l (https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50589)'
+        - columnNumber: 50992
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          source: '    at https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50992'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  mol.ads.mvt.tests.stackAdaptPixel.probabilityDraw:
+    value: 0.27105543113595887
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 50178
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          source: '    at https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50178'
+        - columnNumber: 50197
+          lineNumber: 218
+          fileName: >-
+            https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+          functionName: l
+          source: '    at l (https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html:218:50197)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html

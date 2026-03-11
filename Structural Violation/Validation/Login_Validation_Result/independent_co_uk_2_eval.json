@@ -1,0 +1,159 @@
+{
+  "url": "https://www.independent.co.uk/tv/jason-momoa-ozzy-osbourne-chief-of-war-b2799513.html",
+  "site_name": "independent_co_uk_2",
+  "analysis_timestamp": "2025-08-20T15:25:48.751733",
+  "tracking_domains": {
+    "detected_domains": 25,
+    "wec_domains": 16,
+    "overlap": 15,
+    "detected_unique": 10,
+    "wec_unique": 1,
+    "overlap_rate": 57.692307692307686,
+    "detected_overlap": 60.0,
+    "wec_overlap": 93.75,
+    "coverage_score": 40.0,
+    "missing_rate": 6.25,
+    "overlap_domains": [
+      "mab.chartbeat.com",
+      "geo.privacymanager.io",
+      "rm-script.dotmetrics.net",
+      "static.chartbeat.com",
+      "dpm.demdex.net",
+      "www.google-analytics.com",
+      "uk-script.dotmetrics.net",
+      "5d79bce7-5d2b-427e-a6c4-b89b6c7bf048.edge.permutive.app",
+      "cm.everesttech.net",
+      "independent.demdex.net",
+      "ats-wrapper.privacymanager.io",
+      "www.googletagmanager.com",
+      "ping.chartbeat.net",
+      "experianmatch.info",
+      "region1.google-analytics.com"
+    ],
+    "detected_unique_domains": [
+      "cdn.jwplayer.com",
+      "boot.pbstck.com",
+      "pub.doubleverify.com",
+      "securepubads.g.doubleclick.net",
+      "pagead2.googlesyndication.com",
+      "www.npttech.com",
+      "assets-jpcust.jwpsrv.com",
+      "api.permutive.com",
+      "cdn.pbstck.com",
+      "intake.pbstck.com"
+    ],
+    "wec_unique_domains": [
+      "ssc.independent.co.uk"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 18,
+    "wec_cookies": 33,
+    "overlap": 16,
+    "detected_unique": 2,
+    "wec_unique": 17,
+    "overlap_rate": 45.714285714285715,
+    "detected_overlap": 88.88888888888889,
+    "wec_overlap": 48.484848484848484,
+    "coverage_score": 11.11111111111111,
+    "missing_rate": 51.515151515151516,
+    "overlap_cookies": [
+      "AMCV_28280C0F53DB09900A490D45%40AdobeOrg",
+      "_lr_geo_location",
+      "_gat",
+      "_sp_su",
+      "_lr_geo_location_state",
+      "AMCVS_28280C0F53DB09900A490D45%40AdobeOrg",
+      "_chartbeat2",
+      "_cb",
+      "_gid",
+      "test",
+      "_ga",
+      "_cbt",
+      "_ga_Z97VTK5BT9",
+      "s_cc",
+      "_cb_svref",
+      "_ga_S88XNXPY0X"
+    ],
+    "detected_unique_cookies": [
+      "permutive-id",
+      "permutive-session"
+    ],
+    "wec_unique_cookies": [
+      "everest_g_v2",
+      "_dp",
+      "nlbi_2975417",
+      "esi-permutive-id",
+      "Locale",
+      "incap_ses_801_2975417",
+      "visid_incap_2975417",
+      "_pc_subscriber_origin",
+      "is_mobile_or_tablet",
+      "gdpr",
+      "feat__bulletin_taboola_feed",
+      "subscriber_origin",
+      "esi-uuid",
+      "demdex",
+      "_chartbeat4",
+      "s_ecid",
+      "everest_session_v2"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 13,
+    "wec_storage": 11,
+    "overlap": 10,
+    "detected_unique": 3,
+    "wec_unique": 1,
+    "overlap_rate": 71.42857142857143,
+    "detected_overlap": 76.92307692307693,
+    "wec_overlap": 90.9090909090909,
+    "coverage_score": 23.076923076923077,
+    "missing_rate": 9.090909090909092,
+    "overlap_storage": [
+      "_sp_user_consent_17483",
+      "permutive-consent",
+      "_chartbeat2_expires",
+      "_chartbeat2",
+      "_cb",
+      "_cb_expires",
+      "_cb_svref",
+      "_cb_svref_expires",
+      "_sp_non_keyed_local_state",
+      "_sp_local_state"
+    ],
+    "detected_unique_storage": [
+      "localstorage.test",
+      "_cb_ls_test",
+      "_permutive_ls_test"
+    ],
+    "wec_unique_storage": [
+      "jwplayerLocalId"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 105,
+      "earliest_timestamp": 1755533739948,
+      "latest_timestamp": 1755533801823
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 60.0,
+    "tracking_coverage": 40.0,
+    "tracking_missing": 6.25,
+    "cookie_overlap": 88.88888888888889,
+    "cookie_coverage": 11.11111111111111,
+    "cookie_missing": 51.515151515151516,
+    "storage_overlap": 76.92307692307693,
+    "storage_coverage": 23.076923076923077,
+    "storage_missing": 9.090909090909092,
+    "total_overlap_rate": 75.27065527065527,
+    "total_coverage_rate": 24.72934472934473,
+    "total_missing_rate": 22.285353535353536
+  }
+}

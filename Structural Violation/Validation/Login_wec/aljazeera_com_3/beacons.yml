@@ -1,0 +1,208 @@
+- url: https://www.googletagmanager.com/gtag/js?id=G-XN9JB9Q0M1
+  query:
+    id: G-XN9JB9Q0M1
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:00:33 GMT
+  stack:
+    - fileName: >-
+        https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+      source: >-
+        requested from
+        https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 2
+- url: https://static.chartbeat.com/js/chartbeat.js
+  query: null
+  filter: '||static.chartbeat.com/js/chartbeat.js$script,redirect=chartbeat.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:00:33 GMT
+  stack:
+    - fileName: >-
+        https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+      source: >-
+        requested from
+        https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+        and matched with easyprivacy.txt filter
+        ||static.chartbeat.com/js/chartbeat.js$script,redirect=chartbeat.js
+  occurrances: 1
+- url: https://www.googletagmanager.com/gtm.js?id=GTM-MJWQ5L2
+  query:
+    id: GTM-MJWQ5L2
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:00:33 GMT
+  stack:
+    - fileName: >-
+        https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+      source: >-
+        requested from
+        https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: >-
+    https://region1.google-analytics.com/g/collect?v=2&tid=G-XN9JB9Q0M1&gtm=45je58j0h2v894171532za200zb859977376zd859977376&_p=1755698433108&gcd=13l3l3l3l1l1&npa=0&dma=0&tcfd=10000&tag_exp=101509157~103116026~103200004~103233427~104527906~104528501~104573694~104684208~104684211~104948812~104948813&cid=1540766254.1755698434&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=&ngs=1&_s=1&dt=Is%20Trump%20winning%20the%20trade%20war%20and%20at%20what%20cost%20to%20the%20economy%3F&dl=https%3A%2F%2Fwww.aljazeera.com%2Fvideo%2Fcounting-the-cost%2F2025%2F8%2F7%2Fis-trump-winning-the-trade-war-and-at-what-cost-to-the-economy&sid=1755698434&sct=1&seg=0&_tu=AAg&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.anonymize_ip=true&ep.dimension15=Web&ep.dimension1=Show%20Types%2C%20TV%20Shows&ep.dimension2=TV%20Shows&ep.dimension3=Asia%2C%20United%20States%2C%20US%20%26%20Canada&ep.dimension4=Business%20and%20Economy%2C%20Hunger%2C%20Politics%2C%20Trade%20War&ep.dimension5=Business%20and%20Economy&ep.dimension6=episode&ep.dimension8=Show%20Types%2C%20TV%20Shows%2C%20Business%20and%20Economy%2C%20Hunger%2C%20Politics%2C%20Trade%20War%2C%20Asia%2C%20United%20States%2C%20US%20%26%20Canada&ep.dimension10=BC-6376657743112&ep.dimension11=2025-08-07T16%3A00%3A00&ep.dimension12=Counting%20the%20Cost&ep.dimension13=Article%20Page&ep.dimension14=3875408&ep.dimension17=2025-08-07T16%3A00%3A00&ep.dimension19=is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy&ep.dimension26=Others&tfd=1339
+  query:
+    v: 2
+    tid: G-XN9JB9Q0M1
+    gtm: 45je58j0h2v894171532za200zb859977376zd859977376
+    _p: 1755698433108
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    dma: 0
+    tcfd: 10000
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527906~104528501~104573694~104684208~104684211~104948812~104948813
+    cid: 1540766254.1755698
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: ''
+    ngs: 1
+    _s: 1
+    dt: Is Trump winning the trade war and at what cost to the economy?
+    dl: >-
+      https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+    sid: 1755698434
+    sct: 1
+    seg: 0
+    _tu: AAg
+    en: page_view
+    _fv: 1
+    _nsi: 1
+    _ss: 1
+    _ee: 1
+    ep.anonymize_ip: true
+    ep.dimension15: Web
+    ep.dimension1: Show Types, TV Shows
+    ep.dimension2: TV Shows
+    ep.dimension3: Asia, United States, US & Canada
+    ep.dimension4: Business and Economy, Hunger, Politics, Trade War
+    ep.dimension5: Business and Economy
+    ep.dimension6: episode
+    ep.dimension8: >-
+      Show Types, TV Shows, Business and Economy, Hunger, Politics, Trade War,
+      Asia, United States, US & Canada
+    ep.dimension10: BC-6376657743112
+    ep.dimension11: '2025-08-07T16:00:00'
+    ep.dimension12: Counting the Cost
+    ep.dimension13: Article Page
+    ep.dimension14: 3875408
+    ep.dimension17: '2025-08-07T16:00:00'
+    ep.dimension19: is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+    ep.dimension26: Others
+    tfd: 1339
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:00:34 GMT
+  stack:
+    - fileName: >-
+        https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+      source: >-
+        requested from
+        https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+        and matched with easyprivacy.txt filter
+        ||google-analytics.com^$third-party
+  occurrances: 1
+- url: https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz
+  query: null
+  filter: '||amplitude.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:00:34 GMT
+  stack:
+    - fileName: >-
+        https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+      source: >-
+        requested from
+        https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+        and matched with easyprivacy.txt filter ||amplitude.com^$third-party
+  occurrances: 1
+- url: >-
+    https://ping.chartbeat.net/ping?h=aljazeera.com&p=%2Fvideo%2Fcounting-the-cost%2F2025%2F8%2F7%2Fis-trump-winning-the-trade-war-and-at-what-cost-to-the-economy&u=C7RNZDDBYOd3Buz-nN&d=aljazeera.com&g=3291&g0=episode%2CCounting%20the%20Cost%2CTV%20Shows%2CBusiness%20and%20Economy%2CHunger%2CPolitics%2CTrade%20War&g1=No%20Author&g4=Article%20Page&n=1&f=00001&c=0&x=0&m=0&y=1438&o=1680&w=927&j=45&R=1&W=0&I=0&E=0&e=0&r=&PA=https%3A%2F%2Fwww.aljazeera.com%2Fvideo%2Fcounting-the-cost%2F2025%2F8%2F7%2Fis-trump-winning-the-trade-war-and-at-what-cost-to-the-economy&b=1686&t=R9GmbBbhrq_BbSRBc9Lr6NDqe0rj&V=150&i=Is%20Trump%20winning%20the%20trade%20war%20and%20at%20what%20cost%20to%20the%20economy%3F&tz=-60&_acct=anon&sn=1&sv=y39bdF0coIHUBAQp69wxDTzs5h&sr=external&sd=1&im=067b0fff&_
+  query:
+    h: aljazeera.com
+    p: >-
+      /video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+    u: C7RNZDDBYOd3Buz-nN
+    d: aljazeera.com
+    g: 3291
+    g0: >-
+      episode,Counting the Cost,TV Shows,Business and
+      Economy,Hunger,Politics,Trade War
+    g1: No Author
+    g4: Article Page
+    'n': 1
+    f: '00001'
+    c: 0
+    x: 0
+    m: 0
+    'y': 1438
+    o: 1680
+    w: 927
+    j: 45
+    R: 1
+    W: 0
+    I: 0
+    E: 0
+    e: 0
+    r: ''
+    PA: >-
+      https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+    b: 1686
+    t: R9GmbBbhrq_BbSRBc9Lr6NDqe0rj
+    V: 150
+    i: Is Trump winning the trade war and at what cost to the economy?
+    tz: -60
+    _acct: anon
+    sn: 1
+    sv: y39bdF0coIHUBAQp69wxDTzs5h
+    sr: external
+    sd: 1
+    im: 067b0fff
+    _: null
+  filter: /ping?h=
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:00:34 GMT
+  stack:
+    - fileName: >-
+        https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+      source: >-
+        requested from
+        https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+        and matched with easyprivacy.txt filter /ping?h=
+  occurrances: 1
+- url: https://api.lab.amplitude.com/sdk/vardata
+  query: null
+  filter: '||amplitude.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:00:34 GMT
+  stack:
+    - fileName: >-
+        https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+      source: >-
+        requested from
+        https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+        and matched with easyprivacy.txt filter ||amplitude.com^$third-party
+  occurrances: 1
+- url: https://api2.amplitude.com/2/httpapi
+  query: null
+  filter: '||amplitude.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:00:35 GMT
+  stack:
+    - fileName: >-
+        https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+      source: >-
+        requested from
+        https://www.aljazeera.com/video/counting-the-cost/2025/8/7/is-trump-winning-the-trade-war-and-at-what-cost-to-the-economy
+        and matched with easyprivacy.txt filter ||amplitude.com^$third-party
+  occurrances: 1

@@ -1,0 +1,124 @@
+{
+  "url": "https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media",
+  "site_name": "webmd_com",
+  "analysis_timestamp": "2025-08-20T16:36:07.529441",
+  "tracking_domains": {
+    "detected_domains": 12,
+    "wec_domains": 8,
+    "overlap": 3,
+    "detected_unique": 9,
+    "wec_unique": 5,
+    "overlap_rate": 17.647058823529413,
+    "detected_overlap": 25.0,
+    "wec_overlap": 37.5,
+    "coverage_score": 75.0,
+    "missing_rate": 62.5,
+    "overlap_domains": [
+      "cdn.cookielaw.org",
+      "privacy-policy.truste.com",
+      "www.googleadservices.com"
+    ],
+    "detected_unique_domains": [
+      "unpkg.com",
+      "www.google.com",
+      "tr.contextweb.com",
+      "geolocation.onetrust.com",
+      "www.gstatic.com",
+      "webmd-vh.akamaihd.net",
+      "fonts.gstatic.com",
+      "s.yimg.com",
+      "cdnjs.cloudflare.com"
+    ],
+    "wec_unique_domains": [
+      "assets.adobedtm.com",
+      "www.webmd.com",
+      "tranquilveranda.com",
+      "cs",
+      "ssl.o.webmd.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 13,
+    "wec_cookies": 15,
+    "overlap": 6,
+    "detected_unique": 7,
+    "wec_unique": 9,
+    "overlap_rate": 27.27272727272727,
+    "detected_overlap": 46.15384615384615,
+    "wec_overlap": 40.0,
+    "coverage_score": 53.84615384615385,
+    "missing_rate": 60.0,
+    "overlap_cookies": [
+      "AMCV_16AD4362526701720A490D45%40AdobeOrg",
+      "com.adobe.alloy.getTld",
+      "ui",
+      "initial_url_path",
+      "aam",
+      "OptanonConsent"
+    ],
+    "detected_unique_cookies": [
+      "ctrTopicId",
+      "ctrContentClassification",
+      "ctrHealthCenter",
+      "kndctr_16AD4362526701720A490D45_AdobeOrg_consent",
+      "prop29",
+      "ctr",
+      "ctrPageviewId"
+    ],
+    "wec_unique_cookies": [
+      "VisitorId",
+      "kndctr_16AD4362526701720A490D45_AdobeOrg_identity",
+      "lrt_wrk",
+      "_awl",
+      "INGRESSCOOKIE",
+      "__cf_bm",
+      "ab",
+      "gtinfo",
+      "kndctr_16AD4362526701720A490D45_AdobeOrg_cluster"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 2,
+    "wec_storage": 1,
+    "overlap": 1,
+    "detected_unique": 1,
+    "wec_unique": 0,
+    "overlap_rate": 50.0,
+    "detected_overlap": 50.0,
+    "wec_overlap": 100.0,
+    "coverage_score": 50.0,
+    "missing_rate": 0.0,
+    "overlap_storage": [
+      "fipt"
+    ],
+    "detected_unique_storage": [
+      "akamai_amp"
+    ],
+    "wec_unique_storage": []
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 74,
+      "earliest_timestamp": 1755446896420,
+      "latest_timestamp": 1755446967014
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 25.0,
+    "tracking_coverage": 75.0,
+    "tracking_missing": 62.5,
+    "cookie_overlap": 46.15384615384615,
+    "cookie_coverage": 53.84615384615385,
+    "cookie_missing": 60.0,
+    "storage_overlap": 50.0,
+    "storage_coverage": 50.0,
+    "storage_missing": 0.0,
+    "total_overlap_rate": 40.38461538461539,
+    "total_coverage_rate": 59.61538461538461,
+    "total_missing_rate": 61.25
+  }
+}

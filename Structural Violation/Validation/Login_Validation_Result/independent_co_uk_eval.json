@@ -1,0 +1,159 @@
+{
+  "url": "https://www.independent.co.uk/tv/news/video-teenager-pensioner-manslaughter-sentenced-b2763243.html",
+  "site_name": "independent_co_uk",
+  "analysis_timestamp": "2025-08-20T15:25:33.290021",
+  "tracking_domains": {
+    "detected_domains": 25,
+    "wec_domains": 16,
+    "overlap": 15,
+    "detected_unique": 10,
+    "wec_unique": 1,
+    "overlap_rate": 57.692307692307686,
+    "detected_overlap": 60.0,
+    "wec_overlap": 93.75,
+    "coverage_score": 40.0,
+    "missing_rate": 6.25,
+    "overlap_domains": [
+      "geo.privacymanager.io",
+      "ats-wrapper.privacymanager.io",
+      "ping.chartbeat.net",
+      "dpm.demdex.net",
+      "www.google-analytics.com",
+      "experianmatch.info",
+      "static.chartbeat.com",
+      "cm.everesttech.net",
+      "rm-script.dotmetrics.net",
+      "mab.chartbeat.com",
+      "uk-script.dotmetrics.net",
+      "www.googletagmanager.com",
+      "region1.google-analytics.com",
+      "5d79bce7-5d2b-427e-a6c4-b89b6c7bf048.edge.permutive.app",
+      "independent.demdex.net"
+    ],
+    "detected_unique_domains": [
+      "securepubads.g.doubleclick.net",
+      "api.permutive.com",
+      "pub.doubleverify.com",
+      "www.npttech.com",
+      "cdn.jwplayer.com",
+      "cdn.pbstck.com",
+      "intake.pbstck.com",
+      "assets-jpcust.jwpsrv.com",
+      "boot.pbstck.com",
+      "pagead2.googlesyndication.com"
+    ],
+    "wec_unique_domains": [
+      "ssc.independent.co.uk"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 18,
+    "wec_cookies": 33,
+    "overlap": 16,
+    "detected_unique": 2,
+    "wec_unique": 17,
+    "overlap_rate": 45.714285714285715,
+    "detected_overlap": 88.88888888888889,
+    "wec_overlap": 48.484848484848484,
+    "coverage_score": 11.11111111111111,
+    "missing_rate": 51.515151515151516,
+    "overlap_cookies": [
+      "_lr_geo_location_state",
+      "_sp_su",
+      "_lr_geo_location",
+      "AMCVS_28280C0F53DB09900A490D45%40AdobeOrg",
+      "AMCV_28280C0F53DB09900A490D45%40AdobeOrg",
+      "_cbt",
+      "_cb",
+      "_ga",
+      "s_cc",
+      "test",
+      "_gid",
+      "_gat",
+      "_chartbeat2",
+      "_ga_Z97VTK5BT9",
+      "_ga_S88XNXPY0X",
+      "_cb_svref"
+    ],
+    "detected_unique_cookies": [
+      "permutive-session",
+      "permutive-id"
+    ],
+    "wec_unique_cookies": [
+      "s_ecid",
+      "_dp",
+      "nlbi_2975417",
+      "esi-permutive-id",
+      "subscriber_origin",
+      "Locale",
+      "gdpr",
+      "is_mobile_or_tablet",
+      "everest_g_v2",
+      "_pc_subscriber_origin",
+      "feat__bulletin_taboola_feed",
+      "incap_ses_801_2975417",
+      "_chartbeat4",
+      "everest_session_v2",
+      "visid_incap_2975417",
+      "esi-uuid",
+      "demdex"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 13,
+    "wec_storage": 11,
+    "overlap": 10,
+    "detected_unique": 3,
+    "wec_unique": 1,
+    "overlap_rate": 71.42857142857143,
+    "detected_overlap": 76.92307692307693,
+    "wec_overlap": 90.9090909090909,
+    "coverage_score": 23.076923076923077,
+    "missing_rate": 9.090909090909092,
+    "overlap_storage": [
+      "permutive-consent",
+      "_sp_user_consent_17483",
+      "_sp_local_state",
+      "_cb",
+      "_sp_non_keyed_local_state",
+      "_cb_expires",
+      "_chartbeat2",
+      "_cb_svref_expires",
+      "_chartbeat2_expires",
+      "_cb_svref"
+    ],
+    "detected_unique_storage": [
+      "_cb_ls_test",
+      "localstorage.test",
+      "_permutive_ls_test"
+    ],
+    "wec_unique_storage": [
+      "jwplayerLocalId"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 108,
+      "earliest_timestamp": 1755122319836,
+      "latest_timestamp": 1755122382059
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 60.0,
+    "tracking_coverage": 40.0,
+    "tracking_missing": 6.25,
+    "cookie_overlap": 88.88888888888889,
+    "cookie_coverage": 11.11111111111111,
+    "cookie_missing": 51.515151515151516,
+    "storage_overlap": 76.92307692307693,
+    "storage_coverage": 23.076923076923077,
+    "storage_missing": 9.090909090909092,
+    "total_overlap_rate": 75.27065527065527,
+    "total_coverage_rate": 24.72934472934473,
+    "total_missing_rate": 22.285353535353536
+  }
+}

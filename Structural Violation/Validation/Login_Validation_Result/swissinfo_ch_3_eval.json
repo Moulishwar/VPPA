@@ -1,0 +1,144 @@
+{
+  "url": "https://www.swissinfo.ch/eng/climate-solutions/extreme-heat-and-drought-are-switzerlands-top-climate-change-risks/89653416",
+  "site_name": "swissinfo_ch_3",
+  "analysis_timestamp": "2025-08-20T16:24:46.484517",
+  "tracking_domains": {
+    "detected_domains": 10,
+    "wec_domains": 17,
+    "overlap": 8,
+    "detected_unique": 2,
+    "wec_unique": 9,
+    "overlap_rate": 42.10526315789473,
+    "detected_overlap": 80.0,
+    "wec_overlap": 47.05882352941176,
+    "coverage_score": 20.0,
+    "missing_rate": 52.94117647058824,
+    "overlap_domains": [
+      "static.hotjar.com",
+      "script.hotjar.com",
+      "www.googletagmanager.com",
+      "stats.g.doubleclick.net",
+      "region1.analytics.google.com",
+      "survey.survicate.com",
+      "static.chartbeat.com",
+      "ping.chartbeat.net"
+    ],
+    "detected_unique_domains": [
+      "www.google.co.uk",
+      "sb.scorecardresearch.com"
+    ],
+    "wec_unique_domains": [
+      "vc.hotjar.io",
+      "api.datahub-srgssr.ch",
+      "app.usercentrics.eu",
+      "web.cmp.usercentrics.eu",
+      "consent-api.service.consent.usercentrics.eu",
+      "monitoring.pillarbox.ch",
+      "uct.service.usercentrics.eu",
+      "privacy-proxy.usercentrics.eu",
+      "v1.api.service.cmp.usercentrics.eu"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 18,
+    "wec_cookies": 22,
+    "overlap": 17,
+    "detected_unique": 1,
+    "wec_unique": 5,
+    "overlap_rate": 73.91304347826086,
+    "detected_overlap": 94.44444444444444,
+    "wec_overlap": 77.27272727272727,
+    "coverage_score": 5.555555555555555,
+    "missing_rate": 22.727272727272727,
+    "overlap_cookies": [
+      "_cb",
+      "_chartbeat2",
+      "_cbt",
+      "srf:analytics:uuid",
+      "advanced_ads_visitor",
+      "advanced_ads_page_impressions",
+      "_hjTLDTest",
+      "_v__chartbeat3",
+      "_hjSession_2771467",
+      "_cb_svref",
+      "wt_rla",
+      "_ga_LHZLTNFJ0B",
+      "cs_fpid",
+      "vip-go-seg",
+      "_hjSessionUser_2771467",
+      "tc_test_cookie",
+      "_ga"
+    ],
+    "detected_unique_cookies": [
+      "undefined"
+    ],
+    "wec_unique_cookies": [
+      "wteid_292330999892453",
+      "_chartbeat4",
+      "_v__cb_cp",
+      "wtsid_292330999892453",
+      "_pc_c"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 19,
+    "wec_storage": 15,
+    "overlap": 15,
+    "detected_unique": 4,
+    "wec_unique": 0,
+    "overlap_rate": 78.94736842105263,
+    "detected_overlap": 78.94736842105263,
+    "wec_overlap": 100.0,
+    "coverage_score": 21.052631578947366,
+    "missing_rate": 0.0,
+    "overlap_storage": [
+      "_v__chartbeat3_expires",
+      "survi::b601b1528c6e781d400658696eb40d49::allvisitor",
+      "_cb",
+      "_chartbeat2",
+      "survi::b601b1528c6e781d400658696eb40d49::singleTabId:undefined",
+      "srf:analytics:uuid",
+      "_chartbeat2_expires",
+      "pillarbox_device_id",
+      "_v__chartbeat3",
+      "_cb_expires",
+      "ucString",
+      "ucData",
+      "_cb_svref_expires",
+      "survi::b601b1528c6e781d400658696eb40d49::statusrequestHandler",
+      "_cb_svref"
+    ],
+    "detected_unique_storage": [
+      "__probe__",
+      "__sandbox_test__",
+      "_hjLocalStorageTest",
+      "_cb_ls_test"
+    ],
+    "wec_unique_storage": []
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 123,
+      "earliest_timestamp": 1755540200896,
+      "latest_timestamp": 1755540314960
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 80.0,
+    "tracking_coverage": 20.0,
+    "tracking_missing": 52.94117647058824,
+    "cookie_overlap": 94.44444444444444,
+    "cookie_coverage": 5.555555555555555,
+    "cookie_missing": 22.727272727272727,
+    "storage_overlap": 78.94736842105263,
+    "storage_coverage": 21.052631578947366,
+    "storage_missing": 0.0,
+    "total_overlap_rate": 84.46393762183236,
+    "total_coverage_rate": 15.536062378167642,
+    "total_missing_rate": 37.83422459893048
+  }
+}

@@ -1,0 +1,70 @@
+- name: datadome
+  value: >-
+    XQs0qeNW_26bYQ8WgeKfvcrI8_vz1ImHcHtutNZ3PkfPXxAkB7lwHYZPNhBtwKZdFKRQlheC3iY7vmON2pVW4aUjZDLgKohik~4DbmtnXOZrugcfsZcpNt45k_RVJIDm
+  domain: reuters.com
+  path: /
+  expires: 1787238922.889261
+  size: 136
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:15:22.889Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: https://www.reuters.com/video/watch/idRW863302062025RP1/
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.reuters.com/video/watch/idRW863302062025RP1/
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: reuters-geo
+  value: '{"country":"-", "region":"-"}'
+  domain: www.reuters.com
+  path: /
+  expires: -1
+  size: 40
+  httpOnly: false
+  secure: true
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: https://www.reuters.com/favicon.ico
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.reuters.com/favicon.ico
+    type: Cookie.HTTP
+    location: https://www.reuters.com/video/watch/idRW863302062025RP1/
+  firstPartyStorage: false
+- name: dd_testcookie
+  domain: geo.captcha-delivery.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 506360
+        lineNumber: 479
+        fileName: >-
+          https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMA7fjlMIn0ODAAH80OCw==&cid=M2NfwCpo9KPToA6pOKWD2ns8NxsHjsxuqg8nykmk6_QFuK3fX~mcRxq0ehAIctQAsEQILCMIIAjRx_87tD5Mq5gxS8HNEnpGlxvtOOVPrABm6jmjmLSTaV2RjWAtR1E1&referer=https%3A%2F%2Fwww.reuters.com%2Fvideo%2Fwatch%2FidRW863302062025RP1%2F&hash=2013457ADA70C67D6A4123E0A76873&t=fe&s=46360&e=7bdfb6ba9efa45c7c20a0a44dc19a2335eea4989711300f0de385a2387990329&ir=5%2C40%2C414&dm=dc_ir
+        source: '    at https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMA7fjlMIn0ODAAH80OCw==&cid=M2NfwCpo9KPToA6pOKWD2ns8NxsHjsxuqg8nykmk6_QFuK3fX~mcRxq0ehAIctQAsEQILCMIIAjRx_87tD5Mq5gxS8HNEnpGlxvtOOVPrABm6jmjmLSTaV2RjWAtR1E1&referer=https%3A%2F%2Fwww.reuters.com%2Fvideo%2Fwatch%2FidRW863302062025RP1%2F&hash=2013457ADA70C67D6A4123E0A76873&t=fe&s=46360&e=7bdfb6ba9efa45c7c20a0a44dc19a2335eea4989711300f0de385a2387990329&ir=5%2C40%2C414&dm=dc_ir:479:506360'
+      - columnNumber: 507584
+        lineNumber: 479
+        fileName: >-
+          https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMA7fjlMIn0ODAAH80OCw==&cid=M2NfwCpo9KPToA6pOKWD2ns8NxsHjsxuqg8nykmk6_QFuK3fX~mcRxq0ehAIctQAsEQILCMIIAjRx_87tD5Mq5gxS8HNEnpGlxvtOOVPrABm6jmjmLSTaV2RjWAtR1E1&referer=https%3A%2F%2Fwww.reuters.com%2Fvideo%2Fwatch%2FidRW863302062025RP1%2F&hash=2013457ADA70C67D6A4123E0A76873&t=fe&s=46360&e=7bdfb6ba9efa45c7c20a0a44dc19a2335eea4989711300f0de385a2387990329&ir=5%2C40%2C414&dm=dc_ir
+        functionName: aa.S
+        source: '    at aa.S (https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMA7fjlMIn0ODAAH80OCw==&cid=M2NfwCpo9KPToA6pOKWD2ns8NxsHjsxuqg8nykmk6_QFuK3fX~mcRxq0ehAIctQAsEQILCMIIAjRx_87tD5Mq5gxS8HNEnpGlxvtOOVPrABm6jmjmLSTaV2RjWAtR1E1&referer=https%3A%2F%2Fwww.reuters.com%2Fvideo%2Fwatch%2FidRW863302062025RP1%2F&hash=2013457ADA70C67D6A4123E0A76873&t=fe&s=46360&e=7bdfb6ba9efa45c7c20a0a44dc19a2335eea4989711300f0de385a2387990329&ir=5%2C40%2C414&dm=dc_ir:479:507584)'
+    type: Cookie.JS
+    location: https://www.reuters.com
+  session: true
+  firstPartyStorage: false

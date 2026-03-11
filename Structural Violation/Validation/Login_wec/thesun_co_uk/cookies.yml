@@ -1,0 +1,706 @@
+- name: __cf_bm
+  domain: onesignal.com
+  path: /
+  value: >-
+    xEa.XNhKBwLRAkZxDOj7sFXu7mDImcTSbyP85SMTs.0-1755703664-1.0.1.1-v6DYxbhuCmLAoswOk2iB6gmIttJTYHsC3QkVr1QS7mL1OScf1i9nw7l9sfyKF9.h.B1nh.DRCv8OHg3146QQOBNYchdOlEokeV7n0G0slVE
+  expires: 2025-08-20T15:57:44.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://api.onesignal.com/sync/33b5f1fd-593a-463b-85d4-72b0af659279/web?callback=__jp0
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://api.onesignal.com/sync/33b5f1fd-593a-463b-85d4-72b0af659279/web?callback=__jp0
+    type: Cookie.HTTP
+    location: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+  expiresDays: 0.02
+  session: false
+  firstPartyStorage: false
+- name: _parsely_visitor
+  domain: thesun.co.uk
+  path: /
+  value: undefined
+  expires: 2025-08-20T15:27:43.000Z
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/thesun.co.uk/p.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/thesun.co.uk/p.js:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/thesun.co.uk/p.js
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/thesun.co.uk/p.js:7:28423)'
+    type: Cookie.JS
+    location: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: parsely_uuid
+  domain: thesun.co.uk
+  path: /
+  value: undefined
+  expires: 2025-08-20T15:27:43.000Z
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/thesun.co.uk/p.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/thesun.co.uk/p.js:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/thesun.co.uk/p.js
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/thesun.co.uk/p.js:7:28423)'
+    type: Cookie.JS
+    location: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: _parsely_session
+  domain: thesun.co.uk
+  path: /
+  value: undefined
+  expires: 2025-08-20T15:27:43.000Z
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/thesun.co.uk/p.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/thesun.co.uk/p.js:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/thesun.co.uk/p.js
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/thesun.co.uk/p.js:7:28423)'
+    type: Cookie.JS
+    location: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: _parsely_slot_click
+  domain: thesun.co.uk
+  path: /
+  value: undefined
+  expires: 2025-08-20T15:27:43.000Z
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/thesun.co.uk/p.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/thesun.co.uk/p.js:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/thesun.co.uk/p.js
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/thesun.co.uk/p.js:7:28423)'
+    type: Cookie.JS
+    location: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: rc_id2
+  value: 37c00902-7dda-11f0-a152-3383ef8886a6
+  domain: thesun.co.uk
+  path: /
+  expires: 1787239664.976751
+  size: 42
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:27:44.976Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: https://pac.thesun.co.uk/track
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://pac.thesun.co.uk/track
+    type: Cookie.HTTP
+    location: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+  firstPartyStorage: false
+- name: rc_id1
+  value: 37c00902-7dda-11f0-a152-3383ef8886a6
+  domain: thesun.co.uk
+  path: /
+  expires: 1787239664.976668
+  size: 42
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:27:44.976Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: https://pac.thesun.co.uk/track
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://pac.thesun.co.uk/track
+    type: Cookie.HTTP
+    location: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+  firstPartyStorage: false
+- name: _nuk_sp_id_
+  value: a6619e96-c103-4ab4-aae4-6743b195566a
+  domain: thesun.co.uk
+  path: /
+  expires: 1787239664.976119
+  size: 47
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:27:44.976Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: https://sac.thesun.co.uk/com.snowplowanalytics.snowplow/tp2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sac.thesun.co.uk/com.snowplowanalytics.snowplow/tp2
+    type: Cookie.HTTP
+    location: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+  firstPartyStorage: false
+- name: nuPixelApp
+  value: j%3A%7B%22id%22%3A%2237c00900-7dda-11f0-a152-3383ef8886a6%22%7D
+  domain: thesun.co.uk
+  path: /
+  expires: 1787239664.44749
+  size: 73
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:27:44.447Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: https://pac.thesun.co.uk/track
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://pac.thesun.co.uk/track
+    type: Cookie.HTTP
+    location: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+  firstPartyStorage: false
+- name: _sp_su
+  value: 'false'
+  domain: thesun.co.uk
+  path: /
+  expires: 1787239664.324487
+  size: 11
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:27:44.324Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 10552
+        lineNumber: 1
+        fileName: >-
+          https://cmp.cdn.thesun.co.uk/unified/wrapperMessagingWithoutDetection.js
+        functionName: t.setCookiesAction
+        source: '    at t.setCookiesAction (https://cmp.cdn.thesun.co.uk/unified/wrapperMessagingWithoutDetection.js:1:10552)'
+      - columnNumber: 16277
+        lineNumber: 1
+        fileName: >-
+          https://cmp.cdn.thesun.co.uk/unified/wrapperMessagingWithoutDetection.js
+        functionName: t.sampleUser
+        source: '    at t.sampleUser (https://cmp.cdn.thesun.co.uk/unified/wrapperMessagingWithoutDetection.js:1:16277)'
+    type: Cookie.JS
+    location: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+  firstPartyStorage: false
+- name: utag_main_v_id
+  value: 0198c817dd0c0015f05bf6c0e2b705069004306100590
+  domain: thesun.co.uk
+  path: /
+  expires: 1787239664
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:27:44.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 16
+        lineNumber: 102
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.writeCookie
+        source: '    at Object.writeCookie (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:102:16)'
+      - columnNumber: 13
+        lineNumber: 100
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.prepareAndWriteCookies
+        source: '    at Object.prepareAndWriteCookies (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:100:13)'
+    type: Cookie.JS
+    location: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+  firstPartyStorage: false
+- name: utag_main__sn
+  value: '1'
+  domain: thesun.co.uk
+  path: /
+  expires: 1787239664
+  size: 14
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:27:44.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 16
+        lineNumber: 102
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.writeCookie
+        source: '    at Object.writeCookie (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:102:16)'
+      - columnNumber: 13
+        lineNumber: 100
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.prepareAndWriteCookies
+        source: '    at Object.prepareAndWriteCookies (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:100:13)'
+    type: Cookie.JS
+    location: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+  firstPartyStorage: false
+- name: _nuk_sp_id.9caf
+  value: >-
+    .1755703665.1.1755703665..90a89de5-7a6d-453a-bf4c-556ebc6b3b92..a174232b-17a9-4e08-a92b-3a31ddf3aef7.1755703664505.2
+  domain: thesun.co.uk
+  path: /
+  expires: 1787239664
+  size: 131
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:27:44.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 11246
+        lineNumber: 7
+        fileName: https://nid.thesun.co.uk/prod/sp/nid_sp.js
+        functionName: M
+        source: '    at M (https://nid.thesun.co.uk/prod/sp/nid_sp.js:7:11246)'
+      - columnNumber: 18644
+        lineNumber: 7
+        fileName: https://nid.thesun.co.uk/prod/sp/nid_sp.js
+        functionName: A
+        source: '    at A (https://nid.thesun.co.uk/prod/sp/nid_sp.js:7:18644)'
+    type: Cookie.JS
+    location: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+  firstPartyStorage: false
+- name: nukt_lv
+  value: >-
+    1755703663891|||35253949|||'noise%20sensitive'%20woman%20loses%20battle%20with%20sisters%20to%20keep%20mum's%20%C2%A3420k%20home%20for%20her%20'emotional%20support'%20dogs
+  domain: thesun.co.uk
+  path: /
+  expires: 1787239663
+  size: 178
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:27:43.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 1150
+        lineNumber: 170
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: utag.handler.extend
+        source: '    at utag.handler.extend (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:170:1150)'
+      - columnNumber: 24
+        lineNumber: 124
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.RE
+        source: '    at Object.RE (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:124:24)'
+    type: Cookie.JS
+    location: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+  firstPartyStorage: false
+- name: nukt_mem
+  value: >-
+    s=1755703663891|ppn=article%3A'noise%20sensitive'%20woman%20loses%20battle%20with%20sisters%20to%20keep%20mum's%20%C2%A3420k%20home%20for%20her%20'emotional%20support'%20dogs|ppt=article|pps=news
+  domain: thesun.co.uk
+  path: /
+  expires: 1787239663
+  size: 203
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:27:43.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 70
+        lineNumber: 268
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: utag.handler.extend
+        source: '    at utag.handler.extend (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:268:70)'
+      - columnNumber: 24
+        lineNumber: 124
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.RE
+        source: '    at Object.RE (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:124:24)'
+    type: Cookie.JS
+    location: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+  firstPartyStorage: false
+- name: _ngn_pb_p
+  value: >-
+    eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..MbbjDKql1dTEKnUR.CUsTLOw5JElRVBXo8hlXvhmqUarrG3pnKm-taR8Rc2cRmQ4yNJQI44TBmC7bUWWZ5gKSb_nNSegeBDMTNj9q_XTP_8_deIxL4DVKKVtYTrpCZH_bjbbyKDibZMZ1L4jNKxPHG1nXI0ETBkpgu-UkimkRF0oZhEoLXSYD66UI9--4Qo7anwwqkZcHwL2Pw8qUYLwEvaU-1usfZFqx6G-tfK8AeVyC1DYtry7cyFed-xdXThsYEh99iqhJGHnTQ2egm1HvLFQlaISmLW96DkpR71wtLnS0JbA0fhqL5h0q-mPf.BHlB3L56W_qp8XSND8Fw1A
+  domain: www.thesun.co.uk
+  path: /
+  expires: 1755790063.363346
+  size: 390
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T15:27:43.363Z
+  expiresDays: 1
+  log:
+    stack:
+      - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: utag_main_ses_id
+  value: 1755703663891%3Bexp-session
+  domain: thesun.co.uk
+  path: /
+  expires: 1755705464
+  size: 43
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:57:44.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 16
+        lineNumber: 102
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.writeCookie
+        source: '    at Object.writeCookie (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:102:16)'
+      - columnNumber: 13
+        lineNumber: 100
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.prepareAndWriteCookies
+        source: '    at Object.prepareAndWriteCookies (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:100:13)'
+    type: Cookie.JS
+    location: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+  firstPartyStorage: false
+- name: utag_main__pn
+  value: 1%3Bexp-session
+  domain: thesun.co.uk
+  path: /
+  expires: 1755705464
+  size: 28
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:57:44.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 16
+        lineNumber: 102
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.writeCookie
+        source: '    at Object.writeCookie (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:102:16)'
+      - columnNumber: 13
+        lineNumber: 100
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.prepareAndWriteCookies
+        source: '    at Object.prepareAndWriteCookies (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:100:13)'
+    type: Cookie.JS
+    location: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+  firstPartyStorage: false
+- name: _nuk_sp_ses.9caf
+  value: '*'
+  domain: thesun.co.uk
+  path: /
+  expires: 1755705464
+  size: 17
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:57:44.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 11246
+        lineNumber: 7
+        fileName: https://nid.thesun.co.uk/prod/sp/nid_sp.js
+        functionName: M
+        source: '    at M (https://nid.thesun.co.uk/prod/sp/nid_sp.js:7:11246)'
+      - columnNumber: 18644
+        lineNumber: 7
+        fileName: https://nid.thesun.co.uk/prod/sp/nid_sp.js
+        functionName: A
+        source: '    at A (https://nid.thesun.co.uk/prod/sp/nid_sp.js:7:18644)'
+    type: Cookie.JS
+    location: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+  firstPartyStorage: false
+- name: utag_main__se
+  value: 2%3Bexp-session
+  domain: thesun.co.uk
+  path: /
+  expires: 1755705464
+  size: 28
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:57:44.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 16
+        lineNumber: 102
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.writeCookie
+        source: '    at Object.writeCookie (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:102:16)'
+      - columnNumber: 13
+        lineNumber: 100
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.prepareAndWriteCookies
+        source: '    at Object.prepareAndWriteCookies (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:100:13)'
+    type: Cookie.JS
+    location: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+  firstPartyStorage: false
+- name: utag_main__ss
+  value: 0%3Bexp-session
+  domain: thesun.co.uk
+  path: /
+  expires: 1755705464
+  size: 28
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:57:44.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 16
+        lineNumber: 102
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.writeCookie
+        source: '    at Object.writeCookie (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:102:16)'
+      - columnNumber: 13
+        lineNumber: 100
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.prepareAndWriteCookies
+        source: '    at Object.prepareAndWriteCookies (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:100:13)'
+    type: Cookie.JS
+    location: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+  firstPartyStorage: false
+- name: utag_main__st
+  value: 1755705464858%3Bexp-session
+  domain: thesun.co.uk
+  path: /
+  expires: 1755705464
+  size: 40
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:57:44.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 16
+        lineNumber: 102
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.writeCookie
+        source: '    at Object.writeCookie (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:102:16)'
+      - columnNumber: 13
+        lineNumber: 100
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.prepareAndWriteCookies
+        source: '    at Object.prepareAndWriteCookies (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:100:13)'
+    type: Cookie.JS
+    location: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+  firstPartyStorage: false
+- name: nuk_customer_country_code
+  value: GB
+  domain: www.thesun.co.uk
+  path: /
+  expires: -1
+  size: 27
+  httpOnly: false
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: >-
+          https://www.thesun.co.uk/wp-content/uploads/2016/04/icon-e1459786005667.png?strip=all&w=32
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.thesun.co.uk/wp-content/uploads/2016/04/icon-e1459786005667.png?strip=all&w=32
+    type: Cookie.HTTP
+    location: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+  firstPartyStorage: false
+- name: nuPixelAppSession
+  value: j%3A%7B%22id%22%3A%2237c00901-7dda-11f0-a152-3383ef8886a6%22%7D
+  domain: pac.thesun.co.uk
+  path: /
+  expires: -1
+  size: 80
+  httpOnly: true
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: https://pac.thesun.co.uk/track
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://pac.thesun.co.uk/track
+    type: Cookie.HTTP
+    location: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+  firstPartyStorage: false
+- name: cookies.js_dtest
+  domain: co.uk
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/thesun.co.uk/p.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/thesun.co.uk/p.js:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/thesun.co.uk/p.js
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/thesun.co.uk/p.js:7:28423)'
+    type: Cookie.JS
+    location: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+  session: true
+  firstPartyStorage: false
+- name: cookies.js_dtest
+  domain: thesun.co.uk
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/thesun.co.uk/p.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/thesun.co.uk/p.js:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/thesun.co.uk/p.js
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/thesun.co.uk/p.js:7:28423)'
+    type: Cookie.JS
+    location: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+  session: true
+  firstPartyStorage: false

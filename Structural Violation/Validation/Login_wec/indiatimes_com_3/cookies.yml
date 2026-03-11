@@ -1,0 +1,644 @@
+- name: _col_uuid
+  domain: clmbtech.com
+  path: /
+  value: 7c7b9100-82cd-465b-9cc7-62292d62b588-hvw0
+  expires: 2035-08-18T14:26:50.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ase.clmbtech.com/message?cid=2360:68&val_101=int:indiatimes.com/videocafe/news&val_102=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Fmajor-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html&val_120=0&val_123=dharmasthalacase%2C%20massburialindia%2C%20truecrimeindia%2C%20crimeinvestigation%2C%20breakingnewsindia%2C%20unearthedtruth%2C%20forensicbreakthrough%2C%20justiceforvictims%2C%20hiddensecretsrevealed%2C%20indicrimeupdate&val_101=2360:68&emh=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ase.clmbtech.com/message?cid=2360:68&val_101=int:indiatimes.com/videocafe/news&val_102=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Fmajor-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html&val_120=0&val_123=dharmasthalacase%2C%20massburialindia%2C%20truecrimeindia%2C%20crimeinvestigation%2C%20breakingnewsindia%2C%20unearthedtruth%2C%20forensicbreakthrough%2C%20justiceforvictims%2C%20hiddensecretsrevealed%2C%20indicrimeupdate&val_101=2360:68&emh=1
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/major-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html
+  expiresDays: 3650
+  session: false
+  firstPartyStorage: false
+- name: _suuid
+  domain: tvid.in
+  path: /
+  value: mY8pA83v5JXzOIdmtG1sQtwQpqo=
+  expires: 2030-08-19T14:26:52.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://tvid.in/log/pixel?lts=1755700012037&vj=1400&avstartup=2960&startup=2960&aj=500&ajbit=00000&adblock=-1&pt=2&stt=2&extn=m3u8&srcurl=blob%3Ahttps%3A%2F%2Fwww.indiatimes.com%2Fe32afebe-cd6e-4125-a13f-5781c378fff4&url=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Fmajor-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html&viewportst=100&midad=3&vap=3&gdprn=2&apikey=indiatimesweb36it&k=1xvm8ed9z9&mstime=1755700015201&ss=1xvm8ed9z9.1755700011794.77.51798&pw=1100&ph=564&viewport=100&tscnt=1&tstime=2142&tssize=411&ts1size=411&gdprcnsnt=2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://tvid.in/log/pixel?lts=1755700012037&vj=1400&avstartup=2960&startup=2960&aj=500&ajbit=00000&adblock=-1&pt=2&stt=2&extn=m3u8&srcurl=blob%3Ahttps%3A%2F%2Fwww.indiatimes.com%2Fe32afebe-cd6e-4125-a13f-5781c378fff4&url=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Fmajor-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html&viewportst=100&midad=3&vap=3&gdprn=2&apikey=indiatimesweb36it&k=1xvm8ed9z9&mstime=1755700015201&ss=1xvm8ed9z9.1755700011794.77.51798&pw=1100&ph=564&viewport=100&tscnt=1&tstime=2142&tssize=411&ts1size=411&gdprcnsnt=2
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/major-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html
+  expiresDays: 1825
+  session: false
+  firstPartyStorage: false
+- name: MUID
+  domain: clarity.ms
+  path: /
+  value: 199B752F321C61AE3D1B6361361C6F61
+  expires: 2026-09-14T14:26:52.000Z
+  log:
+    stack:
+      - fileName: https://c.clarity.ms/c.gif
+        source: set in Set-Cookie HTTP response header for https://c.clarity.ms/c.gif
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/major-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: MUID
+  domain: bing.com
+  path: /
+  value: 2CFEE694566268C104C3F0DA5718690B
+  expires: 2026-09-14T14:26:52.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=61710D091EE144CE987E979A310A7FA8&RedC=c.clarity.ms&MXFR=199B752F321C61AE3D1B6361361C6F61
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=61710D091EE144CE987E979A310A7FA8&RedC=c.clarity.ms&MXFR=199B752F321C61AE3D1B6361361C6F61
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/major-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: SRM_B
+  domain: c.bing.com
+  path: /
+  value: 2CFEE694566268C104C3F0DA5718690B
+  expires: 2026-09-14T14:26:52.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=61710D091EE144CE987E979A310A7FA8&RedC=c.clarity.ms&MXFR=199B752F321C61AE3D1B6361361C6F61
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=61710D091EE144CE987E979A310A7FA8&RedC=c.clarity.ms&MXFR=199B752F321C61AE3D1B6361361C6F61
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/major-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: CLID
+  domain: www.clarity.ms
+  path: /
+  value: b1e89264ce834a1fb3638de1ddc131cf.20250820.20260820
+  expires: 2026-08-20T14:26:50.000Z
+  log:
+    stack:
+      - fileName: https://www.clarity.ms/tag/s82bh2pg84
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.clarity.ms/tag/s82bh2pg84
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/major-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: _fbp
+  domain: com
+  path: /
+  value: fb.0.1755700016416.938082613588420543
+  expires: 2025-11-18T14:26:56.000Z
+  log:
+    stack:
+      - columnNumber: 1031
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: v
+        source: '    at v (https://connect.facebook.net/en_US/fbevents.js:294:1031)'
+      - columnNumber: 1582
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: x
+        source: '    at x (https://connect.facebook.net/en_US/fbevents.js:294:1582)'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/major-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: MR
+  domain: c.bing.com
+  path: /
+  value: '0'
+  expires: 2025-08-27T14:26:52.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=61710D091EE144CE987E979A310A7FA8&RedC=c.clarity.ms&MXFR=199B752F321C61AE3D1B6361361C6F61
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=61710D091EE144CE987E979A310A7FA8&RedC=c.clarity.ms&MXFR=199B752F321C61AE3D1B6361361C6F61
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/major-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: usid
+  domain: tvid.in
+  path: /
+  value: 7Dvq39LX7q59kWNSTgbZCE3YsDA=
+  expires: 2025-08-20T14:41:52.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://tvid.in/log/pixel?lts=1755700012037&vj=1400&avstartup=2960&startup=2960&aj=500&ajbit=00000&adblock=-1&pt=2&stt=2&extn=m3u8&srcurl=blob%3Ahttps%3A%2F%2Fwww.indiatimes.com%2Fe32afebe-cd6e-4125-a13f-5781c378fff4&url=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Fmajor-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html&viewportst=100&midad=3&vap=3&gdprn=2&apikey=indiatimesweb36it&k=1xvm8ed9z9&mstime=1755700015201&ss=1xvm8ed9z9.1755700011794.77.51798&pw=1100&ph=564&viewport=100&tscnt=1&tstime=2142&tssize=411&ts1size=411&gdprcnsnt=2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://tvid.in/log/pixel?lts=1755700012037&vj=1400&avstartup=2960&startup=2960&aj=500&ajbit=00000&adblock=-1&pt=2&stt=2&extn=m3u8&srcurl=blob%3Ahttps%3A%2F%2Fwww.indiatimes.com%2Fe32afebe-cd6e-4125-a13f-5781c378fff4&url=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Fmajor-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html&viewportst=100&midad=3&vap=3&gdprn=2&apikey=indiatimesweb36it&k=1xvm8ed9z9&mstime=1755700015201&ss=1xvm8ed9z9.1755700011794.77.51798&pw=1100&ph=564&viewport=100&tscnt=1&tstime=2142&tssize=411&ts1size=411&gdprcnsnt=2
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/major-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: test_cookie
+  domain: doubleclick.net
+  path: /
+  value: CheckForPermission
+  expires: 2025-08-20T14:41:51.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11033336200/?random=601122200&cv=11&fst=1755700011658&bg=ffffff&guid=ON&async=1&en=purchase&gcl_ctr=1&gtm=45be58i1v898168248z871438083za200zb71438083zd71438083xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948813&u_w=800&u_h=600&url=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Fmajor-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html&label=nCqfCOK7i4QYEIizjY0p&hn=www.googleadservices.com&frm=0&tiba=Major%20breakthrough%20in%20Dharmasthala%20mass%20burial%20case%3A%20What%20was%20found%3F&value=0&npa=0&auid=1497591993.1755700012&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&capi=1&_tu=Cg&fmt=3&ct_cookie_present=false&crd=CPLOsQIIobixAgjR1bECCLHBsQIIsMGxAgixw7ECCIrFsQIIwsmxAgi0xrECCPvYsQIIws-xAgjTxbECCOvMsQIIz86xAgjtzrECCP7OsQII1c-xAgju0LECCJfUsQJKJnRyaWdnZXI9bmF2aWdhdGlvbi1zb3VyY2U7ZXZlbnQtc291cmNlWgMKAQFiAwoBAw&eitems=ChEI8OSVxQYQysaY4rTj3pL2ARIdAH9b0jmXyRReRLh5NXGMlJwgwfrIMFgUI-A_xoY&fusion_key=ChAI8OSVxQYQ0sWutun6-dI3EiwAHcYm6BRZJFbloY6vraob3B4iAI-6IqfXlAM2G5HX-mhmU_mhZCjjAFzuUhoCXzY&pscrd=IhMI5Y2NnMyZjwMVZl32CB31rTSfMgwIA2IICAAQABgAIAAyDAgEYggIABAAGAAgADIMCAdiCAgAEAAYACAAMgwICGIICAAQABgAIAAyDAgJYggIABAAGAAgADIMCApiCAgAEAAYACAAMgwIAmIICAAQABgAIAAyDAgLYggIABAAGAAgADIMCBViCAgAEAAYACAAMgwIH2IICAAQABgAIAAyDAgTYggIABAAGAAgADIMCBJiCAgAEAAYACAAOhtodHRwczovL3d3dy5pbmRpYXRpbWVzLmNvbS9CV0NoRUk4T1NWeFFZUWp1eW96OEhEaS11LUFSSXNBQ2VqLWJlSnM5MFFJa2xVMS1Ka1VENmZBQ1VTX2xuWW9xWXNWZTJTQVlnaDk3MUplLUtRQmFmdVBBVXoMCAliCAgAEAAYACAA
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11033336200/?random=601122200&cv=11&fst=1755700011658&bg=ffffff&guid=ON&async=1&en=purchase&gcl_ctr=1&gtm=45be58i1v898168248z871438083za200zb71438083zd71438083xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948813&u_w=800&u_h=600&url=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Fmajor-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html&label=nCqfCOK7i4QYEIizjY0p&hn=www.googleadservices.com&frm=0&tiba=Major%20breakthrough%20in%20Dharmasthala%20mass%20burial%20case%3A%20What%20was%20found%3F&value=0&npa=0&auid=1497591993.1755700012&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&capi=1&_tu=Cg&fmt=3&ct_cookie_present=false&crd=CPLOsQIIobixAgjR1bECCLHBsQIIsMGxAgixw7ECCIrFsQIIwsmxAgi0xrECCPvYsQIIws-xAgjTxbECCOvMsQIIz86xAgjtzrECCP7OsQII1c-xAgju0LECCJfUsQJKJnRyaWdnZXI9bmF2aWdhdGlvbi1zb3VyY2U7ZXZlbnQtc291cmNlWgMKAQFiAwoBAw&eitems=ChEI8OSVxQYQysaY4rTj3pL2ARIdAH9b0jmXyRReRLh5NXGMlJwgwfrIMFgUI-A_xoY&fusion_key=ChAI8OSVxQYQ0sWutun6-dI3EiwAHcYm6BRZJFbloY6vraob3B4iAI-6IqfXlAM2G5HX-mhmU_mhZCjjAFzuUhoCXzY&pscrd=IhMI5Y2NnMyZjwMVZl32CB31rTSfMgwIA2IICAAQABgAIAAyDAgEYggIABAAGAAgADIMCAdiCAgAEAAYACAAMgwICGIICAAQABgAIAAyDAgJYggIABAAGAAgADIMCApiCAgAEAAYACAAMgwIAmIICAAQABgAIAAyDAgLYggIABAAGAAgADIMCBViCAgAEAAYACAAMgwIH2IICAAQABgAIAAyDAgTYggIABAAGAAgADIMCBJiCAgAEAAYACAAOhtodHRwczovL3d3dy5pbmRpYXRpbWVzLmNvbS9CV0NoRUk4T1NWeFFZUWp1eW96OEhEaS11LUFSSXNBQ2VqLWJlSnM5MFFJa2xVMS1Ka1VENmZBQ1VTX2xuWW9xWXNWZTJTQVlnaDk3MUplLUtRQmFmdVBBVXoMCAliCAgAEAAYACAA
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/major-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: ANONCHK
+  domain: c.clarity.ms
+  path: /
+  value: '0'
+  expires: 2025-08-20T14:36:52.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://c.clarity.ms/c.gif?ctsa=mr&CtsSyncId=61710D091EE144CE987E979A310A7FA8&MUID=2CFEE694566268C104C3F0DA5718690B
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://c.clarity.ms/c.gif?ctsa=mr&CtsSyncId=61710D091EE144CE987E979A310A7FA8&MUID=2CFEE694566268C104C3F0DA5718690B
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/major-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: lgc_deviceid
+  value: enlk043t4u76ps6gftffm9nhq
+  domain: indiatimes.com
+  path: /
+  expires: 1790260011.352573
+  size: 37
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:26:51.352Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: >-
+          https://jsso.indiatimes.com/sso/crossdomain/getTicket?version=v1&callback=window.$cr.handleCentralSSOCallbackThroughJsonp
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://jsso.indiatimes.com/sso/crossdomain/getTicket?version=v1&callback=window.$cr.handleCentralSSOCallbackThroughJsonp
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/major-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html
+  firstPartyStorage: false
+- name: deviceid
+  value: enlk043t4u76ps6gftffm9nhq
+  domain: indiatimes.com
+  path: /
+  expires: 1790260011.352517
+  size: 33
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:26:51.352Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: >-
+          https://jsso.indiatimes.com/sso/crossdomain/getTicket?version=v1&callback=window.$cr.handleCentralSSOCallbackThroughJsonp
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://jsso.indiatimes.com/sso/crossdomain/getTicket?version=v1&callback=window.$cr.handleCentralSSOCallbackThroughJsonp
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/major-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.548542255.1755700011
+  domain: indiatimes.com
+  path: /
+  expires: 1790260011.316287
+  size: 29
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:26:51.316Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 437
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-N0QYL21CPD&cx=c&gtm=45He58i1v71438083za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-N0QYL21CPD&cx=c&gtm=45He58i1v71438083za200:437:273)'
+      - columnNumber: 239
+        lineNumber: 439
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-N0QYL21CPD&cx=c&gtm=45He58i1v71438083za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-N0QYL21CPD&cx=c&gtm=45He58i1v71438083za200:439:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/major-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html
+  firstPartyStorage: false
+- name: _ga_N0QYL21CPD
+  value: GS2.1.s1755700011$o1$g0$t1755700011$j60$l0$h0
+  domain: indiatimes.com
+  path: /
+  expires: 1790260011.31553
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:26:51.315Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 437
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-N0QYL21CPD&cx=c&gtm=45He58i1v71438083za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-N0QYL21CPD&cx=c&gtm=45He58i1v71438083za200:437:273)'
+      - columnNumber: 239
+        lineNumber: 439
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-N0QYL21CPD&cx=c&gtm=45He58i1v71438083za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-N0QYL21CPD&cx=c&gtm=45He58i1v71438083za200:439:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/major-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html
+  firstPartyStorage: false
+- name: optout
+  value: '1'
+  domain: www.indiatimes.com
+  path: /
+  expires: 1787236011
+  size: 7
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:26:51.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 144332
+        lineNumber: 1
+        fileName: https://www.indiatimes.com/dist/main.39863f09d94fc0411590.chunk.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://www.indiatimes.com/dist/main.39863f09d94fc0411590.chunk.js:1:144332)'
+      - columnNumber: 16311
+        lineNumber: 1
+        fileName: >-
+          https://www.indiatimes.com/dist/Web-ImmersiveArticle.29c08824e7569feae71b.chunk.js
+        source: '    at https://www.indiatimes.com/dist/Web-ImmersiveArticle.29c08824e7569feae71b.chunk.js:1:16311'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/major-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html
+  firstPartyStorage: false
+- name: geo_continent
+  value: '"EU"'
+  domain: www.indiatimes.com
+  path: /
+  expires: 1787236011
+  size: 17
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:26:51.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 144332
+        lineNumber: 1
+        fileName: https://www.indiatimes.com/dist/main.39863f09d94fc0411590.chunk.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://www.indiatimes.com/dist/main.39863f09d94fc0411590.chunk.js:1:144332)'
+      - columnNumber: 268690
+        lineNumber: 1
+        fileName: https://www.indiatimes.com/dist/main.39863f09d94fc0411590.chunk.js
+        source: '    at https://www.indiatimes.com/dist/main.39863f09d94fc0411590.chunk.js:1:268690'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/major-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html
+  firstPartyStorage: false
+- name: geo_country
+  value: '"GB"'
+  domain: www.indiatimes.com
+  path: /
+  expires: 1787236011
+  size: 15
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:26:51.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 144332
+        lineNumber: 1
+        fileName: https://www.indiatimes.com/dist/main.39863f09d94fc0411590.chunk.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://www.indiatimes.com/dist/main.39863f09d94fc0411590.chunk.js:1:144332)'
+      - columnNumber: 268744
+        lineNumber: 1
+        fileName: https://www.indiatimes.com/dist/main.39863f09d94fc0411590.chunk.js
+        source: '    at https://www.indiatimes.com/dist/main.39863f09d94fc0411590.chunk.js:1:268744'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/major-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html
+  firstPartyStorage: false
+- name: geo_region_code
+  value: '"EN"'
+  domain: www.indiatimes.com
+  path: /
+  expires: 1787236011
+  size: 19
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:26:51.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 144332
+        lineNumber: 1
+        fileName: https://www.indiatimes.com/dist/main.39863f09d94fc0411590.chunk.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://www.indiatimes.com/dist/main.39863f09d94fc0411590.chunk.js:1:144332)'
+      - columnNumber: 268798
+        lineNumber: 1
+        fileName: https://www.indiatimes.com/dist/main.39863f09d94fc0411590.chunk.js
+        source: '    at https://www.indiatimes.com/dist/main.39863f09d94fc0411590.chunk.js:1:268798'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/major-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html
+  firstPartyStorage: false
+- name: geo_city
+  value: '"COVENTRY"'
+  domain: www.indiatimes.com
+  path: /
+  expires: 1787236011
+  size: 18
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:26:51.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 144332
+        lineNumber: 1
+        fileName: https://www.indiatimes.com/dist/main.39863f09d94fc0411590.chunk.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://www.indiatimes.com/dist/main.39863f09d94fc0411590.chunk.js:1:144332)'
+      - columnNumber: 268856
+        lineNumber: 1
+        fileName: https://www.indiatimes.com/dist/main.39863f09d94fc0411590.chunk.js
+        source: '    at https://www.indiatimes.com/dist/main.39863f09d94fc0411590.chunk.js:1:268856'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/major-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html
+  firstPartyStorage: false
+- name: _clck
+  value: 13hlke1%5E2%5Efym%5E0%5E2058
+  domain: indiatimes.com
+  path: /
+  expires: 1787236011
+  size: 33
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:26:51.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 67965
+        lineNumber: 2
+        fileName: https://scripts.clarity.ms/0.8.25/clarity.js
+        functionName: fo
+        source: '    at fo (https://scripts.clarity.ms/0.8.25/clarity.js:2:67965)'
+      - columnNumber: 66374
+        lineNumber: 2
+        fileName: https://scripts.clarity.ms/0.8.25/clarity.js
+        functionName: io
+        source: '    at io (https://scripts.clarity.ms/0.8.25/clarity.js:2:66374)'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/major-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html
+  firstPartyStorage: false
+- name: _fbp
+  value: fb.1.1755700016416.938082613588420543
+  domain: indiatimes.com
+  path: /
+  expires: 1763476016
+  size: 41
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T14:26:56.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 1031
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: v
+        source: '    at v (https://connect.facebook.net/en_US/fbevents.js:294:1031)'
+      - columnNumber: 1368
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: w
+        source: '    at w (https://connect.facebook.net/en_US/fbevents.js:294:1368)'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/major-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html
+  firstPartyStorage: false
+- name: _gcl_au
+  value: 1.1.1497591993.1755700012
+  domain: indiatimes.com
+  path: /
+  expires: 1763476011
+  size: 32
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T14:26:51.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 400
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=AW-11033336200&cx=c&gtm=45je58i1v890808807za200zb71438083
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/destination?id=AW-11033336200&cx=c&gtm=45je58i1v890808807za200zb71438083:400:273)'
+      - columnNumber: 239
+        lineNumber: 402
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=AW-11033336200&cx=c&gtm=45je58i1v890808807za200zb71438083
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/destination?id=AW-11033336200&cx=c&gtm=45je58i1v890808807za200zb71438083:402:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/major-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html
+  firstPartyStorage: false
+- name: _clsk
+  value: rn1t5s%5E1755700012491%5E1%5E1%5Es.clarity.ms%2Fcollect
+  domain: indiatimes.com
+  path: /
+  expires: 1755786412
+  size: 60
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:26:52.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 68075
+        lineNumber: 2
+        fileName: https://scripts.clarity.ms/0.8.25/clarity.js
+        functionName: fo
+        source: '    at fo (https://scripts.clarity.ms/0.8.25/clarity.js:2:68075)'
+      - columnNumber: 66050
+        lineNumber: 2
+        fileName: https://scripts.clarity.ms/0.8.25/clarity.js
+        functionName: ao
+        source: '    at ao (https://scripts.clarity.ms/0.8.25/clarity.js:2:66050)'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/major-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html
+  firstPartyStorage: false
+- name: bounceClientVisit7535v
+  value: >-
+    N4IgNgDiBcIBYBcEQM4FIDMBBNAmAYnvgO6kB0AlgHYAmFAhghQLYCmKZAxgPbNEBuFGq26d6AM1ZEqrYugLN6AK24AnALQAjVa3oBrBHFXcArgHM466uppx6qxSkP0w9dY5RaTqhmHViUVnViOwRg+k9xU1p1ADZYgFYADgBOAAYyRGYwEAAaEFUYEBAAXyA
+  domain: www.indiatimes.com
+  path: /
+  expires: 1755701812
+  size: 215
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:56:52.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 145752
+        lineNumber: 2
+        fileName: >-
+          https://assets.bounceexchange.com/assets/smart-tag/versioned/main-v2_cd42c22817422807ea45ea253b56a1a3.br.js
+        functionName: s.setBounceVisitCookieSingle [as setBounceVisitCookie]
+        source: '    at s.setBounceVisitCookieSingle [as setBounceVisitCookie] (https://assets.bounceexchange.com/assets/smart-tag/versioned/main-v2_cd42c22817422807ea45ea253b56a1a3.br.js:2:145752)'
+      - columnNumber: 402915
+        lineNumber: 2
+        fileName: >-
+          https://assets.bounceexchange.com/assets/smart-tag/versioned/main-v2_cd42c22817422807ea45ea253b56a1a3.br.js
+        functionName: Object.init_visit_cookie
+        source: '    at Object.init_visit_cookie (https://assets.bounceexchange.com/assets/smart-tag/versioned/main-v2_cd42c22817422807ea45ea253b56a1a3.br.js:2:402915)'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/major-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html
+  firstPartyStorage: false
+- name: SM
+  domain: c.clarity.ms
+  path: /
+  value: T
+  expires: -1
+  log:
+    stack:
+      - fileName: https://c.clarity.ms/c.gif
+        source: set in Set-Cookie HTTP response header for https://c.clarity.ms/c.gif
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/major-breakthrough-in-dharmasthala-mass-burial-case-what-was-found-665890.html
+  session: true
+  firstPartyStorage: false

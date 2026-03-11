@@ -1,0 +1,275 @@
+https://www.arte.tv:
+  t_datas_replay:
+    value:
+      state:
+        trackingId: aaa0ae8b-73ee-448e-af9d-5d90cfb2bf97
+        trackingIdExp: '2025-09-19T14:02:00.253Z'
+        loginStatus: Anonymous
+        releaseInfos:
+          release: 2.0.4
+          commit_id: ceab1a9
+        locale: en
+        userId: anonymous
+        utm: {}
+        geoblocking: DE_FR
+        pageStats:
+          page:
+            id: PROGRAM
+            language: en
+            url: /en/videos/123318-000-A/emotional-architecture-1959/
+            abv: A
+            query: null
+            category: null
+            subcategories: null
+          content:
+            id: 123318-000-A
+            slug: emotional-architecture-1959
+            category: CIN
+            subcategory: CMG
+            kind: SHOW
+        trackingUrl: https://event.arte.tv/api/server-side-tracking/v1/tracking
+      version: 1
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 720
+          lineNumber: 1
+          fileName: https://www.arte.tv/_next/static/chunks/1104-8a8bc526a0c23e74.js
+          functionName: Object.setItem
+          source: '    at Object.setItem (https://www.arte.tv/_next/static/chunks/1104-8a8bc526a0c23e74.js:1:720)'
+        - columnNumber: 1583
+          lineNumber: 5
+          fileName: https://www.arte.tv/_next/static/chunks/5910-c5df78c1bfba11f5.js
+          functionName: Object.setItem
+          source: '    at Object.setItem (https://www.arte.tv/_next/static/chunks/5910-c5df78c1bfba11f5.js:5:1583)'
+      type: Storage.LocalStorage
+      location: https://www.arte.tv/en/videos/123318-000-A/emotional-architecture-1959/
+  t_auth_replay:
+    value:
+      state:
+        legacy__savedRedirect: null
+        subheaders:
+          - FirstVisit
+      version: 0
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 1583
+          lineNumber: 5
+          fileName: https://www.arte.tv/_next/static/chunks/5910-c5df78c1bfba11f5.js
+          functionName: Object.setItem
+          source: '    at Object.setItem (https://www.arte.tv/_next/static/chunks/5910-c5df78c1bfba11f5.js:5:1583)'
+        - columnNumber: 3694
+          lineNumber: 5
+          fileName: https://www.arte.tv/_next/static/chunks/5910-c5df78c1bfba11f5.js
+          functionName: p
+          source: '    at p (https://www.arte.tv/_next/static/chunks/5910-c5df78c1bfba11f5.js:5:3694)'
+      type: Storage.LocalStorage
+      location: https://www.arte.tv/en/videos/123318-000-A/emotional-architecture-1959/
+  t_queue_replay:
+    value:
+      state:
+        forceSend: false
+        queue:
+          - type: PAGE_VIEWED
+            emacApiContext:
+              page:
+                id: PROGRAM
+                language: en
+                url: /en/videos/123318-000-A/emotional-architecture-1959/
+                abv: A
+                query: null
+                category: null
+                subcategories: null
+              content:
+                id: 123318-000-A
+                slug: emotional-architecture-1959
+                category: CIN
+                subcategory: CMG
+                kind: SHOW
+            action: NAVIGATION
+            referrer: ''
+            time: '2025-08-20T14:02:00.235Z'
+            behavior: IMMEDIATE
+          - type: VIDEO_PLAYED
+            action: PLAYBACK
+            emacApiContext:
+              page:
+                id: PROGRAM
+                language: en
+                url: /en/videos/123318-000-A/emotional-architecture-1959/
+                abv: A
+                query: null
+                category: null
+                subcategories: null
+              content:
+                id: 123318-000-A
+                slug: emotional-architecture-1959
+                category: CIN
+                subcategory: CMG
+                kind: SHOW
+            time: '2025-08-20T14:02:04.618Z'
+            payload:
+              playerContext:
+                timecode: 0
+                previousTimecode: 0
+                audioTrackLanguage: es
+                audioTrackType: STANDARD
+                subtitlesTrackLanguage: en
+                subtitlesTrackType: FULL
+                streamUrl: >-
+                  https://manifest-arte.akamaized.net/api/manifest/v1/Generate/897045bd-8d0a-41f1-b8da-9f0f5ebb3e35/en/XQ+KS+CHEV1/123318-000-A.m3u8
+                soundMuted: false
+                playbackMode: DEVICE
+              playerApiContext:
+                id: 123318-000-A
+                slug: emotional-architecture-1959
+                programType: INTERNET
+                category: CIN
+                subcategory: CMG
+                genre: 2
+                kind: SHOW
+                duration: 1727
+                associatedCollections:
+                  - RC-026487
+                imageFormat: HORIZONTAL
+            behavior: IMMEDIATE
+          - type: VIDEO_STARTED
+            action: PLAYBACK
+            emacApiContext:
+              page:
+                id: PROGRAM
+                language: en
+                url: /en/videos/123318-000-A/emotional-architecture-1959/
+                abv: A
+                query: null
+                category: null
+                subcategories: null
+              content:
+                id: 123318-000-A
+                slug: emotional-architecture-1959
+                category: CIN
+                subcategory: CMG
+                kind: SHOW
+            time: '2025-08-20T14:02:04.624Z'
+            payload:
+              playerContext:
+                timecode: 0
+                previousTimecode: 0
+                audioTrackLanguage: es
+                audioTrackType: STANDARD
+                subtitlesTrackLanguage: en
+                subtitlesTrackType: FULL
+                streamUrl: >-
+                  https://manifest-arte.akamaized.net/api/manifest/v1/Generate/897045bd-8d0a-41f1-b8da-9f0f5ebb3e35/en/XQ+KS+CHEV1/123318-000-A.m3u8
+                soundMuted: false
+                playbackMode: DEVICE
+              playerApiContext:
+                id: 123318-000-A
+                slug: emotional-architecture-1959
+                programType: INTERNET
+                category: CIN
+                subcategory: CMG
+                genre: 2
+                kind: SHOW
+                duration: 1727
+                associatedCollections:
+                  - RC-026487
+                imageFormat: HORIZONTAL
+            behavior: IMMEDIATE
+      version: 0
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 720
+          lineNumber: 1
+          fileName: https://www.arte.tv/_next/static/chunks/1104-8a8bc526a0c23e74.js
+          functionName: Object.setItem
+          source: '    at Object.setItem (https://www.arte.tv/_next/static/chunks/1104-8a8bc526a0c23e74.js:1:720)'
+        - columnNumber: 1583
+          lineNumber: 5
+          fileName: https://www.arte.tv/_next/static/chunks/5910-c5df78c1bfba11f5.js
+          functionName: Object.setItem
+          source: '    at Object.setItem (https://www.arte.tv/_next/static/chunks/5910-c5df78c1bfba11f5.js:5:1583)'
+      type: Storage.LocalStorage
+      location: https://www.arte.tv/en/videos/123318-000-A/emotional-architecture-1959/
+  vast-client-total-calls:
+    value: 1
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 229487
+          lineNumber: 5
+          fileName: https://www.arte.tv/_next/static/chunks/6945.32f402a10042325f.js
+          functionName: e.value
+          source: '    at e.value (https://www.arte.tv/_next/static/chunks/6945.32f402a10042325f.js:5:229487)'
+        - columnNumber: 230371
+          lineNumber: 5
+          fileName: https://www.arte.tv/_next/static/chunks/6945.32f402a10042325f.js
+          functionName: e.set
+          source: '    at e.set (https://www.arte.tv/_next/static/chunks/6945.32f402a10042325f.js:5:230371)'
+      type: Storage.LocalStorage
+      location: https://www.arte.tv/en/videos/123318-000-A/emotional-architecture-1959/
+  videojs-vhs:
+    value:
+      bandwidth: 10000000
+      throughput: 112601333
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 74563
+          lineNumber: 34
+          fileName: https://www.arte.tv/_next/static/chunks/2849449d.7efcec23573336ae.js
+          functionName: ly
+          source: '    at ly (https://www.arte.tv/_next/static/chunks/2849449d.7efcec23573336ae.js:34:74563)'
+        - columnNumber: 84404
+          lineNumber: 34
+          fileName: https://www.arte.tv/_next/static/chunks/2849449d.7efcec23573336ae.js
+          functionName: rs.<anonymous>
+          source: '    at rs.<anonymous> (https://www.arte.tv/_next/static/chunks/2849449d.7efcec23573336ae.js:34:84404)'
+      type: Storage.LocalStorage
+      location: https://www.arte.tv/en/videos/123318-000-A/emotional-architecture-1959/
+  ds_user_v6:
+    value:
+      - Anonymous
+      - fields:
+          datas: []
+          magazines: []
+          consents: []
+        token: >-
+          eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJzc28vYjQ5MGRjOTYwNDVmZjYwM2I0MmQyNTAyMzg1YjBmNTNkZTEyODUwYiIsImF1ZCI6WyJodHRwOi8vYXJ0ZS1ydnAxLnNkdi5mci8iLCJodHRwOi8vYXJ0ZS1ydnAyLnNkdi5mci8iLCJodHRwOi8vYXJ0ZS1ydnAzLnNkdi5mci8iLCJodHRwOi8vYXJ0ZS1ydnA0LnNkdi5mci8iXSwiaWF0IjoxNzU1Njk4NTIxLjQ4MTA0MiwibmJmIjoxNzU1Njk4NTIxLjQ4MTA1Mywic3ViIjoiYmZhZDIyYTgtMzBmNS00MWFiLTllZTctNzk4OTJhMDM3YjQ1IiwidWlkIjoiYmZhZDIyYTgtMzBmNS00MWFiLTllZTctNzk4OTJhMDM3YjQ1IiwiY2xpZW50Ijoid2ViIiwicmVhbG1fYWNjZXNzIjp7InJvbGVzIjpbIlJPTEVfQVBJX0FOT05ZTU9VUyJdfSwiYW5vbnltb3VzIjp0cnVlfQ.PuCE78cysbf8G9Ci-GDilKzAW0dEvJnb1CJ_fMv2GiIpuLceVTHGwlX4Wmyk9ygJeHTxCkEYLMFNfCb8YSjV63nWYmcTtWDlBcQay23jAcjuLuPCdRiSTngn0K0L1jtaAYZz919oiw1mEQ9xU5tbQUKOSqWDFalc8sjCrg97-RI
+        lastFetched: '2025-08-20T14:02:02.203Z'
+        apiAccess:
+          - Allowed
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 197633
+          lineNumber: 1
+          fileName: https://www.arte.tv/_next/static/chunks/5898-e54ac0714f5838a7.js
+          functionName: Object.o
+          source: '    at Object.o (https://www.arte.tv/_next/static/chunks/5898-e54ac0714f5838a7.js:1:197633)'
+        - columnNumber: 630301
+          lineNumber: 1
+          fileName: https://www.arte.tv/_next/static/chunks/9563-992a78ef84a8f42d.js
+          functionName: Object.persist
+          source: '    at Object.persist (https://www.arte.tv/_next/static/chunks/9563-992a78ef84a8f42d.js:1:630301)'
+      type: Storage.LocalStorage
+      location: https://www.arte.tv/en/videos/123318-000-A/emotional-architecture-1959/
+  vast-client-total-calls-timeout:
+    value: 1755702122782
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 229487
+          lineNumber: 5
+          fileName: https://www.arte.tv/_next/static/chunks/6945.32f402a10042325f.js
+          functionName: e.value
+          source: '    at e.value (https://www.arte.tv/_next/static/chunks/6945.32f402a10042325f.js:5:229487)'
+        - columnNumber: 230543
+          lineNumber: 5
+          fileName: https://www.arte.tv/_next/static/chunks/6945.32f402a10042325f.js
+          functionName: e.set
+          source: '    at e.set (https://www.arte.tv/_next/static/chunks/6945.32f402a10042325f.js:5:230543)'
+      type: Storage.LocalStorage
+      location: https://www.arte.tv/en/videos/123318-000-A/emotional-architecture-1959/

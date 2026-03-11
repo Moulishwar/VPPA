@@ -1,0 +1,133 @@
+{
+  "url": "https://www.bloomberg.com/news/videos/2025-07-30/jpmorgan-coinbase-agree-to-link-bank-crypto-accounts",
+  "site_name": "bloomberg_com_3",
+  "analysis_timestamp": "2025-08-20T15:14:30.491642",
+  "tracking_domains": {
+    "detected_domains": 11,
+    "wec_domains": 2,
+    "overlap": 1,
+    "detected_unique": 10,
+    "wec_unique": 1,
+    "overlap_rate": 8.333333333333332,
+    "detected_overlap": 9.090909090909092,
+    "wec_overlap": 50.0,
+    "coverage_score": 90.9090909090909,
+    "missing_rate": 50.0,
+    "overlap_domains": [
+      "www.googletagmanager.com"
+    ],
+    "detected_unique_domains": [
+      "securepubads.g.doubleclick.net",
+      "js-sec.indexww.com",
+      "id.sv.rkdms.com",
+      "api.rlcdn.com",
+      "pagead2.googlesyndication.com",
+      "s0.2mdn.net",
+      "a-fds.youborafds01.com",
+      "sb.scorecardresearch.com",
+      "infinity-c33.youboranqs01.com",
+      "imasdk.googleapis.com"
+    ],
+    "wec_unique_domains": [
+      "region1.google-analytics.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 3,
+    "wec_cookies": 10,
+    "overlap": 0,
+    "detected_unique": 3,
+    "wec_unique": 10,
+    "overlap_rate": 0.0,
+    "detected_overlap": 0.0,
+    "wec_overlap": 0.0,
+    "coverage_score": 100.0,
+    "missing_rate": 100.0,
+    "overlap_cookies": [],
+    "detected_unique_cookies": [
+      "_sp_krux",
+      "geo_info",
+      "consentUUID"
+    ],
+    "wec_unique_cookies": [
+      "_pxvid",
+      "_session_id_backup",
+      "pxcts",
+      "session_id",
+      "_pxhd",
+      "_pxde",
+      "agent_id",
+      "_pxttld",
+      "_px2",
+      "session_key"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 23,
+    "wec_storage": 3,
+    "overlap": 0,
+    "detected_unique": 23,
+    "wec_unique": 3,
+    "overlap_rate": 0.0,
+    "detected_overlap": 0.0,
+    "wec_overlap": 0.0,
+    "coverage_score": 100.0,
+    "missing_rate": 100.0,
+    "overlap_storage": [],
+    "detected_unique_storage": [
+      "_sp_non_keyed_local_state",
+      "youbora.youboraDeviceUUID",
+      "youbora.test",
+      "IXWRAPPERMerkleIp",
+      "_sp_local_state",
+      "abbaExperiments",
+      "youbora.data",
+      "lastKnownUserInfo",
+      "abbaPlatformFeed-frontend-expiration",
+      "daysDelinquent",
+      "abbaTargets",
+      "youbora.sessionExpire",
+      "youbora.session",
+      "youbora.dataTime",
+      "test",
+      "youboraOffline.views",
+      "IXWRAPPERLiveRampIp",
+      "isDelinquent",
+      "coordinatorServiceData",
+      "coordinatorServiceData-expiration",
+      "youbora.accCode",
+      "abbaPlatformFeed-frontend",
+      "_sp_user_consent_31489"
+    ],
+    "wec_unique_storage": [
+      "PX8FCGYgk4_px_fp",
+      "PX8FCGYgk4_px_hvd",
+      "PX8FCGYgk4_px-ff"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 66,
+      "earliest_timestamp": 1755537467727,
+      "latest_timestamp": 1755537470284
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 9.090909090909092,
+    "tracking_coverage": 90.9090909090909,
+    "tracking_missing": 50.0,
+    "cookie_overlap": 0.0,
+    "cookie_coverage": 100.0,
+    "cookie_missing": 100.0,
+    "storage_overlap": 0.0,
+    "storage_coverage": 100.0,
+    "storage_missing": 100.0,
+    "total_overlap_rate": 9.090909090909092,
+    "total_coverage_rate": 96.96969696969695,
+    "total_missing_rate": 83.33333333333333
+  }
+}

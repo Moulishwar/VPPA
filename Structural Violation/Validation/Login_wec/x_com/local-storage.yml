@@ -1,0 +1,36 @@
+https://x.com:
+  __cuid:
+    value: b59a158fc9c247b98a2b9936cbc43cdd
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 203336
+          lineNumber: 1
+          fileName: https://abs.twimg.com/responsive-web/client-web/main.b8241bda.js
+          functionName: Nr
+          source: '    at Nr (https://abs.twimg.com/responsive-web/client-web/main.b8241bda.js:1:203336)'
+        - columnNumber: 296310
+          lineNumber: 1
+          fileName: https://abs.twimg.com/responsive-web/client-web/main.b8241bda.js
+          functionName: Wv
+          source: '    at Wv (https://abs.twimg.com/responsive-web/client-web/main.b8241bda.js:1:296310)'
+      type: Storage.LocalStorage
+      location: https://x.com/oldtoons_/status/1920599608071221364/video/1
+  volume:
+    value: 1
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 37341
+          lineNumber: 1
+          fileName: >-
+            https://abs.twimg.com/responsive-web/client-web/shared~loader.Dock~loaders.video.PlayerBase~bundle.TwitterArticles~bundle.ComposeMedia~bundle.DockPe-43dc6c10.938f270a.js
+          functionName: s
+          source: '    at s (https://abs.twimg.com/responsive-web/client-web/shared~loader.Dock~loaders.video.PlayerBase~bundle.TwitterArticles~bundle.ComposeMedia~bundle.DockPe-43dc6c10.938f270a.js:1:37341)'
+        - columnNumber: 31043
+          lineNumber: 1
+          fileName: >-
+            https://abs.twimg.com/responsive-web/client-web/shared~loader.Dock~loaders.video.PlayerBase~bundle.TwitterArticles~bundle.ComposeMedia~bundle.DockPe-43dc6c10.938f270a.js
+          source: '    at https://abs.twimg.com/responsive-web/client-web/shared~loader.Dock~loaders.video.PlayerBase~bundle.TwitterArticles~bundle.ComposeMedia~bundle.DockPe-43dc6c10.938f270a.js:1:31043'
+      type: Storage.LocalStorage
+      location: https://x.com/oldtoons_/status/1920599608071221364

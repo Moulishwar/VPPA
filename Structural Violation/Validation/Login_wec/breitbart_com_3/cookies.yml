@@ -1,0 +1,32 @@
+- name: OptanonConsent
+  value: >-
+    isGpcEnabled=0&datestamp=Wed+Aug+20+2025+15%3A15%3A27+GMT%2B0100+(British+Summer+Time)&version=202408.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=1c4b2cdd-7ed4-41bd-abaf-e26a74c97502&interactionCount=0&isAnonUser=1&landingPath=https%3A%2F%2Fwww.breitbart.com%2Fvideos%2Fv%2FOAGmYWap%2F&groups=C0002%3A0%2CC0001%3A1%2CC0003%3A1%2CC0005%3A0%2CC0004%3A0%2CV2STACK42%3A0
+  domain: breitbart.com
+  path: /
+  expires: 1787235327
+  size: 392
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:15:27.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 22322
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202408.1.0/otBannerSdk.js
+        functionName: _t.setCookie
+        source: '    at _t.setCookie (https://cdn.cookielaw.org/scripttemplates/202408.1.0/otBannerSdk.js:7:22322)'
+      - columnNumber: 20602
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202408.1.0/otBannerSdk.js
+        functionName: _t.writeCookieParam
+        source: '    at _t.writeCookieParam (https://cdn.cookielaw.org/scripttemplates/202408.1.0/otBannerSdk.js:7:20602)'
+    type: Cookie.JS
+    location: https://www.breitbart.com/videos/v/OAGmYWap/
+  firstPartyStorage: false

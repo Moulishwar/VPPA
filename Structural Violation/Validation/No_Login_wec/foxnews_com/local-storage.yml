@@ -1,0 +1,694 @@
+https://www.foxnews.com:
+  ab.storage.sdk_metadata.275a5f1b-9bdf-455f-ba87-81c7b20ce830:
+    value:
+      v:
+        - wcd
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 166
+          lineNumber: 96
+          fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+          functionName: ic.store
+          source: '    at ic.store (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:96:166)'
+        - columnNumber: 99
+          lineNumber: 94
+          fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+          functionName: M
+          source: '    at M (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:94:99)'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com/video/6373849221112
+  ab.storage.requestAttempts.275a5f1b-9bdf-455f-ba87-81c7b20ce830:
+    value:
+      v:
+        d: 1
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 166
+          lineNumber: 96
+          fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+          functionName: ic.store
+          source: '    at ic.store (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:96:166)'
+        - columnNumber: 99
+          lineNumber: 94
+          fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+          functionName: M
+          source: '    at M (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:94:99)'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com/video/6373849221112
+  fxn_cstore__videoIsAuth:
+    value:
+      list:
+        - '6373849221112'
+      auth: []
+      expires: 1755757187310
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 738
+          lineNumber: 2
+          fileName: >-
+            https://static.foxnews.com/static/orion/scripts/core/base/app/utils/localStorage.js
+          functionName: Proto.set
+          source: '    at Proto.set (https://static.foxnews.com/static/orion/scripts/core/base/app/utils/localStorage.js:2:738)'
+        - columnNumber: 836
+          lineNumber: 12
+          fileName: https://static.foxnews.com/static/orion/scripts/core/video/ag.app.js
+          source: '    at https://static.foxnews.com/static/orion/scripts/core/video/ag.app.js:12:836'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com/video/6373849221112
+  ab.storage.deviceId.275a5f1b-9bdf-455f-ba87-81c7b20ce830:
+    value:
+      v: >-
+        g:6c7581e6-620c-96c7-60fa-40dd0fae0f6a|e:undefined|c:1755688796386|l:1755688796386
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 166
+          lineNumber: 96
+          fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+          functionName: ic.store
+          source: '    at ic.store (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:96:166)'
+        - columnNumber: 373
+          lineNumber: 104
+          fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+          functionName: lc.store
+          source: '    at lc.store (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:104:373)'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com/video/6373849221112
+  xid:
+    value: 2dae0635-b79b-4937-a0e6-ae83663b7bed
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 818311
+          lineNumber: 1
+          fileName: https://prod.fennec.atp.fox/js/fennec.js
+          functionName: e.value
+          source: '    at e.value (https://prod.fennec.atp.fox/js/fennec.js:1:818311)'
+        - columnNumber: 818458
+          lineNumber: 1
+          fileName: https://prod.fennec.atp.fox/js/fennec.js
+          functionName: e.value
+          source: '    at e.value (https://prod.fennec.atp.fox/js/fennec.js:1:818458)'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com/video/6373849221112
+  ab.storage.serverConfig.275a5f1b-9bdf-455f-ba87-81c7b20ce830:
+    value:
+      v:
+        s: 5.2.0
+        l: 1754404669
+        e:
+          - Detail Page Default State Screen Viewed
+          - Detail Page Menu Item Screen Viewed
+          - Form Verification Completed
+          - Form Verification Started
+          - Live TV Section Landing Screen Viewed
+          - Marketing Landing Screen Viewed
+          - Settings Section Landing Screen Viewed
+          - Shine_The_Light
+          - Top Level Section Landing Screen Viewed
+          - bbym_600
+        a:
+          - FN_FI_OptOut
+          - FN_PV_W_31_90
+          - FN_PV_W_B_31_90
+          - FN_PV_W_E_31_90
+          - FN_PV_W_G_31_90
+          - FN_PV_W_L_31_90
+          - FN_PV_W_M_31_90
+          - FN_PV_W_Op_31_90
+          - FN_PV_W_Ot_31_90
+          - FN_PV_W_P_31_90
+          - FN_PV_W_Sc_31_90
+          - FN_PV_W_Sp_31_90
+          - FN_PV_W_W_31_90
+          - FoxNews_FI_EmailSignup
+          - IP_State
+          - SES_FBN_soft_bounce
+          - S_State
+          - bucket_w_e
+          - bucket_w_s
+          - favorites_personalities_list
+          - last_watched_genre
+          - most_watched_genre
+          - state
+          - state_abbr
+          - u_log_test
+        p: []
+        m: 21600
+        v: >-
+          BAVrxbTDMhq6QJKIRC6inJl5R1Yj3EyJ_TjVHQx_zU9c2rBdADAx0cInbRtFlfYeHAxQCXJR7eLlB4WtYh6xzXc=
+        c:
+          enabled: true
+        f:
+          enabled: false
+        grl:
+          enabled: true
+          capacity: 30
+          refill_rate: 30
+          endpoint_overrides:
+            content_cards/sync:
+              refill_rate: 10
+              capacity: 5
+            push/redeliver:
+              refill_rate: 180
+              capacity: 1
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 166
+          lineNumber: 96
+          fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+          functionName: ic.store
+          source: '    at ic.store (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:96:166)'
+        - columnNumber: 99
+          lineNumber: 94
+          fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+          functionName: M
+          source: '    at M (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:94:99)'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com/video/6373849221112
+  ab.storage.triggers.ts.275a5f1b-9bdf-455f-ba87-81c7b20ce830:
+    value:
+      v: 1755688796789
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 166
+          lineNumber: 96
+          fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+          functionName: ic.store
+          source: '    at ic.store (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:96:166)'
+        - columnNumber: 99
+          lineNumber: 94
+          fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+          functionName: M
+          source: '    at M (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:94:99)'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com/video/6373849221112
+  ab.storage.session_id_for_cached_metadata.275a5f1b-9bdf-455f-ba87-81c7b20ce830:
+    value:
+      v: 0fc5f836-950e-e4da-000c-5535704c9bca
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 166
+          lineNumber: 96
+          fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+          functionName: ic.store
+          source: '    at ic.store (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:96:166)'
+        - columnNumber: 99
+          lineNumber: 94
+          fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+          functionName: M
+          source: '    at M (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:94:99)'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com/video/6373849221112
+  ab.storage.lastReqToEndpoint.275a5f1b-9bdf-455f-ba87-81c7b20ce830:
+    value:
+      v:
+        d: 1755688796389
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 166
+          lineNumber: 96
+          fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+          functionName: ic.store
+          source: '    at ic.store (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:96:166)'
+        - columnNumber: 99
+          lineNumber: 94
+          fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+          functionName: M
+          source: '    at M (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:94:99)'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com/video/6373849221112
+  EID:
+    value: null
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 9361
+          lineNumber: 36
+          fileName: https://static.foxnews.com/static/isa/core-app.js
+          functionName: o
+          source: '    at o (https://static.foxnews.com/static/isa/core-app.js:36:9361)'
+        - columnNumber: 9722
+          lineNumber: 36
+          fileName: https://static.foxnews.com/static/isa/core-app.js
+          functionName: n.get
+          source: '    at n.get (https://static.foxnews.com/static/isa/core-app.js:36:9722)'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com/video/6373849221112
+  ab.storage.lastSdkReq.275a5f1b-9bdf-455f-ba87-81c7b20ce830:
+    value:
+      v: 1755688796388
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 166
+          lineNumber: 96
+          fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+          functionName: ic.store
+          source: '    at ic.store (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:96:166)'
+        - columnNumber: 99
+          lineNumber: 94
+          fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+          functionName: M
+          source: '    at M (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:94:99)'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com/video/6373849221112
+  boi:
+    value:
+      xid: 2dae0635-b79b-4937-a0e6-ae83663b7bed
+      anon_fpid: 65074b44-a326-477b-9148-8f1268ba9166
+      adobe_ecid: MCMID|18183216779043970755886656896313815625
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 838010
+          lineNumber: 1
+          fileName: https://prod.fennec.atp.fox/js/fennec.js
+          functionName: new e
+          source: '    at new e (https://prod.fennec.atp.fox/js/fennec.js:1:838010)'
+        - columnNumber: 843921
+          lineNumber: 1
+          fileName: https://prod.fennec.atp.fox/js/fennec.js
+          source: '    at https://prod.fennec.atp.fox/js/fennec.js:1:843921'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com/video/6373849221112
+  ab.storage.messagingSessionStart.275a5f1b-9bdf-455f-ba87-81c7b20ce830:
+    value:
+      v: 1755688796373
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 166
+          lineNumber: 96
+          fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+          functionName: ic.store
+          source: '    at ic.store (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:96:166)'
+        - columnNumber: 99
+          lineNumber: 94
+          fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+          functionName: M
+          source: '    at M (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:94:99)'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com/video/6373849221112
+  fxn_cstore__myfox_converted:
+    value: true
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 738
+          lineNumber: 2
+          fileName: >-
+            https://static.foxnews.com/static/orion/scripts/core/base/app/utils/localStorage.js
+          functionName: Proto.set
+          source: '    at Proto.set (https://static.foxnews.com/static/orion/scripts/core/base/app/utils/localStorage.js:2:738)'
+        - columnNumber: 1975
+          lineNumber: 6
+          fileName: https://static.foxnews.com/static/orion/scripts/core/auth/ag.app.js
+          functionName: Helper.setLegacyAuthConverted
+          source: '    at Helper.setLegacyAuthConverted (https://static.foxnews.com/static/orion/scripts/core/auth/ag.app.js:6:1975)'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com/video/6373849221112
+  ab.storage.triggers.275a5f1b-9bdf-455f-ba87-81c7b20ce830:
+    value:
+      v: []
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 166
+          lineNumber: 96
+          fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+          functionName: ic.store
+          source: '    at ic.store (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:96:166)'
+        - columnNumber: 99
+          lineNumber: 94
+          fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+          functionName: M
+          source: '    at M (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:94:99)'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com/video/6373849221112
+  ab.storage.device.275a5f1b-9bdf-455f-ba87-81c7b20ce830:
+    value:
+      v:
+        browser: Unknown Browser
+        browser_version: Unknown Version
+        os_version: Windows
+        resolution: 800x600
+        locale: en-gb
+        time_zone: Europe/London
+        user_agent: >-
+          Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML,like Gecko)
+          Chrome/126.0.6478.126 Safari/537.36
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 166
+          lineNumber: 96
+          fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+          functionName: ic.store
+          source: '    at ic.store (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:96:166)'
+        - columnNumber: 99
+          lineNumber: 94
+          fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+          functionName: M
+          source: '    at M (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:94:99)'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com/video/6373849221112
+  watched:
+    value:
+      value:
+        - '6373849221112'
+      exp: 1755775196102
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 534264
+          lineNumber: 1
+          fileName: https://www.foxnews.com/_wzln/2373794.js
+          functionName: d
+          source: '    at d (https://www.foxnews.com/_wzln/2373794.js:1:534264)'
+        - columnNumber: 534017
+          lineNumber: 1
+          fileName: https://www.foxnews.com/_wzln/2373794.js
+          functionName: o
+          source: '    at o (https://www.foxnews.com/_wzln/2373794.js:1:534017)'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com/video/6373849221112
+  anon_fpid:
+    value: 65074b44-a326-477b-9148-8f1268ba9166
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 95
+          lineNumber: 2
+          fileName: https://static.foxnews.com/static/isa/app/lib/afpid.js
+          functionName: e
+          source: '    at e (https://static.foxnews.com/static/isa/app/lib/afpid.js:2:95)'
+        - columnNumber: 172
+          lineNumber: 2
+          fileName: https://static.foxnews.com/static/isa/app/lib/afpid.js
+          functionName: t
+          source: '    at t (https://static.foxnews.com/static/isa/app/lib/afpid.js:2:172)'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com/video/6373849221112
+  ab.storage.sessionId.275a5f1b-9bdf-455f-ba87-81c7b20ce830:
+    value:
+      v: >-
+        g:0fc5f836-950e-e4da-000c-5535704c9bca|e:1755690596377|c:1755688796373|l:1755688796377
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 166
+          lineNumber: 96
+          fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+          functionName: ic.store
+          source: '    at ic.store (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:96:166)'
+        - columnNumber: 373
+          lineNumber: 104
+          fileName: https://js.appboycdn.com/web-sdk/5.2/braze.min.js
+          functionName: lc.store
+          source: '    at lc.store (https://js.appboycdn.com/web-sdk/5.2/braze.min.js:104:373)'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com/video/6373849221112
+https://my.foxnews.com:
+  _foxid__foxid_anon:
+    value: 2dae0635-b79b-4937-a0e6-ae83663b7bed
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 90914
+          lineNumber: 2
+          fileName: https://my.foxnews.com/v2/scripts/ag.app.js?v=v3.11.0
+          functionName: Proto.set
+          source: '    at Proto.set (https://my.foxnews.com/v2/scripts/ag.app.js?v=v3.11.0:2:90914)'
+        - columnNumber: 21895
+          lineNumber: 2
+          fileName: https://my.foxnews.com/v2/scripts/ag.app.js?v=v3.11.0
+          functionName: Object.store
+          source: '    at Object.store (https://my.foxnews.com/v2/scripts/ag.app.js?v=v3.11.0:2:21895)'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com
+https://static.foxnews.com:
+  storageVersion:
+    value: 2
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 96254
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: new Je
+          source: '    at new Je (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:96254)'
+        - columnNumber: 80498
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.getInstance
+          source: '    at Je.getInstance (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:80498)'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com
+  entitlementToken:
+    value:
+      authenticationToken: []
+      authorizationToken: []
+      userMeta: {}
+      mvpd: null
+      mvpdSelection: unknown
+      canAuthenticate: false
+      preauthorizationCache: []
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 92987
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.saveEntitlementTokenToStorage
+          source: '    at Je.saveEntitlementTokenToStorage (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:92987)'
+        - columnNumber: 90747
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.resetStorage
+          source: '    at Je.resetStorage (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:90747)'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com
+  regCode:
+    value: null
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 94477
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.saveDataToStorage
+          source: '    at Je.saveDataToStorage (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:94477)'
+        - columnNumber: 90678
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.resetStorage
+          source: '    at Je.resetStorage (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:90678)'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com
+  xid:
+    value: 2dae0635-b79b-4937-a0e6-ae83663b7bed
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 818311
+          lineNumber: 1
+          fileName: https://prod.fennec.atp.fox/js/fennec.js
+          functionName: e.value
+          source: '    at e.value (https://prod.fennec.atp.fox/js/fennec.js:1:818311)'
+        - columnNumber: 818458
+          lineNumber: 1
+          fileName: https://prod.fennec.atp.fox/js/fennec.js
+          functionName: e.value
+          source: '    at e.value (https://prod.fennec.atp.fox/js/fennec.js:1:818458)'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com
+  accessToken:
+    value:
+      accessToken: >-
+        eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiIzNDdiMmU4Ni00ZTZmLTRkOGMtOGQ4YS05MDNiZWU0ODU3M2MiLCJuYmYiOjE3NTU2ODg3OTgsImlzcyI6ImF1dGguYWRvYmUuY29tIiwic2NvcGVzIjoiY29uZmlnOmNsaWVudCxkZWNpc2lvbnM6Y2xpZW50LHBsYXRmb3JtOnNzbyxwcm9maWxlOmNsaWVudCx0b2tlbnM6Y2xpZW50IiwiZXhwIjoxNzU1NzEwMzk4LCJpYXQiOjE3NTU2ODg3OTh9.tDztfedxXz0xgn8fhGTCAbEKKufe0QHP8L9ClyFbuKfj7M3xE-fwaOV7F3TSJEo9EK1ULKumpMYpraBvo2AbTvGamBQ8mMEFb4mLMf2476qlbTIZ8XfjHXwciXG4sLV2CEtub5U_d67Rq4dIlny3GtDtiFlsqYwAGuG10xj_C8wE3LyaTPSHyy6Zo0wc9FFKt-zg0fQ6M6DrrGQYlPDX6WS-ZGV_Y5LedtRu-z4XcZ0J6xJt0J1mT7ecXx58beFrsP2NUt4FYjBbRN3eCCsaJf4IkGNMFun3SzH6O3es_VZpJRgOXNwW6SQQJ2fKqboyq4lRt5GyqvEQuJYVc2ianA
+      expiresIn: 21600
+      tokenType: bearer
+      createdAt: 1755688798223
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 94477
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.saveDataToStorage
+          source: '    at Je.saveDataToStorage (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:94477)'
+        - columnNumber: 90633
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.resetStorage
+          source: '    at Je.resetStorage (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:90633)'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com
+  canWrite:
+    value: 'yes'
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 95096
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.isLocalStorageSpaceAvailable
+          source: '    at Je.isLocalStorageSpaceAvailable (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:95096)'
+        - columnNumber: 95859
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: new Je
+          source: '    at new Je (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:95859)'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com
+  applicationRegistration:
+    value:
+      clientId: 347b2e86-4e6f-4d8c-8d8a-903bee48573c
+      clientSecret: cfac7d35-945e-4436-948f-d147b4ed7c4d
+      grantTypes:
+        - client_credentials
+      redirectURI:
+        - https://adobe.com
+      createdAt: 1755688798012
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 94477
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.saveDataToStorage
+          source: '    at Je.saveDataToStorage (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:94477)'
+        - columnNumber: 90576
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.resetStorage
+          source: '    at Je.resetStorage (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:90576)'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com
+  akamai_amp:
+    value:
+      version: 1.0.1
+      volume: 0.5
+      captions:
+        presets:
+          fontFamily:
+            monospacedSerif: '''Courier New'', Courier, ''Nimbus Mono L'', ''Cutive Mono'', monospace'
+            proportionalSerif: >-
+              'Times New Roman', Times, Georgia, Cambria, 'PT Serif Caption',
+              serif
+            monospacedSansSerif: >-
+              'Deja Vu Sans Mono', 'Lucida Console', Monaco, Consolas, 'PT
+              Mono', monospace
+            proportionalSansSerif: >-
+              Roboto, 'Arial Unicode Ms', Arial, Helvetica, Verdana, 'PT Sans
+              Caption', sans-serif
+            casual: '''Comic Sans MS'', Impact, Handlee, fantasy'
+            cursive: >-
+              'Monotype Corsiva', 'URW Chancery L', 'Apple Chancery', 'Dancing
+              Script', cursive
+            smallCapitals: >-
+              'Arial Unicode Ms', Arial, Helvetica, Verdana, 'Marcellus SC',
+              sans-serif; font-variant: small-caps
+          fontSize:
+            smallest: x-small
+            small: small
+            medium: medium
+            large: large
+            largest: x-large
+          iosFontSize:
+            smallest: 62.5%
+            small: 83.333%
+            medium: 100%
+            large: 112.5%
+            largest: 150%
+          edgeType:
+            none: 0px 0px 0px
+            depressed: 0px 1px 0px
+            leftShadow: '-3px 3px 2px'
+            raised: 0px 1px 1px
+            rightShadow: 3px 3px 2px
+            uniform: 0px 0px 4px
+          color:
+            white: rgb(255, 255, 255)
+            yellow: rgb(255, 255, 0)
+            green: rgb(0, 128, 0)
+            cyan: rgb(0, 255, 255)
+            blue: rgb(0, 0, 255)
+            magenta: rgb(255, 0, 255)
+            red: rgb(255, 0, 0)
+            black: rgb(0, 0, 0)
+        visible: false
+        fontFamily: >-
+          Roboto, 'Arial Unicode Ms', Arial, Helvetica, Verdana, 'PT Sans
+          Caption', sans-serif
+        fontSize: medium
+        scroll: popout
+        fontColor: rgba(255, 255, 0, 1)
+        fontOpacity: 100%
+        edgeType: 'text-shadow: 0px 0px 0px'
+        edgeColor: rgba(0, 0, 0, 0)
+        edgeOpacity: 75%
+        backgroundColor: rgba(0, 0, 0, 0)
+        backgroundOpacity: 0%
+        windowColor: rgba(0, 0, 0, 0.5)
+        windowOpacity: 50%
+        styles:
+          window:
+            backgroundColor: rgba(0,0,0,0.5)
+          text:
+            fontFamily: >-
+              Roboto, 'Arial Unicode Ms', Arial, Helvetica, Verdana, 'PT Sans
+              Caption', sans-serif
+            fontSize: medium
+            color: rgba(255,255,0,1)
+            textShadow: 'text-shadow: 0px 0px 0px rgba(0,0,0,0.75)'
+            backgroundColor: rgba(0,0,0,0)
+        size: small
+        track:
+          kind: captions
+          language: en-us
+          enabled: true
+      autoplay: true
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 24
+          lineNumber: 12358
+          fileName: >-
+            https://foxnewsplayer-a.akamaihd.net/player/9.0.23/akamai/amp/core/amp.js?cb=202582079
+          functionName: SettingsController.save
+          source: '    at SettingsController.save (https://foxnewsplayer-a.akamaihd.net/player/9.0.23/akamai/amp/core/amp.js?cb=202582079:12358:24)'
+        - columnNumber: 16
+          lineNumber: 12184
+          fileName: >-
+            https://foxnewsplayer-a.akamaihd.net/player/9.0.23/akamai/amp/core/amp.js?cb=202582079
+          functionName: SettingsController.onRegister
+          source: '    at SettingsController.onRegister (https://foxnewsplayer-a.akamaihd.net/player/9.0.23/akamai/amp/core/amp.js?cb=202582079:12184:16)'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com
+  boi:
+    value:
+      xid: 2dae0635-b79b-4937-a0e6-ae83663b7bed
+      adobe_ecid: MCMID|18183216779043970755886656896313815625
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 838010
+          lineNumber: 1
+          fileName: https://prod.fennec.atp.fox/js/fennec.js
+          functionName: new e
+          source: '    at new e (https://prod.fennec.atp.fox/js/fennec.js:1:838010)'
+        - columnNumber: 843921
+          lineNumber: 1
+          fileName: https://prod.fennec.atp.fox/js/fennec.js
+          source: '    at https://prod.fennec.atp.fox/js/fennec.js:1:843921'
+      type: Storage.LocalStorage
+      location: https://www.foxnews.com

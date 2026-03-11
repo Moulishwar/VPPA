@@ -1,0 +1,216 @@
+- url: >-
+    https://www.youtube.com/api/stats/qoe?fmt=398&afmt=251&cpn=_9ESEVx2ePC0i-Oc&el=detailpage&ns=yt&fexp=v1%2C23986016%2C18628%2C695255%2C14625955%2C11684381%2C53408%2C9105%2C22730%2C2821%2C106030%2C18644%2C14869%2C47210%2C15124%2C65%2C13526%2C391%2C26504%2C9252%2C3479%2C2519%2C9640%2C871%2C23206%2C7466%2C7713%2C2%2C20221%2C19252%2C563%2C11783%2C5391%2C5656%2C2478%2C147%2C1904%2C12017%2C6045%2C64%2C4324%2C2313%2C3083%2C5385%2C5452%2C552%2C11238%2C1725%2C1863%2C3132%2C1097%2C2130%2C1177%2C867%2C1059%2C5584%2C1526%2C1751%2C1786%2C1013%2C1350%2C17%2C2210%2C1192%2C2281%2C5948%2C739%2C3190%2C141%2C523%2C137%2C565%2C598%2C312%2C805%2C1656%2C165%2C2%2C1113%2C886%2C222%2C1065%2C66%2C485%2C3048%2C4780&cl=795142196&seq=1&docid=hiNoTmsrT2s&ei=yeulaP3UL8zYxN8PwcXCYA&event=streamingstats&plid=AAY8zcEYApO4Vxbg&cbr=Chrome&cbrver=126.0.6478.126&c=WEB&cver=2.20250819.01.00&cplayer=UNIPLAYER&cos=X11&cplatform=DESKTOP&vps=0.000:N,0.201:B,0.310:N,0.389:N&cat=streaming,sabr&cmt=0.201:0.000,0.310:0.000,0.389:0.000&afs=0.381:251;CggKA2RyYxIBMQ::i:CAEoAQ&vfs=0.389:398:398::r:CAEoAQ&view=0.389:1206:678&bwm=0.389:824464:0.307&bwe=0.389:655360&bat=0.389:1:1&vis=0.389:0&bh=0.389:0.000&qclc=ChBfOUVTRVZ4MmVQQzBpLU9jEAE
+  query:
+    fmt: 398
+    afmt: 251
+    cpn: _9ESEVx2ePC0i-Oc
+    el: detailpage
+    ns: yt
+    fexp: >-
+      v1,23986016,18628,695255,14625955,11684381,53408,9105,22730,2821,106030,18644,14869,47210,15124,65,13526,391,26504,9252,3479,2519,9640,871,23206,7466,7713,2,20221,19252,563,11783,5391,5656,2478,147,1904,12017,6045,64,4324,2313,3083,5385,5452,552,11238,1725,1863,3132,1097,2130,1177,867,1059,5584,1526,1751,1786,1013,1350,17,2210,1192,2281,5948,739,3190,141,523,137,565,598,312,805,1656,165,2,1113,886,222,1065,66,485,3048,4780
+    cl: 795142196
+    seq: 1
+    docid: hiNoTmsrT2s
+    ei: yeulaP3UL8zYxN8PwcXCYA
+    event: streamingstats
+    plid: AAY8zcEYApO4Vxbg
+    cbr: Chrome
+    cbrver: 126.0.6478.126
+    c: WEB
+    cver: 2.20250819.01.00
+    cplayer: UNIPLAYER
+    cos: X11
+    cplatform: DESKTOP
+    vps: 0.000:N,0.201:B,0.310:N,0.389:N
+    cat: streaming,sabr
+    cmt: 0.201:0.000,0.310:0.000,0.389:0.000
+    afs: 0.381:251;CggKA2RyYxIBMQ::i:CAEoAQ
+    vfs: 0.389:398:398::r:CAEoAQ
+    view: 0.389:1206:678
+    bwm: 0.389:824464:0.307
+    bwe: 0.389:655360
+    bat: 0.389:1:1
+    vis: 0.389:0
+    bh: 0.389:0.000
+    qclc: ChBfOUVTRVZ4MmVQQzBpLU9jEAE
+  filter: '||youtube.com/api/stats/qoe?'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:37:47 GMT
+  stack:
+    - fileName: https://www.youtube.com/watch?v=hiNoTmsrT2s
+      source: >-
+        requested from https://www.youtube.com/watch?v=hiNoTmsrT2s and matched
+        with easyprivacy.txt filter ||youtube.com/api/stats/qoe?
+  occurrances: 4
+- url: >-
+    https://www.youtube.com/api/stats/ads?ver=2&ns=1&event=2&device=1&content_v=hiNoTmsrT2s&el=detailpage&ei=zOulaNj8L-rp6dsP5bzX6Q0&devicever=2.20250819.01.00&bti=9477942&format=15_2_0&break_type=1&conn=0&cpn=PyhSGvvCWhVQK242&lact=2581&m_pos=0&mt=0&p_h=678&p_w=1206&rwt=[RWT]&sdkv=h.3.0.0&slot_pos=0&vis=0&vol=100&wt=1755704272968&ad_cpn=AXned_9_I2cPJg3N&ad_id=%2C702634415717&ad_len=15000&ad_mt=267&ad_sys=YT%3AAdSense-Viral%2CAdSense-Viral&ad_v=P8s0dKgqq-U&aqi=zOulaPnqMvXL9u8P-JfR8Qc&ad_rmp=1&sli=1&slfs=1&loginael=1
+  query:
+    ver: 2
+    ns: 1
+    event: 2
+    device: 1
+    content_v: hiNoTmsrT2s
+    el: detailpage
+    ei: zOulaNj8L-rp6dsP5bzX6Q0
+    devicever: 2.20250819.01.00
+    bti: 9477942
+    format: '15_2_0'
+    break_type: 1
+    conn: 0
+    cpn: PyhSGvvCWhVQK242
+    lact: 2581
+    m_pos: 0
+    mt: 0
+    p_h: 678
+    p_w: 1206
+    rwt: '[RWT]'
+    sdkv: h.3.0.0
+    slot_pos: 0
+    vis: 0
+    vol: 100
+    wt: 1755704272968
+    ad_cpn: AXned_9_I2cPJg3N
+    ad_id: ',702634415717'
+    ad_len: 15000
+    ad_mt: 267
+    ad_sys: YT:AdSense-Viral,AdSense-Viral
+    ad_v: P8s0dKgqq-U
+    aqi: zOulaPnqMvXL9u8P-JfR8Qc
+    ad_rmp: 1
+    sli: 1
+    slfs: 1
+    loginael: 1
+  filter: '||youtube.com/api/stats/ads?'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:37:53 GMT
+  stack:
+    - fileName: https://www.youtube.com/watch?v=hiNoTmsrT2s&themeRefresh=1
+      source: >-
+        requested from
+        https://www.youtube.com/watch?v=hiNoTmsrT2s&themeRefresh=1 and matched
+        with easyprivacy.txt filter ||youtube.com/api/stats/ads?
+  occurrances: 1
+- url: >-
+    https://www.youtube.com/pcs/activeview?xai=AKAOjstXH3hU5qUf0Q_ZRn706StnPwD_3HpQ2TXA1CrKA0ac4v_4c3BmdKWWcS1UQaWdLxxdafr3WP-CXzi-psJ-bu7RF2Z1t9jpvNcLyqV0HMd3t0yRqRhysoITUh42Yo5w1m0fIqZbySJAcGskjh9D-09MznT71SsklsLMFykqIw&sig=Cg0ArKJSzJ6J8gF0oawZEAE&ad_cpn=AXned_9_I2cPJg3N&id=lidarv&acvw=sv%3D968%26v%3D20250817%26cb%3Dyw%26e%3D15%26nas%3D1%26sdk%3Db%26p%3D80,24,758,1230%26tos%3D0,0,0,0,0%26mtos%3D0,0,0,0,0%26amtos%3D0,0,0,0,0%26mcvt%3D0%26ps%3D1680,1083%26scs%3D800,600%26bs%3D1680,927%26vht%3D0%26mut%3D0%26a%3D1%26ft%3D0%26dft%3D0%26at%3D0%26dat%3D0%26as%3D1%26vpt%3D0%26gmm%3D4%26efpf%3D2%26nmt%3D0%26tcm%3D1%26bt%3D0%26pst%3D-1%26dur%3D15000%26vmtime%3D267%26dvs%3D0%26dfvs%3D0%26dvpt%3D0%26is%3D343%26i0%3D343%26ic%3D0%26cs%3D278%26c%3D1%26mc%3D1%26nc%3D1%26mv%3D1%26nv%3D1%26lte%3D1%26ces%26avms%3Dgeo%26qi%3DAagnPYTSMeQeWXDh%26psm%3D1%26psv%3D1%26psfv%3D1%26psa%3D1%26ptlt%3D2707%26pngs%3D9,14,15%26veid%3Dfmd%3A1%26ssb%3D0,0,0,0,0,0,0,0,0,0,0%26co%3D5163707202%26tm%3D0%26tu%3D0&gv=atos%3D0,0,0,0,0%26avt%3D0%26davs%3D0%26dafvs%3D0%26ss%3D1.7%26t%3D1755704272949&avm=1
+  query:
+    xai: >-
+      AKAOjstXH3hU5qUf0Q_ZRn706StnPwD_3HpQ2TXA1CrKA0ac4v_4c3BmdKWWcS1UQaWdLxxdafr3WP-CXzi-psJ-bu7RF2Z1t9jpvNcLyqV0HMd3t0yRqRhysoITUh42Yo5w1m0fIqZbySJAcGskjh9D-09MznT71SsklsLMFykqIw
+    sig: Cg0ArKJSzJ6J8gF0oawZEAE
+    ad_cpn: AXned_9_I2cPJg3N
+    id: lidarv
+    acvw: >-
+      sv=968&v=20250817&cb=yw&e=15&nas=1&sdk=b&p=80,24,758,1230&tos=0,0,0,0,0&mtos=0,0,0,0,0&amtos=0,0,0,0,0&mcvt=0&ps=1680,1083&scs=800,600&bs=1680,927&vht=0&mut=0&a=1&ft=0&dft=0&at=0&dat=0&as=1&vpt=0&gmm=4&efpf=2&nmt=0&tcm=1&bt=0&pst=-1&dur=15000&vmtime=267&dvs=0&dfvs=0&dvpt=0&is=343&i0=343&ic=0&cs=278&c=1&mc=1&nc=1&mv=1&nv=1&lte=1&ces&avms=geo&qi=AagnPYTSMeQeWXDh&psm=1&psv=1&psfv=1&psa=1&ptlt=2707&pngs=9,14,15&veid=fmd:1&ssb=0,0,0,0,0,0,0,0,0,0,0&co=5163707202&tm=0&tu=0
+    gv: atos=0,0,0,0,0&avt=0&davs=0&dafvs=0&ss=1.7&t=1755704272949
+    avm: 1
+  filter: '||youtube.com/pcs/activeview?'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:37:53 GMT
+  stack:
+    - fileName: https://www.youtube.com/watch?v=hiNoTmsrT2s&themeRefresh=1
+      source: >-
+        requested from
+        https://www.youtube.com/watch?v=hiNoTmsrT2s&themeRefresh=1 and matched
+        with easyprivacy.txt filter ||youtube.com/pcs/activeview?
+  occurrances: 2
+- url: >-
+    https://ade.googlesyndication.com/ddm/activity_ext/dc_pubid=2;dc_exteid=10533949628164637571;met=1;ecn1=1;etm1=0;eid1=11;acvw=sv%3D968%26v%3D20250817%26cb%3Dyw%26e%3D0%26nas%3D1%26sdk%3Db%26p%3D80,24,758,1230%26tos%3D0,0,0,0,0%26mtos%3D0,0,0,0,0%26amtos%3D0,0,0,0,0%26mcvt%3D0%26ps%3D1680,1083%26scs%3D800,600%26bs%3D1680,927%26vht%3D0%26mut%3D0%26a%3D1%26ft%3D0%26dft%3D0%26at%3D0%26dat%3D0%26as%3D1%26vpt%3D0%26gmm%3D4%26efpf%3D2%26nmt%3D0%26tcm%3D1%26bt%3D0%26pst%3D-1%26dur%3D15000%26vmtime%3D267%26dvs%3D0%26dfvs%3D0%26dvpt%3D0%26is%3D343%26i0%3D343%26ic%3D278%26cs%3D278%26c%3D1%26mc%3D1%26nc%3D1%26mv%3D1%26nv%3D1%26lte%3D1%26ces%26avms%3Dgeo%26qi%3DAagnPYTSMeQeWXDh%26psm%3D1%26psv%3D1%26psfv%3D1%26psa%3D1%26ptlt%3D2706%26pngs%3D9,14,15%26veid%3Dfmd%3A1%26ssb%3D0,0,0,0,0,0,0,0,0,0,0%26co%3D5163707201%26tm%3D0%26tu%3D0;gv=atos%3D0,0,0,0,0%26avt%3D0%26davs%3D0%26dafvs%3D0%26ss%3D1.7%26t%3D1755704272949;dc_eps=AHas8cCE9-kNTqSHJFiJ7qalFeHvfHQO0XHFyYuRuqCsaKvkuCaNlnsm8edMOTGNDD7AgOnL0v0LgnqpUZQjpw?
+  query: null
+  filter: '||ade.googlesyndication.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:37:53 GMT
+  stack:
+    - fileName: https://www.youtube.com/watch?v=hiNoTmsrT2s&themeRefresh=1
+      source: >-
+        requested from
+        https://www.youtube.com/watch?v=hiNoTmsrT2s&themeRefresh=1 and matched
+        with easyprivacy.txt filter ||ade.googlesyndication.com^
+  occurrances: 1
+- url: >-
+    https://www.youtube.com/ptracking?html5=1&video_id=P8s0dKgqq-U&cpn=AXned_9_I2cPJg3N&ei=zeulaLjkBurp6dsP5bzX6Q0&ptk=youtube_host&ptchn=youtube_host&pltype=adhost&content_v=hiNoTmsrT2s
+  query:
+    html5: 1
+    video_id: P8s0dKgqq-U
+    cpn: AXned_9_I2cPJg3N
+    ei: zeulaLjkBurp6dsP5bzX6Q0
+    ptk: youtube_host
+    ptchn: youtube_host
+    pltype: adhost
+    content_v: hiNoTmsrT2s
+  filter: '||youtube.com/ptracking?'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:37:53 GMT
+  stack:
+    - fileName: https://www.youtube.com/watch?v=hiNoTmsrT2s&themeRefresh=1
+      source: >-
+        requested from
+        https://www.youtube.com/watch?v=hiNoTmsrT2s&themeRefresh=1 and matched
+        with easyprivacy.txt filter ||youtube.com/ptracking?
+  occurrances: 1
+- url: https://www.youtube.com/generate_204?E2gEdQ
+  query:
+    E2gEdQ: null
+  filter: /generate_204?$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:37:53 GMT
+  stack:
+    - fileName: https://www.youtube.com/watch?v=hiNoTmsrT2s&themeRefresh=1
+      source: >-
+        requested from
+        https://www.youtube.com/watch?v=hiNoTmsrT2s&themeRefresh=1 and matched
+        with easyprivacy.txt filter /generate_204?$image
+  occurrances: 1
+- url: https://tpc.googlesyndication.com/generate_204?iJDSAA
+  query:
+    iJDSAA: null
+  filter: /generate_204?$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:37:53 GMT
+  stack:
+    - fileName: https://tpc.googlesyndication.com/sodar/5k7CCto5.html
+      source: >-
+        requested from https://tpc.googlesyndication.com/sodar/5k7CCto5.html and
+        matched with easyprivacy.txt filter /generate_204?$image
+  occurrances: 1
+- url: >-
+    https://pagead2.googlesyndication.com/pagead/gen_204?id=sodar&v=32&t=2&li=v_h.3.0.0.0&bgai=BbVODzOulaPnqMvXL9u8P-JfR8QcAAAAAOAE&bg=!OzilOHfNAAZ_cPrpX3A7ADQBe5WfOHG9KXso5iMwOwcsBLEs5NV605TmaL3UIHp5rPBZ7Yy0V1w5RS5jdGf9Zhdly2fkAgAAAOtSAAAALmgBB34ALVk-EeOStURqWfCx8-J3pklvKJ8f14xg_wEAn7pU3LBR-wYsIFxj77tEUEzutAoBTL-GuYXsQOJyfszfOLswY07wfA_f0qdDhLZhYLg1gCF6rgeziziXvUAu3XSsUEj0fGgFEz6HvJwSyF0wE11X1VV0jKUBrCs7mcfuI6KFOgtKdSi56pp8YsSNiGFvDUhU8LVhQ5wi1L0TNdX6RKpI3TG9YsOZ0ck0C0K6A5zlWP5KyyUxyfDkjfoqkcQaIWHYXJ0U-3sga3YdsnuUAwkf4Xr3ZMMx2iHyuWCQtaNy0LQwe92buBhKIR1svc-2H_MUibdmj5Rh9y8GpYfTcj2WPVRVgrc3BKKPgsMqlRAwQ6NegrJdRed8F9sE0MRIijrInLe8JAez0QHLfDd1DGBwMgZ8Fcu121MvybtzCQYy8DRjO5z0E5OS68olFTSgzC_mWbAoRU1PUS2r1Fm7qL_JHMQb3zJgx44x361Z3OoqIkgOFWXAl-YJpAXKoZO-mQHuHFjQRQ-_K3IorDfyCR_f0muVA85VK11_0Uv0bYdaDh46svAOrt0IH-4cv_namQ-LN__CPnDvCia2VTKJtBaR1QKSXCeV92dIfw-kjuajTAQ2a9Lq3euk2TSfHsv1x6brGox0t68NxZe2B4Djlao_uc_xni7Qt6O7yM0OsRoy0zlEcLFX958Ez2Sp4NGAM1Xe9A3JVoN4JyNK_NrbLecqptU7a4QIQubl1csz7ua11KxKqitPcaxiwo77iWEHZObTsjYAn4-4SYopeNGGD_nsUs3THDJ55dJAiX5ke_18RDDKlhAB3PI1F8hBs8voyN_nnMH5dNVCMPUR3QrRGuXBY1Gkee548-D8Sgpr_10BGYCMsEWeFhxD_EZEyTlaVya6sz7zWnvljkCaTJmU6PrpOeu-h6heX7Qz5rsA8jIrIKj0dUb2MZGWJG7m47N5Wp8aTLRK5TmQYpVf0DrnQ7i84x_CdF3RgQasMfEwI3f09YeuONCxYGaucLVNhxLakPE2SYPmLXoe9BjSTJPPNN4V9hfhj-2IZe9-VXsRkJgSA3Ad5m7NtkJbm-tyg1Tsujz2gGLzg_zXmm1UsRYIG2A3Qf1y03TPCLBv0KP3xdXwK8Jqn-i4BHpOwXpYL8UFltdDUvb3lWLu4bAUjP7rKeo
+  query:
+    id: sodar
+    v: 32
+    t: 2
+    li: v_h.3.0.0.0
+    bgai: BbVODzOulaPnqMvXL9u8P-JfR8QcAAAAAOAE
+    bg: >-
+      !OzilOHfNAAZ_cPrpX3A7ADQBe5WfOHG9KXso5iMwOwcsBLEs5NV605TmaL3UIHp5rPBZ7Yy0V1w5RS5jdGf9Zhdly2fkAgAAAOtSAAAALmgBB34ALVk-EeOStURqWfCx8-J3pklvKJ8f14xg_wEAn7pU3LBR-wYsIFxj77tEUEzutAoBTL-GuYXsQOJyfszfOLswY07wfA_f0qdDhLZhYLg1gCF6rgeziziXvUAu3XSsUEj0fGgFEz6HvJwSyF0wE11X1VV0jKUBrCs7mcfuI6KFOgtKdSi56pp8YsSNiGFvDUhU8LVhQ5wi1L0TNdX6RKpI3TG9YsOZ0ck0C0K6A5zlWP5KyyUxyfDkjfoqkcQaIWHYXJ0U-3sga3YdsnuUAwkf4Xr3ZMMx2iHyuWCQtaNy0LQwe92buBhKIR1svc-2H_MUibdmj5Rh9y8GpYfTcj2WPVRVgrc3BKKPgsMqlRAwQ6NegrJdRed8F9sE0MRIijrInLe8JAez0QHLfDd1DGBwMgZ8Fcu121MvybtzCQYy8DRjO5z0E5OS68olFTSgzC_mWbAoRU1PUS2r1Fm7qL_JHMQb3zJgx44x361Z3OoqIkgOFWXAl-YJpAXKoZO-mQHuHFjQRQ-_K3IorDfyCR_f0muVA85VK11_0Uv0bYdaDh46svAOrt0IH-4cv_namQ-LN__CPnDvCia2VTKJtBaR1QKSXCeV92dIfw-kjuajTAQ2a9Lq3euk2TSfHsv1x6brGox0t68NxZe2B4Djlao_uc_xni7Qt6O7yM0OsRoy0zlEcLFX958Ez2Sp4NGAM1Xe9A3JVoN4JyNK_NrbLecqptU7a4QIQubl1csz7ua11KxKqitPcaxiwo77iWEHZObTsjYAn4-4SYopeNGGD_nsUs3THDJ55dJAiX5ke_18RDDKlhAB3PI1F8hBs8voyN_nnMH5dNVCMPUR3QrRGuXBY1Gkee548-D8Sgpr_10BGYCMsEWeFhxD_EZEyTlaVya6sz7zWnvljkCaTJmU6PrpOeu-h6heX7Qz5rsA8jIrIKj0dUb2MZGWJG7m47N5Wp8aTLRK5TmQYpVf0DrnQ7i84x_CdF3RgQasMfEwI3f09YeuONCxYGaucLVNhxLakPE2SYPmLXoe9BjSTJPPNN4V9hfhj-2IZe9-VXsRkJgSA3Ad5m7NtkJbm-tyg1Tsujz2gGLzg_zXmm1UsRYIG2A3Qf1y03TPCLBv0KP3xdXwK8Jqn-i4BHpOwXpYL8UFltdDUvb3lWLu4bAUjP7rKeo
+  filter: /gen_204?$image,other,ping,script
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:37:53 GMT
+  stack:
+    - fileName: https://tpc.googlesyndication.com/sodar/5k7CCto5.html
+      source: >-
+        requested from https://tpc.googlesyndication.com/sodar/5k7CCto5.html and
+        matched with easyprivacy.txt filter /gen_204?$image,other,ping,script
+  occurrances: 1
+- url: >-
+    https://ade.googlesyndication.com/ddm/activity_ext/dc_pubid=2;dc_exteid=10533949628164637571;met=1;ecn1=1;etm1=0;eid1=15;acvw=sv%3D968%26v%3D20250817%26cb%3Dyw%26e%3D6%26nas%3D1%26sdk%3Db%26p%3D80,24,758,1230%26tos%3D2351,0,0,0,0%26mtos%3D2351,2351,2351,2351,2351%26amtos%3D2351,0,0,0,0%26mcvt%3D2351%26ps%3D1680,1298%26scs%3D800,600%26bs%3D1680,927%26vht%3D0%26mut%3D0%26a%3D1%26ft%3D0%26dft%3D0%26at%3D2351%26dat%3D0%26as%3D1%26vpt%3D2351%26gmm%3D4%26efpf%3D2%26nmt%3D0%26tcm%3D1%26bt%3D4%26pst%3D237%26dur%3D15000%26vmtime%3D2797%26dtos%3D0%26dtoss%3D2%26dvs%3D0%26dfvs%3D0%26dvpt%3D0%26is%3D343%26i0%3D343%26ic%3D0%26cs%3D16778583%26c%3D1%26mc%3D1%26nc%3D1%26mv%3D1%26nv%3D1%26lte%3D1%26ces%26avms%3Dgeo%26qi%3DAagnPYTSMeQeWXDh%26psm%3D7%26psv%3D7%26psfv%3D7%26psa%3D7%26ptlt%3D5060%26pngs%3D9s,14,15s%26veid%3Dfmd%3A1%26ssb%3D2351,0,0,0,0,0,0,0,0,0,0%26co%3D5163707204%26tm%3D2351%26tu%3D0;gv=atos%3D2351,2351,2351,2351,2351%26avt%3D2351%26davs%3D0%26dafvs%3D0%26dav%3D0%26ss%3D1.7%26t%3D1755704272949;dc_eps=AHas8cCE9-kNTqSHJFiJ7qalFeHvfHQO0XHFyYuRuqCsaKvkuCaNlnsm8edMOTGNDD7AgOnL0v0LgnqpUZQjpw?
+  query: null
+  filter: '||ade.googlesyndication.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:37:55 GMT
+  stack:
+    - fileName: https://www.youtube.com/watch?v=hiNoTmsrT2s
+      source: >-
+        requested from https://www.youtube.com/watch?v=hiNoTmsrT2s and matched
+        with easyprivacy.txt filter ||ade.googlesyndication.com^
+  occurrances: 1
+- url: https://www.youtube.com/youtubei/v1/log_event?alt=json
+  query:
+    alt: json
+  filter: '||youtube.com/youtubei/v1/log_event?'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:37:56 GMT
+  stack:
+    - fileName: https://www.youtube.com/watch?v=hiNoTmsrT2s
+      source: >-
+        requested from https://www.youtube.com/watch?v=hiNoTmsrT2s and matched
+        with easyprivacy.txt filter ||youtube.com/youtubei/v1/log_event?
+  occurrances: 1

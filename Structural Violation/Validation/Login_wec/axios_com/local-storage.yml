@@ -1,0 +1,2316 @@
+https://www.axios.com:
+  ajs_anonymous_id:
+    value: 0bba1199-39a7-4342-97a0-4835d0df1630
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 66382
+          lineNumber: 1
+          fileName: >-
+            https://cdn.segment.com/analytics.js/v1/8Bxs8EXrN1KTMOhB35ZOEpUnhj4sUE6N/analytics.min.js
+          functionName: t.set
+          source: '    at t.set (https://cdn.segment.com/analytics.js/v1/8Bxs8EXrN1KTMOhB35ZOEpUnhj4sUE6N/analytics.min.js:1:66382)'
+        - columnNumber: 62654
+          lineNumber: 1
+          fileName: >-
+            https://cdn.segment.com/analytics.js/v1/8Bxs8EXrN1KTMOhB35ZOEpUnhj4sUE6N/analytics.min.js
+          source: '    at https://cdn.segment.com/analytics.js/v1/8Bxs8EXrN1KTMOhB35ZOEpUnhj4sUE6N/analytics.min.js:1:62654'
+      type: Storage.LocalStorage
+      location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  ab.storage.triggers.959814dc-b86e-4d59-84fb-f76571921b95:
+    value:
+      v:
+        - i: 633f36b8bebac95322af79fa
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: requestDma
+                      t: string
+                      c: 10
+                      v: >-
+                        524|635|506|517|602|535|623|751|679|505|618|528|613|659|670|504|753|560|556|770|807|819|539|641|510|622|820
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: product
+                      t: string
+                      c: 10
+                      v: core
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: >-
+                        utm_medium=email|facebook-keywee|display-pd|social-pd|search-pd
+          s: '2022-09-26T19:30:00.000Z'
+          e: null
+          p: 2000057000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjMzZjM2YjhiZWJhYzk1MzIyYWY3OWZhXyRfbXY9NjMzZjM2YjhiZWJhYzk1MzIyYWY3OWVhJnBpPWNtcA==
+          d: 0
+          r: 172800
+          tm: 30000
+          ld: null
+        - i: 635962a5bb79b160e5cf5141
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: requestDma
+                      t: string
+                      c: 10
+                      v: '511'
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story|homepage
+                  - - k: product
+                      t: string
+                      c: 10
+                      v: local
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: utm_medium=email|display-pd|search-pd
+                    - k: url
+                      t: string
+                      c: 17
+                      v: utm_source=facebook-keywee
+          s: '2022-09-26T19:30:00.000Z'
+          e: null
+          p: 2000064000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjM1OTYyYTViYjc5YjE2MGU1Y2Y1MTQxXyRfbXY9NjQxMGQ4NjljYTc4NjYwMDRmZTllYmQ2JnBpPWNtcA==
+          d: 0
+          r: 604800
+          tm: 30000
+          ld: null
+        - i: 63d841e07cdd75004c9ac269
+          c:
+            - t: custom_event
+              d: load-local-hp-slot1
+          s: '2023-01-30T21:15:00.000Z'
+          e: null
+          p: 2000080000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjNkODQxZTA3Y2RkNzUwMDRjOWFjMjY5XyRfbXY9NjNkODQxZTA3Y2RkNzUwMDRjOWFjMjU2JnBpPWNtcA==
+          d: 0
+          r: 0
+          tm: 30000
+          ld: null
+        - i: 63d84b36fe6fab004d81ba4c
+          c:
+            - t: custom_event
+              d: load-local-hp-slot3
+          s: '2023-01-30T21:15:00.000Z'
+          e: null
+          p: 2000088000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjNkODRiMzZmZTZmYWIwMDRkODFiYTRjXyRfbXY9NjNkODRiMzZmZTZmYWIwMDRkODFiYTM5JnBpPWNtcA==
+          d: 0
+          r: 0
+          tm: 30000
+          ld: null
+        - i: 63d975b1967f54004bfccc36
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: requestDma
+                      t: string
+                      c: 10
+                      v: >-
+                        524|635|506|517|602|535|623|751|679|505|618|528|613|659|670|504|753|560|556|770|807|819|539|641|510
+                  - - k: subProduct
+                      t: string
+                      c: 10
+                      v: denver|washington-dc|twin-cities|chicago|tampa-bay
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: homepage
+                  - - k: product
+                      t: string
+                      c: 10
+                      v: local
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: >-
+                        utm_medium=email|facebook-keywee|display-pd|social-pd|search-pd
+          s: '2022-09-26T19:30:00.000Z'
+          e: null
+          p: 2000061000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjNkOTc1YjE5NjdmNTQwMDRiZmNjYzM2XyRfbXY9NjNkOTc1YjE5NjdmNTQwMDRiZmNjYzIwJnBpPWNtcA==
+          d: 0
+          r: 172800
+          tm: 30000
+          ld: null
+        - i: 6481fdcf38949e005aaac7e4
+          c:
+            - t: custom_event
+              d: load-local-topic-slot
+          s: '2023-06-08T18:15:00.000Z'
+          e: null
+          p: 2000086000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjQ4MWZkY2YzODk0OWUwMDVhYWFjN2U0XyRfbXY9NjQ4MWZkY2YzODk0OWUwMDVhYWFjN2QzJnBpPWNtcA==
+          d: 0
+          r: 0
+          tm: 30000
+          ld: null
+        - i: 65cbaeae8a1491004cd100b1
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '807'
+                    - k: requestDma
+                      t: string
+                      c: 1
+                      v: '862'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/san-francisco
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000160000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVjYmFlYWU4YTE0OTEwMDRjZDEwMGIxXyRfbXY9NjY2NzU3MDRmYWE5OWMwMDVhODYwMjRlJnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667dbcafdbcff5005be632cc/original.png?1719516335
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65cc3480f6395b00579f86a6
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '807'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: local/san-francisco
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 1000010000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVjYzM0ODBmNjM5NWIwMDU3OWY4NmE2XyRfbXY9NjY4MmVjZDljMGJlZmMwMDY1MjRlNGVmJnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/6682dabafe9b100059f835b8/original.png?1719851706
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65d54d86b453ff004d178b97
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '613'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: local/twin-cities
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 1000011000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVkNTRkODZiNDUzZmYwMDRkMTc4Yjk3XyRfbXY9NjY4MmVkZGE2OTc1MjUwMDU5ZDJjMTViJnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/6682dabafe9b100059f835b8/original.png?1719851706
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65e621879be579004d0ef70a
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '618'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/houston
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000187000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVlNjIxODc5YmU1NzkwMDRkMGVmNzBhXyRfbXY9NjY2NzU0YTRjOTRjMGUwMDY0NjUyM2I3JnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667dbcafdbcff5005be632cc/original.png?1719516335
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f082d4eca8a8004d85f01e
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '602'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/chicago
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 1000012000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmMDgyZDRlY2E4YTgwMDRkODVmMDFlXyRfbXY9NjY4MmU4YThlNTIxMzgwMDVhNGU0ZDg1JnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/6682d85a412564005aa67a30/original.png?1719851095
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f084809aba4c004b0668bb
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                    - k: url
+                      t: string
+                      c: 17
+                      v: /membership
+                  - - k: url
+                      t: string
+                      c: 10
+                      v: /local/washington-dc/
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 1000013000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmMDg0ODA5YWJhNGMwMDRiMDY2OGJiXyRfbXY9NjY4MmVlYjdmNzM0NDEwMDU5YjRiNjE5JnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/6682dabafe9b100059f835b8/original.png?1719851706
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f085632bb86e004c025764
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                    - k: url
+                      t: string
+                      c: 17
+                      v: /membership
+                  - - k: url
+                      t: string
+                      c: 10
+                      v: /local/dallas
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 1000016000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmMDg1NjMyYmI4NmUwMDRjMDI1NzY0XyRfbXY9NjY4MmU0ZTVkZDNkYWUwMDVhYThmOGU5JnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/6682dabafe9b100059f835b8/original.png?1719851706
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f0912bf491f7004d10f556
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '517'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/charlotte
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 1000014000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmMDkxMmJmNDkxZjcwMDRkMTBmNTU2XyRfbXY9NjY4MmU3NzBjMGVhM2MwMDVhOTEyMDVlJnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/6682dabafe9b100059f835b8/original.png?1719851706
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f1eb22db9b6c004c1f4985
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '602'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/chicago
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000188000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmMWViMjJkYjliNmMwMDRjMWY0OTg1XyRfbXY9NjY2NzJjNjJhNzdkMzkwMDVhODllNmEyJnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667dbcafdbcff5005be632cc/original.png?1719516335
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f1ec61898a5d004d049c82
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '751'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/denver
+                    - k: requestDma
+                      t: string
+                      c: 1
+                      v: '752'
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000190000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmMWVjNjE4OThhNWQwMDRkMDQ5YzgyXyRfbXY9NjY3ZWNjM2NlZTJjMDgwMDY1OGZmZmFjJnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667dbdfee30ea2005b4f9ce6/original.png?1719516670
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f1ef8fecefab0057923319
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '511'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/washington-dc
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000189000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmMWVmOGZlY2VmYWIwMDU3OTIzMzE5XyRfbXY9NjY2NzU3YjZjZjgzY2YwMDVhZDljMmI5JnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667dbcafdbcff5005be632cc/original.png?1719516335
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f1f348228cc6004e1c3888
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '506'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/boston
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000161000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmMWYzNDgyMjhjYzYwMDRlMWMzODg4XyRfbXY9NjY2NzUyZWYyYTUxODUwMDVhNjFmNjZjJnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667dbcafdbcff5005be632cc/original.png?1719516335
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f33e2527024f004c089002
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '517'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/charlotte
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000186000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmMzNlMjUyNzAyNGYwMDRjMDg5MDAyXyRfbXY9NjY2NzUzMDlhZGNhM2YwMDU5NTUxNjdmJnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667dbcafdbcff5005be632cc/original.png?1719516335
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f33f80961396004c25cbb6
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '524'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/atlanta
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000162000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmMzNmODA5NjEzOTYwMDRjMjVjYmI2XyRfbXY9NjY1ZTIzODE3YjgyNTUwMDViYTMwZmY0JnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667db0779594c7005985051e/original.png?1719513207
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f357cb2439d1004c957341
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '635'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/austin
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000163000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmMzU3Y2IyNDM5ZDEwMDRjOTU3MzQxXyRfbXY9NjY3ZWQzMGU4NzQ4MzYwMDViY2VmMWVjJnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667dbdfee30ea2005b4f9ce6/original.png?1719516670
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f36a382939f9004d16fd58
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '510'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/cleveland
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000164000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmMzZhMzgyOTM5ZjkwMDRkMTZmZDU4XyRfbXY9NjY2NzUzMzc1MmZhYWYwMDU5ZjhlODJjJnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667dbcafdbcff5005be632cc/original.png?1719516335
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f39eb03c0974004d4b4caf
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '535'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/columbus
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000165000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmMzllYjAzYzA5NzQwMDRkNGI0Y2FmXyRfbXY9NjY3ZWM5NGQ2ZTlhYWYwMDVhZDA2N2E2JnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667dbdfee30ea2005b4f9ce6/original.png?1719516670
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f47ee1cbc935004d7d599c
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '623'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/dallas
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000166000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmNDdlZTFjYmM5MzUwMDRkN2Q1OTljXyRfbXY9NjY3ZWNhNTdmYzI0ZmEwMDViOTQ5N2MzJnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667dbdfee30ea2005b4f9ce6/original.png?1719516670
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f480c47447cd004c338c2e
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '679'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/des-moines
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000180000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmNDgwYzQ3NDQ3Y2QwMDRjMzM4YzJlXyRfbXY9NjY3ZWNjNTg0MmUzODMwMDVhNWRjMWFhJnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667dbdfee30ea2005b4f9ce6/original.png?1719516670
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f48134ccd894004d088e7b
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '825'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/san-diego
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000181000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmNDgxMzRjY2Q4OTQwMDRkMDg4ZTdiXyRfbXY9NjY3ZWNlZmNhYjE5MWEwMDVhMjI2YTBlJnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667dbdfee30ea2005b4f9ce6/original.png?1719516670
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f481e1a0b3fe004cfe765c
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '641'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/san-antonio
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000182000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmNDgxZTFhMGIzZmUwMDRjZmU3NjVjXyRfbXY9NjY3ZWNlZTllYTMyNGIwMDY2ZmRjMGRkJnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667dbdfee30ea2005b4f9ce6/original.png?1719516670
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f482467de43c004b946ab2
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '539'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/tampa-bay
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000183000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmNDgyNDY3ZGU0M2MwMDRiOTQ2YWIyXyRfbXY9NjY2NzU3NDBkOGNkZWQwMDVhNjFhMzFhJnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667dbcafdbcff5005be632cc/original.png?1719516335
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f482af467ad3004d204844
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '622'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/new-orleans
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000184000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmNDgyYWY0NjdhZDMwMDRkMjA0ODQ0XyRfbXY9NjY2NzU1YWFlNzNlMjgwMDU5ZWM1YTdmJnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667dbcafdbcff5005be632cc/original.png?1719516335
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f4831a0434f8004cdbf7a8
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '693'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/nw-arkansas
+                    - k: requestDma
+                      t: string
+                      c: 1
+                      v: '670'
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000185000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmNDgzMWEwNDM0ZjgwMDRjZGJmN2E4XyRfbXY9NjY3ZWNlNGVhYTZkNjQwMDZmMjU2ZmIwJnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667dbdfee30ea2005b4f9ce6/original.png?1719516670
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f483b69a4cd700584d9576
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '505'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/detroit
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000167000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmNDgzYjY5YTRjZDcwMDU4NGQ5NTc2XyRfbXY9NjY3ZWNjYjg2YzA3NGIwMDVhZGE4ZGY3JnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667dbdfee30ea2005b4f9ce6/original.png?1719516670
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f484057046e8004e03444b
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '528'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/miami
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000168000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmNDg0MDU3MDQ2ZTgwMDRlMDM0NDRiXyRfbXY9NjY3ZWNkOGM4NzQ4MzYwMDViY2VlNTc1JnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667dbdfee30ea2005b4f9ce6/original.png?1719516670
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f4845245cbc8004cf536c8
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '527'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/indianapolis
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000169000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmNDg0NTI0NWNiYzgwMDRjZjUzNmM4XyRfbXY9NjY3ZWNkNTgzNjFkZTEwMDVhZjZmY2IyJnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667dbdfee30ea2005b4f9ce6/original.png?1719516670
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f484bf2e5f25004d5efc9e
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '659'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/nashville
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000170000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmNDg0YmYyZTVmMjUwMDRkNWVmYzllXyRfbXY9NjY2NzU1NzJhZGNhM2YwMDY0NTQ5Njc1JnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667dbcafdbcff5005be632cc/original.png?1719516335
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f4851ce29898004e08e2f8
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '613'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/twin-cities
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000171000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmNDg1MWNlMjk4OTgwMDRlMDhlMmY4XyRfbXY9NjY3ZWNmNjY3N2VjZjMwMDViMzBjNmI0JnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667dbdfee30ea2005b4f9ce6/original.png?1719516670
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f48591cd9171004c8c9a37
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '820'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/portland
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000172000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmNDg1OTFjZDkxNzEwMDRjOGM5YTM3XyRfbXY9NjY3ZWNlYTEyZDYxMzkwMDViYjliOTg4JnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667dbdfee30ea2005b4f9ce6/original.png?1719516670
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f485f47046e8005701db5d
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '504'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/philadelphia
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000173000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmNDg1ZjQ3MDQ2ZTgwMDU3MDFkYjVkXyRfbXY9NjY3ZWNlNzFmMGU4YTMwMDY1NmRiYjFmJnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667dbdfee30ea2005b4f9ce6/original.png?1719516670
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f4866a467ad3004d204f43
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '753'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/phoenix
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000174000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmNDg2NmE0NjdhZDMwMDRkMjA0ZjQzXyRfbXY9NjY2NzU2MjI3NjRhNTYwMDU5Y2E1MDc0JnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667dbcafdbcff5005be632cc/original.png?1719516335
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f486c325be0d004c165211
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '819'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/seattle
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000175000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmNDg2YzMyNWJlMGQwMDRjMTY1MjExXyRfbXY9NjY2NzU3MWIzZjM1ZjMwMDU5ODgxMzI3JnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667dbcafdbcff5005be632cc/original.png?1719516335
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f4875f0f4228004ca834dd
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '770'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/salt-lake-city
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000176000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmNDg3NWYwZjQyMjgwMDRjYTgzNGRkXyRfbXY9NjY3ZWNlZDdhYTZkNjQwMDVhMjU4MzJjJnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667dbdfee30ea2005b4f9ce6/original.png?1719516670
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f487de087eef004c39d4c5
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '560'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/raleigh
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000178000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmNDg3ZGUwODdlZWYwMDRjMzlkNGM1XyRfbXY9NjY3ZWNlYjQ0MmUzODMwMDVhNWRjNjRkJnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/667dbdfee30ea2005b4f9ce6/original.png?1719516670
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f4883d6f4259004e5d9e0a
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '556'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/richmond
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 2000179000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmNDg4M2Q2ZjQyNTkwMDRlNWQ5ZTBhXyRfbXY9NjY3ZWNlYzZkZDkwZWIwMDU5M2Y0ODJjJnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/6663170f4d1515005ac6baa7/original.png?1717769998
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 65f4930a7b6b41004d946524
+          c:
+            - t: custom_event
+              d: load-nl-archive-cta
+          s: '2024-03-15T18:25:00.000Z'
+          e: null
+          p: 2000196000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjVmNDkzMGE3YjZiNDEwMDRkOTQ2NTI0XyRfbXY9NjVmNDkzMGE3YjZiNDEwMDRkOTQ2NTJiJnBpPWNtcA==
+          d: 0
+          r: 0
+          tm: 30000
+          ld: null
+        - i: 665a0e78589230005b11f75c
+          c:
+            - t: custom_event
+              d: load-local-hp-slot2
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: url
+                      t: string
+                      c: 10
+                      v: /local/chicago
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/austin
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/houston
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/dallas
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/san-antonio
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/charlotte
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/raleigh
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/washington-dc
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/san-francisco
+          s: '2023-01-30T21:15:00.000Z'
+          e: null
+          p: 2000091000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjY1YTBlNzg1ODkyMzAwMDViMTFmNzVjXyRfbXY9NjY1YTBlNzg1ODkyMzAwMDViMTFmNzRkJnBpPWNtcA==
+          d: 0
+          r: 0
+          tm: 30000
+          ld: null
+        - i: 667db22f6c017c00635f7a46
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 10
+                      v: story
+                  - - k: url
+                      t: string
+                      c: 17
+                      v: /pro
+                  - - k: requestDma
+                      t: string
+                      c: 1
+                      v: '560'
+                    - k: url
+                      t: string
+                      c: 10
+                      v: /local/raleigh
+          s: '2022-11-08T15:00:00.000Z'
+          e: null
+          p: 1000015000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjY3ZGIyMmY2YzAxN2MwMDYzNWY3YTQ2XyRfbXY9NjY4MmViYmNlMDVhMTgwMDU5MDRiMmYzJnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/6682d85a412564005aa67a30/original.png?1719851095
+          d: 10
+          r: 2592000
+          tm: 40000
+          ld: null
+        - i: 66bfb47b635bbf00635c68b5
+          c:
+            - t: custom_event
+              d: load-core-hp-slot2
+          s: '2024-08-16T19:05:00.000Z'
+          e: null
+          p: 2000201000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjZiZmI0N2I2MzViYmYwMDYzNWM2OGI1XyRfbXY9NjZiZmI0N2I2MzViYmYwMDYzNWM2OGI3JnBpPWNtcA==
+          d: 0
+          r: 0
+          tm: 30000
+          ld: null
+        - i: 66bfbae9c91d3100653cfd4e
+          c:
+            - t: custom_event
+              d: load-core-top-table
+          s: '2024-08-16T20:40:00.000Z'
+          e: null
+          p: 2000203000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjZiZmJhZTljOTFkMzEwMDY1M2NmZDRlXyRfbXY9NjdkYWRjY2Q1YTQ5ZjMwMDY2NDgzNjgxJnBpPWNtcA==
+          d: 0
+          r: 0
+          tm: 30000
+          ld: null
+        - i: 66db3d792df71d0063bc3410
+          c:
+            - t: custom_event
+              d: load-core-hp-slot1
+          s: '2024-09-05T20:30:00.000Z'
+          e: null
+          p: 2000216000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjZkYjNkNzkyZGY3MWQwMDYzYmMzNDEwXyRfbXY9Njg0OWM1MDk3YTFjNzUwMDY3YjQwNDg5JnBpPWNtcA==
+            prefetch_file_urls:
+              - >-
+                https://braze-images.com/appboy/communication/assets/image_assets/images/6849c25bd2addf00655bdde3/original.png?1749664347
+          d: 0
+          r: 0
+          tm: 30000
+          ld: null
+        - i: 66e34bbb59e500006403447f
+          c:
+            - t: custom_event_property
+              d:
+                e: load-core-top-table
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 1
+                      v: topic
+                  - - k: product
+                      t: string
+                      c: 1
+                      v: core
+                  - - k: slotName
+                      t: string
+                      c: 1
+                      v: core-top-table
+                  - - k: topic
+                      t: string
+                      c: 1
+                      v: Business
+          s: '2024-08-16T20:40:00.000Z'
+          e: null
+          p: 2000205000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjZlMzRiYmI1OWU1MDAwMDY0MDM0NDdmXyRfbXY9NjZlMzRiYmI1OWU1MDAwMDY0MDM0NDY3JnBpPWNtcA==
+          d: 0
+          r: 0
+          tm: 30000
+          ld: null
+        - i: 66e34c36dc14fd00652eb4ba
+          c:
+            - t: custom_event_property
+              d:
+                e: load-core-top-table
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 1
+                      v: topic
+                  - - k: product
+                      t: string
+                      c: 1
+                      v: core
+                  - - k: slotName
+                      t: string
+                      c: 1
+                      v: core-top-table
+                  - - k: topic
+                      t: string
+                      c: 1
+                      v: Energy & Climate
+          s: '2024-08-16T20:40:00.000Z'
+          e: null
+          p: 2000207000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjZlMzRjMzZkYzE0ZmQwMDY1MmViNGJhXyRfbXY9NjZlMzRjMzZkYzE0ZmQwMDY1MmViNGI2JnBpPWNtcA==
+          d: 0
+          r: 0
+          tm: 30000
+          ld: null
+        - i: 66e34c6638694e0064daeb96
+          c:
+            - t: custom_event_property
+              d:
+                e: load-core-top-table
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 1
+                      v: topic
+                  - - k: product
+                      t: string
+                      c: 1
+                      v: core
+                  - - k: slotName
+                      t: string
+                      c: 1
+                      v: core-top-table
+                  - - k: topic
+                      t: string
+                      c: 1
+                      v: Politics & Policy
+          s: '2024-08-16T20:40:00.000Z'
+          e: null
+          p: 2000211000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjZlMzRjNjYzODY5NGUwMDY0ZGFlYjk2XyRfbXY9NjZlMzRjNjYzODY5NGUwMDY0ZGFlYjkyJnBpPWNtcA==
+          d: 0
+          r: 0
+          tm: 30000
+          ld: null
+        - i: 66e34c8713d7ae007288dec6
+          c:
+            - t: custom_event_property
+              d:
+                e: load-core-top-table
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 1
+                      v: topic
+                  - - k: product
+                      t: string
+                      c: 1
+                      v: core
+                  - - k: slotName
+                      t: string
+                      c: 1
+                      v: core-top-table
+                  - - k: topic
+                      t: string
+                      c: 1
+                      v: Health
+          s: '2024-08-16T20:40:00.000Z'
+          e: null
+          p: 2000209000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjZlMzRjODcxM2Q3YWUwMDcyODhkZWM2XyRfbXY9NjZlMzRjODcxM2Q3YWUwMDcyODhkZWMyJnBpPWNtcA==
+          d: 0
+          r: 0
+          tm: 30000
+          ld: null
+        - i: 66e34ce16be416008262b677
+          c:
+            - t: custom_event_property
+              d:
+                e: load-core-top-table
+                pf:
+                  - - k: pageType
+                      t: string
+                      c: 1
+                      v: topic
+                  - - k: product
+                      t: string
+                      c: 1
+                      v: core
+                  - - k: slotName
+                      t: string
+                      c: 1
+                      v: core-top-table
+                  - - k: topic
+                      t: string
+                      c: 1
+                      v: Technology
+          s: '2024-08-16T20:40:00.000Z'
+          e: null
+          p: 2000213000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              NjZlMzRjZTE2YmU0MTYwMDgyNjJiNjc3XyRfbXY9NjZlMzRjZTE2YmU0MTYwMDgyNjJiNjVlJnBpPWNtcA==
+          d: 0
+          r: 0
+          tm: 30000
+          ld: null
+        - i: 684095d5360697006443a9b4
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: userStatus
+                      t: number
+                      c: 1
+                      v: 1
+                  - - k: pageType
+                      t: string
+                      c: 1
+                      v: story
+                  - - k: product
+                      t: string
+                      c: 1
+                      v: core
+                  - - k: subProduct
+                      t: string
+                      c: 1
+                      v: national
+                  - - k: topics
+                      t: string
+                      c: 10
+                      v: Sports
+                    - k: topics
+                      t: string
+                      c: 1
+                      v: Sports,Business,Technology
+          s: '2025-06-04T13:00:00.000Z'
+          e: null
+          p: 2000274000
+          t: inapp
+          da:
+            is_control: true
+            trigger_id: >-
+              Njg0MDk1ZDUzNjA2OTcwMDY0NDNhOWI0XyRfbXY9Njg0MDk1ZDUzNjA2OTcwMDY0NDNhOWIwJnBpPWNtcA==
+          d: 0
+          r: 0
+          tm: 30000
+          ld: null
+        - i: 6862f22ede051b0065b69000
+          c:
+            - t: custom_event_property
+              d:
+                e: pageview
+                pf:
+                  - - k: userStatus
+                      t: number
+                      c: 1
+                      v: 1
+                  - - k: pageType
+                      t: string
+                      c: 1
+                      v: story
+                  - - k: product
+                      t: string
+                      c: 1
+                      v: local
+                  - - k: url
+                      t: string
+                      c: 10
+                      v: axios\.com\/local
+          s: '2025-06-04T13:00:00.000Z'
+          e: null
+          p: 2000275000
+          t: inapp
+          da:
+            is_control: true
+            trigger_id: >-
+              Njg2MmYyMmVkZTA1MWIwMDY1YjY5MDAwXyRfbXY9Njg2MmYyMmVkZTA1MWIwMDY1YjY4ZmYzJnBpPWNtcA==
+          d: 0
+          r: 0
+          tm: 30000
+          ld: null
+        - i: 6878142603612400677ac13c
+          c:
+            - t: custom_event
+              d: load-axios-live-brand-cta
+          s: '2025-07-15T19:05:00.000Z'
+          e: null
+          p: 1000028000
+          t: templated_iam
+          da:
+            trigger_id: >-
+              Njg3ODE0MjYwMzYxMjQwMDY3N2FjMTNjXyRfbXY9Njg3ODE0MjYwMzYxMjQwMDY3N2FjMTNhJnBpPWNtcA==
+          d: 0
+          r: 0
+          tm: 30000
+          ld: null
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 115
+          lineNumber: 65
+          fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+          functionName: Hb.store
+          source: '    at Hb.store (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:65:115)'
+        - columnNumber: 100
+          lineNumber: 61
+          fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+          functionName: O
+          source: '    at O (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:61:100)'
+      type: Storage.LocalStorage
+      location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  ab.storage.sessionId.959814dc-b86e-4d59-84fb-f76571921b95:
+    value:
+      v:
+        g: 016f419c-16b9-b88c-fe20-69d3fbe38c26
+        e: 1755700504814
+        c: 1755698703738
+        l: 1755698704814
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 115
+          lineNumber: 65
+          fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+          functionName: Hb.store
+          source: '    at Hb.store (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:65:115)'
+        - columnNumber: 239
+          lineNumber: 73
+          fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+          functionName: Mb.store
+          source: '    at Mb.store (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:73:239)'
+      type: Storage.LocalStorage
+      location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  ab.storage.ccLastCardUpdated.959814dc-b86e-4d59-84fb-f76571921b95:
+    value:
+      v: 0
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 115
+          lineNumber: 65
+          fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+          functionName: Hb.store
+          source: '    at Hb.store (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:65:115)'
+        - columnNumber: 100
+          lineNumber: 61
+          fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+          functionName: O
+          source: '    at O (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:61:100)'
+      type: Storage.LocalStorage
+      location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  _cX_lastP1Time:
+    value: 1755698702766
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 3001
+          lineNumber: 6
+          fileName: https://cdn.cxense.com/cx.js
+          functionName: set
+          source: '    at set (https://cdn.cxense.com/cx.js:6:3001)'
+        - columnNumber: 50844
+          lineNumber: 6
+          fileName: https://cdn.cxense.com/cx.js
+          functionName: Object.set
+          source: '    at Object.set (https://cdn.cxense.com/cx.js:6:50844)'
+      type: Storage.LocalStorage
+      location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  _ls_ttl:
+    value:
+      _cX_lastP1Time: meu1rbu7
+      __tp-gaAccount: melh49tr
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 2205
+          lineNumber: 6
+          fileName: https://cdn.cxense.com/cx.js
+          functionName: r
+          source: '    at r (https://cdn.cxense.com/cx.js:6:2205)'
+        - columnNumber: 2954
+          lineNumber: 6
+          fileName: https://cdn.cxense.com/cx.js
+          source: '    at https://cdn.cxense.com/cx.js:6:2954'
+      type: Storage.LocalStorage
+      location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  ab.storage.device.959814dc-b86e-4d59-84fb-f76571921b95:
+    value:
+      v:
+        browser: Unknown Browser
+        browser_version: Unknown Version
+        os_version: Windows
+        resolution: 800x600
+        locale: en-gb
+        time_zone: Europe/London
+        user_agent: >-
+          Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML,like Gecko)
+          Chrome/126.0.6478.126 Safari/537.36
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 115
+          lineNumber: 65
+          fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+          functionName: Hb.store
+          source: '    at Hb.store (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:65:115)'
+        - columnNumber: 100
+          lineNumber: 61
+          fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+          functionName: O
+          source: '    at O (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:61:100)'
+      type: Storage.LocalStorage
+      location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  ab.storage.session_id_for_cached_metadata.959814dc-b86e-4d59-84fb-f76571921b95:
+    value:
+      v: 016f419c-16b9-b88c-fe20-69d3fbe38c26
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 115
+          lineNumber: 65
+          fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+          functionName: Hb.store
+          source: '    at Hb.store (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:65:115)'
+        - columnNumber: 100
+          lineNumber: 61
+          fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+          functionName: O
+          source: '    at O (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:61:100)'
+      type: Storage.LocalStorage
+      location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  ab.storage.events.959814dc-b86e-4d59-84fb-f76571921b95:
+    value:
+      v:
+        - u: null
+          t: ce
+          ts: 1755698704842
+          s: 016f419c-16b9-b88c-fe20-69d3fbe38c26
+          d:
+            'n': pageview
+            p:
+              path: /2022/12/20/us-homeownership-gap-black-latino
+              referrer: ''
+              search: ''
+              title: >-
+                These American cities are reducing the racial gap in
+                homeownership
+              url: >-
+                https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+              contentId: 72eead1d-c568-47fb-90e4-8bd3c851cd7e
+              headline: 'Video: America''s homeownership gap'
+              product: core
+              subProduct: national
+              pageType: story
+              authors: Axios Video
+              category: national
+              topics: Economy,Economy & Business
+              userStatus: 1
+              name: story
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 115
+          lineNumber: 65
+          fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+          functionName: Hb.store
+          source: '    at Hb.store (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:65:115)'
+        - columnNumber: 691
+          lineNumber: 59
+          fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+          functionName: bb
+          source: '    at bb (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:59:691)'
+      type: Storage.LocalStorage
+      location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  nextauth.message:
+    value:
+      event: session
+      data:
+        trigger: getSession
+      timestamp: 1755698701
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 224008
+          lineNumber: 4
+          fileName: >-
+            https://www.axios.com/_next/static/chunks/pages/_app-226cbb607141f978.js
+          functionName: Object.post
+          source: '    at Object.post (https://www.axios.com/_next/static/chunks/pages/_app-226cbb607141f978.js:4:224008)'
+        - columnNumber: 233472
+          lineNumber: 4
+          fileName: >-
+            https://www.axios.com/_next/static/chunks/pages/_app-226cbb607141f978.js
+          source: '    at https://www.axios.com/_next/static/chunks/pages/_app-226cbb607141f978.js:4:233472'
+      type: Storage.LocalStorage
+      location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  ab.storage.messagingSessionStart.959814dc-b86e-4d59-84fb-f76571921b95:
+    value:
+      v: 1755698703738
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 115
+          lineNumber: 65
+          fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+          functionName: Hb.store
+          source: '    at Hb.store (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:65:115)'
+        - columnNumber: 100
+          lineNumber: 61
+          fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+          functionName: O
+          source: '    at O (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:61:100)'
+      type: Storage.LocalStorage
+      location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  ab.storage.serverConfig.959814dc-b86e-4d59-84fb-f76571921b95:
+    value:
+      v:
+        s: 3.5.1
+        l: 1750862518
+        e:
+          - pageview_pro
+        a:
+          - audience_pro_current_all-access_subscribers
+          - audience_pro_current_climate-deals_subscribers
+          - audience_pro_current_fintech-deals_subscribers
+          - audience_pro_current_health-tech-deals_subscribers
+          - audience_pro_current_media-deals_subscribers
+          - audience_pro_current_retail-deals_subscribers
+        p: []
+        m: 21600
+        v: >-
+          BE-62xvFsEq4WbOlPVmd3XPHgLmsvCYOA2HNivkXk-gHNBsOsPgaiOkZtj0uSFOjA2X32GeQNrvhe38Qh7552y8=
+        c:
+          enabled: true
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 115
+          lineNumber: 65
+          fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+          functionName: Hb.store
+          source: '    at Hb.store (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:65:115)'
+        - columnNumber: 100
+          lineNumber: 61
+          fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+          functionName: O
+          source: '    at O (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:61:100)'
+      type: Storage.LocalStorage
+      location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  ab.storage.ccLastFullSync.959814dc-b86e-4d59-84fb-f76571921b95:
+    value:
+      v: 0
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 115
+          lineNumber: 65
+          fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+          functionName: Hb.store
+          source: '    at Hb.store (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:65:115)'
+        - columnNumber: 100
+          lineNumber: 61
+          fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+          functionName: O
+          source: '    at O (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:61:100)'
+      type: Storage.LocalStorage
+      location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  ab.storage.deviceId.959814dc-b86e-4d59-84fb-f76571921b95:
+    value:
+      v:
+        g: 0331ae0d-4a21-9da2-420c-14afa82ef740
+        c: 1755698703741
+        l: 1755698703741
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 115
+          lineNumber: 65
+          fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+          functionName: Hb.store
+          source: '    at Hb.store (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:65:115)'
+        - columnNumber: 239
+          lineNumber: 73
+          fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+          functionName: Mb.store
+          source: '    at Mb.store (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:73:239)'
+      type: Storage.LocalStorage
+      location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  ab.storage.triggers.ts.959814dc-b86e-4d59-84fb-f76571921b95:
+    value:
+      v: 1755698704680
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 115
+          lineNumber: 65
+          fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+          functionName: Hb.store
+          source: '    at Hb.store (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:65:115)'
+        - columnNumber: 100
+          lineNumber: 61
+          fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+          functionName: O
+          source: '    at O (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:61:100)'
+      type: Storage.LocalStorage
+      location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  ab.storage.sdk_metadata.959814dc-b86e-4d59-84fb-f76571921b95:
+    value:
+      v:
+        - wcd
+        - sg
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 115
+          lineNumber: 65
+          fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+          functionName: Hb.store
+          source: '    at Hb.store (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:65:115)'
+        - columnNumber: 100
+          lineNumber: 61
+          fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+          functionName: O
+          source: '    at O (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:61:100)'
+      type: Storage.LocalStorage
+      location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  ab.storage.cc.959814dc-b86e-4d59-84fb-f76571921b95:
+    value:
+      v: []
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 115
+          lineNumber: 65
+          fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+          functionName: Hb.store
+          source: '    at Hb.store (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:65:115)'
+        - columnNumber: 100
+          lineNumber: 61
+          fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+          functionName: O
+          source: '    at O (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:61:100)'
+      type: Storage.LocalStorage
+      location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  debug:
+    value: axios-web:info,axios-web:log
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 86533
+          lineNumber: 4
+          fileName: >-
+            https://www.axios.com/_next/static/chunks/pages/_app-226cbb607141f978.js
+          functionName: r.o [as save]
+          source: '    at r.o [as save] (https://www.axios.com/_next/static/chunks/pages/_app-226cbb607141f978.js:4:86533)'
+        - columnNumber: 88972
+          lineNumber: 4
+          fileName: >-
+            https://www.axios.com/_next/static/chunks/pages/_app-226cbb607141f978.js
+          functionName: r.a [as enable]
+          source: '    at r.a [as enable] (https://www.axios.com/_next/static/chunks/pages/_app-226cbb607141f978.js:4:88972)'
+      type: Storage.LocalStorage
+      location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  ajs_user_id:
+    value: null
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 66382
+          lineNumber: 1
+          fileName: >-
+            https://cdn.segment.com/analytics.js/v1/8Bxs8EXrN1KTMOhB35ZOEpUnhj4sUE6N/analytics.min.js
+          functionName: t.set
+          source: '    at t.set (https://cdn.segment.com/analytics.js/v1/8Bxs8EXrN1KTMOhB35ZOEpUnhj4sUE6N/analytics.min.js:1:66382)'
+        - columnNumber: 62654
+          lineNumber: 1
+          fileName: >-
+            https://cdn.segment.com/analytics.js/v1/8Bxs8EXrN1KTMOhB35ZOEpUnhj4sUE6N/analytics.min.js
+          source: '    at https://cdn.segment.com/analytics.js/v1/8Bxs8EXrN1KTMOhB35ZOEpUnhj4sUE6N/analytics.min.js:1:62654'
+      type: Storage.LocalStorage
+      location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  __tp-gaAccount:
+    value: disabled
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 37088
+          lineNumber: 1
+          fileName: https://cdn.tinypass.com/api/tinypass.min.js
+          functionName: set
+          source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:37088)'
+        - columnNumber: 75379
+          lineNumber: 1
+          fileName: https://cdn.tinypass.com/api/tinypass.min.js
+          functionName: Object.set
+          source: '    at Object.set (https://cdn.tinypass.com/api/tinypass.min.js:1:75379)'
+      type: Storage.LocalStorage
+      location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  _cX_atfr:
+    value: >-
+      &altm=1755698702735&arnd=mek1ocf9na40lqwr&aatm=4&axtl=&awsz=1680x927&amvw=1680x5601&ascp=100x5652&aclk=0&ause=8
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 3001
+          lineNumber: 6
+          fileName: https://cdn.cxense.com/cx.js
+          functionName: set
+          source: '    at set (https://cdn.cxense.com/cx.js:6:3001)'
+        - columnNumber: 50844
+          lineNumber: 6
+          fileName: https://cdn.cxense.com/cx.js
+          functionName: Object.set
+          source: '    at Object.set (https://cdn.cxense.com/cx.js:6:50844)'
+      type: Storage.LocalStorage
+      location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino

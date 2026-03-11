@@ -1,0 +1,126 @@
+{
+  "url": "https://sat7plus.org/episode/18536?continue=2",
+  "site_name": "sat7plus_org",
+  "analysis_timestamp": "2025-08-20T16:21:14.517821",
+  "tracking_domains": {
+    "detected_domains": 14,
+    "wec_domains": 13,
+    "overlap": 11,
+    "detected_unique": 3,
+    "wec_unique": 2,
+    "overlap_rate": 68.75,
+    "detected_overlap": 78.57142857142857,
+    "wec_overlap": 84.61538461538461,
+    "coverage_score": 21.428571428571427,
+    "missing_rate": 15.384615384615385,
+    "overlap_domains": [
+      "region1.analytics.google.com",
+      "www.googletagmanager.com",
+      "c.clarity.ms",
+      "stats.g.doubleclick.net",
+      "www.clarity.ms",
+      "s.clarity.ms",
+      "scripts.clarity.ms",
+      "www.facebook.com",
+      "connect.facebook.net",
+      "web-sdk.smartlook.com",
+      "c.bing.com"
+    ],
+    "detected_unique_domains": [
+      "www.google.co.uk",
+      "www.google.com",
+      "googleads.g.doubleclick.net"
+    ],
+    "wec_unique_domains": [
+      "lma.npaw.com",
+      "player.kwikmotion.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 8,
+    "wec_cookies": 15,
+    "overlap": 8,
+    "detected_unique": 0,
+    "wec_unique": 7,
+    "overlap_rate": 53.333333333333336,
+    "detected_overlap": 100.0,
+    "wec_overlap": 53.333333333333336,
+    "coverage_score": 0.0,
+    "missing_rate": 46.666666666666664,
+    "overlap_cookies": [
+      "sat7plus.saved_locale",
+      "_ga_C34NGEVKVG",
+      "_pk_ses.0.a77b",
+      "_clck",
+      "_pk_id.0.a77b",
+      "_ga",
+      "_fbp",
+      "_clsk"
+    ],
+    "detected_unique_cookies": [],
+    "wec_unique_cookies": [
+      "SM",
+      "ANONCHK",
+      "test_cookie",
+      "CLID",
+      "MUID",
+      "MR",
+      "SRM_B"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 10,
+    "wec_storage": 10,
+    "overlap": 8,
+    "detected_unique": 2,
+    "wec_unique": 2,
+    "overlap_rate": 66.66666666666666,
+    "detected_overlap": 80.0,
+    "wec_overlap": 80.0,
+    "coverage_score": 20.0,
+    "missing_rate": 20.0,
+    "overlap_storage": [
+      "npaw.dataTime",
+      "npaw.sessionExpire",
+      "lastExternalReferrerTime",
+      "npaw.session",
+      "npaw.accCode",
+      "kwikplayer-volume-mute",
+      "lastExternalReferrer",
+      "npaw.data"
+    ],
+    "detected_unique_storage": [
+      "npaw.test",
+      "persistVolume"
+    ],
+    "wec_unique_storage": [
+      "topicsLastReferenceTime",
+      "kwikplayer-volume-volume"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 38,
+      "earliest_timestamp": 1755447637711,
+      "latest_timestamp": 1755447642897
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 78.57142857142857,
+    "tracking_coverage": 21.428571428571427,
+    "tracking_missing": 15.384615384615385,
+    "cookie_overlap": 100.0,
+    "cookie_coverage": 0.0,
+    "cookie_missing": 46.666666666666664,
+    "storage_overlap": 80.0,
+    "storage_coverage": 20.0,
+    "storage_missing": 20.0,
+    "total_overlap_rate": 86.19047619047619,
+    "total_coverage_rate": 20.714285714285715,
+    "total_missing_rate": 27.35042735042735
+  }
+}

@@ -1,0 +1,1985 @@
+- url: https://cdn.cookielaw.org/scripttemplates/202212.1.0/otBannerSdk.js
+  query: null
+  filter: /otBannerSdk.js
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:03:54 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with fanboy-annoyance.txt filter /otBannerSdk.js
+  occurrances: 1
+- url: >-
+    https://partner.googleadservices.com/gampad/cookie.js?domain=abc7news.com&product=PAL&cookie_types=eo
+  query:
+    domain: abc7news.com
+    product: PAL
+    cookie_types: eo
+  filter: '||googleadservices.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:54 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter
+        ||googleadservices.com^$third-party
+  occurrances: 1
+- url: https://js.appboycdn.com/web-sdk/5.6/braze.min.js
+  query: null
+  filter: '||appboycdn.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:55 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||appboycdn.com^$third-party
+  occurrances: 1
+- url: https://sb.scorecardresearch.com/cs/3000032/beacon.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:55 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: >-
+    https://disney.demdex.net/id?d_visid_ver=5.5.0&d_fieldgroup=MC&d_rtbd=json&d_ver=2&d_verify=1&d_orgid=19916ABB53224B2C0A490D45%40AdobeOrg&d_nsid=0&d_coppa=true&ts=1755687835304
+  query:
+    d_visid_ver: 5.5.0
+    d_fieldgroup: MC
+    d_rtbd: json
+    d_ver: 2
+    d_verify: 1
+    d_orgid: 19916ABB53224B2C0A490D45@AdobeOrg
+    d_nsid: 0
+    d_coppa: true
+    ts: 1755687835304
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:55 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||demdex.net^
+  occurrances: 1
+- url: https://sb.scorecardresearch.com/internal-cs/default/beacon.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:55 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://sdk.iad-05.braze.com/api/v3/data/
+  query: null
+  filter: '||braze.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:03:55 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with fanboy-annoyance.txt filter ||braze.com^$third-party
+  occurrances: 2
+- url: >-
+    https://sw88.go.com/id?d_visid_ver=5.5.0&d_fieldgroup=A&mcorgid=19916ABB53224B2C0A490D45%40AdobeOrg&mid=00338532013504571700364642958194959708&d_coppa=true&ts=1755687835619
+  query:
+    d_visid_ver: 5.5.0
+    d_fieldgroup: A
+    mcorgid: 19916ABB53224B2C0A490D45@AdobeOrg
+    mid: '00338532013504571700364642958194959708'
+    d_coppa: true
+    ts: 1755687835619
+  filter: '||sw88.go.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:55 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||sw88.go.com^
+  occurrances: 1
+- url: >-
+    https://sw88.go.com/b/ss/wdgotvkgoresponsive,wdgotvsecondaryresponsive/1/JS-2.27.0/s39377338108328
+  query: null
+  filter: '||sw88.go.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:56 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||sw88.go.com^
+  occurrances: 1
+- url: >-
+    https://sb.scorecardresearch.com/b?c1=2&c2=3000032&cs_fpcu=bf1bc7261dcf44bfa84960b312b743ea&cs_it=b1&cv=4.13.0%2B2504041036&ns__t=1755687836143&ns_c=UTF-8&cs_cfg=1101110&cs_ucfr=1&c7=https%3A%2F%2Fabc7news.com%2Fpost%2Fwarriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%2F17512348%2F&c8=Warriors-Lakers%20announced%20as%20Golden%20State%27s%20NBA%20season%20opener%3B%20home%20opener%20and%20Christmas%20Day%20games%20announced%20-%20ABC7%20San%20Francisco&c9=
+  query:
+    c1: 2
+    c2: 3000032
+    cs_fpcu: bf1bc7261dcf44bfa84960b312b743ea
+    cs_it: b1
+    cv: 4.13.0+2504041036
+    ns__t: 1755687836143
+    ns_c: UTF-8
+    cs_cfg: 1101110
+    cs_ucfr: 1
+    c7: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+    c8: >-
+      Warriors-Lakers announced as Golden State's NBA season opener; home opener
+      and Christmas Day games announced - ABC7 San Francisco
+    c9: ''
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:56 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 5
+- url: https://27f19c7c68e3eadf7756fb7efdb661dd8909acf9.ipv4.cws.conviva.com/0/wsg
+  query: null
+  filter: '||cws.conviva.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:56 GMT
+  stack:
+    - source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||cws.conviva.com^
+  occurrances: 2
+- url: https://27f19c7c68e3eadf7756fb7efdb661dd8909acf9.ipv6.cws.conviva.com/0/wsg
+  query: null
+  filter: '||cws.conviva.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:56 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||cws.conviva.com^
+  occurrances: 2
+- url: >-
+    https://sw88.go.com/b/ss/wdgotvkgoresponsive,wdgotvsecondaryresponsive/1/JS-2.27.0/s38919665356286?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2012%3A3%3A56%203%20-60&mid=00338532013504571700364642958194959708&aamlh=6&ce=UTF-8&ns=abcotv&pageName=sports%2Fpost_video%2Fmatchups-announced-for-warriors-season-and-home-openers-christmas-day%3D17512348&g=https%3A%2F%2Fabc7news.com%2Fpost%2Fwarriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%2F17512348%2F&c.&module_name=Sports&page_name=sports%2Fpost_video%2Fmatchups-announced-for-warriors-season-and-home-openers-christmas-day%3D17512348&page_url=https%3A%2F%2Fabc7news.com%2Fpost%2Fwarriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%2F17512348%2F&story_title=Matchups%20announced%20for%20Warriors%20season%20and%20home%20openers%2C%20Christmas%20Day&event_name=module%20impression&placement=right%20rail&creative_type=content&.c&pe=lnk_o&pev2=module%20impression&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=19916ABB53224B2C0A490D45%40AdobeOrg&lrt=33&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 12:3:56 3 -60
+    mid: '00338532013504571700364642958194959708'
+    aamlh: 6
+    ce: UTF-8
+    ns: abcotv
+    pageName: >-
+      sports/post_video/matchups-announced-for-warriors-season-and-home-openers-christmas-day=17512348
+    g: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+    c.: null
+    module_name: Sports
+    page_name: >-
+      sports/post_video/matchups-announced-for-warriors-season-and-home-openers-christmas-day=17512348
+    page_url: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+    story_title: Matchups announced for Warriors season and home openers, Christmas Day
+    event_name: module impression
+    placement: right rail
+    creative_type: content
+    .c: null
+    pe: lnk_o
+    pev2: module impression
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: 19916ABB53224B2C0A490D45@AdobeOrg
+    lrt: 33
+    AQE: 1
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:56 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://sw88.go.com/b/ss/wdgotvkgoresponsive,wdgotvsecondaryresponsive/1/JS-2.27.0/s39663066813789?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2012%3A3%3A56%203%20-60&mid=00338532013504571700364642958194959708&aamlh=6&ce=UTF-8&ns=abcotv&pageName=sports%2Fpost_video%2Fmatchups-announced-for-warriors-season-and-home-openers-christmas-day%3D17512348&g=https%3A%2F%2Fabc7news.com%2Fpost%2Fwarriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%2F17512348%2F&c.&module_name=Top%20Stories&page_name=sports%2Fpost_video%2Fmatchups-announced-for-warriors-season-and-home-openers-christmas-day%3D17512348&page_url=https%3A%2F%2Fabc7news.com%2Fpost%2Fwarriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%2F17512348%2F&story_title=Matchups%20announced%20for%20Warriors%20season%20and%20home%20openers%2C%20Christmas%20Day&event_name=module%20impression&placement=right%20rail&creative_type=content&.c&pe=lnk_o&pev2=module%20impression&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=19916ABB53224B2C0A490D45%40AdobeOrg&lrt=1&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 12:3:56 3 -60
+    mid: '00338532013504571700364642958194959708'
+    aamlh: 6
+    ce: UTF-8
+    ns: abcotv
+    pageName: >-
+      sports/post_video/matchups-announced-for-warriors-season-and-home-openers-christmas-day=17512348
+    g: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+    c.: null
+    module_name: Top Stories
+    page_name: >-
+      sports/post_video/matchups-announced-for-warriors-season-and-home-openers-christmas-day=17512348
+    page_url: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+    story_title: Matchups announced for Warriors season and home openers, Christmas Day
+    event_name: module impression
+    placement: right rail
+    creative_type: content
+    .c: null
+    pe: lnk_o
+    pev2: module impression
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: 19916ABB53224B2C0A490D45@AdobeOrg
+    lrt: 1
+    AQE: 1
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:56 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://pagead2.googlesyndication.com/pagead/gen_204?id=sodar&v=33&t=2&li=v_h.h.3.2.2&sid=mqulaOH_Hp_rjuwPmtnxwAI&bg=!BwSlBEvNAAYOuEMGLrg7ADQBe5WfOIIpKGake0q3ObxMEzY5rjevXRDegDXhq690nrnL9_RXBW3fN76B4jXxY-hB-HSaAgAAAHNSAAAABWgBB34AKWTPdb9nr2hsa8vxQtRQT7B40woNkZgpv-q30HvfspbR5dSgkXy-T8CmCgDC45jo856Gj-brcW5WvmKykA1_DxAobtCzWv1UrV0tzq0EZQtEnoWyn1uMHp_EeJZphn1UYSqqJOtJPAyWfTPcu2U315xyqvrv4QdUaHcB9lpdJ9spxXN7UDcZUCsJnQQD9Xhx6DZa8jrTdJhSDgaVcshigoRz7hNIRMaOJhSrv659Xw7gWs8nprJdpHRqsE1tXDTp7Capuc8vxTnmCN_KYJntBebq5t-6td0DB3z1_l_kW1IEqzTGafcO2ImmDwN482KZAbtzlEaP3a-ho6zNEsyM94J0xgLxVP8xZ4VLqkABM1nv9zTIasF7Jcm7MChoPCJuQf1nctJJq_3l37kt3dOjV8JiYvfpaBl47uJEcb854_pQ1jJDUQP_CpwhaHqj6L4jFKCjzzUsj9aE2PiWgShu-4Dl-1cb6fG6erQ4E33hZHfEVZvG6iqnVIjOjCgPkolACFtSh4WHsdKLI11Rs9lrqQBX27ie1jtwOl4E8QF8MpALTu2QpDE4YJlI0i5kzLwBbKII0z0oyZ3yzapKZb1tmpLpYm461HNA5aRPV8kHgJGDLl07Cqng6qpidaBKuD5v-4F1ZvU9EX14NZ8R9j71noEDs_SQZnhO2kJk-6Q4a62VqArJvbDmAQHNs0hPWjm4KhKrnGmWZEGkvhjAA8B1LxsEyKi_rF1cly68i-7as58A3e2xiSiQXdgM-zXQDNVm53pLKDsSYPO0Uop0nRhg8um9ZG3E23q5LI4-5JVwls8_lNLEffLnULWoWzIyfBff-oWkqAfBRbt0yv4gEDjs-o1PzlUC3Tlw2FZoeWZj7ISWL9d5Tk8JqBju95JMMILosCrOk3k7vcYZGirAVg
+  query:
+    id: sodar
+    v: 33
+    t: 2
+    li: v_h.h.3.2.2
+    sid: mqulaOH_Hp_rjuwPmtnxwAI
+    bg: >-
+      !BwSlBEvNAAYOuEMGLrg7ADQBe5WfOIIpKGake0q3ObxMEzY5rjevXRDegDXhq690nrnL9_RXBW3fN76B4jXxY-hB-HSaAgAAAHNSAAAABWgBB34AKWTPdb9nr2hsa8vxQtRQT7B40woNkZgpv-q30HvfspbR5dSgkXy-T8CmCgDC45jo856Gj-brcW5WvmKykA1_DxAobtCzWv1UrV0tzq0EZQtEnoWyn1uMHp_EeJZphn1UYSqqJOtJPAyWfTPcu2U315xyqvrv4QdUaHcB9lpdJ9spxXN7UDcZUCsJnQQD9Xhx6DZa8jrTdJhSDgaVcshigoRz7hNIRMaOJhSrv659Xw7gWs8nprJdpHRqsE1tXDTp7Capuc8vxTnmCN_KYJntBebq5t-6td0DB3z1_l_kW1IEqzTGafcO2ImmDwN482KZAbtzlEaP3a-ho6zNEsyM94J0xgLxVP8xZ4VLqkABM1nv9zTIasF7Jcm7MChoPCJuQf1nctJJq_3l37kt3dOjV8JiYvfpaBl47uJEcb854_pQ1jJDUQP_CpwhaHqj6L4jFKCjzzUsj9aE2PiWgShu-4Dl-1cb6fG6erQ4E33hZHfEVZvG6iqnVIjOjCgPkolACFtSh4WHsdKLI11Rs9lrqQBX27ie1jtwOl4E8QF8MpALTu2QpDE4YJlI0i5kzLwBbKII0z0oyZ3yzapKZb1tmpLpYm461HNA5aRPV8kHgJGDLl07Cqng6qpidaBKuD5v-4F1ZvU9EX14NZ8R9j71noEDs_SQZnhO2kJk-6Q4a62VqArJvbDmAQHNs0hPWjm4KhKrnGmWZEGkvhjAA8B1LxsEyKi_rF1cly68i-7as58A3e2xiSiQXdgM-zXQDNVm53pLKDsSYPO0Uop0nRhg8um9ZG3E23q5LI4-5JVwls8_lNLEffLnULWoWzIyfBff-oWkqAfBRbt0yv4gEDjs-o1PzlUC3Tlw2FZoeWZj7ISWL9d5Tk8JqBju95JMMILosCrOk3k7vcYZGirAVg
+  filter: /gen_204?$image,other,ping,script
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:56 GMT
+  stack:
+    - fileName: https://tpc.googlesyndication.com/sodar/LVEN46HQ.html
+      source: >-
+        requested from https://tpc.googlesyndication.com/sodar/LVEN46HQ.html and
+        matched with easyprivacy.txt filter /gen_204?$image,other,ping,script
+  occurrances: 1
+- url: https://27f19c7c68e3eadf7756fb7efdb661dd8909acf9.cws.conviva.com/0/wsg
+  query: null
+  filter: '||cws.conviva.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:57 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||cws.conviva.com^
+  occurrances: 3
+- url: >-
+    https://cdn-gl.imrworldwide.com/conf/PB7224939-D30A-4469-99C1-D3A33E7CE6CF.js#name=nlsnInstance1&ns=NOLBUNDLE
+  query: null
+  filter: '||imrworldwide.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:57 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||imrworldwide.com^
+  occurrances: 1
+- url: >-
+    https://log.go.com/log?appid=DTCI-ONEID-UI&client_id=DATG-OTV.KGO.WEB-PROD&sdk_version=web%204.4.196&timestamp=1755687835078&action_name=log%3Ainvalid%3Aoidconfig&info=clientId&conversation_id=36bd13cd-3b13-4674-b93a-8ec87ac8e174&swid=F003A66F-543D-471F-C763-1F587F9B7CF4&anon=true
+  query:
+    appid: DTCI-ONEID-UI
+    client_id: DATG-OTV.KGO.WEB-PROD
+    sdk_version: web 4.4.196
+    timestamp: 1755687835078
+    action_name: log:invalid:oidconfig
+    info: clientId
+    conversation_id: 36bd13cd-3b13-4674-b93a-8ec87ac8e174
+    swid: F003A66F-543D-471F-C763-1F587F9B7CF4
+    anon: true
+  filter: '||log.go.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:57 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||log.go.com^
+  occurrances: 1
+- url: https://abcotv.hb-api.omtrdc.net/api/v1/sessions
+  query: null
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:57 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: https://cdn-gl.imrworldwide.com/novms/js/2/nlsSDK600.bundle.min.js
+  query: null
+  filter: '||imrworldwide.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:57 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||imrworldwide.com^
+  occurrances: 1
+- url: https://cdn-gl.imrworldwide.com/novms/html/ls.html
+  query: null
+  filter: '||imrworldwide.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:57 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||imrworldwide.com^
+  occurrances: 1
+- url: https://js-agent.newrelic.com/nr-spa-1216.min.js
+  query: null
+  filter: '||newrelic.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:57 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||newrelic.com^$third-party
+  occurrances: 1
+- url: https://sb.scorecardresearch.com/beacon.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:57 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://static.chartbeat.com/js/chartbeat.js
+  query: null
+  filter: '||static.chartbeat.com/js/chartbeat.js$script,redirect=chartbeat.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:57 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter
+        ||static.chartbeat.com/js/chartbeat.js$script,redirect=chartbeat.js
+  occurrances: 1
+- url: https://cdn.taboola.com/libtrc/abcotvweb-network/loader.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:57 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://tru.am/scripts/custom/abctelevision.js
+  query: null
+  filter: '||tru.am^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:57 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||tru.am^
+  occurrances: 1
+- url: >-
+    https://secure-dcr.imrworldwide.com/cgi-bin/gn?prd=session&c9=devid,&c13=asid,PB7224939-D30A-4469-99C1-D3A33E7CE6CF&sessionId=yqt3bnbyehncxxbg7nbgnbxu245dh1755687837&c16=sdkv,bj.6.0.0&uoo=&fp_id=&fp_cr_tm=&fp_acc_tm=&fp_emm_tm=&ve_id=&c30=bldv,6.0.0.734&uid2=&uid2_token=&hem_sha256=&hem_sha1=&hem_md5=&hem_unknown=&sdd=&retry=0
+  query:
+    prd: session
+    c9: devid,
+    c13: asid,PB7224939-D30A-4469-99C1-D3A33E7CE6CF
+    sessionId: yqt3bnbyehncxxbg7nbgnbxu245dh1755687837
+    c16: sdkv,bj.6.0.0
+    uoo: ''
+    fp_id: ''
+    fp_cr_tm: ''
+    fp_acc_tm: ''
+    fp_emm_tm: ''
+    ve_id: ''
+    c30: bldv,6.0.0.734
+    uid2: ''
+    uid2_token: ''
+    hem_sha256: ''
+    hem_sha1: ''
+    hem_md5: ''
+    hem_unknown: ''
+    sdd: ''
+    retry: 0
+  filter: '||imrworldwide.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:57 GMT
+  stack:
+    - fileName: https://cdn-gl.imrworldwide.com/novms/html/ls.html
+      source: >-
+        requested from https://cdn-gl.imrworldwide.com/novms/html/ls.html and
+        matched with easyprivacy.txt filter ||imrworldwide.com^
+  occurrances: 1
+- url: https://yqt3bnbyehncxxbg7nbgnbxu245dh1755687837.nuid.imrworldwide.com/
+  query: null
+  filter: '||imrworldwide.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:57 GMT
+  stack:
+    - fileName: https://cdn-gl.imrworldwide.com/novms/html/ls.html
+      source: >-
+        requested from https://cdn-gl.imrworldwide.com/novms/html/ls.html and
+        matched with easyprivacy.txt filter ||imrworldwide.com^
+  occurrances: 1
+- url: >-
+    https://bam.nr-data.net/1/8d01ff17d1?a=415461361&sa=1&v=1216.487a282&t=Unnamed%20Transaction&rst=5140&ck=1&ref=https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/&be=1102&fe=5053&dc=2012&af=err,xhr,stn,ins,spa&perf=%7B%22timing%22:%7B%22of%22:1755687832461,%22n%22:0,%22f%22:1,%22dn%22:29,%22dne%22:88,%22c%22:88,%22s%22:100,%22ce%22:184,%22rq%22:184,%22rp%22:522,%22rpe%22:616,%22dl%22:535,%22di%22:1205,%22ds%22:2011,%22de%22:2012,%22dc%22:5049,%22l%22:5052,%22le%22:5059%7D,%22navigation%22:%7B%7D%7D&fp=1184&fcp=1184&ja=%7B%22slug%22:%22post%22,%22slug2%22:%22warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%22,%22id%22:%2217512348%22,%22pageType%22:%22prism-story%22%7D&jsonp=NREUM.setToken
+  query:
+    a: 415461361
+    sa: 1
+    v: 1216.487a282
+    t: Unnamed Transaction
+    rst: 5140
+    ck: 1
+    ref: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+    be: 1102
+    fe: 5053
+    dc: 2012
+    af: err,xhr,stn,ins,spa
+    perf:
+      timing:
+        of: 1755687832461
+        'n': 0
+        f: 1
+        dn: 29
+        dne: 88
+        c: 88
+        s: 100
+        ce: 184
+        rq: 184
+        rp: 522
+        rpe: 616
+        dl: 535
+        di: 1205
+        ds: 2011
+        de: 2012
+        dc: 5049
+        l: 5052
+        le: 5059
+      navigation: {}
+    fp: 1184
+    fcp: 1184
+    ja:
+      slug: post
+      slug2: >-
+        warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games
+      id: '17512348'
+      pageType: prism-story
+    jsonp: NREUM.setToken
+  filter: '||nr-data.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:57 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||nr-data.net^$third-party
+  occurrances: 1
+- url: https://tru.am/scripts/ta-pagesocial-sdk.js
+  query: null
+  filter: '||tru.am^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:57 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||tru.am^
+  occurrances: 1
+- url: >-
+    https://ping.chartbeat.net/ping?h=abc7news.com&p=https%3A%2F%2Fabc7news.com%2Fpost%2Fwarriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%2F17512348%2F&u=gnFcfpr2vko9hj8&d=abc7news.com&g=23214&g0=No%20Section&g1=No%20Author&g7=1755010126000&n=1&f=00001&c=0&x=0&m=0&y=4619&o=1680&w=927&j=45&R=1&W=0&I=0&E=0&e=0&r=&PA=https%3A%2F%2Fabc7news.com%2Fpost%2Fwarriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%2F17512348%2F&b=5052&t=dVVBgBPgDB-Z125_DakvLjCdjsc-&V=150&i=Matchups%20announced%20for%20Warriors%20season%20and%20home%20openers%2C%20Christmas%20Day&tz=-60&sn=1&sv=BORqCOD0SJehDlZNZVDkqOenD5JJjI&sr=external&sd=1&im=06470c5e&_
+  query:
+    h: abc7news.com
+    p: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+    u: gnFcfpr2vko9hj8
+    d: abc7news.com
+    g: 23214
+    g0: No Section
+    g1: No Author
+    g7: 1755010126000
+    'n': 1
+    f: '00001'
+    c: 0
+    x: 0
+    m: 0
+    'y': 4619
+    o: 1680
+    w: 927
+    j: 45
+    R: 1
+    W: 0
+    I: 0
+    E: 0
+    e: 0
+    r: ''
+    PA: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+    b: 5052
+    t: dVVBgBPgDB-Z125_DakvLjCdjsc-
+    V: 150
+    i: Matchups announced for Warriors season and home openers, Christmas Day
+    tz: -60
+    sn: 1
+    sv: BORqCOD0SJehDlZNZVDkqOenD5JJjI
+    sr: external
+    sd: 1
+    im: 06470c5e
+    _: null
+  filter: /ping?h=
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:57 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter /ping?h=
+  occurrances: 2
+- url: >-
+    https://gum.criteo.com/sync?c=72&r=2&j=TRC.getRTUS&us_privacy=1YNY&gdpr=0&gdpr_consent=&gdpr_pd=
+  query:
+    c: 72
+    r: 2
+    j: TRC.getRTUS
+    us_privacy: 1YNY
+    gdpr: 0
+    gdpr_consent: ''
+    gdpr_pd: ''
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:57 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||criteo.com^$third-party
+  occurrances: 1
+- url: >-
+    https://beacon.taboola.com/?ab=trecs&pub=abcotvweb-abc7sf&trecsImpl=before&start=0&end=0
+  query:
+    ab: trecs
+    pub: abcotvweb-abc7sf
+    trecsImpl: before
+    start: 0
+    end: 0
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:57 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://static.chartbeat.com/js/chartbeat_mab.js
+  query: null
+  filter: '||static.chartbeat.com/js/chartbeat_mab.js$script,redirect=chartbeat.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:57 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter
+        ||static.chartbeat.com/js/chartbeat_mab.js$script,redirect=chartbeat.js
+  occurrances: 1
+- url: https://beacon.tru.am/beacon
+  query: null
+  filter: '||tru.am^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:57 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||tru.am^
+  occurrances: 1
+- url: >-
+    https://trc.taboola.com/abcotvweb-abc7sf/trc/3/json?llvl=2&tim=12%3A03%3A57.768&lti=trecs&pubit=n&t=1&data=%7B%22id%22%3A%2240684%22%2C%22sd%22%3A%22%22%2C%22ui%22%3A%22%22%2C%22ii%22%3A%22%2Fpost%2Fwarriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%2F17512348%22%2C%22it%22%3A%22text%22%2C%22vi%22%3A1755687837768%2C%22cv%22%3A%2220250819-5-RELEASE%22%2C%22uiv%22%3A%22default%22%2C%22u%22%3A%22https%3A%2F%2Fabc7news.com%2Fpost%2Fwarriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%2F17512348%2F%22%2C%22qs%22%3A%22%22%2C%22bv%22%3A%220%22%2C%22btv%22%3A%220%22%2C%22ul%22%3A%5B%22en-GB%22%5D%2C%22ccpa_ps%22%3A%221YNY%22%2C%22cos%22%3A%224g%22%2C%22bu%22%3A%22https%3A%2F%2Fabc7news.com%2Fpost%2Fwarriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%2F17512348%2F%22%2C%22vpi%22%3A%22%2Fpost%2Fwarriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%2F17512348%22%2C%22bad%22%3A-1%2C%22sw%22%3A800%2C%22sh%22%3A600%2C%22bw%22%3A1680%2C%22bh%22%3A927%2C%22dw%22%3A1680%2C%22dh%22%3A4619%2C%22sde%22%3A%221.000%22%2C%22lt%22%3A%22trecs%22%2C%22nsid%22%3A%22abcotvweb-network%22%2C%22r%22%3A%5B%7B%22li%22%3A%22rbox-t2m%22%2C%22uip%22%3A%22Below%20Article%20Thumbnails%22%2C%22orig_uip%22%3A%22Below%20Article%20Thumbnails%22%2C%22s%22%3A9%2C%22uim%22%3A%22thumbnails-a%3Apub%3Dabcotvweb-network%3Aabp%3D0%22%2C%22cd%22%3A3224.27%2C%22mw%22%3A718%7D%5D%2C%22uad%22%3A%7B%22mobile%22%3Afalse%2C%22model%22%3A%22%22%2C%22platform%22%3A%22Windows%22%2C%22platformVersion%22%3A%22%22%2C%22uaFullVersion%22%3A%22%22%7D%2C%22cacheKey%22%3A%22text%3D%2Fpost%2Fwarriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%2F17512348%2CBelow%20Article%20Thumbnails%3Dthumbnails-a%3Apub%3Dabcotvweb-network%3Aabp%3D0%22%2C%22_cn%22%3A%22tions_1%22%2C%22lbt%22%3A1755593591462%2C%22wc%22%3Atrue%7D&tbu=059bb9c2-fd7a-48d4-9818-26ee1611a623
+  query:
+    llvl: 2
+    tim: '12:03:57.768'
+    lti: trecs
+    pubit: 'n'
+    t: 1
+    data:
+      id: '40684'
+      sd: ''
+      ui: ''
+      ii: >-
+        /post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348
+      it: text
+      vi: 1755687837768
+      cv: 20250819-5-RELEASE
+      uiv: default
+      u: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      qs: ''
+      bv: '0'
+      btv: '0'
+      ul:
+        - en-GB
+      ccpa_ps: 1YNY
+      cos: 4g
+      bu: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      vpi: >-
+        /post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348
+      bad: -1
+      sw: 800
+      sh: 600
+      bw: 1680
+      bh: 927
+      dw: 1680
+      dh: 4619
+      sde: '1.000'
+      lt: trecs
+      nsid: abcotvweb-network
+      r:
+        - li: rbox-t2m
+          uip: Below Article Thumbnails
+          orig_uip: Below Article Thumbnails
+          s: 9
+          uim: thumbnails-a:pub=abcotvweb-network:abp=0
+          cd: 3224.27
+          mw: 718
+      uad:
+        mobile: false
+        model: ''
+        platform: Windows
+        platformVersion: ''
+        uaFullVersion: ''
+      cacheKey: >-
+        text=/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348,Below
+        Article Thumbnails=thumbnails-a:pub=abcotvweb-network:abp=0
+      _cn: tions_1
+      lbt: 1755593591462
+      wc: true
+    tbu: 059bb9c2-fd7a-48d4-9818-26ee1611a623
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:57 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 2
+- url: >-
+    https://bam.nr-data.net/events/1/8d01ff17d1?a=415461361&sa=1&v=1216.487a282&t=Unnamed%20Transaction&rst=5371&ck=1&ref=https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  query:
+    a: 415461361
+    sa: 1
+    v: 1216.487a282
+    t: Unnamed Transaction
+    rst: 5371
+    ck: 1
+    ref: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  filter: '||nr-data.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:57 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||nr-data.net^$third-party
+  occurrances: 3
+- url: >-
+    https://mab.chartbeat.com/mab_strategy/headline_testing/get_strategy/?host=abc7news.com&domain=abc7news.com&path=%2Fpost%2Fwarriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%2F17512348%2F
+  query:
+    host: abc7news.com
+    domain: abc7news.com
+    path: >-
+      /post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  filter: '||chartbeat.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:57 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||chartbeat.com^$third-party
+  occurrances: 9
+- url: https://cdn.taboola.com/scripts/fraud-detect.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:57 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://cdn.taboola.com/scripts/cds-pips.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:57 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_550%2Cw_880%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.abcotvs.com/dip/images/17579463_081825-kgo-fake-labubu-warning-cpsc-img.jpg%3Fw%3D1600
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_550%2Cw_880%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.abcotvs.com/dip/images/17451454_080625-wpvi-cnnw-kelley-mack-img.JPG%3Fw%3D1600
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_550%2Cw_880%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.abcotvs.com/dip/images/17510945_081225-wpvi-gaurdreau-wives-interview-6a-vo-video-vid.jpg%3Fw%3D1600
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_550%2Cw_880%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.abcotvs.com/dip/images/17586591_081925-kgo-sr-crash-img.jpg%3Fw%3D1600
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_550%2Cw_880%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.abcotvs.com/dip/images/17560364_081625-kgo-skyline-blvd-shooting-img.jpg%3Fw%3D1600
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://cdn.taboola.com/static/35/35d6dd43-e40a-4e6a-ae34-d4bf859d5af4.svg
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_489%2Cw_880%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.abcotvs.com/dip/images/17592688_081925-kgo-lake-tahoe-img.jpg%3Fw%3D1600
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_245%2Cw_440%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.abcotvs.com/dip/images/17463932_Brandon-Blackstock-Kelly-Clarkson-img.jpg%3Fw%3D1600
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_245%2Cw_440%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.abcotvs.com/dip/images/17579118_sangha-perry.jpg%3Fw%3D1600
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_489%2Cw_880%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.abcotvs.com/dip/images/17469349_menendez-brothers-img.jpg%3Fw%3D1600
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_245%2Cw_440%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.abcotvs.com/dip/images/17536249_081425-infected-rabbit-idnr.jpg%3Fw%3D1600
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_245%2Cw_440%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.abcotvs.com/dip/images/17504938_081125-wls-epstein-transcripts-4pvo-vid.jpg%3Fw%3D1600
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_489%2Cw_880%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.abcotvs.com/dip/images/17520123_072425-kfsn-Missing-Mom-Child.jpg%3Fw%3D1600
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_245%2Cw_440%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.abcotvs.com/dip/images/17571736_081725-kabc-la-verne-mtn-lion-tn-img.jpg%3Fw%3D1600
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_245%2Cw_440%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.abcotvs.com/dip/images/17575990_081825-cc-getty-melania-img.jpg%3Fw%3D1600
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://sync.taboola.com/sg/temurtbnative-network/1/rtb/
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: about:blank
+      source: >-
+        requested from about:blank and matched with easyprivacy.txt filter
+        ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_348%2Cw_660%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.abcotvs.com/dip/images/17554241_BOLLC018_081625_kgo_localish_sierra_cider.jpg%3Fw%3D1600
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_50%2Cw_100%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.abcotvs.com/dip/images/17540966_081425-wls-dui-pilot-bodycam-10p-vo-vid.jpg%3Fw%3D1600
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_50%2Cw_100%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.abcotvs.com/dip/images/17587098_ap-tn-vegas-tourism-down.jpg%3Fw%3D1600
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_50%2Cw_100%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.abcotvs.com/dip/images/17580715_081825-kfsn-Whisper-Owen-Folo.jpg%3Fw%3D1600
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_50%2Cw_100%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.abcotvs.com/dip/images/17586648_081925-wpvi-tracking-hurricane-erin-national-1030a-pkg-vide-vid.jpg%3Fw%3D1600
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_50%2Cw_100%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.abcotvs.com/dip/images/17574590_071825-cc-ap-hurricane-erin-img.jpg%3Fw%3D1600
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_50%2Cw_100%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.abcotvs.com/dip/images/17449716_tamura.jpg%3Fw%3D1600
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_50%2Cw_100%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.abcotvs.com/dip/images/17563951_081625-kabc-hurricane-erin-tn-img.jpg%3Fw%3D1600
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_50%2Cw_100%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.abcotvs.com/dip/images/17457909_080625-kabc-epstein-victim-speaks-tn-img.jpg%3Fw%3D1600
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_50%2Cw_100%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.abcotvs.com/dip/images/17506336_081125-kgo-jeremy-lyle-sonoma-county-sheriffs-deputy-img.gif%3Fw%3D1600
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_50%2Cw_100%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.abcotvs.com/dip/images/17585701_081825-kgo-missing-infant-img.jpg%3Fw%3D1600
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://images.taboola.com/taboola/image/fetch/f_jpg%2Cq_auto%2Ch_50%2Cw_100%2Cc_fill%2Cg_faces:auto%2Ce_sharpen/https%3A//cdn.abcotvs.com/dip/images/17585754_081925-wls-mi-stabbing-vid-n1-vid.jpg%3Fw%3D1600
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://abcotv.hb-api.omtrdc.net/api/v1/sessions/f5e47ec2679dc6ec78ddf5997a3aef9c1228647d78b4f51fe1dc9c21de5037ec/events
+  query: null
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 2
+- url: https://ep2.adtrafficquality.google/generate_204?BcQIsA
+  query:
+    BcQIsA: null
+  filter: /generate_204?$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:58 GMT
+  stack:
+    - fileName: https://ep2.adtrafficquality.google/sodar/sodar2/237/runner.html
+      source: >-
+        requested from
+        https://ep2.adtrafficquality.google/sodar/sodar2/237/runner.html and
+        matched with easyprivacy.txt filter /generate_204?$image
+  occurrances: 1
+- url: >-
+    https://trc.taboola.com/abcotvweb-abc7sf/log/3/bulk?route=AM%3AAM%3AV&lti=trecs&tvi50=10821&tvi62=23565&cv=20250819-5-RELEASE&bulkSize=9
+  query:
+    route: AM:AM:V
+    lti: trecs
+    tvi50: 10821
+    tvi62: 23565
+    cv: 20250819-5-RELEASE
+    bulkSize: 9
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:59 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://cdn.taboola.com/libtrc/static/thumbnails/f539211219b796ffbb49949997c764f0.png
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:03:59 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://sb.scorecardresearch.com/p?c1=19&c2=15382676&ns_ap_an=Unified%20Player&ns_ap_pn=js&ns_ap_pv=5&c12=_&name=foreground&ns_ap_ec=1&ns_ap_ev=start&ns_ap_device=Win32&ns_ap_id=1755687842156&ns_ap_csf=1&ns_ap_bi=unknown&ns_ap_pfm=webbrowser&ns_ap_pfv=Chrome%20126.0.6478.126&ns_ap_ver=unknown&ns_ap_sv=7.8.0%2B2310050509&ns_ap_bv=7.8.0%2B2310050509&ns_ap_smv=6.4&ns_type=view&ns_ap_gs=1755687837143&ns_ts=1755687837142&ns_ap_cfg=11101011-110-3C-7D0-A-1F-1E-1E-12C-A&ns_ap_env=0-0-2&ns_ap_ut=60000&cs_fpcu=bf1bc7261dcf44bfa84960b312b743ea&ns_ap_ar=unknown&ns_ap_cs=1&ns_ap_fg=1&ns_ap_dft=0&ns_ap_dbt=0&ns_ap_dit=0&ns_ap_as=1&ns_ap_das=0&ns_ap_usage=0&ns_radio=unknown&cs_ucfr=1&ns_ap_install=1755687837143&ns_ap_ft=0&ns_ap_bt=0&ns_ap_it=0&ns_ap_res=1680x927&ns_ap_sd=800x600&ns_ap_po=0x0&ns_ap_lang=en-GB&ns_ap_jb=unknown&ns_c=UTF-8&c7=https%3A%2F%2Fabc7news.com%2Fpost%2Fwarriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%2F17512348%2F&c8=Warriors-Lakers%20announced%20as%20Golden%20State%27s%20NBA%20season%20opener%3B%20home%20opener%20and%20Christmas%20Day%20games%20announced%20-%20ABC7%20San%20Francisco&c9=
+  query:
+    c1: 19
+    c2: 15382676
+    ns_ap_an: Unified Player
+    ns_ap_pn: js
+    ns_ap_pv: 5
+    c12: _
+    name: foreground
+    ns_ap_ec: 1
+    ns_ap_ev: start
+    ns_ap_device: Win32
+    ns_ap_id: 1755687842156
+    ns_ap_csf: 1
+    ns_ap_bi: unknown
+    ns_ap_pfm: webbrowser
+    ns_ap_pfv: Chrome 126.0.6478.126
+    ns_ap_ver: unknown
+    ns_ap_sv: 7.8.0+2310050509
+    ns_ap_bv: 7.8.0+2310050509
+    ns_ap_smv: 6.4
+    ns_type: view
+    ns_ap_gs: 1755687837143
+    ns_ts: 1755687837142
+    ns_ap_cfg: 11101011-110-3C-7D0-A-1F-1E-1E-12C-A
+    ns_ap_env: 0-0-2
+    ns_ap_ut: 60000
+    cs_fpcu: bf1bc7261dcf44bfa84960b312b743ea
+    ns_ap_ar: unknown
+    ns_ap_cs: 1
+    ns_ap_fg: 1
+    ns_ap_dft: 0
+    ns_ap_dbt: 0
+    ns_ap_dit: 0
+    ns_ap_as: 1
+    ns_ap_das: 0
+    ns_ap_usage: 0
+    ns_radio: unknown
+    cs_ucfr: 1
+    ns_ap_install: 1755687837143
+    ns_ap_ft: 0
+    ns_ap_bt: 0
+    ns_ap_it: 0
+    ns_ap_res: 1680x927
+    ns_ap_sd: 800x600
+    ns_ap_po: '0x0'
+    ns_ap_lang: en-GB
+    ns_ap_jb: unknown
+    ns_c: UTF-8
+    c7: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+    c8: >-
+      Warriors-Lakers announced as Golden State's NBA season opener; home opener
+      and Christmas Day games announced - ABC7 San Francisco
+    c9: ''
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:04:02 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 2
+- url: >-
+    https://sw88.go.com/b/ss/wdgotvkgoresponsive,wdgotvsecondaryresponsive/1/JS-2.27.0/s31178751811882?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2012%3A4%3A3%203%20-60&mid=00338532013504571700364642958194959708&aamlh=6&ce=UTF-8&ns=abcotv&pageName=sports%2Fpost_video%2Fmatchups-announced-for-warriors-season-and-home-openers-christmas-day%3D17512348&g=https%3A%2F%2Fabc7news.com%2Fpost%2Fwarriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%2F17512348%2F&c.&app_version=ABC7%20SAN%20FRANCISCO%20WEB%202.0.1&author=N%2FA&canonical_url=https%3A%2F%2Fwww.espn.com%2Fnba%2Fstory%2F_%2Fid%2F45927979%2Frockets-thunder-warriors-lakers-open-season%3Fex_cid%3Despnapi_affiliate_abcotv&content_last_update_date=2025-08-12%2014%3A48%3A46%20%2B00%3A00&content_publish_date=2025-08-12%2014%3A47%3A00%20%2B00%3A00&content_type=post_video&day_of_week=Wednesday&edition=kgo&editorial_ad_keywords=espn%2C%20news%2C%20oklahoma-city-thunder%2C%20golden-state-warriors%2C%20dallas-mavericks%2C%20minnesota-timberwolves%2C%20houston-rockets%2C%20denver-nuggets%2C%20detroit-pistons%2C%20boston-celtics%2C%20nba%2C%20los-angeles-lakers%2C%20cleveland-cavaliers%2C%20new-york-knicks%2C%20milwaukee-bucks%2C%20atlanta-hawks%2C%20san-antonio-spurs%2C%2017512348&editorial_genre=sports&editorial_location=san-francisco&editorial_other_subjects=golden-state-warriors%2Cnba%2Cbasketball%2Cchase-center%2Csan-francisco%2Cespn%2Cnews%2Coklahoma-city-thunder%2Cgolden-state-warriors%2Cdallas-mavericks%2Cminnesota-timberwolves%2Chouston-rockets%2Cdenver-nuggets%2Cdetroit-pistons%2Cboston-celtics%2Cnba%2Clos-angeles-lakers%2Ccleveland-cavaliers%2Cnew-york-knicks%2Cmilwaukee-bucks%2Catlanta-hawks%2Csan-antonio-spurs&editorial_provider=N%2FA&editorial_publisher=N%2FA&editorial_source=ESPN&language=en&login_status=not-logged-in&orientation=N%2FA&page_id=17512348&page_infrastructure=fitt&page_name=sports%2Fpost_video%2Fmatchups-announced-for-warriors-season-and-home-openers-christmas-day%3D17512348&page_url=https%3A%2F%2Fabc7news.com%2Fpost%2Fwarriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%2F17512348%2F&platform=OTV%20Website&portal=news&post_available=N%2FA&prev_page=sports%2Fpost_video%2Fmatchups-announced-for-warriors-season-and-home-openers-christmas-day%3D17512348&prev_url=N%2FA&section1=sports&section2=abcotv%2Fsports&site=kgo&story_id=17512348&story_title=Matchups%20announced%20for%20Warriors%20season%20and%20home%20openers%2C%20Christmas%20Day&swid=F003A66F-543D-471F-C763-1F587F9B7CF4&time_of_day=4%3A03%20AM&userab_cookie=0&event_name=percent%20page%20viewed&page_title=Warriors-Lakers%20announced%20as%20Golden%20State%27s%20NBA%20season%20opener%3B%20home%20opener%20and%20Christmas%20Day%20games%20announced%20-%20ABC7%20San%20Francisco&search_term_input=N%2FA&partner=N%2FA&timestamp=1755687834497&sweepstake_name=N%2FA&sweepstake_id=N%2FA&sweepstake_start=N%2FA&width=1680&height=927&event_detail=10percent%20viewed&link_name=10percent%20viewed&.c&pe=lnk_o&pev2=percent%20page%20viewed&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=19916ABB53224B2C0A490D45%40AdobeOrg&lrt=1&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 12:4:3 3 -60
+    mid: '00338532013504571700364642958194959708'
+    aamlh: 6
+    ce: UTF-8
+    ns: abcotv
+    pageName: >-
+      sports/post_video/matchups-announced-for-warriors-season-and-home-openers-christmas-day=17512348
+    g: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+    c.: null
+    app_version: ABC7 SAN FRANCISCO WEB 2.0.1
+    author: N/A
+    canonical_url: >-
+      https://www.espn.com/nba/story/_/id/45927979/rockets-thunder-warriors-lakers-open-season?ex_cid=espnapi_affiliate_abcotv
+    content_last_update_date: '2025-08-12 14:48:46 +00:00'
+    content_publish_date: '2025-08-12 14:47:00 +00:00'
+    content_type: post_video
+    day_of_week: Wednesday
+    edition: kgo
+    editorial_ad_keywords: >-
+      espn, news, oklahoma-city-thunder, golden-state-warriors,
+      dallas-mavericks, minnesota-timberwolves, houston-rockets, denver-nuggets,
+      detroit-pistons, boston-celtics, nba, los-angeles-lakers,
+      cleveland-cavaliers, new-york-knicks, milwaukee-bucks, atlanta-hawks,
+      san-antonio-spurs, 17512348
+    editorial_genre: sports
+    editorial_location: san-francisco
+    editorial_other_subjects: >-
+      golden-state-warriors,nba,basketball,chase-center,san-francisco,espn,news,oklahoma-city-thunder,golden-state-warriors,dallas-mavericks,minnesota-timberwolves,houston-rockets,denver-nuggets,detroit-pistons,boston-celtics,nba,los-angeles-lakers,cleveland-cavaliers,new-york-knicks,milwaukee-bucks,atlanta-hawks,san-antonio-spurs
+    editorial_provider: N/A
+    editorial_publisher: N/A
+    editorial_source: ESPN
+    language: en
+    login_status: not-logged-in
+    orientation: N/A
+    page_id: 17512348
+    page_infrastructure: fitt
+    page_name: >-
+      sports/post_video/matchups-announced-for-warriors-season-and-home-openers-christmas-day=17512348
+    page_url: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+    platform: OTV Website
+    portal: news
+    post_available: N/A
+    prev_page: >-
+      sports/post_video/matchups-announced-for-warriors-season-and-home-openers-christmas-day=17512348
+    prev_url: N/A
+    section1: sports
+    section2: abcotv/sports
+    site: kgo
+    story_id: 17512348
+    story_title: Matchups announced for Warriors season and home openers, Christmas Day
+    swid: F003A66F-543D-471F-C763-1F587F9B7CF4
+    time_of_day: 4:03 AM
+    userab_cookie: 0
+    event_name: percent page viewed
+    page_title: >-
+      Warriors-Lakers announced as Golden State's NBA season opener; home opener
+      and Christmas Day games announced - ABC7 San Francisco
+    search_term_input: N/A
+    partner: N/A
+    timestamp: 1755687834497
+    sweepstake_name: N/A
+    sweepstake_id: N/A
+    sweepstake_start: N/A
+    width: 1680
+    height: 927
+    event_detail: 10percent viewed
+    link_name: 10percent viewed
+    .c: null
+    pe: lnk_o
+    pev2: percent page viewed
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: 19916ABB53224B2C0A490D45@AdobeOrg
+    lrt: 1
+    AQE: 1
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:04:03 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://sw88.go.com/b/ss/wdgotvkgoresponsive,wdgotvsecondaryresponsive/1/JS-2.27.0/s39186778108456?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2012%3A4%3A3%203%20-60&mid=00338532013504571700364642958194959708&aamlh=6&ce=UTF-8&ns=abcotv&pageName=sports%2Fpost_video%2Fmatchups-announced-for-warriors-season-and-home-openers-christmas-day%3D17512348&g=https%3A%2F%2Fabc7news.com%2Fpost%2Fwarriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%2F17512348%2F&c.&app_version=ABC7%20SAN%20FRANCISCO%20WEB%202.0.1&author=N%2FA&canonical_url=https%3A%2F%2Fwww.espn.com%2Fnba%2Fstory%2F_%2Fid%2F45927979%2Frockets-thunder-warriors-lakers-open-season%3Fex_cid%3Despnapi_affiliate_abcotv&content_last_update_date=2025-08-12%2014%3A48%3A46%20%2B00%3A00&content_publish_date=2025-08-12%2014%3A47%3A00%20%2B00%3A00&content_type=post_video&day_of_week=Wednesday&edition=kgo&editorial_ad_keywords=espn%2C%20news%2C%20oklahoma-city-thunder%2C%20golden-state-warriors%2C%20dallas-mavericks%2C%20minnesota-timberwolves%2C%20houston-rockets%2C%20denver-nuggets%2C%20detroit-pistons%2C%20boston-celtics%2C%20nba%2C%20los-angeles-lakers%2C%20cleveland-cavaliers%2C%20new-york-knicks%2C%20milwaukee-bucks%2C%20atlanta-hawks%2C%20san-antonio-spurs%2C%2017512348&editorial_genre=sports&editorial_location=san-francisco&editorial_other_subjects=golden-state-warriors%2Cnba%2Cbasketball%2Cchase-center%2Csan-francisco%2Cespn%2Cnews%2Coklahoma-city-thunder%2Cgolden-state-warriors%2Cdallas-mavericks%2Cminnesota-timberwolves%2Chouston-rockets%2Cdenver-nuggets%2Cdetroit-pistons%2Cboston-celtics%2Cnba%2Clos-angeles-lakers%2Ccleveland-cavaliers%2Cnew-york-knicks%2Cmilwaukee-bucks%2Catlanta-hawks%2Csan-antonio-spurs&editorial_provider=N%2FA&editorial_publisher=N%2FA&editorial_source=ESPN&language=en&login_status=not-logged-in&orientation=N%2FA&page_id=17512348&page_infrastructure=fitt&page_name=sports%2Fpost_video%2Fmatchups-announced-for-warriors-season-and-home-openers-christmas-day%3D17512348&page_url=https%3A%2F%2Fabc7news.com%2Fpost%2Fwarriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%2F17512348%2F&platform=OTV%20Website&portal=news&post_available=N%2FA&prev_page=sports%2Fpost_video%2Fmatchups-announced-for-warriors-season-and-home-openers-christmas-day%3D17512348&prev_url=N%2FA&section1=sports&section2=abcotv%2Fsports&site=kgo&story_id=17512348&story_title=Matchups%20announced%20for%20Warriors%20season%20and%20home%20openers%2C%20Christmas%20Day&swid=F003A66F-543D-471F-C763-1F587F9B7CF4&time_of_day=4%3A04%20AM&userab_cookie=0&event_name=percent%20page%20viewed&page_title=Warriors-Lakers%20announced%20as%20Golden%20State%27s%20NBA%20season%20opener%3B%20home%20opener%20and%20Christmas%20Day%20games%20announced%20-%20ABC7%20San%20Francisco&search_term_input=N%2FA&partner=N%2FA&timestamp=1755687843332&sweepstake_name=N%2FA&sweepstake_id=N%2FA&sweepstake_start=N%2FA&width=1680&height=927&event_detail=25percent%20viewed&link_name=25percent%20viewed&.c&pe=lnk_o&pev2=percent%20page%20viewed&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=19916ABB53224B2C0A490D45%40AdobeOrg&lrt=1&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 12:4:3 3 -60
+    mid: '00338532013504571700364642958194959708'
+    aamlh: 6
+    ce: UTF-8
+    ns: abcotv
+    pageName: >-
+      sports/post_video/matchups-announced-for-warriors-season-and-home-openers-christmas-day=17512348
+    g: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+    c.: null
+    app_version: ABC7 SAN FRANCISCO WEB 2.0.1
+    author: N/A
+    canonical_url: >-
+      https://www.espn.com/nba/story/_/id/45927979/rockets-thunder-warriors-lakers-open-season?ex_cid=espnapi_affiliate_abcotv
+    content_last_update_date: '2025-08-12 14:48:46 +00:00'
+    content_publish_date: '2025-08-12 14:47:00 +00:00'
+    content_type: post_video
+    day_of_week: Wednesday
+    edition: kgo
+    editorial_ad_keywords: >-
+      espn, news, oklahoma-city-thunder, golden-state-warriors,
+      dallas-mavericks, minnesota-timberwolves, houston-rockets, denver-nuggets,
+      detroit-pistons, boston-celtics, nba, los-angeles-lakers,
+      cleveland-cavaliers, new-york-knicks, milwaukee-bucks, atlanta-hawks,
+      san-antonio-spurs, 17512348
+    editorial_genre: sports
+    editorial_location: san-francisco
+    editorial_other_subjects: >-
+      golden-state-warriors,nba,basketball,chase-center,san-francisco,espn,news,oklahoma-city-thunder,golden-state-warriors,dallas-mavericks,minnesota-timberwolves,houston-rockets,denver-nuggets,detroit-pistons,boston-celtics,nba,los-angeles-lakers,cleveland-cavaliers,new-york-knicks,milwaukee-bucks,atlanta-hawks,san-antonio-spurs
+    editorial_provider: N/A
+    editorial_publisher: N/A
+    editorial_source: ESPN
+    language: en
+    login_status: not-logged-in
+    orientation: N/A
+    page_id: 17512348
+    page_infrastructure: fitt
+    page_name: >-
+      sports/post_video/matchups-announced-for-warriors-season-and-home-openers-christmas-day=17512348
+    page_url: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+    platform: OTV Website
+    portal: news
+    post_available: N/A
+    prev_page: >-
+      sports/post_video/matchups-announced-for-warriors-season-and-home-openers-christmas-day=17512348
+    prev_url: N/A
+    section1: sports
+    section2: abcotv/sports
+    site: kgo
+    story_id: 17512348
+    story_title: Matchups announced for Warriors season and home openers, Christmas Day
+    swid: F003A66F-543D-471F-C763-1F587F9B7CF4
+    time_of_day: 4:04 AM
+    userab_cookie: 0
+    event_name: percent page viewed
+    page_title: >-
+      Warriors-Lakers announced as Golden State's NBA season opener; home opener
+      and Christmas Day games announced - ABC7 San Francisco
+    search_term_input: N/A
+    partner: N/A
+    timestamp: 1755687843332
+    sweepstake_name: N/A
+    sweepstake_id: N/A
+    sweepstake_start: N/A
+    width: 1680
+    height: 927
+    event_detail: 25percent viewed
+    link_name: 25percent viewed
+    .c: null
+    pe: lnk_o
+    pev2: percent page viewed
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: 19916ABB53224B2C0A490D45@AdobeOrg
+    lrt: 1
+    AQE: 1
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:04:03 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://sw88.go.com/b/ss/wdgotvkgoresponsive,wdgotvsecondaryresponsive/1/JS-2.27.0/s39370677095268?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2012%3A4%3A3%203%20-60&mid=00338532013504571700364642958194959708&aamlh=6&ce=UTF-8&ns=abcotv&pageName=sports%2Fpost_video%2Fmatchups-announced-for-warriors-season-and-home-openers-christmas-day%3D17512348&g=https%3A%2F%2Fabc7news.com%2Fpost%2Fwarriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%2F17512348%2F&c.&app_version=ABC7%20SAN%20FRANCISCO%20WEB%202.0.1&author=N%2FA&canonical_url=https%3A%2F%2Fwww.espn.com%2Fnba%2Fstory%2F_%2Fid%2F45927979%2Frockets-thunder-warriors-lakers-open-season%3Fex_cid%3Despnapi_affiliate_abcotv&content_last_update_date=2025-08-12%2014%3A48%3A46%20%2B00%3A00&content_publish_date=2025-08-12%2014%3A47%3A00%20%2B00%3A00&content_type=post_video&day_of_week=Wednesday&edition=kgo&editorial_ad_keywords=espn%2C%20news%2C%20oklahoma-city-thunder%2C%20golden-state-warriors%2C%20dallas-mavericks%2C%20minnesota-timberwolves%2C%20houston-rockets%2C%20denver-nuggets%2C%20detroit-pistons%2C%20boston-celtics%2C%20nba%2C%20los-angeles-lakers%2C%20cleveland-cavaliers%2C%20new-york-knicks%2C%20milwaukee-bucks%2C%20atlanta-hawks%2C%20san-antonio-spurs%2C%2017512348&editorial_genre=sports&editorial_location=san-francisco&editorial_other_subjects=golden-state-warriors%2Cnba%2Cbasketball%2Cchase-center%2Csan-francisco%2Cespn%2Cnews%2Coklahoma-city-thunder%2Cgolden-state-warriors%2Cdallas-mavericks%2Cminnesota-timberwolves%2Chouston-rockets%2Cdenver-nuggets%2Cdetroit-pistons%2Cboston-celtics%2Cnba%2Clos-angeles-lakers%2Ccleveland-cavaliers%2Cnew-york-knicks%2Cmilwaukee-bucks%2Catlanta-hawks%2Csan-antonio-spurs&editorial_provider=N%2FA&editorial_publisher=N%2FA&editorial_source=ESPN&language=en&login_status=not-logged-in&orientation=N%2FA&page_id=17512348&page_infrastructure=fitt&page_name=sports%2Fpost_video%2Fmatchups-announced-for-warriors-season-and-home-openers-christmas-day%3D17512348&page_url=https%3A%2F%2Fabc7news.com%2Fpost%2Fwarriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%2F17512348%2F&platform=OTV%20Website&portal=news&post_available=N%2FA&prev_page=sports%2Fpost_video%2Fmatchups-announced-for-warriors-season-and-home-openers-christmas-day%3D17512348&prev_url=N%2FA&section1=sports&section2=abcotv%2Fsports&site=kgo&story_id=17512348&story_title=Matchups%20announced%20for%20Warriors%20season%20and%20home%20openers%2C%20Christmas%20Day&swid=F003A66F-543D-471F-C763-1F587F9B7CF4&time_of_day=4%3A04%20AM&userab_cookie=0&event_name=percent%20page%20viewed&page_title=Warriors-Lakers%20announced%20as%20Golden%20State%27s%20NBA%20season%20opener%3B%20home%20opener%20and%20Christmas%20Day%20games%20announced%20-%20ABC7%20San%20Francisco&search_term_input=N%2FA&partner=N%2FA&timestamp=1755687843335&sweepstake_name=N%2FA&sweepstake_id=N%2FA&sweepstake_start=N%2FA&width=1680&height=927&event_detail=50percent%20viewed&link_name=50percent%20viewed&.c&pe=lnk_o&pev2=percent%20page%20viewed&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=19916ABB53224B2C0A490D45%40AdobeOrg&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 12:4:3 3 -60
+    mid: '00338532013504571700364642958194959708'
+    aamlh: 6
+    ce: UTF-8
+    ns: abcotv
+    pageName: >-
+      sports/post_video/matchups-announced-for-warriors-season-and-home-openers-christmas-day=17512348
+    g: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+    c.: null
+    app_version: ABC7 SAN FRANCISCO WEB 2.0.1
+    author: N/A
+    canonical_url: >-
+      https://www.espn.com/nba/story/_/id/45927979/rockets-thunder-warriors-lakers-open-season?ex_cid=espnapi_affiliate_abcotv
+    content_last_update_date: '2025-08-12 14:48:46 +00:00'
+    content_publish_date: '2025-08-12 14:47:00 +00:00'
+    content_type: post_video
+    day_of_week: Wednesday
+    edition: kgo
+    editorial_ad_keywords: >-
+      espn, news, oklahoma-city-thunder, golden-state-warriors,
+      dallas-mavericks, minnesota-timberwolves, houston-rockets, denver-nuggets,
+      detroit-pistons, boston-celtics, nba, los-angeles-lakers,
+      cleveland-cavaliers, new-york-knicks, milwaukee-bucks, atlanta-hawks,
+      san-antonio-spurs, 17512348
+    editorial_genre: sports
+    editorial_location: san-francisco
+    editorial_other_subjects: >-
+      golden-state-warriors,nba,basketball,chase-center,san-francisco,espn,news,oklahoma-city-thunder,golden-state-warriors,dallas-mavericks,minnesota-timberwolves,houston-rockets,denver-nuggets,detroit-pistons,boston-celtics,nba,los-angeles-lakers,cleveland-cavaliers,new-york-knicks,milwaukee-bucks,atlanta-hawks,san-antonio-spurs
+    editorial_provider: N/A
+    editorial_publisher: N/A
+    editorial_source: ESPN
+    language: en
+    login_status: not-logged-in
+    orientation: N/A
+    page_id: 17512348
+    page_infrastructure: fitt
+    page_name: >-
+      sports/post_video/matchups-announced-for-warriors-season-and-home-openers-christmas-day=17512348
+    page_url: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+    platform: OTV Website
+    portal: news
+    post_available: N/A
+    prev_page: >-
+      sports/post_video/matchups-announced-for-warriors-season-and-home-openers-christmas-day=17512348
+    prev_url: N/A
+    section1: sports
+    section2: abcotv/sports
+    site: kgo
+    story_id: 17512348
+    story_title: Matchups announced for Warriors season and home openers, Christmas Day
+    swid: F003A66F-543D-471F-C763-1F587F9B7CF4
+    time_of_day: 4:04 AM
+    userab_cookie: 0
+    event_name: percent page viewed
+    page_title: >-
+      Warriors-Lakers announced as Golden State's NBA season opener; home opener
+      and Christmas Day games announced - ABC7 San Francisco
+    search_term_input: N/A
+    partner: N/A
+    timestamp: 1755687843335
+    sweepstake_name: N/A
+    sweepstake_id: N/A
+    sweepstake_start: N/A
+    width: 1680
+    height: 927
+    event_detail: 50percent viewed
+    link_name: 50percent viewed
+    .c: null
+    pe: lnk_o
+    pev2: percent page viewed
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: 19916ABB53224B2C0A490D45@AdobeOrg
+    AQE: 1
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:04:03 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://sw88.go.com/b/ss/wdgotvkgoresponsive,wdgotvsecondaryresponsive/1/JS-2.27.0/s32359977871662?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2012%3A4%3A3%203%20-60&mid=00338532013504571700364642958194959708&aamlh=6&ce=UTF-8&ns=abcotv&pageName=sports%2Fpost_video%2Fmatchups-announced-for-warriors-season-and-home-openers-christmas-day%3D17512348&g=https%3A%2F%2Fabc7news.com%2Fpost%2Fwarriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%2F17512348%2F&c.&app_version=ABC7%20SAN%20FRANCISCO%20WEB%202.0.1&author=N%2FA&canonical_url=https%3A%2F%2Fwww.espn.com%2Fnba%2Fstory%2F_%2Fid%2F45927979%2Frockets-thunder-warriors-lakers-open-season%3Fex_cid%3Despnapi_affiliate_abcotv&content_last_update_date=2025-08-12%2014%3A48%3A46%20%2B00%3A00&content_publish_date=2025-08-12%2014%3A47%3A00%20%2B00%3A00&content_type=post_video&day_of_week=Wednesday&edition=kgo&editorial_ad_keywords=espn%2C%20news%2C%20oklahoma-city-thunder%2C%20golden-state-warriors%2C%20dallas-mavericks%2C%20minnesota-timberwolves%2C%20houston-rockets%2C%20denver-nuggets%2C%20detroit-pistons%2C%20boston-celtics%2C%20nba%2C%20los-angeles-lakers%2C%20cleveland-cavaliers%2C%20new-york-knicks%2C%20milwaukee-bucks%2C%20atlanta-hawks%2C%20san-antonio-spurs%2C%2017512348&editorial_genre=sports&editorial_location=san-francisco&editorial_other_subjects=golden-state-warriors%2Cnba%2Cbasketball%2Cchase-center%2Csan-francisco%2Cespn%2Cnews%2Coklahoma-city-thunder%2Cgolden-state-warriors%2Cdallas-mavericks%2Cminnesota-timberwolves%2Chouston-rockets%2Cdenver-nuggets%2Cdetroit-pistons%2Cboston-celtics%2Cnba%2Clos-angeles-lakers%2Ccleveland-cavaliers%2Cnew-york-knicks%2Cmilwaukee-bucks%2Catlanta-hawks%2Csan-antonio-spurs&editorial_provider=N%2FA&editorial_publisher=N%2FA&editorial_source=ESPN&language=en&login_status=not-logged-in&orientation=N%2FA&page_id=17512348&page_infrastructure=fitt&page_name=sports%2Fpost_video%2Fmatchups-announced-for-warriors-season-and-home-openers-christmas-day%3D17512348&page_url=https%3A%2F%2Fabc7news.com%2Fpost%2Fwarriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%2F17512348%2F&platform=OTV%20Website&portal=news&post_available=N%2FA&prev_page=sports%2Fpost_video%2Fmatchups-announced-for-warriors-season-and-home-openers-christmas-day%3D17512348&prev_url=N%2FA&section1=sports&section2=abcotv%2Fsports&site=kgo&story_id=17512348&story_title=Matchups%20announced%20for%20Warriors%20season%20and%20home%20openers%2C%20Christmas%20Day&swid=F003A66F-543D-471F-C763-1F587F9B7CF4&time_of_day=4%3A04%20AM&userab_cookie=0&event_name=percent%20page%20viewed&page_title=Warriors-Lakers%20announced%20as%20Golden%20State%27s%20NBA%20season%20opener%3B%20home%20opener%20and%20Christmas%20Day%20games%20announced%20-%20ABC7%20San%20Francisco&search_term_input=N%2FA&partner=N%2FA&timestamp=1755687843337&sweepstake_name=N%2FA&sweepstake_id=N%2FA&sweepstake_start=N%2FA&width=1680&height=927&event_detail=75percent%20viewed&link_name=75percent%20viewed&.c&pe=lnk_o&pev2=percent%20page%20viewed&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=19916ABB53224B2C0A490D45%40AdobeOrg&lrt=1&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 12:4:3 3 -60
+    mid: '00338532013504571700364642958194959708'
+    aamlh: 6
+    ce: UTF-8
+    ns: abcotv
+    pageName: >-
+      sports/post_video/matchups-announced-for-warriors-season-and-home-openers-christmas-day=17512348
+    g: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+    c.: null
+    app_version: ABC7 SAN FRANCISCO WEB 2.0.1
+    author: N/A
+    canonical_url: >-
+      https://www.espn.com/nba/story/_/id/45927979/rockets-thunder-warriors-lakers-open-season?ex_cid=espnapi_affiliate_abcotv
+    content_last_update_date: '2025-08-12 14:48:46 +00:00'
+    content_publish_date: '2025-08-12 14:47:00 +00:00'
+    content_type: post_video
+    day_of_week: Wednesday
+    edition: kgo
+    editorial_ad_keywords: >-
+      espn, news, oklahoma-city-thunder, golden-state-warriors,
+      dallas-mavericks, minnesota-timberwolves, houston-rockets, denver-nuggets,
+      detroit-pistons, boston-celtics, nba, los-angeles-lakers,
+      cleveland-cavaliers, new-york-knicks, milwaukee-bucks, atlanta-hawks,
+      san-antonio-spurs, 17512348
+    editorial_genre: sports
+    editorial_location: san-francisco
+    editorial_other_subjects: >-
+      golden-state-warriors,nba,basketball,chase-center,san-francisco,espn,news,oklahoma-city-thunder,golden-state-warriors,dallas-mavericks,minnesota-timberwolves,houston-rockets,denver-nuggets,detroit-pistons,boston-celtics,nba,los-angeles-lakers,cleveland-cavaliers,new-york-knicks,milwaukee-bucks,atlanta-hawks,san-antonio-spurs
+    editorial_provider: N/A
+    editorial_publisher: N/A
+    editorial_source: ESPN
+    language: en
+    login_status: not-logged-in
+    orientation: N/A
+    page_id: 17512348
+    page_infrastructure: fitt
+    page_name: >-
+      sports/post_video/matchups-announced-for-warriors-season-and-home-openers-christmas-day=17512348
+    page_url: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+    platform: OTV Website
+    portal: news
+    post_available: N/A
+    prev_page: >-
+      sports/post_video/matchups-announced-for-warriors-season-and-home-openers-christmas-day=17512348
+    prev_url: N/A
+    section1: sports
+    section2: abcotv/sports
+    site: kgo
+    story_id: 17512348
+    story_title: Matchups announced for Warriors season and home openers, Christmas Day
+    swid: F003A66F-543D-471F-C763-1F587F9B7CF4
+    time_of_day: 4:04 AM
+    userab_cookie: 0
+    event_name: percent page viewed
+    page_title: >-
+      Warriors-Lakers announced as Golden State's NBA season opener; home opener
+      and Christmas Day games announced - ABC7 San Francisco
+    search_term_input: N/A
+    partner: N/A
+    timestamp: 1755687843337
+    sweepstake_name: N/A
+    sweepstake_id: N/A
+    sweepstake_start: N/A
+    width: 1680
+    height: 927
+    event_detail: 75percent viewed
+    link_name: 75percent viewed
+    .c: null
+    pe: lnk_o
+    pev2: percent page viewed
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: 19916ABB53224B2C0A490D45@AdobeOrg
+    lrt: 1
+    AQE: 1
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:04:03 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://sw88.go.com/b/ss/wdgotvkgoresponsive,wdgotvsecondaryresponsive/1/JS-2.27.0/s32961507552335?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2012%3A4%3A3%203%20-60&mid=00338532013504571700364642958194959708&aamlh=6&ce=UTF-8&ns=abcotv&pageName=sports%2Fpost_video%2Fmatchups-announced-for-warriors-season-and-home-openers-christmas-day%3D17512348&g=https%3A%2F%2Fabc7news.com%2Fpost%2Fwarriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%2F17512348%2F&c.&app_version=ABC7%20SAN%20FRANCISCO%20WEB%202.0.1&author=N%2FA&canonical_url=https%3A%2F%2Fwww.espn.com%2Fnba%2Fstory%2F_%2Fid%2F45927979%2Frockets-thunder-warriors-lakers-open-season%3Fex_cid%3Despnapi_affiliate_abcotv&content_last_update_date=2025-08-12%2014%3A48%3A46%20%2B00%3A00&content_publish_date=2025-08-12%2014%3A47%3A00%20%2B00%3A00&content_type=post_video&day_of_week=Wednesday&edition=kgo&editorial_ad_keywords=espn%2C%20news%2C%20oklahoma-city-thunder%2C%20golden-state-warriors%2C%20dallas-mavericks%2C%20minnesota-timberwolves%2C%20houston-rockets%2C%20denver-nuggets%2C%20detroit-pistons%2C%20boston-celtics%2C%20nba%2C%20los-angeles-lakers%2C%20cleveland-cavaliers%2C%20new-york-knicks%2C%20milwaukee-bucks%2C%20atlanta-hawks%2C%20san-antonio-spurs%2C%2017512348&editorial_genre=sports&editorial_location=san-francisco&editorial_other_subjects=golden-state-warriors%2Cnba%2Cbasketball%2Cchase-center%2Csan-francisco%2Cespn%2Cnews%2Coklahoma-city-thunder%2Cgolden-state-warriors%2Cdallas-mavericks%2Cminnesota-timberwolves%2Chouston-rockets%2Cdenver-nuggets%2Cdetroit-pistons%2Cboston-celtics%2Cnba%2Clos-angeles-lakers%2Ccleveland-cavaliers%2Cnew-york-knicks%2Cmilwaukee-bucks%2Catlanta-hawks%2Csan-antonio-spurs&editorial_provider=N%2FA&editorial_publisher=N%2FA&editorial_source=ESPN&language=en&login_status=not-logged-in&orientation=N%2FA&page_id=17512348&page_infrastructure=fitt&page_name=sports%2Fpost_video%2Fmatchups-announced-for-warriors-season-and-home-openers-christmas-day%3D17512348&page_url=https%3A%2F%2Fabc7news.com%2Fpost%2Fwarriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%2F17512348%2F&platform=OTV%20Website&portal=news&post_available=N%2FA&prev_page=sports%2Fpost_video%2Fmatchups-announced-for-warriors-season-and-home-openers-christmas-day%3D17512348&prev_url=N%2FA&section1=sports&section2=abcotv%2Fsports&site=kgo&story_id=17512348&story_title=Matchups%20announced%20for%20Warriors%20season%20and%20home%20openers%2C%20Christmas%20Day&swid=F003A66F-543D-471F-C763-1F587F9B7CF4&time_of_day=4%3A04%20AM&userab_cookie=0&event_name=percent%20page%20viewed&page_title=Warriors-Lakers%20announced%20as%20Golden%20State%27s%20NBA%20season%20opener%3B%20home%20opener%20and%20Christmas%20Day%20games%20announced%20-%20ABC7%20San%20Francisco&search_term_input=N%2FA&partner=N%2FA&timestamp=1755687843338&sweepstake_name=N%2FA&sweepstake_id=N%2FA&sweepstake_start=N%2FA&width=1680&height=927&event_detail=90percent%20viewed&link_name=90percent%20viewed&.c&pe=lnk_o&pev2=percent%20page%20viewed&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=19916ABB53224B2C0A490D45%40AdobeOrg&lrt=1&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 12:4:3 3 -60
+    mid: '00338532013504571700364642958194959708'
+    aamlh: 6
+    ce: UTF-8
+    ns: abcotv
+    pageName: >-
+      sports/post_video/matchups-announced-for-warriors-season-and-home-openers-christmas-day=17512348
+    g: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+    c.: null
+    app_version: ABC7 SAN FRANCISCO WEB 2.0.1
+    author: N/A
+    canonical_url: >-
+      https://www.espn.com/nba/story/_/id/45927979/rockets-thunder-warriors-lakers-open-season?ex_cid=espnapi_affiliate_abcotv
+    content_last_update_date: '2025-08-12 14:48:46 +00:00'
+    content_publish_date: '2025-08-12 14:47:00 +00:00'
+    content_type: post_video
+    day_of_week: Wednesday
+    edition: kgo
+    editorial_ad_keywords: >-
+      espn, news, oklahoma-city-thunder, golden-state-warriors,
+      dallas-mavericks, minnesota-timberwolves, houston-rockets, denver-nuggets,
+      detroit-pistons, boston-celtics, nba, los-angeles-lakers,
+      cleveland-cavaliers, new-york-knicks, milwaukee-bucks, atlanta-hawks,
+      san-antonio-spurs, 17512348
+    editorial_genre: sports
+    editorial_location: san-francisco
+    editorial_other_subjects: >-
+      golden-state-warriors,nba,basketball,chase-center,san-francisco,espn,news,oklahoma-city-thunder,golden-state-warriors,dallas-mavericks,minnesota-timberwolves,houston-rockets,denver-nuggets,detroit-pistons,boston-celtics,nba,los-angeles-lakers,cleveland-cavaliers,new-york-knicks,milwaukee-bucks,atlanta-hawks,san-antonio-spurs
+    editorial_provider: N/A
+    editorial_publisher: N/A
+    editorial_source: ESPN
+    language: en
+    login_status: not-logged-in
+    orientation: N/A
+    page_id: 17512348
+    page_infrastructure: fitt
+    page_name: >-
+      sports/post_video/matchups-announced-for-warriors-season-and-home-openers-christmas-day=17512348
+    page_url: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+    platform: OTV Website
+    portal: news
+    post_available: N/A
+    prev_page: >-
+      sports/post_video/matchups-announced-for-warriors-season-and-home-openers-christmas-day=17512348
+    prev_url: N/A
+    section1: sports
+    section2: abcotv/sports
+    site: kgo
+    story_id: 17512348
+    story_title: Matchups announced for Warriors season and home openers, Christmas Day
+    swid: F003A66F-543D-471F-C763-1F587F9B7CF4
+    time_of_day: 4:04 AM
+    userab_cookie: 0
+    event_name: percent page viewed
+    page_title: >-
+      Warriors-Lakers announced as Golden State's NBA season opener; home opener
+      and Christmas Day games announced - ABC7 San Francisco
+    search_term_input: N/A
+    partner: N/A
+    timestamp: 1755687843338
+    sweepstake_name: N/A
+    sweepstake_id: N/A
+    sweepstake_start: N/A
+    width: 1680
+    height: 927
+    event_detail: 90percent viewed
+    link_name: 90percent viewed
+    .c: null
+    pe: lnk_o
+    pev2: percent page viewed
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: 19916ABB53224B2C0A490D45@AdobeOrg
+    lrt: 1
+    AQE: 1
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:04:03 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://sw88.go.com/b/ss/wdgotvkgoresponsive,wdgotvsecondaryresponsive/1/JS-2.27.0/s36798435383234?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2012%3A4%3A3%203%20-60&mid=00338532013504571700364642958194959708&aamlh=6&ce=UTF-8&ns=abcotv&pageName=sports%2Fpost_video%2Fmatchups-announced-for-warriors-season-and-home-openers-christmas-day%3D17512348&g=https%3A%2F%2Fabc7news.com%2Fpost%2Fwarriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%2F17512348%2F&c.&app_version=ABC7%20SAN%20FRANCISCO%20WEB%202.0.1&author=N%2FA&canonical_url=https%3A%2F%2Fwww.espn.com%2Fnba%2Fstory%2F_%2Fid%2F45927979%2Frockets-thunder-warriors-lakers-open-season%3Fex_cid%3Despnapi_affiliate_abcotv&content_last_update_date=2025-08-12%2014%3A48%3A46%20%2B00%3A00&content_publish_date=2025-08-12%2014%3A47%3A00%20%2B00%3A00&content_type=post_video&day_of_week=Wednesday&edition=kgo&editorial_ad_keywords=espn%2C%20news%2C%20oklahoma-city-thunder%2C%20golden-state-warriors%2C%20dallas-mavericks%2C%20minnesota-timberwolves%2C%20houston-rockets%2C%20denver-nuggets%2C%20detroit-pistons%2C%20boston-celtics%2C%20nba%2C%20los-angeles-lakers%2C%20cleveland-cavaliers%2C%20new-york-knicks%2C%20milwaukee-bucks%2C%20atlanta-hawks%2C%20san-antonio-spurs%2C%2017512348&editorial_genre=sports&editorial_location=san-francisco&editorial_other_subjects=golden-state-warriors%2Cnba%2Cbasketball%2Cchase-center%2Csan-francisco%2Cespn%2Cnews%2Coklahoma-city-thunder%2Cgolden-state-warriors%2Cdallas-mavericks%2Cminnesota-timberwolves%2Chouston-rockets%2Cdenver-nuggets%2Cdetroit-pistons%2Cboston-celtics%2Cnba%2Clos-angeles-lakers%2Ccleveland-cavaliers%2Cnew-york-knicks%2Cmilwaukee-bucks%2Catlanta-hawks%2Csan-antonio-spurs&editorial_provider=N%2FA&editorial_publisher=N%2FA&editorial_source=ESPN&language=en&login_status=not-logged-in&orientation=N%2FA&page_id=17512348&page_infrastructure=fitt&page_name=sports%2Fpost_video%2Fmatchups-announced-for-warriors-season-and-home-openers-christmas-day%3D17512348&page_url=https%3A%2F%2Fabc7news.com%2Fpost%2Fwarriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games%2F17512348%2F&platform=OTV%20Website&portal=news&post_available=N%2FA&prev_page=sports%2Fpost_video%2Fmatchups-announced-for-warriors-season-and-home-openers-christmas-day%3D17512348&prev_url=N%2FA&section1=sports&section2=abcotv%2Fsports&site=kgo&story_id=17512348&story_title=Matchups%20announced%20for%20Warriors%20season%20and%20home%20openers%2C%20Christmas%20Day&swid=F003A66F-543D-471F-C763-1F587F9B7CF4&time_of_day=4%3A04%20AM&userab_cookie=0&event_name=percent%20page%20viewed&page_title=Warriors-Lakers%20announced%20as%20Golden%20State%27s%20NBA%20season%20opener%3B%20home%20opener%20and%20Christmas%20Day%20games%20announced%20-%20ABC7%20San%20Francisco&search_term_input=N%2FA&partner=N%2FA&timestamp=1755687843340&sweepstake_name=N%2FA&sweepstake_id=N%2FA&sweepstake_start=N%2FA&width=1680&height=927&event_detail=100percent%20viewed&link_name=100percent%20viewed&.c&pe=lnk_o&pev2=percent%20page%20viewed&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=19916ABB53224B2C0A490D45%40AdobeOrg&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 12:4:3 3 -60
+    mid: '00338532013504571700364642958194959708'
+    aamlh: 6
+    ce: UTF-8
+    ns: abcotv
+    pageName: >-
+      sports/post_video/matchups-announced-for-warriors-season-and-home-openers-christmas-day=17512348
+    g: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+    c.: null
+    app_version: ABC7 SAN FRANCISCO WEB 2.0.1
+    author: N/A
+    canonical_url: >-
+      https://www.espn.com/nba/story/_/id/45927979/rockets-thunder-warriors-lakers-open-season?ex_cid=espnapi_affiliate_abcotv
+    content_last_update_date: '2025-08-12 14:48:46 +00:00'
+    content_publish_date: '2025-08-12 14:47:00 +00:00'
+    content_type: post_video
+    day_of_week: Wednesday
+    edition: kgo
+    editorial_ad_keywords: >-
+      espn, news, oklahoma-city-thunder, golden-state-warriors,
+      dallas-mavericks, minnesota-timberwolves, houston-rockets, denver-nuggets,
+      detroit-pistons, boston-celtics, nba, los-angeles-lakers,
+      cleveland-cavaliers, new-york-knicks, milwaukee-bucks, atlanta-hawks,
+      san-antonio-spurs, 17512348
+    editorial_genre: sports
+    editorial_location: san-francisco
+    editorial_other_subjects: >-
+      golden-state-warriors,nba,basketball,chase-center,san-francisco,espn,news,oklahoma-city-thunder,golden-state-warriors,dallas-mavericks,minnesota-timberwolves,houston-rockets,denver-nuggets,detroit-pistons,boston-celtics,nba,los-angeles-lakers,cleveland-cavaliers,new-york-knicks,milwaukee-bucks,atlanta-hawks,san-antonio-spurs
+    editorial_provider: N/A
+    editorial_publisher: N/A
+    editorial_source: ESPN
+    language: en
+    login_status: not-logged-in
+    orientation: N/A
+    page_id: 17512348
+    page_infrastructure: fitt
+    page_name: >-
+      sports/post_video/matchups-announced-for-warriors-season-and-home-openers-christmas-day=17512348
+    page_url: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+    platform: OTV Website
+    portal: news
+    post_available: N/A
+    prev_page: >-
+      sports/post_video/matchups-announced-for-warriors-season-and-home-openers-christmas-day=17512348
+    prev_url: N/A
+    section1: sports
+    section2: abcotv/sports
+    site: kgo
+    story_id: 17512348
+    story_title: Matchups announced for Warriors season and home openers, Christmas Day
+    swid: F003A66F-543D-471F-C763-1F587F9B7CF4
+    time_of_day: 4:04 AM
+    userab_cookie: 0
+    event_name: percent page viewed
+    page_title: >-
+      Warriors-Lakers announced as Golden State's NBA season opener; home opener
+      and Christmas Day games announced - ABC7 San Francisco
+    search_term_input: N/A
+    partner: N/A
+    timestamp: 1755687843340
+    sweepstake_name: N/A
+    sweepstake_id: N/A
+    sweepstake_start: N/A
+    width: 1680
+    height: 927
+    event_detail: 100percent viewed
+    link_name: 100percent viewed
+    .c: null
+    pe: lnk_o
+    pev2: percent page viewed
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: 19916ABB53224B2C0A490D45@AdobeOrg
+    AQE: 1
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:04:03 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://trc.taboola.com/abcotvweb-abc7sf/log/3/visible?route=AM%3AAM%3AV&lti=trecs&tvi50=10821&tvi62=23565&cv=20250819-5-RELEASE
+  query:
+    route: AM:AM:V
+    lti: trecs
+    tvi50: 10821
+    tvi62: 23565
+    cv: 20250819-5-RELEASE
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:04:03 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://bam.nr-data.net/jserrors/1/8d01ff17d1?a=415461361&sa=1&v=1216.487a282&t=Unnamed%20Transaction&rst=11592&ck=1&ref=https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  query:
+    a: 415461361
+    sa: 1
+    v: 1216.487a282
+    t: Unnamed Transaction
+    rst: 11592
+    ck: 1
+    ref: >-
+      https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:04:04 GMT
+  stack:
+    - fileName: >-
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+      source: >-
+        requested from
+        https://abc7news.com/post/warriors-lakers-announced-golden-states-nba-season-opener-home-christmas-day-games/17512348/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1

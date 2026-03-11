@@ -1,0 +1,912 @@
+- url: https://www.googletagmanager.com/gtag/js?id=UA-97981691-1
+  query:
+    id: UA-97981691-1
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:05 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 2
+- url: https://cdn.speedcurve.com/js/lux.js?id=4265275546
+  query:
+    id: 4265275546
+  filter: '||speedcurve.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:05 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter ||speedcurve.com^$third-party
+  occurrances: 1
+- url: https://fundingchoicesmessages.google.com/i/pub-6285516971701018?ers=1
+  query:
+    ers: 1
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:25:05 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: https://global.ketchcdn.com/web/v2/config/time/time_com/boot.js
+  query: null
+  filter: '||ketchcdn.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:25:05 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with fanboy-annoyance.txt filter ||ketchcdn.com^$third-party
+  occurrances: 1
+- url: https://www.googletagmanager.com/gtm.js?id=GTM-P59JVDP&l=dataLayer
+  query:
+    id: GTM-P59JVDP
+    l: dataLayer
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:05 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://www.google-analytics.com/analytics.js
+  query: null
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:06 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter ||google-analytics.com^$third-party
+  occurrances: 1
+- url: >-
+    https://vtrk.doubleverify.com/?ec=dvtag&ea=ad-request&ctx=21226187&cmp=DV759520&cd111=success&cm106=0&cm107=84&cd112=legacy&cd115=&cm116=1&cd102=847a954&cd103=&cd107=42a9215f-3000-40db-ac9d-bb5572a2aad5&cd109=modern&cd108=&cd105=21226187&cd106=DV759520&cd104=time.com&cd101=ad-request&cm101=1&cid=05df00f6-be51-4221-a201-69d4c93ebe54&t=event&v=1&z=05df00f6-be51-4221-a201-69d4c93ebe54&cd160=05df00f6-be51-4221-a201-69d4c93ebe54
+  query:
+    ec: dvtag
+    ea: ad-request
+    ctx: 21226187
+    cmp: DV759520
+    cd111: success
+    cm106: 0
+    cm107: 84
+    cd112: legacy
+    cd115: ''
+    cm116: 1
+    cd102: 847a954
+    cd103: ''
+    cd107: 42a9215f-3000-40db-ac9d-bb5572a2aad5
+    cd109: modern
+    cd108: ''
+    cd105: 21226187
+    cd106: DV759520
+    cd104: time.com
+    cd101: ad-request
+    cm101: 1
+    cid: 05df00f6-be51-4221-a201-69d4c93ebe54
+    t: event
+    v: 1
+    z: 05df00f6-be51-4221-a201-69d4c93ebe54
+    cd160: 05df00f6-be51-4221-a201-69d4c93ebe54
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:06 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 2
+- url: https://cdn.parsely.com/keys/time.com/p.js?gtm_ver=3.1
+  query:
+    gtm_ver: 3.1
+  filter: '||parsely.com/keys/$script,third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:06 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter
+        ||parsely.com/keys/$script,third-party
+  occurrances: 1
+- url: https://btloader.com/tag?aax_id=AAX5DN745&upapi=true
+  query:
+    aax_id: AAX5DN745
+    upapi: true
+  filter: '||btloader.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:06 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter ||btloader.com^
+  occurrances: 2
+- url: >-
+    https://launchpad-wrapper.privacymanager.io/88a2a64a-b823-45b1-bc2c-5e100d135e0e/launchpad-liveramp.js
+  query: null
+  filter: '||privacymanager.io^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:25:06 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with fanboy-annoyance.txt filter
+        ||privacymanager.io^$third-party
+  occurrances: 1
+- url: https://secure.cdn.fastclick.net/js/pubcid/latest/pubcid.min.js
+  query: null
+  filter: /pubcid.min.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:06 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter /pubcid.min.js
+  occurrances: 1
+- url: https://tags.crwdcntrl.net/lt/c/16576/sync.min.js
+  query: null
+  filter: '||crwdcntrl.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:06 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter ||crwdcntrl.net^
+  occurrances: 1
+- url: https://cdn.id5-sync.com/api/1.0/id5-api.js
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:06 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter ||id5-sync.com^
+  occurrances: 1
+- url: https://ssl.p.jwpcdn.com/player/v/8.38.3/gapro.js
+  query: null
+  filter: /gapro.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:06 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter /gapro.js
+  occurrances: 1
+- url: https://cdn.ketchjs.com/lanyard/v2/lanyard.js
+  query: null
+  filter: '||ketchjs.com/lanyard/'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:25:07 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with fanboy-annoyance.txt filter ||ketchjs.com/lanyard/
+  occurrances: 1
+- url: https://launchpad.privacymanager.io/latest/launchpad.bundle.js
+  query: null
+  filter: '||privacymanager.io^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:25:07 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with fanboy-annoyance.txt filter
+        ||privacymanager.io^$third-party
+  occurrances: 1
+- url: >-
+    https://fundingchoicesmessages.google.com/el/AGSKWxW1HN6dc_MjvGqHbZZkDNiIansWVeTS6JxmtSUUj8LO_-_fK2dQRVane5X8VypY1VnMq4O3hEA0jlMqimt0unXH-S7bp9dyLUAAvwZUqghFyjgZc4RFhi8T8OCeclZk8O7EZeDrxg==
+  query: null
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:25:07 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 5
+- url: >-
+    https://fundingchoicesmessages.google.com/f/AGSKWxUY2QR3KYccZ4w1oxs7iKE5MMpaL9e1Bln7R447ADI1mXSrJ5QJRtXVSaPZqtRPtKcOncHvpklwPg2Nmv9AwJqlAX7LUoS0Ea50zTQSoaW-cPcSnDhAGCrmltzHcKWfmcyYZggz-g==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1Njg5MTA3LDQzODAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly90aW1lLmNvbS9jb2xsZWN0aW9uL3ZpZGVvLyIsbnVsbCxbWzgsInJnLVRVUk84RGJ3Il0sWzksImVuLUdCIl0sWzE2LCJbMSwxLDFdIl0sWzE5LCIyIl0sWzE3LCJbMF0iXSxbMjQsIiJdLFsyOSwiZmFsc2UiXV1d
+  query:
+    fccs: >-
+      W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1Njg5MTA3LDQzODAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly90aW1lLmNvbS9jb2xsZWN0aW9uL3ZpZGVvLyIsbnVsbCxbWzgsInJnLVRVUk84RGJ3Il0sWzksImVuLUdCIl0sWzE2LCJbMSwxLDFdIl0sWzE5LCIyIl0sWzE3LCJbMF0iXSxbMjQsIiJdLFsyOSwiZmFsc2UiXV1d
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:25:07 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: https://ad-delivery.net/px.gif?ch=2
+  query:
+    ch: 2
+  filter: /px.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:07 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter /px.gif?
+  occurrances: 8
+- url: >-
+    https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250
+  query:
+    ad: 300x250
+    ad_box_: 1
+    adnet: 1
+    showad: 1
+    size: 250x250
+  filter: .doubleclick.net/$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:07 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter .doubleclick.net/$image
+  occurrances: 4
+- url: https://global.ketchcdn.com/web/v3/ip
+  query: null
+  filter: '||ketchcdn.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:25:07 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with fanboy-annoyance.txt filter ||ketchcdn.com^$third-party
+  occurrances: 1
+- url: >-
+    https://gum.criteo.com/sid/json?origin=prebid&topUrl=https%3A%2F%2Ftime.com%2F&domain=time.com&cw=1&lsw=1
+  query:
+    origin: prebid
+    topUrl: https://time.com/
+    domain: time.com
+    cw: 1
+    lsw: 1
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:07 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter ||criteo.com^$third-party
+  occurrances: 1
+- url: https://id5-sync.com/api/config/prebid
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:07 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter ||id5-sync.com^
+  occurrances: 1
+- url: https://cdn.id5-sync.com/api/1.0/id5PrebidModule.js
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:07 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter ||id5-sync.com^
+  occurrances: 1
+- url: https://id.crwdcntrl.net/id?c=17207
+  query:
+    c: 17207
+  filter: '||crwdcntrl.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:07 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter ||crwdcntrl.net^
+  occurrances: 1
+- url: https://match.adsrvr.org/track/rid?ttd_pid=pubmatic&fmt=json
+  query:
+    ttd_pid: pubmatic
+    fmt: json
+  filter: '||adsrvr.org^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:07 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter ||adsrvr.org^$third-party
+  occurrances: 1
+- url: >-
+    https://global.ketchcdn.com/web/v3/config/time/time_com/production/gdpr/en/config.json?hash=7276042971827941554
+  query:
+    hash: 7276042971827941000
+  filter: '||ketchcdn.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:25:07 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with fanboy-annoyance.txt filter ||ketchcdn.com^$third-party
+  occurrances: 1
+- url: >-
+    https://global.ketchcdn.com/web/v2/log?hasConsent=false&url=https%3A%2F%2Ftime.com%2Fcollection%2Fvideo%2F&property=time_com&environment=production&jurisdiction=gdpr&tenant=time&dver=1737059381&event_type=once_identities&ids=eyJzd2JfdGltZV9jb20iOiJiZGM4NWQ0Mi1jYjNiLTRkNGItOTMwNS0xOWU3ZTIxNmYxODYifQ%3D%3D&region=GB
+  query:
+    hasConsent: false
+    url: https://time.com/collection/video/
+    property: time_com
+    environment: production
+    jurisdiction: gdpr
+    tenant: time
+    dver: 1737059381
+    event_type: once_identities
+    ids: >-
+      eyJzd2JfdGltZV9jb20iOiJiZGM4NWQ0Mi1jYjNiLTRkNGItOTMwNS0xOWU3ZTIxNmYxODYifQ==
+    region: GB
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:08 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 4
+- url: https://global.ketchcdn.com/gvl/eu/vendor-list.json
+  query: null
+  filter: '||ketchcdn.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:25:08 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with fanboy-annoyance.txt filter ||ketchcdn.com^$third-party
+  occurrances: 2
+- url: https://global.ketchcdn.com/web/v3/consent/time/get
+  query: null
+  filter: '||ketchcdn.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:25:08 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with fanboy-annoyance.txt filter ||ketchcdn.com^$third-party
+  occurrances: 2
+- url: https://hbxlp.media.net/log
+  query: null
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:08 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 3
+- url: https://sp-gc.spiny.ai/com.snowplowanalytics.snowplow/tp2
+  query: null
+  filter: /com.snowplowanalytics.snowplow/*
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:08 GMT
+  stack:
+    - source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        /com.snowplowanalytics.snowplow/*
+  occurrances: 5
+- url: https://geo.privacymanager.io/
+  query: null
+  filter: '||privacymanager.io^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:25:08 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with fanboy-annoyance.txt filter
+        ||privacymanager.io^$third-party
+  occurrances: 1
+- url: https://id5-sync.com/bounce
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:08 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter ||id5-sync.com^
+  occurrances: 1
+- url: https://lbs.eu-1-id5-sync.com/lbs/v1
+  query: null
+  filter: '||eu-1-id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:08 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter ||eu-1-id5-sync.com^
+  occurrances: 1
+- url: https://lb.eu-1-id5-sync.com/lb/v1
+  query: null
+  filter: '||eu-1-id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:08 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter ||eu-1-id5-sync.com^
+  occurrances: 1
+- url: https://global.ketchcdn.com/web/v3/consent/time/update
+  query: null
+  filter: '||ketchcdn.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:25:08 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with fanboy-annoyance.txt filter ||ketchcdn.com^$third-party
+  occurrances: 1
+- url: https://id5-sync.com/gm/v3
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:08 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter ||id5-sync.com^
+  occurrances: 1
+- url: >-
+    https://btloader.com/trustedIframe.html?o=5172504044240896&tid=n2fG99i6-Gh72z9zaU-98c739c065&upapi=true
+  query:
+    o: 5172504044240896
+    tid: n2fG99i6-Gh72z9zaU-98c739c065
+    upapi: true
+  filter: '||btloader.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:08 GMT
+  stack:
+    - source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||btloader.com^
+  occurrances: 2
+- url: https://api.btloader.com/country?o=5172504044240896
+  query:
+    o: 5172504044240896
+  filter: '||btloader.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:08 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter ||btloader.com^
+  occurrances: 1
+- url: >-
+    https://api.btloader.com/pv?nlf=false&tid=n2fG99i6-Gh72z9zaU-98c739c065&sid=8kKe92ish-0c6l90kS-98c739c065&cv=2.1.138&upapi=true
+  query:
+    nlf: false
+    tid: n2fG99i6-Gh72z9zaU-98c739c065
+    sid: 8kKe92ish-0c6l90kS-98c739c065
+    cv: 2.1.138
+    upapi: true
+  filter: '||btloader.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:09 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter ||btloader.com^
+  occurrances: 1
+- url: >-
+    https://prd.jwpltx.com/v1/jwplayer6/ping.gif?h=-601578466&e=e&n=3781004948226508&abc=0&abt=128_sendDomainToFeedsOn&aid=f8vXkNNVEeqPsYbDDXgZUw&amp=0&ask=tlml45uq&at=1&c=1&ccp=0&cp=0&d=2&eb=0&ed=6&emi=1qbdr2b1h09c&i=0&id=JUqvBk9n&lid=vpjss7zf95xu&lsa=read&mt=1&pbd=1&pbr=1&pgi=1amm8salgehi&ph=1&pid=YIyEBgON&pii=0&pl=415&plc=1&pli=l2zakgynxk0k&pp=hlsjs&ppm=VOD&prc=1&ps=4&pss=1&pt=TIME%20Video%3A%20Informative%2C%20Powerful%20Stories%20About%20Our%20World%20%7C%20TIME&pu=https%3A%2F%2Ftime.com%2Fcollection%2Fvideo%2F%3Fvid%3DJUqvBk9n&pv=8.38.3&pyc=0&s=1&sdk=0&stc=1&stpe=0&t=SEAN%20EVANS%20%7C%20TIME100%20CREATORS%20&tv=4.0.9&vb=1&vi=1&vl=90&wd=737&ab=1&cae=0&cb=0&cdid=jw--d9d7a803-8ebe-4656-8535-9fc910c5afdf&cme=0&dd=0&flc=0&fv=&ga=1&lng=en&mk=hls&mu=https%3A%2F%2Fcdn.jwplayer.com%2Fmanifests%2FJUqvBk9n.m3u8&pbc=0&pd=2&pdr=&plng=en&plt=3450&pni=1&po=0&pogt=TIME%20Video%3A%20Insightful%20and%20Powerful%20Stories%20About%20Our%20World&sn=%7B%22controlbar%22%3A%7B%22background%22%3A%22rgba(0%2C0%2C0%2C0)%22%2C%22icons%22%3A%22rgba(255%2C255%2C255%2C0.8)%22%2C%22iconsActive%22%3A%22%23E90606%22%2C%22text%22%3A%22%23F0F1F2%22%7D%2C%22menus%22%3A%7B%22background%22%3A%22%23141414%22%2C%22text%22%3A%22rgba(255%2C255%2C255%2C0.8)%22%2C%22textActive%22%3A%22%23E90606%22%7D%2C%22timeslider%22%3A%7B%22progress%22%3A%22%23E90606%22%2C%22rail%22%3A%22rgba(255%2C255%2C255%2C0.3)%22%7D%2C%22tooltips%22%3A%7B%22background%22%3A%22%23141414%22%2C%22text%22%3A%22%23FFFFFF%22%7D%7D&sp=0&st=1780&sa=1755689108640
+  query:
+    h: -601578466
+    e: e
+    'n': 3781004948226508
+    abc: 0
+    abt: 128_sendDomainToFeedsOn
+    aid: f8vXkNNVEeqPsYbDDXgZUw
+    amp: 0
+    ask: tlml45uq
+    at: 1
+    c: 1
+    ccp: 0
+    cp: 0
+    d: 2
+    eb: 0
+    ed: 6
+    emi: 1qbdr2b1h09c
+    i: 0
+    id: JUqvBk9n
+    lid: vpjss7zf95xu
+    lsa: read
+    mt: 1
+    pbd: 1
+    pbr: 1
+    pgi: 1amm8salgehi
+    ph: 1
+    pid: YIyEBgON
+    pii: 0
+    pl: 415
+    plc: 1
+    pli: l2zakgynxk0k
+    pp: hlsjs
+    ppm: VOD
+    prc: 1
+    ps: 4
+    pss: 1
+    pt: 'TIME Video: Informative, Powerful Stories About Our World | TIME'
+    pu: https://time.com/collection/video/?vid=JUqvBk9n
+    pv: 8.38.3
+    pyc: 0
+    s: 1
+    sdk: 0
+    stc: 1
+    stpe: 0
+    t: 'SEAN EVANS | TIME100 CREATORS '
+    tv: 4.0.9
+    vb: 1
+    vi: 1
+    vl: 90
+    wd: 737
+    ab: 1
+    cae: 0
+    cb: 0
+    cdid: jw--d9d7a803-8ebe-4656-8535-9fc910c5afdf
+    cme: 0
+    dd: 0
+    flc: 0
+    fv: ''
+    ga: 1
+    lng: en
+    mk: hls
+    mu: https://cdn.jwplayer.com/manifests/JUqvBk9n.m3u8
+    pbc: 0
+    pd: 2
+    pdr: ''
+    plng: en
+    plt: 3450
+    pni: 1
+    po: 0
+    pogt: 'TIME Video: Insightful and Powerful Stories About Our World'
+    sn:
+      controlbar:
+        background: rgba(0,0,0,0)
+        icons: rgba(255,255,255,0.8)
+        iconsActive: '#E90606'
+        text: '#F0F1F2'
+      menus:
+        background: '#141414'
+        text: rgba(255,255,255,0.8)
+        textActive: '#E90606'
+      timeslider:
+        progress: '#E90606'
+        rail: rgba(255,255,255,0.3)
+      tooltips:
+        background: '#141414'
+        text: '#FFFFFF'
+    sp: 0
+    st: 1780
+    sa: 1755689108640
+  filter: /ping.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:09 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter /ping.gif?
+  occurrances: 3
+- url: >-
+    https://prd.jwpltx.com/v1/clienta/ping.gif?h=-684647016&e=ar&n=3021270663910715&abc=1&abt=128_sendDomainToFeedsOn&aid=f8vXkNNVEeqPsYbDDXgZUw&amp=0&ask=tlml45uq&at=1&c=1&ccp=0&cp=0&d=2&eb=0&ed=6&emi=1qbdr2b1h09c&i=0&id=JUqvBk9n&lid=vpjss7zf95xu&lsa=read&mt=1&pbd=1&pbr=1&pgi=1amm8salgehi&ph=1&pid=YIyEBgON&pii=0&pl=415&plc=1&pli=l2zakgynxk0k&pp=hlsjs&ppm=VOD&prc=1&ps=4&pss=1&pt=TIME%20Video%3A%20Informative%2C%20Powerful%20Stories%20About%20Our%20World%20%7C%20TIME&pu=https%3A%2F%2Ftime.com%2Fcollection%2Fvideo%2F%3Fvid%3DJUqvBk9n&pv=8.38.3&pyc=0&s=1&sdk=0&stc=1&stpe=0&t=SEAN%20EVANS%20%7C%20TIME100%20CREATORS%20&tv=4.0.9&vb=1&vi=1&vl=90&wd=737&ab=1&abid=1n0feba1aqw7&adi=1n0feba1aqw7&apid=1n0feba1aqw7&awi=1&awc=1&p=0&pc=0&pi=0&pr=7&vu=pubads.g.doubleclick.net&apt=1&rtp=%7B%7D&sa=1755689109063
+  query:
+    h: -684647016
+    e: ar
+    'n': 3021270663910715
+    abc: 1
+    abt: 128_sendDomainToFeedsOn
+    aid: f8vXkNNVEeqPsYbDDXgZUw
+    amp: 0
+    ask: tlml45uq
+    at: 1
+    c: 1
+    ccp: 0
+    cp: 0
+    d: 2
+    eb: 0
+    ed: 6
+    emi: 1qbdr2b1h09c
+    i: 0
+    id: JUqvBk9n
+    lid: vpjss7zf95xu
+    lsa: read
+    mt: 1
+    pbd: 1
+    pbr: 1
+    pgi: 1amm8salgehi
+    ph: 1
+    pid: YIyEBgON
+    pii: 0
+    pl: 415
+    plc: 1
+    pli: l2zakgynxk0k
+    pp: hlsjs
+    ppm: VOD
+    prc: 1
+    ps: 4
+    pss: 1
+    pt: 'TIME Video: Informative, Powerful Stories About Our World | TIME'
+    pu: https://time.com/collection/video/?vid=JUqvBk9n
+    pv: 8.38.3
+    pyc: 0
+    s: 1
+    sdk: 0
+    stc: 1
+    stpe: 0
+    t: 'SEAN EVANS | TIME100 CREATORS '
+    tv: 4.0.9
+    vb: 1
+    vi: 1
+    vl: 90
+    wd: 737
+    ab: 1
+    abid: 1n0feba1aqw7
+    adi: 1n0feba1aqw7
+    apid: 1n0feba1aqw7
+    awi: 1
+    awc: 1
+    p: 0
+    pc: 0
+    pi: 0
+    pr: 7
+    vu: pubads.g.doubleclick.net
+    apt: 1
+    rtp: {}
+    sa: 1755689109063
+  filter: /ping.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:09 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter /ping.gif?
+  occurrances: 2
+- url: >-
+    https://fundingchoicesmessages.google.com/f/AGSKWxW27mPD5vVmkhSreImAVAcQQUhzKIpZeGgE52NsICLviv6x_v-b3GGST3Tkz_SGl_Sl8DUU2GwaTr5Txnf0GY5QpMlSE0sbBjGQzKW3SSBQb7qFb-M3_V0oZOKU2jYVcUm8GAKWZZDCUqn2UpV6frz0_hfawS5-Z40WBaoooIHhTzBUUaIPS8rOGfWH/_/NativeAdManager./TWBadbanner./adstx./600x75_/adfile.
+  query: null
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:25:09 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: >-
+    https://fundingchoicesmessages.google.com/f/AGSKWxXT23t1qTe7fT4NgLN4INf5rvPNLb5RYYWF9SqHXgQE318ZDTPi3cpmN5li3BHkOmY4ACiw6eZuquI_H75s3XSN7-ndyWjxxdOKr_N8T3oPxQGkiYhRYtRZw8qd70GXDOWWhjBj5w==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1Njg5MTA5LDIxNTAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzcsNl0sbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLG51bGwsMV0sImh0dHBzOi8vdGltZS5jb20vY29sbGVjdGlvbi92aWRlby8iLG51bGwsW1s4LCJyZy1UVVJPOERidyJdLFs5LCJlbi1HQiJdLFsxNiwiWzEsMSwxXSJdLFsxOSwiMiJdLFsxNywiWzBdIl0sWzI0LCIiXSxbMjksImZhbHNlIl1dXQ
+  query:
+    fccs: >-
+      W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1Njg5MTA5LDIxNTAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzcsNl0sbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLG51bGwsMV0sImh0dHBzOi8vdGltZS5jb20vY29sbGVjdGlvbi92aWRlby8iLG51bGwsW1s4LCJyZy1UVVJPOERidyJdLFs5LCJlbi1HQiJdLFsxNiwiWzEsMSwxXSJdLFsxOSwiMiJdLFsxNywiWzBdIl0sWzI0LCIiXSxbMjksImZhbHNlIl1dXQ
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:25:09 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: >-
+    https://fundingchoicesmessages.google.com/el/AGSKWxVvGZ67kVJPIQq20qNU2fEJwn6ezaqKVtfKlhoXZODLjkdGvbiTzl0HCvPPOUZUnhZz2VrxK4YEssNMDwi1sotdJhuLTfqAamI0Q6rUZ91ryzO38wNv7U6KK2r9xSvjxOAenzvp9w==
+  query: null
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:25:09 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: https://js-agent.newrelic.com/nr-rum-1.295.0.min.js
+  query: null
+  filter: '||newrelic.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:09 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter ||newrelic.com^$third-party
+  occurrances: 1
+- url: >-
+    https://region1.google-analytics.com/g/collect?v=2&tid=G-QF1KF20ZL1&gtm=45je58i1v9164223040z8811864053za200zb811864053zd811864053&_p=1755689105788&gcs=G100&gcd=13q3q3q3q5l1&npa=1&dma_cps=-&dma=1&tcfd=15k5u&tag_exp=101509157~103116026~103200004~103233427~104527906~104528501~104684208~104684211~104948813&gdid=dN2JhM2&cid=330624202.1755689109&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=denied&_s=1&dp=%2Fcollection%2Fvideo%2F&sid=1755689109&sct=1&seg=0&dl=https%3A%2F%2Ftime.com%2Fcollection%2Fvideo%2F%3Fvid%3DJUqvBk9n&dt=TIME%20Video%3A%20Informative%2C%20Powerful%20Stories%20About%20Our%20World%20%7C%20TIME&_tu=CA&en=page_view&_fv=1&_nsi=1&_ss=1&ep.container_id=GTM-P59JVDP&ep.container_version=860&ep.content_author_name=&ep.content_cms_category=World&ep.content_cms_id=5897676&ep.content_cms_sub_category=&ep.content_cms_tags=video&ep.content_cms_terms=World%2Cvideo&ep.content_featured_Image=https%3A%2F%2Fapi.time.com%2Fwp-content%2Fuploads%2F2020%2F10%2FTIME-video-logo.jpg&ep.content_headline=TIME%20Video&ep.content_modified_date=&ep.content_published_date=2020-10-16T19%3A46%3A04.000Z&ep.content_shown_on_platform=own&ep.content_type=video%20collection&ep.time_application=element&ep.environment_name=&ep.page_url=https%3A%2F%2Ftime.com%2Fcollection%2Fvideo%2F%3Fvid%3DJUqvBk9n&ep.page_hostname=time.com&ep.referrer=&ep.url_query_parameters=vid%3Djuqvbk9n&ep.content_ad_tags=world&ep.content_post_status=publish&ep.content_is_post=index&up.is_ad_block_enabled=false&tfd=4205
+  query:
+    v: 2
+    tid: G-QF1KF20ZL1
+    gtm: 45je58i1v9164223040z8811864053za200zb811864053zd811864053
+    _p: 1755689105788
+    gcs: G100
+    gcd: 13q3q3q3q5l1
+    npa: 1
+    dma_cps: '-'
+    dma: 1
+    tcfd: 15k5u
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527906~104528501~104684208~104684211~104948813
+    gdid: dN2JhM2
+    cid: 330624202.17556894
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: denied
+    _s: 1
+    dp: /collection/video/
+    sid: 1755689109
+    sct: 1
+    seg: 0
+    dl: https://time.com/collection/video/?vid=JUqvBk9n
+    dt: 'TIME Video: Informative, Powerful Stories About Our World | TIME'
+    _tu: CA
+    en: page_view
+    _fv: 1
+    _nsi: 1
+    _ss: 1
+    ep.container_id: GTM-P59JVDP
+    ep.container_version: 860
+    ep.content_author_name: ''
+    ep.content_cms_category: World
+    ep.content_cms_id: 5897676
+    ep.content_cms_sub_category: ''
+    ep.content_cms_tags: video
+    ep.content_cms_terms: World,video
+    ep.content_featured_Image: https://api.time.com/wp-content/uploads/2020/10/TIME-video-logo.jpg
+    ep.content_headline: TIME Video
+    ep.content_modified_date: ''
+    ep.content_published_date: '2020-10-16T19:46:04.000Z'
+    ep.content_shown_on_platform: own
+    ep.content_type: video collection
+    ep.time_application: element
+    ep.environment_name: ''
+    ep.page_url: https://time.com/collection/video/?vid=JUqvBk9n
+    ep.page_hostname: time.com
+    ep.referrer: ''
+    ep.url_query_parameters: vid=juqvbk9n
+    ep.content_ad_tags: world
+    ep.content_post_status: publish
+    ep.content_is_post: index
+    up.is_ad_block_enabled: false
+    tfd: 4205
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:09 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter ||google-analytics.com^$third-party
+  occurrances: 2
+- url: >-
+    https://bam.nr-data.net/1/9258b6847e?a=403458619&v=1.295.0&to=YFYDZUYAV0BXUkJRDFkcJElEE1xARVtFFyRyZ04e&rst=4293&ck=0&s=6f38c4574c48377a&ref=https://time.com/collection/video/&ptid=c75671e2c500cc8d&tt=eb4f8fd5ceb4d66e&ap=1.373069&be=552&fe=3637&dc=792&fsh=1&perf=%7B%22timing%22:%7B%22of%22:1755689105206,%22n%22:0,%22f%22:1,%22dn%22:17,%22dne%22:67,%22c%22:67,%22s%22:79,%22ce%22:150,%22rq%22:151,%22rp%22:553,%22rpe%22:583,%22di%22:1337,%22ds%22:1344,%22de%22:1344,%22dc%22:4184,%22l%22:4185,%22le%22:4189%7D,%22navigation%22:%7B%7D%7D&fp=1240&fcp=1240
+  query:
+    a: 403458619
+    v: 1.295.0
+    to: YFYDZUYAV0BXUkJRDFkcJElEE1xARVtFFyRyZ04e
+    rst: 4293
+    ck: 0
+    s: 6f38c4574c48377a
+    ref: https://time.com/collection/video/
+    ptid: c75671e2c500cc8d
+    tt: eb4f8fd5ceb4d66e
+    ap: 1.373069
+    be: 552
+    fe: 3637
+    dc: 792
+    fsh: 1
+    perf:
+      timing:
+        of: 1755689105206
+        'n': 0
+        f: 1
+        dn: 17
+        dne: 67
+        c: 67
+        s: 79
+        ce: 150
+        rq: 151
+        rp: 553
+        rpe: 583
+        di: 1337
+        ds: 1344
+        de: 1344
+        dc: 4184
+        l: 4185
+        le: 4189
+      navigation: {}
+    fp: 1240
+    fcp: 1240
+  filter: '||nr-data.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:09 GMT
+  stack:
+    - fileName: https://time.com/collection/video/?vid=JUqvBk9n
+      source: >-
+        requested from https://time.com/collection/video/?vid=JUqvBk9n and
+        matched with easyprivacy.txt filter ||nr-data.net^$third-party
+  occurrances: 1
+- url: >-
+    https://csi.gstatic.com/csi?v=2&s=ima&dmc=8&puid=1~mejvyqlt&c=7633644498711&slotId=3816822249355&eee=missing-element&bi=missing-id&vast_v=4.0&lima_p_ich=0&lima_p_icu=0
+  query:
+    v: 2
+    s: ima
+    dmc: 8
+    puid: 1~mejvyqlt
+    c: 7633644498711
+    slotId: 3816822249355
+    eee: missing-element
+    bi: missing-id
+    vast_v: 4
+    lima_p_ich: 0
+    lima_p_icu: 0
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:25:09 GMT
+  stack:
+    - fileName: >-
+        https://imasdk.googleapis.com/js/core/bridge3.714.1_en.html?gdpr=1#fid=goog_493720832
+      source: >-
+        requested from
+        https://imasdk.googleapis.com/js/core/bridge3.714.1_en.html?gdpr=1#fid=goog_493720832
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 2

@@ -1,0 +1,336 @@
+- url: https://connect.facebook.net/en_US/fbevents.js
+  query: null
+  filter: /fbevents.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:48 GMT
+  stack:
+    - fileName: >-
+        https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+      source: >-
+        requested from
+        https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+        and matched with easyprivacy.txt filter /fbevents.js
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/7eb402e7d4e3/07b11c8be4a2/3201c7b05d2b/RC46db0e73e5f54f58b56867497f3b6338-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:48 GMT
+  stack:
+    - fileName: >-
+        https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+      source: >-
+        requested from
+        https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/7eb402e7d4e3/07b11c8be4a2/3201c7b05d2b/RC7bf95c71fa704bba9032052b1d9091d5-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:48 GMT
+  stack:
+    - fileName: >-
+        https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+      source: >-
+        requested from
+        https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://adobedc.demdex.net/ee/v1/interact?configId=1e323727-4a77-48bd-8642-f905cdb03b37&requestId=700e6446-0c2a-4d16-8f41-6ff77f585ff0
+  query:
+    configId: 1e323727-4a77-48bd-8642-f905cdb03b37
+    requestId: 700e6446-0c2a-4d16-8f41-6ff77f585ff0
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:48 GMT
+  stack:
+    - fileName: >-
+        https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+      source: >-
+        requested from
+        https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+        and matched with easyprivacy.txt filter ||demdex.net^
+  occurrances: 1
+- url: >-
+    https://connect.facebook.net/signals/config/1065402996832835?v=2.9.225&r=stable&domain=www.sbs.com.au&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137
+  query:
+    v: 2.9.225
+    r: stable
+    domain: www.sbs.com.au
+    hme: 3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8
+    ex_m: >-
+      84,145,126,18,119,59,40,120,65,58,133,73,13,83,26,114,105,63,66,113,130,92,135,7,3,4,6,5,2,74,82,136,210,157,53,215,212,213,46,172,25,62,219,218,160,28,52,8,55,78,79,80,85,109,27,24,112,108,107,127,64,129,128,42,110,51,102,12,132,37,201,203,167,21,22,23,15,16,36,33,34,69,75,77,90,118,121,38,91,19,17,96,60,31,123,122,124,115,20,30,50,89,131,29,182,153,259,199,143,185,178,87,111,68,100,45,39,98,99,104,49,14,106,97,56,41,93,44,47,0,81,134,1,103,11,101,9,48,76,54,125,57,95,72,71,43,116,70,67,61,94,86,35,117,32,88,10,137
+  filter: '||connect.facebook.net/signals/$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:48 GMT
+  stack:
+    - fileName: >-
+        https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+      source: >-
+        requested from
+        https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+        and matched with easyprivacy.txt filter
+        ||connect.facebook.net/signals/$third-party
+  occurrances: 1
+- url: https://static.chartbeat.com/js/chartbeat.js
+  query: null
+  filter: '||static.chartbeat.com/js/chartbeat.js$script,redirect=chartbeat.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:48 GMT
+  stack:
+    - fileName: >-
+        https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+      source: >-
+        requested from
+        https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+        and matched with easyprivacy.txt filter
+        ||static.chartbeat.com/js/chartbeat.js$script,redirect=chartbeat.js
+  occurrances: 1
+- url: >-
+    https://www.facebook.com/tr/?id=1065402996832835&ev=PageView&dl=https%3A%2F%2Fwww.sbs.com.au%2Fnews%2Fvideo%2Ftreasury-advice-leaked-possible-productivity-outcomes-revealed%2Fv9ypux7wf&rl=&if=false&ts=1755703308896&sw=800&sh=600&v=2.9.225&r=stable&a=adobe_launch&ec=0&o=4126&fbp=fb.2.1755703308888.194953244154960924&ler=empty&pmd[title]=Treasury%20advice%20leaked%2C%20possible%20productivity%20outcomes%20revealed%20I%20SBS%20News%20%7C%20SBS%20News&plt=1285.199999988079&it=1755703308846&coo=false&cdl=&rqm=GET
+  query:
+    id: 1065402996832835
+    ev: PageView
+    dl: >-
+      https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+    rl: ''
+    if: false
+    ts: 1755703308896
+    sw: 800
+    sh: 600
+    v: 2.9.225
+    r: stable
+    a: adobe_launch
+    ec: 0
+    o: 4126
+    fbp: fb.2.1755703308888.194953244154960924
+    ler: empty
+    pmd[title]: >-
+      Treasury advice leaked, possible productivity outcomes revealed I SBS News
+      | SBS News
+    plt: 1285.199999988079
+    it: 1755703308846
+    coo: false
+    cdl: ''
+    rqm: GET
+  filter: .facebook.com/tr/$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:48 GMT
+  stack:
+    - fileName: >-
+        https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+      source: >-
+        requested from
+        https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+        and matched with easyprivacy.txt filter .facebook.com/tr/$image
+  occurrances: 1
+- url: >-
+    https://www.facebook.com/privacy_sandbox/pixel/register/trigger/?id=1065402996832835&ev=PageView&dl=https%3A%2F%2Fwww.sbs.com.au%2Fnews%2Fvideo%2Ftreasury-advice-leaked-possible-productivity-outcomes-revealed%2Fv9ypux7wf&rl=&if=false&ts=1755703308896&sw=800&sh=600&v=2.9.225&r=stable&a=adobe_launch&ec=0&o=4126&fbp=fb.2.1755703308888.194953244154960924&ler=empty&pmd[title]=Treasury%20advice%20leaked%2C%20possible%20productivity%20outcomes%20revealed%20I%20SBS%20News%20%7C%20SBS%20News&plt=1285.199999988079&it=1755703308846&coo=false&cdl=&rqm=FGET
+  query:
+    id: 1065402996832835
+    ev: PageView
+    dl: >-
+      https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+    rl: ''
+    if: false
+    ts: 1755703308896
+    sw: 800
+    sh: 600
+    v: 2.9.225
+    r: stable
+    a: adobe_launch
+    ec: 0
+    o: 4126
+    fbp: fb.2.1755703308888.194953244154960924
+    ler: empty
+    pmd[title]: >-
+      Treasury advice leaked, possible productivity outcomes revealed I SBS News
+      | SBS News
+    plt: 1285.199999988079
+    it: 1755703308846
+    coo: false
+    cdl: ''
+    rqm: FGET
+  filter: '&ev=PageView&'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:48 GMT
+  stack:
+    - fileName: >-
+        https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+      source: >-
+        requested from
+        https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+        and matched with easyprivacy.txt filter &ev=PageView&
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/7eb402e7d4e3/07b11c8be4a2/3201c7b05d2b/RC829792fac801457eb9e558daf7ab0601-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:48 GMT
+  stack:
+    - fileName: >-
+        https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+      source: >-
+        requested from
+        https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://ping.chartbeat.net/ping?h=sbs.com.au&p=%2Fnews%2Fvideo%2Ftreasury-advice-leaked-possible-productivity-outcomes-revealed%2Fv9ypux7wf&u=CAbrPNBa5e0iBzb_7-&d=sbs.com.au&g=58103&g0=news%2C%20news%20-%20video&g1=No%20Author&n=1&f=00001&c=0&x=0&m=0&y=3773&o=1680&w=927&j=45&R=1&W=0&I=0&E=0&e=0&r=&PA=https%3A%2F%2Fwww.sbs.com.au%2Fnews%2Fvideo%2Ftreasury-advice-leaked-possible-productivity-outcomes-revealed%2Fv9ypux7wf&b=2935&t=CHZqSSCEOSPyCDTsF8rrZ2vBsJLPe&V=150&i=treasury%20advice%20leaked%2C%20possible%20productivity%20outcomes%20revealed&tz=-60&sn=1&sv=BVVUZXD_Tg1CDLQ1jNBACuPGBYQDmt&sr=external&sd=1&im=067b0fff&_
+  query:
+    h: sbs.com.au
+    p: >-
+      /news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+    u: CAbrPNBa5e0iBzb_7-
+    d: sbs.com.au
+    g: 58103
+    g0: news, news - video
+    g1: No Author
+    'n': 1
+    f: '00001'
+    c: 0
+    x: 0
+    m: 0
+    'y': 3773
+    o: 1680
+    w: 927
+    j: 45
+    R: 1
+    W: 0
+    I: 0
+    E: 0
+    e: 0
+    r: ''
+    PA: >-
+      https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+    b: 2935
+    t: CHZqSSCEOSPyCDTsF8rrZ2vBsJLPe
+    V: 150
+    i: treasury advice leaked, possible productivity outcomes revealed
+    tz: -60
+    sn: 1
+    sv: BVVUZXD_Tg1CDLQ1jNBACuPGBYQDmt
+    sr: external
+    sd: 1
+    im: 067b0fff
+    _: null
+  filter: /ping?h=
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:49 GMT
+  stack:
+    - fileName: >-
+        https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+      source: >-
+        requested from
+        https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+        and matched with easyprivacy.txt filter /ping?h=
+  occurrances: 1
+- url: https://js-agent.newrelic.com/nr-spa-1.281.0.min.js
+  query: null
+  filter: '||newrelic.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:49 GMT
+  stack:
+    - fileName: >-
+        https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+      source: >-
+        requested from
+        https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+        and matched with easyprivacy.txt filter ||newrelic.com^$third-party
+  occurrances: 1
+- url: >-
+    https://bam.nr-data.net/1/db4a438329?a=594318090&sa=1&v=1.281.0&t=Unnamed%20Transaction&rst=3435&ck=0&s=c09e2eee401a1328&ref=https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf&ptid=4493c6aa57f34d7e&af=err,spa,xhr,stn,ins&be=865&fe=2422&dc=420&fsh=1&perf=%7B%22timing%22:%7B%22of%22:1755703306160,%22n%22:0,%22f%22:1,%22dn%22:11,%22dne%22:13,%22c%22:13,%22s%22:82,%22ce%22:101,%22rq%22:101,%22rp%22:866,%22rpe%22:1018,%22di%22:1285,%22ds%22:1285,%22de%22:1285,%22dc%22:3276,%22l%22:3279,%22le%22:3287%7D,%22navigation%22:%7B%7D%7D&fp=1428&fcp=1428
+  query:
+    a: 594318090
+    sa: 1
+    v: 1.281.0
+    t: Unnamed Transaction
+    rst: 3435
+    ck: 0
+    s: c09e2eee401a1328
+    ref: >-
+      https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+    ptid: 4493c6aa57f34d7e
+    af: err,spa,xhr,stn,ins
+    be: 865
+    fe: 2422
+    dc: 420
+    fsh: 1
+    perf:
+      timing:
+        of: 1755703306160
+        'n': 0
+        f: 1
+        dn: 11
+        dne: 13
+        c: 13
+        s: 82
+        ce: 101
+        rq: 101
+        rp: 866
+        rpe: 1018
+        di: 1285
+        ds: 1285
+        de: 1285
+        dc: 3276
+        l: 3279
+        le: 3287
+      navigation: {}
+    fp: 1428
+    fcp: 1428
+  filter: '||nr-data.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:49 GMT
+  stack:
+    - fileName: >-
+        https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+      source: >-
+        requested from
+        https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+        and matched with easyprivacy.txt filter ||nr-data.net^$third-party
+  occurrances: 1
+- url: >-
+    https://bam.nr-data.net/events/1/db4a438329?a=594318090&sa=1&v=1.281.0&t=Unnamed%20Transaction&rst=3713&ck=0&s=c09e2eee401a1328&ref=https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf&ptid=4493c6aa57f34d7e
+  query:
+    a: 594318090
+    sa: 1
+    v: 1.281.0
+    t: Unnamed Transaction
+    rst: 3713
+    ck: 0
+    s: c09e2eee401a1328
+    ref: >-
+      https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+    ptid: 4493c6aa57f34d7e
+  filter: '||nr-data.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:49 GMT
+  stack:
+    - fileName: >-
+        https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+      source: >-
+        requested from
+        https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf
+        and matched with easyprivacy.txt filter ||nr-data.net^$third-party
+  occurrances: 1
+- url: https://ep2.adtrafficquality.google/generate_204?NMfJPQ
+  query:
+    NMfJPQ: null
+  filter: /generate_204?$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:21:50 GMT
+  stack:
+    - fileName: https://ep2.adtrafficquality.google/sodar/sodar2/237/runner.html
+      source: >-
+        requested from
+        https://ep2.adtrafficquality.google/sodar/sodar2/237/runner.html and
+        matched with easyprivacy.txt filter /generate_204?$image
+  occurrances: 1

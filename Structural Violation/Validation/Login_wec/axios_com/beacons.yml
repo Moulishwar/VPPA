@@ -1,0 +1,467 @@
+- url: >-
+    https://o87425.ingest.sentry.io/api/5839818/envelope/?sentry_key=0e467099322a7d523c8734f3d130d7dc&sentry_version=7&sentry_client=sentry.javascript.nextjs%2F7.120.3
+  query:
+    sentry_key: 0e467099322a7d523c8734f3d130d7dc
+    sentry_version: 7
+    sentry_client: sentry.javascript.nextjs/7.120.3
+  filter: '||sentry.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:05:00 GMT
+  stack:
+    - fileName: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+      source: >-
+        requested from
+        https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino and
+        matched with easyprivacy.txt filter ||sentry.io^$third-party
+  occurrances: 1
+- url: https://www.googletagmanager.com/gtm.js?id=GTM-TNFK734
+  query:
+    id: GTM-TNFK734
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:05:01 GMT
+  stack:
+    - fileName: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+      source: >-
+        requested from
+        https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino and
+        matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://www.google-analytics.com/analytics.js
+  query: null
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:05:01 GMT
+  stack:
+    - fileName: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+      source: >-
+        requested from
+        https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino and
+        matched with easyprivacy.txt filter ||google-analytics.com^$third-party
+  occurrances: 1
+- url: >-
+    https://www.googletagmanager.com/gtag/js?id=G-L57KHWNV81&cx=c&gtm=45He58i1v848430672za200
+  query:
+    id: G-L57KHWNV81
+    cx: c
+    gtm: 45He58i1v848430672za200
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:05:01 GMT
+  stack:
+    - fileName: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+      source: >-
+        requested from
+        https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino and
+        matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://cdn.parsely.com/keys/axios.com/p.js
+  query: null
+  filter: '||parsely.com/keys/$script,third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:05:01 GMT
+  stack:
+    - fileName: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+      source: >-
+        requested from
+        https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino and
+        matched with easyprivacy.txt filter
+        ||parsely.com/keys/$script,third-party
+  occurrances: 1
+- url: >-
+    https://cdn.segment.com/analytics.js/v1/8Bxs8EXrN1KTMOhB35ZOEpUnhj4sUE6N/analytics.min.js
+  query: null
+  filter: '||segment.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:05:01 GMT
+  stack:
+    - fileName: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+      source: >-
+        requested from
+        https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino and
+        matched with easyprivacy.txt filter ||segment.com^$third-party
+  occurrances: 1
+- url: https://cdn.cxense.com/cx.cce.js
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:05:01 GMT
+  stack:
+    - fileName: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+      source: >-
+        requested from
+        https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino and
+        matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: https://www.youtube.com/generate_204?Y_5gug
+  query:
+    Y_5gug: null
+  filter: /generate_204?$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:05:01 GMT
+  stack:
+    - fileName: https://www.youtube.com/embed/v_6gYa0pr4Y
+      source: >-
+        requested from https://www.youtube.com/embed/v_6gYa0pr4Y and matched
+        with easyprivacy.txt filter /generate_204?$image
+  occurrances: 1
+- url: https://play.google.com/log?hasfast=true&authuser=0&format=json
+  query:
+    hasfast: true
+    authuser: 0
+    format: json
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:05:01 GMT
+  stack:
+    - fileName: https://www.youtube.com/embed/v_6gYa0pr4Y
+      source: >-
+        requested from https://www.youtube.com/embed/v_6gYa0pr4Y and matched
+        with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://region1.google-analytics.com/g/collect?v=2&tid=G-L57KHWNV81&gtm=45je58i1v9129841051z8848430672za200zb848430672zd848430672&_p=1755698701109&gcd=13l3l3l3l1l1&npa=0&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527906~104528500~104684208~104684211~104948813&cid=937339436.1755698702&ecid=151292517&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=&ec_mode=a&_prs=gs.wg&_s=1&sid=1755698702&sct=1&seg=0&dl=https%3A%2F%2Fwww.axios.com%2F2022%2F12%2F20%2Fus-homeownership-gap-black-latino&dt=These%20American%20cities%20are%20reducing%20the%20racial%20gap%20in%20homeownership&en=page_view&_fv=1&_nsi=1&_ss=2&ep.gtm_container_id=GTM-TNFK734&ep.gtm_container_version=244&ep.timestamp=2025-08-20T15%3A05%3A01.725%2B01%3A00&ep.previous_url=&ep.data_source=web&ep.page_type=story&ep.product=core&ep.sub_product=national&ep.pageview_id=09b7a4ba-1cba-45eb-a7d5-78f5c64362ef&epn.user_status=1&ep.headline=Video%3A%20America%27s%20homeownership%20gap&ep.content_id=72eead1d-c568-47fb-90e4-8bd3c851cd7e&ep.gtm_tag_name=GA4%20-%20Pageview&upn.timezone_offset=1&upn.user_status=1&tfd=2732
+  query:
+    v: 2
+    tid: G-L57KHWNV81
+    gtm: 45je58i1v9129841051z8848430672za200zb848430672zd848430672
+    _p: 1755698701109
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    dma: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527906~104528500~104684208~104684211~104948813
+    cid: 937339436.1755699
+    ecid: 151292517
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: ''
+    ec_mode: a
+    _prs: gs.wg
+    _s: 1
+    sid: 1755698702
+    sct: 1
+    seg: 0
+    dl: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+    dt: These American cities are reducing the racial gap in homeownership
+    en: page_view
+    _fv: 1
+    _nsi: 1
+    _ss: 2
+    ep.gtm_container_id: GTM-TNFK734
+    ep.gtm_container_version: 244
+    ep.timestamp: '2025-08-20T15:05:01.725+01:00'
+    ep.previous_url: ''
+    ep.data_source: web
+    ep.page_type: story
+    ep.product: core
+    ep.sub_product: national
+    ep.pageview_id: 09b7a4ba-1cba-45eb-a7d5-78f5c64362ef
+    epn.user_status: 1
+    ep.headline: 'Video: America''s homeownership gap'
+    ep.content_id: 72eead1d-c568-47fb-90e4-8bd3c851cd7e
+    ep.gtm_tag_name: GA4 - Pageview
+    upn.timezone_offset: 1
+    upn.user_status: 1
+    tfd: 2732
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:05:02 GMT
+  stack:
+    - fileName: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+      source: >-
+        requested from
+        https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino and
+        matched with easyprivacy.txt filter ||google-analytics.com^$third-party
+  occurrances: 4
+- url: >-
+    https://www.googletagmanager.com/td?id=G-L57KHWNV81&v=3&t=t&pid=420020528&seq=1&exp=101509157~103116026~103200004~103233427~104684208~104684211&dl=www.axios.com%2F2022%2F12%2F20%2Fus-homeownership-gap-black-latino&tdp=G-L57KHWNV81;129841051;1;6;0&frm=0&rtg=48430672&slo=19&hlo=23&lst=1&pcid=48430672&bt=0&ct=3&z=0
+  query:
+    id: G-L57KHWNV81
+    v: 3
+    t: t
+    pid: 420020528
+    seq: 1
+    exp: 101509157~103116026~103200004~103233427~104684208~104684211
+    dl: www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+    tdp: G-L57KHWNV81;129841051;1;6;0
+    frm: 0
+    rtg: 48430672
+    slo: 19
+    hlo: 23
+    lst: 1
+    pcid: 48430672
+    bt: 0
+    ct: 3
+    z: 0
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:05:02 GMT
+  stack:
+    - fileName: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+      source: >-
+        requested from
+        https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino and
+        matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: >-
+    https://www.google-analytics.com/j/collect?v=1&_v=j102&a=302485125&t=event&ni=1&_s=1&dl=https%3A%2F%2Fwww.axios.com%2F2022%2F12%2F20%2Fus-homeownership-gap-black-latino&ul=en-gb&dt=These%20American%20cities%20are%20reducing%20the%20racial%20gap%20in%20homeownership&sr=800x600&vp=1680x927&ec=custom_metric&ea=Next.js-hydration&el=1755698701108-4952982264369&ev=53&_u=YADAAEABAAAAACAAI~&jid=1838745363&gjid=272107487&cid=937339436.1755698702&tid=UA-87586659-18&_gid=2132245589.1755698702&_r=1&_slc=1&gtm=45He58i1n81TNFK734v848430672za200zd848430672&cd4=web&cd23=UA%20Send%20Performance%20Metrics&gcd=13l3l3l3l1l1&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527906~104528501~104684208~104684211~104948813~105102051&z=1302176431
+  query:
+    v: 1
+    _v: j102
+    a: 302485125
+    t: event
+    ni: 1
+    _s: 1
+    dl: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+    ul: en-gb
+    dt: These American cities are reducing the racial gap in homeownership
+    sr: 800x600
+    vp: 1680x927
+    ec: custom_metric
+    ea: Next.js-hydration
+    el: 1755698701108-4952982264369
+    ev: 53
+    _u: YADAAEABAAAAACAAI~
+    jid: 1838745363
+    gjid: 272107487
+    cid: 937339436.1755699
+    tid: UA-87586659-18
+    _gid: 2132245589.1755698
+    _r: 1
+    _slc: 1
+    gtm: 45He58i1n81TNFK734v848430672za200zd848430672
+    cd4: web
+    cd23: UA Send Performance Metrics
+    gcd: 13l3l3l3l1l1
+    dma: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527906~104528501~104684208~104684211~104948813~105102051
+    z: 1302176431
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:05:02 GMT
+  stack:
+    - fileName: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+      source: >-
+        requested from
+        https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino and
+        matched with easyprivacy.txt filter ||google-analytics.com^$third-party
+  occurrances: 1
+- url: https://cdn.cxense.com/cx.js
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:05:02 GMT
+  stack:
+    - fileName: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+      source: >-
+        requested from
+        https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino and
+        matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 2
+- url: >-
+    https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek1ocf9na40lqwr&sid=5858500478263588408&loc=https%3A%2F%2Fwww.axios.com%2F2022%2F12%2F20%2Fus-homeownership-gap-black-latino&new=1&arf=0&ltm=1755698702735&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek1od64y4it9lp1&ckp=mek1ocf9fkzm7vlt&glb=&amo=1671530465&cp_userState=anon
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:05:02 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||cxense.com^
+  occurrances: 1
+- url: https://p1cluster.cxense.com/p1.js
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:05:03 GMT
+  stack:
+    - fileName: >-
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek1ocf9na40lqwr&sid=5858500478263588408&loc=https%3A%2F%2Fwww.axios.com%2F2022%2F12%2F20%2Fus-homeownership-gap-black-latino&new=1&arf=0&ltm=1755698702735&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek1od64y4it9lp1&ckp=mek1ocf9fkzm7vlt&glb=&amo=1671530465&cp_userState=anon
+      source: >-
+        requested from
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek1ocf9na40lqwr&sid=5858500478263588408&loc=https%3A%2F%2Fwww.axios.com%2F2022%2F12%2F20%2Fus-homeownership-gap-black-latino&new=1&arf=0&ltm=1755698702735&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek1od64y4it9lp1&ckp=mek1ocf9fkzm7vlt&glb=&amo=1671530465&cp_userState=anon
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: >-
+    https://cdn.segment.com/next-integrations/actions/braze/aed185337453d4c80ee6.js
+  query: null
+  filter: '||segment.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:05:03 GMT
+  stack:
+    - fileName: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+      source: >-
+        requested from
+        https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino and
+        matched with easyprivacy.txt filter ||segment.com^$third-party
+  occurrances: 1
+- url: >-
+    https://cdn.segment.com/next-integrations/actions/845/431110629a9fe8297174.js
+  query: null
+  filter: '||segment.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:05:03 GMT
+  stack:
+    - fileName: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+      source: >-
+        requested from
+        https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino and
+        matched with easyprivacy.txt filter ||segment.com^$third-party
+  occurrances: 1
+- url: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+  query: null
+  filter: '||appboycdn.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:05:03 GMT
+  stack:
+    - fileName: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+      source: >-
+        requested from
+        https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino and
+        matched with easyprivacy.txt filter ||appboycdn.com^$third-party
+  occurrances: 1
+- url: >-
+    https://comcluster.cxense.com/Repo/rep.gif?ver=3.1.6&typ=pgv&rnd=mek1ocf9na40lqwr&sid=5858500478263588408&loc=https%3A%2F%2Fwww.axios.com%2F2022%2F12%2F20%2Fus-homeownership-gap-black-latino&new=1&arf=0&ltm=1755698702735&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek1od64y4it9lp1&ckp=mek1ocf9fkzm7vlt&glb=&amo=1671530465&cp_userState=anon&cst=3rt8ljnfi3kpn312akkv8i4t6j
+  query:
+    ver: 3.1.6
+    typ: pgv
+    rnd: mek1ocf9na40lqwr
+    sid: 5858500478263589000
+    loc: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+    new: 1
+    arf: 0
+    ltm: 1755698702735
+    ref: ''
+    tzo: -60
+    wsz: 1680x927
+    res: 800x600
+    dpr: 1
+    col: 24
+    bln: en-GB
+    chs: UTF-8
+    cks: mek1od64y4it9lp1
+    ckp: mek1ocf9fkzm7vlt
+    glb: ''
+    amo: 1671530465
+    cp_userState: anon
+    cst: 3rt8ljnfi3kpn312akkv8i4t6j
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:05:03 GMT
+  stack:
+    - fileName: >-
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek1ocf9na40lqwr&sid=5858500478263588408&loc=https%3A%2F%2Fwww.axios.com%2F2022%2F12%2F20%2Fus-homeownership-gap-black-latino&new=1&arf=0&ltm=1755698702735&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek1od64y4it9lp1&ckp=mek1ocf9fkzm7vlt&glb=&amo=1671530465&cp_userState=anon
+      source: >-
+        requested from
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek1ocf9na40lqwr&sid=5858500478263588408&loc=https%3A%2F%2Fwww.axios.com%2F2022%2F12%2F20%2Fus-homeownership-gap-black-latino&new=1&arf=0&ltm=1755698702735&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek1od64y4it9lp1&ckp=mek1ocf9fkzm7vlt&glb=&amo=1671530465&cp_userState=anon
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: >-
+    https://id.cxense.com/public/user/id?json=%7B%22identities%22%3A%5B%7B%22type%22%3A%22ckp%22%2C%22id%22%3A%22mek1ocf9fkzm7vlt%22%7D%2C%7B%22type%22%3A%22lst%22%2C%22id%22%3A%223rt8ljnfi3kpn312akkv8i4t6j%22%7D%2C%7B%22type%22%3A%22cst%22%2C%22id%22%3A%223rt8ljnfi3kpn312akkv8i4t6j%22%7D%5D%7D&callback=cXJsonpCB1
+  query:
+    json:
+      identities:
+        - type: ckp
+          id: mek1ocf9fkzm7vlt
+        - type: lst
+          id: 3rt8ljnfi3kpn312akkv8i4t6j
+        - type: cst
+          id: 3rt8ljnfi3kpn312akkv8i4t6j
+    callback: cXJsonpCB1
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:05:03 GMT
+  stack:
+    - fileName: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+      source: >-
+        requested from
+        https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino and
+        matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: >-
+    https://cdn.segment.com/next-integrations/middleware/analytics.js-middleware-braze-deduplicate/latest/analytics.js-middleware-braze-deduplicate.js.gz
+  query: null
+  filter: '||segment.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:05:03 GMT
+  stack:
+    - fileName: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+      source: >-
+        requested from
+        https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino and
+        matched with easyprivacy.txt filter ||segment.com^$third-party
+  occurrances: 1
+- url: https://sdk.iad-05.braze.com/api/v3/data/
+  query: null
+  filter: '||braze.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:05:03 GMT
+  stack:
+    - fileName: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+      source: >-
+        requested from
+        https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino and
+        matched with fanboy-annoyance.txt filter ||braze.com^$third-party
+  occurrances: 1
+- url: https://www.youtube.com/youtubei/v1/log_event?alt=json
+  query:
+    alt: json
+  filter: '||youtube.com/youtubei/v1/log_event?'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:05:04 GMT
+  stack:
+    - fileName: https://www.youtube.com/embed/v_6gYa0pr4Y
+      source: >-
+        requested from https://www.youtube.com/embed/v_6gYa0pr4Y and matched
+        with easyprivacy.txt filter ||youtube.com/youtubei/v1/log_event?
+  occurrances: 1
+- url: https://sdk.iad-05.braze.com/api/v3/content_cards/sync
+  query: null
+  filter: '||braze.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:05:04 GMT
+  stack:
+    - fileName: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+      source: >-
+        requested from
+        https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino and
+        matched with fanboy-annoyance.txt filter ||braze.com^$third-party
+  occurrances: 1
+- url: https://api.segment.io/v1/p
+  query: null
+  filter: '||segment.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:05:04 GMT
+  stack:
+    - fileName: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+      source: >-
+        requested from
+        https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino and
+        matched with easyprivacy.txt filter ||segment.io^$third-party
+  occurrances: 1
+- url: https://ep2.adtrafficquality.google/generate_204?Z6uF0Q
+  query:
+    Z6uF0Q: null
+  filter: /generate_204?$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:05:05 GMT
+  stack:
+    - fileName: https://ep2.adtrafficquality.google/sodar/sodar2/237/runner.html
+      source: >-
+        requested from
+        https://ep2.adtrafficquality.google/sodar/sodar2/237/runner.html and
+        matched with easyprivacy.txt filter /generate_204?$image
+  occurrances: 1

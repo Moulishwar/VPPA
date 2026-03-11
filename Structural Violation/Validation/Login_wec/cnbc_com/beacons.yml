@@ -1,0 +1,719 @@
+- url: >-
+    https://dpm.demdex.net/optOutStatus?d_visid_ver=5.2.0&d_rtbd=json&d_ver=2&d_orgid=A8AB776A5245B4220A490D44%40AdobeOrg&d_nsid=0&d_coppa=true&ts=1755699492643
+  query:
+    d_visid_ver: 5.2.0
+    d_rtbd: json
+    d_ver: 2
+    d_orgid: A8AB776A5245B4220A490D44@AdobeOrg
+    d_nsid: 0
+    d_coppa: true
+    ts: 1755699492643
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:12 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter ||demdex.net^
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC85679e8f5cc14fc0bc03e623954ad35a-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:12 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC6ca6d642bfbf4a2f94590dd65bd40a23-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:12 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC7e6923699f8746a594b516d448923ba5-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:12 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location/dnsfeed
+  query: null
+  filter: '||onetrust.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:18:12 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with fanboy-annoyance.txt filter ||onetrust.com^$third-party
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC4c862e7538c4453881e6317839f39d33-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:12 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location
+  query: null
+  filter: '||onetrust.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:18:12 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with fanboy-annoyance.txt filter ||onetrust.com^$third-party
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC8038b9a9cce84d6184cf54d7a91b3278-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:12 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC2e6a83214b0042c2ab3a4f93c6b5cf8a-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:12 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js
+  query: null
+  filter: /otBannerSdk.js
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:18:12 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with fanboy-annoyance.txt filter /otBannerSdk.js
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC57c42b8b56094e94a47ca9bcaca7e4c0-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:12 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC0040f0d8c22240e487e03d98996c6b95-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:12 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC8e8922508cd84b479468e725dce79df9-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:13 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC6be04ee9f070448eadd4b423d7293cab-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:13 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC69a2fab22496490b8765b510ccf9ab04-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:13 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC70de41e4b26b471099703b3235e36274-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:13 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC976bbb5979fd4f8fb24b4889b968987e-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:13 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://www.cnbc.com/blaize/datalayer
+  query: null
+  filter: /blaize/datalayer
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:13 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter /blaize/datalayer
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC1be1ed6570194ac9980b790bc2b9d30c-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:13 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC6fc787bd4df3462a9e20b83ed63a6aff-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:13 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC18e7dae14e324e29a0273b1eb556d350-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:13 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC96725b90e9a945f4a2c80b2e8a041aa1-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:13 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC40428d616816481db0d29d197e9cd821-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:13 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC85a46948cc9e48c1925ef3d93b1e5204-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:13 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RCb974aee43cbf4ab6b30a78e14e5c2dc1-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:13 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://sb.scorecardresearch.com/beacon.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:14 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://www.nbcudigitaladops.com/hosted/util/geo_data.js
+  query: null
+  filter: '||nbcudigitaladops.com/hosted/util/geo_data.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:14 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter
+        ||nbcudigitaladops.com/hosted/util/geo_data.js
+  occurrances: 1
+- url: https://cdn.cxense.com/cx.cce.js
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:15 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: https://cdn.cxense.com/cx.js
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:15 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 2
+- url: >-
+    https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek25csqrm45i1c4&sid=1140838234280700879&loc=https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F08%2F12%2Fwatch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html&new=1&arf=0&ltm=1755699496125&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek25dcqubznef4w&ckp=mek25csqmenygh70&glb=&amo=1755058029&cp_userState=anon
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:16 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||cxense.com^
+  occurrances: 1
+- url: >-
+    https://vtrk.doubleverify.com/?ec=dvtag&ea=ad-request&ctx=24187061&cmp=DV1473088&cd111=success&cm106=0&cm107=168&cd112=modern&cd115=1&cm116=1&cd102=847a954&cd103=&cd107=fbc9f929-bc90-4d1a-8a29-c2a095d6bdc2&cd109=modern&cd108=&cd105=24187061&cd106=DV1473088&cd104=www.cnbc.com&cd101=ad-request&cm101=1&cid=c4bb633a-c8ae-48a2-9186-325308189320&t=event&v=1&z=c4bb633a-c8ae-48a2-9186-325308189320&cd160=c4bb633a-c8ae-48a2-9186-325308189320
+  query:
+    ec: dvtag
+    ea: ad-request
+    ctx: 24187061
+    cmp: DV1473088
+    cd111: success
+    cm106: 0
+    cm107: 168
+    cd112: modern
+    cd115: 1
+    cm116: 1
+    cd102: 847a954
+    cd103: ''
+    cd107: fbc9f929-bc90-4d1a-8a29-c2a095d6bdc2
+    cd109: modern
+    cd108: ''
+    cd105: 24187061
+    cd106: DV1473088
+    cd104: www.cnbc.com
+    cd101: ad-request
+    cm101: 1
+    cid: c4bb633a-c8ae-48a2-9186-325308189320
+    t: event
+    v: 1
+    z: c4bb633a-c8ae-48a2-9186-325308189320
+    cd160: c4bb633a-c8ae-48a2-9186-325308189320
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:16 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://prd.jwpltx.com/v1/jwplayer6/ping.gif?h=1456964974&e=pa&n=9800347886510848&abc=0&aid=Ex1syh3xEeeGbwY3v_uBow&amp=0&at=1&c=2&ccp=0&cp=0&d=0&eb=0&ed=6&emi=1tmuzliouzi9&i=0&lid=19zfh0f55r95&lsa=set&mt=0&pbd=1&pbr=1&pgi=1oy9m399fkwy&ph=0&pii=0&pl=541&plc=1&pli=1gnfjw1ylktz&pp=hlsjs&ppm=VOD&prc=1&ps=4&pss=1&pt=Watch%20CNBC%E2%80%99s%20full%20interview%20with%20the%20EU%27s%20top%20diplomat%20Kaja%20Kallas&pu=https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F08%2F12%2Fwatch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html&pv=8.22.2&pyc=0&s=1&sdk=0&stc=1&stpe=0&t=Watch%20CNBC%E2%80%99s%20full%20interview%20with%20the%20EU%27s%20top%20diplomat%20Kaja%20Kallas&tv=4.0.9&vb=0&vi=0&vl=90&wd=961&ab=1&cme=0&flc=0&lng=en&mu=%2F%2Fcnbcawsmpvod.akamaized.net%2Fout%2Fv1%2F35753b0781724bd9b423c2a786952fc2%2F54fbf64382f04b94bb69340d5528ff8b%2F26cdcccd8cb84f5398bc0124836d47ee%2Fmaster.m3u8&pd=2&pdr=&plng=en&pni=0&pogt=Watch%20CNBC%E2%80%99s%20full%20interview%20with%20the%20EU%27s%20top%20diplomat%20Kaja%20Kallas&pr=4&tb=0&vd=610&sa=1755699496614
+  query:
+    h: 1456964974
+    e: pa
+    'n': 9800347886510848
+    abc: 0
+    aid: Ex1syh3xEeeGbwY3v_uBow
+    amp: 0
+    at: 1
+    c: 2
+    ccp: 0
+    cp: 0
+    d: 0
+    eb: 0
+    ed: 6
+    emi: 1tmuzliouzi9
+    i: 0
+    lid: 19zfh0f55r95
+    lsa: set
+    mt: 0
+    pbd: 1
+    pbr: 1
+    pgi: 1oy9m399fkwy
+    ph: 0
+    pii: 0
+    pl: 541
+    plc: 1
+    pli: 1gnfjw1ylktz
+    pp: hlsjs
+    ppm: VOD
+    prc: 1
+    ps: 4
+    pss: 1
+    pt: Watch CNBC’s full interview with the EU's top diplomat Kaja Kallas
+    pu: >-
+      https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+    pv: 8.22.2
+    pyc: 0
+    s: 1
+    sdk: 0
+    stc: 1
+    stpe: 0
+    t: Watch CNBC’s full interview with the EU's top diplomat Kaja Kallas
+    tv: 4.0.9
+    vb: 0
+    vi: 0
+    vl: 90
+    wd: 961
+    ab: 1
+    cme: 0
+    flc: 0
+    lng: en
+    mu: >-
+      //cnbcawsmpvod.akamaized.net/out/v1/35753b0781724bd9b423c2a786952fc2/54fbf64382f04b94bb69340d5528ff8b/26cdcccd8cb84f5398bc0124836d47ee/master.m3u8
+    pd: 2
+    pdr: ''
+    plng: en
+    pni: 0
+    pogt: Watch CNBC’s full interview with the EU's top diplomat Kaja Kallas
+    pr: 4
+    tb: 0
+    vd: 610
+    sa: 1755699496614
+  filter: /ping.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:16 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter /ping.gif?
+  occurrances: 2
+- url: https://p1cluster.cxense.com/p1.js
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:16 GMT
+  stack:
+    - fileName: >-
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek25csqrm45i1c4&sid=1140838234280700879&loc=https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F08%2F12%2Fwatch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html&new=1&arf=0&ltm=1755699496125&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek25dcqubznef4w&ckp=mek25csqmenygh70&glb=&amo=1755058029&cp_userState=anon
+      source: >-
+        requested from
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek25csqrm45i1c4&sid=1140838234280700879&loc=https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F08%2F12%2Fwatch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html&new=1&arf=0&ltm=1755699496125&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek25dcqubznef4w&ckp=mek25csqmenygh70&glb=&amo=1755058029&cp_userState=anon
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: >-
+    https://comcluster.cxense.com/Repo/rep.gif?ver=3.1.6&typ=pgv&rnd=mek25csqrm45i1c4&sid=1140838234280700879&loc=https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F08%2F12%2Fwatch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html&new=1&arf=0&ltm=1755699496125&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek25dcqubznef4w&ckp=mek25csqmenygh70&glb=&amo=1755058029&cp_userState=anon&cst=h0n1y0fnfbni1d6mzed0bk98p
+  query:
+    ver: 3.1.6
+    typ: pgv
+    rnd: mek25csqrm45i1c4
+    sid: 1140838234280700900
+    loc: >-
+      https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+    new: 1
+    arf: 0
+    ltm: 1755699496125
+    ref: ''
+    tzo: -60
+    wsz: 1680x927
+    res: 800x600
+    dpr: 1
+    col: 24
+    bln: en-GB
+    chs: UTF-8
+    cks: mek25dcqubznef4w
+    ckp: mek25csqmenygh70
+    glb: ''
+    amo: 1755058029
+    cp_userState: anon
+    cst: h0n1y0fnfbni1d6mzed0bk98p
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:17 GMT
+  stack:
+    - fileName: >-
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek25csqrm45i1c4&sid=1140838234280700879&loc=https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F08%2F12%2Fwatch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html&new=1&arf=0&ltm=1755699496125&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek25dcqubznef4w&ckp=mek25csqmenygh70&glb=&amo=1755058029&cp_userState=anon
+      source: >-
+        requested from
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek25csqrm45i1c4&sid=1140838234280700879&loc=https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F08%2F12%2Fwatch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html&new=1&arf=0&ltm=1755699496125&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek25dcqubznef4w&ckp=mek25csqmenygh70&glb=&amo=1755058029&cp_userState=anon
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: >-
+    https://id.cxense.com/public/user/id?json=%7B%22identities%22%3A%5B%7B%22type%22%3A%22ckp%22%2C%22id%22%3A%22mek25csqmenygh70%22%7D%2C%7B%22type%22%3A%22lst%22%2C%22id%22%3A%22h0n1y0fnfbni1d6mzed0bk98p%22%7D%2C%7B%22type%22%3A%22cst%22%2C%22id%22%3A%22h0n1y0fnfbni1d6mzed0bk98p%22%7D%5D%7D&callback=cXJsonpCB1
+  query:
+    json:
+      identities:
+        - type: ckp
+          id: mek25csqmenygh70
+        - type: lst
+          id: h0n1y0fnfbni1d6mzed0bk98p
+        - type: cst
+          id: h0n1y0fnfbni1d6mzed0bk98p
+    callback: cXJsonpCB1
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:17 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: >-
+    https://c2.piano.io/api/v3/composer/logExecutionStats?aid=o19WonOrHQ&items=%5B%7B%22mId%22%3A%22showOfferHPF8UCHG6HYMVG3%22%2C%22eId%22%3A%22EXGMZSP05U25%22%2C%22eV%22%3A10%2C%22eeId%22%3A%22180531g0c8-00003667r10rjj7le1b57drqk0%22%7D%5D&execution_stats_context=%7Bkpdx%7DAAAA5eskQ8v1BgoAEhBtZWsyNWNzcW1lbnlnaDcwGhIAwnJtNDVpMWM0IhJ2LSYA8190M3hoZmpuZzN0KmlNb3ppbGxhLzUuMCAoWDExOyBMaW51eCB4ODZfNjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsbGlrZSBHZWNrbykgQ2hyb21lLzEyNi4wLjY0NzguMTI2IFNhZmFyaTcA8xU6BggAEgJBTToGCAESAkFEOgYIAhICQ1A6BggDEgJQUjoGCAQIABMFCADQBhICQUQ6BggHEgJETA&ts=1755699497957&source=rootTimer753
+  query:
+    aid: o19WonOrHQ
+    items:
+      - mId: showOfferHPF8UCHG6HYMVG3
+        eId: EXGMZSP05U25
+        eV: 10
+        eeId: 180531g0c8-00003667r10rjj7le1b57drqk0
+    execution_stats_context: >-
+      {kpdx}AAAA5eskQ8v1BgoAEhBtZWsyNWNzcW1lbnlnaDcwGhIAwnJtNDVpMWM0IhJ2LSYA8190M3hoZmpuZzN0KmlNb3ppbGxhLzUuMCAoWDExOyBMaW51eCB4ODZfNjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsbGlrZSBHZWNrbykgQ2hyb21lLzEyNi4wLjY0NzguMTI2IFNhZmFyaTcA8xU6BggAEgJBTToGCAESAkFEOgYIAhICQ1A6BggDEgJQUjoGCAQIABMFCADQBhICQUQ6BggHEgJETA
+    ts: 1755699497957
+    source: rootTimer753
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:17 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://prd.jwpltx.com/v1/clienta/ping.gif?h=-415931373&e=ar&n=8716443228614172&abc=0&aid=Ex1syh3xEeeGbwY3v_uBow&amp=0&at=1&c=2&ccp=0&cp=0&d=0&eb=0&ed=6&emi=1tmuzliouzi9&i=0&lid=19zfh0f55r95&lsa=set&mt=0&pbd=1&pbr=1&pgi=1oy9m399fkwy&ph=0&pii=0&pl=541&plc=1&pli=1gnfjw1ylktz&pp=hlsjs&ppm=VOD&prc=1&ps=3&pss=1&pt=Watch%20CNBC%E2%80%99s%20full%20interview%20with%20the%20EU%27s%20top%20diplomat%20Kaja%20Kallas&pu=https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F08%2F12%2Fwatch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html&pv=8.22.2&pyc=0&s=1&sdk=0&stc=1&stpe=0&t=Watch%20CNBC%E2%80%99s%20full%20interview%20with%20the%20EU%27s%20top%20diplomat%20Kaja%20Kallas&tv=4.0.9&vb=1&vi=1&vl=90&wd=961&ab=1&awi=1&awc=1&p=-1&pc=0&pi=0&pr=4&rtp=%7B%7D&sa=1755699497986
+  query:
+    h: -415931373
+    e: ar
+    'n': 8716443228614172
+    abc: 0
+    aid: Ex1syh3xEeeGbwY3v_uBow
+    amp: 0
+    at: 1
+    c: 2
+    ccp: 0
+    cp: 0
+    d: 0
+    eb: 0
+    ed: 6
+    emi: 1tmuzliouzi9
+    i: 0
+    lid: 19zfh0f55r95
+    lsa: set
+    mt: 0
+    pbd: 1
+    pbr: 1
+    pgi: 1oy9m399fkwy
+    ph: 0
+    pii: 0
+    pl: 541
+    plc: 1
+    pli: 1gnfjw1ylktz
+    pp: hlsjs
+    ppm: VOD
+    prc: 1
+    ps: 3
+    pss: 1
+    pt: Watch CNBC’s full interview with the EU's top diplomat Kaja Kallas
+    pu: >-
+      https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+    pv: 8.22.2
+    pyc: 0
+    s: 1
+    sdk: 0
+    stc: 1
+    stpe: 0
+    t: Watch CNBC’s full interview with the EU's top diplomat Kaja Kallas
+    tv: 4.0.9
+    vb: 1
+    vi: 1
+    vl: 90
+    wd: 961
+    ab: 1
+    awi: 1
+    awc: 1
+    p: -1
+    pc: 0
+    pi: 0
+    pr: 4
+    rtp: {}
+    sa: 1755699497986
+  filter: /ping.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:18:17 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+        and matched with easyprivacy.txt filter /ping.gif?
+  occurrances: 1

@@ -1,0 +1,110 @@
+{
+  "url": "https://learning.edx.org/course/course-v1:HarvardX+CS50+X/block-v1:HarvardX+CS50+X+type@sequential+block@41335074798c4a65ac8d3fbdd31f5a49/block-v1:HarvardX+CS50+X+type@vertical+block@7ec2936f501e4943b62ba8be835bdc67",
+  "site_name": "learning_edx_org",
+  "analysis_timestamp": "2025-08-20T15:46:11.059493",
+  "tracking_domains": {
+    "detected_domains": 7,
+    "wec_domains": 4,
+    "overlap": 3,
+    "detected_unique": 4,
+    "wec_unique": 1,
+    "overlap_rate": 37.5,
+    "detected_overlap": 42.857142857142854,
+    "wec_overlap": 75.0,
+    "coverage_score": 57.14285714285714,
+    "missing_rate": 25.0,
+    "overlap_domains": [
+      "cdn.segment.com",
+      "cdn.cookielaw.org",
+      "static.cloudflareinsights.com"
+    ],
+    "detected_unique_domains": [
+      "fonts.gstatic.com",
+      "fonts.googleapis.com",
+      "browser-intake-datadoghq.com",
+      "geolocation.onetrust.com"
+    ],
+    "wec_unique_domains": [
+      "www.edx.org"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 8,
+    "wec_cookies": 9,
+    "overlap": 3,
+    "detected_unique": 5,
+    "wec_unique": 6,
+    "overlap_rate": 21.428571428571427,
+    "detected_overlap": 37.5,
+    "wec_overlap": 33.33333333333333,
+    "coverage_score": 62.5,
+    "missing_rate": 66.66666666666666,
+    "overlap_cookies": [
+      "OptanonConsent",
+      "__tld__",
+      "_dd_s"
+    ],
+    "detected_unique_cookies": [
+      "dd_cookie_test_caa93bf2-c355-4b52-898c-454b761fb898",
+      "edx-jwt-cookie-header-payload",
+      "dd_site_test_2485f78a-fd7e-4bd1-bee9-aeaf646b79bf",
+      "tglr_correlation_id",
+      "dd_cookie_test_e70ffba3-d5fe-4584-b162-47825a3e4d26"
+    ],
+    "wec_unique_cookies": [
+      "AWSELBCORS",
+      "dd_site_test_f951f386-467b-48b0-900b-0d8accb7df2e",
+      "AWSELB",
+      "dd_cookie_test_b029817d-1adc-4823-9d8f-fedd7ac2385d",
+      "dd_cookie_test_ad2b0962-cc49-4d60-b3a4-d91c2016d486",
+      "lms_sessionid"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 6,
+    "wec_storage": 0,
+    "overlap": 0,
+    "detected_unique": 6,
+    "wec_unique": 0,
+    "overlap_rate": 0.0,
+    "detected_overlap": 0.0,
+    "wec_overlap": 0.0,
+    "coverage_score": 100.0,
+    "missing_rate": 0.0,
+    "overlap_storage": [],
+    "detected_unique_storage": [
+      "persisted-queue:v1:D3qYPfU97iLtdgglJcVHMxzA4uXZ3u1i:dest-Google Analytics:lock",
+      "persisted-queue:v1:D3qYPfU97iLtdgglJcVHMxzA4uXZ3u1i:dest-Segment.io:lock",
+      "persisted-queue:v1:D3qYPfU97iLtdgglJcVHMxzA4uXZ3u1i:dest-Appboy:lock",
+      "persisted-queue:v1:D3qYPfU97iLtdgglJcVHMxzA4uXZ3u1i:event-queue:lock",
+      "persisted-queue:v1:D3qYPfU97iLtdgglJcVHMxzA4uXZ3u1i:dest-Optimizely:lock",
+      "persisted-queue:v1:D3qYPfU97iLtdgglJcVHMxzA4uXZ3u1i:dest-Google Tag Manager:lock"
+    ],
+    "wec_unique_storage": []
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 88,
+      "earliest_timestamp": 1755447304642,
+      "latest_timestamp": 1755447381427
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 42.857142857142854,
+    "tracking_coverage": 57.14285714285714,
+    "tracking_missing": 25.0,
+    "cookie_overlap": 37.5,
+    "cookie_coverage": 62.5,
+    "cookie_missing": 66.66666666666666,
+    "storage_overlap": 0.0,
+    "storage_coverage": 100.0,
+    "storage_missing": 0.0,
+    "total_overlap_rate": 40.17857142857143,
+    "total_coverage_rate": 73.21428571428571,
+    "total_missing_rate": 45.83333333333333
+  }
+}

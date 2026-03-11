@@ -1,0 +1,118 @@
+{
+  "url": "https://watch.talk.tv/watch/vod/52592753/allowing-pensioners-to-freeze-to-death-keir-starmer-slammed-over-winter-fuel-allowance",
+  "site_name": "watch_talk_tv",
+  "analysis_timestamp": "2025-08-20T17:38:46.985822",
+  "tracking_domains": {
+    "detected_domains": 14,
+    "wec_domains": 8,
+    "overlap": 8,
+    "detected_unique": 6,
+    "wec_unique": 0,
+    "overlap_rate": 57.14285714285714,
+    "detected_overlap": 57.14285714285714,
+    "wec_overlap": 100.0,
+    "coverage_score": 42.857142857142854,
+    "missing_rate": 0.0,
+    "overlap_domains": [
+      "cdn.privacy-mgmt.com",
+      "lma.npaw.com",
+      "www.googletagmanager.com",
+      "region1.google-analytics.com",
+      "uk-script.dotmetrics.net",
+      "www.google-analytics.com",
+      "rm-script.dotmetrics.net",
+      "p.typekit.net"
+    ],
+    "detected_unique_domains": [
+      "cdnjs.cloudflare.com",
+      "fonts.gstatic.com",
+      "imasdk.googleapis.com",
+      "securepubads.g.doubleclick.net",
+      "cdn.jsdelivr.net",
+      "infinity-c36.youboranqs01.com"
+    ],
+    "wec_unique_domains": []
+  },
+  "cookies": {
+    "detected_cookies": 7,
+    "wec_cookies": 13,
+    "overlap": 7,
+    "detected_unique": 0,
+    "wec_unique": 6,
+    "overlap_rate": 53.84615384615385,
+    "detected_overlap": 100.0,
+    "wec_overlap": 53.84615384615385,
+    "coverage_score": 0.0,
+    "missing_rate": 46.15384615384615,
+    "overlap_cookies": [
+      "_gid",
+      "device_identifier",
+      "_ga_7YN6MPYXPB",
+      "_ga",
+      "timezone",
+      "consentUUID",
+      "_gat_UA-100401456-30"
+    ],
+    "detected_unique_cookies": [],
+    "wec_unique_cookies": [
+      "locale",
+      "test_cookie",
+      "environment",
+      "AWSALB",
+      "laravel_session",
+      "AWSALBCORS"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 10,
+    "wec_storage": 8,
+    "overlap": 8,
+    "detected_unique": 2,
+    "wec_unique": 0,
+    "overlap_rate": 80.0,
+    "detected_overlap": 80.0,
+    "wec_overlap": 100.0,
+    "coverage_score": 20.0,
+    "missing_rate": 0.0,
+    "overlap_storage": [
+      "_sp_user_consent_29678",
+      "_sp_non_keyed_local_state",
+      "npaw.data",
+      "npaw.sessionExpire",
+      "npaw.dataTime",
+      "npaw.session",
+      "_sp_local_state",
+      "npaw.accCode"
+    ],
+    "detected_unique_storage": [
+      "npaw.npawDeviceUUID",
+      "npaw.test"
+    ],
+    "wec_unique_storage": []
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 36,
+      "earliest_timestamp": 1755525716041,
+      "latest_timestamp": 1755525719139
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 57.14285714285714,
+    "tracking_coverage": 42.857142857142854,
+    "tracking_missing": 0.0,
+    "cookie_overlap": 100.0,
+    "cookie_coverage": 0.0,
+    "cookie_missing": 46.15384615384615,
+    "storage_overlap": 80.0,
+    "storage_coverage": 20.0,
+    "storage_missing": 0.0,
+    "total_overlap_rate": 79.04761904761905,
+    "total_coverage_rate": 31.428571428571427,
+    "total_missing_rate": 46.15384615384615
+  }
+}

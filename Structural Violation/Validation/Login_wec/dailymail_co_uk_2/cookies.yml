@@ -1,0 +1,577 @@
+- name: _ga_C9F47K6NW6
+  domain: co.uk
+  path: /
+  value: deleted
+  expires: 2027-08-20T14:20:14.000Z
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 273
+        lineNumber: 474
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-C9F47K6NW6&l=molFeDataLayer
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-C9F47K6NW6&l=molFeDataLayer:474:273)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  expiresDays: 730
+  session: false
+  firstPartyStorage: false
+- name: _ga
+  domain: co.uk
+  path: /
+  value: GA1.1.1275155755.1755699615
+  expires: 2027-08-20T14:20:14.000Z
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 273
+        lineNumber: 474
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-C9F47K6NW6&l=molFeDataLayer
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-C9F47K6NW6&l=molFeDataLayer:474:273)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  expiresDays: 730
+  session: false
+  firstPartyStorage: false
+- name: ak_bmsc
+  domain: anm.co.uk
+  path: /
+  value: >-
+    17B479639C155CEF6A378FEBBE5E700C~000000000000000000000000000000~YAAQroR7XE2d0qyYAQAA/w/axxz7Ly4+IpjfZVUmuURzuDGWimNng4VzIicjbqevOYfBXVSurTCSl74aautDkxUsBtpKr+O4yQ8a918K/kqZarUEjXPXtznJuOzvmNtM9N/axrzBSafsLW0Zlx0hKcC6EqxwLqlB3sKf54P+DPmj+5scnSNJ+I4bjlfxifa5O/2JNJRKKRY8lRBbNcuAcYPCKkPRpne8GE1DbEovH4LkCxtnbqibEa1zjatRJArNpzHExJNPxheJkUqA2pA/UZ+RoESnuZYKJFVa2LqseSQaA8VW9YlyWUgiDOrO6GzhxRk0KSP/R3m86mhpq6xMi44ZtZ1newWEOl+ihCts/AsTYuicuohzZdOIIGpw2ACbEP0dhPVfUiTTiQ==
+  expires: 2025-08-20T16:20:13.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://hulkprod.anm.co.uk/api/web-push-notification/v1/organisation/mol/pull-campaign
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://hulkprod.anm.co.uk/api/web-push-notification/v1/organisation/mol/pull-campaign
+    type: Cookie.HTTP
+    location: >-
+      https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  expiresDays: 0.08
+  session: false
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.1275155755.1755699615
+  domain: dailymail.co.uk
+  path: /
+  expires: 1790259614.537586
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:20:14.537Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 273
+        lineNumber: 474
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-C9F47K6NW6&l=molFeDataLayer
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-C9F47K6NW6&l=molFeDataLayer:474:273)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  firstPartyStorage: false
+- name: _ga_C9F47K6NW6
+  value: GS2.1.s1755699614$o1$g0$t1755699614$j60$l0$h858858138
+  domain: dailymail.co.uk
+  path: /
+  expires: 1790259614.536233
+  size: 67
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:20:14.536Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 273
+        lineNumber: 474
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-C9F47K6NW6&l=molFeDataLayer
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-C9F47K6NW6&l=molFeDataLayer:474:273)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  firstPartyStorage: false
+- name: dm_clientsegment
+  value: c
+  domain: www.dailymail.co.uk
+  path: /
+  expires: 1790259613.158688
+  size: 17
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:20:13.158Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 125284
+        lineNumber: 2
+        fileName: >-
+          https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js
+        functionName: o.i [as set]
+        source: '    at o.i [as set] (https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js:2:125284)'
+      - columnNumber: 203733
+        lineNumber: 2
+        fileName: >-
+          https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js
+        functionName: Object.setItem
+        source: '    at Object.setItem (https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js:2:203733)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  firstPartyStorage: false
+- name: _vwo_uuid_v2
+  value: D5ACBF073DC388513095D085AE1850D91|35b2669cf8ca9a26050f24ea634ab0ee
+  domain: dailymail.co.uk
+  path: /
+  expires: 1787322013
+  size: 78
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-21T14:20:13.000Z
+  expiresDays: 366
+  log:
+    stack:
+      - columnNumber: 225
+        lineNumber: 3
+        functionName: f
+        source: '    at f (<anonymous>:3:225)'
+      - columnNumber: 962
+        lineNumber: 3
+        source: '    at <anonymous>:3:962'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  firstPartyStorage: false
+- name: _vwo_uuid
+  value: D5ACBF073DC388513095D085AE1850D91
+  domain: dailymail.co.uk
+  path: /
+  expires: 1787256565
+  size: 42
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T20:09:25.000Z
+  expiresDays: 365.24
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 32348
+        lineNumber: 2
+        functionName: Object._create
+        source: '    at Object._create (<anonymous>:2:32348)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  firstPartyStorage: false
+- name: _vis_opt_s
+  value: 1%7C
+  domain: dailymail.co.uk
+  path: /
+  expires: 1764339614
+  size: 14
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-28T14:20:14.000Z
+  expiresDays: 100
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 25200
+        lineNumber: 2
+        functionName: re
+        source: '    at re (<anonymous>:2:25200)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  firstPartyStorage: false
+- name: _vwo_ds
+  value: 3%3Aa_1%2Ct_1%3A0%241755699612%3A48.03841525%3A%3A%3A8_1%3A1
+  domain: dailymail.co.uk
+  path: /
+  expires: 1763475614
+  size: 67
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T14:20:14.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 32348
+        lineNumber: 2
+        functionName: Object._create
+        source: '    at Object._create (<anonymous>:2:32348)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  firstPartyStorage: false
+- name: bm_s
+  value: >-
+    YAAQUWkXAq5Ej7SYAQAAGhbaxwPst23zP7LAUkDw0moTVlngKKsxqh9IRrnJvIfynfc/+bmTa1y2moSPHN+76FRH4AtXstK3TIgggwAf8pTelz21tlM2Z5kDMRZFHUq2Kl/HzuBGXOWhXpyW+msX70/Zckt4JoA8Uht0oBabWq0gEfyhRqDUUOmUox7Bk7Q7SOIzncCdhcx8RGydAKcWvPsaCJCDP3Ua/a//S/XGNmViN1SYSOBZzpLEMP3QU4ptawDCyczedK0Sfw8sNd/nx489gidirNnRg8Zc/OXtKMc2fr/4nCIC0fC2B4Mcy49JTt1COWT5OI0QA9PkywSs7uJpwJMZE9Oh9xHimBiz9+IrJrO0LjGKuxxwscm2sZATXlDZt2zjid3eKxqkLjia4oYVDuPmWVZRDHgeYp+Gk21ZJBGKs8oKIkrlRqK+yEvcjplBLMHiUz8yvEIO92ujHy9DioTZmdqegsVt/mTAsaUqFJHKJdIuoHOMt0iFtwyOoqGzHrmW4p2cvdd2M9q2BXnV8TXXLmit9cBzLKgEwam42ny/DOKEkXFq3xY=
+  domain: dailymail.co.uk
+  path: /
+  expires: 1758378015.648777
+  size: 576
+  httpOnly: true
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-20T14:20:15.648Z
+  expiresDays: 31
+  log:
+    stack:
+      - fileName: >-
+          https://www.dailymail.co.uk/FGO7UJiB4JrzCLZWJf6aWQpO/rzYiwfENw7/NTI3W3ReUgE/YGs7W/2sHbB5FAQ
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.dailymail.co.uk/FGO7UJiB4JrzCLZWJf6aWQpO/rzYiwfENw7/NTI3W3ReUgE/YGs7W/2sHbB5FAQ
+    type: Cookie.HTTP
+    location: >-
+      https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  firstPartyStorage: false
+- name: bm_lso
+  value: >-
+    E5C540F589F4B88779BAEE60CA453EBC961A1E17EEC57EAA18151E1E37AF83A9~YAAQUWkXAvw6j7SYAQAAqAnaxwQ8apoe23J68jk8mHIuh8nIO4YdaNXj//SvYQVF5yzbMHh/SMwUv1U6lAAS2J+d8hvo/W6+21AnvZv18G9Li1fzsofHz0J/BF4Jq/5TYXrSpU7gsXVkf/P1RL0WhUk88g8lNE0EZe8EJtM4oupLZMePqm8cauXvWYlLDBsV2Q3Fyr0yRszeC3ARJfSVdrG59pzlX5lYiot/3jD2Yl/CuWiFYCglKbv8iPJtLJb0SHhKWmyhCJGbAtwL/b9ET73ZZmiMVfBsKw7bJhkOu+S2X34FsBt/WFDfPH9pzjUG6dyrtyV0uZqdBO5hPv2P1K5pNwcqDEJy1xFV48A2zLGNjvDP3n6GgMjkcUDiNltc9Kf5OoL3159GqlwnXvzhopfwH5G8rGf2Iyu/FMDnHV//XWtOBfgo1/qLNLKNr9U0It3SIXzGhxyKcrQOn0XCiKbB^1755699613709
+  domain: www.dailymail.co.uk
+  path: /
+  expires: 1758291613
+  size: 557
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T14:20:13.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 44611
+        lineNumber: 1
+        fileName: >-
+          https://www.dailymail.co.uk/FGO7UJiB4JrzCLZWJf6aWQpO/rzYiwfENw7/NTI3W3ReUgE/YGs7W/2sHbB5FAQ?v=c47ea3ef-ddeb-6785-d569-aeefb0750217
+        functionName: NI
+        source: '    at NI (https://www.dailymail.co.uk/FGO7UJiB4JrzCLZWJf6aWQpO/rzYiwfENw7/NTI3W3ReUgE/YGs7W/2sHbB5FAQ?v=c47ea3ef-ddeb-6785-d569-aeefb0750217:1:44611)'
+      - columnNumber: 75595
+        lineNumber: 1
+        fileName: >-
+          https://www.dailymail.co.uk/FGO7UJiB4JrzCLZWJf6aWQpO/rzYiwfENw7/NTI3W3ReUgE/YGs7W/2sHbB5FAQ?v=c47ea3ef-ddeb-6785-d569-aeefb0750217
+        functionName: mf2
+        source: '    at mf2 (https://www.dailymail.co.uk/FGO7UJiB4JrzCLZWJf6aWQpO/rzYiwfENw7/NTI3W3ReUgE/YGs7W/2sHbB5FAQ?v=c47ea3ef-ddeb-6785-d569-aeefb0750217:1:75595)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  firstPartyStorage: false
+- name: RT
+  value: >-
+    "z=1&dm=dailymail.co.uk&si=984dcc3f-7b69-46b0-abe5-a645323068a7&ss=mek27urs&sl=1&tt=1su&bcn=%2F%2F0217991c.akstat.io%2F&ld=1xo"
+  domain: dailymail.co.uk
+  path: /
+  expires: 1756304414
+  size: 129
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T14:20:14.000Z
+  expiresDays: 7
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 7314
+        lineNumber: 10
+        fileName: https://s.go-mpulse.net/boomerang/RQAJ2-Q4TGF-HEKJL-TAEAK-5V3VD
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://s.go-mpulse.net/boomerang/RQAJ2-Q4TGF-HEKJL-TAEAK-5V3VD:10:7314)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  firstPartyStorage: false
+- name: bm_so
+  value: >-
+    E5C540F589F4B88779BAEE60CA453EBC961A1E17EEC57EAA18151E1E37AF83A9~YAAQUWkXAvw6j7SYAQAAqAnaxwQ8apoe23J68jk8mHIuh8nIO4YdaNXj//SvYQVF5yzbMHh/SMwUv1U6lAAS2J+d8hvo/W6+21AnvZv18G9Li1fzsofHz0J/BF4Jq/5TYXrSpU7gsXVkf/P1RL0WhUk88g8lNE0EZe8EJtM4oupLZMePqm8cauXvWYlLDBsV2Q3Fyr0yRszeC3ARJfSVdrG59pzlX5lYiot/3jD2Yl/CuWiFYCglKbv8iPJtLJb0SHhKWmyhCJGbAtwL/b9ET73ZZmiMVfBsKw7bJhkOu+S2X34FsBt/WFDfPH9pzjUG6dyrtyV0uZqdBO5hPv2P1K5pNwcqDEJy1xFV48A2zLGNjvDP3n6GgMjkcUDiNltc9Kf5OoL3159GqlwnXvzhopfwH5G8rGf2Iyu/FMDnHV//XWtOBfgo1/qLNLKNr9U0It3SIXzGhxyKcrQOn0XCiKbB
+  domain: dailymail.co.uk
+  path: /
+  expires: 1755786012.461636
+  size: 542
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:20:12.461Z
+  expiresDays: 1
+  log:
+    stack:
+      - fileName: >-
+          https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: bm_sv
+  value: >-
+    A73D15E4AEA8851944B18542DD8DE158~YAAQUWkXAgNAj7SYAQAAsw/axxxIrW89UXyU4sNx5RojH9X5v5pb6Yt0VvZKuB1osANGLDiKW3tsRp+aRn9Euk4HrytjuqS84891mDGUkGmczqHob/jtHXdXujDzMdN3jObbxm7DBHUDvm9lDHR+fa+4yPkzB6BQjlb39GHwvC2epEC58jQXlj8LGQZn9LiC5NTngcDX2o1Ln72vREfy8eIyJZvndC6R0MtDJezOE3nZ1W8IaZ84OgQyxi8mboeQEDlicio=~1
+  domain: dailymail.co.uk
+  path: /
+  expires: 1755706814.008266
+  size: 304
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T16:20:14.008Z
+  expiresDays: 0.08
+  log:
+    stack:
+      - fileName: >-
+          https://www.dailymail.co.uk/api/player/5830831639362553105/video-sources.json?geo=GB
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.dailymail.co.uk/api/player/5830831639362553105/video-sources.json?geo=GB
+    type: Cookie.HTTP
+    location: >-
+      https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  firstPartyStorage: false
+- name: ak_bmsc
+  value: >-
+    D84171230FEE22F0770C4FC73E31EA01~000000000000000000000000000000~YAAQUWkXAvo6j7SYAQAAqAnaxxz/zmAHTt+ZhBnUzj5GUzRL6ICvr2XTCrjqriBnUlLOtMdmnK/GmynS/SvJp273uMLW2LHnmNytvgAzU1fYEQUy+gykYu2j8HMgPeW/4imjiMHlijwbhHOStLn45AfF7gcto5B1GGpD13bqRn2AbOGvP1BLKbuf3NfwuUEPdqglTmDiznlPwMgJu/OhXnvtIFesOHfLRJSyoUr9SofbpkNQDpuudsTKZ4XCrCxi/9oKke4Atf97SZ8Lm8P9vrhWYzh5m7J4WXypavH/yAsTXiq19A39pNn6Olb3D2W6dmi70KydLAxD8k1iQbeYeMB2DOoM94tZoF+3u0O1zSyae2XjX4XA5T8Y2dqompsj4LXOUxVZNVs4giYW+4VIeQ==
+  domain: dailymail.co.uk
+  path: /
+  expires: 1755706811.461474
+  size: 479
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T16:20:11.461Z
+  expiresDays: 0.08
+  log:
+    stack:
+      - fileName: https://crta.dailymail.co.uk/
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://crta.dailymail.co.uk/
+    type: Cookie.HTTP
+    location: >-
+      https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  firstPartyStorage: false
+- name: bm_ss
+  value: ab8e18ef4e
+  domain: dailymail.co.uk
+  path: /
+  expires: 1755703212.461419
+  size: 15
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:20:12.461Z
+  expiresDays: 0.04
+  log:
+    stack:
+      - fileName: >-
+          https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: AKA_A2
+  value: A
+  domain: dailymail.co.uk
+  path: /
+  expires: 1755703211.461017
+  size: 7
+  httpOnly: true
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:20:11.461Z
+  expiresDays: 0.04
+  log:
+    stack:
+      - fileName: >-
+          https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: _vwo_sn
+  value: 0%3A1%3Ar3.visualwebsiteoptimizer.com%3A1%3A1%3Areferrer%3D
+  domain: dailymail.co.uk
+  path: /
+  expires: 1755701416
+  size: 66
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:50:16.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 32348
+        lineNumber: 2
+        functionName: Object._create
+        source: '    at Object._create (<anonymous>:2:32348)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  firstPartyStorage: false
+- name: gab
+  value: 34f5291ca2975510477dc79e86547e21
+  domain: www.dailymail.co.uk
+  path: /
+  expires: -1
+  size: 35
+  httpOnly: false
+  secure: true
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: https://www.dailymail.co.uk/manifest.json
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.dailymail.co.uk/manifest.json
+    type: Cookie.HTTP
+    location: >-
+      https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  firstPartyStorage: false
+- name: _vis_opt_test_cookie
+  value: '1'
+  domain: dailymail.co.uk
+  path: /
+  expires: -1
+  size: 21
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 25200
+        lineNumber: 2
+        functionName: re
+        source: '    at re (<anonymous>:2:25200)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html
+  firstPartyStorage: false

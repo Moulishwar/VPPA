@@ -1,0 +1,416 @@
+- name: _cookie_test
+  domain: ie
+  path: /
+  value: mek4c32ab8ho3u
+  expires: 2025-08-20T15:19:58.000Z
+  log:
+    stack:
+      - columnNumber: 14646
+        lineNumber: 1
+        fileName: https://tag.aticdn.net/piano-analytics.js
+        functionName: ue
+        source: '    at ue (https://tag.aticdn.net/piano-analytics.js:1:14646)'
+      - columnNumber: 13959
+        lineNumber: 1
+        fileName: https://tag.aticdn.net/piano-analytics.js
+        functionName: Object.getTopLevelDomain
+        source: '    at Object.getTopLevelDomain (https://tag.aticdn.net/piano-analytics.js:1:13959)'
+    type: Cookie.JS
+    location: https://www.rte.ie
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: rte.ie
+  path: /
+  value: mek4c32ab8ho3u
+  expires: 2025-08-20T15:19:58.000Z
+  log:
+    stack:
+      - columnNumber: 14646
+        lineNumber: 1
+        fileName: https://tag.aticdn.net/piano-analytics.js
+        functionName: ue
+        source: '    at ue (https://tag.aticdn.net/piano-analytics.js:1:14646)'
+      - columnNumber: 13959
+        lineNumber: 1
+        fileName: https://tag.aticdn.net/piano-analytics.js
+        functionName: Object.getTopLevelDomain
+        source: '    at Object.getTopLevelDomain (https://tag.aticdn.net/piano-analytics.js:1:13959)'
+    type: Cookie.JS
+    location: https://www.rte.ie
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: gig3pctest
+  domain: gigya.com
+  path: /
+  value: 'true'
+  expires: 2025-08-20T15:19:30.000Z
+  log:
+    stack:
+      - columnNumber: 100549
+        lineNumber: 31
+        fileName: >-
+          https://cdns.eu1.gigya.com/js/Api.htm?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&version=latest&build=17783&flavor=base&serviceName=apiService
+        functionName: e.setCookie
+        source: '    at e.setCookie (https://cdns.eu1.gigya.com/js/Api.htm?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&version=latest&build=17783&flavor=base&serviceName=apiService:31:100549)'
+      - columnNumber: 59604
+        lineNumber: 31
+        fileName: >-
+          https://cdns.eu1.gigya.com/js/Api.htm?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&version=latest&build=17783&flavor=base&serviceName=apiService
+        functionName: e._setCookieInternal
+        source: '    at e._setCookieInternal (https://cdns.eu1.gigya.com/js/Api.htm?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&version=latest&build=17783&flavor=base&serviceName=apiService:31:59604)'
+    type: Cookie.JS
+    location: https://www.rte.ie
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: gig3pctest
+  domain: cdns.eu1.gigya.com
+  path: /
+  value: 'true'
+  expires: 2025-08-20T15:19:30.000Z
+  log:
+    stack:
+      - columnNumber: 100549
+        lineNumber: 31
+        fileName: >-
+          https://cdns.eu1.gigya.com/js/Api.htm?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&version=latest&build=17783&flavor=base&serviceName=apiService
+        functionName: e.setCookie
+        source: '    at e.setCookie (https://cdns.eu1.gigya.com/js/Api.htm?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&version=latest&build=17783&flavor=base&serviceName=apiService:31:100549)'
+      - columnNumber: 59604
+        lineNumber: 31
+        fileName: >-
+          https://cdns.eu1.gigya.com/js/Api.htm?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&version=latest&build=17783&flavor=base&serviceName=apiService
+        functionName: e._setCookieInternal
+        source: '    at e._setCookieInternal (https://cdns.eu1.gigya.com/js/Api.htm?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&version=latest&build=17783&flavor=base&serviceName=apiService:31:59604)'
+    type: Cookie.JS
+    location: https://www.rte.ie
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: atuserid
+  value: >-
+    %7B%22name%22%3A%22atuserid%22%2C%22val%22%3A%220383ee5e-1736-4eb4-aeab-cf1e26e9dbfe%22%2C%22options%22%3A%7B%22end%22%3A%222026-09-21T15%3A19%3A28.610Z%22%2C%22path%22%3A%22%2F%22%7D%7D
+  domain: www.rte.ie
+  path: /
+  expires: 1790003968
+  size: 194
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-21T15:19:28.000Z
+  expiresDays: 397
+  log:
+    stack:
+      - columnNumber: 98
+        lineNumber: 153
+        fileName: https://tag.aticdn.net/592983/smarttag.js
+        functionName: q.setData
+        source: '    at q.setData (https://tag.aticdn.net/592983/smarttag.js:153:98)'
+      - columnNumber: 158
+        lineNumber: 155
+        fileName: https://tag.aticdn.net/592983/smarttag.js
+        functionName: c
+        source: '    at c (https://tag.aticdn.net/592983/smarttag.js:155:158)'
+    type: Cookie.JS
+    location: https://www.rte.ie/video/id/27038/
+  firstPartyStorage: false
+- name: _pcid
+  value: >-
+    %7B%22browserId%22%3A%220383ee5e-1736-4eb4-aeab-cf1e26e9dbfe%22%2C%22_t%22%3A%22mu8j9ken%7Cmek4c32n%22%7D
+  domain: rte.ie
+  path: /
+  expires: 1789831168
+  size: 110
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:19:28.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 14646
+        lineNumber: 1
+        fileName: https://tag.aticdn.net/piano-analytics.js
+        functionName: Object.ue [as set]
+        source: '    at Object.ue [as set] (https://tag.aticdn.net/piano-analytics.js:1:14646)'
+      - columnNumber: 32193
+        lineNumber: 1
+        fileName: https://tag.aticdn.net/piano-analytics.js
+        functionName: g
+        source: '    at g (https://tag.aticdn.net/piano-analytics.js:1:32193)'
+    type: Cookie.JS
+    location: https://www.rte.ie
+  firstPartyStorage: false
+- name: pa_privacy
+  value: '%22optin%22'
+  domain: www.rte.ie
+  path: /
+  expires: 1789831168
+  size: 21
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:19:28.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 58167
+        lineNumber: 1
+        fileName: https://tag.aticdn.net/piano-analytics.js
+        functionName: co.setItem
+        source: '    at co.setItem (https://tag.aticdn.net/piano-analytics.js:1:58167)'
+      - columnNumber: 74428
+        lineNumber: 1
+        fileName: https://tag.aticdn.net/piano-analytics.js
+        functionName: go.setItem
+        source: '    at go.setItem (https://tag.aticdn.net/piano-analytics.js:1:74428)'
+    type: Cookie.JS
+    location: https://www.rte.ie
+  firstPartyStorage: false
+- name: ucid
+  value: Jnhfj21AqAufyPYw-IBygQ
+  domain: account.rte.ie
+  path: /
+  expires: 1787239170.470275
+  size: 26
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:19:30.470Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://account.rte.ie/accounts.webSdkBootstrap?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&pageURL=https%3A%2F%2Fwww.rte.ie%2Fvideo%2Fid%2F27038%2F&sdk=js_latest&sdkBuild=17783&format=json
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://account.rte.ie/accounts.webSdkBootstrap?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&pageURL=https%3A%2F%2Fwww.rte.ie%2Fvideo%2Fid%2F27038%2F&sdk=js_latest&sdkBuild=17783&format=json
+    type: Cookie.HTTP
+    location: https://www.rte.ie/video/id/27038/
+  firstPartyStorage: false
+- name: gmid
+  value: >-
+    gmid.ver4.AtLt__q3rg.dKSCl1PfkhsoS1s6P88jBPdI1t_MZyBSPc63o1YcsIfxQ0NjO3ZmSpp2FO0CHTqa.i3OvqWgkt6UVs3hdsXUgUNXypRNNPk70crImxDRXq-3W6CDcixjWkDCiVN9BwxBDnD2vDf8DtvqEy7jNgVV90g.sc3
+  domain: account.rte.ie
+  path: /
+  expires: 1787239170.470084
+  size: 180
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:19:30.470Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://account.rte.ie/accounts.webSdkBootstrap?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&pageURL=https%3A%2F%2Fwww.rte.ie%2Fvideo%2Fid%2F27038%2F&sdk=js_latest&sdkBuild=17783&format=json
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://account.rte.ie/accounts.webSdkBootstrap?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&pageURL=https%3A%2F%2Fwww.rte.ie%2Fvideo%2Fid%2F27038%2F&sdk=js_latest&sdkBuild=17783&format=json
+    type: Cookie.HTTP
+    location: https://www.rte.ie/video/id/27038/
+  firstPartyStorage: false
+- name: >-
+    gig_bootstrap_3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi
+  value: account_ver4
+  domain: rte.ie
+  path: /
+  expires: 1787239169
+  size: 92
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:19:29.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 168625
+        lineNumber: 53
+        fileName: >-
+          https://cdns.eu1.gigya.com/js/gigya.js?apikey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi
+        functionName: e.setCookie
+        source: '    at e.setCookie (https://cdns.eu1.gigya.com/js/gigya.js?apikey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi:53:168625)'
+      - columnNumber: 70098
+        lineNumber: 53
+        fileName: >-
+          https://cdns.eu1.gigya.com/js/gigya.js?apikey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi
+        functionName: e._setCookieInternal
+        source: '    at e._setCookieInternal (https://cdns.eu1.gigya.com/js/gigya.js?apikey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi:53:70098)'
+    type: Cookie.JS
+    location: https://www.rte.ie/video/id/27038/
+  firstPartyStorage: false
+- name: hasGmid
+  value: ver4
+  domain: account.rte.ie
+  path: /
+  expires: 1771600770.470315
+  size: 11
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-20T15:19:30.470Z
+  expiresDays: 184
+  log:
+    stack:
+      - fileName: >-
+          https://account.rte.ie/accounts.webSdkBootstrap?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&pageURL=https%3A%2F%2Fwww.rte.ie%2Fvideo%2Fid%2F27038%2F&sdk=js_latest&sdkBuild=17783&format=json
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://account.rte.ie/accounts.webSdkBootstrap?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&pageURL=https%3A%2F%2Fwww.rte.ie%2Fvideo%2Fid%2F27038%2F&sdk=js_latest&sdkBuild=17783&format=json
+    type: Cookie.HTTP
+    location: https://www.rte.ie/video/id/27038/
+  firstPartyStorage: false
+- name: atidvisitor
+  value: >-
+    %7B%22name%22%3A%22atidvisitor%22%2C%22val%22%3A%7B%22vrn%22%3A%22-592983-%22%2C%22at%22%3A%22%22%7D%2C%22options%22%3A%7B%22path%22%3A%22%2F%22%2C%22session%22%3A15724800%2C%22end%22%3A15724800%7D%7D
+  domain: www.rte.ie
+  path: /
+  expires: 1771427968.627079
+  size: 211
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-18T15:19:28.627Z
+  expiresDays: 182
+  log:
+    stack:
+      - columnNumber: 98
+        lineNumber: 153
+        fileName: https://tag.aticdn.net/592983/smarttag.js
+        functionName: q.setData
+        source: '    at q.setData (https://tag.aticdn.net/592983/smarttag.js:153:98)'
+      - columnNumber: 158
+        lineNumber: 155
+        fileName: https://tag.aticdn.net/592983/smarttag.js
+        functionName: c
+        source: '    at c (https://tag.aticdn.net/592983/smarttag.js:155:158)'
+    type: Cookie.JS
+    location: https://www.rte.ie/video/id/27038/
+  firstPartyStorage: false
+- name: OptanonConsent
+  value: >-
+    isGpcEnabled=0&datestamp=Wed+Aug+20+2025+16%3A19%3A29+GMT%2B0100+(British+Summer+Time)&version=202404.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=2979412c-25c0-4d33-9726-02cc9185283d&interactionCount=0&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A0%2CC0003%3A0%2CC0004%3A0&AwaitingReconsent=false
+  domain: rte.ie
+  path: /
+  expires: 1771255169
+  size: 344
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T15:19:29.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 22060
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202404.1.0/otBannerSdk.js
+        functionName: _t.setCookie
+        source: '    at _t.setCookie (https://cdn.cookielaw.org/scripttemplates/202404.1.0/otBannerSdk.js:7:22060)'
+      - columnNumber: 20356
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202404.1.0/otBannerSdk.js
+        functionName: _t.writeCookieParam
+        source: '    at _t.writeCookieParam (https://cdn.cookielaw.org/scripttemplates/202404.1.0/otBannerSdk.js:7:20356)'
+    type: Cookie.JS
+    location: https://www.rte.ie/video/id/27038/
+  firstPartyStorage: false
+- name: mpx_token
+  value: >-
+    eyJhbGciOiJSUzUxMiJ9.eyJzdWIiOiJydGUtcHJkLXByZC10cnQvYW5vbnltb3VzX25ncnBfcGxheWVyQHJ0ZS5pZSIsImlzcyI6IjEiLCJleHAiOjE3NTU3ODc0MjQsImlhdCI6MTc1NTcwMTAyNDMxMCwianRpIjoiNmYzOWJlZGUtYTkxNy00NzIyLWI5MDAtN2QwOTkwZDM4N2RhIiwiZGlkIjoicnRlLXByZC1wcmQtdHJ0IiwidW5tIjoiYW5vbnltb3VzX25ncnBfcGxheWVyQHJ0ZS5pZSIsImN0eCI6IntcInVzZXJOYW1lXCI6XCJhbm9ueW1vdXNfbmdycF9wbGF5ZXJAcnRlLmllXCJ9XG4iLCJvaWQiOiIyNzAwODk0MDAxIn0.D4RJcMhD7mZur8k7noZNzl8axcdCvFir7Ncqy3NzZZadsnknchEv2PwDoJKuxR1bSvpS26H7y_SIbCgzamA7zOjUKmw4_TqotMzCmTO5I49d0WvBeU6JtHfH5QKQMCKZlBaPh-nhd-O-1mVR3MIeB6K-9pbjvnIuMzHiTPyJoZni9Dlv1jpbw7xIXlHDEK6Fh7TxBBHrCW5DwKw9EPdfkNJFEDoc4TxgtrrizRVk5y3zJIk2_QfsDXmtYDHD8GjbOwPBfthnfOKHnCzWXW7ITb8P0KEcpX16zuUrzbq5pWak2Q2qmgUBY7cNBPJkN69tr10KiwCPrimiEOScn_MchQ
+  domain: rte.ie
+  path: /
+  expires: 1755787423.766499
+  size: 752
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:43:43.766Z
+  expiresDays: 0.98
+  log:
+    stack:
+      - fileName: https://www.rte.ie/servicelayer/api/anonymouslogin?isocode=IE
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.rte.ie/servicelayer/api/anonymouslogin?isocode=IE
+    type: Cookie.HTTP
+    location: https://www.rte.ie/video/id/27038/
+  firstPartyStorage: false
+- name: gig_canary
+  value: latest
+  domain: cdns.eu1.gigya.com
+  path: /
+  expires: 1755703769.096384
+  size: 16
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://rte.ie
+    hasCrossSiteAncestor: true
+  expiresUTC: 2025-08-20T15:29:29.096Z
+  expiresDays: 0.01
+  log:
+    stack:
+      - fileName: >-
+          https://cdns.eu1.gigya.com/sdk.config.get?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&httpStatusCodes=true&ver=1755703080000
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://cdns.eu1.gigya.com/sdk.config.get?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&httpStatusCodes=true&ver=1755703080000
+    type: Cookie.HTTP
+    location: https://www.rte.ie/video/id/27038/
+  firstPartyStorage: false

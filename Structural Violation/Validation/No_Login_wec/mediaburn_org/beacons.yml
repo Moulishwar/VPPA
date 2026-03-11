@@ -1,0 +1,148 @@
+- url: https://www.googletagmanager.com/gtag/js?id=G-ZPB7TVRCYC
+  query:
+    id: G-ZPB7TVRCYC
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:52 GMT
+  stack:
+    - fileName: https://mediaburn.org/stephen-colbert-in-the-media-burn-archive/
+      source: >-
+        requested from
+        https://mediaburn.org/stephen-colbert-in-the-media-burn-archive/ and
+        matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 2
+- url: >-
+    https://mediaburn.org/wp-content/plugins/lightweight-cookie-notice-free/public/assets/js/production/general.js?ver=1.19
+  query:
+    ver: 1.19
+  filter: '-cookie-notice-'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:21:52 GMT
+  stack:
+    - fileName: https://mediaburn.org/stephen-colbert-in-the-media-burn-archive/
+      source: >-
+        requested from
+        https://mediaburn.org/stephen-colbert-in-the-media-burn-archive/ and
+        matched with fanboy-annoyance.txt filter -cookie-notice-
+  occurrances: 1
+- url: >-
+    https://p.typekit.net/p.css?s=1&k=szj5uhf&ht=tk&f=48750.48753.48755.48756&a=15717882&app=typekit&e=css
+  query:
+    s: 1
+    k: szj5uhf
+    ht: tk
+    f: 48750.48753.48755.48756
+    a: 15717882
+    app: typekit
+    e: css
+  filter: '||p.typekit.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:52 GMT
+  stack:
+    - fileName: https://mediaburn.org/stephen-colbert-in-the-media-burn-archive/
+      source: >-
+        requested from
+        https://mediaburn.org/stephen-colbert-in-the-media-burn-archive/ and
+        matched with easyprivacy.txt filter ||p.typekit.net^
+  occurrances: 1
+- url: https://www.googletagmanager.com/gtm.js?id=GTM-NQXWP48
+  query:
+    id: GTM-NQXWP48
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:52 GMT
+  stack:
+    - fileName: https://mediaburn.org/stephen-colbert-in-the-media-burn-archive/
+      source: >-
+        requested from
+        https://mediaburn.org/stephen-colbert-in-the-media-burn-archive/ and
+        matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: >-
+    https://region1.google-analytics.com/g/collect?v=2&tid=G-ZPB7TVRCYC&gtm=45je58i1v9116261484za200zb9112560218zd9112560218&_p=1755688912400&gcd=13l3l3l3l1l1&npa=0&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527906~104528500~104684208~104684211~104948812~104948813~105102052~105347236&gdid=dZTNiMT&cid=334480022.1755688913&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=&_s=1&sid=1755688912&sct=1&seg=0&dl=https%3A%2F%2Fmediaburn.org%2Fstephen-colbert-in-the-media-burn-archive%2F&dt=Stephen%20Colbert%20in%20the%20Media%20Burn%20archive%20-%20Media%20Burn%20Archive&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=1020
+  query:
+    v: 2
+    tid: G-ZPB7TVRCYC
+    gtm: 45je58i1v9116261484za200zb9112560218zd9112560218
+    _p: 1755688912400
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    dma: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527906~104528500~104684208~104684211~104948812~104948813~105102052~105347236
+    gdid: dZTNiMT
+    cid: 334480022.1755689
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: ''
+    _s: 1
+    sid: 1755688912
+    sct: 1
+    seg: 0
+    dl: https://mediaburn.org/stephen-colbert-in-the-media-burn-archive/
+    dt: Stephen Colbert in the Media Burn archive - Media Burn Archive
+    en: page_view
+    _fv: 1
+    _nsi: 1
+    _ss: 1
+    _ee: 1
+    tfd: 1020
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:52 GMT
+  stack:
+    - fileName: https://mediaburn.org/stephen-colbert-in-the-media-burn-archive/
+      source: >-
+        requested from
+        https://mediaburn.org/stephen-colbert-in-the-media-burn-archive/ and
+        matched with easyprivacy.txt filter ||google-analytics.com^$third-party
+  occurrances: 1
+- url: https://www.youtube.com/generate_204?7O0FVw
+  query:
+    7O0FVw: null
+  filter: /generate_204?$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:53 GMT
+  stack:
+    - fileName: https://www.youtube.com/embed/R0WmM2VoU8s?feature=oembed
+      source: >-
+        requested from https://www.youtube.com/embed/R0WmM2VoU8s?feature=oembed
+        and matched with easyprivacy.txt filter /generate_204?$image
+  occurrances: 2
+- url: https://play.google.com/log?hasfast=true&authuser=0&format=json
+  query:
+    hasfast: true
+    authuser: 0
+    format: json
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:53 GMT
+  stack:
+    - fileName: https://www.youtube.com/embed/R0WmM2VoU8s?feature=oembed
+      source: >-
+        requested from https://www.youtube.com/embed/R0WmM2VoU8s?feature=oembed
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 2
+- url: https://www.youtube.com/youtubei/v1/log_event?alt=json
+  query:
+    alt: json
+  filter: '||youtube.com/youtubei/v1/log_event?'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:55 GMT
+  stack:
+    - fileName: https://www.youtube.com/embed/GYe-tqD0VdY?feature=oembed
+      source: >-
+        requested from https://www.youtube.com/embed/GYe-tqD0VdY?feature=oembed
+        and matched with easyprivacy.txt filter
+        ||youtube.com/youtubei/v1/log_event?
+  occurrances: 2

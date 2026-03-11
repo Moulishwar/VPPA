@@ -1,0 +1,82 @@
+{
+  "url": "https://www.wsj.com/video/series/wsj-take-on-the-week/are-stablecoins-the-future-of-payments-wsjs-take-on-the-week/7F98F1E8-02E7-44E3-870B-B5252C061242?mod=WSJvidctr_business_pos0",
+  "site_name": "wsj_com",
+  "analysis_timestamp": "2025-08-20T16:36:49.076072",
+  "tracking_domains": {
+    "detected_domains": 3,
+    "wec_domains": 0,
+    "overlap": 0,
+    "detected_unique": 3,
+    "wec_unique": 0,
+    "overlap_rate": 0.0,
+    "detected_overlap": 0.0,
+    "wec_overlap": 0.0,
+    "coverage_score": 100.0,
+    "missing_rate": 0.0,
+    "overlap_domains": [],
+    "detected_unique_domains": [
+      "ct.captcha-delivery.com",
+      "geo.captcha-delivery.com",
+      "static.captcha-delivery.com"
+    ],
+    "wec_unique_domains": []
+  },
+  "cookies": {
+    "detected_cookies": 0,
+    "wec_cookies": 2,
+    "overlap": 0,
+    "detected_unique": 0,
+    "wec_unique": 2,
+    "overlap_rate": 0.0,
+    "detected_overlap": 0.0,
+    "wec_overlap": 0.0,
+    "coverage_score": 0.0,
+    "missing_rate": 100.0,
+    "overlap_cookies": [],
+    "detected_unique_cookies": [],
+    "wec_unique_cookies": [
+      "dd_testcookie",
+      "datadome"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 0,
+    "wec_storage": 0,
+    "overlap": 0,
+    "detected_unique": 0,
+    "wec_unique": 0,
+    "overlap_rate": 0.0,
+    "detected_overlap": 0.0,
+    "wec_overlap": 0.0,
+    "coverage_score": 0.0,
+    "missing_rate": 0.0,
+    "overlap_storage": [],
+    "detected_unique_storage": [],
+    "wec_unique_storage": []
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 1,
+      "earliest_timestamp": 1755122212197,
+      "latest_timestamp": 1755122212197
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 0.0,
+    "tracking_coverage": 100.0,
+    "tracking_missing": 0.0,
+    "cookie_overlap": 0.0,
+    "cookie_coverage": 0.0,
+    "cookie_missing": 100.0,
+    "storage_overlap": 0.0,
+    "storage_coverage": 0.0,
+    "storage_missing": 0.0,
+    "total_overlap_rate": 0,
+    "total_coverage_rate": 100.0,
+    "total_missing_rate": 100.0
+  }
+}

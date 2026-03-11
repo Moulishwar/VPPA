@@ -1,0 +1,372 @@
+- name: TESTCOOKIESENABLED
+  domain: www.youtube.com
+  path: /
+  value: '1'
+  expires: 2025-08-20T11:25:11.000Z
+  log:
+    stack:
+      - columnNumber: 471
+        lineNumber: 8318
+        fileName: >-
+          https://www.youtube.com/s/player/3d3ba064/player_ias.vflset/en_GB/base.js
+        functionName: g.R.set
+        source: '    at g.R.set (https://www.youtube.com/s/player/3d3ba064/player_ias.vflset/en_GB/base.js:8318:471)'
+      - columnNumber: 663
+        lineNumber: 8317
+        fileName: >-
+          https://www.youtube.com/s/player/3d3ba064/player_ias.vflset/en_GB/base.js
+        functionName: g.R.isEnabled
+        source: '    at g.R.isEnabled (https://www.youtube.com/s/player/3d3ba064/player_ias.vflset/en_GB/base.js:8317:663)'
+    type: Cookie.JS
+    location: https://theintercept.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: parsely_uuid
+  domain: theintercept.com
+  path: /
+  value: undefined
+  expires: 2025-08-20T11:24:09.000Z
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/theintercept.com/p.js?ver=3.16.3
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/theintercept.com/p.js?ver=3.16.3:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/theintercept.com/p.js?ver=3.16.3
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/theintercept.com/p.js?ver=3.16.3:7:28423)'
+    type: Cookie.JS
+    location: https://theintercept.com/2024/10/29/fontana-police-racism-white-supremacy/
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: _ga_94T13D50WM
+  value: GS2.1.s1755689051$o1$g0$t1755689056$j55$l0$h0
+  domain: theintercept.com
+  path: /
+  expires: 1790249056.459596
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:24:16.459Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 515
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-94T13D50WM&cx=c&gtm=45He58i1v9102470158za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-94T13D50WM&cx=c&gtm=45He58i1v9102470158za200:515:273)'
+      - columnNumber: 239
+        lineNumber: 517
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-94T13D50WM&cx=c&gtm=45He58i1v9102470158za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-94T13D50WM&cx=c&gtm=45He58i1v9102470158za200:517:239)'
+    type: Cookie.JS
+    location: https://theintercept.com/2024/10/29/fontana-police-racism-white-supremacy/
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.504062336.1755689051
+  domain: theintercept.com
+  path: /
+  expires: 1790249051.173167
+  size: 29
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:24:11.173Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 515
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-94T13D50WM&cx=c&gtm=45He58i1v9102470158za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-94T13D50WM&cx=c&gtm=45He58i1v9102470158za200:515:273)'
+      - columnNumber: 239
+        lineNumber: 517
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-94T13D50WM&cx=c&gtm=45He58i1v9102470158za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-94T13D50WM&cx=c&gtm=45He58i1v9102470158za200:517:239)'
+    type: Cookie.JS
+    location: https://theintercept.com/2024/10/29/fontana-police-racism-white-supremacy/
+  firstPartyStorage: false
+- name: _parsely_visitor
+  value: >-
+    {%22id%22:%22pid=e2409fbd-659e-4897-a62d-728ed589369c%22%2C%22session_count%22:1%2C%22last_session_ts%22:1755689050691}
+  domain: theintercept.com
+  path: /
+  expires: 1789853050
+  size: 135
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T21:24:10.000Z
+  expiresDays: 395.42
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/theintercept.com/p.js?ver=3.16.3
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/theintercept.com/p.js?ver=3.16.3:7:28147)'
+      - columnNumber: 28354
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/theintercept.com/p.js?ver=3.16.3
+        functionName: n.extendExpiry
+        source: '    at n.extendExpiry (https://cdn.parsely.com/keys/theintercept.com/p.js?ver=3.16.3:7:28354)'
+    type: Cookie.JS
+    location: https://theintercept.com/2024/10/29/fontana-police-racism-white-supremacy/
+  firstPartyStorage: false
+- name: __Secure-ROLLOUT_TOKEN
+  value: CIyq9LOz97q18QEQqoqbsaOZjwMYptjOsaOZjwM%3D
+  domain: youtube.com
+  path: /
+  expires: 1771241051.465164
+  size: 64
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://theintercept.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T11:24:11.465Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://www.youtube.com/iframe_api
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/iframe_api
+    type: Cookie.HTTP
+    location: https://theintercept.com/2024/10/29/fontana-police-racism-white-supremacy/
+  firstPartyStorage: false
+- name: VISITOR_PRIVACY_METADATA
+  value: CgJHQhIEGgAgPA%3D%3D
+  domain: youtube.com
+  path: /
+  expires: 1771241050.759615
+  size: 44
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://theintercept.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T11:24:10.759Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: >-
+          https://www.youtube.com/embed/aIaQVFyStQk?si=BDNRqPhOT9L7CNzi&enablejsapi=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/aIaQVFyStQk?si=BDNRqPhOT9L7CNzi&enablejsapi=1
+    type: Cookie.HTTP
+    location: https://theintercept.com/2024/10/29/fontana-police-racism-white-supremacy/
+  firstPartyStorage: false
+- name: VISITOR_INFO1_LIVE
+  value: skqmmOBndOY
+  domain: youtube.com
+  path: /
+  expires: 1771241050.759535
+  size: 29
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://theintercept.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T11:24:10.759Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: >-
+          https://www.youtube.com/embed/aIaQVFyStQk?si=BDNRqPhOT9L7CNzi&enablejsapi=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/aIaQVFyStQk?si=BDNRqPhOT9L7CNzi&enablejsapi=1
+    type: Cookie.HTTP
+    location: https://theintercept.com/2024/10/29/fontana-police-racism-white-supremacy/
+  firstPartyStorage: false
+- name: diceroll-After-Donation-Copy-Test
+  value: '0'
+  domain: theintercept.com
+  path: /
+  expires: 1755775450
+  size: 34
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T11:24:10.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 1730
+        lineNumber: 2
+        fileName: >-
+          https://theintercept.com/wp-content/themes/intercept/js/app.js?ver=034866901c361998dbfe0ff3f740993d
+        functionName: Object.Q [as set]
+        source: '    at Object.Q [as set] (https://theintercept.com/wp-content/themes/intercept/js/app.js?ver=034866901c361998dbfe0ff3f740993d:2:1730)'
+      - columnNumber: 2659
+        lineNumber: 2
+        fileName: >-
+          https://theintercept.com/wp-content/themes/intercept/js/app.js?ver=034866901c361998dbfe0ff3f740993d
+        functionName: e.setCookie
+        source: '    at e.setCookie (https://theintercept.com/wp-content/themes/intercept/js/app.js?ver=034866901c361998dbfe0ff3f740993d:2:2659)'
+    type: Cookie.JS
+    location: https://theintercept.com/2024/10/29/fontana-police-racism-white-supremacy/
+  firstPartyStorage: false
+- name: InlineWall_sawInPastDay
+  value: 'true'
+  domain: theintercept.com
+  path: /
+  expires: 1755775450
+  size: 27
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T11:24:10.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 1730
+        lineNumber: 2
+        fileName: >-
+          https://theintercept.com/wp-content/themes/intercept/js/app.js?ver=034866901c361998dbfe0ff3f740993d
+        functionName: Object.Q [as set]
+        source: '    at Object.Q [as set] (https://theintercept.com/wp-content/themes/intercept/js/app.js?ver=034866901c361998dbfe0ff3f740993d:2:1730)'
+      - columnNumber: 38296
+        lineNumber: 2
+        fileName: >-
+          https://theintercept.com/wp-content/themes/intercept/js/app.js?ver=034866901c361998dbfe0ff3f740993d
+        functionName: it.afterShow
+        source: '    at it.afterShow (https://theintercept.com/wp-content/themes/intercept/js/app.js?ver=034866901c361998dbfe0ff3f740993d:2:38296)'
+    type: Cookie.JS
+    location: https://theintercept.com/2024/10/29/fontana-police-racism-white-supremacy/
+  firstPartyStorage: false
+- name: _parsely_session
+  value: >-
+    {%22sid%22:1%2C%22surl%22:%22https://theintercept.com/2024/10/29/fontana-police-racism-white-supremacy/%22%2C%22sref%22:%22%22%2C%22sts%22:1755689050691%2C%22slts%22:0}
+  domain: theintercept.com
+  path: /
+  expires: 1755690850
+  size: 184
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:54:10.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/theintercept.com/p.js?ver=3.16.3
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/theintercept.com/p.js?ver=3.16.3:7:28147)'
+      - columnNumber: 28354
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/theintercept.com/p.js?ver=3.16.3
+        functionName: n.extendExpiry
+        source: '    at n.extendExpiry (https://cdn.parsely.com/keys/theintercept.com/p.js?ver=3.16.3:7:28354)'
+    type: Cookie.JS
+    location: https://theintercept.com/2024/10/29/fontana-police-racism-white-supremacy/
+  firstPartyStorage: false
+- name: YSC
+  value: 3hLQCbt4iC0
+  domain: youtube.com
+  path: /
+  expires: -1
+  size: 14
+  httpOnly: true
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://theintercept.com
+    hasCrossSiteAncestor: true
+  log:
+    stack:
+      - fileName: >-
+          https://www.youtube.com/embed/aIaQVFyStQk?si=BDNRqPhOT9L7CNzi&enablejsapi=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/aIaQVFyStQk?si=BDNRqPhOT9L7CNzi&enablejsapi=1
+    type: Cookie.HTTP
+    location: https://theintercept.com/2024/10/29/fontana-police-racism-white-supremacy/
+  firstPartyStorage: false
+- name: cookies.js_dtest
+  domain: theintercept.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/theintercept.com/p.js?ver=3.16.3
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/theintercept.com/p.js?ver=3.16.3:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/theintercept.com/p.js?ver=3.16.3
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/theintercept.com/p.js?ver=3.16.3:7:28423)'
+    type: Cookie.JS
+    location: https://theintercept.com/2024/10/29/fontana-police-racism-white-supremacy/
+  session: true
+  firstPartyStorage: false

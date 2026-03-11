@@ -1,0 +1,1042 @@
+- url: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534
+  query:
+    ver: 202534
+  filter: '||sail-horizon.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:09:09 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with fanboy-annoyance.txt filter
+        ||sail-horizon.com^$third-party
+  occurrances: 1
+- url: https://cdn.parsely.com/keys/nbcnewyork.com/p.js?ver=3.20.6
+  query:
+    ver: 3.20.6
+  filter: '||parsely.com/keys/$script,third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:09 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter
+        ||parsely.com/keys/$script,third-party
+  occurrances: 1
+- url: https://stats.wp.com/e-202534.js
+  query: null
+  filter: '||stats.wp.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:09 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ||stats.wp.com^
+  occurrances: 1
+- url: >-
+    https://api.sail-personalize.com/v1/personalize/simple?pageviews=1&isMobile=0
+  query:
+    pageviews: 1
+    isMobile: 0
+  filter: '?pageviews=$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:09 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ?pageviews=$third-party
+  occurrances: 2
+- url: https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location/dnsfeed
+  query: null
+  filter: '||onetrust.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:09:09 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with fanboy-annoyance.txt filter ||onetrust.com^$third-party
+  occurrances: 1
+- url: https://collector-48105.us.tvsquared.com/tv2track.js
+  query: null
+  filter: '||tvsquared.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:09 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ||tvsquared.com^$third-party
+  occurrances: 1
+- url: https://sb.scorecardresearch.com/beacon.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:09 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://cdn.taboola.com/libtrc/nbcots-network/loader.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:09 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://c2.taboola.com/nr/nbcots-wnbc/newsroom.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:09 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://sb.scorecardresearch.com/b?c1=2&c2=6035083&cs_it=b1&cv=4.13.0%2B2504041036&ns__t=1755702550037&ns_c=UTF-8&cs_cfg=1001110&cs_ucfr=&c7=https%3A%2F%2Fwww.nbcnewyork.com%2Fvideo%2Fbetter-get-baquero%2Fdryer-drama-for-long-island-couple%2F6361719%2F&c8=Dryer%20drama%20for%20Long%20Island%20couple%20%E2%80%93%20NBC%20New%20York&c9=
+  query:
+    c1: 2
+    c2: 6035083
+    cs_it: b1
+    cv: 4.13.0+2504041036
+    ns__t: 1755702550037
+    ns_c: UTF-8
+    cs_cfg: 1001110
+    cs_ucfr: ''
+    c7: >-
+      https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+    c8: Dryer drama for Long Island couple – NBC New York
+    c9: ''
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:10 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://cdn.branch.io/branch-latest.min.js
+  query: null
+  filter: '||branch.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:10 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ||branch.io^$third-party
+  occurrances: 1
+- url: >-
+    https://dpm.demdex.net/id?d_visid_ver=5.3.0&d_fieldgroup=MC&d_rtbd=json&d_ver=2&d_orgid=A8AB776A5245B4220A490D44%40AdobeOrg&d_nsid=0&ts=1755702550171
+  query:
+    d_visid_ver: 5.3.0
+    d_fieldgroup: MC
+    d_rtbd: json
+    d_ver: 2
+    d_orgid: A8AB776A5245B4220A490D44@AdobeOrg
+    d_nsid: 0
+    ts: 1755702550171
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:10 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ||demdex.net^
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/extensions/EPb56e12d7054b4acea984e91c910051cc/AppMeasurement.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:10 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/extensions/EPb56e12d7054b4acea984e91c910051cc/AppMeasurement_Module_ActivityMap.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:10 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://static.criteo.net/js/ld/publishertag.js
+  query: null
+  filter: '||criteo.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:10 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ||criteo.net^$third-party
+  occurrances: 1
+- url: >-
+    https://id.sv.rkdms.com/identity/?vendor=idsv2&sv_cid=5274_04512&sv_pubid=NBCLOCAL&sv_domain=www.nbcnewyork.com
+  query:
+    vendor: idsv2
+    sv_cid: '5274_04512'
+    sv_pubid: NBCLOCAL
+    sv_domain: www.nbcnewyork.com
+  filter: '||rkdms.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:10 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ||rkdms.com^
+  occurrances: 1
+- url: https://match.adsrvr.org/track/rid?ttd_pid=casale&fmt=json&p=185796
+  query:
+    ttd_pid: casale
+    fmt: json
+    p: 185796
+  filter: '||adsrvr.org^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:10 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ||adsrvr.org^$third-party
+  occurrances: 1
+- url: >-
+    https://pixel.wp.com/g.gif?v=ext&blog=165596089&post=6361719&tz=-4&srv=www.nbcnewyork.com&hp=vip&j=1%3A14.5&host=www.nbcnewyork.com&ref=&fcp=1116&rand=0.3561875111666938
+  query:
+    v: ext
+    blog: 165596089
+    post: 6361719
+    tz: -4
+    srv: www.nbcnewyork.com
+    hp: vip
+    j: '1:14.5'
+    host: www.nbcnewyork.com
+    ref: ''
+    fcp: 1116
+    rand: 0.3561875111666938
+  filter: '||pixel.wp.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:10 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ||pixel.wp.com^
+  occurrances: 1
+- url: https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js
+  query: null
+  filter: /otBannerSdk.js
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:09:10 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with fanboy-annoyance.txt filter /otBannerSdk.js
+  occurrances: 1
+- url: >-
+    https://nbcuni.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.nbcnewyork.com
+  query:
+    d_nsid: 0
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:10 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||demdex.net^
+  occurrances: 1
+- url: https://pm-widget.taboola.com/nbcots-network/load.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:10 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://gum.criteo.com/sync?c=72&r=2&j=TRC.getRTUS&us_privacy=1---&gdpr=0&gdpr_consent=&gdpr_pd=
+  query:
+    c: 72
+    r: 2
+    j: TRC.getRTUS
+    us_privacy: 1---
+    gdpr: 0
+    gdpr_consent: ''
+    gdpr_pd: ''
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:10 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ||criteo.com^$third-party
+  occurrances: 1
+- url: >-
+    https://beacon.taboola.com/?ab=trecs&pub=nbcots-wnbc&trecsImpl=before&start=0&end=0
+  query:
+    ab: trecs
+    pub: nbcots-wnbc
+    trecsImpl: before
+    start: 0
+    end: 0
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:10 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://jssdkcdns.mparticle.com/js/v2/us1-36d67c9e4d591d4bb1bc1fa6c82ffcb9/mparticle.js?env=0
+  query:
+    env: 0
+  filter: '||mparticle.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:10 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ||mparticle.com^$third-party
+  occurrances: 1
+- url: >-
+    https://app.link/_r?sdk=web2.86.4&branch_key=key_live_oc6S2wvyVTovE7ZRKBdbbpkfyEbRy6Xc&callback=branch_callback__0
+  query:
+    sdk: web2.86.4
+    branch_key: key_live_oc6S2wvyVTovE7ZRKBdbbpkfyEbRy6Xc
+    callback: branch_callback__0
+  filter: '||app.link/_r?$script,third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:10 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter
+        ||app.link/_r?$script,third-party
+  occurrances: 1
+- url: >-
+    https://collector-48105.us.tvsquared.com/tv2track.php?action_name=Dryer%20drama%20for%20Long%20Island%20couple%20%E2%80%93%20NBC%20New%20York&idsite=TV-5418819045-1&rec=1&r=183579&h=16&m=9&s=10&url=https%3A%2F%2Fwww.nbcnewyork.com%2Fvideo%2Fbetter-get-baquero%2Fdryer-drama-for-long-island-couple%2F6361719%2F&_id=dc391605d012b833&_idts=1755702551&_idvc=0&_idn=1&_viewts=&pdf=1&qt=0&realp=0&wma=0&dir=0&fla=0&java=0&gears=0&ag=0&cookie=1&res=800x600&gt_ms=292
+  query:
+    action_name: Dryer drama for Long Island couple – NBC New York
+    idsite: TV-5418819045-1
+    rec: 1
+    r: 183579
+    h: 16
+    m: 9
+    s: 10
+    url: >-
+      https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+    _id: dc391605d012b833
+    _idts: 1755702551
+    _idvc: 0
+    _idn: 1
+    _viewts: ''
+    pdf: 1
+    qt: 0
+    realp: 0
+    wma: 0
+    dir: 0
+    fla: 0
+    java: 0
+    gears: 0
+    ag: 0
+    cookie: 1
+    res: 800x600
+    gt_ms: 292
+  filter: '||tvsquared.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:10 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ||tvsquared.com^$third-party
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s54545849049702
+  query: null
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:10 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: https://nbcu.demdex.net/event?d_dil_ver=9.5&_ts=1755702550776
+  query:
+    d_dil_ver: 9.5
+    _ts: 1755702550776
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:10 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ||demdex.net^
+  occurrances: 6
+- url: https://pm-widget.taboola.com/nbcots-network/pmk-20220605.44.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:10 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://api2.branch.io/v1/open
+  query: null
+  filter: '||branch.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:10 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ||branch.io^$third-party
+  occurrances: 1
+- url: https://bidder.criteo.com/cdb?ptv=162&profileId=154&cb=66981206876
+  query:
+    ptv: 162
+    profileId: 154
+    cb: 66981206876
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:10 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ||criteo.com^$third-party
+  occurrances: 1
+- url: https://api2.branch.io/v1/pageview
+  query: null
+  filter: '||branch.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:11 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ||branch.io^$third-party
+  occurrances: 1
+- url: https://bidder.criteo.com/csm/events
+  query: null
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:11 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://gum.criteo.com/syncframe?origin=publishertag&topUrl=www.nbcnewyork.com#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22nbcnewyork.com%22,%22topUrl%22:%22www.nbcnewyork.com%22,%22version%22:162,%22origin%22:%22publishertag%22,%22requestId%22:%220.5925029973050692%22}
+  query:
+    origin: publishertag
+    topUrl: www.nbcnewyork.com
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:11 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||criteo.com^$third-party
+  occurrances: 1
+- url: https://ep2.adtrafficquality.google/generate_204?Fk25wQ
+  query:
+    Fk25wQ: null
+  filter: /generate_204?$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:11 GMT
+  stack:
+    - fileName: https://ep2.adtrafficquality.google/sodar/sodar2/237/runner.html
+      source: >-
+        requested from
+        https://ep2.adtrafficquality.google/sodar/sodar2/237/runner.html and
+        matched with easyprivacy.txt filter /generate_204?$image
+  occurrances: 1
+- url: https://events.launchdarkly.com/events/diagnostic/61e73e52574f7e16d1e36e36
+  query: null
+  filter: '||events.launchdarkly.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:12 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter
+        ||events.launchdarkly.com^$third-party
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s53685717818583?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2016%3A9%3A12%203%20-60&mid=39132046326856625933936817616349664266&aamlh=6&ce=UTF-8&pageName=better-get-baquero%3Adetail%20content%20page&g=https%3A%2F%2Fwww.nbcnewyork.com%2Fvideo%2Fbetter-get-baquero%2Fdryer-drama-for-long-island-couple%2F6361719%2F&c.&actionmodule=identity%20state%20change&actionname=identity%20state%20change&.c&cc=USD&c1=better-get-baquero&c2=video%20landing&c8=nbc&c9=ny&c10=WNBC&c20=nbcuotsdivisiontotal&c21=10026361719&c22=Dryer%20drama%20for%20Long%20Island%20couple&c23=video%20hub&c48=desktop&c52=better-get-baquero%3Adetail%20content%20page&c53=identity%20state%20change&c54=better-get-baquero%3Adetail%20content%20page%20%7C%20identity%20state%20change&c55=identity%20state%20change&v123=unauthenticated&pe=lnk_o&pev2=identity%20state%20change&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=A8AB776A5245B4220A490D44%40AdobeOrg&lrt=178&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 16:9:12 3 -60
+    mid: 3.9132046326856624e+37
+    aamlh: 6
+    ce: UTF-8
+    pageName: better-get-baquero:detail content page
+    g: >-
+      https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+    c.: null
+    actionmodule: identity state change
+    actionname: identity state change
+    .c: null
+    cc: USD
+    c1: better-get-baquero
+    c2: video landing
+    c8: nbc
+    c9: ny
+    c10: WNBC
+    c20: nbcuotsdivisiontotal
+    c21: 10026361719
+    c22: Dryer drama for Long Island couple
+    c23: video hub
+    c48: desktop
+    c52: better-get-baquero:detail content page
+    c53: identity state change
+    c54: better-get-baquero:detail content page | identity state change
+    c55: identity state change
+    v123: unauthenticated
+    pe: lnk_o
+    pev2: identity state change
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: A8AB776A5245B4220A490D44@AdobeOrg
+    lrt: 178
+    AQE: 1
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:12 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s55270064441976?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2016%3A9%3A12%203%20-60&mid=39132046326856625933936817616349664266&aamlh=6&ce=UTF-8&pageName=better-get-baquero%3Adetail%20content%20page&g=https%3A%2F%2Fwww.nbcnewyork.com%2Fvideo%2Fbetter-get-baquero%2Fdryer-drama-for-long-island-couple%2F6361719%2F&c.&actionmodule=identity%20state%20change&actionname=identity%20state%20change&.c&cc=USD&c1=better-get-baquero&c2=video%20landing&c8=nbc&c9=ny&c10=WNBC&c20=nbcuotsdivisiontotal&c21=10026361719&c22=Dryer%20drama%20for%20Long%20Island%20couple&c23=video%20hub&c48=desktop&c52=better-get-baquero%3Adetail%20content%20page&c53=identity%20state%20change&c54=better-get-baquero%3Adetail%20content%20page%20%7C%20identity%20state%20change&c55=identity%20state%20change&v123=unauthenticated&pe=lnk_o&pev2=identity%20state%20change&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=A8AB776A5245B4220A490D44%40AdobeOrg&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 16:9:12 3 -60
+    mid: 3.9132046326856624e+37
+    aamlh: 6
+    ce: UTF-8
+    pageName: better-get-baquero:detail content page
+    g: >-
+      https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+    c.: null
+    actionmodule: identity state change
+    actionname: identity state change
+    .c: null
+    cc: USD
+    c1: better-get-baquero
+    c2: video landing
+    c8: nbc
+    c9: ny
+    c10: WNBC
+    c20: nbcuotsdivisiontotal
+    c21: 10026361719
+    c22: Dryer drama for Long Island couple
+    c23: video hub
+    c48: desktop
+    c52: better-get-baquero:detail content page
+    c53: identity state change
+    c54: better-get-baquero:detail content page | identity state change
+    c55: identity state change
+    v123: unauthenticated
+    pe: lnk_o
+    pev2: identity state change
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: A8AB776A5245B4220A490D44@AdobeOrg
+    AQE: 1
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:12 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s52762764456692?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2016%3A9%3A12%203%20-60&mid=39132046326856625933936817616349664266&aamlh=6&ce=UTF-8&pageName=better-get-baquero%3Adetail%20content%20page&g=https%3A%2F%2Fwww.nbcnewyork.com%2Fvideo%2Fbetter-get-baquero%2Fdryer-drama-for-long-island-couple%2F6361719%2F&c.&actionmodule=identity%20state%20change&actionname=identity%20state%20change&.c&cc=USD&c1=better-get-baquero&c2=video%20landing&c8=nbc&c9=ny&c10=WNBC&c20=nbcuotsdivisiontotal&c21=10026361719&c22=Dryer%20drama%20for%20Long%20Island%20couple&c23=video%20hub&c48=desktop&c52=better-get-baquero%3Adetail%20content%20page&c53=identity%20state%20change&c54=better-get-baquero%3Adetail%20content%20page%20%7C%20identity%20state%20change&c55=identity%20state%20change&v123=unauthenticated&pe=lnk_o&pev2=identity%20state%20change&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=A8AB776A5245B4220A490D44%40AdobeOrg&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 16:9:12 3 -60
+    mid: 3.9132046326856624e+37
+    aamlh: 6
+    ce: UTF-8
+    pageName: better-get-baquero:detail content page
+    g: >-
+      https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+    c.: null
+    actionmodule: identity state change
+    actionname: identity state change
+    .c: null
+    cc: USD
+    c1: better-get-baquero
+    c2: video landing
+    c8: nbc
+    c9: ny
+    c10: WNBC
+    c20: nbcuotsdivisiontotal
+    c21: 10026361719
+    c22: Dryer drama for Long Island couple
+    c23: video hub
+    c48: desktop
+    c52: better-get-baquero:detail content page
+    c53: identity state change
+    c54: better-get-baquero:detail content page | identity state change
+    c55: identity state change
+    v123: unauthenticated
+    pe: lnk_o
+    pev2: identity state change
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: A8AB776A5245B4220A490D44@AdobeOrg
+    AQE: 1
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:12 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s59246395137774?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2016%3A9%3A12%203%20-60&mid=39132046326856625933936817616349664266&aamlh=6&ce=UTF-8&pageName=better-get-baquero%3Adetail%20content%20page&g=https%3A%2F%2Fwww.nbcnewyork.com%2Fvideo%2Fbetter-get-baquero%2Fdryer-drama-for-long-island-couple%2F6361719%2F&c.&actionmodule=identity%20state%20change&actionname=identity%20state%20change&.c&cc=USD&c1=better-get-baquero&c2=video%20landing&c8=nbc&c9=ny&c10=WNBC&c20=nbcuotsdivisiontotal&c21=10026361719&c22=Dryer%20drama%20for%20Long%20Island%20couple&c23=video%20hub&c48=desktop&c52=better-get-baquero%3Adetail%20content%20page&c53=identity%20state%20change&c54=better-get-baquero%3Adetail%20content%20page%20%7C%20identity%20state%20change&c55=identity%20state%20change&v123=unauthenticated&pe=lnk_o&pev2=identity%20state%20change&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=A8AB776A5245B4220A490D44%40AdobeOrg&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 16:9:12 3 -60
+    mid: 3.9132046326856624e+37
+    aamlh: 6
+    ce: UTF-8
+    pageName: better-get-baquero:detail content page
+    g: >-
+      https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+    c.: null
+    actionmodule: identity state change
+    actionname: identity state change
+    .c: null
+    cc: USD
+    c1: better-get-baquero
+    c2: video landing
+    c8: nbc
+    c9: ny
+    c10: WNBC
+    c20: nbcuotsdivisiontotal
+    c21: 10026361719
+    c22: Dryer drama for Long Island couple
+    c23: video hub
+    c48: desktop
+    c52: better-get-baquero:detail content page
+    c53: identity state change
+    c54: better-get-baquero:detail content page | identity state change
+    c55: identity state change
+    v123: unauthenticated
+    pe: lnk_o
+    pev2: identity state change
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: A8AB776A5245B4220A490D44@AdobeOrg
+    AQE: 1
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:12 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.hb.omtrdc.net/settings/a8ab776a5245b4220a490d44-adobeorg.xml?r=1755702553686
+  query:
+    r: 1755702553686
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:13 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s51260065048873
+  query: null
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:13 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.hb.omtrdc.net/?s:sc:rsid=nbcuotsdivisiontotal&s:sc:tracking_server=nbcume.sc.omtrdc.net&h:sc:ssl=1&s:sp:ovp=jwplayer&s:sp:sdk=8.30.1%2Bcommercial_master.549.hls.js%401.4.10.jwplayer%40mono.jwplayer-ads-dai%40mono.jwplayer-ads-freewheel%40mono.jwplayer-ads-googima%40mono.jwplayer-ads-header-bidding%40github%3Ajwplayer%2Fjwplayer-ads-header-bidding%23v7.4.5.jwplayer-ads-vast%40mono.jwplayer-analytics%40github%3Ajwplayer%2Fjwplayer-analytics%233.43.x.jwplayer-analytics-kraken%40v0.0.4.jwplayer-plugin-gapro%40mono&s:sp:channel=WNBC&s:sp:player_name=jw%20player&s:sp:hb_version=js-2.1.1.192-0bfddc&l:sp:hb_api_lvl=4&s:event:sid=1755702553689636860861&s:event:type=start&l:event:duration=0&l:event:playhead=0&l:event:ts=1755702553717&l:event:prev_ts=-1&s:asset:type=main&s:asset:name=Dryer%20drama%20for%20Long%20Island%20couple&s:asset:video_id=3CITzedUEcbI&s:asset:publisher=A8AB776A5245B4220A490D44%40AdobeOrg&l:asset:length=113&s:stream:type=vod&l:stream:bitrate=50000&l:stream:fps=29&l:stream:dropped_frames=0&l:stream:startup_time=0&s:meta:a.media.asset=3CITzedUEcbI&s:meta:ovp=html5&s:meta:player_type=fullplayer&s:meta:network=nbc&s:meta:videomarketorigination=WNBC&s:meta:videocontentsource=nbc&s:meta:minute=16%3A09&s:meta:hour=16%3A00&s:meta:day=Wednesday&s:meta:date=08%2F20%2F2025&s:meta:videompxid=2443425347622&s:meta:platform=desktop&s:meta:businessunit=ny&s:meta:videopageurl=https%3A%2F%2Fwww.nbcnewyork.com%2Fvideo%2Fbetter-get-baquero%2Fdryer-drama-for-long-island-couple%2F6361719%2F&s:meta:continuousplay=first%20play&s:meta:videotag=better-get%20baquero%2C%20better-get%20baquero&s:meta:videocollection=baquero%20ott%20video%20content%2C%20better%20get%20baquero
+  query:
+    s:sc:rsid: nbcuotsdivisiontotal
+    s:sc:tracking_server: nbcume.sc.omtrdc.net
+    h:sc:ssl: 1
+    s:sp:ovp: jwplayer
+    s:sp:sdk: >-
+      8.30.1+commercial_master.549.hls.js@1.4.10.jwplayer@mono.jwplayer-ads-dai@mono.jwplayer-ads-freewheel@mono.jwplayer-ads-googima@mono.jwplayer-ads-header-bidding@github:jwplayer/jwplayer-ads-header-bidding#v7.4.5.jwplayer-ads-vast@mono.jwplayer-analytics@github:jwplayer/jwplayer-analytics#3.43.x.jwplayer-analytics-kraken@v0.0.4.jwplayer-plugin-gapro@mono
+    s:sp:channel: WNBC
+    s:sp:player_name: jw player
+    s:sp:hb_version: js-2.1.1.192-0bfddc
+    l:sp:hb_api_lvl: 4
+    s:event:sid: 1.7557025536896367e+21
+    s:event:type: start
+    l:event:duration: 0
+    l:event:playhead: 0
+    l:event:ts: 1755702553717
+    l:event:prev_ts: -1
+    s:asset:type: main
+    s:asset:name: Dryer drama for Long Island couple
+    s:asset:video_id: 3CITzedUEcbI
+    s:asset:publisher: A8AB776A5245B4220A490D44@AdobeOrg
+    l:asset:length: 113
+    s:stream:type: vod
+    l:stream:bitrate: 50000
+    l:stream:fps: 29
+    l:stream:dropped_frames: 0
+    l:stream:startup_time: 0
+    s:meta:a.media.asset: 3CITzedUEcbI
+    s:meta:ovp: html5
+    s:meta:player_type: fullplayer
+    s:meta:network: nbc
+    s:meta:videomarketorigination: WNBC
+    s:meta:videocontentsource: nbc
+    s:meta:minute: '16:09'
+    s:meta:hour: '16:00'
+    s:meta:day: Wednesday
+    s:meta:date: 08/20/2025
+    s:meta:videompxid: 2443425347622
+    s:meta:platform: desktop
+    s:meta:businessunit: ny
+    s:meta:videopageurl: >-
+      https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+    s:meta:continuousplay: first play
+    s:meta:videotag: better-get baquero, better-get baquero
+    s:meta:videocollection: baquero ott video content, better get baquero
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:13 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 2
+- url: >-
+    https://prd.jwpltx.com/v1/jwplayer6/ping.gif?h=-954935492&e=pa&n=0776497942017987&abc=0&aid=NZmKqxH6Ee6MGB6nOJnC5g&amp=0&at=1&c=2&ccp=0&cp=1&d=1&eb=0&ed=6&emi=1dmyt10ydwk8&i=0&lid=1b1amci17m15&lsa=set&mt=1&pbd=1&pbr=1&pgi=18vxh4lw388c&ph=0&pii=0&pl=0&plc=1&pli=j69eg21y80ut&pp=hlsjs&ppm=VOD&prc=1&ps=3&pss=1&pt=Dryer%20drama%20for%20Long%20Island%20couple%20%E2%80%93%20NBC%20New%20York&pu=https%3A%2F%2Fwww.nbcnewyork.com%2Fvideo%2Fbetter-get-baquero%2Fdryer-drama-for-long-island-couple%2F6361719%2F&pv=8.30.1&pyc=0&s=0&sdk=0&stc=1&stpe=0&tv=4.0.9&vb=0&vi=0&vl=90&wd=836&ab=1&cme=0&flc=0&lng=en-US&mu=https%3A%2F%2Fprodamdlim.akamaized.net%2Fout%2Fv1%2F4a7ca72f099c438dbf7e331fe134ffb7%2F2bb150785d0e46878b849fb4f8add1c9%2Fd81eee37923941738ba5c009f69b18ec%2Findex.m3u8&pd=2&pdr=&plng=en-US&pni=0&pogt=Dryer%20drama%20for%20Long%20Island%20couple&pr=2&tb=0&vd=113&sa=1755702553723
+  query:
+    h: -954935492
+    e: pa
+    'n': '0776497942017987'
+    abc: 0
+    aid: NZmKqxH6Ee6MGB6nOJnC5g
+    amp: 0
+    at: 1
+    c: 2
+    ccp: 0
+    cp: 1
+    d: 1
+    eb: 0
+    ed: 6
+    emi: 1dmyt10ydwk8
+    i: 0
+    lid: 1b1amci17m15
+    lsa: set
+    mt: 1
+    pbd: 1
+    pbr: 1
+    pgi: 18vxh4lw388c
+    ph: 0
+    pii: 0
+    pl: 0
+    plc: 1
+    pli: j69eg21y80ut
+    pp: hlsjs
+    ppm: VOD
+    prc: 1
+    ps: 3
+    pss: 1
+    pt: Dryer drama for Long Island couple – NBC New York
+    pu: >-
+      https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+    pv: 8.30.1
+    pyc: 0
+    s: 0
+    sdk: 0
+    stc: 1
+    stpe: 0
+    tv: 4.0.9
+    vb: 0
+    vi: 0
+    vl: 90
+    wd: 836
+    ab: 1
+    cme: 0
+    flc: 0
+    lng: en-US
+    mu: >-
+      https://prodamdlim.akamaized.net/out/v1/4a7ca72f099c438dbf7e331fe134ffb7/2bb150785d0e46878b849fb4f8add1c9/d81eee37923941738ba5c009f69b18ec/index.m3u8
+    pd: 2
+    pdr: ''
+    plng: en-US
+    pni: 0
+    pogt: Dryer drama for Long Island couple
+    pr: 2
+    tb: 0
+    vd: 113
+    sa: 1755702553723
+  filter: /ping.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:13 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter /ping.gif?
+  occurrances: 2
+- url: >-
+    https://prd.jwpltx.com/v1/clienta/ping.gif?h=935305219&e=ar&n=0828661160746660&abc=0&aid=NZmKqxH6Ee6MGB6nOJnC5g&amp=0&at=1&c=2&ccp=0&cp=1&d=1&eb=0&ed=6&emi=1dmyt10ydwk8&i=0&lid=1b1amci17m15&lsa=set&mt=1&pbd=1&pbr=1&pgi=18vxh4lw388c&ph=0&pii=0&pl=0&plc=1&pli=j69eg21y80ut&pp=hlsjs&ppm=VOD&prc=1&ps=3&pss=1&pt=Dryer%20drama%20for%20Long%20Island%20couple%20%E2%80%93%20NBC%20New%20York&pu=https%3A%2F%2Fwww.nbcnewyork.com%2Fvideo%2Fbetter-get-baquero%2Fdryer-drama-for-long-island-couple%2F6361719%2F&pv=8.30.1&pyc=0&s=0&sdk=0&stc=1&stpe=0&tv=4.0.9&vb=0&vi=0&vl=90&wd=836&ab=1&awi=1&awc=1&p=-1&pc=0&pi=0&pr=2&rtp=%7B%7D&sa=1755702554142
+  query:
+    h: 935305219
+    e: ar
+    'n': '0828661160746660'
+    abc: 0
+    aid: NZmKqxH6Ee6MGB6nOJnC5g
+    amp: 0
+    at: 1
+    c: 2
+    ccp: 0
+    cp: 1
+    d: 1
+    eb: 0
+    ed: 6
+    emi: 1dmyt10ydwk8
+    i: 0
+    lid: 1b1amci17m15
+    lsa: set
+    mt: 1
+    pbd: 1
+    pbr: 1
+    pgi: 18vxh4lw388c
+    ph: 0
+    pii: 0
+    pl: 0
+    plc: 1
+    pli: j69eg21y80ut
+    pp: hlsjs
+    ppm: VOD
+    prc: 1
+    ps: 3
+    pss: 1
+    pt: Dryer drama for Long Island couple – NBC New York
+    pu: >-
+      https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+    pv: 8.30.1
+    pyc: 0
+    s: 0
+    sdk: 0
+    stc: 1
+    stpe: 0
+    tv: 4.0.9
+    vb: 0
+    vi: 0
+    vl: 90
+    wd: 836
+    ab: 1
+    awi: 1
+    awc: 1
+    p: -1
+    pc: 0
+    pi: 0
+    pr: 2
+    rtp: {}
+    sa: 1755702554142
+  filter: /ping.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:14 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter /ping.gif?
+  occurrances: 1
+- url: https://events.launchdarkly.com/events/bulk/61e73e52574f7e16d1e36e36
+  query: null
+  filter: '||events.launchdarkly.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:09:14 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+      source: >-
+        requested from
+        https://www.nbcnewyork.com/video/better-get-baquero/dryer-drama-for-long-island-couple/6361719/
+        and matched with easyprivacy.txt filter
+        ||events.launchdarkly.com^$third-party
+  occurrances: 1

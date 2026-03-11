@@ -1,0 +1,109 @@
+{
+  "url": "https://www.washingtonpost.com/video/opinions/i-was-torn-from-my-birth-mother-im-not-alone-opinion/2025/04/18/5293e36e-bc59-4d81-90c0-883740dfc296_video.html",
+  "site_name": "washingtonpost_com",
+  "analysis_timestamp": "2025-08-20T17:25:47.779896",
+  "tracking_domains": {
+    "detected_domains": 19,
+    "wec_domains": 0,
+    "overlap": 0,
+    "detected_unique": 19,
+    "wec_unique": 0,
+    "overlap_rate": 0.0,
+    "detected_overlap": 0.0,
+    "wec_overlap": 0.0,
+    "coverage_score": 100.0,
+    "missing_rate": 0.0,
+    "overlap_domains": [],
+    "detected_unique_domains": [
+      "scripts.webcontentassessor.com",
+      "csi.gstatic.com",
+      "cdn.cookielaw.org",
+      "geolocation.onetrust.com",
+      "c.go-mpulse.net",
+      "cdn.brandmetrics.com",
+      "www.googletagmanager.com",
+      "www.gstatic.com",
+      "d1get58iwmjrxx.cloudfront.net",
+      "imasdk.googleapis.com",
+      "unpkg.com",
+      "pagead2.googlesyndication.com",
+      "news.google.com",
+      "securepubads.g.doubleclick.net",
+      "d21rhj7n383afu.cloudfront.net",
+      "s.go-mpulse.net",
+      "static.adsafeprotected.com",
+      "play.google.com",
+      "s0.2mdn.net"
+    ],
+    "wec_unique_domains": []
+  },
+  "cookies": {
+    "detected_cookies": 0,
+    "wec_cookies": 0,
+    "overlap": 0,
+    "detected_unique": 0,
+    "wec_unique": 0,
+    "overlap_rate": 0.0,
+    "detected_overlap": 0.0,
+    "wec_overlap": 0.0,
+    "coverage_score": 0.0,
+    "missing_rate": 0.0,
+    "overlap_cookies": [],
+    "detected_unique_cookies": [],
+    "wec_unique_cookies": []
+  },
+  "local_storage": {
+    "detected_storage": 13,
+    "wec_storage": 0,
+    "overlap": 0,
+    "detected_unique": 13,
+    "wec_unique": 0,
+    "overlap_rate": 0.0,
+    "detected_overlap": 0.0,
+    "wec_overlap": 0.0,
+    "coverage_score": 100.0,
+    "missing_rate": 0.0,
+    "overlap_storage": [],
+    "detected_unique_storage": [
+      "devtool",
+      "userMutePreference",
+      "__bm_ls_check",
+      "__akfp_storage_test__",
+      "_boomr_clss",
+      "wapo_identity",
+      "subscribe.google.com:USER_TOKEN:washingtonpost.com",
+      "uuid",
+      "__bm_s",
+      "__bm_m",
+      "Sun Aug 17 2025 00:50:22 GMT+0100 (British Summer Time)",
+      "test",
+      "wp_ak_v_mab"
+    ],
+    "wec_unique_storage": []
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 80,
+      "earliest_timestamp": 1755388221829,
+      "latest_timestamp": 1755388283702
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 0.0,
+    "tracking_coverage": 100.0,
+    "tracking_missing": 0.0,
+    "cookie_overlap": 0.0,
+    "cookie_coverage": 0.0,
+    "cookie_missing": 0.0,
+    "storage_overlap": 0.0,
+    "storage_coverage": 100.0,
+    "storage_missing": 0.0,
+    "total_overlap_rate": 0,
+    "total_coverage_rate": 100.0,
+    "total_missing_rate": 0
+  }
+}

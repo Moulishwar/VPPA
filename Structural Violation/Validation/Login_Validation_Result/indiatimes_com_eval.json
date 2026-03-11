@@ -1,0 +1,170 @@
+{
+  "url": "https://www.indiatimes.com/videocafe/news/lula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html",
+  "site_name": "indiatimes_com",
+  "analysis_timestamp": "2025-08-20T15:26:25.283505",
+  "tracking_domains": {
+    "detected_domains": 32,
+    "wec_domains": 20,
+    "overlap": 15,
+    "detected_unique": 17,
+    "wec_unique": 5,
+    "overlap_rate": 40.54054054054054,
+    "detected_overlap": 46.875,
+    "wec_overlap": 75.0,
+    "coverage_score": 53.125,
+    "missing_rate": 25.0,
+    "overlap_domains": [
+      "secure.cdn.fastclick.net",
+      "s.clarity.ms",
+      "www.googletagmanager.com",
+      "www.googleadservices.com",
+      "www.clarity.ms",
+      "scripts.clarity.ms",
+      "stats.g.doubleclick.net",
+      "region1.analytics.google.com",
+      "c.clarity.ms",
+      "sb.scorecardresearch.com",
+      "www.google.com",
+      "tag.wknd.ai",
+      "c.bing.com",
+      "fundingchoicesmessages.google.com",
+      "googleads.g.doubleclick.net"
+    ],
+    "detected_unique_domains": [
+      "id.crwdcntrl.net",
+      "fonts.googleapis.com",
+      "static.clmbtech.com",
+      "c.amazon-adsystem.com",
+      "config.aps.amazon-adsystem.com",
+      "s0.2mdn.net",
+      "id.hadron.ad.gt",
+      "aax.amazon-adsystem.com",
+      "securepubads.g.doubleclick.net",
+      "imasdk.googleapis.com",
+      "www.google.co.uk",
+      "ade.clmbtech.com",
+      "ase.clmbtech.com",
+      "gum.criteo.com",
+      "match.adsrvr.org",
+      "fonts.gstatic.com",
+      "pagead2.googlesyndication.com"
+    ],
+    "wec_unique_domains": [
+      "csi.gstatic.com",
+      "assets.bounceexchange.com",
+      "tvid.in",
+      "connect.facebook.net",
+      "www.facebook.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 21,
+    "wec_cookies": 25,
+    "overlap": 10,
+    "detected_unique": 11,
+    "wec_unique": 15,
+    "overlap_rate": 27.77777777777778,
+    "detected_overlap": 47.61904761904761,
+    "wec_overlap": 40.0,
+    "coverage_score": 52.38095238095239,
+    "missing_rate": 60.0,
+    "overlap_cookies": [
+      "_clck",
+      "geo_region_code",
+      "geo_city",
+      "_ga",
+      "geo_country",
+      "geo_continent",
+      "optout",
+      "_gcl_au",
+      "_clsk",
+      "_ga_N0QYL21CPD"
+    ],
+    "detected_unique_cookies": [
+      "geo_region",
+      "_gd1755123276925_sharedId",
+      "ckns_policy",
+      "_rdc1755123276858",
+      "_sharedid_cst",
+      "_gd1755123276883_sharedId",
+      "incg",
+      "__uid2_advertising_token",
+      "panoramaId",
+      "cto_bidid",
+      "_sharedid"
+    ],
+    "wec_unique_cookies": [
+      "deviceid",
+      "ANONCHK",
+      "_fbp",
+      "MR",
+      "test_cookie",
+      "usid",
+      "SRM_B",
+      "lgc_deviceid",
+      "MUID",
+      "SM",
+      "_suuid",
+      "bounceClientVisit7535v",
+      "CLID",
+      "_col_secure",
+      "_col_uuid"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 9,
+    "wec_storage": 11,
+    "overlap": 7,
+    "detected_unique": 2,
+    "wec_unique": 4,
+    "overlap_rate": 53.84615384615385,
+    "detected_overlap": 77.77777777777779,
+    "wec_overlap": 63.63636363636363,
+    "coverage_score": 22.22222222222222,
+    "missing_rate": 36.36363636363637,
+    "overlap_storage": [
+      "dmp_lmo",
+      "_gcl_ls",
+      "dmp_emh",
+      "adInteractionLogs",
+      "_pubcid",
+      "adVisitLogs",
+      "_pubcid_exp"
+    ],
+    "detected_unique_storage": [
+      "prebid.cookieTest",
+      "__localStorage_test__"
+    ],
+    "wec_unique_storage": [
+      "loglevel",
+      "lastExternalReferrerTime",
+      "topicsLastReferenceTime",
+      "lastExternalReferrer"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 3520,
+      "earliest_timestamp": 1755123275933,
+      "latest_timestamp": 1755123316706
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 46.875,
+    "tracking_coverage": 53.125,
+    "tracking_missing": 25.0,
+    "cookie_overlap": 47.61904761904761,
+    "cookie_coverage": 52.38095238095239,
+    "cookie_missing": 60.0,
+    "storage_overlap": 77.77777777777779,
+    "storage_coverage": 22.22222222222222,
+    "storage_missing": 36.36363636363637,
+    "total_overlap_rate": 57.423941798941804,
+    "total_coverage_rate": 42.5760582010582,
+    "total_missing_rate": 40.45454545454546
+  }
+}

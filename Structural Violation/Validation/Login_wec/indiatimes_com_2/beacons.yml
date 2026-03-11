@@ -1,0 +1,961 @@
+- url: https://www.googletagmanager.com/gtm.js?id=GTM-TDGJZS
+  query:
+    id: GTM-TDGJZS
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:32 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://www.googletagmanager.com/gtag/js?id=G-N0QYL21CPD&l=dataLayer&cx=c
+  query:
+    id: G-N0QYL21CPD
+    l: dataLayer
+    cx: c
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:32 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 2
+- url: https://sb.scorecardresearch.com/beacon.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:32 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://www.clarity.ms/tag/s82bh2pg84
+  query: null
+  filter: '||clarity.ms^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:32 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter ||clarity.ms^
+  occurrances: 1
+- url: https://secure.cdn.fastclick.net/js/pubcid/latest/pubcid.min.js
+  query: null
+  filter: /pubcid.min.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:33 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter /pubcid.min.js
+  occurrances: 1
+- url: https://tag.wknd.ai/7535/i.js
+  query: null
+  filter: '||wknd.ai^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:33 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter ||wknd.ai^
+  occurrances: 1
+- url: >-
+    https://sb.scorecardresearch.com/b?c1=2&c2=6036484&cs_it=b1&cv=4.13.0%2B2504041036&ns__t=1755699993202&ns_c=UTF-8&cs_cfg=1001110&c7=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Fkenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html&c8=Kenya%20Plane%20Crashes%20in%20Residential%20Area%20%7C%206%20Dead%20After%20Nairobi%20Air%20Ambulance%20Disaster&c9=
+  query:
+    c1: 2
+    c2: 6036484
+    cs_it: b1
+    cv: 4.13.0+2504041036
+    ns__t: 1755699993202
+    ns_c: UTF-8
+    cs_cfg: 1001110
+    c7: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+    c8: >-
+      Kenya Plane Crashes in Residential Area | 6 Dead After Nairobi Air
+      Ambulance Disaster
+    c9: ''
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:33 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://scripts.clarity.ms/0.8.25/clarity.js
+  query: null
+  filter: '||clarity.ms^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:33 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter ||clarity.ms^
+  occurrances: 1
+- url: >-
+    https://www.googletagmanager.com/gtag/destination?id=AW-11033336200&cx=c&gtm=45je58i1v890808807za200zb71438083
+  query:
+    id: AW-11033336200
+    cx: c
+    gtm: 45je58i1v890808807za200zb71438083
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:33 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: >-
+    https://region1.analytics.google.com/g/collect?v=2&tid=G-N0QYL21CPD&gtm=45je58i1v890808807z871438083za200zb71438083zd71438083&_p=1755699992718&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527906~104528501~104684208~104684211~104948812~104948813&cid=62501443.1755699993&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=&_s=1&sid=1755699993&sct=1&seg=0&dl=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Fkenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html&dt=Kenya%20Plane%20Crashes%20in%20Residential%20Area%20%7C%206%20Dead%20After%20Nairobi%20Air%20Ambulance%20Disaster&_tu=Cg&en=page_view&_fv=1&_nsi=1&_ss=1&epn.article_id=666246&ep.article_publish_date=2025-08-08&ep.article_update_date=2025-08-08%20&ep.article_author=3015%20-%20Saurabh%20Agrawal&ep.article_content_type=Video&ep.ad_blocker=false&ep.article_content_environment=web&ep.website_language=en&ep.current_login_status=false&up.Client_ID=&tfd=903
+  query:
+    v: 2
+    tid: G-N0QYL21CPD
+    gtm: 45je58i1v890808807z871438083za200zb71438083zd71438083
+    _p: 1755699992718
+    _gaz: 1
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    dma: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527906~104528501~104684208~104684211~104948812~104948813
+    cid: 62501443.175569996
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: ''
+    _s: 1
+    sid: 1755699993
+    sct: 1
+    seg: 0
+    dl: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+    dt: >-
+      Kenya Plane Crashes in Residential Area | 6 Dead After Nairobi Air
+      Ambulance Disaster
+    _tu: Cg
+    en: page_view
+    _fv: 1
+    _nsi: 1
+    _ss: 1
+    epn.article_id: 666246
+    ep.article_publish_date: '2025-08-08'
+    ep.article_update_date: '2025-08-08 '
+    ep.article_author: 3015 - Saurabh Agrawal
+    ep.article_content_type: Video
+    ep.ad_blocker: false
+    ep.article_content_environment: web
+    ep.website_language: en
+    ep.current_login_status: false
+    up.Client_ID: ''
+    tfd: 903
+  filter: '||analytics.google.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:33 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter
+        ||analytics.google.com^$third-party
+  occurrances: 1
+- url: >-
+    https://stats.g.doubleclick.net/g/collect?v=2&tid=G-N0QYL21CPD&cid=62501443.1755699993&gtm=45je58i1v890808807z871438083za200zb71438083zd71438083&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=101509157~103116026~103200004~103233427~104527906~104528501~104684208~104684211~104948812~104948813
+  query:
+    v: 2
+    tid: G-N0QYL21CPD
+    cid: 62501443.175569996
+    gtm: 45je58i1v890808807z871438083za200zb71438083zd71438083
+    aip: 1
+    dma: 0
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    frm: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527906~104528501~104684208~104684211~104948812~104948813
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:33 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://assets.bounceexchange.com/assets/smart-tag/versioned/runtime_c81e76ee00d795b1eebf8d27949f8dc5.br.js
+  query: null
+  filter: '||bounceexchange.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:33 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter ||bounceexchange.com^
+  occurrances: 1
+- url: https://fundingchoicesmessages.google.com/i/106213651?ers=3
+  query:
+    ers: 3
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:26:33 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: >-
+    https://www.googleadservices.com/pagead/conversion/11033336200/?random=1755699993539&cv=11&fst=1755699993539&bg=ffffff&guid=ON&async=1&en=purchase&gcl_ctr=1&gtm=45be58i1v898168248z871438083za200zb71438083zd71438083xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527906~104528500~104684208~104684211~104948812~104948813&u_w=800&u_h=600&url=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Fkenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html&label=nCqfCOK7i4QYEIizjY0p&hn=www.googleadservices.com&frm=0&tiba=Kenya%20Plane%20Crashes%20in%20Residential%20Area%20%7C%206%20Dead%20After%20Nairobi%20Air%20Ambulance%20Disaster&value=0&bttype=purchase&npa=0&auid=1001235309.1755699994&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&capi=1&_tu=Cg&fmt=7
+  query:
+    random: 1755699993539
+    cv: 11
+    fst: 1755699993539
+    bg: ffffff
+    guid: 'ON'
+    async: 1
+    en: purchase
+    gcl_ctr: 1
+    gtm: 45be58i1v898168248z871438083za200zb71438083zd71438083xea
+    gcd: 13l3l3l3l1l1
+    dma: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527906~104528500~104684208~104684211~104948812~104948813
+    u_w: 800
+    u_h: 600
+    url: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+    label: nCqfCOK7i4QYEIizjY0p
+    hn: www.googleadservices.com
+    frm: 0
+    tiba: >-
+      Kenya Plane Crashes in Residential Area | 6 Dead After Nairobi Air
+      Ambulance Disaster
+    value: 0
+    bttype: purchase
+    npa: 0
+    auid: 1001235309.17557
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    capi: 1
+    _tu: Cg
+    fmt: 7
+  filter: '||googleadservices.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:33 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter
+        ||googleadservices.com^$third-party
+  occurrances: 1
+- url: >-
+    https://www.googletagmanager.com/static/service_worker/5840/sw_iframe.html?origin=https%3A%2F%2Fwww.indiatimes.com
+  query:
+    origin: https://www.indiatimes.com
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:33 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||googletagmanager.com^
+  occurrances: 1
+- url: >-
+    https://assets.bounceexchange.com/assets/smart-tag/versioned/main-v2_cd42c22817422807ea45ea253b56a1a3.br.js
+  query: null
+  filter: '||bounceexchange.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:33 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter ||bounceexchange.com^
+  occurrances: 1
+- url: >-
+    https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11033336200/?random=817541546&cv=11&fst=1755699993539&bg=ffffff&guid=ON&async=1&en=purchase&gcl_ctr=1&gtm=45be58i1v898168248z871438083za200zb71438083zd71438083xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527906~104528500~104684208~104684211~104948812~104948813&u_w=800&u_h=600&url=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Fkenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html&label=nCqfCOK7i4QYEIizjY0p&hn=www.googleadservices.com&frm=0&tiba=Kenya%20Plane%20Crashes%20in%20Residential%20Area%20%7C%206%20Dead%20After%20Nairobi%20Air%20Ambulance%20Disaster&value=0&npa=0&auid=1001235309.1755699994&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&capi=1&_tu=Cg&fmt=3&ct_cookie_present=false&crd=CPLOsQIIobixAgjR1bECCLHBsQIIsMGxAgixw7ECCIrFsQIIwsmxAgi0xrECCPvYsQIIws-xAgjTxbECCOvMsQIIz86xAgjtzrECCP7OsQII1c-xAgju0LECCJfUsQJKJnRyaWdnZXI9ZXZlbnQtc291cmNlO25hdmlnYXRpb24tc291cmNlWgMKAQFiAwoBAw&eitems=ChEI8OSVxQYQysaY4rTj3pL2ARIdAH9b0jkXaZtyjSBz1sN8ozbD95cPFhz1YK_5hzM&fusion_key=ChAI8OSVxQYQ0sWutun6-dI3EiwAHcYm6HeLmvs9s3lg97q9frfbCQWsc8FWvfw_IoSkNnCdyEyi_7K3_qvinxoCV5U&pscrd=IhMI8pS6k8yZjwMVqEodCR126RUgMgwIA2IICAAQABgAIAAyDAgEYggIABAAGAAgADIMCAdiCAgAEAAYACAAMgwICGIICAAQABgAIAAyDAgJYggIABAAGAAgADIMCApiCAgAEAAYACAAMgwIAmIICAAQABgAIAAyDAgLYggIABAAGAAgADIMCBViCAgAEAAYACAAMgwIH2IICAAQABgAIAAyDAgTYggIABAAGAAgADIMCBJiCAgAEAAYACAAOhtodHRwczovL3d3dy5pbmRpYXRpbWVzLmNvbS9CVkNoRUk4T1NWeFFZUWp1eW96OEhEaS11LUFSSXJBQ2VqLWJlWDJ6V0dVa1RqbEVQZXk0SG5EWjFZNDNSV2hiVkktQVFTeGM5WER4S1otZjUyTW1DRlNnegwICWIICAAQABgAIAA
+  query:
+    random: 817541546
+    cv: 11
+    fst: 1755699993539
+    bg: ffffff
+    guid: 'ON'
+    async: 1
+    en: purchase
+    gcl_ctr: 1
+    gtm: 45be58i1v898168248z871438083za200zb71438083zd71438083xea
+    gcd: 13l3l3l3l1l1
+    dma: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527906~104528500~104684208~104684211~104948812~104948813
+    u_w: 800
+    u_h: 600
+    url: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+    label: nCqfCOK7i4QYEIizjY0p
+    hn: www.googleadservices.com
+    frm: 0
+    tiba: >-
+      Kenya Plane Crashes in Residential Area | 6 Dead After Nairobi Air
+      Ambulance Disaster
+    value: 0
+    npa: 0
+    auid: 1001235309.17557
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    capi: 1
+    _tu: Cg
+    fmt: 3
+    ct_cookie_present: false
+    crd: >-
+      CPLOsQIIobixAgjR1bECCLHBsQIIsMGxAgixw7ECCIrFsQIIwsmxAgi0xrECCPvYsQIIws-xAgjTxbECCOvMsQIIz86xAgjtzrECCP7OsQII1c-xAgju0LECCJfUsQJKJnRyaWdnZXI9ZXZlbnQtc291cmNlO25hdmlnYXRpb24tc291cmNlWgMKAQFiAwoBAw
+    eitems: ChEI8OSVxQYQysaY4rTj3pL2ARIdAH9b0jkXaZtyjSBz1sN8ozbD95cPFhz1YK_5hzM
+    fusion_key: >-
+      ChAI8OSVxQYQ0sWutun6-dI3EiwAHcYm6HeLmvs9s3lg97q9frfbCQWsc8FWvfw_IoSkNnCdyEyi_7K3_qvinxoCV5U
+    pscrd: >-
+      IhMI8pS6k8yZjwMVqEodCR126RUgMgwIA2IICAAQABgAIAAyDAgEYggIABAAGAAgADIMCAdiCAgAEAAYACAAMgwICGIICAAQABgAIAAyDAgJYggIABAAGAAgADIMCApiCAgAEAAYACAAMgwIAmIICAAQABgAIAAyDAgLYggIABAAGAAgADIMCBViCAgAEAAYACAAMgwIH2IICAAQABgAIAAyDAgTYggIABAAGAAgADIMCBJiCAgAEAAYACAAOhtodHRwczovL3d3dy5pbmRpYXRpbWVzLmNvbS9CVkNoRUk4T1NWeFFZUWp1eW96OEhEaS11LUFSSXJBQ2VqLWJlWDJ6V0dVa1RqbEVQZXk0SG5EWjFZNDNSV2hiVkktQVFTeGM5WER4S1otZjUyTW1DRlNnegwICWIICAAQABgAIAA
+  filter: .doubleclick.net/$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:33 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter .doubleclick.net/$image
+  occurrances: 1
+- url: https://s.clarity.ms/collect
+  query: null
+  filter: '||clarity.ms^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:33 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter ||clarity.ms^
+  occurrances: 3
+- url: >-
+    https://assets.bounceexchange.com/assets/smart-tag/versioned/onsite-v2_c05f8c5551fa6b964660ad61916291c1.br.js
+  query: null
+  filter: '||bounceexchange.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:33 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter ||bounceexchange.com^
+  occurrances: 1
+- url: >-
+    https://assets.bounceexchange.com/assets/smart-tag/versioned/ads-v2_151ccb86961ed679a36c828ec2f311ab.br.js
+  query: null
+  filter: '||bounceexchange.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:33 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter ||bounceexchange.com^
+  occurrances: 1
+- url: >-
+    https://fundingchoicesmessages.google.com/el/AGSKWxUw2yUosFqVuiKLsqtAaMgvh1PBFwbjXVl0hzZB6eZeHgw1J60LvjeXiqfTSjdi_UXrE36eUuyYWBn0TTaU8qRTz2lnox6g4Qb5laxrA2vKvKbIFhIE37wwAFPNqxVy0zhVaoRZyg==
+  query: null
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:26:33 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 3
+- url: >-
+    https://fundingchoicesmessages.google.com/f/AGSKWxXz4MHZNKa2v2t7_2RhCV_GQliBLUiN6xqcxv0RwxngEjQMxnsRg03zkvoTg3XMCTj30mawB5SIvEejqbsU-zEuORSPPi4pyTxkREvJ-9MOZu9ttaXJwO3C6e4XPXKrvQPRbqHUkg==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1Njk5OTkzLDg0MjAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly93d3cuaW5kaWF0aW1lcy5jb20vdmlkZW9jYWZlL25ld3Mva2VueWEtcGxhbmUtY3Jhc2hlcy1pbi1yZXNpZGVudGlhbC1hcmVhLTYtZGVhZC1hZnRlci1uYWlyb2JpLWFpci1hbWJ1bGFuY2UtZGlzYXN0ZXItNjY2MjQ2Lmh0bWwiLG51bGwsW1s4LCJyZy1UVVJPOERidyJdLFs5LCJlbi1HQiJdLFsxOSwiMSJdLFsxNywiWzBdIl0sWzI0LCIiXSxbMjksImZhbHNlIl1dXQ
+  query:
+    fccs: >-
+      W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1Njk5OTkzLDg0MjAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly93d3cuaW5kaWF0aW1lcy5jb20vdmlkZW9jYWZlL25ld3Mva2VueWEtcGxhbmUtY3Jhc2hlcy1pbi1yZXNpZGVudGlhbC1hcmVhLTYtZGVhZC1hZnRlci1uYWlyb2JpLWFpci1hbWJ1bGFuY2UtZGlzYXN0ZXItNjY2MjQ2Lmh0bWwiLG51bGwsW1s4LCJyZy1UVVJPOERidyJdLFs5LCJlbi1HQiJdLFsxOSwiMSJdLFsxNywiWzBdIl0sWzI0LCIiXSxbMjksImZhbHNlIl1dXQ
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:26:33 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: >-
+    https://www.google.com/pagead/1p-conversion/11033336200/?random=817541546&cv=11&fst=1755699993539&bg=ffffff&guid=ON&async=1&en=purchase&gcl_ctr=1&gtm=45be58i1v898168248z871438083za200zb71438083zd71438083xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527906~104528500~104684208~104684211~104948812~104948813&u_w=800&u_h=600&url=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Fkenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html&label=nCqfCOK7i4QYEIizjY0p&hn=www.googleadservices.com&frm=0&tiba=Kenya%20Plane%20Crashes%20in%20Residential%20Area%20%7C%206%20Dead%20After%20Nairobi%20Air%20Ambulance%20Disaster&value=0&npa=0&auid=1001235309.1755699994&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&capi=1&_tu=Cg&fmt=3&ct_cookie_present=false&crd=CPLOsQIIobixAgjR1bECCLHBsQIIsMGxAgixw7ECCIrFsQIIwsmxAgi0xrECCPvYsQIIws-xAgjTxbECCOvMsQIIz86xAgjtzrECCP7OsQII1c-xAgju0LECCJfUsQJKJnRyaWdnZXI9ZXZlbnQtc291cmNlO25hdmlnYXRpb24tc291cmNlWgMKAQFiAwoBAw&fusion_key=ChAI8OSVxQYQ0sWutun6-dI3EiwAHcYm6HeLmvs9s3lg97q9frfbCQWsc8FWvfw_IoSkNnCdyEyi_7K3_qvinxoCV5U&pscrd=IhMI8pS6k8yZjwMVqEodCR126RUgMgwIA2IICAAQABgAIAAyDAgEYggIABAAGAAgADIMCAdiCAgAEAAYACAAMgwICGIICAAQABgAIAAyDAgJYggIABAAGAAgADIMCApiCAgAEAAYACAAMgwIAmIICAAQABgAIAAyDAgLYggIABAAGAAgADIMCBViCAgAEAAYACAAMgwIH2IICAAQABgAIAAyDAgTYggIABAAGAAgADIMCBJiCAgAEAAYACAAOhtodHRwczovL3d3dy5pbmRpYXRpbWVzLmNvbS9CVkNoRUk4T1NWeFFZUWp1eW96OEhEaS11LUFSSXJBQ2VqLWJlWDJ6V0dVa1RqbEVQZXk0SG5EWjFZNDNSV2hiVkktQVFTeGM5WER4S1otZjUyTW1DRlNnegwICWIICAAQABgAIAA&is_vtc=1&cid=CAQSHgDZpuyzC-WHK1rnjHIfgfYRpUF2K9t0jCEaaIW85g&eitems=ChEI8OSVxQYQysaY4rTj3pL2ARIdAH9b0jkMxAgOgUKkzHPJVYqFt0qlQZpPC84FzLw&random=2544313099
+  query:
+    random: 2544313099
+    cv: 11
+    fst: 1755699993539
+    bg: ffffff
+    guid: 'ON'
+    async: 1
+    en: purchase
+    gcl_ctr: 1
+    gtm: 45be58i1v898168248z871438083za200zb71438083zd71438083xea
+    gcd: 13l3l3l3l1l1
+    dma: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527906~104528500~104684208~104684211~104948812~104948813
+    u_w: 800
+    u_h: 600
+    url: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+    label: nCqfCOK7i4QYEIizjY0p
+    hn: www.googleadservices.com
+    frm: 0
+    tiba: >-
+      Kenya Plane Crashes in Residential Area | 6 Dead After Nairobi Air
+      Ambulance Disaster
+    value: 0
+    npa: 0
+    auid: 1001235309.17557
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    capi: 1
+    _tu: Cg
+    fmt: 3
+    ct_cookie_present: false
+    crd: >-
+      CPLOsQIIobixAgjR1bECCLHBsQIIsMGxAgixw7ECCIrFsQIIwsmxAgi0xrECCPvYsQIIws-xAgjTxbECCOvMsQIIz86xAgjtzrECCP7OsQII1c-xAgju0LECCJfUsQJKJnRyaWdnZXI9ZXZlbnQtc291cmNlO25hdmlnYXRpb24tc291cmNlWgMKAQFiAwoBAw
+    fusion_key: >-
+      ChAI8OSVxQYQ0sWutun6-dI3EiwAHcYm6HeLmvs9s3lg97q9frfbCQWsc8FWvfw_IoSkNnCdyEyi_7K3_qvinxoCV5U
+    pscrd: >-
+      IhMI8pS6k8yZjwMVqEodCR126RUgMgwIA2IICAAQABgAIAAyDAgEYggIABAAGAAgADIMCAdiCAgAEAAYACAAMgwICGIICAAQABgAIAAyDAgJYggIABAAGAAgADIMCApiCAgAEAAYACAAMgwIAmIICAAQABgAIAAyDAgLYggIABAAGAAgADIMCBViCAgAEAAYACAAMgwIH2IICAAQABgAIAAyDAgTYggIABAAGAAgADIMCBJiCAgAEAAYACAAOhtodHRwczovL3d3dy5pbmRpYXRpbWVzLmNvbS9CVkNoRUk4T1NWeFFZUWp1eW96OEhEaS11LUFSSXJBQ2VqLWJlWDJ6V0dVa1RqbEVQZXk0SG5EWjFZNDNSV2hiVkktQVFTeGM5WER4S1otZjUyTW1DRlNnegwICWIICAAQABgAIAA
+    is_vtc: 1
+    cid: CAQSHgDZpuyzC-WHK1rnjHIfgfYRpUF2K9t0jCEaaIW85g
+    eitems: ChEI8OSVxQYQysaY4rTj3pL2ARIdAH9b0jkMxAgOgUKkzHPJVYqFt0qlQZpPC84FzLw
+  filter: '||google.com/pagead/1p-conversion/'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:33 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter
+        ||google.com/pagead/1p-conversion/
+  occurrances: 1
+- url: https://assets.bounceexchange.com/assets/bounce/jquery-3.7.1.min.js
+  query: null
+  filter: '||bounceexchange.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:33 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter ||bounceexchange.com^
+  occurrances: 1
+- url: >-
+    https://assets.bounceexchange.com/cache/7535/website-a72904ed3443237d0b45e4a593a94f9e.js
+  query: null
+  filter: '||bounceexchange.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:33 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter ||bounceexchange.com^
+  occurrances: 1
+- url: >-
+    https://tvid.in/log/pixel?lts=1755699993702&vj=420&hbit=1&apikey=indiatimesweb36it&k=1xvmxed9z9&mstime=1755699994138&ss=1xvmxed9z9.1755699993511.14.4348&pfc=6&pw=1100&ph=564&viewport=100&gdprcnsnt=2
+  query:
+    lts: 1755699993702
+    vj: 420
+    hbit: 1
+    apikey: indiatimesweb36it
+    k: 1xvmxed9z9
+    mstime: 1755699994138
+    ss: 1xvmxed9z9.1755699993511.14.4348
+    pfc: 6
+    pw: 1100
+    ph: 564
+    viewport: 100
+    gdprcnsnt: 2
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:34 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 10
+- url: >-
+    https://tvid.in/log/logs?lt=vd&at=1&v=30836&ha=1&st=0&vl=70&ce=1&nt=4&ispr=false&iab=false&skpr=false&skps=false&skmd=false&ps=4&url=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Fkenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html&viewport=100&rfd=www.indiatimes.com&src=3&ifr=2&bot=-1&adblck=2&k=1xvmxed9z9&apikey=indiatimesweb36it&et=0&pd=0&chj=true&lts=1755699993702&pw=1100&ph=564&gdprcnsnt=2&ets=1755699994142&ss=1xvmxed9z9.1755699993511.14.4348&ts=
+  query:
+    lt: vd
+    at: 1
+    v: 30836
+    ha: 1
+    st: 0
+    vl: 70
+    ce: 1
+    nt: 4
+    ispr: false
+    iab: false
+    skpr: false
+    skps: false
+    skmd: false
+    ps: 4
+    url: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+    viewport: 100
+    rfd: www.indiatimes.com
+    src: 3
+    ifr: 2
+    bot: -1
+    adblck: 2
+    k: 1xvmxed9z9
+    apikey: indiatimesweb36it
+    et: 0
+    pd: 0
+    chj: true
+    lts: 1755699993702
+    pw: 1100
+    ph: 564
+    gdprcnsnt: 2
+    ets: 1755699994142
+    ss: 1xvmxed9z9.1755699993511.14.4348
+    ts: ''
+  filter: '||tvid.in/log/'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:34 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter ||tvid.in/log/
+  occurrances: 6
+- url: >-
+    https://assets.bounceexchange.com/cache/7535/campaign-index-live-65905ab983c29d241fe3008905749344.js
+  query: null
+  filter: '||bounceexchange.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:34 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter ||bounceexchange.com^
+  occurrances: 1
+- url: https://c.clarity.ms/c.gif
+  query: null
+  filter: '||clarity.ms^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:34 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter ||clarity.ms^
+  occurrances: 2
+- url: >-
+    https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=A6A0F8BF2F584EC1A7B3A47DF176637B&RedC=c.clarity.ms&MXFR=323602F9D9E46C67398A14B7DDE46257
+  query:
+    ctsa: mr
+    CtsSyncId: A6A0F8BF2F584EC1A7B3A47DF176637B
+    RedC: c.clarity.ms
+    MXFR: 323602F9D9E46C67398A14B7DDE46257
+  filter: /c.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:34 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter /c.gif?
+  occurrances: 1
+- url: >-
+    https://csi.gstatic.com/csi?v=2&s=ima&dmc=8&puid=1~mek2g1sm&c=409779264019&slotId=204889632009&eee=missing-element&bi=missing-id&vast_v=4.0&lima_p_ich=0&lima_p_icu=0
+  query:
+    v: 2
+    s: ima
+    dmc: 8
+    puid: 1~mek2g1sm
+    c: 409779264019
+    slotId: 204889632009
+    eee: missing-element
+    bi: missing-id
+    vast_v: 4
+    lima_p_ich: 0
+    lima_p_icu: 0
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:35 GMT
+  stack:
+    - fileName: >-
+        https://imasdk.googleapis.com/js/core/bridge3.714.1_en.html?gdpr=1#fid=goog_1796439422
+      source: >-
+        requested from
+        https://imasdk.googleapis.com/js/core/bridge3.714.1_en.html?gdpr=1#fid=goog_1796439422
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 2
+- url: >-
+    https://sb.scorecardresearch.com/p?c1=2&c2=123456&ns_type=hidden&ns_st_sv=6.1.0.170130&ns_st_smv=5.8&ns_st_it=r&ns_st_id=1755699994198&ns_st_ec=1&ns_st_sp=1&ns_st_sc=1&ns_st_psq=1&ns_st_asq=1&ns_st_sq=1&ns_st_ppc=1&ns_st_apc=1&ns_st_spc=1&ns_st_cn=1&ns_st_ev=play&ns_st_po=0&ns_st_cl=181000&ns_st_pb=1&ns_st_mp=js_api&ns_st_mv=6.1.0.170130&ns_st_pn=1&ns_st_tp=0&ns_st_ci=1xvmxed9z9&ns_st_pt=0&ns_st_dpt=0&ns_st_ipt=0&ns_st_et=0&ns_st_det=0&ns_st_upc=0&ns_st_dupc=0&ns_st_iupc=0&ns_st_upa=0&ns_st_dupa=0&ns_st_iupa=0&ns_st_lpc=0&ns_st_dlpc=0&ns_st_lpa=0&ns_st_dlpa=0&ns_st_pa=0&ns_ts=1755699996721&ns_st_bc=0&ns_st_dbc=0&ns_st_bt=0&ns_st_dbt=0&ns_st_bp=0&ns_st_lt=2523&ns_st_skc=0&ns_st_dskc=0&ns_st_ska=0&ns_st_dska=0&ns_st_skd=0&ns_st_skt=0&ns_st_dskt=0&ns_st_pc=0&ns_st_dpc=0&ns_st_pp=0&ns_st_br=0&ns_st_rt=100&ns_st_ub=0&ns_st_ki=1200000&ns_st_pr=Kenya%20Plane%20Crashes%20in%20Residential%20Area%20%7C%206%20Dead%20After%20Nairobi%20Air%20Ambulance%20Disaster&ns_st_sn=*null&ns_st_en=*null&ns_st_ep=*null&ns_st_ct=vc11&ns_st_ge=*null&ns_st_st=Indiatimes%20lifestyle%20Network&ns_st_ce=1&ns_st_ia=0&ns_st_ddt=*null&ns_st_tdt=*null&ns_st_ti=*null&c3=*null&c4=*null&c6=*null&c7=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Fkenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html&c8=Kenya%20Plane%20Crashes%20in%20Residential%20Area%20%7C%206%20Dead%20After%20Nairobi%20Air%20Ambulance%20Disaster&c9=&ns_st_tpr=&ns_st_tep=*null
+  query:
+    c1: 2
+    c2: 123456
+    ns_type: hidden
+    ns_st_sv: 6.1.0.170130
+    ns_st_smv: 5.8
+    ns_st_it: r
+    ns_st_id: 1755699994198
+    ns_st_ec: 1
+    ns_st_sp: 1
+    ns_st_sc: 1
+    ns_st_psq: 1
+    ns_st_asq: 1
+    ns_st_sq: 1
+    ns_st_ppc: 1
+    ns_st_apc: 1
+    ns_st_spc: 1
+    ns_st_cn: 1
+    ns_st_ev: play
+    ns_st_po: 0
+    ns_st_cl: 181000
+    ns_st_pb: 1
+    ns_st_mp: js_api
+    ns_st_mv: 6.1.0.170130
+    ns_st_pn: 1
+    ns_st_tp: 0
+    ns_st_ci: 1xvmxed9z9
+    ns_st_pt: 0
+    ns_st_dpt: 0
+    ns_st_ipt: 0
+    ns_st_et: 0
+    ns_st_det: 0
+    ns_st_upc: 0
+    ns_st_dupc: 0
+    ns_st_iupc: 0
+    ns_st_upa: 0
+    ns_st_dupa: 0
+    ns_st_iupa: 0
+    ns_st_lpc: 0
+    ns_st_dlpc: 0
+    ns_st_lpa: 0
+    ns_st_dlpa: 0
+    ns_st_pa: 0
+    ns_ts: 1755699996721
+    ns_st_bc: 0
+    ns_st_dbc: 0
+    ns_st_bt: 0
+    ns_st_dbt: 0
+    ns_st_bp: 0
+    ns_st_lt: 2523
+    ns_st_skc: 0
+    ns_st_dskc: 0
+    ns_st_ska: 0
+    ns_st_dska: 0
+    ns_st_skd: 0
+    ns_st_skt: 0
+    ns_st_dskt: 0
+    ns_st_pc: 0
+    ns_st_dpc: 0
+    ns_st_pp: 0
+    ns_st_br: 0
+    ns_st_rt: 100
+    ns_st_ub: 0
+    ns_st_ki: 1200000
+    ns_st_pr: >-
+      Kenya Plane Crashes in Residential Area | 6 Dead After Nairobi Air
+      Ambulance Disaster
+    ns_st_sn: '*null'
+    ns_st_en: '*null'
+    ns_st_ep: '*null'
+    ns_st_ct: vc11
+    ns_st_ge: '*null'
+    ns_st_st: Indiatimes lifestyle Network
+    ns_st_ce: 1
+    ns_st_ia: 0
+    ns_st_ddt: '*null'
+    ns_st_tdt: '*null'
+    ns_st_ti: '*null'
+    c3: '*null'
+    c4: '*null'
+    c6: '*null'
+    c7: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+    c8: >-
+      Kenya Plane Crashes in Residential Area | 6 Dead After Nairobi Air
+      Ambulance Disaster
+    c9: ''
+    ns_st_tpr: ''
+    ns_st_tep: '*null'
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:36 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://connect.facebook.net/en_US/fbevents.js
+  query: null
+  filter: /fbevents.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:37 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter /fbevents.js
+  occurrances: 1
+- url: >-
+    https://connect.facebook.net/signals/config/345736496016245?v=2.9.225&r=stable&domain=www.indiatimes.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137
+  query:
+    v: 2.9.225
+    r: stable
+    domain: www.indiatimes.com
+    hme: 3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8
+    ex_m: >-
+      84,145,126,18,119,59,40,120,65,58,133,73,13,83,26,114,105,63,66,113,130,92,135,7,3,4,6,5,2,74,82,136,210,157,53,215,212,213,46,172,25,62,219,218,160,28,52,8,55,78,79,80,85,109,27,24,112,108,107,127,64,129,128,42,110,51,102,12,132,37,201,203,167,21,22,23,15,16,36,33,34,69,75,77,90,118,121,38,91,19,17,96,60,31,123,122,124,115,20,30,50,89,131,29,182,153,259,199,143,185,178,87,111,68,100,45,39,98,99,104,49,14,106,97,56,41,93,44,47,0,81,134,1,103,11,101,9,48,76,54,125,57,95,72,71,43,116,70,67,61,94,86,35,117,32,88,10,137
+  filter: '||connect.facebook.net/signals/$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:37 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter
+        ||connect.facebook.net/signals/$third-party
+  occurrances: 1
+- url: >-
+    https://connect.facebook.net/signals/config/853339751421540?v=2.9.225&r=stable&domain=www.indiatimes.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137%2C225%2C224%2C226%2C231%2C232%2C233%2C229%2C221%2C159%2C161%2C197%2C220%2C222%2C261%2C200%2C146%2C190%2C174%2C155%2C258%2C140%2C152%2C163%2C147%2C180%2C154%2C211%2C138%2C168%2C188
+  query:
+    v: 2.9.225
+    r: stable
+    domain: www.indiatimes.com
+    hme: 3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8
+    ex_m: >-
+      84,145,126,18,119,59,40,120,65,58,133,73,13,83,26,114,105,63,66,113,130,92,135,7,3,4,6,5,2,74,82,136,210,157,53,215,212,213,46,172,25,62,219,218,160,28,52,8,55,78,79,80,85,109,27,24,112,108,107,127,64,129,128,42,110,51,102,12,132,37,201,203,167,21,22,23,15,16,36,33,34,69,75,77,90,118,121,38,91,19,17,96,60,31,123,122,124,115,20,30,50,89,131,29,182,153,259,199,143,185,178,87,111,68,100,45,39,98,99,104,49,14,106,97,56,41,93,44,47,0,81,134,1,103,11,101,9,48,76,54,125,57,95,72,71,43,116,70,67,61,94,86,35,117,32,88,10,137,225,224,226,231,232,233,229,221,159,161,197,220,222,261,200,146,190,174,155,258,140,152,163,147,180,154,211,138,168,188
+  filter: '||connect.facebook.net/signals/$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:38 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter
+        ||connect.facebook.net/signals/$third-party
+  occurrances: 1
+- url: >-
+    https://connect.facebook.net/signals/config/303301150147552?v=2.9.225&r=stable&domain=www.indiatimes.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137%2C225%2C224%2C226%2C231%2C232%2C233%2C229%2C221%2C159%2C161%2C197%2C220%2C222%2C261%2C200%2C146%2C190%2C174%2C155%2C258%2C140%2C152%2C163%2C147%2C180%2C154%2C211%2C138%2C168%2C188%2C247%2C191%2C249%2C250%2C248%2C209%2C165
+  query:
+    v: 2.9.225
+    r: stable
+    domain: www.indiatimes.com
+    hme: 3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8
+    ex_m: >-
+      84,145,126,18,119,59,40,120,65,58,133,73,13,83,26,114,105,63,66,113,130,92,135,7,3,4,6,5,2,74,82,136,210,157,53,215,212,213,46,172,25,62,219,218,160,28,52,8,55,78,79,80,85,109,27,24,112,108,107,127,64,129,128,42,110,51,102,12,132,37,201,203,167,21,22,23,15,16,36,33,34,69,75,77,90,118,121,38,91,19,17,96,60,31,123,122,124,115,20,30,50,89,131,29,182,153,259,199,143,185,178,87,111,68,100,45,39,98,99,104,49,14,106,97,56,41,93,44,47,0,81,134,1,103,11,101,9,48,76,54,125,57,95,72,71,43,116,70,67,61,94,86,35,117,32,88,10,137,225,224,226,231,232,233,229,221,159,161,197,220,222,261,200,146,190,174,155,258,140,152,163,147,180,154,211,138,168,188,247,191,249,250,248,209,165
+  filter: '||connect.facebook.net/signals/$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:38 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter
+        ||connect.facebook.net/signals/$third-party
+  occurrances: 1
+- url: >-
+    https://www.facebook.com/tr/?id=345736496016245&ev=PageView&dl=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Fkenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html&rl=&if=false&ts=1755699997958&sw=800&sh=600&v=2.9.225&r=stable&ec=0&o=4126&fbp=fb.1.1755699997954.33060922426074473&cs_est=true&ler=empty&pmd[title]=Kenya%20Plane%20Crashes%20in%20Residential%20Area%20%7C%206%20Dead%20After%20Nairobi%20Air%20Ambulance%20Disaster&plt=422.69999998807907&it=1755699997735&coo=false&cdl=&exp=u2&rqm=GET
+  query:
+    id: 345736496016245
+    ev: PageView
+    dl: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+    rl: ''
+    if: false
+    ts: 1755699997958
+    sw: 800
+    sh: 600
+    v: 2.9.225
+    r: stable
+    ec: 0
+    o: 4126
+    fbp: fb.1.1755699997954.33060922426074473
+    cs_est: true
+    ler: empty
+    pmd[title]: >-
+      Kenya Plane Crashes in Residential Area | 6 Dead After Nairobi Air
+      Ambulance Disaster
+    plt: 422.69999998807907
+    it: 1755699997735
+    coo: false
+    cdl: ''
+    exp: u2
+    rqm: GET
+  filter: .facebook.com/tr/$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:38 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter .facebook.com/tr/$image
+  occurrances: 6
+- url: >-
+    https://www.facebook.com/privacy_sandbox/pixel/register/trigger/?id=345736496016245&ev=PageView&dl=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Fkenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html&rl=&if=false&ts=1755699997958&sw=800&sh=600&v=2.9.225&r=stable&ec=0&o=4126&fbp=fb.1.1755699997954.33060922426074473&cs_est=true&ler=empty&pmd[title]=Kenya%20Plane%20Crashes%20in%20Residential%20Area%20%7C%206%20Dead%20After%20Nairobi%20Air%20Ambulance%20Disaster&plt=422.69999998807907&it=1755699997735&coo=false&cdl=&exp=u2&rqm=FGET
+  query:
+    id: 345736496016245
+    ev: PageView
+    dl: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+    rl: ''
+    if: false
+    ts: 1755699997958
+    sw: 800
+    sh: 600
+    v: 2.9.225
+    r: stable
+    ec: 0
+    o: 4126
+    fbp: fb.1.1755699997954.33060922426074473
+    cs_est: true
+    ler: empty
+    pmd[title]: >-
+      Kenya Plane Crashes in Residential Area | 6 Dead After Nairobi Air
+      Ambulance Disaster
+    plt: 422.69999998807907
+    it: 1755699997735
+    coo: false
+    cdl: ''
+    exp: u2
+    rqm: FGET
+  filter: '&ev=PageView&'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:26:38 GMT
+  stack:
+    - fileName: >-
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+      source: >-
+        requested from
+        https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+        and matched with easyprivacy.txt filter &ev=PageView&
+  occurrances: 3

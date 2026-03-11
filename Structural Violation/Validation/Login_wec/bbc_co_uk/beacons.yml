@@ -1,0 +1,282 @@
+- url: https://sb.scorecardresearch.com/beacon.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:13:09 GMT
+  stack:
+    - fileName: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+      source: >-
+        requested from https://www.bbc.co.uk/news/articles/cdx0n7y29kdo and
+        matched with easyprivacy.txt filter ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: >-
+    https://static.files.bbci.co.uk/core/bundle-component-consent-banner.d0b3e57465802a714797.js
+  query: null
+  filter: '-consent-banner.'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:13:09 GMT
+  stack:
+    - fileName: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+      source: >-
+        requested from https://www.bbc.co.uk/news/articles/cdx0n7y29kdo and
+        matched with fanboy-annoyance.txt filter -consent-banner.
+  occurrances: 1
+- url: >-
+    https://static.files.bbci.co.uk/core/bundle-consent-banner.20de89163a20d5f7b2ac.js
+  query: null
+  filter: '-consent-banner.'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:13:09 GMT
+  stack:
+    - fileName: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+      source: >-
+        requested from https://www.bbc.co.uk/news/articles/cdx0n7y29kdo and
+        matched with fanboy-annoyance.txt filter -consent-banner.
+  occurrances: 1
+- url: https://uk-script.dotmetrics.net/door.js?d=www.bbc.co.uk&t=newspsbusiness
+  query:
+    d: www.bbc.co.uk
+    t: newspsbusiness
+  filter: '||dotmetrics.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:13:09 GMT
+  stack:
+    - fileName: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+      source: >-
+        requested from https://www.bbc.co.uk/news/articles/cdx0n7y29kdo and
+        matched with easyprivacy.txt filter ||dotmetrics.net^$third-party
+  occurrances: 1
+- url: https://static.chartbeat.com/js/chartbeat.js
+  query: null
+  filter: '||static.chartbeat.com/js/chartbeat.js$script,redirect=chartbeat.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:13:09 GMT
+  stack:
+    - fileName: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+      source: >-
+        requested from https://www.bbc.co.uk/news/articles/cdx0n7y29kdo and
+        matched with easyprivacy.txt filter
+        ||static.chartbeat.com/js/chartbeat.js$script,redirect=chartbeat.js
+  occurrances: 1
+- url: >-
+    https://mybbc-analytics.files.bbci.co.uk/reverb-client-js/smarttag-5.29.4.min.js
+  query: null
+  filter: '||mybbc-analytics.files.bbci.co.uk/reverb-client-js/smarttag-'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:13:09 GMT
+  stack:
+    - fileName: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+      source: >-
+        requested from https://www.bbc.co.uk/news/articles/cdx0n7y29kdo and
+        matched with easyprivacy.txt filter
+        ||mybbc-analytics.files.bbci.co.uk/reverb-client-js/smarttag-
+  occurrances: 1
+- url: >-
+    https://sb.scorecardresearch.com/b?c1=2&c2=17986528&cs_it=b1&cv=4.13.0%2B2504041036&ns__t=1755699189830&ns_c=UTF-8&cs_cfg=1001110&cs_ucfr=0&c7=https%3A%2F%2Fwww.bbc.co.uk%2Fnews%2Farticles%2Fcdx0n7y29kdo&c8=Donald%20Trump%20pressure%20extracts%20%24100bn%20Apple%20investment%20pledge%20-%20BBC%20News&c9=
+  query:
+    c1: 2
+    c2: 17986528
+    cs_it: b1
+    cv: 4.13.0+2504041036
+    ns__t: 1755699189830
+    ns_c: UTF-8
+    cs_cfg: 1001110
+    cs_ucfr: 0
+    c7: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+    c8: Donald Trump pressure extracts $100bn Apple investment pledge - BBC News
+    c9: ''
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:13:09 GMT
+  stack:
+    - fileName: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+      source: >-
+        requested from https://www.bbc.co.uk/news/articles/cdx0n7y29kdo and
+        matched with easyprivacy.txt filter ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: >-
+    https://a1.api.bbc.co.uk/hit.xiti?s=598285&idclient=85f76ba4-4df7-40f2-a08b-c92bc99175ba&ts=1755699189859&vtag=5.29.4&ptag=js&r=800x600x24x24&re=1680x927&hl=15x13x9&lng=en-GB&idp=1513092714306&jv=0&p=news.articles.cdx0n7y29kdo.page&s2=64&x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acdx0n7y29kdo]&x2=[responsive]&x3=[news]&x4=[en]&x5=[https%3A%2F%2Fwww.bbc.co.uk%2Fnews%2Farticles%2Fcdx0n7y29kdo]&x7=[article]&x8=[reverb-3.9.2]&x9=[Donald%20Trump%20pressure%20extracts%20%24100bn%20Apple%20investment%20pledge%20-%20BBC%20News]&x11=[2025-08-06T15%3A27%3A39.436Z]&x12=[2025-08-06T22%3A04%3A06.112Z]&x13=[Business~Apple~Companies~Second%2Bterm%2BTrump%2Btariff]&x14=[2f2db234-3c2d-40a4-b4ac-eea661faadd0~92bcfc9f-bff2-4f1a-b38e-182542106fb9~9f52c5bc-73a7-47c8-a6b5-e70eafbf6716~ca4a4a9f-ce11-461f-a801-03a40ccf0441]&content_type=article&language=en&library_version=reverb-3.9.2&a:s:experience_composition=long-form&experience_presentation=standard_two_column&experience_is_breaking=false&experience_resource_id=urn%3Abbc%3Aoptimo%3Aasset%3Acdx0n7y29kdo&comments_enabled=false&uploader_format=false&experience_global_nav_type=Public%20Service%20Default&experience_global_nav_count=12&experience_global_platform=webcore&user_colour_scheme=dark&app_name=news&app_type=responsive&ref=
+  query:
+    s: 598285
+    idclient: 85f76ba4-4df7-40f2-a08b-c92bc99175ba
+    ts: 1755699189859
+    vtag: 5.29.4
+    ptag: js
+    r: 800x600x24x24
+    re: 1680x927
+    hl: 15x13x9
+    lng: en-GB
+    idp: 1513092714306
+    jv: 0
+    p: news.articles.cdx0n7y29kdo.page
+    s2: 64
+    x1: '[urn:bbc:optimo:asset:cdx0n7y29kdo]'
+    x2: '[responsive]'
+    x3: '[news]'
+    x4: '[en]'
+    x5: '[https://www.bbc.co.uk/news/articles/cdx0n7y29kdo]'
+    x7: '[article]'
+    x8: '[reverb-3.9.2]'
+    x9: '[Donald Trump pressure extracts $100bn Apple investment pledge - BBC News]'
+    x11: '[2025-08-06T15:27:39.436Z]'
+    x12: '[2025-08-06T22:04:06.112Z]'
+    x13: '[Business~Apple~Companies~Second+term+Trump+tariff]'
+    x14: >-
+      [2f2db234-3c2d-40a4-b4ac-eea661faadd0~92bcfc9f-bff2-4f1a-b38e-182542106fb9~9f52c5bc-73a7-47c8-a6b5-e70eafbf6716~ca4a4a9f-ce11-461f-a801-03a40ccf0441]
+    content_type: article
+    language: en
+    library_version: reverb-3.9.2
+    a:s:experience_composition: long-form
+    experience_presentation: standard_two_column
+    experience_is_breaking: false
+    experience_resource_id: urn:bbc:optimo:asset:cdx0n7y29kdo
+    comments_enabled: false
+    uploader_format: false
+    experience_global_nav_type: Public Service Default
+    experience_global_nav_count: 12
+    experience_global_platform: webcore
+    user_colour_scheme: dark
+    app_name: news
+    app_type: responsive
+    ref: ''
+  filter: '||a1.api.bbc.co.uk^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:13:09 GMT
+  stack:
+    - fileName: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+      source: >-
+        requested from https://www.bbc.co.uk/news/articles/cdx0n7y29kdo and
+        matched with easyprivacy.txt filter ||a1.api.bbc.co.uk^
+  occurrances: 7
+- url: >-
+    https://uk-script.dotmetrics.net/hit.gif?id=11854&url=https%3A%2F%2Fwww.bbc.co.uk%2Fnews%2Farticles%2Fcdx0n7y29kdo&dom=www.bbc.co.uk&r=1755699190102&pvs=1&ecid=01a7c70c-5544-4a5b-b8e0-cdc6828b09ff&dc=10bf8059-b4c7-4697-9207-a33977185679&c=true&tzOffset=-60&doorUrl=http%3a%2f%2fuk-script.dotmetrics.net%2fdoor.js%3fd%3dwww.bbc.co.uk%26t%3dnewspsbusiness&dfph=&ver=345
+  query:
+    id: 11854
+    url: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+    dom: www.bbc.co.uk
+    r: 1755699190102
+    pvs: 1
+    ecid: 01a7c70c-5544-4a5b-b8e0-cdc6828b09ff
+    dc: 10bf8059-b4c7-4697-9207-a33977185679
+    c: true
+    tzOffset: -60
+    doorUrl: http://uk-script.dotmetrics.net/door.js?d=www.bbc.co.uk&t=newspsbusiness
+    dfph: ''
+    ver: 345
+  filter: '||dotmetrics.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:13:10 GMT
+  stack:
+    - fileName: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+      source: >-
+        requested from https://www.bbc.co.uk/news/articles/cdx0n7y29kdo and
+        matched with easyprivacy.txt filter ||dotmetrics.net^$third-party
+  occurrances: 1
+- url: >-
+    https://rm-script.dotmetrics.net/hit.gif?id=11854&url=https%3A%2F%2Fwww.bbc.co.uk%2Fnews%2Farticles%2Fcdx0n7y29kdo&dom=www.bbc.co.uk&r=1755699190102&pvs=1&pvid=01a7c70c-5544-4a5b-b8e0-cdc6828b09ff&c=true&tzOffset=-60
+  query:
+    id: 11854
+    url: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+    dom: www.bbc.co.uk
+    r: 1755699190102
+    pvs: 1
+    pvid: 01a7c70c-5544-4a5b-b8e0-cdc6828b09ff
+    c: true
+    tzOffset: -60
+  filter: '||dotmetrics.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:13:10 GMT
+  stack:
+    - fileName: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+      source: >-
+        requested from https://www.bbc.co.uk/news/articles/cdx0n7y29kdo and
+        matched with easyprivacy.txt filter ||dotmetrics.net^$third-party
+  occurrances: 1
+- url: >-
+    https://ping.chartbeat.net/ping?h=bbc.co.uk&p=%2Fnews%2Farticles%2Fcdx0n7y29kdo&u=D_m6UiBgTGZVB7Utav&d=bbc.co.uk&g=50924&g0=News%2C%20News%20-%20ART%2C%20News%20-%20BBC%20News%2C%20News%20-%20BBC%20News%20Content%20-%20Money%2C%20Technology%2C%20Data%20Story%20Teams%2C%20News%20-%20BBC%20News%20Network%2C%20News%20-%20BBC%20News%20Money%20%26%20Work%20Story%20Team%2C%20News%20-%20BBC%20News%20Content&g1=Natalie%20Sherman&g4=New%20Article&n=1&f=00001&c=0&x=0&m=0&y=6701&o=1680&w=927&j=45&R=1&W=0&I=0&E=0&e=0&r=&PA=https%3A%2F%2Fwww.bbc.co.uk%2Fnews%2Farticles%2Fcdx0n7y29kdo&b=2573&t=BlCzItCn0TiCaLckBdcv_qkMEfK&V=150&i=Donald%20Trump%20pressure%20extracts%20%24100bn%20Apple%20investment%20pledge&tz=-60&sn=1&sv=DHn9EyBnS1kkC22GW_2s85XDEU8nk&sr=external&sd=1&im=063b0ffa&_
+  query:
+    h: bbc.co.uk
+    p: /news/articles/cdx0n7y29kdo
+    u: D_m6UiBgTGZVB7Utav
+    d: bbc.co.uk
+    g: 50924
+    g0: >-
+      News, News - ART, News - BBC News, News - BBC News Content - Money,
+      Technology, Data Story Teams, News - BBC News Network, News - BBC News
+      Money & Work Story Team, News - BBC News Content
+    g1: Natalie Sherman
+    g4: New Article
+    'n': 1
+    f: '00001'
+    c: 0
+    x: 0
+    m: 0
+    'y': 6701
+    o: 1680
+    w: 927
+    j: 45
+    R: 1
+    W: 0
+    I: 0
+    E: 0
+    e: 0
+    r: ''
+    PA: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+    b: 2573
+    t: BlCzItCn0TiCaLckBdcv_qkMEfK
+    V: 150
+    i: Donald Trump pressure extracts $100bn Apple investment pledge
+    tz: -60
+    sn: 1
+    sv: DHn9EyBnS1kkC22GW_2s85XDEU8nk
+    sr: external
+    sd: 1
+    im: 063b0ffa
+    _: null
+  filter: /ping?h=
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:13:10 GMT
+  stack:
+    - fileName: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+      source: >-
+        requested from https://www.bbc.co.uk/news/articles/cdx0n7y29kdo and
+        matched with easyprivacy.txt filter /ping?h=
+  occurrances: 1
+- url: https://uk-script.dotmetrics.net/Scripts/script.js?v=345
+  query:
+    v: 345
+  filter: '||dotmetrics.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:13:10 GMT
+  stack:
+    - fileName: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+      source: >-
+        requested from https://www.bbc.co.uk/news/articles/cdx0n7y29kdo and
+        matched with easyprivacy.txt filter ||dotmetrics.net^$third-party
+  occurrances: 1
+- url: >-
+    https://uk-script.dotmetrics.net/SiteEvent.dotmetrics?r=1755699190402&v=eyJpZCI6MTE4NTQsImZsIjp0cnVlLCJkb20iOiJ3d3cuYmJjLmNvLnVrIiwibHNvIjpudWxsLCJ1cmwiOiJodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9jZHgwbjd5MjlrZG8iLCJydXJsIjoiIiwiZWNpZCI6IjAxYTdjNzBjLTU1NDQtNGE1Yi1iOGUwLWNkYzY4MjhiMDlmZiIsImRjIjoiMTBiZjgwNTktYjRjNy00Njk3LTkyMDctYTMzOTc3MTg1Njc5IiwidmVyIjozNDUsImRmcGgiOiIiLCJ0ek9mZnNldCI6LTYwLCJvc3MiOnRydWUsIm9zZXMiOnRydWV9
+  query:
+    r: 1755699190402
+    v: >-
+      eyJpZCI6MTE4NTQsImZsIjp0cnVlLCJkb20iOiJ3d3cuYmJjLmNvLnVrIiwibHNvIjpudWxsLCJ1cmwiOiJodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9jZHgwbjd5MjlrZG8iLCJydXJsIjoiIiwiZWNpZCI6IjAxYTdjNzBjLTU1NDQtNGE1Yi1iOGUwLWNkYzY4MjhiMDlmZiIsImRjIjoiMTBiZjgwNTktYjRjNy00Njk3LTkyMDctYTMzOTc3MTg1Njc5IiwidmVyIjozNDUsImRmcGgiOiIiLCJ0ek9mZnNldCI6LTYwLCJvc3MiOnRydWUsIm9zZXMiOnRydWV9
+  filter: '||dotmetrics.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:13:10 GMT
+  stack:
+    - fileName: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+      source: >-
+        requested from https://www.bbc.co.uk/news/articles/cdx0n7y29kdo and
+        matched with easyprivacy.txt filter ||dotmetrics.net^$third-party
+  occurrances: 1
+- url: https://uk-script.dotmetrics.net/BeaconEvent.dotmetrics
+  query: null
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:13:13 GMT
+  stack:
+    - fileName: https://www.bbc.co.uk/news/articles/cdx0n7y29kdo
+      source: >-
+        requested from https://www.bbc.co.uk/news/articles/cdx0n7y29kdo and
+        matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1

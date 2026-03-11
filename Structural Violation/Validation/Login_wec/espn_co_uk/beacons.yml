@@ -1,0 +1,214 @@
+- url: https://cdn.cookielaw.org/scripttemplates/202407.2.0/otBannerSdk.js
+  query: null
+  filter: /otBannerSdk.js
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:22:01 GMT
+  stack:
+    - fileName: https://www.espn.co.uk/video/clip/_/id/45954573
+      source: >-
+        requested from https://www.espn.co.uk/video/clip/_/id/45954573 and
+        matched with fanboy-annoyance.txt filter /otBannerSdk.js
+  occurrances: 1
+- url: >-
+    https://dcf.espn.com/privacy/v1/b/b.rnc?n=0&c=2750&i=4g630o&p=prod&s=364&d=8EZ7InZlcnNpb24iOiIxLjAuMCIsImdhdGV3YXkiOiIyLjMuNzU2IiwiY2xpZW50SWQiOjI3NTAsInB1Ymxpc2hQYXRoIjoicHJvZCIsImluc3RhbmNlJwDwFCI0ZzYzMG8iLCJwYWNrZXQiOjAsIm1vZGUiOiJlbmZvcmNlVwDwKG9va2llcyI6e30sImVudmlyb25tZW50IjoiRVNQTiBFZGl0aW9ucyBHRFBSIElBQiIsImRvY3UkAPATUmVmZXJyZXIiOiIiLCJyZXF1ZXN0cyI6W3siZGVzdGluYTsAAh4AMHR5cHkA8A9iaWxsaW5nIiwic3RhcnQiOjE3NTU2OTk3MjI0MzWCAKBkIjotMSwic291oQABWgBic3RhdHVzSABgcmVhc29uZQDUXSwiZGF0YVBhdHRlchIAwmxpc3QiOltdLCJpZF0AwDY5OTcyMjQzNX1dfQ
+  query:
+    'n': 0
+    c: 2750
+    i: 4g630o
+    p: prod
+    s: 364
+    d: >-
+      8EZ7InZlcnNpb24iOiIxLjAuMCIsImdhdGV3YXkiOiIyLjMuNzU2IiwiY2xpZW50SWQiOjI3NTAsInB1Ymxpc2hQYXRoIjoicHJvZCIsImluc3RhbmNlJwDwFCI0ZzYzMG8iLCJwYWNrZXQiOjAsIm1vZGUiOiJlbmZvcmNlVwDwKG9va2llcyI6e30sImVudmlyb25tZW50IjoiRVNQTiBFZGl0aW9ucyBHRFBSIElBQiIsImRvY3UkAPATUmVmZXJyZXIiOiIiLCJyZXF1ZXN0cyI6W3siZGVzdGluYTsAAh4AMHR5cHkA8A9iaWxsaW5nIiwic3RhcnQiOjE3NTU2OTk3MjI0MzWCAKBkIjotMSwic291oQABWgBic3RhdHVzSABgcmVhc29uZQDUXSwiZGF0YVBhdHRlchIAwmxpc3QiOltdLCJpZF0AwDY5OTcyMjQzNX1dfQ
+  filter: '||dcf.espn.com/privacy/'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:22:02 GMT
+  stack:
+    - fileName: https://www.espn.co.uk/video/clip/_/id/45954573
+      source: >-
+        requested from https://www.espn.co.uk/video/clip/_/id/45954573 and
+        matched with easyprivacy.txt filter ||dcf.espn.com/privacy/
+  occurrances: 3
+- url: >-
+    https://sinfo.dtcidev.co/b/ss/wdgespdcfespncomdev/0?c9=banner%20impression&events=event199&vid=1755699725345244
+  query:
+    c9: banner impression
+    events: event199
+    vid: 1755699725345244
+  filter: '||sinfo.dtcidev.co^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:22:05 GMT
+  stack:
+    - fileName: https://www.espn.co.uk/video/clip/_/id/45954573
+      source: >-
+        requested from https://www.espn.co.uk/video/clip/_/id/45954573 and
+        matched with easyprivacy.txt filter ||sinfo.dtcidev.co^
+  occurrances: 1
+- url: >-
+    https://disney.demdex.net/id?d_visid_ver=5.5.0&d_fieldgroup=MC&d_rtbd=json&d_ver=2&d_verify=1&d_orgid=EE0201AC512D2BE80A490D4C%40AdobeOrg&d_nsid=0&d_coppa=true&ts=1755699725439
+  query:
+    d_visid_ver: 5.5.0
+    d_fieldgroup: MC
+    d_rtbd: json
+    d_ver: 2
+    d_verify: 1
+    d_orgid: EE0201AC512D2BE80A490D4C@AdobeOrg
+    d_nsid: 0
+    d_coppa: true
+    ts: 1755699725439
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:22:05 GMT
+  stack:
+    - fileName: https://www.espn.co.uk/video/clip/_/id/45954573
+      source: >-
+        requested from https://www.espn.co.uk/video/clip/_/id/45954573 and
+        matched with easyprivacy.txt filter ||demdex.net^
+  occurrances: 1
+- url: >-
+    https://dcf.espn.com/privacy/v1/c/b.rnc?n=0&c=2750&i=8k4p9n&p=prod&s=350&d=9Cd7InZlcnNpb24iOiIxLjAuMCIsImdhdGV3YXkiOiIyLjMuNzU2IiwiY2xpZW50SWQiOjI3NTAQAPAcTmFtZSI6IlRXREMtRFRDSSIsInB1Ymxpc2hQYXRoIjoicHJvZCIsIm1vZCgAkHdoaXRlbGlzdFEA8Bdvb2tpZXMiOnt9LCJkdCI6MTc1NTY5OTcyNTQwNywic2V0dGluZyEAAD8A8DZhbCI6ImVudGVycHJpc2UiLCJlbnZpcm9ubWVudCI6IkVTUE4gRWRpdGlvbnMgR0RQUiBJQUIiLCJkZWZhdWx0cyI6eyKoAMFfVmVuZG9yX0NvbnM7AJAwfX0sImV2ZW4kACJbewsAQSI6ImOhAGBDaGFuZ2XEAPAAQWRvYmUgQW5hbHl0aWNzMAEAXwALugDgNiwiaXNUYWciOjF9XX0
+  query:
+    'n': 0
+    c: 2750
+    i: 8k4p9n
+    p: prod
+    s: 350
+    d: >-
+      9Cd7InZlcnNpb24iOiIxLjAuMCIsImdhdGV3YXkiOiIyLjMuNzU2IiwiY2xpZW50SWQiOjI3NTAQAPAcTmFtZSI6IlRXREMtRFRDSSIsInB1Ymxpc2hQYXRoIjoicHJvZCIsIm1vZCgAkHdoaXRlbGlzdFEA8Bdvb2tpZXMiOnt9LCJkdCI6MTc1NTY5OTcyNTQwNywic2V0dGluZyEAAD8A8DZhbCI6ImVudGVycHJpc2UiLCJlbnZpcm9ubWVudCI6IkVTUE4gRWRpdGlvbnMgR0RQUiBJQUIiLCJkZWZhdWx0cyI6eyKoAMFfVmVuZG9yX0NvbnM7AJAwfX0sImV2ZW4kACJbewsAQSI6ImOhAGBDaGFuZ2XEAPAAQWRvYmUgQW5hbHl0aWNzMAEAXwALugDgNiwiaXNUYWciOjF9XX0
+  filter: '||dcf.espn.com/privacy/'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:22:05 GMT
+  stack:
+    - fileName: https://www.espn.co.uk/video/clip/_/id/45954573
+      source: >-
+        requested from https://www.espn.co.uk/video/clip/_/id/45954573 and
+        matched with easyprivacy.txt filter ||dcf.espn.com/privacy/
+  occurrances: 1
+- url: https://fundingchoicesmessages.google.com/i/21783347309?ers=3
+  query:
+    ers: 3
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:22:05 GMT
+  stack:
+    - fileName: https://www.espn.co.uk/video/clip/_/id/45954573
+      source: >-
+        requested from https://www.espn.co.uk/video/clip/_/id/45954573 and
+        matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: >-
+    https://sw88.espn.com/id?d_visid_ver=5.5.0&d_fieldgroup=A&mcorgid=EE0201AC512D2BE80A490D4C%40AdobeOrg&mid=89404862780810792803644342475799043641&d_coppa=true&ts=1755699725581
+  query:
+    d_visid_ver: 5.5.0
+    d_fieldgroup: A
+    mcorgid: EE0201AC512D2BE80A490D4C@AdobeOrg
+    mid: 8.940486278081079e+37
+    d_coppa: true
+    ts: 1755699725581
+  filter: '||sw88.espn.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:22:05 GMT
+  stack:
+    - fileName: https://www.espn.co.uk/video/clip/_/id/45954573
+      source: >-
+        requested from https://www.espn.co.uk/video/clip/_/id/45954573 and
+        matched with easyprivacy.txt filter ||sw88.espn.com^
+  occurrances: 1
+- url: >-
+    https://sw88.espn.com/b/ss/wdgespcom,wdgespge/1/JS-2.27.0/s48142007719603?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2015%3A22%3A5%203%20-60&mid=89404862780810792803644342475799043641&aamlh=6&ce=UTF-8&ns=espn&pageName=espnuk%3Avideo%3Aclip&g=https%3A%2F%2Fwww.espn.co.uk%2Fvideo%2Fclip%2F_%2Fid%2F45954573&c.&accessmethod=no&ad_blocker=no&affiliate_name=not%20authenticated&adsanalyticsblocked=no&auto_start=yes&betaccountlinked=no&content_type=video&country=gb&dssid=80acd906-b9ec-4c3f-8bfd-14ac88f5c994%2C0ae60910-7dd1-11f0-9277-b2b4085d7694&dsdeviceid=80acd906-b9ec-4c3f-8bfd-14ac88f5c994&dssessionid=0ae60910-7dd1-11f0-9277-b2b4085d7694&edition=en-gb&entitlements=no%20entitlements&hasfantasy=no&has_favorites=no&has_notifications=no&hidebetting=false&language=en_gb&league=nfl&leaguemanager=no&login_status=anonymous&orientation=desktop&page_infrastructure=fitt&page_name=espnuk%3Avideo%3Aclip&page_url=https%3A%2F%2Fwww.espn.co.uk%2Fvideo%2Fclip%2F_%2Fid%2F45954573&paywallshown=no&privacystate=ESPN%20Editions%20GDPR%20IAB%3AOptOut&section1=video&site=espnuk&sport=nfl&swid=nochoice&unid=nochoice&userab_cookie=acbcd466cfe22f7e5e573d7d1cff60fa%7Ead_espn-403%2Atest-a-1674%2Cespn_app_homefeed_31_app-389%2Ahfa-a-1625%2Cespn_my_news_design_a-87%2Amy_news_variation1-308%2Cespn_onefeed_my_news-406%2Aplethora-a-1691%2Cespn_watch_for_you-409%2Awatch-fy-hb-1713%2Cespn_watch_for_you_web-392%2Awatch-fy-a-1642%2Cespn_watch_rfy_latest-410%2Awatch-fy-d-1714%2Cweb_index1_hlstack-117%2Agolf_stackb-414%2Cweb_index1_pres-99%2Aenhanced-346&tveauthenticated=no&ssotveauthenticated=no&isptveauthenticated=no&isWholesaleUser=no&isMVPDWholesaleUser=no&wholesaleUserProvider=no%20provider&.c&server=espnuk&aamb=6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=EE0201AC512D2BE80A490D4C%40AdobeOrg&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 15:22:5 3 -60
+    mid: 8.940486278081079e+37
+    aamlh: 6
+    ce: UTF-8
+    ns: espn
+    pageName: espnuk:video:clip
+    g: https://www.espn.co.uk/video/clip/_/id/45954573
+    c.: null
+    accessmethod: 'no'
+    ad_blocker: 'no'
+    affiliate_name: not authenticated
+    adsanalyticsblocked: 'no'
+    auto_start: 'yes'
+    betaccountlinked: 'no'
+    content_type: video
+    country: gb
+    dssid: 80acd906-b9ec-4c3f-8bfd-14ac88f5c994,0ae60910-7dd1-11f0-9277-b2b4085d7694
+    dsdeviceid: 80acd906-b9ec-4c3f-8bfd-14ac88f5c994
+    dssessionid: 0ae60910-7dd1-11f0-9277-b2b4085d7694
+    edition: en-gb
+    entitlements: no entitlements
+    hasfantasy: 'no'
+    has_favorites: 'no'
+    has_notifications: 'no'
+    hidebetting: false
+    language: en_gb
+    league: nfl
+    leaguemanager: 'no'
+    login_status: anonymous
+    orientation: desktop
+    page_infrastructure: fitt
+    page_name: espnuk:video:clip
+    page_url: https://www.espn.co.uk/video/clip/_/id/45954573
+    paywallshown: 'no'
+    privacystate: ESPN Editions GDPR IAB:OptOut
+    section1: video
+    site: espnuk
+    sport: nfl
+    swid: nochoice
+    unid: nochoice
+    userab_cookie: >-
+      acbcd466cfe22f7e5e573d7d1cff60fa~ad_espn-403*test-a-1674,espn_app_homefeed_31_app-389*hfa-a-1625,espn_my_news_design_a-87*my_news_variation1-308,espn_onefeed_my_news-406*plethora-a-1691,espn_watch_for_you-409*watch-fy-hb-1713,espn_watch_for_you_web-392*watch-fy-a-1642,espn_watch_rfy_latest-410*watch-fy-d-1714,web_index1_hlstack-117*golf_stackb-414,web_index1_pres-99*enhanced-346
+    tveauthenticated: 'no'
+    ssotveauthenticated: 'no'
+    isptveauthenticated: 'no'
+    isWholesaleUser: 'no'
+    isMVPDWholesaleUser: 'no'
+    wholesaleUserProvider: no provider
+    .c: null
+    server: espnuk
+    aamb: 6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: EE0201AC512D2BE80A490D4C@AdobeOrg
+    AQE: 1
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:22:05 GMT
+  stack:
+    - fileName: https://www.espn.co.uk/video/clip/_/id/45954573
+      source: >-
+        requested from https://www.espn.co.uk/video/clip/_/id/45954573 and
+        matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: https://espn.hb-api.omtrdc.net/api/v1/sessions
+  query: null
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:22:06 GMT
+  stack:
+    - fileName: https://www.espn.co.uk/video/clip/_/id/45954573
+      source: >-
+        requested from https://www.espn.co.uk/video/clip/_/id/45954573 and
+        matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://espn.hb-api.omtrdc.net/api/v1/sessions/37c711f60798ee64911838c1869145d5122462cdae1aa364ead161940f9fa1a4/events
+  query: null
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:22:08 GMT
+  stack:
+    - fileName: https://www.espn.co.uk/video/clip/_/id/45954573
+      source: >-
+        requested from https://www.espn.co.uk/video/clip/_/id/45954573 and
+        matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1

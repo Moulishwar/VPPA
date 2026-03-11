@@ -1,0 +1,959 @@
+- name: optimizelyDomainTestCookie
+  domain: seattletimes.com
+  path: /
+  value: '0.8432713631524139'
+  expires: 2026-02-16T15:22:32.000Z
+  log:
+    stack:
+      - columnNumber: 134247
+        lineNumber: 2
+        fileName: https://cdn.optimizely.com/js/25075460524.js
+        functionName: n.setCookie
+        source: '    at n.setCookie (https://cdn.optimizely.com/js/25075460524.js:2:134247)'
+      - columnNumber: 198258
+        lineNumber: 2
+        fileName: https://cdn.optimizely.com/js/25075460524.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.optimizely.com/js/25075460524.js:2:198258)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  expiresDays: 180
+  session: false
+  firstPartyStorage: false
+- name: 2907_u
+  domain: newsroom.bi
+  path: /
+  value: 01d2da05-2885-44c6-af5b-65d351f4a07d
+  expires: 2026-02-16T15:22:32.000Z
+  log:
+    stack:
+      - fileName: https://events.newsroom.bi/ingest.php
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://events.newsroom.bi/ingest.php
+    type: Cookie.HTTP
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  expiresDays: 180
+  session: false
+  firstPartyStorage: false
+- name: 2907_lv
+  domain: newsroom.bi
+  path: /
+  value: 'null'
+  expires: 2025-09-19T15:22:32.000Z
+  log:
+    stack:
+      - fileName: https://events.newsroom.bi/ingest.php
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://events.newsroom.bi/ingest.php
+    type: Cookie.HTTP
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  expiresDays: 30
+  session: false
+  firstPartyStorage: false
+- name: 2907_ut
+  domain: newsroom.bi
+  path: /
+  value: '0'
+  expires: 2025-09-19T15:22:32.000Z
+  log:
+    stack:
+      - fileName: https://events.newsroom.bi/ingest.php
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://events.newsroom.bi/ingest.php
+    type: Cookie.HTTP
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  expiresDays: 30
+  session: false
+  firstPartyStorage: false
+- name: _chartbeat4
+  domain: seattletimes.com
+  path: /
+  value: t=BwaM7-BNyPyxDw42NpP-osEB4njwu&E=0&x=2940&c=0.06&y=4204&w=927
+  expires: 2025-08-20T15:23:38.000Z
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _ga_3BBN1BHX44
+  value: GS2.1.s1755703352$o1$g0$t1755703357$j55$l0$h548629767
+  domain: seattletimes.com
+  path: /
+  expires: 1790263357.694167
+  size: 67
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:22:37.694Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 504
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-3BBN1BHX44&cx=c&gtm=45He58i1v6707840za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-3BBN1BHX44&cx=c&gtm=45He58i1v6707840za200:504:273)'
+      - columnNumber: 239
+        lineNumber: 506
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-3BBN1BHX44&cx=c&gtm=45He58i1v6707840za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-3BBN1BHX44&cx=c&gtm=45He58i1v6707840za200:506:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  firstPartyStorage: false
+- name: _matherSegments
+  value: MATHER_U2I_PAYWALL3_20230907%2CMATHER_PW_GROUPC_20250421
+  domain: seattletimes.com
+  path: /
+  expires: 1790263352.254535
+  size: 71
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:22:32.254Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 114848
+        lineNumber: 2
+        fileName: https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693
+        functionName: Object.cookie
+        source: '    at Object.cookie (https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693:2:114848)'
+      - columnNumber: 74978
+        lineNumber: 2
+        fileName: https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693
+        functionName: Object.setCookieValue
+        source: '    at Object.setCookieValue (https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693:2:74978)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  firstPartyStorage: false
+- name: _matheriSegs
+  value: MATHER_U2I_PAYWALL3_20230907%2CMATHER_PW_GROUPC_20250421
+  domain: seattletimes.com
+  path: /
+  expires: 1790263352.254169
+  size: 68
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:22:32.254Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 114848
+        lineNumber: 2
+        fileName: https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693
+        functionName: Object.cookie
+        source: '    at Object.cookie (https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693:2:114848)'
+      - columnNumber: 74978
+        lineNumber: 2
+        fileName: https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693
+        functionName: Object.setCookieValue
+        source: '    at Object.setCookieValue (https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693:2:74978)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  firstPartyStorage: false
+- name: _sp_id.e46f
+  value: 97250347-d87d-49e2-9dec-9541bc29ecb7.1755703352.1.1755703352.1755703352
+  domain: seattletimes.com
+  path: /
+  expires: 1790263352.247078
+  size: 82
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:22:32.247Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 114848
+        lineNumber: 2
+        fileName: https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693
+        functionName: Object.cookie
+        source: '    at Object.cookie (https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693:2:114848)'
+      - columnNumber: 64408
+        lineNumber: 2
+        fileName: https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693
+        functionName: Xe
+        source: '    at Xe (https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693:2:64408)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.1368088518.1755703352
+  domain: seattletimes.com
+  path: /
+  expires: 1790263352.140549
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:22:32.140Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 504
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-3BBN1BHX44&cx=c&gtm=45He58i1v6707840za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-3BBN1BHX44&cx=c&gtm=45He58i1v6707840za200:504:273)'
+      - columnNumber: 239
+        lineNumber: 506
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-3BBN1BHX44&cx=c&gtm=45He58i1v6707840za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-3BBN1BHX44&cx=c&gtm=45He58i1v6707840za200:506:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  firstPartyStorage: false
+- name: _cb
+  value: B6nOMMDlKxbOCuWdgC
+  domain: seattletimes.com
+  path: /
+  expires: 1789831354
+  size: 21
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:22:34.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  firstPartyStorage: false
+- name: _chartbeat2
+  value: .1755703354192.1755703354192.1.Bl4kvrBXZhfcC3uSGPDpedWmMyaQ8.1
+  domain: seattletimes.com
+  path: /
+  expires: 1789831354
+  size: 73
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:22:34.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  firstPartyStorage: false
+- name: ConsentPreferences
+  value: datestamp%3D20250820152231%26groups%3DP%3A1%2CT%3A1%2CSM%3A1
+  domain: seattletimes.com
+  path: /
+  expires: 1787270399
+  size: 78
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T23:59:59.000Z
+  expiresDays: 365.36
+  log:
+    stack:
+      - columnNumber: 18612
+        lineNumber: 2
+        fileName: >-
+          https://www.seattletimes.com/wp-content/themes/st_refresh/js/site-wide/dist/st-sitewide-bundle.js?ver=1755541857
+        functionName: S
+        source: '    at S (https://www.seattletimes.com/wp-content/themes/st_refresh/js/site-wide/dist/st-sitewide-bundle.js?ver=1755541857:2:18612)'
+      - columnNumber: 18933
+        lineNumber: 2
+        fileName: >-
+          https://www.seattletimes.com/wp-content/themes/st_refresh/js/site-wide/dist/st-sitewide-bundle.js?ver=1755541857
+        functionName: O
+        source: '    at O (https://www.seattletimes.com/wp-content/themes/st_refresh/js/site-wide/dist/st-sitewide-bundle.js?ver=1755541857:2:18933)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  firstPartyStorage: false
+- name: usprivacy
+  value: 1YNN
+  domain: www.seattletimes.com
+  path: /
+  expires: 1787270399
+  size: 13
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T23:59:59.000Z
+  expiresDays: 365.36
+  log:
+    stack:
+      - columnNumber: 18612
+        lineNumber: 2
+        fileName: >-
+          https://www.seattletimes.com/wp-content/themes/st_refresh/js/site-wide/dist/st-sitewide-bundle.js?ver=1755541857
+        functionName: S
+        source: '    at S (https://www.seattletimes.com/wp-content/themes/st_refresh/js/site-wide/dist/st-sitewide-bundle.js?ver=1755541857:2:18612)'
+      - columnNumber: 18706
+        lineNumber: 2
+        fileName: >-
+          https://www.seattletimes.com/wp-content/themes/st_refresh/js/site-wide/dist/st-sitewide-bundle.js?ver=1755541857
+        functionName: E
+        source: '    at E (https://www.seattletimes.com/wp-content/themes/st_refresh/js/site-wide/dist/st-sitewide-bundle.js?ver=1755541857:2:18706)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  firstPartyStorage: false
+- name: ___nrbic
+  value: >-
+    %7B%22isNewUser%22%3Atrue%2C%22previousVisit%22%3A1755703351%2C%22lastBeat%22%3A1755703351%2C%22currentVisitStarted%22%3A1755703351%2C%22sessionId%22%3A%2271bb5c26-3a44-4c94-945e-c44935eeef52%22%2C%22sessionVars%22%3A%5B%5D%2C%22visitedInThisSession%22%3Atrue%2C%22pagesViewed%22%3A1%2C%22landingPage%22%3A%22https%3A//www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/%22%2C%22referrer%22%3A%22%22%2C%22lpti%22%3A%222024-12-02T11%3A00%3A00-08%3A00%22%7D
+  domain: seattletimes.com
+  path: /
+  expires: 1771258953
+  size: 505
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T16:22:33.000Z
+  expiresDays: 180.04
+  log:
+    stack:
+      - columnNumber: 35227
+        lineNumber: 2
+        fileName: https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907
+        source: '    at https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907:2:35227'
+      - columnNumber: 35199
+        lineNumber: 2
+        fileName: https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907
+        functionName: tt
+        source: '    at tt (https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907:2:35199)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  firstPartyStorage: false
+- name: ___nrbi
+  value: >-
+    %7B%22firstVisit%22%3A1755703351%2C%22userId%22%3A%2201d2da05-2885-44c6-af5b-65d351f4a07d%22%2C%22userVars%22%3A%5B%5D%2C%22futurePreviousVisit%22%3A1755703351%2C%22timesVisited%22%3A1%7D
+  domain: seattletimes.com
+  path: /
+  expires: 1771258953
+  size: 194
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T16:22:33.000Z
+  expiresDays: 180.04
+  log:
+    stack:
+      - columnNumber: 35227
+        lineNumber: 2
+        fileName: https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907
+        source: '    at https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907:2:35227'
+      - columnNumber: 35199
+        lineNumber: 2
+        fileName: https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907
+        functionName: tt
+        source: '    at tt (https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907:2:35199)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  firstPartyStorage: false
+- name: compass_uid
+  value: 01d2da05-2885-44c6-af5b-65d351f4a07d
+  domain: seattletimes.com
+  path: /
+  expires: 1771258953
+  size: 47
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T16:22:33.000Z
+  expiresDays: 180.04
+  log:
+    stack:
+      - columnNumber: 35227
+        lineNumber: 2
+        fileName: https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907
+        source: '    at https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907:2:35227'
+      - columnNumber: 35199
+        lineNumber: 2
+        fileName: https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907
+        functionName: tt
+        source: '    at tt (https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907:2:35199)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  firstPartyStorage: false
+- name: _pn
+  value: >-
+    eyJzdWIiOnsidWRyIjowLCJpZCI6ImFvaGh4VXBKbmQ3SUtaT2prN1M4YXBIeE40YUtBUGxUIiwic3MiOjB9LCJsdWEiOjE3NTU3MDMzNTMzMjJ9
+  domain: seattletimes.com
+  path: /
+  expires: 1771255353
+  size: 115
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T15:22:33.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 96130
+        lineNumber: 1
+        fileName: >-
+          https://cdn.p-n.io/pushly-sdk.min.js?domain_key=5PYtX3tOeW6xvo5rIlz9xALDt933Xdu9fsDU
+        functionName: set _documentCookie
+        source: '    at set _documentCookie (https://cdn.p-n.io/pushly-sdk.min.js?domain_key=5PYtX3tOeW6xvo5rIlz9xALDt933Xdu9fsDU:1:96130)'
+      - columnNumber: 99009
+        lineNumber: 1
+        fileName: >-
+          https://cdn.p-n.io/pushly-sdk.min.js?domain_key=5PYtX3tOeW6xvo5rIlz9xALDt933Xdu9fsDU
+        functionName: e._persist
+        source: '    at e._persist (https://cdn.p-n.io/pushly-sdk.min.js?domain_key=5PYtX3tOeW6xvo5rIlz9xALDt933Xdu9fsDU:1:99009)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  firstPartyStorage: false
+- name: optimizelyEndUserId
+  value: oeu1755703352009r0.4483237507328627
+  domain: seattletimes.com
+  path: /
+  expires: 1771255352
+  size: 54
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T15:22:32.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 134247
+        lineNumber: 2
+        fileName: https://cdn.optimizely.com/js/25075460524.js
+        functionName: n.setCookie
+        source: '    at n.setCookie (https://cdn.optimizely.com/js/25075460524.js:2:134247)'
+      - columnNumber: 198258
+        lineNumber: 2
+        fileName: https://cdn.optimizely.com/js/25075460524.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.optimizely.com/js/25075460524.js:2:198258)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  firstPartyStorage: false
+- name: optimizelySession
+  value: '1755703352035'
+  domain: seattletimes.com
+  path: /
+  expires: 1771255352
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T15:22:32.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 134247
+        lineNumber: 2
+        fileName: https://cdn.optimizely.com/js/25075460524.js
+        functionName: n.setCookie
+        source: '    at n.setCookie (https://cdn.optimizely.com/js/25075460524.js:2:134247)'
+      - columnNumber: 198258
+        lineNumber: 2
+        fileName: https://cdn.optimizely.com/js/25075460524.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.optimizely.com/js/25075460524.js:2:198258)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  firstPartyStorage: false
+- name: _pbjs_userid_consent_data
+  value: '3524755945110770'
+  domain: www.seattletimes.com
+  path: /
+  expires: 1758295352
+  size: 41
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:22:32.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 95363
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/160835/4933/pwt.js
+        functionName: a
+        source: '    at a (https://ads.pubmatic.com/AdServer/js/pwt/160835/4933/pwt.js:1:95363)'
+      - columnNumber: 94531
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/160835/4933/pwt.js
+        functionName: g
+        source: '    at g (https://ads.pubmatic.com/AdServer/js/pwt/160835/4933/pwt.js:1:94531)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  firstPartyStorage: false
+- name: cw-test-20250625-prebid-v2-test-1-99
+  value: control
+  domain: www.seattletimes.com
+  path: /
+  expires: 1758295352
+  size: 43
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:22:32.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 94130
+        lineNumber: 2
+        fileName: >-
+          https://dn0qt3r0xannq.cloudfront.net/seattletimes-P7FMILtrWc/seattletimes.com/prebid-wrapper.js
+        functionName: Object.i [as set]
+        source: '    at Object.i [as set] (https://dn0qt3r0xannq.cloudfront.net/seattletimes-P7FMILtrWc/seattletimes.com/prebid-wrapper.js:2:94130)'
+      - columnNumber: 174438
+        lineNumber: 2
+        fileName: >-
+          https://dn0qt3r0xannq.cloudfront.net/seattletimes-P7FMILtrWc/seattletimes.com/prebid-wrapper.js
+        functionName: a
+        source: '    at a (https://dn0qt3r0xannq.cloudfront.net/seattletimes-P7FMILtrWc/seattletimes.com/prebid-wrapper.js:2:174438)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  firstPartyStorage: false
+- name: cw-test-htlbid-tude0-100
+  value: tude
+  domain: www.seattletimes.com
+  path: /
+  expires: 1758295351
+  size: 28
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:22:31.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 7097
+        lineNumber: 2
+        fileName: >-
+          https://dn0qt3r0xannq.cloudfront.net/seattletimes-P7FMILtrWc/seattletimes.com/prebid-load.js
+        functionName: Object.i [as set]
+        source: '    at Object.i [as set] (https://dn0qt3r0xannq.cloudfront.net/seattletimes-P7FMILtrWc/seattletimes.com/prebid-load.js:2:7097)'
+      - columnNumber: 31600
+        lineNumber: 2
+        fileName: >-
+          https://dn0qt3r0xannq.cloudfront.net/seattletimes-P7FMILtrWc/seattletimes.com/prebid-load.js
+        functionName: eS
+        source: '    at eS (https://dn0qt3r0xannq.cloudfront.net/seattletimes-P7FMILtrWc/seattletimes.com/prebid-load.js:2:31600)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  firstPartyStorage: false
+- name: st_newsletter_splash_desktop_seen
+  value: 'true'
+  domain: seattletimes.com
+  path: /
+  expires: 1755962557
+  size: 37
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-23T15:22:37.000Z
+  expiresDays: 3
+  log:
+    stack:
+      - columnNumber: 25736
+        lineNumber: 2
+        fileName: >-
+          https://www.seattletimes.com/wp-content/themes/st_refresh/js/bundle.min.js?ver=1755541857
+        functionName: Object.writeCookie
+        source: '    at Object.writeCookie (https://www.seattletimes.com/wp-content/themes/st_refresh/js/bundle.min.js?ver=1755541857:2:25736)'
+      - columnNumber: 2720
+        lineNumber: 1
+        fileName: >-
+          https://www.seattletimes.com/wp-content/plugins/st-user-messaging/dist/st-user-messaging-newslettersignupsplashdesktop-bundle.js?ver=19506b212f7ec610415a
+        functionName: a.displayModal
+        source: '    at a.displayModal (https://www.seattletimes.com/wp-content/plugins/st-user-messaging/dist/st-user-messaging-newslettersignupsplashdesktop-bundle.js?ver=19506b212f7ec610415a:1:2720)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  firstPartyStorage: false
+- name: _cb_svref
+  value: external
+  domain: seattletimes.com
+  path: /
+  expires: 1755705154
+  size: 17
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:52:34.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  firstPartyStorage: false
+- name: _sp_ses.e46f
+  value: '*'
+  domain: seattletimes.com
+  path: /
+  expires: 1755705152
+  size: 13
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:52:32.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 114848
+        lineNumber: 2
+        fileName: https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693
+        functionName: Object.cookie
+        source: '    at Object.cookie (https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693:2:114848)'
+      - columnNumber: 74517
+        lineNumber: 2
+        fileName: https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693
+        functionName: Object.setSesionCookie
+        source: '    at Object.setSesionCookie (https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693:2:74517)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  firstPartyStorage: false
+- name: 2907_s
+  domain: events.newsroom.bi
+  path: /recirculation
+  value: deleted
+  expires: 1970-01-01T00:00:01.000Z
+  log:
+    stack:
+      - fileName: https://events.newsroom.bi/recirculation/recirculation.php
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://events.newsroom.bi/recirculation/recirculation.php
+    type: Cookie.HTTP
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  expiresDays: -20320.64
+  session: false
+  firstPartyStorage: false
+- name: optimizelyOptOut
+  domain: www.seattletimes.com
+  path: /
+  value: 'null'
+  expires: 1970-01-01T00:00:00.000Z
+  log:
+    stack:
+      - columnNumber: 134247
+        lineNumber: 2
+        fileName: https://cdn.optimizely.com/js/25075460524.js
+        functionName: n.setCookie
+        source: '    at n.setCookie (https://cdn.optimizely.com/js/25075460524.js:2:134247)'
+      - columnNumber: 198258
+        lineNumber: 2
+        fileName: https://cdn.optimizely.com/js/25075460524.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.optimizely.com/js/25075460524.js:2:198258)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  expiresDays: -20320.64
+  session: false
+  firstPartyStorage: false
+- name: optimizelyOptOut
+  domain: seattletimes.com
+  path: /
+  value: 'null'
+  expires: 1970-01-01T00:00:00.000Z
+  log:
+    stack:
+      - columnNumber: 134247
+        lineNumber: 2
+        fileName: https://cdn.optimizely.com/js/25075460524.js
+        functionName: n.setCookie
+        source: '    at n.setCookie (https://cdn.optimizely.com/js/25075460524.js:2:134247)'
+      - columnNumber: 198258
+        lineNumber: 2
+        fileName: https://cdn.optimizely.com/js/25075460524.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.optimizely.com/js/25075460524.js:2:198258)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  expiresDays: -20320.64
+  session: false
+  firstPartyStorage: false
+- name: optimizelyDomainTestCookie
+  domain: www.seattletimes.com
+  path: /
+  value: 'null'
+  expires: 1970-01-01T00:00:00.000Z
+  log:
+    stack:
+      - columnNumber: 134247
+        lineNumber: 2
+        fileName: https://cdn.optimizely.com/js/25075460524.js
+        functionName: n.setCookie
+        source: '    at n.setCookie (https://cdn.optimizely.com/js/25075460524.js:2:134247)'
+      - columnNumber: 198258
+        lineNumber: 2
+        fileName: https://cdn.optimizely.com/js/25075460524.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.optimizely.com/js/25075460524.js:2:198258)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  expiresDays: -20320.64
+  session: false
+  firstPartyStorage: false
+- name: cookietest
+  domain: www.seattletimes.com
+  path: /education-lab/watch-kindergartners-learn-arabic-in-new-language-program
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 37284
+        lineNumber: 2
+        fileName: >-
+          https://www.seattletimes.com/wp-content/themes/st_refresh/js/site-wide/dist/st-sitewide-bundle.js?ver=1755541857
+        source: '    at https://www.seattletimes.com/wp-content/themes/st_refresh/js/site-wide/dist/st-sitewide-bundle.js?ver=1755541857:2:37284'
+      - columnNumber: 37578
+        lineNumber: 2
+        fileName: >-
+          https://www.seattletimes.com/wp-content/themes/st_refresh/js/site-wide/dist/st-sitewide-bundle.js?ver=1755541857
+        source: '    at https://www.seattletimes.com/wp-content/themes/st_refresh/js/site-wide/dist/st-sitewide-bundle.js?ver=1755541857:2:37578'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  session: true
+  firstPartyStorage: true
+- name: mrf_cookie
+  domain: seattletimes.com
+  path: /
+  value: ok
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 35227
+        lineNumber: 2
+        fileName: https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907
+        source: '    at https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907:2:35227'
+      - columnNumber: 35199
+        lineNumber: 2
+        fileName: https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907
+        functionName: tt
+        source: '    at tt (https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907:2:35199)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  session: true
+  firstPartyStorage: false
+- name: _cbt
+  domain: seattletimes.com
+  path: /education-lab/watch-kindergartners-learn-arabic-in-new-language-program
+  value: _cbt
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 390
+        lineNumber: 16
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: Xa
+        source: '    at Xa (https://static.chartbeat.com/js/chartbeat.js:16:390)'
+      - columnNumber: 128
+        lineNumber: 34
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: Rb
+        source: '    at Rb (https://static.chartbeat.com/js/chartbeat.js:34:128)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  session: true
+  firstPartyStorage: false
+- name: 2907_s
+  domain: newsroom.bi
+  path: /
+  value: 71bb5c26-3a44-4c94-945e-c44935eeef52
+  expires: -1
+  log:
+    stack:
+      - fileName: https://events.newsroom.bi/ingest.php
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://events.newsroom.bi/ingest.php
+    type: Cookie.HTTP
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  session: true
+  firstPartyStorage: false
+- name: _sw_tld_check
+  domain: seattletimes.com
+  path: /education-lab/watch-kindergartners-learn-arabic-in-new-language-program
+  value: cookie
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 99496
+        lineNumber: 1
+        fileName: >-
+          https://cdn.p-n.io/pushly-sdk.min.js?domain_key=5PYtX3tOeW6xvo5rIlz9xALDt933Xdu9fsDU
+        source: '    at https://cdn.p-n.io/pushly-sdk.min.js?domain_key=5PYtX3tOeW6xvo5rIlz9xALDt933Xdu9fsDU:1:99496'
+      - columnNumber: 99664
+        lineNumber: 1
+        fileName: >-
+          https://cdn.p-n.io/pushly-sdk.min.js?domain_key=5PYtX3tOeW6xvo5rIlz9xALDt933Xdu9fsDU
+        functionName: e._getDomain
+        source: '    at e._getDomain (https://cdn.p-n.io/pushly-sdk.min.js?domain_key=5PYtX3tOeW6xvo5rIlz9xALDt933Xdu9fsDU:1:99664)'
+    type: Cookie.JS
+    location: >-
+      https://www.seattletimes.com/education-lab/watch-kindergartners-learn-arabic-in-new-language-program/
+  session: true
+  firstPartyStorage: false

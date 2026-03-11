@@ -1,0 +1,324 @@
+https://www.latinpost.com:
+  vuukleconfhttps://cdn.vuukle.com/ads/latinpost.com.json:
+    value:
+      time: 1755688861028
+      data:
+        geoedge:
+          key: c2f70d6c-41d6-4133-8d0e-bd5fbd5557b5
+          geokeys:
+            IN: ea402246-8895-491c-a258-2a717dee6d89
+        disableSizeCheck: true
+        pbcfg:
+          timeout: 1500
+          refresh: 30000
+          adUnits:
+            - dfp:
+                path: /213794966,21697271410/vuukle-widget/latinpost.com
+              host: latinpost.com
+              code: div-gpt-ad-1497448474263-1
+              a9: true
+              placement: HB_CW
+              AdType: CW-1
+              mediaTypes:
+                banner:
+                  sizes:
+                    - - 300
+                      - 250
+                    - - 336
+                      - 280
+                    - - 320
+                      - 100
+                    - - 320
+                      - 50
+              bids:
+                - bidder: appnexus
+                  params:
+                    placementId: '31415299'
+                - bidder: sharethrough
+                  params:
+                    pkey: AdrqTFyU95ETVirDKR5z5GFu
+                - bidder: sharethrough
+                  params:
+                    pkey: FwVbU4ztMK86cvndXMEc6hIF
+                - bidder: amx
+                  params:
+                    tagId: dnV1a2xlLmNvbQ
+                - bidder: adkernel
+                  params:
+                    zoneId: '180530'
+                    host: cpm.vuukle.net
+                - bidder: sovrn
+                  params:
+                    tagid: '1179810'
+                - bidder: pubmatic
+                  params:
+                    publisherId: '158524'
+                    adSlot: latinpost.com
+            - dfp:
+                path: /213794966,21697271410/vuukle-widget/latinpost.com-2
+              host: latinpost.com
+              code: div-gpt-ad-1497448474263-2
+              a9: true
+              placement: HB_CW
+              AdType: CW-2
+              mediaTypes:
+                banner:
+                  sizes:
+                    - - 300
+                      - 250
+                    - - 336
+                      - 280
+                    - - 320
+                      - 100
+                    - - 320
+                      - 50
+              bids:
+                - bidder: appnexus
+                  params:
+                    placementId: '31415299'
+                - bidder: sharethrough
+                  params:
+                    pkey: AdrqTFyU95ETVirDKR5z5GFu
+                - bidder: sharethrough
+                  params:
+                    pkey: FwVbU4ztMK86cvndXMEc6hIF
+                - bidder: amx
+                  params:
+                    tagId: dnV1a2xlLmNvbQ
+                - bidder: adkernel
+                  params:
+                    zoneId: '180530'
+                    host: cpm.vuukle.net
+                - bidder: sovrn
+                  params:
+                    tagid: '1179810'
+                - bidder: pubmatic
+                  params:
+                    publisherId: '158524'
+                    adSlot: latinpost.com
+            - dfp:
+                path: /213794966,21697271410/vuukle-widget/latinpost.com-3
+              host: latinpost.com
+              code: div-gpt-ad-1497448474263-3
+              a9: true
+              placement: HB_ATF
+              AdType: 300x250
+              mediaTypes:
+                banner:
+                  sizes:
+                    - - 300
+                      - 250
+                    - - 250
+                      - 250
+                    - - 300
+                      - 260
+              bids:
+                - bidder: appnexus
+                  params:
+                    placementId: '31415299'
+                - bidder: sharethrough
+                  params:
+                    pkey: FwVbU4ztMK86cvndXMEc6hIF
+                - bidder: amx
+                  params:
+                    tagId: dnV1a2xlLmNvbQ
+                - bidder: adkernel
+                  params:
+                    zoneId: '180530'
+                    host: cpm.vuukle.net
+                - bidder: sovrn
+                  params:
+                    tagid: '1179810'
+                - bidder: pubmatic
+                  params:
+                    publisherId: '158524'
+                    adSlot: latinpost.com
+          config:
+            useBidCache: true
+            userSync:
+              filterSettings:
+                iframe:
+                  bidders: '*'
+                  filter: include
+            cache:
+              url: https://prebid.adnxs.com/pbc/v1/cache
+            schain:
+              validation: strict
+              config:
+                ver: '1.0'
+                complete: 1
+                nodes:
+                  - asi: vuukle.com
+                    sid: 6bd54cd3-71bd-475a-b1fd-25ba5a6cdcd2
+                    hp: 1
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 426941
+          lineNumber: 1
+          fileName: https://cdn.vuukle.com/static/prebid3.js
+          functionName: VuuklePlayer._loadJson
+          source: '    at VuuklePlayer._loadJson (https://cdn.vuukle.com/static/prebid3.js:1:426941)'
+        - columnNumber: 428119
+          lineNumber: 1
+          fileName: https://cdn.vuukle.com/static/prebid3.js
+          functionName: VuuklePlayer._fetchConfig
+          source: '    at VuuklePlayer._fetchConfig (https://cdn.vuukle.com/static/prebid3.js:1:428119)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm
+  _cb:
+    value: CMDgGLx8hpADx6Tx6
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 86
+          lineNumber: 36
+          fileName: https://static.chartbeat.com/js/chartbeat.js
+          functionName: N.create
+          source: '    at N.create (https://static.chartbeat.com/js/chartbeat.js:36:86)'
+        - columnNumber: 505
+          lineNumber: 36
+          fileName: https://static.chartbeat.com/js/chartbeat.js
+          functionName: n.create
+          source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:505)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm
+  _cb_svref:
+    value: external
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 86
+          lineNumber: 36
+          fileName: https://static.chartbeat.com/js/chartbeat.js
+          functionName: N.create
+          source: '    at N.create (https://static.chartbeat.com/js/chartbeat.js:36:86)'
+        - columnNumber: 505
+          lineNumber: 36
+          fileName: https://static.chartbeat.com/js/chartbeat.js
+          functionName: n.create
+          source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:505)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm
+  _chartbeat2_expires:
+    value: 1789816855046
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 101
+          lineNumber: 36
+          fileName: https://static.chartbeat.com/js/chartbeat.js
+          functionName: N.create
+          source: '    at N.create (https://static.chartbeat.com/js/chartbeat.js:36:101)'
+        - columnNumber: 505
+          lineNumber: 36
+          fileName: https://static.chartbeat.com/js/chartbeat.js
+          functionName: n.create
+          source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:505)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm
+  _chartbeat2:
+    value: .1755688855041.1755688855041.1.Djz2b_5vMzyp0OORDO_JELo2XRN.1
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 86
+          lineNumber: 36
+          fileName: https://static.chartbeat.com/js/chartbeat.js
+          functionName: N.create
+          source: '    at N.create (https://static.chartbeat.com/js/chartbeat.js:36:86)'
+        - columnNumber: 505
+          lineNumber: 36
+          fileName: https://static.chartbeat.com/js/chartbeat.js
+          functionName: n.create
+          source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:505)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm
+  sddan:cmp:
+    value:
+      tc: >-
+        CQWcqAAQWcqAABcAKBENB4FgAAAAAEPgAAwIJnwAATPgPgALAAqABcADgAIAASAAqABlADQANQAmABQADQAH4AQgAjgBWgDkAH6ARYAjoBogDXgG0AR6AqUBeYDJAGxgOTAgmBMAAAA
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 540776
+          lineNumber: 1
+          fileName: https://choices.consentframework.com/js/pa/41059/c/6ZQ3j/cmp
+          functionName: e.set
+          source: '    at e.set (https://choices.consentframework.com/js/pa/41059/c/6ZQ3j/cmp:1:540776)'
+        - columnNumber: 541512
+          lineNumber: 1
+          fileName: https://choices.consentframework.com/js/pa/41059/c/6ZQ3j/cmp
+          functionName: e.update
+          source: '    at e.update (https://choices.consentframework.com/js/pa/41059/c/6ZQ3j/cmp:1:541512)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm
+  _cb_svref_expires:
+    value: 1755690655074
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 101
+          lineNumber: 36
+          fileName: https://static.chartbeat.com/js/chartbeat.js
+          functionName: N.create
+          source: '    at N.create (https://static.chartbeat.com/js/chartbeat.js:36:101)'
+        - columnNumber: 505
+          lineNumber: 36
+          fileName: https://static.chartbeat.com/js/chartbeat.js
+          functionName: n.create
+          source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:505)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm
+  _qcses_p-CAtRbqwXtRSp9:
+    value:
+      lastEvent: 1755688855115
+      sid: 748b62e4-a731-42d9-9586-a46cea75a90a
+      engagementState:
+        eventsCount: 0
+        engagementDurationMs: 0
+        hasConversionEvent: false
+        lastVisibleTs: 1755688855115
+      config:
+        timeoutMs: 1800000
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 3519
+          lineNumber: 2
+          fileName: https://secure.quantserve.com/quant.js
+          functionName: p
+          source: '    at p (https://secure.quantserve.com/quant.js:2:3519)'
+        - columnNumber: 4235
+          lineNumber: 2
+          fileName: https://secure.quantserve.com/quant.js
+          functionName: S.createNewSession
+          source: '    at S.createNewSession (https://secure.quantserve.com/quant.js:2:4235)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm
+  _cb_expires:
+    value: 1789816855044
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 101
+          lineNumber: 36
+          fileName: https://static.chartbeat.com/js/chartbeat.js
+          functionName: N.create
+          source: '    at N.create (https://static.chartbeat.com/js/chartbeat.js:36:101)'
+        - columnNumber: 505
+          lineNumber: 36
+          fileName: https://static.chartbeat.com/js/chartbeat.js
+          functionName: n.create
+          source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:505)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.latinpost.com/articles/166054/20250731/justin-baldonis-legal-team-highlights-set-video-blake-livelys-deposition-advances.htm

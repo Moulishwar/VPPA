@@ -1,0 +1,115 @@
+{
+  "url": "https://www.youtube.com/watch?v=sQ4SKbDrmzI",
+  "site_name": "youtube_com_2",
+  "analysis_timestamp": "2025-08-20T16:38:50.189358",
+  "tracking_domains": {
+    "detected_domains": 15,
+    "wec_domains": 1,
+    "overlap": 0,
+    "detected_unique": 15,
+    "wec_unique": 1,
+    "overlap_rate": 0.0,
+    "detected_overlap": 0.0,
+    "wec_overlap": 0.0,
+    "coverage_score": 100.0,
+    "missing_rate": 100.0,
+    "overlap_domains": [],
+    "detected_unique_domains": [
+      "rr4---sn-5hne6nzd.googlevideo.com",
+      "fonts.googleapis.com",
+      "encrypted-tbn3.gstatic.com",
+      "rr1---sn-q4flrne7.googlevideo.com",
+      "yt3.ggpht.com",
+      "rr3---sn-5n3-ajte.googlevideo.com",
+      "rr1---sn-5n3-ajte.googlevideo.com",
+      "www.google.com",
+      "www.gstatic.com",
+      "fonts.gstatic.com",
+      "i.ytimg.com",
+      "rr2---sn-5hnekn7z.googlevideo.com",
+      "lh3.googleusercontent.com",
+      "accounts.google.com",
+      "encrypted-tbn0.gstatic.com"
+    ],
+    "wec_unique_domains": [
+      "www.youtube.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 4,
+    "wec_cookies": 6,
+    "overlap": 2,
+    "detected_unique": 2,
+    "wec_unique": 4,
+    "overlap_rate": 25.0,
+    "detected_overlap": 50.0,
+    "wec_overlap": 33.33333333333333,
+    "coverage_score": 50.0,
+    "missing_rate": 66.66666666666666,
+    "overlap_cookies": [
+      "PREF",
+      "TESTCOOKIESENABLED"
+    ],
+    "detected_unique_cookies": [
+      "remote_sid",
+      "LAST_RESULT_ENTRY_KEY"
+    ],
+    "wec_unique_cookies": [
+      "VISITOR_PRIVACY_METADATA",
+      "YSC",
+      "__Host-GAPS",
+      "__Secure-YEC"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 7,
+    "wec_storage": 6,
+    "overlap": 5,
+    "detected_unique": 2,
+    "wec_unique": 1,
+    "overlap_rate": 62.5,
+    "detected_overlap": 71.42857142857143,
+    "wec_overlap": 83.33333333333334,
+    "coverage_score": 28.57142857142857,
+    "missing_rate": 16.666666666666664,
+    "overlap_storage": [
+      "ytidb::LAST_RESULT_ENTRY_KEY",
+      "yt-player-user-settings",
+      "yt-icons-last-purged",
+      "yt-remote-connected-devices",
+      "yt-remote-device-id"
+    ],
+    "detected_unique_storage": [
+      "Vec631b80||::yt-player::yt-player-lv",
+      "__sak"
+    ],
+    "wec_unique_storage": [
+      "V2fd5325e||::yt-player::yt-player-lv"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 199,
+      "earliest_timestamp": 1755541945428,
+      "latest_timestamp": 1755542006874
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 0.0,
+    "tracking_coverage": 100.0,
+    "tracking_missing": 100.0,
+    "cookie_overlap": 50.0,
+    "cookie_coverage": 50.0,
+    "cookie_missing": 66.66666666666666,
+    "storage_overlap": 71.42857142857143,
+    "storage_coverage": 28.57142857142857,
+    "storage_missing": 16.666666666666664,
+    "total_overlap_rate": 60.714285714285715,
+    "total_coverage_rate": 59.52380952380952,
+    "total_missing_rate": 61.11111111111111
+  }
+}

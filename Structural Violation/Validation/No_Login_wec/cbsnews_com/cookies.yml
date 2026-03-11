@@ -1,0 +1,243 @@
+- name: _swb
+  value: 135612d1-6f37-433a-b285-41bec4fb434b
+  domain: cbsnews.com
+  path: /
+  expires: 1790248714.25204
+  size: 40
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:18:34.252Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 26292
+        lineNumber: 2
+        fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+        functionName: t.setCookie
+        source: '    at t.setCookie (https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:26292)'
+      - columnNumber: 146803
+        lineNumber: 2
+        fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+        source: '    at https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:146803'
+    type: Cookie.JS
+    location: >-
+      https://www.cbsnews.com/video/atlanta-police-officer-gunman-dead-after-shooting-near-cdc-headquarters-emory-university/
+  firstPartyStorage: false
+- name: _ketch_consent_v1_
+  value: >-
+    eyJlc3NlbnRpYWxfc2VydmljZXMiOnsic3RhdHVzIjoiZ3JhbnRlZCIsImNhbm9uaWNhbFB1cnBvc2VzIjpbImVzc2VudGlhbF9zZXJ2aWNlcyJdfSwidGNmX3B1cnBvc2VfMiI6eyJzdGF0dXMiOiJncmFudGVkIn0sInRjZl9wdXJwb3NlXzciOnsic3RhdHVzIjoiZ3JhbnRlZCJ9LCJ0Y2ZfcHVycG9zZV84Ijp7InN0YXR1cyI6ImdyYW50ZWQifSwidGNmX3B1cnBvc2VfMTAiOnsic3RhdHVzIjoiZ3JhbnRlZCJ9LCJ0Y2ZfcHVycG9zZV8xMSI6eyJzdGF0dXMiOiJncmFudGVkIn0sInRjZl9zcGVjaWFsUHVycG9zZV8xIjp7InN0YXR1cyI6ImdyYW50ZWQifSwidGNmX3NwZWNpYWxQdXJwb3NlXzIiOnsic3RhdHVzIjoiZ3JhbnRlZCJ9LCJ0Y2Zfc3BlY2lhbFB1cnBvc2VfMyI6eyJzdGF0dXMiOiJncmFudGVkIn19
+  domain: cbsnews.com
+  path: /
+  expires: 1790248714
+  size: 558
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:18:34.000Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 26292
+        lineNumber: 2
+        fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+        functionName: t.setCookie
+        source: '    at t.setCookie (https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:26292)'
+      - columnNumber: 113931
+        lineNumber: 2
+        fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+        source: '    at https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:113931'
+    type: Cookie.JS
+    location: >-
+      https://www.cbsnews.com/video/atlanta-police-officer-gunman-dead-after-shooting-near-cdc-headquarters-emory-university/
+  firstPartyStorage: false
+- name: usprivacy
+  value: 1---
+  domain: cbsnews.com
+  path: /
+  expires: 1758280714
+  size: 13
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T11:18:34.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 290566
+        lineNumber: 1
+        fileName: https://cdn.ketchjs.com/plugins/v1/plugins.js
+        functionName: t.setCookie
+        source: '    at t.setCookie (https://cdn.ketchjs.com/plugins/v1/plugins.js:1:290566)'
+      - columnNumber: 45842
+        lineNumber: 1
+        fileName: https://cdn.ketchjs.com/plugins/v1/plugins.js
+        functionName: a
+        source: '    at a (https://cdn.ketchjs.com/plugins/v1/plugins.js:1:45842)'
+    type: Cookie.JS
+    location: >-
+      https://www.cbsnews.com/video/atlanta-police-officer-gunman-dead-after-shooting-near-cdc-headquarters-emory-university/
+  firstPartyStorage: false
+- name: us_privacy
+  value: 1---
+  domain: cbsnews.com
+  path: /
+  expires: 1758280714
+  size: 14
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T11:18:34.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 290566
+        lineNumber: 1
+        fileName: https://cdn.ketchjs.com/plugins/v1/plugins.js
+        functionName: t.setCookie
+        source: '    at t.setCookie (https://cdn.ketchjs.com/plugins/v1/plugins.js:1:290566)'
+      - columnNumber: 45887
+        lineNumber: 1
+        fileName: https://cdn.ketchjs.com/plugins/v1/plugins.js
+        functionName: a
+        source: '    at a (https://cdn.ketchjs.com/plugins/v1/plugins.js:1:45887)'
+    type: Cookie.JS
+    location: >-
+      https://www.cbsnews.com/video/atlanta-police-officer-gunman-dead-after-shooting-near-cdc-headquarters-emory-university/
+  firstPartyStorage: false
+- name: _swb_consent_
+  value: >-
+    eyJjb2xsZWN0ZWRBdCI6MTc1NTY4ODcxNSwiY29udGV4dCI6eyJjb25maWd1cmF0aW9uSWQiOiJZMkp6WDI1bGQzTXZZMkp6Ym1WM2N5OXdjbTlrZFdOMGFXOXVMMmRrY0hJdlpXNHZNVGMxTkRZM01qRTFNQT09Iiwic291cmNlIjoibGVnYWxCYXNpc0RlZmF1bHQifSwiZW52aXJvbm1lbnRDb2RlIjoicHJvZHVjdGlvbiIsImlkZW50aXRpZXMiOnsic3diX2Nic25ld3MiOiIxMzU2MTJkMS02ZjM3LTQzM2EtYjI4NS00MWJlYzRmYjQzNGIifSwianVyaXNkaWN0aW9uQ29kZSI6ImdkcHIiLCJwcm9wZXJ0eUNvZGUiOiJjYnNuZXdzIiwicHVycG9zZXMiOnsiZXNzZW50aWFsX3NlcnZpY2VzIjp7ImFsbG93ZWQiOiJ0cnVlIiwibGVnYWxCYXNpc0NvZGUiOiJsZWdpdGltYXRlaW50ZXJlc3QifSwidGNmX3B1cnBvc2VfMTAiOnsiYWxsb3dlZCI6InRydWUiLCJsZWdhbEJhc2lzQ29kZSI6ImxlZ2l0aW1hdGVpbnRlcmVzdF9vYmplY3RhYmxlIn0sInRjZl9wdXJwb3NlXzExIjp7ImFsbG93ZWQiOiJ0cnVlIiwibGVnYWxCYXNpc0NvZGUiOiJsZWdpdGltYXRlaW50ZXJlc3Rfb2JqZWN0YWJsZSJ9LCJ0Y2ZfcHVycG9zZV8yIjp7ImFsbG93ZWQiOiJ0cnVlIiwibGVnYWxCYXNpc0NvZGUiOiJsZWdpdGltYXRlaW50ZXJlc3Rfb2JqZWN0YWJsZSJ9LCJ0Y2ZfcHVycG9zZV83Ijp7ImFsbG93ZWQiOiJ0cnVlIiwibGVnYWxCYXNpc0NvZGUiOiJsZWdpdGltYXRlaW50ZXJlc3Rfb2JqZWN0YWJsZSJ9LCJ0Y2ZfcHVycG9zZV84Ijp7ImFsbG93ZWQiOiJ0cnVlIiwibGVnYWxCYXNpc0NvZGUiOiJsZWdpdGltYXRlaW50ZXJlc3Rfb2JqZWN0YWJsZSJ9LCJ0Y2Zfc3BlY2lhbFB1cnBvc2VfMSI6eyJhbGxvd2VkIjoidHJ1ZSIsImxlZ2FsQmFzaXNDb2RlIjoibGVnaXRpbWF0ZWludGVyZXN0In0sInRjZl9zcGVjaWFsUHVycG9zZV8yIjp7ImFsbG93ZWQiOiJ0cnVlIiwibGVnYWxCYXNpc0NvZGUiOiJsZWdpdGltYXRlaW50ZXJlc3QifSwidGNmX3NwZWNpYWxQdXJwb3NlXzMiOnsiYWxsb3dlZCI6InRydWUiLCJsZWdhbEJhc2lzQ29kZSI6ImxlZ2l0aW1hdGVpbnRlcmVzdCJ9fX0%3D
+  domain: cbsnews.com
+  path: /
+  expires: 1756293515
+  size: 1423
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T11:18:35.000Z
+  expiresDays: 7
+  log:
+    stack:
+      - columnNumber: 26292
+        lineNumber: 2
+        fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+        functionName: t.setCookie
+        source: '    at t.setCookie (https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:26292)'
+      - columnNumber: 23047
+        lineNumber: 2
+        fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+        functionName: t.default.<anonymous>
+        source: '    at t.default.<anonymous> (https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:23047)'
+    type: Cookie.JS
+    location: >-
+      https://www.cbsnews.com/video/atlanta-police-officer-gunman-dead-after-shooting-near-cdc-headquarters-emory-university/
+  firstPartyStorage: false
+- name: fly_device
+  value: desktop
+  domain: cbsnews.com
+  path: /
+  expires: 1755689014.196412
+  size: 17
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:23:34.196Z
+  expiresDays: 0
+  log:
+    stack:
+      - fileName: https://www.cbsnews.com/favicon.ico
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.cbsnews.com/favicon.ico
+    type: Cookie.HTTP
+    location: >-
+      https://www.cbsnews.com/video/atlanta-police-officer-gunman-dead-after-shooting-near-cdc-headquarters-emory-university/
+  firstPartyStorage: false
+- name: fly_geo
+  value: >-
+    {"countryCode": "GB", "region": "COV", "dma": "826042", "connection": {
+    "type": "broadband"}}
+  domain: cbsnews.com
+  path: /
+  expires: 1755689013.66747
+  size: 100
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:23:33.667Z
+  expiresDays: 0
+  log:
+    stack:
+      - fileName: https://www.cbsnews.com/feedfiles/breakingnews_us.rundown.json
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.cbsnews.com/feedfiles/breakingnews_us.rundown.json
+    type: Cookie.HTTP
+    location: >-
+      https://www.cbsnews.com/video/atlanta-police-officer-gunman-dead-after-shooting-near-cdc-headquarters-emory-university/
+  firstPartyStorage: false
+- name: fly_js_debug
+  value: '[]'
+  domain: www.cbsnews.com
+  path: /
+  expires: -1
+  size: 14
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 9189
+        lineNumber: 7
+        fileName: >-
+          https://www.cbsnews.com/fly/bundles/cbsnewscore/js-build/main.js?v=205ed5e4eeddcf8a95760538dd4e9ae9
+        functionName: r.o [as set]
+        source: '    at r.o [as set] (https://www.cbsnews.com/fly/bundles/cbsnewscore/js-build/main.js?v=205ed5e4eeddcf8a95760538dd4e9ae9:7:9189)'
+      - columnNumber: 10171
+        lineNumber: 7
+        fileName: >-
+          https://www.cbsnews.com/fly/bundles/cbsnewscore/js-build/main.js?v=205ed5e4eeddcf8a95760538dd4e9ae9
+        functionName: Object.set
+        source: '    at Object.set (https://www.cbsnews.com/fly/bundles/cbsnewscore/js-build/main.js?v=205ed5e4eeddcf8a95760538dd4e9ae9:7:10171)'
+    type: Cookie.JS
+    location: >-
+      https://www.cbsnews.com/video/atlanta-police-officer-gunman-dead-after-shooting-near-cdc-headquarters-emory-university/
+  firstPartyStorage: false

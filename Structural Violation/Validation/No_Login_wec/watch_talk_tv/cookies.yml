@@ -1,0 +1,361 @@
+- name: AWSALBCORS
+  domain: watch.talk.tv
+  path: /
+  value: >-
+    wS/iCoGFQgO70q5S6DkAOtoB3/ElghDZYHHKhLAyPrZwepZ9m0YQhLlW4kBVVZOBFUENjVlEi6eVvpdf0iLjLzuHCvZ5Wqj8S9oImeqD87YkF6HoCqWo1t7Ew2Nh
+  expires: 2025-08-27T11:26:24.000Z
+  log:
+    stack:
+      - fileName: https://watch.talk.tv/static/favicon/talktv/apple-touch-icon.png
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://watch.talk.tv/static/favicon/talktv/apple-touch-icon.png
+    type: Cookie.HTTP
+    location: >-
+      https://watch.talk.tv/watch/vod/52592753/allowing-pensioners-to-freeze-to-death-keir-starmer-slammed-over-winter-fuel-allowance
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: test_cookie
+  domain: doubleclick.net
+  path: /
+  value: CheckForPermission
+  expires: 2025-08-20T11:41:27.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://securepubads.g.doubleclick.net/pagead/ima_ppub_config?ippd=https%3A%2F%2Fwatch.talk.tv%2Fwatch%2Fvod%2F52592753%2Fallowing-pensioners-to-freeze-to-death-keir-starmer-slammed-over-winter-fuel-allowance
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://securepubads.g.doubleclick.net/pagead/ima_ppub_config?ippd=https%3A%2F%2Fwatch.talk.tv%2Fwatch%2Fvod%2F52592753%2Fallowing-pensioners-to-freeze-to-death-keir-starmer-slammed-over-winter-fuel-allowance
+    type: Cookie.HTTP
+    location: >-
+      https://watch.talk.tv/watch/vod/52592753/allowing-pensioners-to-freeze-to-death-keir-starmer-slammed-over-winter-fuel-allowance
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.2.1974032966.1755689188
+  domain: talk.tv
+  path: /
+  expires: 1790249187.601278
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:26:27.601Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 15
+        lineNumber: 70
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: ma
+        source: '    at ma (https://www.google-analytics.com/analytics.js:70:15)'
+    type: Cookie.JS
+    location: >-
+      https://watch.talk.tv/watch/vod/52592753/allowing-pensioners-to-freeze-to-death-keir-starmer-slammed-over-winter-fuel-allowance
+  firstPartyStorage: false
+- name: _ga_7YN6MPYXPB
+  value: GS2.1.s1755689187$o1$g0$t1755689187$j60$l0$h0
+  domain: talk.tv
+  path: /
+  expires: 1790249187.562822
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:26:27.562Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 463
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-7YN6MPYXPB&cx=c&gtm=45He58i1v861581904za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-7YN6MPYXPB&cx=c&gtm=45He58i1v861581904za200:463:273)'
+      - columnNumber: 239
+        lineNumber: 465
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-7YN6MPYXPB&cx=c&gtm=45He58i1v861581904za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-7YN6MPYXPB&cx=c&gtm=45He58i1v861581904za200:465:239)'
+    type: Cookie.JS
+    location: >-
+      https://watch.talk.tv/watch/vod/52592753/allowing-pensioners-to-freeze-to-death-keir-starmer-slammed-over-winter-fuel-allowance
+  firstPartyStorage: false
+- name: locale
+  value: en
+  domain: watch.talk.tv
+  path: /
+  expires: 1790249187.032228
+  size: 8
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:26:27.032Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: >-
+          https://watch.talk.tv/renderable/playbutton/rendered?env=production&cc=GB&programme=%7B%22type%22%3A%22show%22%2C%22entitlements%22%3A%5B%22free%22%2C%22simplestream-vip%22%2C%22ondemand-52149001%22%5D%2C%22uvid%22%3A%2252149001%22%2C%22play_warning_popup_message%22%3A%22%22%7D&user=null&type=button&buttonStyle=&isHero=false
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://watch.talk.tv/renderable/playbutton/rendered?env=production&cc=GB&programme=%7B%22type%22%3A%22show%22%2C%22entitlements%22%3A%5B%22free%22%2C%22simplestream-vip%22%2C%22ondemand-52149001%22%5D%2C%22uvid%22%3A%2252149001%22%2C%22play_warning_popup_message%22%3A%22%22%7D&user=null&type=button&buttonStyle=&isHero=false
+    type: Cookie.HTTP
+    location: >-
+      https://watch.talk.tv/watch/vod/52592753/allowing-pensioners-to-freeze-to-death-keir-starmer-slammed-over-winter-fuel-allowance
+  firstPartyStorage: false
+- name: environment
+  value: production
+  domain: watch.talk.tv
+  path: /
+  expires: 1790249187.032196
+  size: 21
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:26:27.032Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: >-
+          https://watch.talk.tv/renderable/playbutton/rendered?env=production&cc=GB&programme=%7B%22type%22%3A%22show%22%2C%22entitlements%22%3A%5B%22free%22%2C%22simplestream-vip%22%2C%22ondemand-52149001%22%5D%2C%22uvid%22%3A%2252149001%22%2C%22play_warning_popup_message%22%3A%22%22%7D&user=null&type=button&buttonStyle=&isHero=false
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://watch.talk.tv/renderable/playbutton/rendered?env=production&cc=GB&programme=%7B%22type%22%3A%22show%22%2C%22entitlements%22%3A%5B%22free%22%2C%22simplestream-vip%22%2C%22ondemand-52149001%22%5D%2C%22uvid%22%3A%2252149001%22%2C%22play_warning_popup_message%22%3A%22%22%7D&user=null&type=button&buttonStyle=&isHero=false
+    type: Cookie.HTTP
+    location: >-
+      https://watch.talk.tv/watch/vod/52592753/allowing-pensioners-to-freeze-to-death-keir-starmer-slammed-over-winter-fuel-allowance
+  firstPartyStorage: false
+- name: consentUUID
+  value: 5e32b838-8a01-4933-afde-f9d91487b170
+  domain: watch.talk.tv
+  path: /
+  expires: 1787225187.311654
+  size: 47
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:26:27.311Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 10552
+        lineNumber: 1
+        fileName: >-
+          https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js
+        functionName: t.setCookiesAction
+        source: '    at t.setCookiesAction (https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js:1:10552)'
+      - columnNumber: 9539
+        lineNumber: 1
+        fileName: >-
+          https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js
+        source: '    at https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js:1:9539'
+    type: Cookie.JS
+    location: >-
+      https://watch.talk.tv/watch/vod/52592753/allowing-pensioners-to-freeze-to-death-keir-starmer-slammed-over-winter-fuel-allowance
+  firstPartyStorage: false
+- name: device_identifier
+  value: >-
+    %7B%22platform%22%3A%22web%22%2C%22device_type%22%3A%22Windows%22%2C%22device_name%22%3A%22Chrome%22%2C%22device_version%22%3A%22126.06478126%22%2C%22device_identifier%22%3A%228898127120465513%22%7D
+  domain: watch.talk.tv
+  path: /
+  expires: 1758281186
+  size: 215
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T11:26:26.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 41520
+        lineNumber: 5
+        fileName: https://watch.talk.tv/static/dist/js/app-869069ab.js
+        functionName: zi
+        source: '    at zi (https://watch.talk.tv/static/dist/js/app-869069ab.js:5:41520)'
+      - columnNumber: 31572
+        lineNumber: 62
+        fileName: https://watch.talk.tv/static/dist/js/app-869069ab.js
+        source: '    at https://watch.talk.tv/static/dist/js/app-869069ab.js:62:31572'
+    type: Cookie.JS
+    location: >-
+      https://watch.talk.tv/watch/vod/52592753/allowing-pensioners-to-freeze-to-death-keir-starmer-slammed-over-winter-fuel-allowance
+  firstPartyStorage: false
+- name: AWSALB
+  value: >-
+    qQMbhiD250YhYM7gwUGOWTMTXrG/NNMvZkmJBgqMLYGrQKWYu8NpgPt1absUNRfjZjnVC0Tiw7t0YDuMKaTiRDwT/BM9p5Y7AaNqIj555bFs5OpHbIS+zEjpCkOg
+  domain: watch.talk.tv
+  path: /
+  expires: 1756293990.393437
+  size: 130
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T11:26:30.393Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: https://watch.talk.tv/static/favicon/talktv/apple-touch-icon.png
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://watch.talk.tv/static/favicon/talktv/apple-touch-icon.png
+    type: Cookie.HTTP
+    location: >-
+      https://watch.talk.tv/watch/vod/52592753/allowing-pensioners-to-freeze-to-death-keir-starmer-slammed-over-winter-fuel-allowance
+  firstPartyStorage: false
+- name: _gid
+  value: GA1.2.574739406.1755689188
+  domain: talk.tv
+  path: /
+  expires: 1755775587
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T11:26:27.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 401
+        lineNumber: 69
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: ma
+        source: '    at ma (https://www.google-analytics.com/analytics.js:69:401)'
+    type: Cookie.JS
+    location: >-
+      https://watch.talk.tv/watch/vod/52592753/allowing-pensioners-to-freeze-to-death-keir-starmer-slammed-over-winter-fuel-allowance
+  firstPartyStorage: false
+- name: laravel_session
+  value: ThkzDN5xndtkVSca5u5xclXmLCkQkyd6D3ocniTe
+  domain: watch.talk.tv
+  path: /
+  expires: 1755696387.032163
+  size: 55
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T13:26:27.032Z
+  expiresDays: 0.08
+  log:
+    stack:
+      - fileName: >-
+          https://watch.talk.tv/renderable/playbutton/rendered?env=production&cc=GB&programme=%7B%22type%22%3A%22show%22%2C%22entitlements%22%3A%5B%22free%22%2C%22simplestream-vip%22%2C%22ondemand-52149001%22%5D%2C%22uvid%22%3A%2252149001%22%2C%22play_warning_popup_message%22%3A%22%22%7D&user=null&type=button&buttonStyle=&isHero=false
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://watch.talk.tv/renderable/playbutton/rendered?env=production&cc=GB&programme=%7B%22type%22%3A%22show%22%2C%22entitlements%22%3A%5B%22free%22%2C%22simplestream-vip%22%2C%22ondemand-52149001%22%5D%2C%22uvid%22%3A%2252149001%22%2C%22play_warning_popup_message%22%3A%22%22%7D&user=null&type=button&buttonStyle=&isHero=false
+    type: Cookie.HTTP
+    location: >-
+      https://watch.talk.tv/watch/vod/52592753/allowing-pensioners-to-freeze-to-death-keir-starmer-slammed-over-winter-fuel-allowance
+  firstPartyStorage: false
+- name: _gat_UA-100401456-30
+  value: '1'
+  domain: talk.tv
+  path: /
+  expires: 1755689247
+  size: 21
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:27:27.000Z
+  expiresDays: 0
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 25
+        lineNumber: 84
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: Qd
+        source: '    at Qd (https://www.google-analytics.com/analytics.js:84:25)'
+    type: Cookie.JS
+    location: >-
+      https://watch.talk.tv/watch/vod/52592753/allowing-pensioners-to-freeze-to-death-keir-starmer-slammed-over-winter-fuel-allowance
+  firstPartyStorage: false
+- name: timezone
+  value: Europe/London
+  domain: watch.talk.tv
+  path: /
+  expires: -1
+  size: 21
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 41520
+        lineNumber: 5
+        fileName: https://watch.talk.tv/static/dist/js/app-869069ab.js
+        functionName: zi
+        source: '    at zi (https://watch.talk.tv/static/dist/js/app-869069ab.js:5:41520)'
+      - columnNumber: 786443
+        lineNumber: 76
+        fileName: https://watch.talk.tv/static/dist/js/app-869069ab.js
+        source: '    at https://watch.talk.tv/static/dist/js/app-869069ab.js:76:786443'
+    type: Cookie.JS
+    location: >-
+      https://watch.talk.tv/watch/vod/52592753/allowing-pensioners-to-freeze-to-death-keir-starmer-slammed-over-winter-fuel-allowance
+  firstPartyStorage: false

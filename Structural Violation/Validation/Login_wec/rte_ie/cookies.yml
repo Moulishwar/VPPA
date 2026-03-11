@@ -1,0 +1,399 @@
+- name: _cookie_test
+  domain: ie
+  path: /
+  value: mek4bggu2rya8y
+  expires: 2025-08-20T15:19:29.000Z
+  log:
+    stack:
+      - columnNumber: 14646
+        lineNumber: 1
+        fileName: https://tag.aticdn.net/piano-analytics.js
+        functionName: ue
+        source: '    at ue (https://tag.aticdn.net/piano-analytics.js:1:14646)'
+      - columnNumber: 13959
+        lineNumber: 1
+        fileName: https://tag.aticdn.net/piano-analytics.js
+        functionName: Object.getTopLevelDomain
+        source: '    at Object.getTopLevelDomain (https://tag.aticdn.net/piano-analytics.js:1:13959)'
+    type: Cookie.JS
+    location: https://www.rte.ie
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: rte.ie
+  path: /
+  value: mek4bggu2rya8y
+  expires: 2025-08-20T15:19:29.000Z
+  log:
+    stack:
+      - columnNumber: 14646
+        lineNumber: 1
+        fileName: https://tag.aticdn.net/piano-analytics.js
+        functionName: ue
+        source: '    at ue (https://tag.aticdn.net/piano-analytics.js:1:14646)'
+      - columnNumber: 13959
+        lineNumber: 1
+        fileName: https://tag.aticdn.net/piano-analytics.js
+        functionName: Object.getTopLevelDomain
+        source: '    at Object.getTopLevelDomain (https://tag.aticdn.net/piano-analytics.js:1:13959)'
+    type: Cookie.JS
+    location: https://www.rte.ie
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: gig3pctest
+  domain: gigya.com
+  path: /
+  value: 'true'
+  expires: 2025-08-20T15:19:02.000Z
+  log:
+    stack:
+      - columnNumber: 100549
+        lineNumber: 31
+        fileName: >-
+          https://cdns.eu1.gigya.com/js/Api.htm?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&version=latest&build=17783&flavor=base&serviceName=apiService
+        functionName: e.setCookie
+        source: '    at e.setCookie (https://cdns.eu1.gigya.com/js/Api.htm?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&version=latest&build=17783&flavor=base&serviceName=apiService:31:100549)'
+      - columnNumber: 59604
+        lineNumber: 31
+        fileName: >-
+          https://cdns.eu1.gigya.com/js/Api.htm?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&version=latest&build=17783&flavor=base&serviceName=apiService
+        functionName: e._setCookieInternal
+        source: '    at e._setCookieInternal (https://cdns.eu1.gigya.com/js/Api.htm?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&version=latest&build=17783&flavor=base&serviceName=apiService:31:59604)'
+    type: Cookie.JS
+    location: https://www.rte.ie
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: gig3pctest
+  domain: cdns.eu1.gigya.com
+  path: /
+  value: 'true'
+  expires: 2025-08-20T15:19:02.000Z
+  log:
+    stack:
+      - columnNumber: 100549
+        lineNumber: 31
+        fileName: >-
+          https://cdns.eu1.gigya.com/js/Api.htm?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&version=latest&build=17783&flavor=base&serviceName=apiService
+        functionName: e.setCookie
+        source: '    at e.setCookie (https://cdns.eu1.gigya.com/js/Api.htm?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&version=latest&build=17783&flavor=base&serviceName=apiService:31:100549)'
+      - columnNumber: 59604
+        lineNumber: 31
+        fileName: >-
+          https://cdns.eu1.gigya.com/js/Api.htm?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&version=latest&build=17783&flavor=base&serviceName=apiService
+        functionName: e._setCookieInternal
+        source: '    at e._setCookieInternal (https://cdns.eu1.gigya.com/js/Api.htm?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&version=latest&build=17783&flavor=base&serviceName=apiService:31:59604)'
+    type: Cookie.JS
+    location: https://www.rte.ie
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: atuserid
+  value: >-
+    %7B%22name%22%3A%22atuserid%22%2C%22val%22%3A%223528b02f-0844-49d7-8691-bbf26a316a77%22%2C%22options%22%3A%7B%22end%22%3A%222026-09-21T15%3A18%3A59.127Z%22%2C%22path%22%3A%22%2F%22%7D%7D
+  domain: www.rte.ie
+  path: /
+  expires: 1790003939
+  size: 194
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-21T15:18:59.000Z
+  expiresDays: 397
+  log:
+    stack:
+      - columnNumber: 98
+        lineNumber: 153
+        fileName: https://tag.aticdn.net/592983/smarttag.js
+        functionName: q.setData
+        source: '    at q.setData (https://tag.aticdn.net/592983/smarttag.js:153:98)'
+      - columnNumber: 158
+        lineNumber: 155
+        fileName: https://tag.aticdn.net/592983/smarttag.js
+        functionName: c
+        source: '    at c (https://tag.aticdn.net/592983/smarttag.js:155:158)'
+    type: Cookie.JS
+    location: >-
+      https://www.rte.ie/culture/2025/0801/1526550-a-year-at-kylemore-abbey-how-we-made-the-new-documentary-series/
+  firstPartyStorage: false
+- name: _pcid
+  value: >-
+    %7B%22browserId%22%3A%223528b02f-0844-49d7-8691-bbf26a316a77%22%2C%22_t%22%3A%22mu8j8xt7%7Cmek4bgh7%22%7D
+  domain: rte.ie
+  path: /
+  expires: 1789831139
+  size: 110
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:18:59.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 14646
+        lineNumber: 1
+        fileName: https://tag.aticdn.net/piano-analytics.js
+        functionName: Object.ue [as set]
+        source: '    at Object.ue [as set] (https://tag.aticdn.net/piano-analytics.js:1:14646)'
+      - columnNumber: 32193
+        lineNumber: 1
+        fileName: https://tag.aticdn.net/piano-analytics.js
+        functionName: g
+        source: '    at g (https://tag.aticdn.net/piano-analytics.js:1:32193)'
+    type: Cookie.JS
+    location: https://www.rte.ie
+  firstPartyStorage: false
+- name: pa_privacy
+  value: '%22optin%22'
+  domain: www.rte.ie
+  path: /
+  expires: 1789831139
+  size: 21
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:18:59.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 58167
+        lineNumber: 1
+        fileName: https://tag.aticdn.net/piano-analytics.js
+        functionName: co.setItem
+        source: '    at co.setItem (https://tag.aticdn.net/piano-analytics.js:1:58167)'
+      - columnNumber: 74428
+        lineNumber: 1
+        fileName: https://tag.aticdn.net/piano-analytics.js
+        functionName: go.setItem
+        source: '    at go.setItem (https://tag.aticdn.net/piano-analytics.js:1:74428)'
+    type: Cookie.JS
+    location: https://www.rte.ie
+  firstPartyStorage: false
+- name: ucid
+  value: k-KpyR8KEbc8d6in_1gSBw
+  domain: account.rte.ie
+  path: /
+  expires: 1787239142.291186
+  size: 26
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:19:02.291Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://account.rte.ie/accounts.webSdkBootstrap?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&pageURL=https%3A%2F%2Fwww.rte.ie%2Fculture%2F2025%2F0801%2F1526550-a-year-at-kylemore-abbey-how-we-made-the-new-documentary-series%2F&sdk=js_latest&sdkBuild=17783&format=json
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://account.rte.ie/accounts.webSdkBootstrap?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&pageURL=https%3A%2F%2Fwww.rte.ie%2Fculture%2F2025%2F0801%2F1526550-a-year-at-kylemore-abbey-how-we-made-the-new-documentary-series%2F&sdk=js_latest&sdkBuild=17783&format=json
+    type: Cookie.HTTP
+    location: >-
+      https://www.rte.ie/culture/2025/0801/1526550-a-year-at-kylemore-abbey-how-we-made-the-new-documentary-series/
+  firstPartyStorage: false
+- name: gmid
+  value: >-
+    gmid.ver4.AcbHgGwi7w._G4cCw4WTFMc5fMFcz-GGRjLD1XoxmfGzMJRq6d-VjVYY3hSd3sprOuzJSzOm4gC.JGIYUb7OXCCU245oRDIh6FVrlaXXNGNXslrpI71VEdHXwrkn7ut2w-qTT6cdtviXGvrBmIth-h_vovw-kpZyEw.sc3
+  domain: account.rte.ie
+  path: /
+  expires: 1787239142.290991
+  size: 180
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:19:02.290Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://account.rte.ie/accounts.webSdkBootstrap?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&pageURL=https%3A%2F%2Fwww.rte.ie%2Fculture%2F2025%2F0801%2F1526550-a-year-at-kylemore-abbey-how-we-made-the-new-documentary-series%2F&sdk=js_latest&sdkBuild=17783&format=json
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://account.rte.ie/accounts.webSdkBootstrap?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&pageURL=https%3A%2F%2Fwww.rte.ie%2Fculture%2F2025%2F0801%2F1526550-a-year-at-kylemore-abbey-how-we-made-the-new-documentary-series%2F&sdk=js_latest&sdkBuild=17783&format=json
+    type: Cookie.HTTP
+    location: >-
+      https://www.rte.ie/culture/2025/0801/1526550-a-year-at-kylemore-abbey-how-we-made-the-new-documentary-series/
+  firstPartyStorage: false
+- name: >-
+    gig_bootstrap_3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi
+  value: account_ver4
+  domain: rte.ie
+  path: /
+  expires: 1787239142
+  size: 92
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:19:02.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 168625
+        lineNumber: 53
+        fileName: >-
+          https://cdns.eu1.gigya.com/js/gigya.js?apikey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi
+        functionName: e.setCookie
+        source: '    at e.setCookie (https://cdns.eu1.gigya.com/js/gigya.js?apikey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi:53:168625)'
+      - columnNumber: 70098
+        lineNumber: 53
+        fileName: >-
+          https://cdns.eu1.gigya.com/js/gigya.js?apikey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi
+        functionName: e._setCookieInternal
+        source: '    at e._setCookieInternal (https://cdns.eu1.gigya.com/js/gigya.js?apikey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi:53:70098)'
+    type: Cookie.JS
+    location: >-
+      https://www.rte.ie/culture/2025/0801/1526550-a-year-at-kylemore-abbey-how-we-made-the-new-documentary-series/
+  firstPartyStorage: false
+- name: hasGmid
+  value: ver4
+  domain: account.rte.ie
+  path: /
+  expires: 1771600742.291229
+  size: 11
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-20T15:19:02.291Z
+  expiresDays: 184
+  log:
+    stack:
+      - fileName: >-
+          https://account.rte.ie/accounts.webSdkBootstrap?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&pageURL=https%3A%2F%2Fwww.rte.ie%2Fculture%2F2025%2F0801%2F1526550-a-year-at-kylemore-abbey-how-we-made-the-new-documentary-series%2F&sdk=js_latest&sdkBuild=17783&format=json
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://account.rte.ie/accounts.webSdkBootstrap?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&pageURL=https%3A%2F%2Fwww.rte.ie%2Fculture%2F2025%2F0801%2F1526550-a-year-at-kylemore-abbey-how-we-made-the-new-documentary-series%2F&sdk=js_latest&sdkBuild=17783&format=json
+    type: Cookie.HTTP
+    location: >-
+      https://www.rte.ie/culture/2025/0801/1526550-a-year-at-kylemore-abbey-how-we-made-the-new-documentary-series/
+  firstPartyStorage: false
+- name: atidvisitor
+  value: >-
+    %7B%22name%22%3A%22atidvisitor%22%2C%22val%22%3A%7B%22vrn%22%3A%22-592983-%22%2C%22at%22%3A%22%22%7D%2C%22options%22%3A%7B%22path%22%3A%22%2F%22%2C%22session%22%3A15724800%2C%22end%22%3A15724800%7D%7D
+  domain: www.rte.ie
+  path: /
+  expires: 1771427939.148113
+  size: 211
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-18T15:18:59.148Z
+  expiresDays: 182
+  log:
+    stack:
+      - columnNumber: 98
+        lineNumber: 153
+        fileName: https://tag.aticdn.net/592983/smarttag.js
+        functionName: q.setData
+        source: '    at q.setData (https://tag.aticdn.net/592983/smarttag.js:153:98)'
+      - columnNumber: 158
+        lineNumber: 155
+        fileName: https://tag.aticdn.net/592983/smarttag.js
+        functionName: c
+        source: '    at c (https://tag.aticdn.net/592983/smarttag.js:155:158)'
+    type: Cookie.JS
+    location: >-
+      https://www.rte.ie/culture/2025/0801/1526550-a-year-at-kylemore-abbey-how-we-made-the-new-documentary-series/
+  firstPartyStorage: false
+- name: OptanonConsent
+  value: >-
+    isGpcEnabled=0&datestamp=Wed+Aug+20+2025+16%3A19%3A00+GMT%2B0100+(British+Summer+Time)&version=202404.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=300a860b-99bd-495a-a773-f48555037957&interactionCount=0&isAnonUser=1&landingPath=NotLandingPage&AwaitingReconsent=false&groups=C0001%3A1%2CC0002%3A0%2CC0003%3A0%2CC0004%3A0
+  domain: rte.ie
+  path: /
+  expires: 1771255140
+  size: 344
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T15:19:00.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 22060
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202404.1.0/otBannerSdk.js
+        functionName: _t.setCookie
+        source: '    at _t.setCookie (https://cdn.cookielaw.org/scripttemplates/202404.1.0/otBannerSdk.js:7:22060)'
+      - columnNumber: 20356
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202404.1.0/otBannerSdk.js
+        functionName: _t.writeCookieParam
+        source: '    at _t.writeCookieParam (https://cdn.cookielaw.org/scripttemplates/202404.1.0/otBannerSdk.js:7:20356)'
+    type: Cookie.JS
+    location: >-
+      https://www.rte.ie/culture/2025/0801/1526550-a-year-at-kylemore-abbey-how-we-made-the-new-documentary-series/
+  firstPartyStorage: false
+- name: gig_canary
+  value: latest
+  domain: cdns.eu1.gigya.com
+  path: /
+  expires: 1755703741.169704
+  size: 16
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://rte.ie
+    hasCrossSiteAncestor: true
+  expiresUTC: 2025-08-20T15:29:01.169Z
+  expiresDays: 0.01
+  log:
+    stack:
+      - fileName: >-
+          https://cdns.eu1.gigya.com/sdk.config.get?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&httpStatusCodes=true&ver=1755703080000
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://cdns.eu1.gigya.com/sdk.config.get?apiKey=3_L-OXyAWCXfbx17zMDZJf-osSrOJvZ-XdrJSfZCvJoC1MRcStY6WjP2oDZj_TjeVi&httpStatusCodes=true&ver=1755703080000
+    type: Cookie.HTTP
+    location: >-
+      https://www.rte.ie/culture/2025/0801/1526550-a-year-at-kylemore-abbey-how-we-made-the-new-documentary-series/
+  firstPartyStorage: false

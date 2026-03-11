@@ -1,0 +1,749 @@
+- name: ar_debug
+  domain: pinterest.com
+  path: /
+  value: '1'
+  expires: 2026-08-20T11:21:32.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ct.pinterest.com/v3/?event=pagevisit&ed=%7B%22np%22%3A%22gtm%22%7D&tid=2613644251448&cb=1755688893050&dep=5%2CEVENT_TAGS_ABSENT&pd=%7B%22np%22%3A%22gtm%22%7D&ad=%7B%22loc%22%3A%22https%3A%2F%2Fmashable.com%2Fvideo%2Fstephen-colbert-doge-elon-musk-black-eye%22%2C%22ref%22%3A%22%22%2C%22if%22%3Afalse%2C%22sh%22%3A600%2C%22sw%22%3A800%2C%22mh%22%3A%2231a98a45%22%2C%22is_eu%22%3Atrue%2C%22architecture%22%3A%22%22%2C%22bitness%22%3A%22%22%2C%22brands%22%3A%5B%7B%22brand%22%3A%22Chromium%22%2C%22version%22%3A%22137%22%7D%2C%7B%22brand%22%3A%22Not%2FA)Brand%22%2C%22version%22%3A%2224%22%7D%5D%2C%22mobile%22%3Afalse%2C%22model%22%3A%22%22%2C%22platform%22%3A%22Windows%22%2C%22platformVersion%22%3A%22%22%2C%22uaFullVersion%22%3A%22%22%2C%22ecm_enabled%22%3Atrue%7D
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ct.pinterest.com/v3/?event=pagevisit&ed=%7B%22np%22%3A%22gtm%22%7D&tid=2613644251448&cb=1755688893050&dep=5%2CEVENT_TAGS_ABSENT&pd=%7B%22np%22%3A%22gtm%22%7D&ad=%7B%22loc%22%3A%22https%3A%2F%2Fmashable.com%2Fvideo%2Fstephen-colbert-doge-elon-musk-black-eye%22%2C%22ref%22%3A%22%22%2C%22if%22%3Afalse%2C%22sh%22%3A600%2C%22sw%22%3A800%2C%22mh%22%3A%2231a98a45%22%2C%22is_eu%22%3Atrue%2C%22architecture%22%3A%22%22%2C%22bitness%22%3A%22%22%2C%22brands%22%3A%5B%7B%22brand%22%3A%22Chromium%22%2C%22version%22%3A%22137%22%7D%2C%7B%22brand%22%3A%22Not%2FA)Brand%22%2C%22version%22%3A%2224%22%7D%5D%2C%22mobile%22%3Afalse%2C%22model%22%3A%22%22%2C%22platform%22%3A%22Windows%22%2C%22platformVersion%22%3A%22%22%2C%22uaFullVersion%22%3A%22%22%2C%22ecm_enabled%22%3Atrue%7D
+    type: Cookie.HTTP
+    location: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: _pinterest_ct_ua
+  domain: ct.pinterest.com
+  path: /
+  value: >-
+    TWc9PSZOWVFDcmZYSkl3M2JWUlNER0I4MEhaNXVrQUlLekJkeHJHcHgrYkYwY1pPc2J5K2JBbnVhd1ZxeSszeU5NdlNpVng4VmdtbEZkT3RzV0YyUG4vK0MwWFJCdUpydW55NTJFZjVoY1lTVTkvdz0mQ1Q1dVFUNFp1bnlhVEp3RXlKaFVFQVo2YzA0PQ==
+  expires: 2026-08-20T11:21:32.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ct.pinterest.com/v3/?event=pagevisit&ed=%7B%22np%22%3A%22gtm%22%7D&tid=2613644251448&cb=1755688893050&dep=5%2CEVENT_TAGS_ABSENT&pd=%7B%22np%22%3A%22gtm%22%7D&ad=%7B%22loc%22%3A%22https%3A%2F%2Fmashable.com%2Fvideo%2Fstephen-colbert-doge-elon-musk-black-eye%22%2C%22ref%22%3A%22%22%2C%22if%22%3Afalse%2C%22sh%22%3A600%2C%22sw%22%3A800%2C%22mh%22%3A%2231a98a45%22%2C%22is_eu%22%3Atrue%2C%22architecture%22%3A%22%22%2C%22bitness%22%3A%22%22%2C%22brands%22%3A%5B%7B%22brand%22%3A%22Chromium%22%2C%22version%22%3A%22137%22%7D%2C%7B%22brand%22%3A%22Not%2FA)Brand%22%2C%22version%22%3A%2224%22%7D%5D%2C%22mobile%22%3Afalse%2C%22model%22%3A%22%22%2C%22platform%22%3A%22Windows%22%2C%22platformVersion%22%3A%22%22%2C%22uaFullVersion%22%3A%22%22%2C%22ecm_enabled%22%3Atrue%7D
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ct.pinterest.com/v3/?event=pagevisit&ed=%7B%22np%22%3A%22gtm%22%7D&tid=2613644251448&cb=1755688893050&dep=5%2CEVENT_TAGS_ABSENT&pd=%7B%22np%22%3A%22gtm%22%7D&ad=%7B%22loc%22%3A%22https%3A%2F%2Fmashable.com%2Fvideo%2Fstephen-colbert-doge-elon-musk-black-eye%22%2C%22ref%22%3A%22%22%2C%22if%22%3Afalse%2C%22sh%22%3A600%2C%22sw%22%3A800%2C%22mh%22%3A%2231a98a45%22%2C%22is_eu%22%3Atrue%2C%22architecture%22%3A%22%22%2C%22bitness%22%3A%22%22%2C%22brands%22%3A%5B%7B%22brand%22%3A%22Chromium%22%2C%22version%22%3A%22137%22%7D%2C%7B%22brand%22%3A%22Not%2FA)Brand%22%2C%22version%22%3A%2224%22%7D%5D%2C%22mobile%22%3Afalse%2C%22model%22%3A%22%22%2C%22platform%22%3A%22Windows%22%2C%22platformVersion%22%3A%22%22%2C%22uaFullVersion%22%3A%22%22%2C%22ecm_enabled%22%3Atrue%7D
+    type: Cookie.HTTP
+    location: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: device_uuid
+  domain: spot.im
+  path: /
+  value: 67bb538f-c1c9-4cef-b6a4-94f38ff5b9bf
+  expires: 2026-08-20T11:21:32.000Z
+  log:
+    stack:
+      - fileName: https://api-2-0.spot.im/v1.0.0/authenticate
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://api-2-0.spot.im/v1.0.0/authenticate
+    type: Cookie.HTTP
+    location: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: access_token
+  domain: spot.im
+  path: /
+  value: >-
+    eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6IiIsInZlcmlmaWVkIjpmYWxzZSwidXNlcl9pZCI6InVfN05VTGEyVVZEU3hPIiwiZGlzcGxheV9uYW1lIjoiQmx1ZVdoZWVsIiwidXNlcl9uYW1lIjoiQmx1ZVdoZWVsIiwicmVnaXN0ZXJlZCI6ZmFsc2UsImltYWdlX2lkIjoiI0JsdWUtV2hlZWwiLCJyb2xlcyI6W10sInNzb19kYXRhIjpudWxsLCJwcm92aWRlcnMiOm51bGwsInJlcHV0YXRpb24iOnt9LCJsb2NhdGlvbiI6IiIsImlzX21vZGVyYXRpb25fdmlld2VyIjpmYWxzZSwic3BvdF9pZCI6InNwX29IRTEzNnZrIiwibGFzdF9jaGVjayI6MTc1NTY4ODg5MywidmVyc2lvbiI6MiwieC1zcG90aW0tdG9rZW4iOiIwMTI1MDgyMHlqdFdXRy43MjQyOWZhZDcyNTM3M2RkOTdkODk0Mjk3YzA1ZTk4ZTRlYWM3NTViYWNmOGYzODg0ZmIxN2U0N2VmYWFlZDQ5IiwicGVybWlzc2lvbnMiOm51bGwsInNwb3RpbS1kZXZpY2UtdjIiOiJkX0cza2l0T0Z2cDRNSjRFRmRqemp5IiwibmV0d29yayI6eyJuZXR3b3JrX2lkIjoibmV0X3BjbWFnIiwibmV0d29ya19uYW1lIjoicGNtYWciLCJuZXR3b3JrX2ltYWdlX2lkIjoiOWJmMmMyYmFmZGVmOGEwNGI0NWQ4NDc4OGVmYzVhODUiLCJuZXR3b3JrX2NvbG9yIjoiIn0sInNwb3RfbmFtZSI6IiIsImRvbWFpbiI6IiIsInJvbGVzX251bWJlciI6MCwidGVtcF91c2VyIjpmYWxzZSwiZXhwIjoxNzg0MTEwODkzLCJzdWIiOiJ1XzdOVUxhMlVWRFN4TyJ9.IX6QdxEza2ZkHgQFrBJ__Ti-LaCi8-XZGG7Csi6l9Gg
+  expires: 2026-07-15T10:21:33.000Z
+  log:
+    stack:
+      - fileName: https://api-2-0.spot.im/v1.0.0/authenticate
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://api-2-0.spot.im/v1.0.0/authenticate
+    type: Cookie.HTTP
+    location: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  expiresDays: 328.96
+  session: false
+  firstPartyStorage: false
+- name: cedsess
+  domain: channelexco.com
+  path: /
+  value: 085ae3b4-8792-4b19-9309-4eca02922eb0
+  expires: 2025-11-18T11:21:32.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://p.channelexco.com/player/player.js?p=1021264191&sfid=0010J00001l1J64QAE&d=https%253A%252F%252Fmashable.com%252Fvideo%252Fstephen-colbert-doge-elon-musk-black-eye&w=640&h=360&asr=1&auction=1&auctionFast=5&publisherType=publisher&rv=true&pub=1&pageLoadUid=ced98f12-8b0c-40d8-af05-267d9285d4c1&hu=true&ijsn=true&b64e=1&cnl=2&impDetail=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://p.channelexco.com/player/player.js?p=1021264191&sfid=0010J00001l1J64QAE&d=https%253A%252F%252Fmashable.com%252Fvideo%252Fstephen-colbert-doge-elon-musk-black-eye&w=640&h=360&asr=1&auction=1&auctionFast=5&publisherType=publisher&rv=true&pub=1&pageLoadUid=ced98f12-8b0c-40d8-af05-267d9285d4c1&hu=true&ijsn=true&b64e=1&cnl=2&impDetail=1
+    type: Cookie.HTTP
+    location: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: _cb
+  value: CwxV50iyHhqDK9Nc1
+  domain: mashable.com
+  path: /
+  expires: 1789816892
+  size: 20
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T11:21:32.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  firstPartyStorage: false
+- name: _chartbeat2
+  value: .1755688892262.1755688892262.1.BSZVX1BV7q_9CmZoUNPQHOxCFvbBg.1
+  domain: mashable.com
+  path: /
+  expires: 1789816892
+  size: 73
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T11:21:32.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  firstPartyStorage: false
+- name: opt_out
+  value: '1'
+  domain: mashable.com
+  path: /
+  expires: 1789644093.318118
+  size: 8
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-17T11:21:33.318Z
+  expiresDays: 393
+  log:
+    stack:
+      - columnNumber: 263
+        lineNumber: 14
+        fileName: https://cdn.ziffstatic.com/jst/zdconsent.js
+        functionName: Ba
+        source: '    at Ba (https://cdn.ziffstatic.com/jst/zdconsent.js:14:263)'
+      - columnNumber: 163
+        lineNumber: 16
+        fileName: https://cdn.ziffstatic.com/jst/zdconsent.js
+        functionName: Da
+        source: '    at Da (https://cdn.ziffstatic.com/jst/zdconsent.js:16:163)'
+    type: Cookie.JS
+    location: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  firstPartyStorage: false
+- name: _pin_unauth
+  value: dWlkPU1HVm1Zakl3TlRrdE4yVmpZeTAwTmpKbUxUZ3dNV010TUROaFpEazRORFE1TlRBNA
+  domain: mashable.com
+  path: /
+  expires: 1787224893
+  size: 81
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:21:33.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 34216
+        lineNumber: 1
+        fileName: https://s.pinimg.com/ct/lib/main.31a98a45.js
+        functionName: s.writeCookie
+        source: '    at s.writeCookie (https://s.pinimg.com/ct/lib/main.31a98a45.js:1:34216)'
+      - columnNumber: 34990
+        lineNumber: 1
+        fileName: https://s.pinimg.com/ct/lib/main.31a98a45.js
+        functionName: s.dropCookie
+        source: '    at s.dropCookie (https://s.pinimg.com/ct/lib/main.31a98a45.js:1:34990)'
+    type: Cookie.JS
+    location: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  firstPartyStorage: false
+- name: OptanonConsent
+  value: >-
+    isGpcEnabled=0&datestamp=Wed+Aug+20+2025+12%3A21%3A33+GMT%2B0100+(British+Summer+Time)&version=202507.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=b618943f-d4eb-42ff-bae2-b52d7d3ef0c0&interactionCount=0&isAnonUser=1&landingPath=https%3A%2F%2Fmashable.com%2Fvideo%2Fstephen-colbert-doge-elon-musk-black-eye&groups=C0002%3A0%2CC0003%3A0%2CC0004%3A0%2CC0001%3A1%2CV2STACK42%3A0&genVendors=
+  domain: mashable.com
+  path: /
+  expires: 1787224893
+  size: 411
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:21:33.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 23
+        lineNumber: 8
+        fileName: https://cdn.ziffstatic.com/jst/zdconsent.js
+        functionName: __ZDConsentSetCookie
+        source: '    at __ZDConsentSetCookie (https://cdn.ziffstatic.com/jst/zdconsent.js:8:23)'
+      - columnNumber: 37346
+        lineNumber: 7
+        fileName: https://cdn.ziffstatic.com/jst/otBannerSdk.202507.1.0.js
+        functionName: xt.setCookie
+        source: '    at xt.setCookie (https://cdn.ziffstatic.com/jst/otBannerSdk.202507.1.0.js:7:37346)'
+    type: Cookie.JS
+    location: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  firstPartyStorage: false
+- name: mm-user-id
+  value: pd0IDD73OnHFjaxD
+  domain: mashable.com
+  path: /
+  expires: 1771590095
+  size: 26
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-20T12:21:35.000Z
+  expiresDays: 184.04
+  log:
+    stack:
+      - columnNumber: 878378
+        lineNumber: 1
+        fileName: https://mp.mmvideocdn.com/mini-player/prod/voltax_mp.js
+        functionName: d
+        source: '    at d (https://mp.mmvideocdn.com/mini-player/prod/voltax_mp.js:1:878378)'
+      - columnNumber: 827610
+        lineNumber: 1
+        fileName: https://mp.mmvideocdn.com/mini-player/prod/voltax_mp.js
+        functionName: new t
+        source: '    at new t (https://mp.mmvideocdn.com/mini-player/prod/voltax_mp.js:1:827610)'
+    type: Cookie.JS
+    location: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  firstPartyStorage: false
+- name: _pn
+  value: >-
+    eyJzdWIiOnsidWRyIjowLCJpZCI6ImlBeWIxYTJzb1RlUDkzM2hsTkFWb3dEN2QzOVVQT0hQIiwic3MiOjB9LCJsdWEiOjE3NTU2ODg4OTI4NDZ9
+  domain: mashable.com
+  path: /
+  expires: 1771240892
+  size: 115
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T11:21:32.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 96130
+        lineNumber: 1
+        fileName: >-
+          https://cdn.p-n.io/pushly-sdk.min.js?domain_key=TXpY3X8ls7A4Zbp78hzgCks4F8YHWBaGK9tn
+        functionName: set _documentCookie
+        source: '    at set _documentCookie (https://cdn.p-n.io/pushly-sdk.min.js?domain_key=TXpY3X8ls7A4Zbp78hzgCks4F8YHWBaGK9tn:1:96130)'
+      - columnNumber: 99009
+        lineNumber: 1
+        fileName: >-
+          https://cdn.p-n.io/pushly-sdk.min.js?domain_key=TXpY3X8ls7A4Zbp78hzgCks4F8YHWBaGK9tn
+        functionName: e._persist
+        source: '    at e._persist (https://cdn.p-n.io/pushly-sdk.min.js?domain_key=TXpY3X8ls7A4Zbp78hzgCks4F8YHWBaGK9tn:1:99009)'
+    type: Cookie.JS
+    location: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  firstPartyStorage: false
+- name: pbjs-unifiedid
+  value: >-
+    %7B%22TDID_LOOKUP%22%3A%22FALSE%22%2C%22TDID_CREATED_AT%22%3A%222025-08-20T11%3A21%3A33%22%7D
+  domain: mashable.com
+  path: /
+  expires: 1760872894
+  size: 107
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T11:21:34.000Z
+  expiresDays: 60
+  log:
+    stack:
+      - columnNumber: 103213
+        lineNumber: 2
+        fileName: https://exbd.ex.co/sdk.js
+        source: '    at https://exbd.ex.co/sdk.js:2:103213'
+      - columnNumber: 102688
+        lineNumber: 2
+        fileName: https://exbd.ex.co/sdk.js
+        functionName: i
+        source: '    at i (https://exbd.ex.co/sdk.js:2:102688)'
+    type: Cookie.JS
+    location: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  firstPartyStorage: false
+- name: pbjs-unifiedid_cst
+  value: VyxHLMwsHQ%3D%3D
+  domain: mashable.com
+  path: /
+  expires: 1760872894
+  size: 34
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T11:21:34.000Z
+  expiresDays: 60
+  log:
+    stack:
+      - columnNumber: 103213
+        lineNumber: 2
+        fileName: https://exbd.ex.co/sdk.js
+        source: '    at https://exbd.ex.co/sdk.js:2:103213'
+      - columnNumber: 102688
+        lineNumber: 2
+        fileName: https://exbd.ex.co/sdk.js
+        functionName: i
+        source: '    at i (https://exbd.ex.co/sdk.js:2:102688)'
+    type: Cookie.JS
+    location: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  firstPartyStorage: false
+- name: zd_psly
+  value: '1'
+  domain: mashable.com
+  path: /
+  expires: 1758370893
+  size: 8
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-20T12:21:33.000Z
+  expiresDays: 31.04
+  log:
+    stack:
+      - columnNumber: 105069
+        lineNumber: 1
+        fileName: https://cdn.static.zdbb.net/js/z0WVjCBSEeGLoxIxOQVEwQ.min.js
+        functionName: zd.core.utilities.setMonthCookie
+        source: '    at zd.core.utilities.setMonthCookie (https://cdn.static.zdbb.net/js/z0WVjCBSEeGLoxIxOQVEwQ.min.js:1:105069)'
+      - columnNumber: 153074
+        lineNumber: 1
+        fileName: https://cdn.static.zdbb.net/js/z0WVjCBSEeGLoxIxOQVEwQ.min.js
+        functionName: zd.core.signals.executeInternalSwaps
+        source: '    at zd.core.signals.executeInternalSwaps (https://cdn.static.zdbb.net/js/z0WVjCBSEeGLoxIxOQVEwQ.min.js:1:153074)'
+    type: Cookie.JS
+    location: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  firstPartyStorage: false
+- name: _lr_env_src_ats
+  value: 'false'
+  domain: mashable.com
+  path: /
+  expires: 1758280894
+  size: 20
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T11:21:34.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 103213
+        lineNumber: 2
+        fileName: https://exbd.ex.co/sdk.js
+        source: '    at https://exbd.ex.co/sdk.js:2:103213'
+      - columnNumber: 102688
+        lineNumber: 2
+        fileName: https://exbd.ex.co/sdk.js
+        functionName: i
+        source: '    at i (https://exbd.ex.co/sdk.js:2:102688)'
+    type: Cookie.JS
+    location: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  firstPartyStorage: false
+- name: fu
+  value: '1'
+  domain: mashable.com
+  path: /
+  expires: 1758280892
+  size: 3
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T11:21:32.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 105368
+        lineNumber: 1
+        fileName: https://cdn.static.zdbb.net/js/z0WVjCBSEeGLoxIxOQVEwQ.min.js
+        functionName: zd.core.utilities.setCookie
+        source: '    at zd.core.utilities.setCookie (https://cdn.static.zdbb.net/js/z0WVjCBSEeGLoxIxOQVEwQ.min.js:1:105368)'
+      - columnNumber: 112366
+        lineNumber: 1
+        fileName: https://cdn.static.zdbb.net/js/z0WVjCBSEeGLoxIxOQVEwQ.min.js
+        functionName: zd.core.utilities.isFreshUser
+        source: '    at zd.core.utilities.isFreshUser (https://cdn.static.zdbb.net/js/z0WVjCBSEeGLoxIxOQVEwQ.min.js:1:112366)'
+    type: Cookie.JS
+    location: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  firstPartyStorage: false
+- name: _lr_retry_request
+  value: 'true'
+  domain: mashable.com
+  path: /
+  expires: 1755692494
+  size: 21
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T12:21:34.000Z
+  expiresDays: 0.04
+  log:
+    stack:
+      - columnNumber: 103213
+        lineNumber: 2
+        fileName: https://exbd.ex.co/sdk.js
+        source: '    at https://exbd.ex.co/sdk.js:2:103213'
+      - columnNumber: 102688
+        lineNumber: 2
+        fileName: https://exbd.ex.co/sdk.js
+        functionName: i
+        source: '    at i (https://exbd.ex.co/sdk.js:2:102688)'
+    type: Cookie.JS
+    location: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  firstPartyStorage: false
+- name: session
+  value: mDiU0HC6aKmejvu34d
+  domain: mashable.com
+  path: /
+  expires: 1755692491
+  size: 25
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T12:21:31.000Z
+  expiresDays: 0.04
+  log:
+    stack:
+      - columnNumber: 391
+        lineNumber: 1
+        fileName: >-
+          https://mashable.com/js/ga-session.js?id=a369edb1387d56de7a50d35b4d472e18
+        functionName: t.set
+        source: '    at t.set (https://mashable.com/js/ga-session.js?id=a369edb1387d56de7a50d35b4d472e18:1:391)'
+      - columnNumber: 3347
+        lineNumber: 1
+        fileName: >-
+          https://mashable.com/js/ga-session.js?id=a369edb1387d56de7a50d35b4d472e18
+        source: '    at https://mashable.com/js/ga-session.js?id=a369edb1387d56de7a50d35b4d472e18:1:3347'
+    type: Cookie.JS
+    location: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  firstPartyStorage: false
+- name: mm-session-id
+  value: sVIkwbxoc79FZgkj
+  domain: mashable.com
+  path: /
+  expires: 1755690695
+  size: 29
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:51:35.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 878378
+        lineNumber: 1
+        fileName: https://mp.mmvideocdn.com/mini-player/prod/voltax_mp.js
+        functionName: d
+        source: '    at d (https://mp.mmvideocdn.com/mini-player/prod/voltax_mp.js:1:878378)'
+      - columnNumber: 827653
+        lineNumber: 1
+        fileName: https://mp.mmvideocdn.com/mini-player/prod/voltax_mp.js
+        functionName: new t
+        source: '    at new t (https://mp.mmvideocdn.com/mini-player/prod/voltax_mp.js:1:827653)'
+    type: Cookie.JS
+    location: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  firstPartyStorage: false
+- name: mm-src-01jv4aebqzhptek7
+  value: https://mp.mmvideocdn.com/mini-player/prod/voltax_mp.js
+  domain: mashable.com
+  path: /video
+  expires: 1755690694.552338
+  size: 78
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:51:34.552Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 29
+        lineNumber: 23
+        fileName: >-
+          https://players.voltaxservices.io/players/01grm2e3xw4k/code?mm-referer=https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+        source: '    at https://players.voltaxservices.io/players/01grm2e3xw4k/code?mm-referer=https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye:23:29'
+      - columnNumber: 6
+        lineNumber: 41
+        fileName: >-
+          https://players.voltaxservices.io/players/01grm2e3xw4k/code?mm-referer=https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+        source: '    at https://players.voltaxservices.io/players/01grm2e3xw4k/code?mm-referer=https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye:41:6'
+    type: Cookie.JS
+    location: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  firstPartyStorage: false
+- name: spotim_visitId
+  value: >-
+    {%22visitId%22:%2267bb538f-c1c9-4cef-b6a4-94f38ff5b9bf%22%2C%22creationDate%22:%22Wed%20Aug%2020%202025%2012:21:33%20GMT+0100%20(British%20Summer%20Time)%22%2C%22duration%22:1}
+  domain: mashable.com
+  path: /
+  expires: 1755690694
+  size: 190
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:51:34.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 11897
+        lineNumber: 2
+        fileName: >-
+          https://static-cdn.spot.im/production/social/tags/RC-OW-34049-2/launcher/236-bundle.js
+        functionName: o.i [as set]
+        source: '    at o.i [as set] (https://static-cdn.spot.im/production/social/tags/RC-OW-34049-2/launcher/236-bundle.js:2:11897)'
+      - columnNumber: 17646
+        lineNumber: 1
+        fileName: >-
+          https://static-cdn.spot.im/production/social/tags/RC-OW-34049-2/launcher/775-bundle.js
+        functionName: O
+        source: '    at O (https://static-cdn.spot.im/production/social/tags/RC-OW-34049-2/launcher/775-bundle.js:1:17646)'
+    type: Cookie.JS
+    location: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  firstPartyStorage: false
+- name: _cb_svref
+  value: external
+  domain: mashable.com
+  path: /
+  expires: 1755690692
+  size: 17
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:51:32.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  firstPartyStorage: false
+- name: __cf_bm
+  value: >-
+    AKqY5Ulx0ySu2MS8XxRnOxVUYGaAWaideAQvl0zCtrs-1755688891-1.0.1.1-f42mtKa.4CGXHJhHT7WFDdX14fSSd.UyQ6oZeRb_EfG5xrTmLN4HO.rCj0VcldjE.tp.dmt9QOJLl.btuZ.o5hJA6Om_XlUeIzwyAmztNSo
+  domain: mashable.com
+  path: /
+  expires: 1755690691.745
+  size: 177
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:51:31.745Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: geoCC
+  value: GB
+  domain: mashable.com
+  path: /
+  expires: -1
+  size: 7
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: >-
+          https://g.mashable.com/mashable.js?url=https%3A%2F%2Fmashable.com%2Fvideo%2Fstephen-colbert-doge-elon-musk-black-eye
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://g.mashable.com/mashable.js?url=https%3A%2F%2Fmashable.com%2Fvideo%2Fstephen-colbert-doge-elon-musk-black-eye
+    type: Cookie.HTTP
+    location: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  firstPartyStorage: false
+- name: _cbt
+  domain: mashable.com
+  path: /video
+  value: _cbt
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 211
+        lineNumber: 18
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: mb
+        source: '    at mb (https://static.chartbeat.com/js/chartbeat_video.js:18:211)'
+      - columnNumber: 128
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: jc
+        source: '    at jc (https://static.chartbeat.com/js/chartbeat_video.js:36:128)'
+    type: Cookie.JS
+    location: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  session: true
+  firstPartyStorage: false
+- name: _sw_tld_check
+  domain: mashable.com
+  path: /video
+  value: cookie
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 99496
+        lineNumber: 1
+        fileName: >-
+          https://cdn.p-n.io/pushly-sdk.min.js?domain_key=TXpY3X8ls7A4Zbp78hzgCks4F8YHWBaGK9tn
+        source: '    at https://cdn.p-n.io/pushly-sdk.min.js?domain_key=TXpY3X8ls7A4Zbp78hzgCks4F8YHWBaGK9tn:1:99496'
+      - columnNumber: 99664
+        lineNumber: 1
+        fileName: >-
+          https://cdn.p-n.io/pushly-sdk.min.js?domain_key=TXpY3X8ls7A4Zbp78hzgCks4F8YHWBaGK9tn
+        functionName: e._getDomain
+        source: '    at e._getDomain (https://cdn.p-n.io/pushly-sdk.min.js?domain_key=TXpY3X8ls7A4Zbp78hzgCks4F8YHWBaGK9tn:1:99664)'
+    type: Cookie.JS
+    location: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  session: true
+  firstPartyStorage: false
+- name: ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/
+  domain: mashable.com
+  path: /video
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 6978
+        lineNumber: 2
+        fileName: >-
+          https://assets.bounceexchange.com/assets/smart-tag/versioned/cjs_min_c84323e2726f3e99b307ab7740c6434b.js
+        source: '    at https://assets.bounceexchange.com/assets/smart-tag/versioned/cjs_min_c84323e2726f3e99b307ab7740c6434b.js:2:6978'
+      - columnNumber: 7155
+        lineNumber: 2
+        fileName: >-
+          https://assets.bounceexchange.com/assets/smart-tag/versioned/cjs_min_c84323e2726f3e99b307ab7740c6434b.js
+        functionName: '166'
+        source: '    at 166 (https://assets.bounceexchange.com/assets/smart-tag/versioned/cjs_min_c84323e2726f3e99b307ab7740c6434b.js:2:7155)'
+    type: Cookie.JS
+    location: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  session: true
+  firstPartyStorage: false

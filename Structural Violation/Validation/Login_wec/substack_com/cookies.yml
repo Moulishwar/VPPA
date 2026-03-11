@@ -1,0 +1,499 @@
+- name: ajs_anonymous_id
+  domain: substack.com
+  path: /
+  value: '%222632718b-b9e1-4587-8d89-6f253b1e096b%22'
+  expires: 2026-08-20T15:23:32.000Z
+  log:
+    stack:
+      - columnNumber: 917
+        lineNumber: 1
+        fileName: https://substackcdn.com/bundle/static/js/4017.ba5337ed.js
+        functionName: r [as set]
+        source: '    at r [as set] (https://substackcdn.com/bundle/static/js/4017.ba5337ed.js:1:917)'
+      - columnNumber: 1074
+        lineNumber: 1
+        fileName: https://substackcdn.com/bundle/static/js/7680.d23c752d.js
+        functionName: _
+        source: '    at _ (https://substackcdn.com/bundle/static/js/7680.d23c752d.js:1:1074)'
+    type: Cookie.JS
+    location: https://www.meidasplus.com
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: ajs_anonymous_id
+  domain: www.meidasplus.com
+  path: /
+  value: '%225c75eec2-1d28-42bf-985c-07a07292a486%22'
+  expires: 2026-08-20T15:23:31.000Z
+  log:
+    stack:
+      - columnNumber: 1227
+        lineNumber: 1
+        fileName: https://substackcdn.com/bundle/static/js/9078.11db29a3.js
+        functionName: i [as set]
+        source: '    at i [as set] (https://substackcdn.com/bundle/static/js/9078.11db29a3.js:1:1227)'
+      - columnNumber: 2778
+        lineNumber: 1
+        fileName: https://substackcdn.com/bundle/static/js/5126.1bcd6c3a.js
+        functionName: u
+        source: '    at u (https://substackcdn.com/bundle/static/js/5126.1bcd6c3a.js:1:2778)'
+    type: Cookie.JS
+    location: https://www.meidasplus.com/p/top-oversight-dem-demands-hearings
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: ab_experiment_sampled
+  domain: www.meidasplus.com
+  path: /
+  value: '%22false%22'
+  expires: 2026-08-20T15:23:30.000Z
+  log:
+    stack:
+      - fileName: https://www.meidasplus.com/p/top-oversight-dem-demands-hearings
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.meidasplus.com/p/top-oversight-dem-demands-hearings
+    type: Cookie.HTTP
+    location: about:blank
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: ab_testing_id
+  domain: www.meidasplus.com
+  path: /
+  value: '%22bd8283a3-851a-4545-9fa0-cd6a914c3121%22'
+  expires: 2026-08-20T15:23:30.000Z
+  log:
+    stack:
+      - fileName: https://www.meidasplus.com/p/top-oversight-dem-demands-hearings
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.meidasplus.com/p/top-oversight-dem-demands-hearings
+    type: Cookie.HTTP
+    location: about:blank
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: muxData
+  value: sid=e2cf47ac-f74f-4027-881b-118a6c02263c&sst=1755703419243&sex=1755704922680
+  domain: www.meidasplus.com
+  path: /
+  expires: 1790263422.680524
+  size: 83
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:23:42.680Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 950
+        lineNumber: 11
+        fileName: https://substackcdn.com/bundle/static/js/async/5590.c6b3d056.js
+        functionName: a [as set]
+        source: '    at a [as set] (https://substackcdn.com/bundle/static/js/async/5590.c6b3d056.js:11:950)'
+      - columnNumber: 26279
+        lineNumber: 5
+        fileName: https://substackcdn.com/bundle/static/js/async/5590.c6b3d056.js
+        functionName: ec
+        source: '    at ec (https://substackcdn.com/bundle/static/js/async/5590.c6b3d056.js:5:26279)'
+    type: Cookie.JS
+    location: https://www.meidasplus.com/p/top-oversight-dem-demands-hearings
+  firstPartyStorage: false
+- name: cf_clearance
+  value: >-
+    Ypl8yGwhlJMQYuudXoDnuT8UsaXfa2PEk3rRY6viGCg-1755703412-1.2.1.1-l3rNuaxIoQS3cpvfECZ24_uQX3gaYg13OoukIlBvz8oHkHSkKYYz0nfTgiP5Ph.cm_xF5Cna3rxaNijGWW.nvk990SuQ_p6gmE4PsxendIDcnxz4OTuqJlUYn1QUrUDGpehvr6Qsq9Rq28ysPG7Kefa2oTC_hSKikXcC2b4U6vTLlx2YQLUgnyjmx1X51vNGHIymtwD9ZKqTewh6DMSS2h4N_WF8GYUvDO3nNG9vfK0
+  domain: substack.com
+  path: /
+  expires: 1787239412.675175
+  size: 310
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://meidasplus.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-08-20T15:23:32.675Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://substack.com/cdn-cgi/challenge-platform/h/b/jsd/r/0.628158639619468:1755699935:QomwrTwNGTSlNT-zbsROqf_j_wdZHYecA_Eh1VNXe8g/9722e471cf920ab7
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/cdn-cgi/challenge-platform/h/b/jsd/r/0.628158639619468:1755699935:QomwrTwNGTSlNT-zbsROqf_j_wdZHYecA_Eh1VNXe8g/9722e471cf920ab7
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/top-oversight-dem-demands-hearings
+  firstPartyStorage: false
+- name: ab_testing_id
+  value: '%2210ec9fc9-849a-4cbe-9cc0-e7220c738b7b%22'
+  domain: substack.com
+  path: /
+  expires: 1787239410.314681
+  size: 55
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:23:30.314Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: https://substack.com/channel-frame
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/channel-frame
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/top-oversight-dem-demands-hearings
+  firstPartyStorage: false
+- name: ab_experiment_sampled
+  value: '%22false%22'
+  domain: substack.com
+  path: /
+  expires: 1787239410.314512
+  size: 32
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:23:30.314Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: https://substack.com/channel-frame
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/channel-frame
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/top-oversight-dem-demands-hearings
+  firstPartyStorage: false
+- name: cookie_storage_key
+  value: 42101dd7-6ffd-4539-b90f-8e851a04cf27
+  domain: www.meidasplus.com
+  path: /
+  expires: 1763479412.543346
+  size: 54
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T15:23:32.543Z
+  expiresDays: 90
+  log:
+    stack:
+      - fileName: https://www.meidasplus.com/api/v1/post/170614222/facepile
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.meidasplus.com/api/v1/post/170614222/facepile
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/top-oversight-dem-demands-hearings
+  firstPartyStorage: false
+- name: substack.lli
+  value: '0'
+  domain: substack.com
+  path: /
+  expires: 1763479410.314787
+  size: 13
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T15:23:30.314Z
+  expiresDays: 90
+  log:
+    stack:
+      - fileName: https://substack.com/session-attribution-frame
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/session-attribution-frame
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/top-oversight-dem-demands-hearings
+  firstPartyStorage: false
+- name: cookie_storage_key
+  value: 20413954-e6ce-41dd-b87f-eebc725e0cb5
+  domain: substack.com
+  path: /
+  expires: 1763479410.314766
+  size: 54
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T15:23:30.314Z
+  expiresDays: 90
+  log:
+    stack:
+      - fileName: https://substack.com/channel-frame
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/channel-frame
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/top-oversight-dem-demands-hearings
+  firstPartyStorage: false
+- name: AWSALBTGCORS
+  value: >-
+    nJFwv5mdBgQdAzr4QBLvg+DW+Y3f4vsN9tjG0jCdS8py3tLl5/dL2E668l0A6i4ATvnUWyGMRFUdJhafFtiyZjUYkN9IBsHAt/hih7dcjOAusTgvK1J94RJwkJc9e2qcy6KsIIPGhphPnzJVBbAI2B+GHADLV1zvUm5mr3dasftJ
+  domain: www.meidasplus.com
+  path: /
+  expires: 1756308219.060304
+  size: 184
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T15:23:39.060Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: >-
+          https://www.meidasplus.com/api/v1/video/upload/d76c44aa-fe53-42ca-ab03-90812ae237e7/src?override_publication_id=3078900&preview=false&type=hls
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.meidasplus.com/api/v1/video/upload/d76c44aa-fe53-42ca-ab03-90812ae237e7/src?override_publication_id=3078900&preview=false&type=hls
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/top-oversight-dem-demands-hearings
+  firstPartyStorage: false
+- name: AWSALBTG
+  value: >-
+    nJFwv5mdBgQdAzr4QBLvg+DW+Y3f4vsN9tjG0jCdS8py3tLl5/dL2E668l0A6i4ATvnUWyGMRFUdJhafFtiyZjUYkN9IBsHAt/hih7dcjOAusTgvK1J94RJwkJc9e2qcy6KsIIPGhphPnzJVBbAI2B+GHADLV1zvUm5mr3dasftJ
+  domain: www.meidasplus.com
+  path: /
+  expires: 1756308219.060123
+  size: 180
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T15:23:39.060Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: >-
+          https://www.meidasplus.com/api/v1/video/upload/d76c44aa-fe53-42ca-ab03-90812ae237e7/src?override_publication_id=3078900&preview=false&type=hls
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.meidasplus.com/api/v1/video/upload/d76c44aa-fe53-42ca-ab03-90812ae237e7/src?override_publication_id=3078900&preview=false&type=hls
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/top-oversight-dem-demands-hearings
+  firstPartyStorage: false
+- name: AWSALBTGCORS
+  value: >-
+    RD1945lmgVh+3ctVP8AjDhxLCsnBKYwujE0UqsU4qaYDOFlmDeHrM6wJdYuBjs25NHLNuIzqnEafF1pEoixL6WW3KtO8pFJRvPuUZ9iHWaFN+5fUPdRm+vE4dWvCuOPWWesBnFeOyD5bavQSO/hlSUsT3hCxkDQlS9zd+SNV+y1i
+  domain: substack.com
+  path: /
+  expires: 1756308210.314745
+  size: 184
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T15:23:30.314Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: https://substack.com/channel-frame
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/channel-frame
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/top-oversight-dem-demands-hearings
+  firstPartyStorage: false
+- name: AWSALBTG
+  value: >-
+    RD1945lmgVh+3ctVP8AjDhxLCsnBKYwujE0UqsU4qaYDOFlmDeHrM6wJdYuBjs25NHLNuIzqnEafF1pEoixL6WW3KtO8pFJRvPuUZ9iHWaFN+5fUPdRm+vE4dWvCuOPWWesBnFeOyD5bavQSO/hlSUsT3hCxkDQlS9zd+SNV+y1i
+  domain: substack.com
+  path: /
+  expires: 1756308210.314702
+  size: 180
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T15:23:30.314Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: https://substack.com/channel-frame
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/channel-frame
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/top-oversight-dem-demands-hearings
+  firstPartyStorage: false
+- name: __cf_bm
+  value: >-
+    naLiyh1uJfjrECE4_0iNei.CuiyLJzhToGMyUTp9Cb8-1755703410-1.0.1.1-adJe5dbD.uhqcZZSlW05_qOYP7WwBT2EZ_..ILsUQiCSmsajlmZEnvdeWwX3x6aWqwl.aq4JkdOR8s8lwV6Qwj5fvgEJ4oDNo2zNiq_XPA4
+  domain: www.meidasplus.com
+  path: /
+  expires: 1755705210.543245
+  size: 177
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:53:30.543Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - fileName: https://www.meidasplus.com/p/top-oversight-dem-demands-hearings
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.meidasplus.com/p/top-oversight-dem-demands-hearings
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: __cf_bm
+  value: >-
+    Ej9JvD_sGuQlLMRKwdYhhPSGgmkrQlhOyklWpVS8UwA-1755703409-1.0.1.1-hUlBc3YwsbMbNMOl9ZgTZ6hpJ3QXf2MQY8NfVgvJTi9nVmyyhEITtfQk02.YpZcDAy3_NID63ZYPhYym7A3LeUiZrMXoTml1tw5DfqPNvXQ
+  domain: substack.com
+  path: /
+  expires: 1755705210.314835
+  size: 177
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:53:30.314Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - fileName: >-
+          https://substack.com/cdn-cgi/challenge-platform/h/b/jsd/r/0.628158639619468:1755699935:QomwrTwNGTSlNT-zbsROqf_j_wdZHYecA_Eh1VNXe8g/9722e471cf920ab7
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/cdn-cgi/challenge-platform/h/b/jsd/r/0.628158639619468:1755699935:QomwrTwNGTSlNT-zbsROqf_j_wdZHYecA_Eh1VNXe8g/9722e471cf920ab7
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/top-oversight-dem-demands-hearings
+  firstPartyStorage: false
+- name: disable_html_pixels
+  value: '1'
+  domain: substack.com
+  path: /
+  expires: -1
+  size: 20
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: https://substack.com/channel-frame
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/channel-frame
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/top-oversight-dem-demands-hearings
+  firstPartyStorage: false
+- name: disable_experiments
+  value: '1'
+  domain: substack.com
+  path: /
+  expires: -1
+  size: 20
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: https://substack.com/channel-frame
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/channel-frame
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/top-oversight-dem-demands-hearings
+  firstPartyStorage: false
+- name: disable_experiments
+  value: '1'
+  domain: www.meidasplus.com
+  path: /
+  expires: -1
+  size: 20
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: https://www.meidasplus.com/api/v1/post/170614222/facepile
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.meidasplus.com/api/v1/post/170614222/facepile
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/top-oversight-dem-demands-hearings
+  firstPartyStorage: false
+- name: disable_html_pixels
+  domain: www.meidasplus.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - fileName: https://www.meidasplus.com/api/v1/recent_posts?episodes_only=true
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.meidasplus.com/api/v1/recent_posts?episodes_only=true
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/top-oversight-dem-demands-hearings
+  session: true
+  firstPartyStorage: false

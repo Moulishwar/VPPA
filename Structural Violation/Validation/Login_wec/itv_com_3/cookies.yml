@@ -1,0 +1,104 @@
+- name: mid
+  domain: itv.com
+  path: /
+  value: '17204549558728707194'
+  expires: 2028-08-19T14:27:45.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://tom.itv.com/itv/lserver/hserver/size=vmap/random=4781100214/site=itv/fcid=318504/area=news.national.article/contentid=2025.07.03.empty.houses.broken.communities.one.month.on.from.the.ballymena.riots/os=x/ff=x/dm=nli/conttype=/contentcategory=x/bcvidid=6375227613112/bcplayerid=vjs_video_3/bcvidname=BALLYMENA%20FINAL%20EDIT%20FRASER
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://tom.itv.com/itv/lserver/hserver/size=vmap/random=4781100214/site=itv/fcid=318504/area=news.national.article/contentid=2025.07.03.empty.houses.broken.communities.one.month.on.from.the.ballymena.riots/os=x/ff=x/dm=nli/conttype=/contentcategory=x/bcvidid=6375227613112/bcplayerid=vjs_video_3/bcvidname=BALLYMENA%20FINAL%20EDIT%20FRASER
+    type: Cookie.HTTP
+    location: >-
+      https://www.itv.com/news/2025-07-03/empty-houses-broken-communities-one-month-on-from-the-ballymena-riots
+  expiresDays: 1095
+  session: false
+  firstPartyStorage: false
+- name: Itv.Cid
+  value: 6b7a0548-e647-4add-9d2f-f17e3943fb3e
+  domain: itv.com
+  path: /
+  expires: 1790260064.014148
+  size: 43
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:27:44.014Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 287399
+        lineNumber: 1711
+        fileName: >-
+          https://www.itv.com/news/_next/static/chunks/pages/_app-d77f0596f01bc01e.js
+        functionName: l
+        source: '    at l (https://www.itv.com/news/_next/static/chunks/pages/_app-d77f0596f01bc01e.js:1711:287399)'
+      - columnNumber: 287776
+        lineNumber: 1711
+        fileName: >-
+          https://www.itv.com/news/_next/static/chunks/pages/_app-d77f0596f01bc01e.js
+        functionName: h
+        source: '    at h (https://www.itv.com/news/_next/static/chunks/pages/_app-d77f0596f01bc01e.js:1711:287776)'
+    type: Cookie.JS
+    location: >-
+      https://www.itv.com/news/2025-07-03/empty-houses-broken-communities-one-month-on-from-the-ballymena-riots
+  firstPartyStorage: false
+- name: _abck
+  value: >-
+    349FA99D4DAAEEC8AE7F6D896CF142D5~-1~YAAQRWkXAl6BAriYAQAAlOngxw6u53ncNUwCqg7rpIKM064Oq1VH+AVWPtVWMjxWNIXEO5eCebvqjklJS5q9NUr/hl79eL3OHfYgW3Tz8kUo90hWOq3DBR6vAIvxmYhx1Mdme0JWHF7TDN8UzDQXNj0atrKvaj4emkk3hpwvRPNFwhjVObbi9kID8q2SMqqocjX5lWHhZxBW429YynJ5mbuozRiLDEm3wBoEzSrHkABd1POl5QNgpaFsUxcZZtvpiLS7B5zw993lmMgPi7WPw1Yag50K9OUHroE08b7Dz+6jcs1N6uaOWN0wsgRVrqhuuAsXtckv/YQCAlqiLuqwIfECmRpLprND4nsgCXiSdF7R+ou1B+uiSQAoZaaB799kHb6s3ZeX7OGiZ9Fv8LN6jTRxFELFPPyOp/hIUv6fTKJieioQxdoiJDu7NdY2uadD3ieKce6WM9nF9+iYaB+ZMqgBDXl892EMzNmLsBbVmg/m9TDnZ7FIBZpm0/MAA2a5d1Ktd/D/BB6gRAjHkbVlfNYNIqkb44K77bT1os54~-1~-1~-1
+  domain: itv.com
+  path: /
+  expires: 1787236063.009689
+  size: 602
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:27:43.009Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://www.itv.com/7LO7fZXg/EW6/E6T/_k2fGKDQ-Y/w3wQGfwGS2JQQbOa/BCxDFUhs/FG/YxRiwwAWEB
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.itv.com/7LO7fZXg/EW6/E6T/_k2fGKDQ-Y/w3wQGfwGS2JQQbOa/BCxDFUhs/FG/YxRiwwAWEB
+    type: Cookie.HTTP
+    location: >-
+      https://www.itv.com/news/2025-07-03/empty-houses-broken-communities-one-month-on-from-the-ballymena-riots
+  firstPartyStorage: false
+- name: bm_sz
+  value: >-
+    1DC8554F68780ACC710C71CBD832ED3B~YAAQRWkXAtSAAriYAQAA8ujgxxy0Mx6C64tcnytHFym+TBdpszUUMGUxiQSN6KMdcVTcqwvXA98HRM4Zc/0eeKDregKmjZ4AEeQ5R3IVXRYqqCLBQb8fcokCEiflv2TlSPiEwwpMYcWyBAIpB7KKeX3sLT4I69oHaxCsDtnNnFjdDcRz8lVcTp6SV0V+rSgPRTnV7+gDbdCkRiAIjl6tovGWv3lb25XfLlW2+mPw7T86CEpW5uSt+/31nUKfDG+yO2ND3bNFuZUkmykM+Mmi0Tu7UZvjV9BmFmSpz32EZUzug4O7DsEH9FaAv9lmsCpmisQk9x/Q+2OVTa6bBIsMTYWZHQe1aZC8lByLP/CXu+bLYXC9KWln5++YwS1769dQ6LavJne9bzOY~3421751~3355203
+  domain: itv.com
+  path: /
+  expires: 1755714462.833984
+  size: 450
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T18:27:42.833Z
+  expiresDays: 0.17
+  log:
+    stack:
+      - fileName: >-
+          https://www.itv.com/news/2025-07-03/empty-houses-broken-communities-one-month-on-from-the-ballymena-riots
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.itv.com/news/2025-07-03/empty-houses-broken-communities-one-month-on-from-the-ballymena-riots
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false

@@ -1,0 +1,527 @@
+https://www.cnbc.com:
+  BIConsole.scroll linkcall:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  BIConsole.OneTrust Init:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  BIConsole.loadMore:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  entitlementToken:
+    value:
+      authenticationToken: []
+      authorizationToken: []
+      userMeta: {}
+      mvpd: null
+      mvpdSelection: unknown
+      canAuthenticate: false
+      preauthorizationCache: []
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 92987
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.saveEntitlementTokenToStorage
+          source: '    at Je.saveEntitlementTokenToStorage (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:92987)'
+        - columnNumber: 90747
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.resetStorage
+          source: '    at Je.resetStorage (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:90747)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  BIConsole.waitForObjAvailable:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: Object.log
+          source: '    at Object.log (<anonymous>:55:29)'
+        - columnNumber: 27
+          lineNumber: 9
+          functionName: logger
+          source: '    at logger (<anonymous>:9:27)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  BIConsole.$t:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: Object.log
+          source: '    at Object.log (<anonymous>:55:29)'
+        - columnNumber: 31
+          lineNumber: 6
+          functionName: t.<anonymous>
+          source: '    at t.<anonymous> (<anonymous>:6:31)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  _cX_lastP1Time:
+    value: 1755699496220
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 3001
+          lineNumber: 6
+          fileName: https://cdn.cxense.com/cx.js
+          functionName: set
+          source: '    at set (https://cdn.cxense.com/cx.js:6:3001)'
+        - columnNumber: 50844
+          lineNumber: 6
+          fileName: https://cdn.cxense.com/cx.js
+          functionName: Object.set
+          source: '    at Object.set (https://cdn.cxense.com/cx.js:6:50844)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  BIConsole.BTE:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  BIConsole.uni_heartbeat:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  accessToken:
+    value:
+      accessToken: >-
+        eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJhODNkZDY4Yy1lNmU4LTQxMmYtYWU2OS01ODI0MGIzOTY4OGIiLCJuYmYiOjE3NTU2OTk0OTcsImlzcyI6ImF1dGguYWRvYmUuY29tIiwic2NvcGVzIjoiY29uZmlnOmNsaWVudCxkZWNpc2lvbnM6Y2xpZW50LHBsYXRmb3JtOnNzbyxwcm9maWxlOmNsaWVudCx0b2tlbnM6Y2xpZW50IiwiZXhwIjoxNzU1NzIxMDk3LCJpYXQiOjE3NTU2OTk0OTd9.PNLTRA5bkX2SKUtLMw4WQ7r4EWcp_A6BIsA_s_cwhI8XgjTeNwdnbj63AGZolO-TttCezxb1gwGtqFH4jkj2KJw9jK7Gw2gnOMo0SLBP-Omd1NY7MHONsVaz8qujiqYNu-sQSXIeGFAXtJ1g0M6oxIQPPrN-gmWL9AqjJJpD8PWpxi8mEYTS7vk-Jp8tGeumfMjgSyEQyJE5k60Tef85pCH6DnlIrZYx-chVHc8psorLDlvPloxbH4gDnFlNoIYaghyJnjAJZ_5gRNyaVt0zDx2JjgYI2Mjq2XijCmxhPGtFRJPlxnbLwvfs97pzz1mrbEjKudBmXLnK9KJbtVjO2w
+      expiresIn: 21600
+      tokenType: bearer
+      createdAt: 1755699497021
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 94477
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.saveDataToStorage
+          source: '    at Je.saveDataToStorage (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:94477)'
+        - columnNumber: 90633
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.resetStorage
+          source: '    at Je.resetStorage (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:90633)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  BIConsole.Nielsen DCR:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  BIConsole.bte_video_to_parsely:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  _ls_ttl:
+    value:
+      _cX_lastP1Time: meu28c2l
+      __tp-gaAccount: melhla7x
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 2205
+          lineNumber: 6
+          fileName: https://cdn.cxense.com/cx.js
+          functionName: r
+          source: '    at r (https://cdn.cxense.com/cx.js:6:2205)'
+        - columnNumber: 2954
+          lineNumber: 6
+          fileName: https://cdn.cxense.com/cx.js
+          source: '    at https://cdn.cxense.com/cx.js:6:2954'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  BIConsole.watchlist:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  BIConsole.market_banners_adobe:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  storageVersion:
+    value: 2
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 96254
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: new Je
+          source: '    at new Je (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:96254)'
+        - columnNumber: 80498
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.getInstance
+          source: '    at Je.getInstance (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:80498)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  jwplayerLocalId:
+    value: 19zfh0f55r95
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 61888
+          lineNumber: 1
+          fileName: https://ssl.p.jwpcdn.com/player/v/8.22.2/jwpsrv.js
+          source: '    at https://ssl.p.jwpcdn.com/player/v/8.22.2/jwpsrv.js:1:61888'
+        - columnNumber: 62003
+          lineNumber: 1
+          fileName: https://ssl.p.jwpcdn.com/player/v/8.22.2/jwpsrv.js
+          functionName: It
+          source: '    at It (https://ssl.p.jwpcdn.com/player/v/8.22.2/jwpsrv.js:1:62003)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  BIConsole.uni_jw:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  BIConsole.zephr:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  regCode:
+    value: null
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 94477
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.saveDataToStorage
+          source: '    at Je.saveDataToStorage (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:94477)'
+        - columnNumber: 90678
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.resetStorage
+          source: '    at Je.resetStorage (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:90678)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  BIConsole.Affiliate Links:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  BIConsole.uni_mparticle:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  BIConsole.ADB VisitorAPI:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  jwplayer.bandwidthEstimate:
+    value: 13775069.681848655
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 100570
+          lineNumber: 10
+          fileName: >-
+            https://sc.cnbcfm.com/applications/cnbc.com/staticcontent/scripts/libraries/JW/jwplayer-8.22.2/jwplayer.js
+          functionName: e.<anonymous>
+          source: '    at e.<anonymous> (https://sc.cnbcfm.com/applications/cnbc.com/staticcontent/scripts/libraries/JW/jwplayer-8.22.2/jwplayer.js:10:100570)'
+        - columnNumber: 29272
+          lineNumber: 10
+          fileName: >-
+            https://sc.cnbcfm.com/applications/cnbc.com/staticcontent/scripts/libraries/JW/jwplayer-8.22.2/jwplayer.js
+          functionName: f
+          source: '    at f (https://sc.cnbcfm.com/applications/cnbc.com/staticcontent/scripts/libraries/JW/jwplayer-8.22.2/jwplayer.js:10:29272)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  BIConsole.uni_core:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  BIConsole.uni_streamsense:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  canWrite:
+    value: 'yes'
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 95096
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.isLocalStorageSpaceAvailable
+          source: '    at Je.isLocalStorageSpaceAvailable (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:95096)'
+        - columnNumber: 95859
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: new Je
+          source: '    at new Je (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:95859)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  applicationRegistration:
+    value:
+      clientId: a83dd68c-e6e8-412f-ae69-58240b39688b
+      clientSecret: cf20dd16-ccaa-4394-80ec-af8b950415e5
+      grantTypes:
+        - client_credentials
+      redirectURI:
+        - https://cnbc.com
+      createdAt: 1755699496691
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 94477
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.saveDataToStorage
+          source: '    at Je.saveDataToStorage (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:94477)'
+        - columnNumber: 90576
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.resetStorage
+          source: '    at Je.resetStorage (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:90576)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  __tp-gaAccount:
+    value: disabled
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 37088
+          lineNumber: 1
+          fileName: https://cdn.tinypass.com/api/tinypass.min.js
+          functionName: set
+          source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:37088)'
+        - columnNumber: 75379
+          lineNumber: 1
+          fileName: https://cdn.tinypass.com/api/tinypass.min.js
+          functionName: Object.set
+          source: '    at Object.set (https://cdn.tinypass.com/api/tinypass.min.js:1:75379)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html
+  _cX_atfr:
+    value: >-
+      &altm=1755699496125&arnd=mek25csqrm45i1c4&aatm=4&axtl=&awsz=1680x927&amvw=1681x1891&ascp=100x927&aclk=0&ause=8
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 3001
+          lineNumber: 6
+          fileName: https://cdn.cxense.com/cx.js
+          functionName: set
+          source: '    at set (https://cdn.cxense.com/cx.js:6:3001)'
+        - columnNumber: 50844
+          lineNumber: 6
+          fileName: https://cdn.cxense.com/cx.js
+          functionName: Object.set
+          source: '    at Object.set (https://cdn.cxense.com/cx.js:6:50844)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/08/12/watch-cnbcs-full-interview-with-the-eus-top-diplomat-kaja-kallas.html

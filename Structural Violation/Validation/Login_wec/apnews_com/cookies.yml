@@ -1,0 +1,1018 @@
+- name: _rxuuid
+  domain: 1rx.io
+  path: /
+  value: >-
+    %7B%22rx_uuid%22%3A%22RX-4f4cf2b3-c73e-4502-b8f1-48987c38d666-003%22%2C%22zdxidn%22%3A%222064%22%2C%22nxtrdr%22%3A%22https%3A%2F%2Fvpb-server.jwplayer.com%2Fsetuid%3Fbidder%3Dunruly%26gdpr%3D%26gdpr_consent%3D%26f%3Di%26uid%3D%5BRX_UUID%5D%22%7D
+  expires: 2026-08-20T14:00:54.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://sync.1rx.io/usersync2/rmphb?gdpr=&gdpr_consent=&us_privacy=&redir=https%3A%2F%2Fvpb-server.jwplayer.com%2Fsetuid%3Fbidder%3Dunruly%26gdpr%3D%26gdpr_consent%3D%26f%3Di%26uid%3D%5BRX_UUID%5D
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sync.1rx.io/usersync2/rmphb?gdpr=&gdpr_consent=&us_privacy=&redir=https%3A%2F%2Fvpb-server.jwplayer.com%2Fsetuid%3Fbidder%3Dunruly%26gdpr%3D%26gdpr_consent%3D%26f%3Di%26uid%3D%5BRX_UUID%5D
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: opt_out
+  domain: postrelease.com
+  path: /
+  value: '1'
+  expires: 2026-08-20T14:00:53.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://jadserve.postrelease.com/privacyConsent?ntv_pl=1097657&ntv_gdpr_consent=&ntv_it
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://jadserve.postrelease.com/privacyConsent?ntv_pl=1097657&ntv_gdpr_consent=&ntv_it
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: BCSessionID
+  domain: ap.blueconic.net
+  path: /DG/DEFAULT
+  value: eb173ab4-db68-47c2-9273-31b2c8463003
+  expires: 2026-08-20T14:00:53.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ap.blueconic.net/DG/DEFAULT/cs?bcsessionid=eb173ab4-db68-47c2-9273-31b2c8463003&&callback=bc_json698
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ap.blueconic.net/DG/DEFAULT/cs?bcsessionid=eb173ab4-db68-47c2-9273-31b2c8463003&&callback=bc_json698
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: KTPCACOOKIE
+  domain: pubmatic.com
+  path: /
+  value: 'YES'
+  expires: 2025-11-18T14:00:55.000Z
+  log:
+    stack:
+      - columnNumber: 14726
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/user_sync.html?kdntuid=1&p=160964
+        functionName: ax
+        source: '    at ax (https://ads.pubmatic.com/AdServer/js/user_sync.html?kdntuid=1&p=160964:1:14726)'
+      - columnNumber: 19382
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/user_sync.html?kdntuid=1&p=160964
+        functionName: j
+        source: '    at j (https://ads.pubmatic.com/AdServer/js/user_sync.html?kdntuid=1&p=160964:1:19382)'
+    type: Cookie.JS
+    location: https://apnews.com
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: id5
+  domain: id5-sync.com
+  path: /
+  value: 0988d00b-f530-7eda-94a4-b4daeeba1058#1755698454213#1
+  expires: 2025-11-18T14:00:54.000Z
+  log:
+    stack:
+      - fileName: https://id5-sync.com/bounce
+        source: set in Set-Cookie HTTP response header for https://id5-sync.com/bounce
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: uids
+  domain: vpb-server.jwplayer.com
+  path: /
+  value: >-
+    eyJ0ZW1wVUlEcyI6eyJ1bnJ1bHkiOnsidWlkIjoiT1BUT1VUIiwiZXhwaXJlcyI6IjIwMjUtMDktMDNUMTQ6MDA6NTQuNzgzNzMyOTk0WiJ9fSwiYmRheSI6IjIwMjUtMDgtMjBUMTQ6MDA6NTQuNzgzNzIxMzMzWiJ9
+  expires: 2025-11-18T14:00:54.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://vpb-server.jwplayer.com/setuid?bidder=unruly&gdpr=&gdpr_consent=&f=i&uid=OPTOUT
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://vpb-server.jwplayer.com/setuid?bidder=unruly&gdpr=&gdpr_consent=&f=i&uid=OPTOUT
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: VfSess
+  domain: viafoura.co
+  path: /
+  value: 6emev7qcc0j33ld14o3nhpaban
+  expires: 2025-09-19T14:00:59.000Z
+  log:
+    stack:
+      - fileName: https://api.viafoura.co/v2/apnews.com/users/login/cookie
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://api.viafoura.co/v2/apnews.com/users/login/cookie
+    type: Cookie.HTTP
+    location: https://api.viafoura.co/v2/apnews.com/users/login/cookie
+  expiresDays: 30
+  session: false
+  firstPartyStorage: false
+- name: AWSALB
+  domain: ap.blueconic.net
+  path: /
+  value: >-
+    d5WyTY4NY2oTBQCisEy4PwUchLtr9oQPdIxvNrx0vMOvmeGuCWLJURHzXwtqeo0VQ4FjyeqeBQESwEdJmyTPvRiXp1dYoESBqON7EeS5VbzXfVtP917I2OO9turP
+  expires: 2025-08-27T14:00:52.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ap.blueconic.net/DG/DEFAULT/cs?bcsessionid=eb173ab4-db68-47c2-9273-31b2c8463003&&callback=bc_json698
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ap.blueconic.net/DG/DEFAULT/cs?bcsessionid=eb173ab4-db68-47c2-9273-31b2c8463003&&callback=bc_json698
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: AWSALBCORS
+  domain: ap.blueconic.net
+  path: /
+  value: >-
+    d5WyTY4NY2oTBQCisEy4PwUchLtr9oQPdIxvNrx0vMOvmeGuCWLJURHzXwtqeo0VQ4FjyeqeBQESwEdJmyTPvRiXp1dYoESBqON7EeS5VbzXfVtP917I2OO9turP
+  expires: 2025-08-27T14:00:52.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ap.blueconic.net/DG/DEFAULT/cs?bcsessionid=eb173ab4-db68-47c2-9273-31b2c8463003&&callback=bc_json698
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ap.blueconic.net/DG/DEFAULT/cs?bcsessionid=eb173ab4-db68-47c2-9273-31b2c8463003&&callback=bc_json698
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: __cf_bm
+  domain: onesignal.com
+  path: /
+  value: >-
+    mftO33zECEs648pkAHKe52fCLXzYfKaZ0lPZnGWNHnc-1755698452-1.0.1.1-gWJ5dyq_B4isv2kDsdZ8xwP.cKGAO9pwT9xpSh7cgrl0hJchqh8clyexvzU10z4B_ICwdbAor.XKTapRNwVue9VSh59NgFa1p03Rf.u3Vns
+  expires: 2025-08-20T14:30:52.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://api.onesignal.com/sync/0c528696-c296-41ee-924b-10d2f3b7a1af/web?callback=__jp0
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://api.onesignal.com/sync/0c528696-c296-41ee-924b-10d2f3b7a1af/web?callback=__jp0
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  expiresDays: 0.02
+  session: false
+  firstPartyStorage: false
+- name: BCTempID
+  domain: apcdp.apnews.com
+  path: /DG/DEFAULT
+  value: eb173ab4-db68-47c2-9273-31b2c8463003
+  expires: 2025-08-20T14:10:53.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://apcdp.apnews.com/DG/DEFAULT/rest/rpc/696/LB-Zone-3?referer=https%3A%2F%2Fapnews.com%2Fvideo%2Felephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e&bcsessionid=&bctempid=eb173ab4-db68-47c2-9273-31b2c8463003&overruleReferrer=&time=2025-08-20T15%3A00%3A53%2B01%3A00&ts=1755698453859
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://apcdp.apnews.com/DG/DEFAULT/rest/rpc/696/LB-Zone-3?referer=https%3A%2F%2Fapnews.com%2Fvideo%2Felephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e&bcsessionid=&bctempid=eb173ab4-db68-47c2-9273-31b2c8463003&overruleReferrer=&time=2025-08-20T15%3A00%3A53%2B01%3A00&ts=1755698453859
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: BCTempID
+  domain: apnews.com
+  path: /
+  value: eb173ab4-db68-47c2-9273-31b2c8463003
+  expires: 2025-08-20T14:10:53.000Z
+  log:
+    stack:
+      - columnNumber: 103
+        lineNumber: 127
+        fileName: https://apcdp.apnews.com/script.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://apcdp.apnews.com/script.js:127:103)'
+      - columnNumber: 390
+        lineNumber: 124
+        fileName: https://apcdp.apnews.com/script.js
+        functionName: Object.setBcId
+        source: '    at Object.setBcId (https://apcdp.apnews.com/script.js:124:390)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: BCSessionID
+  value: eb173ab4-db68-47c2-9273-31b2c8463003
+  domain: apcdp.apnews.com
+  path: /DG/DEFAULT
+  expires: 1790258454.132407
+  size: 47
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:00:54.132Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: >-
+          https://apcdp.apnews.com/DG/DEFAULT/rest/rpc/696/LB-Zone-3?referer=https%3A%2F%2Fapnews.com%2Fvideo%2Felephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e&bcsessionid=&bctempid=eb173ab4-db68-47c2-9273-31b2c8463003&overruleReferrer=&time=2025-08-20T15%3A00%3A53%2B01%3A00&ts=1755698453859
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://apcdp.apnews.com/DG/DEFAULT/rest/rpc/696/LB-Zone-3?referer=https%3A%2F%2Fapnews.com%2Fvideo%2Felephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e&bcsessionid=&bctempid=eb173ab4-db68-47c2-9273-31b2c8463003&overruleReferrer=&time=2025-08-20T15%3A00%3A53%2B01%3A00&ts=1755698453859
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  firstPartyStorage: false
+- name: blaize_tracking_id
+  value: e2302f3e-0593-481a-9a90-ed9202c5907e
+  domain: apnews.com
+  path: /
+  expires: 1790258453.422087
+  size: 54
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:00:53.422Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: https://apnews.com/zephr/feature-decisions
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://apnews.com/zephr/feature-decisions
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  firstPartyStorage: false
+- name: _awl
+  value: >-
+    2.1755698454.5-008c7d29bce7a77fbe5e91d5868b47bc-6763652d6575726f70652d7765737431-0
+  domain: apnews.com
+  path: /
+  expires: 1789826454.692
+  size: 86
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:00:54.692Z
+  expiresDays: 395
+  firstPartyStorage: false
+- name: _vfa
+  value: >-
+    apnews%2Ecom.00000000-0000-4000-8000-3caf4df03307.fc8c08ff-07b0-4bc6-996b-e0d983ad9753.1755698452.1755698452.1755698452.1
+  domain: apnews.com
+  path: /
+  expires: 1787234459.525963
+  size: 125
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:00:59.525Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 335157
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: a
+        source: '    at a (https://cdn.viafoura.net/vf-v2.js:3:335157)'
+      - columnNumber: 231324
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: E.write
+        source: '    at E.write (https://cdn.viafoura.net/vf-v2.js:3:231324)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  firstPartyStorage: false
+- name: OptanonConsent
+  value: >-
+    isGpcEnabled=0&datestamp=Wed+Aug+20+2025+15%3A00%3A54+GMT%2B0100+(British+Summer+Time)&version=202504.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=40fec0f7-c47d-42e8-86db-d05c1f28d9df&interactionCount=0&isAnonUser=1&landingPath=https%3A%2F%2Fapnews.com%2Fvideo%2Felephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e&groups=1%3A1%2C2%3A0%2C3%3A0%2C4%3A0%2C8%3A0%2CV2STACK42%3A0&genVendors=V3%3A0%2CV6%3A1%2CV5%3A0%2C
+  domain: apnews.com
+  path: /
+  expires: 1787234454
+  size: 513
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:00:54.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 36966
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202504.1.0/otBannerSdk.js
+        functionName: Dt.setCookie
+        source: '    at Dt.setCookie (https://cdn.cookielaw.org/scripttemplates/202504.1.0/otBannerSdk.js:7:36966)'
+      - columnNumber: 34887
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202504.1.0/otBannerSdk.js
+        functionName: Dt.writeCookieParam
+        source: '    at Dt.writeCookieParam (https://cdn.cookielaw.org/scripttemplates/202504.1.0/otBannerSdk.js:7:34887)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  firstPartyStorage: false
+- name: _pubcid
+  value: 49dd31f6-f43d-44c4-bf10-b34d16f673ad
+  domain: apnews.com
+  path: /
+  expires: 1771250454
+  size: 43
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T14:00:54.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  firstPartyStorage: false
+- name: _pubcid_cst
+  value: zix7LPQsHA%3D%3D
+  domain: apnews.com
+  path: /
+  expires: 1771250454
+  size: 27
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T14:00:54.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  firstPartyStorage: false
+- name: blaize_session
+  value: c80be7c6-a2a5-4dc9-a105-494bab81c1fb
+  domain: apnews.com
+  path: /
+  expires: 1767794453.422056
+  size: 50
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-01-07T14:00:53.422Z
+  expiresDays: 140
+  log:
+    stack:
+      - fileName: https://apnews.com/zephr/feature-decisions
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://apnews.com/zephr/feature-decisions
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  firstPartyStorage: false
+- name: pbjs-unifiedid
+  value: >-
+    %7B%22TDID_LOOKUP%22%3A%22FALSE%22%2C%22TDID_CREATED_AT%22%3A%222025-08-20T14%3A00%3A54%22%7D
+  domain: apnews.com
+  path: /
+  expires: 1760882454
+  size: 107
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T14:00:54.000Z
+  expiresDays: 60
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  firstPartyStorage: false
+- name: pbjs-unifiedid_cst
+  value: zix7LPQsHA%3D%3D
+  domain: apnews.com
+  path: /
+  expires: 1760882454
+  size: 34
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T14:00:54.000Z
+  expiresDays: 60
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  firstPartyStorage: false
+- name: _pbjs_userid_consent_data
+  value: '3524755945110770'
+  domain: apnews.com
+  path: /
+  expires: 1758290453
+  size: 41
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T14:00:53.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 89418
+        lineNumber: 1
+        fileName: https://ssl.p.jwpcdn.com/player/v/8.38.3/bidding.js
+        source: '    at https://ssl.p.jwpcdn.com/player/v/8.38.3/bidding.js:1:89418'
+      - columnNumber: 88881
+        lineNumber: 1
+        fileName: https://ssl.p.jwpcdn.com/player/v/8.38.3/bidding.js
+        functionName: h
+        source: '    at h (https://ssl.p.jwpcdn.com/player/v/8.38.3/bidding.js:1:88881)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  firstPartyStorage: false
+- name: AWSALBCORS
+  value: >-
+    /FT3eIB03umBWVEuW7UDiHxKr3xT9U5gH5CqOBr1Kf2/DuGRzIvQMqi3yBKZQEsHSLWOJQedBXYX0zZqAUhChV2e4xj/EkxIPENrLHwGn1sMnruzKdf5mhrVXPBQ
+  domain: apcdp.apnews.com
+  path: /
+  expires: 1756303259.427253
+  size: 134
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T14:00:59.427Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: >-
+          https://apcdp.apnews.com/DG/DEFAULT/rest/rpc/696?referer=https%3A%2F%2Fapnews.com%2Fvideo%2Felephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e&bcsessionid=eb173ab4-db68-47c2-9273-31b2c8463003&bctempid=&overruleReferrer=&time=2025-08-20T15%3A00%3A59%2B01%3A00&ts=1755698459162
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://apcdp.apnews.com/DG/DEFAULT/rest/rpc/696?referer=https%3A%2F%2Fapnews.com%2Fvideo%2Felephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e&bcsessionid=eb173ab4-db68-47c2-9273-31b2c8463003&bctempid=&overruleReferrer=&time=2025-08-20T15%3A00%3A59%2B01%3A00&ts=1755698459162
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  firstPartyStorage: false
+- name: AWSALB
+  value: >-
+    /FT3eIB03umBWVEuW7UDiHxKr3xT9U5gH5CqOBr1Kf2/DuGRzIvQMqi3yBKZQEsHSLWOJQedBXYX0zZqAUhChV2e4xj/EkxIPENrLHwGn1sMnruzKdf5mhrVXPBQ
+  domain: apcdp.apnews.com
+  path: /
+  expires: 1756303259.427156
+  size: 130
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T14:00:59.427Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: >-
+          https://apcdp.apnews.com/DG/DEFAULT/rest/rpc/696?referer=https%3A%2F%2Fapnews.com%2Fvideo%2Felephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e&bcsessionid=eb173ab4-db68-47c2-9273-31b2c8463003&bctempid=&overruleReferrer=&time=2025-08-20T15%3A00%3A59%2B01%3A00&ts=1755698459162
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://apcdp.apnews.com/DG/DEFAULT/rest/rpc/696?referer=https%3A%2F%2Fapnews.com%2Fvideo%2Felephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e&bcsessionid=eb173ab4-db68-47c2-9273-31b2c8463003&bctempid=&overruleReferrer=&time=2025-08-20T15%3A00%3A59%2B01%3A00&ts=1755698459162
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  firstPartyStorage: false
+- name: AWSALBCORS
+  value: >-
+    BJx04fP9ITW5GEwTgOtC3fY4Rr/bWMhHT2r0I4AxdPazOTnqkbtMT+SFcmjXq8RwC1wjoUCdq8v18yvs+hxY/LP9QR9JMxqKBhBHQv6GXAAzsdn7XrRZgKo9RLGI
+  domain: apnews.com
+  path: /
+  expires: 1756303253.421999
+  size: 134
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T14:00:53.421Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: https://apnews.com/zephr/feature-decisions
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://apnews.com/zephr/feature-decisions
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  firstPartyStorage: false
+- name: AWSALB
+  value: >-
+    BJx04fP9ITW5GEwTgOtC3fY4Rr/bWMhHT2r0I4AxdPazOTnqkbtMT+SFcmjXq8RwC1wjoUCdq8v18yvs+hxY/LP9QR9JMxqKBhBHQv6GXAAzsdn7XrRZgKo9RLGI
+  domain: apnews.com
+  path: /
+  expires: 1756303253.42185
+  size: 130
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T14:00:53.421Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: https://apnews.com/zephr/feature-decisions
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://apnews.com/zephr/feature-decisions
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  firstPartyStorage: false
+- name: _vfb
+  value: apnews%2Ecom.00000000-0000-4000-8000-3caf4df03307.4.10.1755698452....
+  domain: apnews.com
+  path: /
+  expires: 1755700259.523552
+  size: 73
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:30:59.523Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 335157
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: a
+        source: '    at a (https://cdn.viafoura.net/vf-v2.js:3:335157)'
+      - columnNumber: 231324
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: E.write
+        source: '    at E.write (https://cdn.viafoura.net/vf-v2.js:3:231324)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  firstPartyStorage: false
+- name: __cf_bm
+  value: >-
+    NqX.N5VWbwT1sq.5tc6I_af4TvsKc_JnTsKctD4OoPU-1755698451-1.0.1.1-XqCm06cnniFMh7kJFyPsnVi6a7mn0yM5cHbf6CfSzjRb5SEB_XDuZrbqimGMeLQhT_AcwQQivS1ztfptqztR4.ASmFqePj5.UFT2oiCG8VfBBNhJ.ojSLjUbqQylxXsl
+  domain: apnews.com
+  path: /
+  expires: 1755700251.483699
+  size: 198
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:30:51.483Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - fileName: >-
+          https://assets.apnews.com/resource/00000188-2a81-d28a-a1fd-7bfb6ccb0000/assets/fonts/APCustomFont/APW05-Bold.3be6a0cf2309813e292bcbf849d6fa97.woff2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://assets.apnews.com/resource/00000188-2a81-d28a-a1fd-7bfb6ccb0000/assets/fonts/APCustomFont/APW05-Bold.3be6a0cf2309813e292bcbf849d6fa97.woff2
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  firstPartyStorage: false
+- name: _vfz
+  value: >-
+    apnews%2Ecom.00000000-0000-4000-8000-3caf4df03307.1755698452.1.medium=direct|source=|sharer_uuid=|terms=
+  domain: apnews.com
+  path: /
+  expires: 1755698819.524131
+  size: 108
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:06:59.524Z
+  expiresDays: 0
+  firstPartyStorage: false
+- name: _vfz
+  value: >-
+    apnews%2Ecom.00000000-0000-4000-8000-3caf4df03307.1755698452.1.medium=direct|source=|sharer_uuid=|terms=
+  domain: apnews.com
+  path: /
+  expires: 1755698813.920799
+  size: 108
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:06:53.920Z
+  expiresDays: 0
+  log:
+    stack:
+      - columnNumber: 335157
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: a
+        source: '    at a (https://cdn.viafoura.net/vf-v2.js:3:335157)'
+      - columnNumber: 231324
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: E.write
+        source: '    at E.write (https://cdn.viafoura.net/vf-v2.js:3:231324)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  firstPartyStorage: false
+- name: BCSessionID
+  value: eb173ab4-db68-47c2-9273-31b2c8463003
+  domain: apnews.com
+  path: /
+  expires: -1
+  size: 47
+  httpOnly: false
+  secure: true
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 103
+        lineNumber: 127
+        fileName: https://apcdp.apnews.com/script.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://apcdp.apnews.com/script.js:127:103)'
+      - columnNumber: 293
+        lineNumber: 124
+        fileName: https://apcdp.apnews.com/script.js
+        functionName: Object.setBcId
+        source: '    at Object.setBcId (https://apcdp.apnews.com/script.js:124:293)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  firstPartyStorage: false
+- name: _vf_rd_test_1755698453907
+  domain: com
+  path: /
+  value: _test_1755698453907
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 25746
+        lineNumber: 1
+        fileName: https://cdn.viafoura.net/entry/index.js
+        functionName: he
+        source: '    at he (https://cdn.viafoura.net/entry/index.js:1:25746)'
+      - columnNumber: 25547
+        lineNumber: 1
+        fileName: https://cdn.viafoura.net/entry/index.js
+        source: '    at https://cdn.viafoura.net/entry/index.js:1:25547'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  session: true
+  firstPartyStorage: false
+- name: ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/
+  domain: apnews.com
+  path: /video
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 6978
+        lineNumber: 2
+        fileName: >-
+          https://assets.bounceexchange.com/assets/smart-tag/versioned/cjs_min_c84323e2726f3e99b307ab7740c6434b.js
+        source: '    at https://assets.bounceexchange.com/assets/smart-tag/versioned/cjs_min_c84323e2726f3e99b307ab7740c6434b.js:2:6978'
+      - columnNumber: 7155
+        lineNumber: 2
+        fileName: >-
+          https://assets.bounceexchange.com/assets/smart-tag/versioned/cjs_min_c84323e2726f3e99b307ab7740c6434b.js
+        functionName: '166'
+        source: '    at 166 (https://assets.bounceexchange.com/assets/smart-tag/versioned/cjs_min_c84323e2726f3e99b307ab7740c6434b.js:2:7155)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  session: true
+  firstPartyStorage: false
+- name: _gd1755698454427_sharedId
+  domain: apnews.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  session: true
+  firstPartyStorage: false
+- name: _gd1755698454427_sharedId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  session: true
+  firstPartyStorage: false
+- name: _gd1755698454442_sharedId
+  domain: apnews.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  session: true
+  firstPartyStorage: false
+- name: _gd1755698454442_sharedId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  session: true
+  firstPartyStorage: false
+- name: HAPLB8G
+  domain: go.sonobi.com
+  path: /
+  value: s8695|aKXVG
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://sync.go.sonobi.com/us.gif?loc=https%3A%2F%2Fvpb-server.jwplayer.com%2Fsetuid%3Fbidder%3Dsonobi%26gdpr%3D%26gdpr_consent%3D%26f%3Di%26uid%3D%5BUID%5D
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sync.go.sonobi.com/us.gif?loc=https%3A%2F%2Fvpb-server.jwplayer.com%2Fsetuid%3Fbidder%3Dsonobi%26gdpr%3D%26gdpr_consent%3D%26f%3Di%26uid%3D%5BUID%5D
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  session: true
+  firstPartyStorage: false
+- name: _vf_rd_test_1755698459423
+  domain: com
+  path: /
+  value: _test_1755698459423
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 335157
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: a
+        source: '    at a (https://cdn.viafoura.net/vf-v2.js:3:335157)'
+      - columnNumber: 334870
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        source: '    at https://cdn.viafoura.net/vf-v2.js:3:334870'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  session: true
+  firstPartyStorage: false
+- name: _vf_rd_test_1755698459427
+  domain: com
+  path: /
+  value: _test_1755698459427
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 335157
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: a
+        source: '    at a (https://cdn.viafoura.net/vf-v2.js:3:335157)'
+      - columnNumber: 334870
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        source: '    at https://cdn.viafoura.net/vf-v2.js:3:334870'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  session: true
+  firstPartyStorage: false
+- name: _vf_rd_test_1755698459522
+  domain: com
+  path: /
+  value: _test_1755698459522
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 335157
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: a
+        source: '    at a (https://cdn.viafoura.net/vf-v2.js:3:335157)'
+      - columnNumber: 334870
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        source: '    at https://cdn.viafoura.net/vf-v2.js:3:334870'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  session: true
+  firstPartyStorage: false
+- name: _vf_rd_test_1755698459524
+  domain: com
+  path: /
+  value: _test_1755698459524
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 335157
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: a
+        source: '    at a (https://cdn.viafoura.net/vf-v2.js:3:335157)'
+      - columnNumber: 334870
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        source: '    at https://cdn.viafoura.net/vf-v2.js:3:334870'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/elephant-with-a-taste-for-crime-rifles-the-shelves-of-a-grocery-shop-near-thai-national-park-dd46e675789c4d42936f2789fa0d1b0e
+  session: true
+  firstPartyStorage: false

@@ -1,0 +1,114 @@
+{
+  "url": "https://pluto.tv/uk/hub/home#id=6888a2a9cb15389834e23d4a&type=movie",
+  "site_name": "pluto_tv",
+  "analysis_timestamp": "2025-08-20T16:14:54.437340",
+  "tracking_domains": {
+    "detected_domains": 9,
+    "wec_domains": 3,
+    "overlap": 2,
+    "detected_unique": 7,
+    "wec_unique": 1,
+    "overlap_rate": 20.0,
+    "detected_overlap": 22.22222222222222,
+    "wec_overlap": 66.66666666666666,
+    "coverage_score": 77.77777777777779,
+    "missing_rate": 33.33333333333333,
+    "overlap_domains": [
+      "www.googletagmanager.com",
+      "web-sdk.control.kochava.com"
+    ],
+    "detected_unique_domains": [
+      "assets.kochava.com",
+      "cdn.jsdelivr.net",
+      "cdn.cookielaw.org",
+      "imasdk.googleapis.com",
+      "accounts.google.com",
+      "geolocation.onetrust.com",
+      "tags.tiqcdn.com"
+    ],
+    "wec_unique_domains": [
+      "service-cookie-sync-use1-1.prd.pluto.tv"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 7,
+    "wec_cookies": 7,
+    "overlap": 5,
+    "detected_unique": 2,
+    "wec_unique": 2,
+    "overlap_rate": 55.55555555555556,
+    "detected_overlap": 71.42857142857143,
+    "wec_overlap": 71.42857142857143,
+    "coverage_score": 28.57142857142857,
+    "missing_rate": 28.57142857142857,
+    "overlap_cookies": [
+      "ptv-client-id",
+      "_dd_s",
+      "utag_main",
+      "OTGPPConsent",
+      "OptanonConsent"
+    ],
+    "detected_unique_cookies": [
+      "dd_cookie_test_0000f3e7-c145-4ac0-bdbc-3d0dc2da0281",
+      "dd_cookie_test_2aa40132-8117-4678-9869-d8491552f504"
+    ],
+    "wec_unique_cookies": [
+      "dd_cookie_test_9113352d-4631-4ab5-9338-b2cada420ce9",
+      "dd_cookie_test_475b0dcc-3cdd-4bc1-a9c9-8c9dc2989a05"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 12,
+    "wec_storage": 6,
+    "overlap": 6,
+    "detected_unique": 6,
+    "wec_unique": 0,
+    "overlap_rate": 50.0,
+    "detected_overlap": 50.0,
+    "wec_overlap": 100.0,
+    "coverage_score": 50.0,
+    "missing_rate": 0.0,
+    "overlap_storage": [
+      "kochavaEventRegister",
+      "ptv-recents-search-queries",
+      "ptv-applicationmode",
+      "ptv-new-features",
+      "ptv-applicationrating",
+      "debug"
+    ],
+    "detected_unique_storage": [
+      "kv_id",
+      "ptv-last-app-launch-date",
+      "kv_install_sent",
+      "ptv-app-launch-count",
+      "initialgphistory",
+      "c_trt"
+    ],
+    "wec_unique_storage": []
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 140,
+      "earliest_timestamp": 1755447015952,
+      "latest_timestamp": 1755447139577
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 22.22222222222222,
+    "tracking_coverage": 77.77777777777779,
+    "tracking_missing": 33.33333333333333,
+    "cookie_overlap": 71.42857142857143,
+    "cookie_coverage": 28.57142857142857,
+    "cookie_missing": 28.57142857142857,
+    "storage_overlap": 50.0,
+    "storage_coverage": 50.0,
+    "storage_missing": 0.0,
+    "total_overlap_rate": 47.88359788359788,
+    "total_coverage_rate": 52.11640211640212,
+    "total_missing_rate": 30.95238095238095
+  }
+}

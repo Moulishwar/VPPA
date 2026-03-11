@@ -1,0 +1,637 @@
+- name: _ga_C9F47K6NW6
+  domain: co.uk
+  path: /
+  value: deleted
+  expires: 2027-08-20T14:19:49.000Z
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 273
+        lineNumber: 474
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-C9F47K6NW6&l=molFeDataLayer
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-C9F47K6NW6&l=molFeDataLayer:474:273)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/news/article-14778685/British-women-expose-Moroccan-cab-driver-scam.html#v-2587530602963316974
+  expiresDays: 730
+  session: false
+  firstPartyStorage: false
+- name: _ga
+  domain: co.uk
+  path: /
+  value: GA1.1.1795040852.1755699590
+  expires: 2027-08-20T14:19:49.000Z
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 273
+        lineNumber: 474
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-C9F47K6NW6&l=molFeDataLayer
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-C9F47K6NW6&l=molFeDataLayer:474:273)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/news/article-14778685/British-women-expose-Moroccan-cab-driver-scam.html#v-2587530602963316974
+  expiresDays: 730
+  session: false
+  firstPartyStorage: false
+- name: ak_bmsc
+  domain: anm.co.uk
+  path: /
+  value: >-
+    2AA61673ACC65A7D9060CFDA5139F547~000000000000000000000000000000~YAAQsYR7XPb4M7KYAQAA5K/ZxxzOHc66iJu/rFnq+2eQKVpaByunn38d5lB2d1Gpc6oBFNLV3YdE/TFo08nVlKs30/KmpS00O9YQOeEzyK5JpNp6EEQpu+my+7c3c+/Hr/hqLWxU1RqGJR0gXngbps/M3n/E1AwEVxMlspFe758jAM6ogCKoGrK16CoY28zpOb+5yPzUXjRRYAcbRAGDbIx95nOD9sG5NDGRwke/0vJOMg8uxvHV2x26U9BtPJote0Pm8VJmESgPMuMKs07vbeGZFHnLkGeektMc8fhZyLaLx03mg7rypCrr+ii3ZU6xMUrvLg04QpRQ18TsA889rXfw5tBwyTXlcRvJcdjB2vJ3eu+xeT7QiLWY8cTg6cqfyd4tFYNYfBAHSw==
+  expires: 2025-08-20T16:19:49.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://hulkprod.anm.co.uk/api/web-push-notification/v1/organisation/mol/analytics/track/prompt/impression
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://hulkprod.anm.co.uk/api/web-push-notification/v1/organisation/mol/analytics/track/prompt/impression
+    type: Cookie.HTTP
+    location: >-
+      https://hulkprod.anm.co.uk/api/web-push-notification/v1/organisation/mol/analytics/track/prompt/impression
+  expiresDays: 0.08
+  session: false
+  firstPartyStorage: false
+- name: AKA_A2
+  domain: newzit.com
+  path: /
+  value: A
+  expires: 2025-08-20T15:19:48.000Z
+  log:
+    stack:
+      - fileName: https://www.newzit.com/setABframe.html
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.newzit.com/setABframe.html
+    type: Cookie.HTTP
+    location: >-
+      https://www.dailymail.co.uk/news/article-14778685/British-women-expose-Moroccan-cab-driver-scam.html#v-2587530602963316974
+  expiresDays: 0.04
+  session: false
+  firstPartyStorage: false
+- name: _ga_C9F47K6NW6
+  value: GS2.1.s1755699589$o1$g0$t1755699599$j50$l0$h124973811
+  domain: dailymail.co.uk
+  path: /
+  expires: 1790259599.171214
+  size: 67
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:19:59.171Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 273
+        lineNumber: 474
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-C9F47K6NW6&l=molFeDataLayer
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-C9F47K6NW6&l=molFeDataLayer:474:273)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/news/article-14778685/British-women-expose-Moroccan-cab-driver-scam.html#v-2587530602963316974
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.1795040852.1755699590
+  domain: dailymail.co.uk
+  path: /
+  expires: 1790259589.676342
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:19:49.676Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 273
+        lineNumber: 474
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-C9F47K6NW6&l=molFeDataLayer
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-C9F47K6NW6&l=molFeDataLayer:474:273)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/news/article-14778685/British-women-expose-Moroccan-cab-driver-scam.html#v-2587530602963316974
+  firstPartyStorage: false
+- name: dm_clientsegment
+  value: c
+  domain: www.dailymail.co.uk
+  path: /
+  expires: 1790259587.818408
+  size: 17
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:19:47.818Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 125284
+        lineNumber: 2
+        fileName: >-
+          https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js
+        functionName: o.i [as set]
+        source: '    at o.i [as set] (https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js:2:125284)'
+      - columnNumber: 203733
+        lineNumber: 2
+        fileName: >-
+          https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js
+        functionName: Object.setItem
+        source: '    at Object.setItem (https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js:2:203733)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/news/article-14778685/British-women-expose-Moroccan-cab-driver-scam.html#v-2587530602963316974
+  firstPartyStorage: false
+- name: _vwo_uuid_v2
+  value: D0D70CB2DE9277EBA9DA4ADBF7B231113|b33339d1448917d72e677b026413b4bc
+  domain: dailymail.co.uk
+  path: /
+  expires: 1787321988
+  size: 78
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-21T14:19:48.000Z
+  expiresDays: 366
+  log:
+    stack:
+      - columnNumber: 225
+        lineNumber: 3
+        functionName: f
+        source: '    at f (<anonymous>:3:225)'
+      - columnNumber: 962
+        lineNumber: 3
+        source: '    at <anonymous>:3:962'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/news/article-14778685/British-women-expose-Moroccan-cab-driver-scam.html#v-2587530602963316974
+  firstPartyStorage: false
+- name: _vwo_uuid
+  value: D0D70CB2DE9277EBA9DA4ADBF7B231113
+  domain: dailymail.co.uk
+  path: /
+  expires: 1787256540
+  size: 42
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T20:09:00.000Z
+  expiresDays: 365.24
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 32348
+        lineNumber: 2
+        functionName: Object._create
+        source: '    at Object._create (<anonymous>:2:32348)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/news/article-14778685/British-women-expose-Moroccan-cab-driver-scam.html#v-2587530602963316974
+  firstPartyStorage: false
+- name: _vis_opt_s
+  value: 1%7C
+  domain: dailymail.co.uk
+  path: /
+  expires: 1764339589
+  size: 14
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-28T14:19:49.000Z
+  expiresDays: 100
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 25200
+        lineNumber: 2
+        functionName: re
+        source: '    at re (<anonymous>:2:25200)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/news/article-14778685/British-women-expose-Moroccan-cab-driver-scam.html#v-2587530602963316974
+  firstPartyStorage: false
+- name: _vwo_ds
+  value: 3%3Aa_0%2Ct_0%3A0%241755699587%3A51.40665465%3A%3A%3A%3A1
+  domain: dailymail.co.uk
+  path: /
+  expires: 1763475589
+  size: 64
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T14:19:49.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 32348
+        lineNumber: 2
+        functionName: Object._create
+        source: '    at Object._create (<anonymous>:2:32348)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/news/article-14778685/British-women-expose-Moroccan-cab-driver-scam.html#v-2587530602963316974
+  firstPartyStorage: false
+- name: bm_s
+  value: >-
+    YAAQUWkXAunvjrSYAQAA6bfZxwM+5SrpIAUZgD3cAoaEA48WRG5sJ35CI9lquh71dKDKSsQS28SJR15EvyXiEppTArOt9lzBG2ulKoGj3MGmFVzv1Ni4dZc2BBu8jQVfs96Oqku7vOiHSYDUuoXiUVr53lqhA/D+MNlFViLksr+yCeqRAw3wtCE6tkG65DNeS0mtumFjR7u76SIL/pAz+W/1u9oWspTysF0blkQ4P+A/oeiZzz3KdchijruUVeZ3qMyVUlEEpR6Xd7jHdRV0zn656Ru88XHYqrh1jrxKUPcP7MeIsVbgMXwiCCjFGcr+dq06bjT4yhajSiZgFjx5a+Yvjzj8TIdRtt5GIwn24RlZtr0VSoMIOjewRcbvMR7hoCXczttAwWnC9+FXF0vj8/EWmk0S6EV5YqMOL3ssGqNuosMb2FMD/7Yw9Q3caRY7z9nIUNljKi4321F2IYvezIRO0l2kvZ0Al1n2qVDnefQWsXaexN/pjv00oWI5dEy87meuMAPqDO/Og+pK2x09OdA3Mt3Eld3O+Uw48DZvSqUMVkW7riej70qKpaQ=
+  domain: dailymail.co.uk
+  path: /
+  expires: 1758377991.586074
+  size: 576
+  httpOnly: true
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-20T14:19:51.586Z
+  expiresDays: 31
+  log:
+    stack:
+      - fileName: >-
+          https://www.dailymail.co.uk/FGO7UJiB4JrzCLZWJf6aWQpO/rzYiwfENw7/NTI3W3ReUgE/IW8Gb/T0SMB9FAQ
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.dailymail.co.uk/FGO7UJiB4JrzCLZWJf6aWQpO/rzYiwfENw7/NTI3W3ReUgE/IW8Gb/T0SMB9FAQ
+    type: Cookie.HTTP
+    location: >-
+      https://www.dailymail.co.uk/news/article-14778685/British-women-expose-Moroccan-cab-driver-scam.html#v-2587530602963316974
+  firstPartyStorage: false
+- name: bm_lso
+  value: >-
+    4C7F6E24DF4B1CD7278176672164A7B537C3252DCEC5D6DB29FBF292F3629F7B~YAAQUWkXAuXdjrSYAQAAd6XZxwSThKw++fk2pwjpfCQlZSdaTuosgFdL2O/wQbJI8diZ2SkFzw1sZZGxqlurMHp56LWmBHTT8iVMSk2bVs2/hiw/GB7kJJ/ow/Q+fKnuh0RDaGdiUc8lwJdu4QuVDamDvsdOCmybDKzY9F0FvasaQHSUCluRahzIK6kUZOkyNR+NsF8FbZJNpkiQCNBYfSwBDFrChf6V0L6in6kqpHcrGDnQv2ZK+hXB+KAQSBQgJ8NQbF+eZV1DjYVyliDsl0D+ASNJ2Tg5ykJ29ycJxTgBjwbBodcBzXHL0R8/RSWOJA2JnBar3dVz+xnIAas7R34fW5duKX2XqDFk0Yg9mYhwLfjUETex0vrjJUxB965RvKPcQtacT2fHoAe+Z8KY1OJy6rz9lSlSJKfeK+ct2M43Zwfx8JgEcSW9AvU71fQSOaCs8cCfiQOGZ6tYNOlHmC2T^1755699588706
+  domain: www.dailymail.co.uk
+  path: /
+  expires: 1758291588
+  size: 557
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T14:19:48.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 44691
+        lineNumber: 1
+        fileName: >-
+          https://www.dailymail.co.uk/FGO7UJiB4JrzCLZWJf6aWQpO/rzYiwfENw7/NTI3W3ReUgE/IW8Gb/T0SMB9FAQ?v=acde3915-fe18-7a16-a1df-079efd9c0217
+        functionName: SJ
+        source: '    at SJ (https://www.dailymail.co.uk/FGO7UJiB4JrzCLZWJf6aWQpO/rzYiwfENw7/NTI3W3ReUgE/IW8Gb/T0SMB9FAQ?v=acde3915-fe18-7a16-a1df-079efd9c0217:1:44691)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/news/article-14778685/British-women-expose-Moroccan-cab-driver-scam.html#v-2587530602963316974
+  firstPartyStorage: false
+- name: RT
+  value: >-
+    "z=1&dm=dailymail.co.uk&si=e492943d-3d7f-45fe-86b5-ca302fea31e3&ss=mek27at3&sl=1&tt=337&bcn=%2F%2F02179911.akstat.io%2F&ld=33a"
+  domain: dailymail.co.uk
+  path: /
+  expires: 1756304390
+  size: 129
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T14:19:50.000Z
+  expiresDays: 7
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 7314
+        lineNumber: 10
+        fileName: https://s.go-mpulse.net/boomerang/RQAJ2-Q4TGF-HEKJL-TAEAK-5V3VD
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://s.go-mpulse.net/boomerang/RQAJ2-Q4TGF-HEKJL-TAEAK-5V3VD:10:7314)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/news/article-14778685/British-women-expose-Moroccan-cab-driver-scam.html#v-2587530602963316974
+  firstPartyStorage: false
+- name: bm_so
+  value: >-
+    4C7F6E24DF4B1CD7278176672164A7B537C3252DCEC5D6DB29FBF292F3629F7B~YAAQUWkXAuXdjrSYAQAAd6XZxwSThKw++fk2pwjpfCQlZSdaTuosgFdL2O/wQbJI8diZ2SkFzw1sZZGxqlurMHp56LWmBHTT8iVMSk2bVs2/hiw/GB7kJJ/ow/Q+fKnuh0RDaGdiUc8lwJdu4QuVDamDvsdOCmybDKzY9F0FvasaQHSUCluRahzIK6kUZOkyNR+NsF8FbZJNpkiQCNBYfSwBDFrChf6V0L6in6kqpHcrGDnQv2ZK+hXB+KAQSBQgJ8NQbF+eZV1DjYVyliDsl0D+ASNJ2Tg5ykJ29ycJxTgBjwbBodcBzXHL0R8/RSWOJA2JnBar3dVz+xnIAas7R34fW5duKX2XqDFk0Yg9mYhwLfjUETex0vrjJUxB965RvKPcQtacT2fHoAe+Z8KY1OJy6rz9lSlSJKfeK+ct2M43Zwfx8JgEcSW9AvU71fQSOaCs8cCfiQOGZ6tYNOlHmC2T
+  domain: dailymail.co.uk
+  path: /
+  expires: 1755785986.813469
+  size: 542
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:19:46.813Z
+  expiresDays: 1
+  log:
+    stack:
+      - fileName: >-
+          https://www.dailymail.co.uk/news/article-14778685/British-women-expose-Moroccan-cab-driver-scam.html#v-2587530602963316974
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.dailymail.co.uk/news/article-14778685/British-women-expose-Moroccan-cab-driver-scam.html#v-2587530602963316974
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: bm_sv
+  value: >-
+    25E91FFC24C59B41C302E94401CC0EB9~YAAQUWkXAprmjrSYAQAAea7Zxxz3dzo+LyD+90/bi3KNCFPLpExL/j3E/aeRjVUJYzsfsejGfUpOywk+RT+KNHoOY4PLRMmWBIvSsuawxKWmPHFJlHMJwYAt5C/iqdq1mPlm9DU3A5axa7l0i/wd6rDFtAoqUVrRjEfOFmayz9Ug1XGLMnREFPqSjf5N5vxZLk096lI1RKUJwMFj1tfImWwPLvPdIF3qXqw7BEtx5Vl0QNP6YlCKYKfgOI9G3T+zkJGukKc=~1
+  domain: dailymail.co.uk
+  path: /
+  expires: 1755706788.132677
+  size: 304
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T16:19:48.132Z
+  expiresDays: 0.08
+  log:
+    stack:
+      - fileName: >-
+          https://www.dailymail.co.uk/reader-comments/p/asset/readcomments/14778685?max=3&offset=0&order=desc
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.dailymail.co.uk/reader-comments/p/asset/readcomments/14778685?max=3&offset=0&order=desc
+    type: Cookie.HTTP
+    location: >-
+      https://www.dailymail.co.uk/news/article-14778685/British-women-expose-Moroccan-cab-driver-scam.html#v-2587530602963316974
+  firstPartyStorage: false
+- name: ak_bmsc
+  value: >-
+    F76536B2EC61DD12F8D33CE20C467D46~000000000000000000000000000000~YAAQUWkXAuPdjrSYAQAAd6XZxxy3yhmGRMiyzYC7ZgdBZ8AFUgFnLuz9SNB4d0UQNcqS4/DlEYfcTkyxhXMjdjT3Ujb8UbjfhCWdJubmbfMdqwdbUnH3CC0F1k/EY4l2ule6twDOgbcMxvx7NFinJpNt0l91vY+h5Q5lR3L8CZKIHOZbeBUOSQaXd5ND/Nqb+4+5IVxAjZZyZUibfd43jLKROWmJNqU0+Uwm8mzWB5wVvN4bJ9zRhvaVIekEYghAcInofyYUTN0hfPHY23rnh5hWqonv5W61WKat91nKJBH0ZkaNKyxb1CiTJOtogsFswnyfbunpLG63eZpuZuvZ82Sj8FMVs2b1wXvDYqDQSVZzm87IFkxbX7mLNnhyvSBnCEHw9hSOK/7QR7XsFMuC1g==
+  domain: dailymail.co.uk
+  path: /
+  expires: 1755706785.81329
+  size: 479
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T16:19:45.813Z
+  expiresDays: 0.08
+  log:
+    stack:
+      - fileName: https://crta.dailymail.co.uk/
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://crta.dailymail.co.uk/
+    type: Cookie.HTTP
+    location: >-
+      https://www.dailymail.co.uk/news/article-14778685/British-women-expose-Moroccan-cab-driver-scam.html#v-2587530602963316974
+  firstPartyStorage: false
+- name: bm_ss
+  value: ab8e18ef4e
+  domain: dailymail.co.uk
+  path: /
+  expires: 1755703186.813234
+  size: 15
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:19:46.813Z
+  expiresDays: 0.04
+  log:
+    stack:
+      - fileName: >-
+          https://www.dailymail.co.uk/news/article-14778685/British-women-expose-Moroccan-cab-driver-scam.html#v-2587530602963316974
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.dailymail.co.uk/news/article-14778685/British-women-expose-Moroccan-cab-driver-scam.html#v-2587530602963316974
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: AKA_A2
+  value: A
+  domain: dailymail.co.uk
+  path: /
+  expires: 1755703185.812863
+  size: 7
+  httpOnly: true
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:19:45.812Z
+  expiresDays: 0.04
+  log:
+    stack:
+      - fileName: >-
+          https://www.dailymail.co.uk/news/article-14778685/British-women-expose-Moroccan-cab-driver-scam.html#v-2587530602963316974
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.dailymail.co.uk/news/article-14778685/British-women-expose-Moroccan-cab-driver-scam.html#v-2587530602963316974
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: _vwo_sn
+  value: 0%3A1
+  domain: dailymail.co.uk
+  path: /
+  expires: 1755701392
+  size: 12
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:49:52.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 32348
+        lineNumber: 2
+        functionName: Object._create
+        source: '    at Object._create (<anonymous>:2:32348)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/news/article-14778685/British-women-expose-Moroccan-cab-driver-scam.html#v-2587530602963316974
+  firstPartyStorage: false
+- name: gab
+  value: f77c4dc4ff6bbe94b118c411d7d97786
+  domain: www.dailymail.co.uk
+  path: /
+  expires: -1
+  size: 35
+  httpOnly: false
+  secure: true
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: https://www.dailymail.co.uk/manifest.json
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.dailymail.co.uk/manifest.json
+    type: Cookie.HTTP
+    location: >-
+      https://www.dailymail.co.uk/news/article-14778685/British-women-expose-Moroccan-cab-driver-scam.html#v-2587530602963316974
+  firstPartyStorage: false
+- name: latest-article-count
+  value: '7742284'
+  domain: www.dailymail.co.uk
+  path: /
+  expires: -1
+  size: 27
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 167321
+        lineNumber: 2
+        fileName: >-
+          https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-async-bundle//11.27.0/articleDefer.js
+        functionName: r [as set]
+        source: '    at r [as set] (https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-async-bundle//11.27.0/articleDefer.js:2:167321)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/news/article-14778685/British-women-expose-Moroccan-cab-driver-scam.html#v-2587530602963316974
+  firstPartyStorage: false
+- name: _vis_opt_test_cookie
+  value: '1'
+  domain: dailymail.co.uk
+  path: /
+  expires: -1
+  size: 21
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 25200
+        lineNumber: 2
+        functionName: re
+        source: '    at re (<anonymous>:2:25200)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/news/article-14778685/British-women-expose-Moroccan-cab-driver-scam.html#v-2587530602963316974
+  firstPartyStorage: false
+- name: X-GEO
+  domain: www.newzit.com
+  path: /
+  value: GB
+  expires: -1
+  log:
+    stack:
+      - fileName: https://www.newzit.com/api/26/topArticlesXP?{%22key%22:%22newsGB%22}
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.newzit.com/api/26/topArticlesXP?{%22key%22:%22newsGB%22}
+    type: Cookie.HTTP
+    location: >-
+      https://www.dailymail.co.uk/news/article-14778685/British-women-expose-Moroccan-cab-driver-scam.html#v-2587530602963316974
+  session: true
+  firstPartyStorage: false

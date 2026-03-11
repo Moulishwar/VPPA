@@ -1,0 +1,297 @@
+- name: test_cookie
+  domain: doubleclick.net
+  path: /
+  value: CheckForPermission
+  expires: 2025-08-20T14:35:50.000Z
+  log:
+    stack:
+      - fileName: https://securepubads.g.doubleclick.net/pagead/ppub_config
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://securepubads.g.doubleclick.net/pagead/ppub_config
+    type: Cookie.HTTP
+    location: https://www.dailymotion.com/video/x95r2as
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: v1st
+  value: 2a0adbeb-a631-42ca-aaee-7799401d4aba
+  domain: dailymotion.com
+  path: /
+  expires: 1789914048.149012
+  size: 40
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-20T14:20:48.149Z
+  expiresDays: 396
+  log:
+    stack:
+      - fileName: https://www.dailymotion.com/video/x95r2as
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.dailymotion.com/video/x95r2as
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: ts
+  value: '460344'
+  domain: dailymotion.com
+  path: /
+  expires: 1789914048.148959
+  size: 8
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-20T14:20:48.148Z
+  expiresDays: 396
+  log:
+    stack:
+      - fileName: https://www.dailymotion.com/video/x95r2as
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.dailymotion.com/video/x95r2as
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: usprivacy
+  value: 1---
+  domain: dailymotion.com
+  path: /
+  expires: 1789395650.459774
+  size: 13
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-14T14:20:50.459Z
+  expiresDays: 390
+  log:
+    stack:
+      - columnNumber: 15212
+        lineNumber: 27
+        fileName: https://www.dailymotion.com/video/x95r2as
+        functionName: e.set
+        source: '    at e.set (https://www.dailymotion.com/video/x95r2as:27:15212)'
+      - columnNumber: 16492
+        lineNumber: 27
+        fileName: https://www.dailymotion.com/video/x95r2as
+        functionName: Object.h [as save]
+        source: '    at Object.h [as save] (https://www.dailymotion.com/video/x95r2as:27:16492)'
+    type: Cookie.JS
+    location: https://www.dailymotion.com/video/x95r2as
+  firstPartyStorage: false
+- name: consentUUID
+  value: c39c14d5-fac9-4cb4-abfa-69ce2d73cb96
+  domain: dailymotion.com
+  path: /
+  expires: 1771251650.145301
+  size: 47
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T14:20:50.145Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 10552
+        lineNumber: 1
+        fileName: >-
+          https://consent.dailymotion.com/unified/wrapperMessagingWithoutDetection.js
+        functionName: t.setCookiesAction
+        source: '    at t.setCookiesAction (https://consent.dailymotion.com/unified/wrapperMessagingWithoutDetection.js:1:10552)'
+      - columnNumber: 9539
+        lineNumber: 1
+        fileName: >-
+          https://consent.dailymotion.com/unified/wrapperMessagingWithoutDetection.js
+        source: '    at https://consent.dailymotion.com/unified/wrapperMessagingWithoutDetection.js:1:9539'
+    type: Cookie.JS
+    location: https://www.dailymotion.com/video/x95r2as
+  firstPartyStorage: false
+- name: client_token
+  value: >-
+    eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJhaWQiOiJmMWEzNjJkMjg4YzFiOTgwOTljNyIsInJvbCI6ImNhbi1tYW5hZ2UtcGFydG5lcnMtcmVwb3J0cyBjYW4tcmVhZC12aWRlby1zdHJlYW1zIGNhbi1zcG9vZi1jb3VudHJ5IGNhbi1hZG9wdC11c2VycyBjYW4tcmVhZC1jbGFpbS1ydWxlcyBjYW4tbWFuYWdlLWNsYWltLXJ1bGVzIGNhbi1tYW5hZ2UtdXNlci1hbmFseXRpY3MgY2FuLXJlYWQtbXktdmlkZW8tc3RyZWFtcyBjYW4tZG93bmxvYWQtbXktdmlkZW9zIGFjdC1hcyBhbGxzY29wZXMgYWNjb3VudC1jcmVhdG9yIGNhbi1yZWFkLWFwcGxpY2F0aW9ucyIsInNjbyI6Im1hbmFnZV9zdWJzY3JpcHRpb25zIG1hbmFnZV92aWRlb3MgdXNlcmluZm8iLCJsdG8iOiJZbkJCV0YxSWNVd0ZaeGwwRkF0X0NIb2RSbEVhS1F3S1Qzd3lGUSIsImFpbiI6MSwiYWRnIjoxLCJpYXQiOjE3NTU2OTk2NTEsImV4cCI6MTc1NTczNTYyMywiZG12IjoiMSIsImF0cCI6ImJyb3dzZXIiLCJhZGEiOiJ3d3cuZGFpbHltb3Rpb24uY29tIiwidmlkIjoiMmEwYWRiZWItYTYzMS00MmNhLWFhZWUtNzc5OTQwMWQ0YWJhIiwiZnRzIjo0NjAzNDQsImNhZCI6MiwiY3hwIjoyLCJjYXUiOjIsImtpZCI6IkFGODQ5REQ3M0E1ODYzQ0Q3RDk3RDBCQUIwNzIyNDNCIn0.ig4zgI6SGs2DWfSZ3kfvLnxuHIc4G-fUwbBe-zo_K2Y
+  domain: geo.dailymotion.com
+  path: /
+  expires: 1755735623.344202
+  size: 924
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T00:20:23.344Z
+  expiresDays: 0.42
+  log:
+    stack:
+      - columnNumber: 510
+        lineNumber: 1
+        fileName: >-
+          https://static1.dmcdn.net/playerv5/dmp.includes.84fa8376ac73f80a2e66.js
+        functionName: window.dmp_writeCookie
+        source: '    at window.dmp_writeCookie (https://static1.dmcdn.net/playerv5/dmp.includes.84fa8376ac73f80a2e66.js:1:510)'
+      - columnNumber: 13389
+        lineNumber: 1
+        fileName: >-
+          https://static1.dmcdn.net/playerv5/dmp.includes.84fa8376ac73f80a2e66.js
+        functionName: o
+        source: '    at o (https://static1.dmcdn.net/playerv5/dmp.includes.84fa8376ac73f80a2e66.js:1:13389)'
+    type: Cookie.JS
+    location: https://www.dailymotion.com
+  firstPartyStorage: false
+- name: client_token
+  value: >-
+    eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJhaWQiOiJmMWEzNjJkMjg4YzFiOTgwOTljNyIsInJvbCI6ImNhbi1tYW5hZ2UtcGFydG5lcnMtcmVwb3J0cyBjYW4tcmVhZC12aWRlby1zdHJlYW1zIGNhbi1zcG9vZi1jb3VudHJ5IGNhbi1hZG9wdC11c2VycyBjYW4tcmVhZC1jbGFpbS1ydWxlcyBjYW4tbWFuYWdlLWNsYWltLXJ1bGVzIGNhbi1tYW5hZ2UtdXNlci1hbmFseXRpY3MgY2FuLXJlYWQtbXktdmlkZW8tc3RyZWFtcyBjYW4tZG93bmxvYWQtbXktdmlkZW9zIGFjdC1hcyBhbGxzY29wZXMgYWNjb3VudC1jcmVhdG9yIGNhbi1yZWFkLWFwcGxpY2F0aW9ucyIsInNjbyI6InJlYWQgd3JpdGUgZGVsZXRlIGVtYWlsIHVzZXJpbmZvIGZlZWQgbWFuYWdlX3ZpZGVvcyBtYW5hZ2VfY29tbWVudHMgbWFuYWdlX3BsYXlsaXN0cyBtYW5hZ2VfdGlsZXMgbWFuYWdlX3N1YnNjcmlwdGlvbnMgbWFuYWdlX2ZyaWVuZHMgbWFuYWdlX2Zhdm9yaXRlcyBtYW5hZ2VfbGlrZXMgbWFuYWdlX2dyb3VwcyBtYW5hZ2VfcmVjb3JkcyBtYW5hZ2Vfc3VidGl0bGVzIG1hbmFnZV9mZWF0dXJlcyBtYW5hZ2VfaGlzdG9yeSBpZnR0dCByZWFkX2luc2lnaHRzIG1hbmFnZV9jbGFpbV9ydWxlcyBkZWxlZ2F0ZV9hY2NvdW50X21hbmFnZW1lbnQgbWFuYWdlX2FuYWx5dGljcyBtYW5hZ2VfcGxheWVyIG1hbmFnZV9wbGF5ZXJzIG1hbmFnZV91c2VyX3NldHRpbmdzIG1hbmFnZV9jb2xsZWN0aW9ucyBtYW5hZ2VfYXBwX2Nvbm5lY3Rpb25zIG1hbmFnZV9hcHBsaWNhdGlvbnMgbWFuYWdlX2RvbWFpbnMgbWFuYWdlX3BvZGNhc3RzIiwibHRvIjoiTjJKZmNqMTZVbGNEV0QxN0t3RkVSRUVNV0ZZNERnNW5FeFUxYUEiLCJhaW4iOjEsImFkZyI6MSwiaWF0IjoxNzU1Njk5NjUwLCJleHAiOjE3NTU3MzU1NDYsImRtdiI6IjEiLCJhdHAiOiJicm93c2VyIiwiYWRhIjoid3d3LmRhaWx5bW90aW9uLmNvbSIsInZpZCI6IjJhMGFkYmViLWE2MzEtNDJjYS1hYWVlLTc3OTk0MDFkNGFiYSIsImZ0cyI6NDYwMzQ0LCJjYWQiOjIsImN4cCI6MiwiY2F1IjoyLCJraWQiOiJBRjg0OURENzNBNTg2M0NEN0Q5N0QwQkFCMDcyMjQzQiJ9.iwYIV4UVzrkhGXNzj9x6PN30eRA6v0FloX-qRgIGVJ8
+  domain: www.dailymotion.com
+  path: /
+  expires: 1755735546.617772
+  size: 1489
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T00:19:06.617Z
+  expiresDays: 0.42
+  log:
+    stack:
+      - columnNumber: 15212
+        lineNumber: 27
+        fileName: https://www.dailymotion.com/video/x95r2as
+        functionName: e.set
+        source: '    at e.set (https://www.dailymotion.com/video/x95r2as:27:15212)'
+      - columnNumber: 16492
+        lineNumber: 27
+        fileName: https://www.dailymotion.com/video/x95r2as
+        functionName: Object.h [as save]
+        source: '    at Object.h [as save] (https://www.dailymotion.com/video/x95r2as:27:16492)'
+    type: Cookie.JS
+    location: https://www.dailymotion.com/video/x95r2as
+  firstPartyStorage: false
+- name: ff
+  value: 'on'
+  domain: dailymotion.com
+  path: /
+  expires: -1
+  size: 4
+  httpOnly: false
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 15212
+        lineNumber: 27
+        fileName: https://www.dailymotion.com/video/x95r2as
+        functionName: e.set
+        source: '    at e.set (https://www.dailymotion.com/video/x95r2as:27:15212)'
+      - columnNumber: 16492
+        lineNumber: 27
+        fileName: https://www.dailymotion.com/video/x95r2as
+        functionName: Object.h [as save]
+        source: '    at Object.h [as save] (https://www.dailymotion.com/video/x95r2as:27:16492)'
+    type: Cookie.JS
+    location: https://www.dailymotion.com/video/x95r2as
+  firstPartyStorage: false
+- name: lang
+  value: en_GB
+  domain: www.dailymotion.com
+  path: /
+  expires: -1
+  size: 9
+  httpOnly: false
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 15212
+        lineNumber: 27
+        fileName: https://www.dailymotion.com/video/x95r2as
+        functionName: e.set
+        source: '    at e.set (https://www.dailymotion.com/video/x95r2as:27:15212)'
+      - columnNumber: 16492
+        lineNumber: 27
+        fileName: https://www.dailymotion.com/video/x95r2as
+        functionName: Object.h [as save]
+        source: '    at Object.h [as save] (https://www.dailymotion.com/video/x95r2as:27:16492)'
+    type: Cookie.JS
+    location: https://www.dailymotion.com/video/x95r2as
+  firstPartyStorage: false
+- name: _TEST_
+  domain: www.dailymotion.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 8288
+        lineNumber: 7
+        fileName: >-
+          https://geo.dailymotion.com/player/xtv3w.js?GK_PV5_INFOPACK_ENABLED_ONSITE=1
+        functionName: u
+        source: '    at u (https://geo.dailymotion.com/player/xtv3w.js?GK_PV5_INFOPACK_ENABLED_ONSITE=1:7:8288)'
+      - columnNumber: 15075
+        lineNumber: 7
+        fileName: >-
+          https://geo.dailymotion.com/player/xtv3w.js?GK_PV5_INFOPACK_ENABLED_ONSITE=1
+        functionName: $
+        source: '    at $ (https://geo.dailymotion.com/player/xtv3w.js?GK_PV5_INFOPACK_ENABLED_ONSITE=1:7:15075)'
+    type: Cookie.JS
+    location: https://www.dailymotion.com/video/x95r2as
+  session: true
+  firstPartyStorage: false
+- name: _TEST_
+  domain: geo.dailymotion.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 31277
+        lineNumber: 1
+        fileName: >-
+          https://static1.dmcdn.net/playerv5/dmp.includes.84fa8376ac73f80a2e66.js
+        source: '    at https://static1.dmcdn.net/playerv5/dmp.includes.84fa8376ac73f80a2e66.js:1:31277'
+      - columnNumber: 31352
+        lineNumber: 1
+        fileName: >-
+          https://static1.dmcdn.net/playerv5/dmp.includes.84fa8376ac73f80a2e66.js
+        source: '    at https://static1.dmcdn.net/playerv5/dmp.includes.84fa8376ac73f80a2e66.js:1:31352'
+    type: Cookie.JS
+    location: https://www.dailymotion.com
+  session: true
+  firstPartyStorage: false

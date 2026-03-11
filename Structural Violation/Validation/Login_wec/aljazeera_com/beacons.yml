@@ -1,0 +1,207 @@
+- url: https://www.googletagmanager.com/gtag/js?id=G-XN9JB9Q0M1
+  query:
+    id: G-XN9JB9Q0M1
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 13:59:58 GMT
+  stack:
+    - fileName: >-
+        https://www.aljazeera.com/video/inside-story/2025/8/8/why-is-israel-moving-to-seize-control-of-gaza-city
+      source: >-
+        requested from
+        https://www.aljazeera.com/video/inside-story/2025/8/8/why-is-israel-moving-to-seize-control-of-gaza-city
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 2
+- url: https://static.chartbeat.com/js/chartbeat.js
+  query: null
+  filter: '||static.chartbeat.com/js/chartbeat.js$script,redirect=chartbeat.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 13:59:58 GMT
+  stack:
+    - fileName: >-
+        https://www.aljazeera.com/video/inside-story/2025/8/8/why-is-israel-moving-to-seize-control-of-gaza-city
+      source: >-
+        requested from
+        https://www.aljazeera.com/video/inside-story/2025/8/8/why-is-israel-moving-to-seize-control-of-gaza-city
+        and matched with easyprivacy.txt filter
+        ||static.chartbeat.com/js/chartbeat.js$script,redirect=chartbeat.js
+  occurrances: 1
+- url: https://www.googletagmanager.com/gtm.js?id=GTM-MJWQ5L2
+  query:
+    id: GTM-MJWQ5L2
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 13:59:58 GMT
+  stack:
+    - fileName: >-
+        https://www.aljazeera.com/video/inside-story/2025/8/8/why-is-israel-moving-to-seize-control-of-gaza-city
+      source: >-
+        requested from
+        https://www.aljazeera.com/video/inside-story/2025/8/8/why-is-israel-moving-to-seize-control-of-gaza-city
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: >-
+    https://region1.google-analytics.com/g/collect?v=2&tid=G-XN9JB9Q0M1&gtm=45je58i1v894171532za200zb859977376zd859977376&_p=1755698398646&gcd=13l3l3l3l1l1&npa=0&dma=0&tcfd=10000&tag_exp=101509157~103116026~103200004~103233427~104527906~104528500~104684208~104684211~104948811~104948813&cid=1462586732.1755698400&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=&ngs=1&_s=1&dt=Why%20is%20Israel%20moving%20to%20seize%20control%20of%20Gaza%20City%3F&dl=https%3A%2F%2Fwww.aljazeera.com%2Fvideo%2Finside-story%2F2025%2F8%2F8%2Fwhy-is-israel-moving-to-seize-control-of-gaza-city&sid=1755698399&sct=1&seg=0&_tu=AAg&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.anonymize_ip=true&ep.dimension15=Web&ep.dimension1=News%2C%20Show%20Types%2C%20TV%20Shows&ep.dimension2=TV%20Shows&ep.dimension3=Israel%2C%20Middle%20East%2C%20Palestine&ep.dimension4=Conflict%2C%20Gaza%2C%20Israel-Palestine%20conflict&ep.dimension5=Gaza&ep.dimension6=episode&ep.dimension8=News%2C%20Show%20Types%2C%20TV%20Shows%2C%20Conflict%2C%20Gaza%2C%20Israel-Palestine%20conflict%2C%20Israel%2C%20Middle%20East%2C%20Palestine&ep.dimension9=Inside%20Story&ep.dimension10=BC-6376697313112&ep.dimension11=2025-08-08T18%3A36%3A53&ep.dimension12=Inside%20Story&ep.dimension13=Article%20Page&ep.dimension14=3878894&ep.dimension17=2025-08-08T18%3A36%3A53&ep.dimension19=why-is-israel-moving-to-seize-control-of-gaza-city&ep.dimension26=Break%20it%20down%20for%20me&tfd=1438
+  query:
+    v: 2
+    tid: G-XN9JB9Q0M1
+    gtm: 45je58i1v894171532za200zb859977376zd859977376
+    _p: 1755698398646
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    dma: 0
+    tcfd: 10000
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527906~104528500~104684208~104684211~104948811~104948813
+    cid: 1462586732.1755698
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: ''
+    ngs: 1
+    _s: 1
+    dt: Why is Israel moving to seize control of Gaza City?
+    dl: >-
+      https://www.aljazeera.com/video/inside-story/2025/8/8/why-is-israel-moving-to-seize-control-of-gaza-city
+    sid: 1755698399
+    sct: 1
+    seg: 0
+    _tu: AAg
+    en: page_view
+    _fv: 1
+    _nsi: 1
+    _ss: 1
+    _ee: 1
+    ep.anonymize_ip: true
+    ep.dimension15: Web
+    ep.dimension1: News, Show Types, TV Shows
+    ep.dimension2: TV Shows
+    ep.dimension3: Israel, Middle East, Palestine
+    ep.dimension4: Conflict, Gaza, Israel-Palestine conflict
+    ep.dimension5: Gaza
+    ep.dimension6: episode
+    ep.dimension8: >-
+      News, Show Types, TV Shows, Conflict, Gaza, Israel-Palestine conflict,
+      Israel, Middle East, Palestine
+    ep.dimension9: Inside Story
+    ep.dimension10: BC-6376697313112
+    ep.dimension11: '2025-08-08T18:36:53'
+    ep.dimension12: Inside Story
+    ep.dimension13: Article Page
+    ep.dimension14: 3878894
+    ep.dimension17: '2025-08-08T18:36:53'
+    ep.dimension19: why-is-israel-moving-to-seize-control-of-gaza-city
+    ep.dimension26: Break it down for me
+    tfd: 1438
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 13:59:59 GMT
+  stack:
+    - fileName: >-
+        https://www.aljazeera.com/video/inside-story/2025/8/8/why-is-israel-moving-to-seize-control-of-gaza-city
+      source: >-
+        requested from
+        https://www.aljazeera.com/video/inside-story/2025/8/8/why-is-israel-moving-to-seize-control-of-gaza-city
+        and matched with easyprivacy.txt filter
+        ||google-analytics.com^$third-party
+  occurrances: 1
+- url: https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz
+  query: null
+  filter: '||amplitude.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:00:00 GMT
+  stack:
+    - fileName: >-
+        https://www.aljazeera.com/video/inside-story/2025/8/8/why-is-israel-moving-to-seize-control-of-gaza-city
+      source: >-
+        requested from
+        https://www.aljazeera.com/video/inside-story/2025/8/8/why-is-israel-moving-to-seize-control-of-gaza-city
+        and matched with easyprivacy.txt filter ||amplitude.com^$third-party
+  occurrances: 1
+- url: >-
+    https://ping.chartbeat.net/ping?h=aljazeera.com&p=%2Fvideo%2Finside-story%2F2025%2F8%2F8%2Fwhy-is-israel-moving-to-seize-control-of-gaza-city&u=0P5I2BJ1IKOB4rspQ&d=aljazeera.com&g=3291&g0=episode%2CInside%20Story%2CNews%2CTV%20Shows%2CConflict%2CGaza%2CIsrael-Palestine%20conflict&g1=Inside%20Story&g4=Article%20Page&n=1&f=00001&c=0&x=0&m=0&y=1438&o=1680&w=927&j=45&R=1&W=0&I=0&E=0&e=0&r=&PA=https%3A%2F%2Fwww.aljazeera.com%2Fvideo%2Finside-story%2F2025%2F8%2F8%2Fwhy-is-israel-moving-to-seize-control-of-gaza-city&b=2146&t=BIzapRKtj50z8pST69L1EaFCik&V=150&i=Why%20is%20Israel%20moving%20to%20seize%20control%20of%20Gaza%20City%3F&tz=-60&_acct=anon&sn=1&sv=uQWViCfXhvLBF4nGLD3VqZluAW-l&sr=external&sd=1&im=067b0fff&_
+  query:
+    h: aljazeera.com
+    p: >-
+      /video/inside-story/2025/8/8/why-is-israel-moving-to-seize-control-of-gaza-city
+    u: 0P5I2BJ1IKOB4rspQ
+    d: aljazeera.com
+    g: 3291
+    g0: episode,Inside Story,News,TV Shows,Conflict,Gaza,Israel-Palestine conflict
+    g1: Inside Story
+    g4: Article Page
+    'n': 1
+    f: '00001'
+    c: 0
+    x: 0
+    m: 0
+    'y': 1438
+    o: 1680
+    w: 927
+    j: 45
+    R: 1
+    W: 0
+    I: 0
+    E: 0
+    e: 0
+    r: ''
+    PA: >-
+      https://www.aljazeera.com/video/inside-story/2025/8/8/why-is-israel-moving-to-seize-control-of-gaza-city
+    b: 2146
+    t: BIzapRKtj50z8pST69L1EaFCik
+    V: 150
+    i: Why is Israel moving to seize control of Gaza City?
+    tz: -60
+    _acct: anon
+    sn: 1
+    sv: uQWViCfXhvLBF4nGLD3VqZluAW-l
+    sr: external
+    sd: 1
+    im: 067b0fff
+    _: null
+  filter: /ping?h=
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:00:00 GMT
+  stack:
+    - fileName: >-
+        https://www.aljazeera.com/video/inside-story/2025/8/8/why-is-israel-moving-to-seize-control-of-gaza-city
+      source: >-
+        requested from
+        https://www.aljazeera.com/video/inside-story/2025/8/8/why-is-israel-moving-to-seize-control-of-gaza-city
+        and matched with easyprivacy.txt filter /ping?h=
+  occurrances: 1
+- url: https://api.lab.amplitude.com/sdk/vardata
+  query: null
+  filter: '||amplitude.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:00:00 GMT
+  stack:
+    - fileName: >-
+        https://www.aljazeera.com/video/inside-story/2025/8/8/why-is-israel-moving-to-seize-control-of-gaza-city
+      source: >-
+        requested from
+        https://www.aljazeera.com/video/inside-story/2025/8/8/why-is-israel-moving-to-seize-control-of-gaza-city
+        and matched with easyprivacy.txt filter ||amplitude.com^$third-party
+  occurrances: 1
+- url: https://api2.amplitude.com/2/httpapi
+  query: null
+  filter: '||amplitude.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:00:01 GMT
+  stack:
+    - fileName: >-
+        https://www.aljazeera.com/video/inside-story/2025/8/8/why-is-israel-moving-to-seize-control-of-gaza-city
+      source: >-
+        requested from
+        https://www.aljazeera.com/video/inside-story/2025/8/8/why-is-israel-moving-to-seize-control-of-gaza-city
+        and matched with easyprivacy.txt filter ||amplitude.com^$third-party
+  occurrances: 1

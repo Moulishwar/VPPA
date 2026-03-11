@@ -1,0 +1,175 @@
+- name: consentUUID
+  value: 8364a465-646b-45c3-a755-bfa1fd9eafaf
+  domain: theguardian.com
+  path: /
+  expires: 1787239648.525225
+  size: 47
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:27:28.525Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 10552
+        lineNumber: 1
+        fileName: >-
+          https://sourcepoint.theguardian.com/unified/wrapperMessagingWithoutDetection.js
+        functionName: t.setCookiesAction
+        source: '    at t.setCookiesAction (https://sourcepoint.theguardian.com/unified/wrapperMessagingWithoutDetection.js:1:10552)'
+      - columnNumber: 9539
+        lineNumber: 1
+        fileName: >-
+          https://sourcepoint.theguardian.com/unified/wrapperMessagingWithoutDetection.js
+        source: '    at https://sourcepoint.theguardian.com/unified/wrapperMessagingWithoutDetection.js:1:9539'
+    type: Cookie.JS
+    location: >-
+      https://www.theguardian.com/cities/video/2024/feb/20/the-london-hell-estate-fighting-back-murders-fires-and-broken-lifts
+  firstPartyStorage: false
+- name: bwid_withoutSameSiteForIncompatibleClients
+  value: idFromPV_8NoXgdgztLnXN91aMMRVEw
+  domain: theguardian.com
+  path: /
+  expires: 1787239648.264458
+  size: 73
+  httpOnly: true
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:27:28.264Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://ophan.theguardian.com/img/1?v=17&platform=next-gen&url=https%3A%2F%2Fwww.theguardian.com%2Fcities%2Fvideo%2F2024%2Ffeb%2F20%2Fthe-london-hell-estate-fighting-back-murders-fires-and-broken-lifts&ref=&visibilityState=visible&tz=-60&navigationType=navigate&viewId=mek4mcydo7c728piqgyt
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ophan.theguardian.com/img/1?v=17&platform=next-gen&url=https%3A%2F%2Fwww.theguardian.com%2Fcities%2Fvideo%2F2024%2Ffeb%2F20%2Fthe-london-hell-estate-fighting-back-murders-fires-and-broken-lifts&ref=&visibilityState=visible&tz=-60&navigationType=navigate&viewId=mek4mcydo7c728piqgyt
+    type: Cookie.HTTP
+    location: >-
+      https://www.theguardian.com/cities/video/2024/feb/20/the-london-hell-estate-fighting-back-murders-fires-and-broken-lifts
+  firstPartyStorage: false
+- name: bwid
+  value: idFromPV_8NoXgdgztLnXN91aMMRVEw
+  domain: theguardian.com
+  path: /
+  expires: 1787239648.264298
+  size: 35
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:27:28.264Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://ophan.theguardian.com/img/1?v=17&platform=next-gen&url=https%3A%2F%2Fwww.theguardian.com%2Fcities%2Fvideo%2F2024%2Ffeb%2F20%2Fthe-london-hell-estate-fighting-back-murders-fires-and-broken-lifts&ref=&visibilityState=visible&tz=-60&navigationType=navigate&viewId=mek4mcydo7c728piqgyt
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ophan.theguardian.com/img/1?v=17&platform=next-gen&url=https%3A%2F%2Fwww.theguardian.com%2Fcities%2Fvideo%2F2024%2Ffeb%2F20%2Fthe-london-hell-estate-fighting-back-murders-fires-and-broken-lifts&ref=&visibilityState=visible&tz=-60&navigationType=navigate&viewId=mek4mcydo7c728piqgyt
+    type: Cookie.HTTP
+    location: >-
+      https://www.theguardian.com/cities/video/2024/feb/20/the-london-hell-estate-fighting-back-murders-fires-and-broken-lifts
+  firstPartyStorage: false
+- name: GU_mvt_id
+  value: '123427'
+  domain: theguardian.com
+  path: /
+  expires: 1763479648.005823
+  size: 15
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T15:27:28.005Z
+  expiresDays: 90
+  log:
+    stack:
+      - fileName: >-
+          https://www.theguardian.com/cities/video/2024/feb/20/the-london-hell-estate-fighting-back-murders-fires-and-broken-lifts
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.theguardian.com/cities/video/2024/feb/20/the-london-hell-estate-fighting-back-murders-fires-and-broken-lifts
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: gu_v2_mvt_id
+  value: '643'
+  domain: www.theguardian.com
+  path: /
+  expires: 1758295648.006233
+  size: 15
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:27:28.006Z
+  expiresDays: 30
+  log:
+    stack:
+      - fileName: >-
+          https://www.theguardian.com/cities/video/2024/feb/20/the-london-hell-estate-fighting-back-murders-fires-and-broken-lifts
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.theguardian.com/cities/video/2024/feb/20/the-london-hell-estate-fighting-back-murders-fires-and-broken-lifts
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: gu_client_ab_tests
+  value: ''
+  domain: www.theguardian.com
+  path: /
+  expires: 1758295648.006186
+  size: 18
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:27:28.006Z
+  expiresDays: 30
+  firstPartyStorage: false
+- name: GU_geo_country
+  value: GB
+  domain: www.theguardian.com
+  path: /
+  expires: -1
+  size: 16
+  httpOnly: false
+  secure: true
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: >-
+          https://www.theguardian.com/cities/video/2024/feb/20/the-london-hell-estate-fighting-back-murders-fires-and-broken-lifts
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.theguardian.com/cities/video/2024/feb/20/the-london-hell-estate-fighting-back-murders-fires-and-broken-lifts
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false

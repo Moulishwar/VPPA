@@ -1,0 +1,154 @@
+{
+  "url": "https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid",
+  "site_name": "edition_cnn_com",
+  "analysis_timestamp": "2025-08-20T15:21:15.859421",
+  "tracking_domains": {
+    "detected_domains": 20,
+    "wec_domains": 14,
+    "overlap": 11,
+    "detected_unique": 9,
+    "wec_unique": 3,
+    "overlap_rate": 47.82608695652174,
+    "detected_overlap": 55.00000000000001,
+    "wec_overlap": 78.57142857142857,
+    "coverage_score": 45.0,
+    "missing_rate": 21.428571428571427,
+    "overlap_domains": [
+      "onetag-geo.s-onetag.com",
+      "rules.quantcount.com",
+      "get.s-onetag.com",
+      "ap.lijit.com",
+      "sb.scorecardresearch.com",
+      "signal-beacon.s-onetag.com",
+      "signal-floors.s-onetag.com",
+      "cdn.optimizely.com",
+      "secure.quantserve.com",
+      "connect-metrics-collector.s-onetag.com",
+      "signal-metrics-collector-beta.s-onetag.com"
+    ],
+    "detected_unique_domains": [
+      "fonts.googleapis.com",
+      "cdn.jsdelivr.net",
+      "accounts.google.com",
+      "vi.ml314.com",
+      "turnip.cdn.turner.com",
+      "cdn.cookielaw.org",
+      "cdn.ml314.com",
+      "s.cdn.turner.com",
+      "wmff.warnermediacdn.com"
+    ],
+    "wec_unique_domains": [
+      "lightning.cnn.com",
+      "edition.cnn.com",
+      "p8dn7fp1liosd47cq1r3sb455.litix.io"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 9,
+    "wec_cookies": 20,
+    "overlap": 9,
+    "detected_unique": 0,
+    "wec_unique": 11,
+    "overlap_rate": 45.0,
+    "detected_overlap": 100.0,
+    "wec_overlap": 45.0,
+    "coverage_score": 0.0,
+    "missing_rate": 55.00000000000001,
+    "overlap_cookies": [
+      "OptanonConsent",
+      "OptanonControl",
+      "PsmCoppaPrivacyMode",
+      "usprivacy",
+      "TEST_AMCV_COOKIE_WRITE",
+      "__tld__",
+      "nexus-web-application-identifier",
+      "psm%3Atest",
+      "optimizelyOptOut"
+    ],
+    "detected_unique_cookies": [],
+    "wec_unique_cookies": [
+      "geoData",
+      "akaalb_me-prod-03102020",
+      "wbdFch",
+      "ljt_reader",
+      "FastAB",
+      "muxData",
+      "countryCode",
+      "stateCode",
+      "SecGpc",
+      "akacd_cvp_prod_ion",
+      "_dlt"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 18,
+    "wec_storage": 18,
+    "overlap": 8,
+    "detected_unique": 10,
+    "wec_unique": 10,
+    "overlap_rate": 28.57142857142857,
+    "detected_overlap": 44.44444444444444,
+    "wec_overlap": 44.44444444444444,
+    "coverage_score": 55.55555555555556,
+    "missing_rate": 55.55555555555556,
+    "overlap_storage": [
+      "wmFeatureFlagConfig-psmFFClient-CNN-cnn.com",
+      "connect-location-data",
+      "wmConfigCacheStart-psmFFClient-CNN-cnn.com",
+      "wmFeatureFlagUserId-psmFFClient-CNN-cnn.com",
+      "wmFeatureFlagConfigEtag-psmFFClient-CNN-cnn.com",
+      "wmFeatureFlagResults-psmFFClient-CNN-cnn.com",
+      "connect-location",
+      "iabToFwMappingkey"
+    ],
+    "detected_unique_storage": [
+      "fa00155c-0322-43ba-adab-4a2e1b7c9f9f",
+      "__test_it",
+      "logger.71caee63-bbca-43a5-8db7-40678dac8ffa.queue",
+      "logger.71caee63-bbca-43a5-8db7-40678dac8ffa.inProgress",
+      "_ml_temp_",
+      "logger.71caee63-bbca-43a5-8db7-40678dac8ffa.reclaimStart",
+      "logger.71caee63-bbca-43a5-8db7-40678dac8ffa.ack",
+      "connect_matched_user",
+      "signal-floors-be03eda9-2861-4b73-ae03-96725ba01f3f",
+      "logger.71caee63-bbca-43a5-8db7-40678dac8ffa.reclaimEnd"
+    ],
+    "wec_unique_storage": [
+      "logger.11c88fec-d644-46f8-8f1c-ea39bf5b0e54.reclaimStart",
+      "signal-floors-e1ccab54-5077-47b1-a710-b9c5490f408b",
+      "logger.11c88fec-d644-46f8-8f1c-ea39bf5b0e54.ack",
+      "top-player::lifecycle-playlist-item",
+      "logger.11c88fec-d644-46f8-8f1c-ea39bf5b0e54.inProgress",
+      "top-player::lifecycle-current-time",
+      "logger.11c88fec-d644-46f8-8f1c-ea39bf5b0e54.reclaimEnd",
+      "debug",
+      "top-player::lifecycle-config",
+      "logger.11c88fec-d644-46f8-8f1c-ea39bf5b0e54.queue"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 423,
+      "earliest_timestamp": 1755122553535,
+      "latest_timestamp": 1755122667756
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 55.00000000000001,
+    "tracking_coverage": 45.0,
+    "tracking_missing": 21.428571428571427,
+    "cookie_overlap": 100.0,
+    "cookie_coverage": 0.0,
+    "cookie_missing": 55.00000000000001,
+    "storage_overlap": 44.44444444444444,
+    "storage_coverage": 55.55555555555556,
+    "storage_missing": 55.55555555555556,
+    "total_overlap_rate": 66.48148148148148,
+    "total_coverage_rate": 50.27777777777778,
+    "total_missing_rate": 43.99470899470899
+  }
+}

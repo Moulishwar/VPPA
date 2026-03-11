@@ -1,0 +1,102 @@
+https://www.pbs.org:
+  station-confirmed:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 58456
+          lineNumber: 1
+          fileName: >-
+            https://www.pbs.org/_next/static/chunks/app/main/layout-7d64709c7142ee37.js
+          functionName: '82780'
+          source: '    at 82780 (https://www.pbs.org/_next/static/chunks/app/(main)/layout-7d64709c7142ee37.js:1:58456)'
+        - columnNumber: 470
+          lineNumber: 1
+          fileName: https://www.pbs.org/_next/static/chunks/webpack-11081fe484293027.js
+          functionName: r
+          source: '    at r (https://www.pbs.org/_next/static/chunks/webpack-11081fe484293027.js:1:470)'
+      type: Storage.LocalStorage
+      location: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+  continuous-play:
+    value: true
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 11789
+          lineNumber: 1
+          fileName: https://www.pbs.org/_next/static/chunks/2316-ee796f1e4c5cc7bb.js
+          functionName: '40004'
+          source: '    at 40004 (https://www.pbs.org/_next/static/chunks/2316-ee796f1e4c5cc7bb.js:1:11789)'
+        - columnNumber: 470
+          lineNumber: 1
+          fileName: https://www.pbs.org/_next/static/chunks/webpack-11081fe484293027.js
+          functionName: r
+          source: '    at r (https://www.pbs.org/_next/static/chunks/webpack-11081fe484293027.js:1:470)'
+      type: Storage.LocalStorage
+      location: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+  profile:
+    value: null
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 9950
+          lineNumber: 1
+          fileName: https://www.pbs.org/_next/static/chunks/755-32d874ec5d5017e1.js
+          functionName: Object.setItem
+          source: '    at Object.setItem (https://www.pbs.org/_next/static/chunks/755-32d874ec5d5017e1.js:1:9950)'
+        - columnNumber: 2207
+          lineNumber: 1
+          fileName: https://www.pbs.org/_next/static/chunks/4148-1538f44f120c45c0.js
+          functionName: Object.write
+          source: '    at Object.write (https://www.pbs.org/_next/static/chunks/4148-1538f44f120c45c0.js:1:2207)'
+      type: Storage.LocalStorage
+      location: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+  _swb_consent_:
+    value: >-
+      eyJjb2xsZWN0ZWRBdCI6MTc1NTcwMjg2NCwiY29udGV4dCI6eyJjb25maWd1cmF0aW9uSWQiOiJjR0p6TDNkbFluTnBkR1ZmYzIxaGNuUmZkR0ZuTDNCeWIyUjFZM1JwYjI0dloyUndjaTlsYmk4eE56VTFOamt5TmprMCIsInNvdXJjZSI6ImxlZ2FsQmFzaXNEZWZhdWx0In0sImVudmlyb25tZW50Q29kZSI6InByb2R1Y3Rpb24iLCJpZGVudGl0aWVzIjp7InN3Yl93ZWJzaXRlX3NtYXJ0X3RhZyI6IjUxNWU3NWJjLTdjZWItNDM3Zi04M2FhLWFkMDE0NDhiMmZiOSJ9LCJqdXJpc2RpY3Rpb25Db2RlIjoiZ2RwciIsInByb3BlcnR5Q29kZSI6IndlYnNpdGVfc21hcnRfdGFnIiwicHVycG9zZXMiOnsiZXNzZW50aWFsX3NlcnZpY2VzIjp7ImFsbG93ZWQiOiJ0cnVlIiwibGVnYWxCYXNpc0NvZGUiOiJsZWdpdGltYXRlaW50ZXJlc3QifSwicGVyZm9ybWFuY2UiOnsiYWxsb3dlZCI6InRydWUiLCJsZWdhbEJhc2lzQ29kZSI6ImxlZ2Fsb2JsaWdhdGlvbnMifX19
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 25472
+          lineNumber: 2
+          fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+          functionName: t.default.<anonymous>
+          source: '    at t.default.<anonymous> (https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:25472)'
+        - columnNumber: 175520
+          lineNumber: 2
+          fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+          source: '    at https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:175520'
+      type: Storage.LocalStorage
+      location: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+  _swb_consent__metadata:
+    value: eyJpYXQiOjE3NTU3MDI4NjQsImV4cCI6MTc1NTc4OTI2NH0=
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 25271
+          lineNumber: 2
+          fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+          source: '    at https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:25271'
+        - columnNumber: 25320
+          lineNumber: 2
+          fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+          functionName: t.default.<anonymous>
+          source: '    at t.default.<anonymous> (https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:25320)'
+      type: Storage.LocalStorage
+      location: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/
+  _ketch_consent_v1_:
+    value: >-
+      eyJlc3NlbnRpYWxfc2VydmljZXMiOnsic3RhdHVzIjoiZ3JhbnRlZCIsImNhbm9uaWNhbFB1cnBvc2VzIjpbImVzc2VudGlhbF9zZXJ2aWNlcyJdfSwicGVyZm9ybWFuY2UiOnsic3RhdHVzIjoiZ3JhbnRlZCJ9fQ==
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 113827
+          lineNumber: 2
+          fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+          source: '    at https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:113827'
+        - columnNumber: 175520
+          lineNumber: 2
+          fileName: https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js
+          source: '    at https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch.js:2:175520'
+      type: Storage.LocalStorage
+      location: https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/

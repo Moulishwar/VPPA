@@ -1,0 +1,181 @@
+- url: https://cdn.parsely.com/keys/theintercept.com/p.js?ver=3.16.3
+  query:
+    ver: 3.16.3
+  filter: '||parsely.com/keys/$script,third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:10 GMT
+  stack:
+    - fileName: >-
+        https://theintercept.com/2024/10/29/fontana-police-racism-white-supremacy/
+      source: >-
+        requested from
+        https://theintercept.com/2024/10/29/fontana-police-racism-white-supremacy/
+        and matched with easyprivacy.txt filter
+        ||parsely.com/keys/$script,third-party
+  occurrances: 1
+- url: https://stats.wp.com/e-202534.js
+  query: null
+  filter: '||stats.wp.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:10 GMT
+  stack:
+    - fileName: >-
+        https://theintercept.com/2024/10/29/fontana-police-racism-white-supremacy/
+      source: >-
+        requested from
+        https://theintercept.com/2024/10/29/fontana-police-racism-white-supremacy/
+        and matched with easyprivacy.txt filter ||stats.wp.com^
+  occurrances: 1
+- url: https://www.googletagmanager.com/gtm.js?id=GTM-K3FG883
+  query:
+    id: GTM-K3FG883
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:10 GMT
+  stack:
+    - fileName: >-
+        https://theintercept.com/2024/10/29/fontana-police-racism-white-supremacy/
+      source: >-
+        requested from
+        https://theintercept.com/2024/10/29/fontana-police-racism-white-supremacy/
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: >-
+    https://pixel.wp.com/g.gif?v=ext&blog=220955519&post=473273&tz=-4&srv=theintercept.com&hp=vip&j=1%3A14.9.1&host=theintercept.com&ref=&fcp=552&rand=0.8087739766101081
+  query:
+    v: ext
+    blog: 220955519
+    post: 473273
+    tz: -4
+    srv: theintercept.com
+    hp: vip
+    j: 1:14.9.1
+    host: theintercept.com
+    ref: ''
+    fcp: 552
+    rand: 0.8087739766101081
+  filter: '||pixel.wp.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:10 GMT
+  stack:
+    - fileName: >-
+        https://theintercept.com/2024/10/29/fontana-police-racism-white-supremacy/
+      source: >-
+        requested from
+        https://theintercept.com/2024/10/29/fontana-police-racism-white-supremacy/
+        and matched with easyprivacy.txt filter ||pixel.wp.com^
+  occurrances: 1
+- url: >-
+    https://www.googletagmanager.com/gtag/js?id=G-94T13D50WM&cx=c&gtm=45He58i1v9102470158za200
+  query:
+    id: G-94T13D50WM
+    cx: c
+    gtm: 45He58i1v9102470158za200
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:10 GMT
+  stack:
+    - fileName: >-
+        https://theintercept.com/2024/10/29/fontana-police-racism-white-supremacy/
+      source: >-
+        requested from
+        https://theintercept.com/2024/10/29/fontana-police-racism-white-supremacy/
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: >-
+    https://region1.google-analytics.com/g/collect?v=2&tid=G-94T13D50WM&gtm=45je58i1v9102699625z89102470158za200zb9102470158zd9102470158&_p=1755689050287&gcd=13l3l3l3l1l1&npa=0&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948811~104948813&cid=504062336.1755689051&ul=en-gb&sr=800x600&ir=1&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=&_eu=Eg&_s=1&sid=1755689051&sct=1&seg=0&dl=https%3A%2F%2Ftheintercept.com%2F2024%2F10%2F29%2Ffontana-police-racism-white-supremacy%2F&dt=Insiders%20Speak%20Out%20on%20Fontana%20PD%E2%80%99s%20Culture%20of%20White%20Supremacy&en=page_view&_fv=1&_nsi=1&_ss=1&ep.anonymizeIp=true&tfd=1342
+  query:
+    v: 2
+    tid: G-94T13D50WM
+    gtm: 45je58i1v9102699625z89102470158za200zb9102470158zd9102470158
+    _p: 1755689050287
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    dma: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948811~104948813
+    cid: 504062336.1755689
+    ul: en-gb
+    sr: 800x600
+    ir: 1
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: ''
+    _eu: Eg
+    _s: 1
+    sid: 1755689051
+    sct: 1
+    seg: 0
+    dl: https://theintercept.com/2024/10/29/fontana-police-racism-white-supremacy/
+    dt: Insiders Speak Out on Fontana PD’s Culture of White Supremacy
+    en: page_view
+    _fv: 1
+    _nsi: 1
+    _ss: 1
+    ep.anonymizeIp: true
+    tfd: 1342
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:11 GMT
+  stack:
+    - fileName: >-
+        https://theintercept.com/2024/10/29/fontana-police-racism-white-supremacy/
+      source: >-
+        requested from
+        https://theintercept.com/2024/10/29/fontana-police-racism-white-supremacy/
+        and matched with easyprivacy.txt filter
+        ||google-analytics.com^$third-party
+  occurrances: 3
+- url: https://www.youtube.com/generate_204?8Sxrcg
+  query:
+    8Sxrcg: null
+  filter: /generate_204?$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:12 GMT
+  stack:
+    - fileName: >-
+        https://www.youtube.com/embed/aIaQVFyStQk?si=BDNRqPhOT9L7CNzi&enablejsapi=1
+      source: >-
+        requested from
+        https://www.youtube.com/embed/aIaQVFyStQk?si=BDNRqPhOT9L7CNzi&enablejsapi=1
+        and matched with easyprivacy.txt filter /generate_204?$image
+  occurrances: 1
+- url: https://play.google.com/log?hasfast=true&authuser=0&format=json
+  query:
+    hasfast: true
+    authuser: 0
+    format: json
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:12 GMT
+  stack:
+    - fileName: >-
+        https://www.youtube.com/embed/aIaQVFyStQk?si=BDNRqPhOT9L7CNzi&enablejsapi=1
+      source: >-
+        requested from
+        https://www.youtube.com/embed/aIaQVFyStQk?si=BDNRqPhOT9L7CNzi&enablejsapi=1
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: https://www.youtube.com/youtubei/v1/log_event?alt=json
+  query:
+    alt: json
+  filter: '||youtube.com/youtubei/v1/log_event?'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:14 GMT
+  stack:
+    - fileName: >-
+        https://www.youtube.com/embed/aIaQVFyStQk?si=BDNRqPhOT9L7CNzi&enablejsapi=1
+      source: >-
+        requested from
+        https://www.youtube.com/embed/aIaQVFyStQk?si=BDNRqPhOT9L7CNzi&enablejsapi=1
+        and matched with easyprivacy.txt filter
+        ||youtube.com/youtubei/v1/log_event?
+  occurrances: 1

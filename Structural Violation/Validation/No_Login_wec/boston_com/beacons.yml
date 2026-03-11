@@ -1,0 +1,798 @@
+- url: >-
+    https://p.typekit.net/p.css?s=1&k=ewj0jxz&ht=tk&f=12784.12094.12095&a=43290994&app=typekit&e=css
+  query:
+    s: 1
+    k: ewj0jxz
+    ht: tk
+    f: 12784.12094.12095
+    a: 43290994
+    app: typekit
+    e: css
+  filter: '||p.typekit.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:11 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter ||p.typekit.net^
+  occurrances: 1
+- url: https://www.googletagmanager.com/gtag/js?id=DC-11164343
+  query:
+    id: DC-11164343
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:11 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 2
+- url: >-
+    https://bdc2020.o0bc.com/wp-content/plugins/wp-plugin-piano/assets/js/piano-analytics.js?ver=1.0.0
+  query:
+    ver: 1.0.0
+  filter: /piano-analytics.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:11 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter /piano-analytics.js
+  occurrances: 1
+- url: https://connect.facebook.net/en_US/fbevents.js
+  query: null
+  filter: /fbevents.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:12 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter /fbevents.js
+  occurrances: 1
+- url: https://aswpsdkus.com/notify/v1/ua-sdk.min.js
+  query: null
+  filter: '||aswpsdkus.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:12 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter ||aswpsdkus.com^
+  occurrances: 2
+- url: >-
+    https://connect.facebook.net/signals/config/989222871864976?v=2.9.225&r=stable&domain=www.boston.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137
+  query:
+    v: 2.9.225
+    r: stable
+    domain: www.boston.com
+    hme: 3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8
+    ex_m: >-
+      84,145,126,18,119,59,40,120,65,58,133,73,13,83,26,114,105,63,66,113,130,92,135,7,3,4,6,5,2,74,82,136,210,157,53,215,212,213,46,172,25,62,219,218,160,28,52,8,55,78,79,80,85,109,27,24,112,108,107,127,64,129,128,42,110,51,102,12,132,37,201,203,167,21,22,23,15,16,36,33,34,69,75,77,90,118,121,38,91,19,17,96,60,31,123,122,124,115,20,30,50,89,131,29,182,153,259,199,143,185,178,87,111,68,100,45,39,98,99,104,49,14,106,97,56,41,93,44,47,0,81,134,1,103,11,101,9,48,76,54,125,57,95,72,71,43,116,70,67,61,94,86,35,117,32,88,10,137
+  filter: '||connect.facebook.net/signals/$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:12 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter
+        ||connect.facebook.net/signals/$third-party
+  occurrances: 1
+- url: >-
+    https://www.google.com/ccm/collect?tid=DC-11164343&en=page_view&dl=https%3A%2F%2Fwww.boston.com%2Fnews%2Flocal-news%2F2025%2F06%2F24%2Fwatch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure%2F&scrsrc=www.googletagmanager.com&frm=0&rnd=1403769148.1755688693&dt=Watch%3A%20Amazon%20van%20bursts%20into%20flames%20in%20Ted%20Williams%20Tunnel&auid=1590186285.1755688693&navt=n&npa=0&gtm=45fe58j0h2v9181813931za200zd9181813931&gcs=G111&gcd=13t3t3l3l5l1&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527906~104528501~104684208~104684211~104948813&tft=1755688692930&tfd=1715&apve=1&apvf=f
+  query:
+    tid: DC-11164343
+    en: page_view
+    dl: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+    scrsrc: www.googletagmanager.com
+    frm: 0
+    rnd: 1403769148.1755688
+    dt: 'Watch: Amazon van bursts into flames in Ted Williams Tunnel'
+    auid: 1590186285.1755688
+    navt: 'n'
+    npa: 0
+    gtm: 45fe58j0h2v9181813931za200zd9181813931
+    gcs: G111
+    gcd: 13t3t3l3l5l1
+    dma: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527906~104528501~104684208~104684211~104948813
+    tft: 1755688692930
+    tfd: 1715
+    apve: 1
+    apvf: f
+  filter: /collect?tid=
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:12 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter /collect?tid=
+  occurrances: 1
+- url: https://tag.wknd.ai/5494/i.js
+  query: null
+  filter: '||wknd.ai^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:12 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter ||wknd.ai^
+  occurrances: 1
+- url: >-
+    https://connect.facebook.net/signals/config/813236348753005?v=2.9.225&r=stable&domain=www.boston.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137%2C225%2C224%2C226%2C231%2C232%2C233%2C229%2C221%2C159%2C197%2C220%2C222%2C261%2C200%2C146%2C190%2C174%2C155%2C258%2C140%2C163%2C147%2C180%2C154%2C211%2C138%2C168%2C188
+  query:
+    v: 2.9.225
+    r: stable
+    domain: www.boston.com
+    hme: 3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8
+    ex_m: >-
+      84,145,126,18,119,59,40,120,65,58,133,73,13,83,26,114,105,63,66,113,130,92,135,7,3,4,6,5,2,74,82,136,210,157,53,215,212,213,46,172,25,62,219,218,160,28,52,8,55,78,79,80,85,109,27,24,112,108,107,127,64,129,128,42,110,51,102,12,132,37,201,203,167,21,22,23,15,16,36,33,34,69,75,77,90,118,121,38,91,19,17,96,60,31,123,122,124,115,20,30,50,89,131,29,182,153,259,199,143,185,178,87,111,68,100,45,39,98,99,104,49,14,106,97,56,41,93,44,47,0,81,134,1,103,11,101,9,48,76,54,125,57,95,72,71,43,116,70,67,61,94,86,35,117,32,88,10,137,225,224,226,231,232,233,229,221,159,197,220,222,261,200,146,190,174,155,258,140,163,147,180,154,211,138,168,188
+  filter: '||connect.facebook.net/signals/$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:13 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter
+        ||connect.facebook.net/signals/$third-party
+  occurrances: 1
+- url: >-
+    https://www.facebook.com/tr/?id=989222871864976&ev=PageView&dl=https%3A%2F%2Fwww.boston.com%2Fnews%2Flocal-news%2F2025%2F06%2F24%2Fwatch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure%2F&rl=&if=false&ts=1755688693052&sw=800&sh=600&v=2.9.225&r=stable&ec=0&o=4126&fbp=fb.1.1755688693049.934732678400853816&ler=empty&pmd[title]=Watch%3A%20Amazon%20van%20bursts%20into%20flames%20in%20Ted%20Williams%20Tunnel&plt=1579.6000000238419&it=1755688692779&coo=false&cdl=&rqm=GET
+  query:
+    id: 989222871864976
+    ev: PageView
+    dl: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+    rl: ''
+    if: false
+    ts: 1755688693052
+    sw: 800
+    sh: 600
+    v: 2.9.225
+    r: stable
+    ec: 0
+    o: 4126
+    fbp: fb.1.1755688693049.934732678400853816
+    ler: empty
+    pmd[title]: 'Watch: Amazon van bursts into flames in Ted Williams Tunnel'
+    plt: 1579.6000000238419
+    it: 1755688692779
+    coo: false
+    cdl: ''
+    rqm: GET
+  filter: .facebook.com/tr/$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:13 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter .facebook.com/tr/$image
+  occurrances: 2
+- url: >-
+    https://www.facebook.com/privacy_sandbox/pixel/register/trigger/?id=989222871864976&ev=PageView&dl=https%3A%2F%2Fwww.boston.com%2Fnews%2Flocal-news%2F2025%2F06%2F24%2Fwatch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure%2F&rl=&if=false&ts=1755688693052&sw=800&sh=600&v=2.9.225&r=stable&ec=0&o=4126&fbp=fb.1.1755688693049.934732678400853816&ler=empty&pmd[title]=Watch%3A%20Amazon%20van%20bursts%20into%20flames%20in%20Ted%20Williams%20Tunnel&plt=1579.6000000238419&it=1755688692779&coo=false&cdl=&rqm=FGET
+  query:
+    id: 989222871864976
+    ev: PageView
+    dl: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+    rl: ''
+    if: false
+    ts: 1755688693052
+    sw: 800
+    sh: 600
+    v: 2.9.225
+    r: stable
+    ec: 0
+    o: 4126
+    fbp: fb.1.1755688693049.934732678400853816
+    ler: empty
+    pmd[title]: 'Watch: Amazon van bursts into flames in Ted Williams Tunnel'
+    plt: 1579.6000000238419
+    it: 1755688692779
+    coo: false
+    cdl: ''
+    rqm: FGET
+  filter: '&ev=PageView&'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:13 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter &ev=PageView&
+  occurrances: 2
+- url: https://cdn.cookielaw.org/scripttemplates/202504.1.0/otBannerSdk.js
+  query: null
+  filter: /otBannerSdk.js
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:18:13 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with fanboy-annoyance.txt filter /otBannerSdk.js
+  occurrances: 1
+- url: >-
+    https://assets.bounceexchange.com/assets/smart-tag/versioned/runtime_c81e76ee00d795b1eebf8d27949f8dc5.br.js
+  query: null
+  filter: '||bounceexchange.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:13 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter ||bounceexchange.com^
+  occurrances: 1
+- url: >-
+    https://assets.bounceexchange.com/assets/smart-tag/versioned/main-v2_cd42c22817422807ea45ea253b56a1a3.br.js
+  query: null
+  filter: '||bounceexchange.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:13 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter ||bounceexchange.com^
+  occurrances: 1
+- url: >-
+    https://assets.bounceexchange.com/assets/smart-tag/versioned/cjs_min_c84323e2726f3e99b307ab7740c6434b.js
+  query: null
+  filter: '||bounceexchange.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:13 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter ||bounceexchange.com^
+  occurrances: 1
+- url: https://sb.scorecardresearch.com/cs/6035042/beacon.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:14 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://cdn.cxense.com/cx.cce.js
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:14 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: >-
+    https://assets.bounceexchange.com/assets/smart-tag/versioned/onsite-v2_c05f8c5551fa6b964660ad61916291c1.br.js
+  query: null
+  filter: '||bounceexchange.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:14 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter ||bounceexchange.com^
+  occurrances: 1
+- url: >-
+    https://assets.bounceexchange.com/assets/smart-tag/versioned/ads-v2_151ccb86961ed679a36c828ec2f311ab.br.js
+  query: null
+  filter: '||bounceexchange.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:14 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter ||bounceexchange.com^
+  occurrances: 1
+- url: >-
+    https://assets.bounceexchange.com/cache/5494/website-4ff42db5c171011a550ee82acf2607f1.js
+  query: null
+  filter: '||bounceexchange.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:14 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter ||bounceexchange.com^
+  occurrances: 1
+- url: https://sb.scorecardresearch.com/internal-cs/default/beacon.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:14 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://cdn.cxense.com/cx.js
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:14 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 2
+- url: https://www.google-analytics.com/analytics.js
+  query: null
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:14 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter
+        ||google-analytics.com^$third-party
+  occurrances: 1
+- url: https://powa-ingest-prod-us-east-1.video-player.arcpublishing.com/beacon
+  query: null
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:14 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://assets.bounceexchange.com/cache/5494/campaign-index-live-45ba695d56216d5df7fbe9f643d03e32.js
+  query: null
+  filter: '||bounceexchange.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:14 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter ||bounceexchange.com^
+  occurrances: 1
+- url: >-
+    https://launchpad-wrapper.privacymanager.io/3474b81a-6d69-4fcc-b886-a32f9a73760b/launchpad-liveramp.js
+  query: null
+  filter: '||privacymanager.io^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:18:14 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with fanboy-annoyance.txt filter
+        ||privacymanager.io^$third-party
+  occurrances: 1
+- url: >-
+    https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mejvpusim47novuf&sid=5859613349622668998&loc=https%3A%2F%2Fwww.boston.com%2Fnews%2Flocal-news%2F2025%2F06%2F24%2Fwatch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure%2F&new=1&arf=0&ltm=1755688694820&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mejvpv1h9swxstlb&ckp=mejvpusiuxiopmbt&glb=&amo=1751241999&cp_userState=anon
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:14 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||cxense.com^
+  occurrances: 1
+- url: >-
+    https://www.google-analytics.com/j/collect?v=1&_v=j102&a=1270748676&t=event&ni=1&_s=1&dl=https%3A%2F%2Fwww.boston.com%2Fnews%2Flocal-news%2F2025%2F06%2F24%2Fwatch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure%2F&ul=en-gb&dt=Watch%3A%20Amazon%20van%20bursts%20into%20flames%20in%20Ted%20Williams%20Tunnel&sr=800x600&vp=1680x927&ec=PoWa&ea=powaRender&el=0%2086f66ae0-4996-4fe0-8661-c6be5c09cd95%20Amazon%20van%20catches%20fire%20in%20Ted%20Williams%20Tunnel&_u=KEBAAEABEAAAACAAI~&jid=2000860248&gjid=346662481&cid=1394893742.1755688695&tid=UA-122602496-2&_gid=449708750.1755688695&_r=1&_slc=1&z=524817345
+  query:
+    v: 1
+    _v: j102
+    a: 1270748676
+    t: event
+    ni: 1
+    _s: 1
+    dl: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+    ul: en-gb
+    dt: 'Watch: Amazon van bursts into flames in Ted Williams Tunnel'
+    sr: 800x600
+    vp: 1680x927
+    ec: PoWa
+    ea: powaRender
+    el: >-
+      0 86f66ae0-4996-4fe0-8661-c6be5c09cd95 Amazon van catches fire in Ted
+      Williams Tunnel
+    _u: KEBAAEABEAAAACAAI~
+    jid: 2000860248
+    gjid: 346662481
+    cid: 1394893742.1755688
+    tid: UA-122602496-2
+    _gid: 449708750.1755689
+    _r: 1
+    _slc: 1
+    z: 524817345
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:14 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter
+        ||google-analytics.com^$third-party
+  occurrances: 1
+- url: https://fundingchoicesmessages.google.com/i/22466671215?ers=3
+  query:
+    ers: 3
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:18:15 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: https://launchpad.privacymanager.io/latest/launchpad.bundle.js
+  query: null
+  filter: '||privacymanager.io^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:18:15 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with fanboy-annoyance.txt filter
+        ||privacymanager.io^$third-party
+  occurrances: 1
+- url: >-
+    https://region1.google-analytics.com/g/collect?v=2&tid=G-QDFJMXQEEB&gtm=45je58i1v9110956426za200&_p=1755688692296&gcs=G101&gcd=13u3t3m3m6l1&npa=1&dma_cps=-&dma=1&tcfd=10s5a&tag_exp=101509157~103116026~103200004~103233427~104684208~104684211&gdid=dYWJhMj&ul=en-gb&sr=800x600&cid=1394893742.1755688695&ir=1&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=denied&_eu=EBAI&_s=1&dl=https%3A%2F%2Fwww.boston.com%2Fnews%2Flocal-news%2F2025%2F06%2F24%2Fwatch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure%2F&dt=Watch%3A%20Amazon%20van%20bursts%20into%20flames%20in%20Ted%20Williams%20Tunnel&sid=1755688695&sct=1&seg=0&_tu=wAQ&en=powaRender&_fv=1&_ss=1&_ee=1&ep.event_category=PoWa&ep.event_label=0%2086f66ae0-4996-4fe0-8661-c6be5c09cd95%20Amazon%20van%20catches%20fire%20in%20Ted%20Williams%20Tunnel&tfd=3904
+  query:
+    v: 2
+    tid: G-QDFJMXQEEB
+    gtm: 45je58i1v9110956426za200
+    _p: 1755688692296
+    gcs: G101
+    gcd: 13u3t3m3m6l1
+    npa: 1
+    dma_cps: '-'
+    dma: 1
+    tcfd: 10s5a
+    tag_exp: 101509157~103116026~103200004~103233427~104684208~104684211
+    gdid: dYWJhMj
+    ul: en-gb
+    sr: 800x600
+    cid: 1394893742.1755688
+    ir: 1
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: denied
+    _eu: EBAI
+    _s: 1
+    dl: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+    dt: 'Watch: Amazon van bursts into flames in Ted Williams Tunnel'
+    sid: 1755688695
+    sct: 1
+    seg: 0
+    _tu: wAQ
+    en: powaRender
+    _fv: 1
+    _ss: 1
+    _ee: 1
+    ep.event_category: PoWa
+    ep.event_label: >-
+      0 86f66ae0-4996-4fe0-8661-c6be5c09cd95 Amazon van catches fire in Ted
+      Williams Tunnel
+    tfd: 3904
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:15 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter
+        ||google-analytics.com^$third-party
+  occurrances: 1
+- url: https://p1cluster.cxense.com/p1.js
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:15 GMT
+  stack:
+    - fileName: >-
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mejvpusim47novuf&sid=5859613349622668998&loc=https%3A%2F%2Fwww.boston.com%2Fnews%2Flocal-news%2F2025%2F06%2F24%2Fwatch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure%2F&new=1&arf=0&ltm=1755688694820&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mejvpv1h9swxstlb&ckp=mejvpusiuxiopmbt&glb=&amo=1751241999&cp_userState=anon
+      source: >-
+        requested from
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mejvpusim47novuf&sid=5859613349622668998&loc=https%3A%2F%2Fwww.boston.com%2Fnews%2Flocal-news%2F2025%2F06%2F24%2Fwatch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure%2F&new=1&arf=0&ltm=1755688694820&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mejvpv1h9swxstlb&ckp=mejvpusiuxiopmbt&glb=&amo=1751241999&cp_userState=anon
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: >-
+    https://fundingchoicesmessages.google.com/el/AGSKWxXrBVPop1nm9otR_s4ShrHhx8_2-41gB3zqldCAFPqej-kRFzeT39LBeXjnNlOE4Z7bJaLbI-jYEQeE6oJjbExNxUCrpNz1l2BLHDcUd2KyUPgUHHuyevOu33Ky-FNePNK-CGPG
+  query: null
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:18:15 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: >-
+    https://fundingchoicesmessages.google.com/f/AGSKWxXFDiHOS20_PJc9VAEymuDKHWF_MblO9DZajVk0698r4xY7PeyHeBuOBS439ln-WPAs6_B-1ax25ghukn4XsAezYpAYpA-2xmvQ0AUyxhEC-ZKF-zaDmOAbnouW28qq2ETWsJNa?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1Njg4Njk1LDMxNTAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly93d3cuYm9zdG9uLmNvbS9uZXdzL2xvY2FsLW5ld3MvMjAyNS8wNi8yNC93YXRjaC1hbWF6b24tZGVsaXZlcnktdmFuLWNhdGNoZXMtZmlyZS1pbi10ZWQtd2lsbGlhbXMtdHVubmVsLWNhdXNpbmctdGVtcG9yYXJ5LWNsb3N1cmUvIixudWxsLFtbOCwicmctVFVSTzhEYnciXSxbOSwiZW4tR0IiXSxbMTksIjEiXSxbMTcsIlswXSJdLFsyNCwiIl0sWzI1LCJbWzk1MzQwMjUyLDk1MzQwMjU0XV0iXSxbMjksImZhbHNlIl1dXQ
+  query:
+    fccs: >-
+      W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1Njg4Njk1LDMxNTAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly93d3cuYm9zdG9uLmNvbS9uZXdzL2xvY2FsLW5ld3MvMjAyNS8wNi8yNC93YXRjaC1hbWF6b24tZGVsaXZlcnktdmFuLWNhdGNoZXMtZmlyZS1pbi10ZWQtd2lsbGlhbXMtdHVubmVsLWNhdXNpbmctdGVtcG9yYXJ5LWNsb3N1cmUvIixudWxsLFtbOCwicmctVFVSTzhEYnciXSxbOSwiZW4tR0IiXSxbMTksIjEiXSxbMTcsIlswXSJdLFsyNCwiIl0sWzI1LCJbWzk1MzQwMjUyLDk1MzQwMjU0XV0iXSxbMjksImZhbHNlIl1dXQ
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:18:15 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: https://geo.privacymanager.io/
+  query: null
+  filter: '||privacymanager.io^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:18:15 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with fanboy-annoyance.txt filter
+        ||privacymanager.io^$third-party
+  occurrances: 1
+- url: >-
+    https://comcluster.cxense.com/Repo/rep.gif?ver=3.1.6&typ=pgv&rnd=mejvpusim47novuf&sid=5859613349622668998&loc=https%3A%2F%2Fwww.boston.com%2Fnews%2Flocal-news%2F2025%2F06%2F24%2Fwatch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure%2F&new=1&arf=0&ltm=1755688694820&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mejvpv1h9swxstlb&ckp=mejvpusiuxiopmbt&glb=&amo=1751241999&cp_userState=anon&cst=ardqqay8iu2twl3alrq17t70
+  query:
+    ver: 3.1.6
+    typ: pgv
+    rnd: mejvpusim47novuf
+    sid: 5859613349622669000
+    loc: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+    new: 1
+    arf: 0
+    ltm: 1755688694820
+    ref: ''
+    tzo: -60
+    wsz: 1680x927
+    res: 800x600
+    dpr: 1
+    col: 24
+    bln: en-GB
+    chs: UTF-8
+    cks: mejvpv1h9swxstlb
+    ckp: mejvpusiuxiopmbt
+    glb: ''
+    amo: 1751241999
+    cp_userState: anon
+    cst: ardqqay8iu2twl3alrq17t70
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:15 GMT
+  stack:
+    - fileName: >-
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mejvpusim47novuf&sid=5859613349622668998&loc=https%3A%2F%2Fwww.boston.com%2Fnews%2Flocal-news%2F2025%2F06%2F24%2Fwatch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure%2F&new=1&arf=0&ltm=1755688694820&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mejvpv1h9swxstlb&ckp=mejvpusiuxiopmbt&glb=&amo=1751241999&cp_userState=anon
+      source: >-
+        requested from
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mejvpusim47novuf&sid=5859613349622668998&loc=https%3A%2F%2Fwww.boston.com%2Fnews%2Flocal-news%2F2025%2F06%2F24%2Fwatch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure%2F&new=1&arf=0&ltm=1755688694820&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mejvpv1h9swxstlb&ckp=mejvpusiuxiopmbt&glb=&amo=1751241999&cp_userState=anon
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: >-
+    https://id.cxense.com/public/user/id?json=%7B%22identities%22%3A%5B%7B%22type%22%3A%22ckp%22%2C%22id%22%3A%22mejvpusiuxiopmbt%22%7D%2C%7B%22type%22%3A%22lst%22%2C%22id%22%3A%22ardqqay8iu2twl3alrq17t70%22%7D%2C%7B%22type%22%3A%22cst%22%2C%22id%22%3A%22ardqqay8iu2twl3alrq17t70%22%7D%5D%7D&callback=cXJsonpCB1
+  query:
+    json:
+      identities:
+        - type: ckp
+          id: mejvpusiuxiopmbt
+        - type: lst
+          id: ardqqay8iu2twl3alrq17t70
+        - type: cst
+          id: ardqqay8iu2twl3alrq17t70
+    callback: cXJsonpCB1
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:15 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: https://js-agent.newrelic.com/nr-rum-1.295.0.min.js
+  query: null
+  filter: '||newrelic.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:16 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter ||newrelic.com^$third-party
+  occurrances: 1
+- url: >-
+    https://bam.nr-data.net/1/b9d80a2312?a=467627310&v=1.295.0&to=ZFNbMkJTVxVYVRcMDV0ZehNDRlYLFmUKCwVfUxlLEGJWFU0%3D&rst=4867&ck=0&s=7531f9fe12c7de6d&ref=https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/&ptid=8698fa426353ff57&ap=693&be=320&fe=4467&dc=1260&at=SBRMRApJREobV0FfGU5L&fsh=1&perf=%7B%22timing%22:%7B%22of%22:1755688691215,%22n%22:0,%22f%22:3,%22dn%22:42,%22dne%22:63,%22c%22:63,%22s%22:160,%22ce%22:243,%22rq%22:243,%22rp%22:321,%22rpe%22:510,%22di%22:1577,%22ds%22:1577,%22de%22:1580,%22dc%22:4784,%22l%22:4785,%22le%22:4787%7D,%22navigation%22:%7B%7D%7D&fp=1212&fcp=1212
+  query:
+    a: 467627310
+    v: 1.295.0
+    to: ZFNbMkJTVxVYVRcMDV0ZehNDRlYLFmUKCwVfUxlLEGJWFU0=
+    rst: 4867
+    ck: 0
+    s: 7531f9fe12c7de6d
+    ref: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+    ptid: 8698fa426353ff57
+    ap: 693
+    be: 320
+    fe: 4467
+    dc: 1260
+    at: SBRMRApJREobV0FfGU5L
+    fsh: 1
+    perf:
+      timing:
+        of: 1755688691215
+        'n': 0
+        f: 3
+        dn: 42
+        dne: 63
+        c: 63
+        s: 160
+        ce: 243
+        rq: 243
+        rp: 321
+        rpe: 510
+        di: 1577
+        ds: 1577
+        de: 1580
+        dc: 4784
+        l: 4785
+        le: 4787
+      navigation: {}
+    fp: 1212
+    fcp: 1212
+  filter: '||nr-data.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:16 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter ||nr-data.net^$third-party
+  occurrances: 1
+- url: >-
+    https://comcluster.cxense.com/activity/push?ver=3.1.6&rnd=mejvpusim47novuf&ckp=mejvpusiuxiopmbt&loc=https%3A%2F%2Fwww.boston.com%2Fnews%2Flocal-news%2F2025%2F06%2F24%2Fwatch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure%2F&sid=5859613349622668998&glb=cx%3A10il0nozhq3s31jbr4jpi0i05z%3A33yjzd32123ee&altm=1755688694820&arnd=mejvpusim47novuf&aatm=6&axtl=&awsz=1680x927&amvw=1680x3003&ascp=100x3003&aclk=0&ause=8
+  query:
+    ver: 3.1.6
+    rnd: mejvpusim47novuf
+    ckp: mejvpusiuxiopmbt
+    loc: >-
+      https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+    sid: 5859613349622669000
+    glb: cx:10il0nozhq3s31jbr4jpi0i05z:33yjzd32123ee
+    altm: 1755688694820
+    arnd: mejvpusim47novuf
+    aatm: 6
+    axtl: ''
+    awsz: 1680x927
+    amvw: 1680x3003
+    ascp: 100x3003
+    aclk: 0
+    ause: 8
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:21 GMT
+  stack:
+    - fileName: >-
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+      source: >-
+        requested from
+        https://www.boston.com/news/local-news/2025/06/24/watch-amazon-delivery-van-catches-fire-in-ted-williams-tunnel-causing-temporary-closure/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1

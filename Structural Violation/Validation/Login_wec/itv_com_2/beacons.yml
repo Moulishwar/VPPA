@@ -1,0 +1,167 @@
+- url: https://cscript-cdn-irl.cassiecloud.com/loader.js
+  query: null
+  filter: '||cscript-cdn-irl.cassiecloud.com/loader.js'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:27:26 GMT
+  stack:
+    - fileName: >-
+        https://www.itv.com/news/2025-08-12/what-is-the-latest-drought-warning-and-what-does-it-mean-for-you
+      source: >-
+        requested from
+        https://www.itv.com/news/2025-08-12/what-is-the-latest-drought-warning-and-what-does-it-mean-for-you
+        and matched with fanboy-annoyance.txt filter
+        ||cscript-cdn-irl.cassiecloud.com/loader.js
+  occurrances: 1
+- url: https://www.googletagmanager.com/gtm.js?id=GTM-PQPHPRM
+  query:
+    id: GTM-PQPHPRM
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:27:27 GMT
+  stack:
+    - fileName: >-
+        https://www.itv.com/news/2025-08-12/what-is-the-latest-drought-warning-and-what-does-it-mean-for-you
+      source: >-
+        requested from
+        https://www.itv.com/news/2025-08-12/what-is-the-latest-drought-warning-and-what-does-it-mean-for-you
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://cpt.itv.com/0.0.4/event
+  query: null
+  filter: '||cpt.itv.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:27:27 GMT
+  stack:
+    - fileName: >-
+        https://www.itv.com/news/2025-08-12/what-is-the-latest-drought-warning-and-what-does-it-mean-for-you
+      source: >-
+        requested from
+        https://www.itv.com/news/2025-08-12/what-is-the-latest-drought-warning-and-what-does-it-mean-for-you
+        and matched with easyprivacy.txt filter ||cpt.itv.com^
+  occurrances: 4
+- url: https://static.chartbeat.com/js/chartbeat.js
+  query: null
+  filter: '||static.chartbeat.com/js/chartbeat.js$script,redirect=chartbeat.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:27:27 GMT
+  stack:
+    - fileName: >-
+        https://www.itv.com/news/2025-08-12/what-is-the-latest-drought-warning-and-what-does-it-mean-for-you
+      source: >-
+        requested from
+        https://www.itv.com/news/2025-08-12/what-is-the-latest-drought-warning-and-what-does-it-mean-for-you
+        and matched with easyprivacy.txt filter
+        ||static.chartbeat.com/js/chartbeat.js$script,redirect=chartbeat.js
+  occurrances: 1
+- url: https://static.chartbeat.com/js/chartbeat_mab.js
+  query: null
+  filter: '||static.chartbeat.com/js/chartbeat_mab.js$script,redirect=chartbeat.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:27:27 GMT
+  stack:
+    - fileName: >-
+        https://www.itv.com/news/2025-08-12/what-is-the-latest-drought-warning-and-what-does-it-mean-for-you
+      source: >-
+        requested from
+        https://www.itv.com/news/2025-08-12/what-is-the-latest-drought-warning-and-what-does-it-mean-for-you
+        and matched with easyprivacy.txt filter
+        ||static.chartbeat.com/js/chartbeat_mab.js$script,redirect=chartbeat.js
+  occurrances: 1
+- url: >-
+    https://mab.chartbeat.com/mab_strategy/headline_testing/get_strategy/?host=itv.com&domain=itv.com&path=%2Fnews%2F2025-08-12%2Fwhat-is-the-latest-drought-warning-and-what-does-it-mean-for-you
+  query:
+    host: itv.com
+    domain: itv.com
+    path: >-
+      /news/2025-08-12/what-is-the-latest-drought-warning-and-what-does-it-mean-for-you
+  filter: '||chartbeat.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:27:27 GMT
+  stack:
+    - fileName: >-
+        https://www.itv.com/news/2025-08-12/what-is-the-latest-drought-warning-and-what-does-it-mean-for-you
+      source: >-
+        requested from
+        https://www.itv.com/news/2025-08-12/what-is-the-latest-drought-warning-and-what-does-it-mean-for-you
+        and matched with easyprivacy.txt filter ||chartbeat.com^$third-party
+  occurrances: 1
+- url: >-
+    https://ping.chartbeat.net/ping?h=itv.com&p=%2Fnews%2F2025-08-12%2Fwhat-is-the-latest-drought-warning-and-what-does-it-mean-for-you&u=DzmqvLcWslaBgGT-k&d=itv.com&g=66375&g0=national%2C%20climate%2C%20weather%2C%20drought%2C%20heatwave&g1=Martin%20Stew&nc=1&c=0&x=0&m=0&y=6948&o=1680&w=927&j=45&R=1&W=0&I=0&E=0&e=0&r=&PA=https%3A%2F%2Fwww.itv.com%2Fnews%2F2025-08-12%2Fwhat-is-the-latest-drought-warning-and-what-does-it-mean-for-you&b=1763&t=CPIi6RDMDO57DVDoXBgO38EB25Lp8&V=150&i=What%20is%20the%20latest%20drought%20warning%20and%20what%20does%20it%20mean%20for%20you%3F%20%7C%20ITV%20News&tz=-60&sn=1&sv=D4u4SwD644tx8_6q_XS1dhD2hlfW&sr=external&sd=1&im=067b2fff&_
+  query:
+    h: itv.com
+    p: >-
+      /news/2025-08-12/what-is-the-latest-drought-warning-and-what-does-it-mean-for-you
+    u: DzmqvLcWslaBgGT-k
+    d: itv.com
+    g: 66375
+    g0: national, climate, weather, drought, heatwave
+    g1: Martin Stew
+    nc: 1
+    c: 0
+    x: 0
+    m: 0
+    'y': 6948
+    o: 1680
+    w: 927
+    j: 45
+    R: 1
+    W: 0
+    I: 0
+    E: 0
+    e: 0
+    r: ''
+    PA: >-
+      https://www.itv.com/news/2025-08-12/what-is-the-latest-drought-warning-and-what-does-it-mean-for-you
+    b: 1763
+    t: CPIi6RDMDO57DVDoXBgO38EB25Lp8
+    V: 150
+    i: >-
+      What is the latest drought warning and what does it mean for you? | ITV
+      News
+    tz: -60
+    sn: 1
+    sv: D4u4SwD644tx8_6q_XS1dhD2hlfW
+    sr: external
+    sd: 1
+    im: 067b2fff
+    _: null
+  filter: /ping?h=
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:27:27 GMT
+  stack:
+    - fileName: >-
+        https://www.itv.com/news/2025-08-12/what-is-the-latest-drought-warning-and-what-does-it-mean-for-you
+      source: >-
+        requested from
+        https://www.itv.com/news/2025-08-12/what-is-the-latest-drought-warning-and-what-does-it-mean-for-you
+        and matched with easyprivacy.txt filter /ping?h=
+  occurrances: 1
+- url: >-
+    https://metrics.brightcove.com/v2/tracker?domain=videocloud&platform=video-js&session=4ae2dce71f3b3003e7093364&account=2821697655001&destination=https%3A%2F%2Fwww.itv.com%2Fnews%2F2025-08-12%2Fwhat-is-the-latest-drought-warning-and-what-does-it-mean-for-you&platform_version=6.67.7&player=players.brightcove.com%2F2821697655001%2FPKK9PbZftv_default&player_name=Html5NewsWithAds&source=&qos.locked=1&event=player_init&time=1755700048077&autoplay=false&seq=0
+  query:
+    domain: videocloud
+    platform: video-js
+    session: 4ae2dce71f3b3003e7093364
+    account: 2821697655001
+    destination: >-
+      https://www.itv.com/news/2025-08-12/what-is-the-latest-drought-warning-and-what-does-it-mean-for-you
+    platform_version: 6.67.7
+    player: players.brightcove.com/2821697655001/PKK9PbZftv_default
+    player_name: Html5NewsWithAds
+    source: ''
+    qos.locked: 1
+    event: player_init
+    time: 1755700048077
+    autoplay: false
+    seq: 0
+  filter: '||metrics.brightcove.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:27:28 GMT
+  stack:
+    - fileName: >-
+        https://www.itv.com/news/2025-08-12/what-is-the-latest-drought-warning-and-what-does-it-mean-for-you
+      source: >-
+        requested from
+        https://www.itv.com/news/2025-08-12/what-is-the-latest-drought-warning-and-what-does-it-mean-for-you
+        and matched with easyprivacy.txt filter ||metrics.brightcove.com^
+  occurrances: 5

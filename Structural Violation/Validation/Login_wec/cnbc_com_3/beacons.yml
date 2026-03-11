@@ -1,0 +1,725 @@
+- url: >-
+    https://dpm.demdex.net/optOutStatus?d_visid_ver=5.2.0&d_rtbd=json&d_ver=2&d_orgid=A8AB776A5245B4220A490D44%40AdobeOrg&d_nsid=0&d_coppa=true&ts=1755699543186
+  query:
+    d_visid_ver: 5.2.0
+    d_rtbd: json
+    d_ver: 2
+    d_orgid: A8AB776A5245B4220A490D44@AdobeOrg
+    d_nsid: 0
+    d_coppa: true
+    ts: 1755699543186
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:03 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter ||demdex.net^
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC85679e8f5cc14fc0bc03e623954ad35a-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:03 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC6ca6d642bfbf4a2f94590dd65bd40a23-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:03 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC7e6923699f8746a594b516d448923ba5-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:03 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location/dnsfeed
+  query: null
+  filter: '||onetrust.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:19:03 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with fanboy-annoyance.txt filter ||onetrust.com^$third-party
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC4c862e7538c4453881e6317839f39d33-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:03 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location
+  query: null
+  filter: '||onetrust.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:19:03 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with fanboy-annoyance.txt filter ||onetrust.com^$third-party
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC8038b9a9cce84d6184cf54d7a91b3278-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:03 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC2e6a83214b0042c2ab3a4f93c6b5cf8a-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:03 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC57c42b8b56094e94a47ca9bcaca7e4c0-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:03 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC0040f0d8c22240e487e03d98996c6b95-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:03 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js
+  query: null
+  filter: /otBannerSdk.js
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:19:03 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with fanboy-annoyance.txt filter /otBannerSdk.js
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC8e8922508cd84b479468e725dce79df9-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:03 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC6be04ee9f070448eadd4b423d7293cab-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:03 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC69a2fab22496490b8765b510ccf9ab04-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:03 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC70de41e4b26b471099703b3235e36274-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:03 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC976bbb5979fd4f8fb24b4889b968987e-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:03 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://www.cnbc.com/blaize/datalayer
+  query: null
+  filter: /blaize/datalayer
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:03 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter /blaize/datalayer
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC1be1ed6570194ac9980b790bc2b9d30c-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:03 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC6fc787bd4df3462a9e20b83ed63a6aff-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:03 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC18e7dae14e324e29a0273b1eb556d350-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:03 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC96725b90e9a945f4a2c80b2e8a041aa1-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:03 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC40428d616816481db0d29d197e9cd821-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:03 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RC85a46948cc9e48c1925ef3d93b1e5204-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:03 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/a2ef59fba8e9/d6969c3828c3/07866328d9ef/RCb974aee43cbf4ab6b30a78e14e5c2dc1-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:03 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://sb.scorecardresearch.com/beacon.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:04 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://www.nbcudigitaladops.com/hosted/util/geo_data.js
+  query: null
+  filter: '||nbcudigitaladops.com/hosted/util/geo_data.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:04 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter
+        ||nbcudigitaladops.com/hosted/util/geo_data.js
+  occurrances: 1
+- url: https://cdn.cxense.com/cx.cce.js
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:04 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: https://cdn.cxense.com/cx.js
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:05 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 2
+- url: >-
+    https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek26f0geprut1n5&sid=1140838234280700879&loc=https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F08%2F04%2Fno-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html&new=1&arf=0&ltm=1755699545525&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek26fgwm12fban4&ckp=mek26f0g3rkw60fp&glb=&amo=1754273068&cp_userState=anon
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:05 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||cxense.com^
+  occurrances: 1
+- url: https://p1cluster.cxense.com/p1.js
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:05 GMT
+  stack:
+    - fileName: >-
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek26f0geprut1n5&sid=1140838234280700879&loc=https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F08%2F04%2Fno-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html&new=1&arf=0&ltm=1755699545525&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek26fgwm12fban4&ckp=mek26f0g3rkw60fp&glb=&amo=1754273068&cp_userState=anon
+      source: >-
+        requested from
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek26f0geprut1n5&sid=1140838234280700879&loc=https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F08%2F04%2Fno-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html&new=1&arf=0&ltm=1755699545525&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek26fgwm12fban4&ckp=mek26f0g3rkw60fp&glb=&amo=1754273068&cp_userState=anon
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: >-
+    https://comcluster.cxense.com/Repo/rep.gif?ver=3.1.6&typ=pgv&rnd=mek26f0geprut1n5&sid=1140838234280700879&loc=https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F08%2F04%2Fno-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html&new=1&arf=0&ltm=1755699545525&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek26fgwm12fban4&ckp=mek26f0g3rkw60fp&glb=&amo=1754273068&cp_userState=anon&cst=3rdmatbpgh2rr23myu3bpm90ih
+  query:
+    ver: 3.1.6
+    typ: pgv
+    rnd: mek26f0geprut1n5
+    sid: 1140838234280700900
+    loc: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+    new: 1
+    arf: 0
+    ltm: 1755699545525
+    ref: ''
+    tzo: -60
+    wsz: 1680x927
+    res: 800x600
+    dpr: 1
+    col: 24
+    bln: en-GB
+    chs: UTF-8
+    cks: mek26fgwm12fban4
+    ckp: mek26f0g3rkw60fp
+    glb: ''
+    amo: 1754273068
+    cp_userState: anon
+    cst: 3rdmatbpgh2rr23myu3bpm90ih
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:05 GMT
+  stack:
+    - fileName: >-
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek26f0geprut1n5&sid=1140838234280700879&loc=https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F08%2F04%2Fno-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html&new=1&arf=0&ltm=1755699545525&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek26fgwm12fban4&ckp=mek26f0g3rkw60fp&glb=&amo=1754273068&cp_userState=anon
+      source: >-
+        requested from
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek26f0geprut1n5&sid=1140838234280700879&loc=https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F08%2F04%2Fno-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html&new=1&arf=0&ltm=1755699545525&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek26fgwm12fban4&ckp=mek26f0g3rkw60fp&glb=&amo=1754273068&cp_userState=anon
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: >-
+    https://prd.jwpltx.com/v1/jwplayer6/ping.gif?h=1297890167&e=pa&n=4034338287688963&abc=0&aid=Ex1syh3xEeeGbwY3v_uBow&amp=0&at=1&c=2&ccp=0&cp=0&d=0&eb=0&ed=6&emi=10r78t81l4m9&i=0&lid=1uqb3qw10a2u&lsa=set&mt=0&pbd=1&pbr=1&pgi=tuv92y1ridr0&ph=0&pii=0&pl=541&plc=1&pli=l3ql081j1acd&pp=hlsjs&ppm=VOD&prc=1&ps=4&pss=1&pt=No%20tariff-driven%20trade%20diversion%20as%20no%20economy%20has%20a%20tariff%20advantage&pu=https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F08%2F04%2Fno-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html&pv=8.22.2&pyc=0&s=1&sdk=0&stc=1&stpe=0&t=Unlikely%20to%20see%20tariff-driven%20trade%20diversion%20as%20no%20economy%20really%20has%20a%20tariff%20advantage%3A%20Economist&tv=4.0.9&vb=0&vi=0&vl=90&wd=961&ab=1&cme=0&flc=0&lng=en&mu=%2F%2Fcnbcawsmpvod.akamaized.net%2Fout%2Fv1%2F54454be41dfd439e81f76754bb1a1eba%2F54fbf64382f04b94bb69340d5528ff8b%2F26cdcccd8cb84f5398bc0124836d47ee%2Fmaster.m3u8&pd=2&pdr=&plng=en&pni=0&pogt=Unlikely%20to%20see%20tariff-driven%20trade%20diversion%20as%20no%20economy%20really%20has%20a%20tariff%20advantage%3A%20Economist&pr=4&tb=0&vd=404&sa=1755699546027
+  query:
+    h: 1297890167
+    e: pa
+    'n': 4034338287688963
+    abc: 0
+    aid: Ex1syh3xEeeGbwY3v_uBow
+    amp: 0
+    at: 1
+    c: 2
+    ccp: 0
+    cp: 0
+    d: 0
+    eb: 0
+    ed: 6
+    emi: 10r78t81l4m9
+    i: 0
+    lid: 1uqb3qw10a2u
+    lsa: set
+    mt: 0
+    pbd: 1
+    pbr: 1
+    pgi: tuv92y1ridr0
+    ph: 0
+    pii: 0
+    pl: 541
+    plc: 1
+    pli: l3ql081j1acd
+    pp: hlsjs
+    ppm: VOD
+    prc: 1
+    ps: 4
+    pss: 1
+    pt: No tariff-driven trade diversion as no economy has a tariff advantage
+    pu: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+    pv: 8.22.2
+    pyc: 0
+    s: 1
+    sdk: 0
+    stc: 1
+    stpe: 0
+    t: >-
+      Unlikely to see tariff-driven trade diversion as no economy really has a
+      tariff advantage: Economist
+    tv: 4.0.9
+    vb: 0
+    vi: 0
+    vl: 90
+    wd: 961
+    ab: 1
+    cme: 0
+    flc: 0
+    lng: en
+    mu: >-
+      //cnbcawsmpvod.akamaized.net/out/v1/54454be41dfd439e81f76754bb1a1eba/54fbf64382f04b94bb69340d5528ff8b/26cdcccd8cb84f5398bc0124836d47ee/master.m3u8
+    pd: 2
+    pdr: ''
+    plng: en
+    pni: 0
+    pogt: >-
+      Unlikely to see tariff-driven trade diversion as no economy really has a
+      tariff advantage: Economist
+    pr: 4
+    tb: 0
+    vd: 404
+    sa: 1755699546027
+  filter: /ping.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:06 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter /ping.gif?
+  occurrances: 2
+- url: >-
+    https://id.cxense.com/public/user/id?json=%7B%22identities%22%3A%5B%7B%22type%22%3A%22ckp%22%2C%22id%22%3A%22mek26f0g3rkw60fp%22%7D%2C%7B%22type%22%3A%22lst%22%2C%22id%22%3A%223rdmatbpgh2rr23myu3bpm90ih%22%7D%2C%7B%22type%22%3A%22cst%22%2C%22id%22%3A%223rdmatbpgh2rr23myu3bpm90ih%22%7D%5D%7D&callback=cXJsonpCB1
+  query:
+    json:
+      identities:
+        - type: ckp
+          id: mek26f0g3rkw60fp
+        - type: lst
+          id: 3rdmatbpgh2rr23myu3bpm90ih
+        - type: cst
+          id: 3rdmatbpgh2rr23myu3bpm90ih
+    callback: cXJsonpCB1
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:06 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: >-
+    https://vtrk.doubleverify.com/?ec=dvtag&ea=ad-request&ctx=24187061&cmp=DV1473088&cd111=success&cm106=0&cm107=1&cd112=modern&cd115=1&cm116=1&cd102=847a954&cd103=&cd107=aabe0bcf-f144-4bf1-8660-4c4b85081502&cd109=modern&cd108=&cd105=24187061&cd106=DV1473088&cd104=www.cnbc.com&cd101=ad-request&cm101=1&cid=dca6e330-1477-4349-aa6b-25de273f1be4&t=event&v=1&z=dca6e330-1477-4349-aa6b-25de273f1be4&cd160=dca6e330-1477-4349-aa6b-25de273f1be4
+  query:
+    ec: dvtag
+    ea: ad-request
+    ctx: 24187061
+    cmp: DV1473088
+    cd111: success
+    cm106: 0
+    cm107: 1
+    cd112: modern
+    cd115: 1
+    cm116: 1
+    cd102: 847a954
+    cd103: ''
+    cd107: aabe0bcf-f144-4bf1-8660-4c4b85081502
+    cd109: modern
+    cd108: ''
+    cd105: 24187061
+    cd106: DV1473088
+    cd104: www.cnbc.com
+    cd101: ad-request
+    cm101: 1
+    cid: dca6e330-1477-4349-aa6b-25de273f1be4
+    t: event
+    v: 1
+    z: dca6e330-1477-4349-aa6b-25de273f1be4
+    cd160: dca6e330-1477-4349-aa6b-25de273f1be4
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:06 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://c2.piano.io/api/v3/composer/logExecutionStats?aid=o19WonOrHQ&items=%5B%7B%22mId%22%3A%22showOfferHPF8UCHG6HYMVG3%22%2C%22eId%22%3A%22EXGMZSP05U25%22%2C%22eV%22%3A10%2C%22eeId%22%3A%221807sp80c0-00003667r419l6pn2230muj5fc%22%7D%5D&execution_stats_context=%7Bkpdx%7DAAAA5fYZlxv1BgoAEhBtZWsyNmYwZzNya3c2MGZwGhIAw2VwcnV0MW41IhJ2LSYA8154anZndW9lcGMqaU1vemlsbGEvNS4wIChYMTE7IExpbnV4IHg4Nl82NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCxsaWtlIEdlY2tvKSBDaHJvbWUvMTI2LjAuNjQ3OC4xMjYgU2FmYXJpNwDzFToGCAASAkFNOgYIARICQUQ6BggCEgJDUDoGCAMSAlBSOgYIBAgAEwUIANAGEgJBRDoGCAcSAkRM&ts=1755699547253&source=rootTimer501
+  query:
+    aid: o19WonOrHQ
+    items:
+      - mId: showOfferHPF8UCHG6HYMVG3
+        eId: EXGMZSP05U25
+        eV: 10
+        eeId: 1807sp80c0-00003667r419l6pn2230muj5fc
+    execution_stats_context: >-
+      {kpdx}AAAA5fYZlxv1BgoAEhBtZWsyNmYwZzNya3c2MGZwGhIAw2VwcnV0MW41IhJ2LSYA8154anZndW9lcGMqaU1vemlsbGEvNS4wIChYMTE7IExpbnV4IHg4Nl82NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCxsaWtlIEdlY2tvKSBDaHJvbWUvMTI2LjAuNjQ3OC4xMjYgU2FmYXJpNwDzFToGCAASAkFNOgYIARICQUQ6BggCEgJDUDoGCAMSAlBSOgYIBAgAEwUIANAGEgJBRDoGCAcSAkRM
+    ts: 1755699547253
+    source: rootTimer501
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:07 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://prd.jwpltx.com/v1/clienta/ping.gif?h=1752660970&e=ar&n=2660189743210104&abc=0&aid=Ex1syh3xEeeGbwY3v_uBow&amp=0&at=1&c=2&ccp=0&cp=0&d=0&eb=0&ed=6&emi=10r78t81l4m9&i=0&lid=1uqb3qw10a2u&lsa=set&mt=0&pbd=1&pbr=1&pgi=tuv92y1ridr0&ph=0&pii=0&pl=541&plc=1&pli=l3ql081j1acd&pp=hlsjs&ppm=VOD&prc=1&ps=3&pss=1&pt=No%20tariff-driven%20trade%20diversion%20as%20no%20economy%20has%20a%20tariff%20advantage&pu=https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2025%2F08%2F04%2Fno-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html&pv=8.22.2&pyc=0&s=1&sdk=0&stc=1&stpe=0&t=Unlikely%20to%20see%20tariff-driven%20trade%20diversion%20as%20no%20economy%20really%20has%20a%20tariff%20advantage%3A%20Economist&tv=4.0.9&vb=1&vi=1&vl=90&wd=961&ab=1&awi=1&awc=1&p=-1&pc=0&pi=0&pr=4&rtp=%7B%7D&sa=1755699547415
+  query:
+    h: 1752660970
+    e: ar
+    'n': 2660189743210104
+    abc: 0
+    aid: Ex1syh3xEeeGbwY3v_uBow
+    amp: 0
+    at: 1
+    c: 2
+    ccp: 0
+    cp: 0
+    d: 0
+    eb: 0
+    ed: 6
+    emi: 10r78t81l4m9
+    i: 0
+    lid: 1uqb3qw10a2u
+    lsa: set
+    mt: 0
+    pbd: 1
+    pbr: 1
+    pgi: tuv92y1ridr0
+    ph: 0
+    pii: 0
+    pl: 541
+    plc: 1
+    pli: l3ql081j1acd
+    pp: hlsjs
+    ppm: VOD
+    prc: 1
+    ps: 3
+    pss: 1
+    pt: No tariff-driven trade diversion as no economy has a tariff advantage
+    pu: >-
+      https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+    pv: 8.22.2
+    pyc: 0
+    s: 1
+    sdk: 0
+    stc: 1
+    stpe: 0
+    t: >-
+      Unlikely to see tariff-driven trade diversion as no economy really has a
+      tariff advantage: Economist
+    tv: 4.0.9
+    vb: 1
+    vi: 1
+    vl: 90
+    wd: 961
+    ab: 1
+    awi: 1
+    awc: 1
+    p: -1
+    pc: 0
+    pi: 0
+    pr: 4
+    rtp: {}
+    sa: 1755699547415
+  filter: /ping.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:19:07 GMT
+  stack:
+    - fileName: >-
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+      source: >-
+        requested from
+        https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html
+        and matched with easyprivacy.txt filter /ping.gif?
+  occurrances: 1

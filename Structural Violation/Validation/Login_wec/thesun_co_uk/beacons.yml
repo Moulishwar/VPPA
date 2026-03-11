@@ -1,0 +1,834 @@
+- url: https://cmp.cdn.thesun.co.uk/unified/wrapperMessagingWithoutDetection.js
+  query: null
+  filter: '||cmp.cdn.thesun.co.uk^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:27:43 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with fanboy-annoyance.txt filter ||cmp.cdn.thesun.co.uk^
+  occurrances: 1
+- url: https://s.skimresources.com/js/34784X1028065.skimlinks.js
+  query: null
+  filter: .skimlinks.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:43 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter .skimlinks.js
+  occurrances: 1
+- url: >-
+    https://cmp.cdn.thesun.co.uk/unified/4.37.1/gdpr-tcf.b521910849dfd2aa2880.bundle.js
+  query: null
+  filter: '||cmp.cdn.thesun.co.uk^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:27:43 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with fanboy-annoyance.txt filter ||cmp.cdn.thesun.co.uk^
+  occurrances: 1
+- url: >-
+    https://cmp.cdn.thesun.co.uk/unified/4.37.1/usnat-uspapi.6ecae9772115765dcd50.bundle.js
+  query: null
+  filter: '||cmp.cdn.thesun.co.uk^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:27:43 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with fanboy-annoyance.txt filter ||cmp.cdn.thesun.co.uk^
+  occurrances: 1
+- url: >-
+    https://cmp.cdn.thesun.co.uk/mms/v2/get_site_data?hasCsp=true&href=https%3A%2F%2Fwww.thesun.co.uk%2Fnews%2F35253949%2Fwoman-dogs-home-battle-will%2F&account_id=259
+  query:
+    hasCsp: true
+    href: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+    account_id: 259
+  filter: '||cmp.cdn.thesun.co.uk^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:27:43 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with fanboy-annoyance.txt filter ||cmp.cdn.thesun.co.uk^
+  occurrances: 1
+- url: >-
+    https://cmp.cdn.thesun.co.uk/wrapper/v2/meta-data?hasCsp=true&accountId=259&env=prod&metadata=%7B%22gdpr%22%3A%7B%7D%2C%22usnat%22%3A%7B%7D%7D&propertyId=5048&scriptVersion=4.37.1&scriptType=unified
+  query:
+    hasCsp: true
+    accountId: 259
+    env: prod
+    metadata:
+      gdpr: {}
+      usnat: {}
+    propertyId: 5048
+    scriptVersion: 4.37.1
+    scriptType: unified
+  filter: '||cmp.cdn.thesun.co.uk^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:27:44 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with fanboy-annoyance.txt filter ||cmp.cdn.thesun.co.uk^
+  occurrances: 1
+- url: >-
+    https://cmp.cdn.thesun.co.uk/wrapper/v2/messages?hasCsp=true&env=prod&body=%7B%22accountId%22%3A259%2C%22campaignEnv%22%3A%22prod%22%2C%22campaigns%22%3A%7B%22gdpr%22%3A%7B%22consentStatus%22%3A%7B%7D%2C%22targetingParams%22%3A%7B%22acps%22%3A%22false%22%7D%7D%2C%22usnat%22%3A%7B%22consentStatus%22%3A%7B%7D%2C%22hasLocalData%22%3Afalse%2C%22targetingParams%22%3A%7B%7D%7D%7D%2C%22clientMMSOrigin%22%3A%22https%3A%2F%2Fcmp.cdn.thesun.co.uk%22%2C%22hasCSP%22%3Atrue%2C%22includeData%22%3A%7B%22localState%22%3A%7B%22type%22%3A%22string%22%7D%2C%22actions%22%3A%7B%22type%22%3A%22RecordString%22%7D%2C%22cookies%22%3A%7B%22type%22%3A%22RecordString%22%7D%7D%2C%22propertyHref%22%3A%22https%3A%2F%2Fwww.thesun.co.uk%2Fnews%2F35253949%2Fwoman-dogs-home-battle-will%2F%22%7D&localState=null&metadata=%7B%22gdpr%22%3A%7B%22applies%22%3Atrue%7D%2C%22usnat%22%3A%7B%22applies%22%3Afalse%7D%7D&nonKeyedLocalState=null&ch=491385047491385047a31b446208289f0af&scriptVersion=4.37.1&scriptType=unified
+  query:
+    hasCsp: true
+    env: prod
+    body:
+      accountId: 259
+      campaignEnv: prod
+      campaigns:
+        gdpr:
+          consentStatus: {}
+          targetingParams:
+            acps: 'false'
+        usnat:
+          consentStatus: {}
+          hasLocalData: false
+          targetingParams: {}
+      clientMMSOrigin: https://cmp.cdn.thesun.co.uk
+      hasCSP: true
+      includeData:
+        localState:
+          type: string
+        actions:
+          type: RecordString
+        cookies:
+          type: RecordString
+      propertyHref: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+    localState: null
+    metadata:
+      gdpr:
+        applies: true
+      usnat:
+        applies: false
+    nonKeyedLocalState: null
+    ch: 491385047491385047a31b446208289f0af
+    scriptVersion: 4.37.1
+    scriptType: unified
+  filter: '||cmp.cdn.thesun.co.uk^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:27:44 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with fanboy-annoyance.txt filter ||cmp.cdn.thesun.co.uk^
+  occurrances: 1
+- url: https://uk-script.dotmetrics.net/door.js?d=www.thesun.co.uk&t=newsuknews
+  query:
+    d: www.thesun.co.uk
+    t: newsuknews
+  filter: '||dotmetrics.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:44 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter ||dotmetrics.net^$third-party
+  occurrances: 1
+- url: https://sb.scorecardresearch.com/cs/6035523/beacon.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:44 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://www.googletagmanager.com/gtag/js?id=G-T4GNPC7D0J
+  query:
+    id: G-T4GNPC7D0J
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:44 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://pac.thesun.co.uk/track
+  query: null
+  filter: '||pac.thesun.co.uk^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:44 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter ||pac.thesun.co.uk^
+  occurrances: 3
+- url: https://cdn.parsely.com/keys/thesun.co.uk/p.js
+  query: null
+  filter: '||parsely.com/keys/$script,third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:44 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter
+        ||parsely.com/keys/$script,third-party
+  occurrances: 1
+- url: >-
+    https://cmp.cdn.thesun.co.uk/index.html?hasCsp=true&message_id=1355433&consentUUID=null&consent_origin=https%3A%2F%2Fcmp.cdn.thesun.co.uk%2Fconsent%2Ftcfv2&preload_message=true&version=v1
+  query:
+    hasCsp: true
+    message_id: 1355433
+    consentUUID: null
+    consent_origin: https://cmp.cdn.thesun.co.uk/consent/tcfv2
+    preload_message: true
+    version: v1
+  filter: '||cmp.cdn.thesun.co.uk^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:27:44 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with fanboy-annoyance.txt
+        filter ||cmp.cdn.thesun.co.uk^
+  occurrances: 1
+- url: >-
+    https://t.skimresources.com/api/v2/robots.txt?__skimjs_preflight__please_ignore__=true&rnd=0.845159857860588
+  query:
+    __skimjs_preflight__please_ignore__: true
+    rnd: 0.845159857860588
+  filter: '||t.skimresources.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:44 GMT
+  stack:
+    - fileName: about:blank
+      source: >-
+        requested from about:blank and matched with easyprivacy.txt filter
+        ||t.skimresources.com^
+  occurrances: 1
+- url: https://p.skimresources.com/px.gif?ch=1&rn=5.897724442716211
+  query:
+    ch: 1
+    rn: 5.897724442716211
+  filter: '||p.skimresources.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:44 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter ||p.skimresources.com^
+  occurrances: 2
+- url: https://r.skimresources.com/api/
+  query: null
+  filter: '||r.skimresources.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:44 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter ||r.skimresources.com^
+  occurrances: 1
+- url: https://sac.thesun.co.uk/com.snowplowanalytics.snowplow/tp2
+  query: null
+  filter: /com.snowplowanalytics.snowplow/*
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:44 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter /com.snowplowanalytics.snowplow/*
+  occurrances: 4
+- url: https://cmp.cdn.thesun.co.uk/Notice.b88d6.css
+  query: null
+  filter: '||cmp.cdn.thesun.co.uk^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:27:44 GMT
+  stack:
+    - fileName: >-
+        https://cmp.cdn.thesun.co.uk/index.html?hasCsp=true&message_id=1355433&consentUUID=null&consent_origin=https%3A%2F%2Fcmp.cdn.thesun.co.uk%2Fconsent%2Ftcfv2&preload_message=true&version=v1
+      source: >-
+        requested from
+        https://cmp.cdn.thesun.co.uk/index.html?hasCsp=true&message_id=1355433&consentUUID=null&consent_origin=https%3A%2F%2Fcmp.cdn.thesun.co.uk%2Fconsent%2Ftcfv2&preload_message=true&version=v1
+        and matched with fanboy-annoyance.txt filter ||cmp.cdn.thesun.co.uk^
+  occurrances: 1
+- url: https://cmp.cdn.thesun.co.uk/polyfills.01516.js
+  query: null
+  filter: '||cmp.cdn.thesun.co.uk^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:27:44 GMT
+  stack:
+    - fileName: >-
+        https://cmp.cdn.thesun.co.uk/index.html?hasCsp=true&message_id=1355433&consentUUID=null&consent_origin=https%3A%2F%2Fcmp.cdn.thesun.co.uk%2Fconsent%2Ftcfv2&preload_message=true&version=v1
+      source: >-
+        requested from
+        https://cmp.cdn.thesun.co.uk/index.html?hasCsp=true&message_id=1355433&consentUUID=null&consent_origin=https%3A%2F%2Fcmp.cdn.thesun.co.uk%2Fconsent%2Ftcfv2&preload_message=true&version=v1
+        and matched with fanboy-annoyance.txt filter ||cmp.cdn.thesun.co.uk^
+  occurrances: 1
+- url: https://cmp.cdn.thesun.co.uk/Notice.80599.js
+  query: null
+  filter: '||cmp.cdn.thesun.co.uk^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:27:44 GMT
+  stack:
+    - fileName: >-
+        https://cmp.cdn.thesun.co.uk/index.html?hasCsp=true&message_id=1355433&consentUUID=null&consent_origin=https%3A%2F%2Fcmp.cdn.thesun.co.uk%2Fconsent%2Ftcfv2&preload_message=true&version=v1
+      source: >-
+        requested from
+        https://cmp.cdn.thesun.co.uk/index.html?hasCsp=true&message_id=1355433&consentUUID=null&consent_origin=https%3A%2F%2Fcmp.cdn.thesun.co.uk%2Fconsent%2Ftcfv2&preload_message=true&version=v1
+        and matched with fanboy-annoyance.txt filter ||cmp.cdn.thesun.co.uk^
+  occurrances: 1
+- url: https://sb.scorecardresearch.com/internal-cs/default/beacon.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:44 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: >-
+    https://region1.google-analytics.com/g/collect?v=2&tid=G-T4GNPC7D0J&gtm=45je58j0h2v9118931251za200zd9118931251&_p=1755703664099&gcs=G100&gcd=13q3q3q3q7l1&npa=1&dma_cps=-&dma=0&tcfd=10000&tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105037407&gdid=dYmQxMT&cid=558832657.1755703665&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=denied&_eu=Ag&ngs=1&_s=1&dt=%27noise%20sensitive%27%20woman%20loses%20battle%20with%20sisters%20to%20keep%20mum%27s%20%C2%A3420k%20home%20for%20her%20%27emotional%20support%27%20dogs%20%7C%20the%20sun&dp=%2Fnews%2F35253949%2Fwoman-dogs-home-battle-will%2F&sid=1755703664&sct=1&seg=0&dl=https%3A%2F%2Fwww.thesun.co.uk%2Fnews%2F35253949%2Fwoman-dogs-home-battle-will%2F&_tu=AAo&tfd=1861
+  query:
+    v: 2
+    tid: G-T4GNPC7D0J
+    gtm: 45je58j0h2v9118931251za200zd9118931251
+    _p: 1755703664099
+    gcs: G100
+    gcd: 13q3q3q3q7l1
+    npa: 1
+    dma_cps: '-'
+    dma: 0
+    tcfd: 10000
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105037407
+    gdid: dYmQxMT
+    cid: 558832657.1755704
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: denied
+    _eu: Ag
+    ngs: 1
+    _s: 1
+    dt: >-
+      'noise sensitive' woman loses battle with sisters to keep mum's £420k home
+      for her 'emotional support' dogs | the sun
+    dp: /news/35253949/woman-dogs-home-battle-will/
+    sid: 1755703664
+    sct: 1
+    seg: 0
+    dl: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+    _tu: AAo
+    tfd: 1861
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:44 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter ||google-analytics.com^$third-party
+  occurrances: 5
+- url: >-
+    https://cmp.cdn.thesun.co.uk/consent/tcfv2/vendor-list/categories?siteId=5048
+  query:
+    siteId: 5048
+  filter: '||cmp.cdn.thesun.co.uk^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:27:44 GMT
+  stack:
+    - fileName: >-
+        https://cmp.cdn.thesun.co.uk/index.html?hasCsp=true&message_id=1355433&consentUUID=null&consent_origin=https%3A%2F%2Fcmp.cdn.thesun.co.uk%2Fconsent%2Ftcfv2&preload_message=true&version=v1
+      source: >-
+        requested from
+        https://cmp.cdn.thesun.co.uk/index.html?hasCsp=true&message_id=1355433&consentUUID=null&consent_origin=https%3A%2F%2Fcmp.cdn.thesun.co.uk%2Fconsent%2Ftcfv2&preload_message=true&version=v1
+        and matched with fanboy-annoyance.txt filter ||cmp.cdn.thesun.co.uk^
+  occurrances: 2
+- url: https://commercial-analytics-collector.news.co.uk/track
+  query: null
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:44 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: https://t.skimresources.com/api/v2/page
+  query: null
+  filter: '||t.skimresources.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:44 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter ||t.skimresources.com^
+  occurrances: 1
+- url: https://t.skimresources.com/api/v2/link
+  query: null
+  filter: '||t.skimresources.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:44 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter ||t.skimresources.com^
+  occurrances: 1
+- url: >-
+    https://uk-script.dotmetrics.net/hit.gif?id=5583&url=https%3A%2F%2Fwww.thesun.co.uk%2Fnews%2F35253949%2Fwoman-dogs-home-battle-will%2F&dom=www.thesun.co.uk&r=1755703664941&pvs=1&ecid=cbdd3011-673a-4ade-adb9-04dd40d5f538&c=false&tzOffset=-60&doorUrl=http%3a%2f%2fuk-script.dotmetrics.net%2fdoor.js%3fd%3dwww.thesun.co.uk%26t%3dnewsuknews&dfph=&ver=345
+  query:
+    id: 5583
+    url: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+    dom: www.thesun.co.uk
+    r: 1755703664941
+    pvs: 1
+    ecid: cbdd3011-673a-4ade-adb9-04dd40d5f538
+    c: false
+    tzOffset: -60
+    doorUrl: http://uk-script.dotmetrics.net/door.js?d=www.thesun.co.uk&t=newsuknews
+    dfph: ''
+    ver: 345
+  filter: '||dotmetrics.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:44 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter ||dotmetrics.net^$third-party
+  occurrances: 1
+- url: >-
+    https://rm-script.dotmetrics.net/hit.gif?id=5583&url=https%3A%2F%2Fwww.thesun.co.uk%2Fnews%2F35253949%2Fwoman-dogs-home-battle-will%2F&dom=www.thesun.co.uk&r=1755703664941&pvs=1&pvid=cbdd3011-673a-4ade-adb9-04dd40d5f538&c=false&tzOffset=-60
+  query:
+    id: 5583
+    url: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+    dom: www.thesun.co.uk
+    r: 1755703664941
+    pvs: 1
+    pvid: cbdd3011-673a-4ade-adb9-04dd40d5f538
+    c: false
+    tzOffset: -60
+  filter: '||dotmetrics.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:44 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter ||dotmetrics.net^$third-party
+  occurrances: 1
+- url: >-
+    https://metrics.brightcove.com/v2/tracker?domain=videocloud&platform=video-js&session=3c96057857615e9a9aa313e2&player_mode=media&account=5067014667001&destination=https%3A%2F%2Fwww.thesun.co.uk%2Fnews%2F35253949%2Fwoman-dogs-home-battle-will%2F&platform_version=7.37.1&player=players.brightcove.com%2F5067014667001%2FA5Te3CaaT_default&player_name=PROD%20%7C%20The%20Sun%20Player&source=&event=player_init&time=1755703665184&autoplay=true&seq=0
+  query:
+    domain: videocloud
+    platform: video-js
+    session: 3c96057857615e9a9aa313e2
+    player_mode: media
+    account: 5067014667001
+    destination: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+    platform_version: 7.37.1
+    player: players.brightcove.com/5067014667001/A5Te3CaaT_default
+    player_name: PROD | The Sun Player
+    source: ''
+    event: player_init
+    time: 1755703665184
+    autoplay: true
+    seq: 0
+  filter: '||metrics.brightcove.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:45 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter ||metrics.brightcove.com^
+  occurrances: 20
+- url: https://uk-script.dotmetrics.net/Scripts/ncs-script.js?v=345
+  query:
+    v: 345
+  filter: '||dotmetrics.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:45 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter ||dotmetrics.net^$third-party
+  occurrances: 1
+- url: https://uk-script.dotmetrics.net/Scripts/videojs-dotmetrics-plugin.js
+  query: null
+  filter: '||dotmetrics.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:45 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter ||dotmetrics.net^$third-party
+  occurrances: 1
+- url: >-
+    https://uk-script.dotmetrics.net/VideoPluginConfig.dotmetrics?organizationId=553&siteId=961
+  query:
+    organizationId: 553
+    siteId: 961
+  filter: '||dotmetrics.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:45 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter ||dotmetrics.net^$third-party
+  occurrances: 1
+- url: >-
+    https://uk-script.dotmetrics.net/unconsentedvideohit.gif?videoUrl=https://manifest.prod.boltdns.net/manifest/v1/hls/v4/aes128/5067014667001/d1a58f9a-d200-4144-88a4-a3be7c602c15/2s/master.m3u8?fastly_token=NjhjYWQ3NGZfODkzZmVjZDNiOTAwMGU4MDU1YTQ0NTU4ZGNlY2FkNDc3ZTEzNWI4ZWQ5NDkzZmQ1MDM3MDVkMmM3N2Q3YTBkMw%3D%3D&id=5583&dom=www.thesun.co.uk&url=https%3A%2F%2Fwww.thesun.co.uk%2Fnews%2F35253949%2Fwoman-dogs-home-battle-will%2F&ecid=cbdd3011-673a-4ade-adb9-04dd40d5f538&tzOffset=-60&ver=345
+  query:
+    fastly_token: >-
+      NjhjYWQ3NGZfODkzZmVjZDNiOTAwMGU4MDU1YTQ0NTU4ZGNlY2FkNDc3ZTEzNWI4ZWQ5NDkzZmQ1MDM3MDVkMmM3N2Q3YTBkMw==
+    id: 5583
+    dom: www.thesun.co.uk
+    url: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+    ecid: cbdd3011-673a-4ade-adb9-04dd40d5f538
+    tzOffset: -60
+    ver: 345
+  filter: '||dotmetrics.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:45 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter ||dotmetrics.net^$third-party
+  occurrances: 1
+- url: https://js-agent.newrelic.com/nr-full-1.268.0.min.js
+  query: null
+  filter: '||newrelic.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:46 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter ||newrelic.com^$third-party
+  occurrances: 1
+- url: >-
+    https://www.googletagmanager.com/a?v=3&t=l&pid=234326474&rv=58j0&tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105037407&u=AAAAAIAAAAAAACCAAAAAEAAY&ut=AgAIAQ&h=Ag&gtm=45je58j0h2v9118931251za200zd9118931251&cl=2.7.0&ccid=118931251&cid=G-T4GNPC7D0J&l=L1275.S13.Y1.B55.E1624.I773.TC27.HTC0~gtm.init_consent.S2.V1.E55~gtm.init.S0.V0.E77.TS5ogtcrossdomain.TI8.TE2.TS5ogt1pdatav2.TI10.TE0.TS5ccdgafirst.TI34.TE0.TS5setproductsettings.TI33.TE0.TS5ogtgooglesignals.TI32.TE0.TS5ccdgaregscope.TI31.TE2.TS5ccdemdownload.TI30.TE0.TS5ccdemform.TI29.TE0.TS5ccdemoutboundclick.TI28.TE0.TS5ccdempageview.TI27.TE0.TS5ccdemscroll.TI26.TE0.TS5ccdemsitesearch.TI25.TE0.TS5ccdemvideo.TI24.TE0.TS5ccdconversionmarking.TI23.TE0.TS5ogteventcreate.TI22.TE0.TS5ogteventcreate.TI21.TE0.TS5ogteventcreate.TI20.TE0.TS5ogteventcreate.TI19.TE0.TS5ogteventcreate.TI18.TE0.TS5ogteventcreate.TI17.TE0.TS5ogteventcreate.TI16.TE0.TS5ogteventcreate.TI15.TE0.TS5ogteventcreate.TI14.TE0.TS5ccdautoredact.TI13.TE0.TS5ccdgaadslink.TI12.TE0.TS5ccdgalast.TI11.TE40~gtm.js.S0.V0.E61.TS5gct.TI5.TE0~*.S0.V0.E28~gtm.dom.S0.V0.E24~*.S0.V0.E6~gtm.load.S0.V0.E8~GA588.784~SS474.7999999523163
+  query:
+    v: 3
+    t: l
+    pid: 234326474
+    rv: 58j0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105037407
+    u: AAAAAIAAAAAAACCAAAAAEAAY
+    ut: AgAIAQ
+    h: Ag
+    gtm: 45je58j0h2v9118931251za200zd9118931251
+    cl: 2.7.0
+    ccid: 118931251
+    cid: G-T4GNPC7D0J
+    l: >-
+      L1275.S13.Y1.B55.E1624.I773.TC27.HTC0~gtm.init_consent.S2.V1.E55~gtm.init.S0.V0.E77.TS5ogtcrossdomain.TI8.TE2.TS5ogt1pdatav2.TI10.TE0.TS5ccdgafirst.TI34.TE0.TS5setproductsettings.TI33.TE0.TS5ogtgooglesignals.TI32.TE0.TS5ccdgaregscope.TI31.TE2.TS5ccdemdownload.TI30.TE0.TS5ccdemform.TI29.TE0.TS5ccdemoutboundclick.TI28.TE0.TS5ccdempageview.TI27.TE0.TS5ccdemscroll.TI26.TE0.TS5ccdemsitesearch.TI25.TE0.TS5ccdemvideo.TI24.TE0.TS5ccdconversionmarking.TI23.TE0.TS5ogteventcreate.TI22.TE0.TS5ogteventcreate.TI21.TE0.TS5ogteventcreate.TI20.TE0.TS5ogteventcreate.TI19.TE0.TS5ogteventcreate.TI18.TE0.TS5ogteventcreate.TI17.TE0.TS5ogteventcreate.TI16.TE0.TS5ogteventcreate.TI15.TE0.TS5ogteventcreate.TI14.TE0.TS5ccdautoredact.TI13.TE0.TS5ccdgaadslink.TI12.TE0.TS5ccdgalast.TI11.TE40~gtm.js.S0.V0.E61.TS5gct.TI5.TE0~*.S0.V0.E28~gtm.dom.S0.V0.E24~*.S0.V0.E6~gtm.load.S0.V0.E8~GA588.784~SS474.7999999523163
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:46 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: >-
+    https://bam.nr-data.net/1/NRBR-50358889a6f33c816b1?a=221696859&sa=1&v=1.268.0&t=Unnamed%20Transaction&rst=3576&ck=0&s=5bb279d46088f06b&ref=https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/&ptid=2f00e8d07c392a65&af=err,xhr,stn,ins&be=539&fe=2885&dc=927&fsh=1&perf=%7B%22timing%22:%7B%22of%22:1755703662823,%22n%22:0,%22f%22:1,%22dn%22:17,%22dne%22:17,%22c%22:17,%22s%22:322,%22ce%22:355,%22rq%22:355,%22rp%22:539,%22rpe%22:628,%22di%22:774,%22ds%22:1465,%22de%22:1466,%22dc%22:3420,%22l%22:3420,%22le%22:3424%7D,%22navigation%22:%7B%7D%7D&fp=796&fcp=796
+  query:
+    a: 221696859
+    sa: 1
+    v: 1.268.0
+    t: Unnamed Transaction
+    rst: 3576
+    ck: 0
+    s: 5bb279d46088f06b
+    ref: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+    ptid: 2f00e8d07c392a65
+    af: err,xhr,stn,ins
+    be: 539
+    fe: 2885
+    dc: 927
+    fsh: 1
+    perf:
+      timing:
+        of: 1755703662823
+        'n': 0
+        f: 1
+        dn: 17
+        dne: 17
+        c: 17
+        s: 322
+        ce: 355
+        rq: 355
+        rp: 539
+        rpe: 628
+        di: 774
+        ds: 1465
+        de: 1466
+        dc: 3420
+        l: 3420
+        le: 3424
+      navigation: {}
+    fp: 796
+    fcp: 796
+  filter: '||nr-data.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:46 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter ||nr-data.net^$third-party
+  occurrances: 1
+- url: >-
+    https://sb.scorecardresearch.com/p?c1=2&c2=6035523&ns_ap_pn=js&ns_ap_pfm=html&ns_type=hidden&ns_st_sv=6.1.0.170130&ns_st_pv=1.5.1.190515&ns_st_smv=5.8&ns_st_it=c&ns_st_id=1755703665197&ns_st_ec=1&ns_st_sp=1&ns_st_sc=1&ns_st_psq=1&ns_st_asq=1&ns_st_sq=1&ns_st_ppc=1&ns_st_apc=1&ns_st_spc=1&ns_st_cn=1&ns_st_ev=play&ns_st_po=0&ns_st_cl=77090&ns_st_el=77090&ns_st_pb=1&ns_st_mp=brightcove&ns_st_mv=7.37.1&ns_st_pn=1&ns_st_tp=0&ns_st_ci=6373862438112&ns_st_pt=0&ns_st_dpt=0&ns_st_ipt=0&ns_st_et=0&ns_st_det=0&ns_st_upc=0&ns_st_dupc=0&ns_st_iupc=0&ns_st_upa=0&ns_st_dupa=0&ns_st_iupa=0&ns_st_lpc=0&ns_st_dlpc=0&ns_st_lpa=0&ns_st_dlpa=0&ns_st_pa=0&ns_ts=1755703666845&ns_st_bc=0&ns_st_dbc=0&ns_st_bt=0&ns_st_dbt=0&ns_st_bp=0&ns_st_lt=1647&ns_st_skc=0&ns_st_dskc=0&ns_st_ska=0&ns_st_dska=0&ns_st_skd=0&ns_st_skt=0&ns_st_dskt=0&ns_st_pc=0&ns_st_dpc=0&ns_st_pp=0&ns_st_br=0&ns_st_rt=100&ns_st_ub=0&ns_st_vo=0&ns_st_ws=norm&ns_st_ki=1200000&ns_st_pl=%20Woman%20loses%20battle%20with%20sisters%20to%20keep%20mum%27s%20%C2%A3420k%20home%20for%20her%20%27therapy%27%20dogs&ns_st_pr=%20Woman%20loses%20battle%20with%20sisters%20to%20keep%20mum%27s%20%C2%A3420k%20home%20for%20her%20%27therapy%27%20dogs&ns_st_sn=*null&ns_st_en=*null&ns_st_ep=%20Woman%20loses%20battle%20with%20sisters%20to%20keep%20mum%27s%20%C2%A3420k%20home%20for%20her%20%27therapy%27%20dogs&ns_st_ty=video&ns_st_ct=vc00&ns_st_cs=0x0&ns_st_ge=*null&ns_st_st=*null&ns_st_ce=*null&ns_st_ia=*null&ns_st_ddt=*null&ns_st_tdt=*null&ns_st_pu=*null&ns_st_ti=*null&ns_st_cu=https%3A%2F%2Fmanifest.prod.boltdns.net%2Fmanifest%2Fv1%2Fhls%2Fv4%2Faes128%2F5067014667001%2Fd1a58f9a-d200-4144-88a4-a3be7c602c15%2F2s%2Fmaster.m3u8%3Ffastly_token%3DNjhjYWQ3NGZfODkzZmVjZDNiOTAwMGU4MDU1YTQ0NTU4ZGNlY2FkNDc3ZTEzNWI4ZWQ5NDkzZmQ1MDM3MDVkMmM3N2Q3YTBkMw%253D%253D&c3=*null&c4=thesun&c6=*null&c7=https%3A%2F%2Fwww.thesun.co.uk%2Fnews%2F35253949%2Fwoman-dogs-home-battle-will%2F&c8=%27Noise%20sensitive%27%20woman%20loses%20battle%20with%20sisters%20to%20keep%20mum%27s%20%C2%A3420k%20home%20for%20her%20%27emotional%20support%27%20dogs%20%7C%20The%20Sun&c9=
+  query:
+    c1: 2
+    c2: 6035523
+    ns_ap_pn: js
+    ns_ap_pfm: html
+    ns_type: hidden
+    ns_st_sv: 6.1.0.170130
+    ns_st_pv: 1.5.1.190515
+    ns_st_smv: 5.8
+    ns_st_it: c
+    ns_st_id: 1755703665197
+    ns_st_ec: 1
+    ns_st_sp: 1
+    ns_st_sc: 1
+    ns_st_psq: 1
+    ns_st_asq: 1
+    ns_st_sq: 1
+    ns_st_ppc: 1
+    ns_st_apc: 1
+    ns_st_spc: 1
+    ns_st_cn: 1
+    ns_st_ev: play
+    ns_st_po: 0
+    ns_st_cl: 77090
+    ns_st_el: 77090
+    ns_st_pb: 1
+    ns_st_mp: brightcove
+    ns_st_mv: 7.37.1
+    ns_st_pn: 1
+    ns_st_tp: 0
+    ns_st_ci: 6373862438112
+    ns_st_pt: 0
+    ns_st_dpt: 0
+    ns_st_ipt: 0
+    ns_st_et: 0
+    ns_st_det: 0
+    ns_st_upc: 0
+    ns_st_dupc: 0
+    ns_st_iupc: 0
+    ns_st_upa: 0
+    ns_st_dupa: 0
+    ns_st_iupa: 0
+    ns_st_lpc: 0
+    ns_st_dlpc: 0
+    ns_st_lpa: 0
+    ns_st_dlpa: 0
+    ns_st_pa: 0
+    ns_ts: 1755703666845
+    ns_st_bc: 0
+    ns_st_dbc: 0
+    ns_st_bt: 0
+    ns_st_dbt: 0
+    ns_st_bp: 0
+    ns_st_lt: 1647
+    ns_st_skc: 0
+    ns_st_dskc: 0
+    ns_st_ska: 0
+    ns_st_dska: 0
+    ns_st_skd: 0
+    ns_st_skt: 0
+    ns_st_dskt: 0
+    ns_st_pc: 0
+    ns_st_dpc: 0
+    ns_st_pp: 0
+    ns_st_br: 0
+    ns_st_rt: 100
+    ns_st_ub: 0
+    ns_st_vo: 0
+    ns_st_ws: norm
+    ns_st_ki: 1200000
+    ns_st_pl: ' Woman loses battle with sisters to keep mum''s £420k home for her ''therapy'' dogs'
+    ns_st_pr: ' Woman loses battle with sisters to keep mum''s £420k home for her ''therapy'' dogs'
+    ns_st_sn: '*null'
+    ns_st_en: '*null'
+    ns_st_ep: ' Woman loses battle with sisters to keep mum''s £420k home for her ''therapy'' dogs'
+    ns_st_ty: video
+    ns_st_ct: vc00
+    ns_st_cs: '0x0'
+    ns_st_ge: '*null'
+    ns_st_st: '*null'
+    ns_st_ce: '*null'
+    ns_st_ia: '*null'
+    ns_st_ddt: '*null'
+    ns_st_tdt: '*null'
+    ns_st_pu: '*null'
+    ns_st_ti: '*null'
+    ns_st_cu: >-
+      https://manifest.prod.boltdns.net/manifest/v1/hls/v4/aes128/5067014667001/d1a58f9a-d200-4144-88a4-a3be7c602c15/2s/master.m3u8?fastly_token=NjhjYWQ3NGZfODkzZmVjZDNiOTAwMGU4MDU1YTQ0NTU4ZGNlY2FkNDc3ZTEzNWI4ZWQ5NDkzZmQ1MDM3MDVkMmM3N2Q3YTBkMw%3D%3D
+    c3: '*null'
+    c4: thesun
+    c6: '*null'
+    c7: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+    c8: >-
+      'Noise sensitive' woman loses battle with sisters to keep mum's £420k home
+      for her 'emotional support' dogs | The Sun
+    c9: ''
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:46 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter ||scorecardresearch.com^$third-party
+  occurrances: 3
+- url: >-
+    https://bam.nr-data.net/events/1/NRBR-50358889a6f33c816b1?a=221696859&sa=1&v=1.268.0&t=Unnamed%20Transaction&rst=6237&ck=0&s=5bb279d46088f06b&ref=https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/&ptid=2f00e8d07c392a65
+  query:
+    a: 221696859
+    sa: 1
+    v: 1.268.0
+    t: Unnamed Transaction
+    rst: 6237
+    ck: 0
+    s: 5bb279d46088f06b
+    ref: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+    ptid: 2f00e8d07c392a65
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:49 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 2
+- url: >-
+    https://bam.nr-data.net/jserrors/1/NRBR-50358889a6f33c816b1?a=221696859&sa=1&v=1.268.0&t=Unnamed%20Transaction&rst=6239&ck=0&s=5bb279d46088f06b&ref=https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/&ptid=2f00e8d07c392a65
+  query:
+    a: 221696859
+    sa: 1
+    v: 1.268.0
+    t: Unnamed Transaction
+    rst: 6239
+    ck: 0
+    s: 5bb279d46088f06b
+    ref: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+    ptid: 2f00e8d07c392a65
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:49 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 2
+- url: >-
+    https://bam.nr-data.net/ins/1/NRBR-50358889a6f33c816b1?a=221696859&sa=1&v=1.268.0&t=Unnamed%20Transaction&rst=6245&ck=0&s=5bb279d46088f06b&ref=https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/&ptid=2f00e8d07c392a65
+  query:
+    a: 221696859
+    sa: 1
+    v: 1.268.0
+    t: Unnamed Transaction
+    rst: 6245
+    ck: 0
+    s: 5bb279d46088f06b
+    ref: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+    ptid: 2f00e8d07c392a65
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:49 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://uk-script.dotmetrics.net/VideoPluginBeaconEvent.dotmetrics?vpid=f66922af-efb0-46e7-8a36-ea5e22e97b5a
+  query:
+    vpid: f66922af-efb0-46e7-8a36-ea5e22e97b5a
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:27:49 GMT
+  stack:
+    - fileName: https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/
+      source: >-
+        requested from
+        https://www.thesun.co.uk/news/35253949/woman-dogs-home-battle-will/ and
+        matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1

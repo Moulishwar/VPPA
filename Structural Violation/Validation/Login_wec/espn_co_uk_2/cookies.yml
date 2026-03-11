@@ -1,0 +1,539 @@
+- name: userab_1
+  domain: watch.graph.api.espn.com
+  path: /
+  value: >-
+    ebcc1f79d8f34cfe90d03d7a21f47ba7~ad_espn-403%2Atest-a-1674%2Cespn_app_homefeed_31_app-389%2Ahfa-a-1625%2Cespn_my_news_design_a-87%2Amy_news_variation1-308%2Cespn_onefeed_my_news-406%2Aplethora-a-1691%2Cespn_watch_for_you-409%2Awatch-fy-a-1711%2Cespn_watch_for_you_web-392%2Awatch-fy-a-1642%2Cespn_watch_rfy_latest-410%2Awatch-fy-a-1716%2Cexm_test-379%2Avariant_a3_new-1572%2Cweb_index1_hlstack-117%2Agolf_stackb-414%2Cweb_index1_pres-99%2Aenhanced-346
+  expires: 2025-08-20T18:22:25.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://watch.graph.api.espn.com/api?apiKey=d15c5790-7cb0-4fe1-8782-25f4698d0739&query=%7B%20VOD(id%3A%2245969318%22%2CcountryCode%3A%22GB%22%2ClanguageCode%3A%22en%22%2CdeviceType%3ASETTOP%2Ctz%3A%22Z%22)%20%7Bid%20name%20description%20authTypes%20language%20subtype%20duration%20originalPublishDate%20expirationDate%20requiresLinearPlayback%20allowStartOver%20lastModifiedDate%20source%20%7B%20url%20authorizationType%20authorizationUrl%20%7D%20image%20%7B%20url%20%7D%20tracking%20%7B%20name%20sportName%20leagueName%20%7D%20coverageType%20prerollSource%3Asource(variant%3APREROLL)%20%7B%20url%20authorizationType%20%7D%20ad%20%7B%20sport%20bundle%20testGroup%20%7D%20links%20%7B%20web%20%7D%20cerebroId%20syndicatable%20pccId%20%7D%20%7D&features=pbov7
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://watch.graph.api.espn.com/api?apiKey=d15c5790-7cb0-4fe1-8782-25f4698d0739&query=%7B%20VOD(id%3A%2245969318%22%2CcountryCode%3A%22GB%22%2ClanguageCode%3A%22en%22%2CdeviceType%3ASETTOP%2Ctz%3A%22Z%22)%20%7Bid%20name%20description%20authTypes%20language%20subtype%20duration%20originalPublishDate%20expirationDate%20requiresLinearPlayback%20allowStartOver%20lastModifiedDate%20source%20%7B%20url%20authorizationType%20authorizationUrl%20%7D%20image%20%7B%20url%20%7D%20tracking%20%7B%20name%20sportName%20leagueName%20%7D%20coverageType%20prerollSource%3Asource(variant%3APREROLL)%20%7B%20url%20authorizationType%20%7D%20ad%20%7B%20sport%20bundle%20testGroup%20%7D%20links%20%7B%20web%20%7D%20cerebroId%20syndicatable%20pccId%20%7D%20%7D&features=pbov7
+    type: Cookie.HTTP
+    location: https://www.espn.co.uk/video/clip/_/id/45969318
+  expiresDays: 0.17
+  session: false
+  firstPartyStorage: false
+- name: SWID
+  value: C31D3385-FC0F-4EBD-CE15-00A934777CA3
+  domain: espn.co.uk
+  path: /
+  expires: 1790259743.239
+  size: 40
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:22:23.239Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: https://www.espn.co.uk/video/clip/_/id/45969318
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.espn.co.uk/video/clip/_/id/45969318
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: OptanonConsent
+  value: >-
+    isGpcEnabled=0&datestamp=Wed+Aug+20+2025+15%3A22%3A25+GMT%2B0100+(British+Summer+Time)&version=202407.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=b1224f77-bc30-4813-8ca0-621ce6588e99&interactionCount=0&isAnonUser=1&landingPath=https%3A%2F%2Fwww.espn.co.uk%2Fvideo%2Fclip%2F_%2Fid%2F45969318&groups=C0001%3A1%2CC0002%3A0%2CC0003%3A0%2CC0004%3A0%2CV2STACK1%3A0%2CV2STACK42%3A0%2CBG397%3A1
+  domain: espn.co.uk
+  path: /
+  expires: 1787235745
+  size: 412
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:22:25.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 22264
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202407.2.0/otBannerSdk.js
+        functionName: Ot.setCookie
+        source: '    at Ot.setCookie (https://cdn.cookielaw.org/scripttemplates/202407.2.0/otBannerSdk.js:7:22264)'
+      - columnNumber: 20560
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202407.2.0/otBannerSdk.js
+        functionName: Ot.writeCookieParam
+        source: '    at Ot.writeCookieParam (https://cdn.cookielaw.org/scripttemplates/202407.2.0/otBannerSdk.js:7:20560)'
+    type: Cookie.JS
+    location: https://www.espn.co.uk/video/clip/_/id/45969318
+  firstPartyStorage: false
+- name: s_ensNR
+  value: 1755699743663-New
+  domain: www.espn.co.uk
+  path: /
+  expires: 1758295343
+  size: 24
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:22:23.000Z
+  expiresDays: 30.04
+  log:
+    stack:
+      - columnNumber: 414
+        lineNumber: 1141
+        fileName: https://dcf.espn.com/TWDC-DTCI/prod/Bootstrap.js
+        functionName: _public.set
+        source: '    at _public.set (https://dcf.espn.com/TWDC-DTCI/prod/Bootstrap.js:1141:414)'
+      - columnNumber: 276
+        lineNumber: 1176
+        fileName: https://dcf.espn.com/TWDC-DTCI/prod/Bootstrap.js
+        functionName: Bootstrapper.newRepeat
+        source: '    at Bootstrapper.newRepeat (https://dcf.espn.com/TWDC-DTCI/prod/Bootstrap.js:1176:276)'
+    type: Cookie.JS
+    location: https://www.espn.co.uk/video/clip/_/id/45969318
+  firstPartyStorage: false
+- name: __fitt-sess-device.prod
+  value: 1e11800f-5cfd-40be-aa89-385f30a6fc0b
+  domain: www.espn.co.uk
+  path: /
+  expires: 1758291745
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T14:22:25.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 1760398
+        lineNumber: 1
+        fileName: >-
+          https://cdn1.espn.net/fitt/b63ddf1dfa77-release-08-06-2025.2.0.3042/client/espnfitt/2842-9c972ec9.js
+        functionName: c
+        source: '    at c (https://cdn1.espn.net/fitt/b63ddf1dfa77-release-08-06-2025.2.0.3042/client/espnfitt/2842-9c972ec9.js:1:1760398)'
+      - columnNumber: 1760479
+        lineNumber: 1
+        fileName: >-
+          https://cdn1.espn.net/fitt/b63ddf1dfa77-release-08-06-2025.2.0.3042/client/espnfitt/2842-9c972ec9.js
+        functionName: d
+        source: '    at d (https://cdn1.espn.net/fitt/b63ddf1dfa77-release-08-06-2025.2.0.3042/client/espnfitt/2842-9c972ec9.js:1:1760479)'
+    type: Cookie.JS
+    location: https://www.espn.co.uk/video/clip/_/id/45969318
+  firstPartyStorage: false
+- name: dtcAuth
+  value: ''
+  domain: espn.co.uk
+  path: /
+  expires: 1756909345.7578
+  size: 7
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-03T14:22:25.757Z
+  expiresDays: 14
+  firstPartyStorage: false
+- name: region
+  value: emea
+  domain: www.espn.co.uk
+  path: /
+  expires: 1756304543.238907
+  size: 10
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T14:22:23.238Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: https://www.espn.co.uk/video/clip/_/id/45969318
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.espn.co.uk/video/clip/_/id/45969318
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: edition-view
+  value: espn-en-uk
+  domain: www.espn.co.uk
+  path: /
+  expires: 1756304543.238859
+  size: 22
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T14:22:23.238Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: https://www.espn.co.uk/video/clip/_/id/45969318
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.espn.co.uk/video/clip/_/id/45969318
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: connectionspeed
+  value: full
+  domain: www.espn.co.uk
+  path: /
+  expires: 1756304543.238802
+  size: 19
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T14:22:23.238Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: https://www.espn.co.uk/video/clip/_/id/45969318
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.espn.co.uk/video/clip/_/id/45969318
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: edition
+  value: espn-en-uk
+  domain: www.espn.co.uk
+  path: /
+  expires: 1756304543.238371
+  size: 17
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T14:22:23.238Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: https://www.espn.co.uk/video/clip/_/id/45969318
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.espn.co.uk/video/clip/_/id/45969318
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: country
+  value: uk
+  domain: www.espn.co.uk
+  path: /
+  expires: 1755786144.729701
+  size: 9
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:22:24.729Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 1653629
+        lineNumber: 1
+        fileName: >-
+          https://cdn1.espn.net/fitt/b63ddf1dfa77-release-08-06-2025.2.0.3042/client/espnfitt/2842-9c972ec9.js
+        functionName: e.value
+        source: '    at e.value (https://cdn1.espn.net/fitt/b63ddf1dfa77-release-08-06-2025.2.0.3042/client/espnfitt/2842-9c972ec9.js:1:1653629)'
+      - columnNumber: 657505
+        lineNumber: 1
+        fileName: >-
+          https://cdn1.espn.net/fitt/b63ddf1dfa77-release-08-06-2025.2.0.3042/client/espnfitt/2842-9c972ec9.js
+        source: '    at https://cdn1.espn.net/fitt/b63ddf1dfa77-release-08-06-2025.2.0.3042/client/espnfitt/2842-9c972ec9.js:1:657505'
+    type: Cookie.JS
+    location: https://www.espn.co.uk/video/clip/_/id/45969318
+  firstPartyStorage: false
+- name: userab_1
+  value: >-
+    ebcc1f79d8f34cfe90d03d7a21f47ba7~ad_espn-403%2Atest-a-1674%2Cespn_app_homefeed_31_app-389%2Ahfa-a-1625%2Cespn_my_news_design_a-87%2Amy_news_variation1-308%2Cespn_onefeed_my_news-406%2Aplethora-a-1691%2Cespn_watch_for_you-409%2Awatch-fy-a-1711%2Cespn_watch_for_you_web-392%2Awatch-fy-a-1642%2Cespn_watch_rfy_latest-410%2Awatch-fy-a-1716%2Cexm_test-379%2Avariant_a3_new-1572%2Cweb_index1_hlstack-117%2Agolf_stackb-414%2Cweb_index1_pres-99%2Aenhanced-346
+  domain: www.espn.co.uk
+  path: /
+  expires: 1755714143.239067
+  size: 459
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T18:22:23.239Z
+  expiresDays: 0.17
+  log:
+    stack:
+      - fileName: https://www.espn.co.uk/video/clip/_/id/45969318
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.espn.co.uk/video/clip/_/id/45969318
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: block.check
+  value: true%7Ctrue
+  domain: espn.co.uk
+  path: /
+  expires: 1755703344.481976
+  size: 22
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:22:24.481Z
+  expiresDays: 0.04
+  log:
+    stack:
+      - columnNumber: 1653629
+        lineNumber: 1
+        fileName: >-
+          https://cdn1.espn.net/fitt/b63ddf1dfa77-release-08-06-2025.2.0.3042/client/espnfitt/2842-9c972ec9.js
+        functionName: e.value
+        source: '    at e.value (https://cdn1.espn.net/fitt/b63ddf1dfa77-release-08-06-2025.2.0.3042/client/espnfitt/2842-9c972ec9.js:1:1653629)'
+      - columnNumber: 819840
+        lineNumber: 1
+        fileName: >-
+          https://cdn1.espn.net/fitt/b63ddf1dfa77-release-08-06-2025.2.0.3042/client/espnfitt/2842-9c972ec9.js
+        functionName: setBlockCheckCookie
+        source: '    at setBlockCheckCookie (https://cdn1.espn.net/fitt/b63ddf1dfa77-release-08-06-2025.2.0.3042/client/espnfitt/2842-9c972ec9.js:1:819840)'
+    type: Cookie.JS
+    location: https://www.espn.co.uk/video/clip/_/id/45969318
+  firstPartyStorage: false
+- name: s_ensNonIab
+  value: 'false'
+  domain: www.espn.co.uk
+  path: /video/clip/_/id
+  expires: -1
+  size: 16
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 82
+        lineNumber: 179
+        fileName: https://dcf.espn.com/TWDC-DTCI/prod/Bootstrap.js
+        functionName: window.checkIntegrationReady
+        source: '    at window.checkIntegrationReady (https://dcf.espn.com/TWDC-DTCI/prod/Bootstrap.js:179:82)'
+      - columnNumber: 89
+        lineNumber: 8
+        fileName: https://www.espn.co.uk/video/clip/_/id/45969318
+        functionName: HTMLScriptElement.onload
+        source: '    at HTMLScriptElement.onload (https://www.espn.co.uk/video/clip/_/id/45969318:8:89)'
+    type: Cookie.JS
+    location: https://www.espn.co.uk/video/clip/_/id/45969318
+  firstPartyStorage: false
+- name: _dcf
+  value: '0'
+  domain: www.espn.co.uk
+  path: /
+  expires: -1
+  size: 5
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 264
+        lineNumber: 1095
+        fileName: https://dcf.espn.com/TWDC-DTCI/prod/Bootstrap.js
+        functionName: updateCookies
+        source: '    at updateCookies (https://dcf.espn.com/TWDC-DTCI/prod/Bootstrap.js:1095:264)'
+      - columnNumber: 277
+        lineNumber: 1098
+        fileName: https://dcf.espn.com/TWDC-DTCI/prod/Bootstrap.js
+        functionName: e.Rule.code
+        source: '    at e.Rule.code (https://dcf.espn.com/TWDC-DTCI/prod/Bootstrap.js:1098:277)'
+    type: Cookie.JS
+    location: https://www.espn.co.uk/video/clip/_/id/45969318
+  firstPartyStorage: false
+- name: s_ensCDS
+  value: '0'
+  domain: www.espn.co.uk
+  path: /
+  expires: -1
+  size: 9
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 473
+        lineNumber: 1090
+        fileName: https://dcf.espn.com/TWDC-DTCI/prod/Bootstrap.js
+        functionName: e.Rule.code
+        source: '    at e.Rule.code (https://dcf.espn.com/TWDC-DTCI/prod/Bootstrap.js:1090:473)'
+      - columnNumber: 357
+        lineNumber: 17
+        fileName: https://dcf.espn.com/TWDC-DTCI/prod/Bootstrap.js
+        functionName: e.Rule.execute
+        source: '    at e.Rule.execute (https://dcf.espn.com/TWDC-DTCI/prod/Bootstrap.js:17:357)'
+    type: Cookie.JS
+    location: https://www.espn.co.uk/video/clip/_/id/45969318
+  firstPartyStorage: false
+- name: s_ensRegion
+  value: gdpr
+  domain: www.espn.co.uk
+  path: /
+  expires: -1
+  size: 15
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 343
+        lineNumber: 1095
+        fileName: https://dcf.espn.com/TWDC-DTCI/prod/Bootstrap.js
+        functionName: updateCookies
+        source: '    at updateCookies (https://dcf.espn.com/TWDC-DTCI/prod/Bootstrap.js:1095:343)'
+      - columnNumber: 277
+        lineNumber: 1098
+        fileName: https://dcf.espn.com/TWDC-DTCI/prod/Bootstrap.js
+        functionName: e.Rule.code
+        source: '    at e.Rule.code (https://dcf.espn.com/TWDC-DTCI/prod/Bootstrap.js:1098:277)'
+    type: Cookie.JS
+    location: https://www.espn.co.uk/video/clip/_/id/45969318
+  firstPartyStorage: false
+- name: userZip
+  value: cv2%203an
+  domain: espn.co.uk
+  path: /
+  expires: -1
+  size: 16
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 1653629
+        lineNumber: 1
+        fileName: >-
+          https://cdn1.espn.net/fitt/b63ddf1dfa77-release-08-06-2025.2.0.3042/client/espnfitt/2842-9c972ec9.js
+        functionName: e.value
+        source: '    at e.value (https://cdn1.espn.net/fitt/b63ddf1dfa77-release-08-06-2025.2.0.3042/client/espnfitt/2842-9c972ec9.js:1:1653629)'
+      - columnNumber: 820742
+        lineNumber: 1
+        fileName: >-
+          https://cdn1.espn.net/fitt/b63ddf1dfa77-release-08-06-2025.2.0.3042/client/espnfitt/2842-9c972ec9.js
+        functionName: Object.setUserZipCookie
+        source: '    at Object.setUserZipCookie (https://cdn1.espn.net/fitt/b63ddf1dfa77-release-08-06-2025.2.0.3042/client/espnfitt/2842-9c972ec9.js:1:820742)'
+    type: Cookie.JS
+    location: https://www.espn.co.uk/video/clip/_/id/45969318
+  firstPartyStorage: false
+- name: country
+  value: uk
+  domain: espn.co.uk
+  path: /
+  expires: -1
+  size: 9
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 1653629
+        lineNumber: 1
+        fileName: >-
+          https://cdn1.espn.net/fitt/b63ddf1dfa77-release-08-06-2025.2.0.3042/client/espnfitt/2842-9c972ec9.js
+        functionName: e.value
+        source: '    at e.value (https://cdn1.espn.net/fitt/b63ddf1dfa77-release-08-06-2025.2.0.3042/client/espnfitt/2842-9c972ec9.js:1:1653629)'
+      - columnNumber: 820059
+        lineNumber: 1
+        fileName: >-
+          https://cdn1.espn.net/fitt/b63ddf1dfa77-release-08-06-2025.2.0.3042/client/espnfitt/2842-9c972ec9.js
+        functionName: Object.setCountryCookie
+        source: '    at Object.setCountryCookie (https://cdn1.espn.net/fitt/b63ddf1dfa77-release-08-06-2025.2.0.3042/client/espnfitt/2842-9c972ec9.js:1:820059)'
+    type: Cookie.JS
+    location: https://www.espn.co.uk/video/clip/_/id/45969318
+  firstPartyStorage: false
+- name: hashedIp
+  value: 56066ef1b4cc226f0b6cf7dd7816b2ad7406be77955327ec2dc1aa9a5dd9322d
+  domain: espn.co.uk
+  path: /
+  expires: -1
+  size: 72
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 1653629
+        lineNumber: 1
+        fileName: >-
+          https://cdn1.espn.net/fitt/b63ddf1dfa77-release-08-06-2025.2.0.3042/client/espnfitt/2842-9c972ec9.js
+        functionName: e.value
+        source: '    at e.value (https://cdn1.espn.net/fitt/b63ddf1dfa77-release-08-06-2025.2.0.3042/client/espnfitt/2842-9c972ec9.js:1:1653629)'
+      - columnNumber: 820186
+        lineNumber: 1
+        fileName: >-
+          https://cdn1.espn.net/fitt/b63ddf1dfa77-release-08-06-2025.2.0.3042/client/espnfitt/2842-9c972ec9.js
+        functionName: Object.setHashedIp
+        source: '    at Object.setHashedIp (https://cdn1.espn.net/fitt/b63ddf1dfa77-release-08-06-2025.2.0.3042/client/espnfitt/2842-9c972ec9.js:1:820186)'
+    type: Cookie.JS
+    location: https://www.espn.co.uk/video/clip/_/id/45969318
+  firstPartyStorage: false

@@ -1,0 +1,355 @@
+- name: DotMetrics.DeviceKey
+  domain: dotmetrics.net
+  path: /
+  value: DeviceID=
+  expires: 2026-08-20T14:13:38.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://uk-script.dotmetrics.net/SiteEvent.dotmetrics?r=1755699219438&v=eyJpZCI6MTE4MzEsImZsIjp0cnVlLCJkb20iOiJ3d3cuYmJjLmNvLnVrIiwibHNvIjpudWxsLCJ1cmwiOiJodHRwczovL3d3dy5iYmMuY28udWsvcHJvZ3JhbW1lcy9wMGN3Y2ZiOCIsInJ1cmwiOiIiLCJlY2lkIjoiMDlhY2JkNGQtZjc3OC00ZGQ5LWE0MWItZDMyYjE3NDg1MWQwIiwiZGMiOiI0ZjAzNTY4OS0zZWFhLTQwYTYtYWE5My1lYjg5NzIxNmEwZDkiLCJ2ZXIiOjM0NSwiZGZwaCI6IiIsInR6T2Zmc2V0IjotNjAsIm9zcyI6dHJ1ZSwib3NlcyI6dHJ1ZX0%3D
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://uk-script.dotmetrics.net/SiteEvent.dotmetrics?r=1755699219438&v=eyJpZCI6MTE4MzEsImZsIjp0cnVlLCJkb20iOiJ3d3cuYmJjLmNvLnVrIiwibHNvIjpudWxsLCJ1cmwiOiJodHRwczovL3d3dy5iYmMuY28udWsvcHJvZ3JhbW1lcy9wMGN3Y2ZiOCIsInJ1cmwiOiIiLCJlY2lkIjoiMDlhY2JkNGQtZjc3OC00ZGQ5LWE0MWItZDMyYjE3NDg1MWQwIiwiZGMiOiI0ZjAzNTY4OS0zZWFhLTQwYTYtYWE5My1lYjg5NzIxNmEwZDkiLCJ2ZXIiOjM0NSwiZGZwaCI6IiIsInR6T2Zmc2V0IjotNjAsIm9zcyI6dHJ1ZSwib3NlcyI6dHJ1ZX0%3D
+    type: Cookie.HTTP
+    location: https://www.bbc.co.uk/programmes/p0cwcfb8
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: DotMetrics.UniqueUserIdentityCookie
+  domain: dotmetrics.net
+  path: /
+  value: >-
+    UserID=5ae5d324-4a81-40ca-8521-ae3f689470f6&Created=08/20/2025
+    14:13:38&UserMode=0&guid=c59f897f-2ddf-4046-b8e3-1c624638aed9&ver=1
+  expires: 2026-08-20T14:13:38.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://uk-script.dotmetrics.net/SiteEvent.dotmetrics?r=1755699219438&v=eyJpZCI6MTE4MzEsImZsIjp0cnVlLCJkb20iOiJ3d3cuYmJjLmNvLnVrIiwibHNvIjpudWxsLCJ1cmwiOiJodHRwczovL3d3dy5iYmMuY28udWsvcHJvZ3JhbW1lcy9wMGN3Y2ZiOCIsInJ1cmwiOiIiLCJlY2lkIjoiMDlhY2JkNGQtZjc3OC00ZGQ5LWE0MWItZDMyYjE3NDg1MWQwIiwiZGMiOiI0ZjAzNTY4OS0zZWFhLTQwYTYtYWE5My1lYjg5NzIxNmEwZDkiLCJ2ZXIiOjM0NSwiZGZwaCI6IiIsInR6T2Zmc2V0IjotNjAsIm9zcyI6dHJ1ZSwib3NlcyI6dHJ1ZX0%3D
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://uk-script.dotmetrics.net/SiteEvent.dotmetrics?r=1755699219438&v=eyJpZCI6MTE4MzEsImZsIjp0cnVlLCJkb20iOiJ3d3cuYmJjLmNvLnVrIiwibHNvIjpudWxsLCJ1cmwiOiJodHRwczovL3d3dy5iYmMuY28udWsvcHJvZ3JhbW1lcy9wMGN3Y2ZiOCIsInJ1cmwiOiIiLCJlY2lkIjoiMDlhY2JkNGQtZjc3OC00ZGQ5LWE0MWItZDMyYjE3NDg1MWQwIiwiZGMiOiI0ZjAzNTY4OS0zZWFhLTQwYTYtYWE5My1lYjg5NzIxNmEwZDkiLCJ2ZXIiOjM0NSwiZGZwaCI6IiIsInR6T2Zmc2V0IjotNjAsIm9zcyI6dHJ1ZSwib3NlcyI6dHJ1ZX0%3D
+    type: Cookie.HTTP
+    location: https://www.bbc.co.uk/programmes/p0cwcfb8
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: DotMetricsTimeOnPage
+  domain: www.bbc.co.uk
+  path: /
+  value: 'null'
+  expires: 2025-08-20T14:13:40.000Z
+  log:
+    stack:
+      - columnNumber: 14581
+        lineNumber: 1
+        fileName: https://uk-script.dotmetrics.net/Scripts/script.js?v=345
+        functionName: w
+        source: '    at w (https://uk-script.dotmetrics.net/Scripts/script.js?v=345:1:14581)'
+      - columnNumber: 62852
+        lineNumber: 1
+        fileName: https://uk-script.dotmetrics.net/Scripts/script.js?v=345
+        source: '    at https://uk-script.dotmetrics.net/Scripts/script.js?v=345:1:62852'
+    type: Cookie.JS
+    location: https://www.bbc.co.uk/programmes/p0cwcfb8
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: atuserid
+  value: >-
+    %7B%22name%22%3A%22atuserid%22%2C%22val%22%3A%225a69fab9-bac9-46c2-86ff-88ad8df0616a%22%2C%22options%22%3A%7B%22end%22%3A%222026-09-21T14%3A13%3A39.215Z%22%2C%22path%22%3A%22%2F%22%7D%7D
+  domain: bbc.co.uk
+  path: /
+  expires: 1790000019
+  size: 194
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-21T14:13:39.000Z
+  expiresDays: 397
+  log:
+    stack:
+      - columnNumber: 42930
+        lineNumber: 2
+        fileName: >-
+          https://mybbc-analytics.files.bbci.co.uk/echo-client-js/echo-13.1.0.min.js
+        functionName: r.setData
+        source: '    at r.setData (https://mybbc-analytics.files.bbci.co.uk/echo-client-js/echo-13.1.0.min.js:2:42930)'
+      - columnNumber: 43139
+        lineNumber: 2
+        fileName: >-
+          https://mybbc-analytics.files.bbci.co.uk/echo-client-js/echo-13.1.0.min.js
+        functionName: u
+        source: '    at u (https://mybbc-analytics.files.bbci.co.uk/echo-client-js/echo-13.1.0.min.js:2:43139)'
+    type: Cookie.JS
+    location: https://www.bbc.co.uk/programmes/p0cwcfb8
+  firstPartyStorage: false
+- name: ckns_policy_exp
+  value: '1787235218837'
+  domain: bbc.co.uk
+  path: /
+  expires: 1789913618
+  size: 28
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-20T14:13:38.000Z
+  expiresDays: 396
+  log:
+    stack:
+      - columnNumber: 7112
+        lineNumber: 1
+        fileName: >-
+          https://static.files.bbci.co.uk/cookies/89084ad19f882cc639ab585219943122/cookie-banner/cookie-banners.bundle.js
+        functionName: a
+        source: '    at a (https://static.files.bbci.co.uk/cookies/89084ad19f882cc639ab585219943122/cookie-banner/cookie-banners.bundle.js:1:7112)'
+      - columnNumber: 9761
+        lineNumber: 1
+        fileName: >-
+          https://static.files.bbci.co.uk/cookies/89084ad19f882cc639ab585219943122/cookie-banner/cookie-banners.bundle.js
+        functionName: 'y'
+        source: '    at y (https://static.files.bbci.co.uk/cookies/89084ad19f882cc639ab585219943122/cookie-banner/cookie-banners.bundle.js:1:9761)'
+    type: Cookie.JS
+    location: https://www.bbc.co.uk/programmes/p0cwcfb8
+  firstPartyStorage: false
+- name: DotMetrics.DomainCookie
+  value: '{"dc":"4f035689-3eaa-40a6-aa93-eb897216a0d9","ts":1755699219124}'
+  domain: www.bbc.co.uk
+  path: /
+  expires: 1787235219
+  size: 87
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:13:39.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 25
+        lineNumber: 240
+        fileName: >-
+          https://uk-script.dotmetrics.net/door.js?d=www.bbc.co.uk&t=programmesps
+        functionName: updateDomainCookie
+        source: '    at updateDomainCookie (https://uk-script.dotmetrics.net/door.js?d=www.bbc.co.uk&t=programmesps:240:25)'
+      - columnNumber: 9
+        lineNumber: 224
+        fileName: >-
+          https://uk-script.dotmetrics.net/door.js?d=www.bbc.co.uk&t=programmesps
+        functionName: getDomainCookie
+        source: '    at getDomainCookie (https://uk-script.dotmetrics.net/door.js?d=www.bbc.co.uk&t=programmesps:224:9)'
+    type: Cookie.JS
+    location: https://www.bbc.co.uk/programmes/p0cwcfb8
+  firstPartyStorage: false
+- name: ckns_explicit
+  value: '0'
+  domain: bbc.co.uk
+  path: /
+  expires: 1787235218
+  size: 14
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:13:38.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 7112
+        lineNumber: 1
+        fileName: >-
+          https://static.files.bbci.co.uk/cookies/89084ad19f882cc639ab585219943122/cookie-banner/cookie-banners.bundle.js
+        functionName: a
+        source: '    at a (https://static.files.bbci.co.uk/cookies/89084ad19f882cc639ab585219943122/cookie-banner/cookie-banners.bundle.js:1:7112)'
+      - columnNumber: 10095
+        lineNumber: 1
+        fileName: >-
+          https://static.files.bbci.co.uk/cookies/89084ad19f882cc639ab585219943122/cookie-banner/cookie-banners.bundle.js
+        source: '    at https://static.files.bbci.co.uk/cookies/89084ad19f882cc639ab585219943122/cookie-banner/cookie-banners.bundle.js:1:10095'
+    type: Cookie.JS
+    location: https://www.bbc.co.uk/programmes/p0cwcfb8
+  firstPartyStorage: false
+- name: ckns_policy
+  value: '000'
+  domain: bbc.co.uk
+  path: /
+  expires: 1787235218
+  size: 14
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:13:38.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 7112
+        lineNumber: 1
+        fileName: >-
+          https://static.files.bbci.co.uk/cookies/89084ad19f882cc639ab585219943122/cookie-banner/cookie-banners.bundle.js
+        functionName: a
+        source: '    at a (https://static.files.bbci.co.uk/cookies/89084ad19f882cc639ab585219943122/cookie-banner/cookie-banners.bundle.js:1:7112)'
+      - columnNumber: 9604
+        lineNumber: 1
+        fileName: >-
+          https://static.files.bbci.co.uk/cookies/89084ad19f882cc639ab585219943122/cookie-banner/cookie-banners.bundle.js
+        functionName: 'y'
+        source: '    at y (https://static.files.bbci.co.uk/cookies/89084ad19f882cc639ab585219943122/cookie-banner/cookie-banners.bundle.js:1:9604)'
+    type: Cookie.JS
+    location: https://www.bbc.co.uk/programmes/p0cwcfb8
+  firstPartyStorage: false
+- name: ckns_privacy
+  value: july2019
+  domain: bbc.co.uk
+  path: /
+  expires: 1787235218
+  size: 20
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:13:38.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 7112
+        lineNumber: 1
+        fileName: >-
+          https://static.files.bbci.co.uk/cookies/89084ad19f882cc639ab585219943122/cookie-banner/cookie-banners.bundle.js
+        functionName: a
+        source: '    at a (https://static.files.bbci.co.uk/cookies/89084ad19f882cc639ab585219943122/cookie-banner/cookie-banners.bundle.js:1:7112)'
+      - columnNumber: 10321
+        lineNumber: 1
+        fileName: >-
+          https://static.files.bbci.co.uk/cookies/89084ad19f882cc639ab585219943122/cookie-banner/cookie-banners.bundle.js
+        source: '    at https://static.files.bbci.co.uk/cookies/89084ad19f882cc639ab585219943122/cookie-banner/cookie-banners.bundle.js:1:10321'
+    type: Cookie.JS
+    location: https://www.bbc.co.uk/programmes/p0cwcfb8
+  firstPartyStorage: false
+- name: ckns_nav_promofail
+  domain: www.bbc.co.uk
+  path: /programmes
+  value: removed
+  expires: 1970-01-01T00:00:00.000Z
+  log:
+    stack:
+      - columnNumber: 2541
+        lineNumber: 2
+        fileName: >-
+          https://nav.files.bbci.co.uk/navpromo/eb01711442de987f6fd404e559947f63/js/388.footerpromo.js
+        source: '    at https://nav.files.bbci.co.uk/navpromo/eb01711442de987f6fd404e559947f63/js/388.footerpromo.js:2:2541'
+      - columnNumber: 2902
+        lineNumber: 2
+        fileName: >-
+          https://nav.files.bbci.co.uk/navpromo/eb01711442de987f6fd404e559947f63/js/388.footerpromo.js
+        functionName: Object.del
+        source: '    at Object.del (https://nav.files.bbci.co.uk/navpromo/eb01711442de987f6fd404e559947f63/js/388.footerpromo.js:2:2902)'
+    type: Cookie.JS
+    location: https://www.bbc.co.uk/programmes/p0cwcfb8
+  expiresDays: -20320.59
+  session: false
+  firstPartyStorage: false
+- name: DM_SitId1383
+  value: '1'
+  domain: www.bbc.co.uk
+  path: /
+  expires: -1
+  size: 13
+  httpOnly: false
+  secure: true
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 14581
+        lineNumber: 1
+        fileName: https://uk-script.dotmetrics.net/Scripts/script.js?v=345
+        functionName: w
+        source: '    at w (https://uk-script.dotmetrics.net/Scripts/script.js?v=345:1:14581)'
+      - columnNumber: 51382
+        lineNumber: 1
+        fileName: https://uk-script.dotmetrics.net/Scripts/script.js?v=345
+        functionName: Object.createStartData
+        source: '    at Object.createStartData (https://uk-script.dotmetrics.net/Scripts/script.js?v=345:1:51382)'
+    type: Cookie.JS
+    location: https://www.bbc.co.uk/programmes/p0cwcfb8
+  firstPartyStorage: false
+- name: DM_SitId1383SecId11831
+  value: '1'
+  domain: www.bbc.co.uk
+  path: /
+  expires: -1
+  size: 23
+  httpOnly: false
+  secure: true
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 14581
+        lineNumber: 1
+        fileName: https://uk-script.dotmetrics.net/Scripts/script.js?v=345
+        functionName: w
+        source: '    at w (https://uk-script.dotmetrics.net/Scripts/script.js?v=345:1:14581)'
+      - columnNumber: 51438
+        lineNumber: 1
+        fileName: https://uk-script.dotmetrics.net/Scripts/script.js?v=345
+        functionName: Object.createStartData
+        source: '    at Object.createStartData (https://uk-script.dotmetrics.net/Scripts/script.js?v=345:1:51438)'
+    type: Cookie.JS
+    location: https://www.bbc.co.uk/programmes/p0cwcfb8
+  firstPartyStorage: false
+- name: cookietest
+  domain: www.bbc.co.uk
+  path: /programmes
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 16860
+        lineNumber: 2
+        fileName: >-
+          https://static.files.bbci.co.uk/cookies/89084ad19f882cc639ab585219943122/cookie-banner/cookie-library.bundle.js
+        functionName: n.cookiesEnabled
+        source: '    at n.cookiesEnabled (https://static.files.bbci.co.uk/cookies/89084ad19f882cc639ab585219943122/cookie-banner/cookie-library.bundle.js:2:16860)'
+      - columnNumber: 255
+        lineNumber: 1
+        fileName: >-
+          https://programmes.files.bbci.co.uk/programmes-frontend/js/smp/smp.b7f0d4be.js
+        functionName: Object.persist
+        source: '    at Object.persist (https://programmes.files.bbci.co.uk/programmes-frontend/js/smp/smp.b7f0d4be.js:1:255)'
+    type: Cookie.JS
+    location: https://www.bbc.co.uk/programmes/p0cwcfb8
+  session: true
+  firstPartyStorage: false

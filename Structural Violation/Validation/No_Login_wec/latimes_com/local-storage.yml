@@ -1,0 +1,13 @@
+https://www.latimes.com:
+  CALTIMES_ENSIGHTEN_PRIVACY_TLD-www.latimes.com:
+    value: latimes.com
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 378
+          lineNumber: 256
+          fileName: >-
+            https://activate.platform.californiatimes.com/caltimes/latimes/Bootstrap.js
+          source: '    at https://activate.platform.californiatimes.com/caltimes/latimes/Bootstrap.js:256:378'
+      type: Storage.LocalStorage
+      location: https://www.latimes.com/00000198-9c22-d60b-a1db-9c6aee680000-123

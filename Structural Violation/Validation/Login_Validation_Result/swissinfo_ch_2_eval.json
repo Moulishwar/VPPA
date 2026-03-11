@@ -1,0 +1,147 @@
+{
+  "url": "https://www.swissinfo.ch/eng/climate-solutions/stabilising-permafrost-in-the-swiss-alps/89616382",
+  "site_name": "swissinfo_ch_2",
+  "analysis_timestamp": "2025-08-20T16:24:28.390087",
+  "tracking_domains": {
+    "detected_domains": 13,
+    "wec_domains": 16,
+    "overlap": 8,
+    "detected_unique": 5,
+    "wec_unique": 8,
+    "overlap_rate": 38.095238095238095,
+    "detected_overlap": 61.53846153846154,
+    "wec_overlap": 50.0,
+    "coverage_score": 38.46153846153847,
+    "missing_rate": 50.0,
+    "overlap_domains": [
+      "script.hotjar.com",
+      "stats.g.doubleclick.net",
+      "region1.analytics.google.com",
+      "survey.survicate.com",
+      "static.chartbeat.com",
+      "ping.chartbeat.net",
+      "www.googletagmanager.com",
+      "static.hotjar.com"
+    ],
+    "detected_unique_domains": [
+      "fonts.gstatic.com",
+      "sb.scorecardresearch.com",
+      "fonts.googleapis.com",
+      "www.google.co.uk",
+      "cdn.jsdelivr.net"
+    ],
+    "wec_unique_domains": [
+      "v1.api.service.cmp.usercentrics.eu",
+      "api.datahub-srgssr.ch",
+      "app.usercentrics.eu",
+      "consent-api.service.consent.usercentrics.eu",
+      "monitoring.pillarbox.ch",
+      "uct.service.usercentrics.eu",
+      "privacy-proxy.usercentrics.eu",
+      "web.cmp.usercentrics.eu"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 18,
+    "wec_cookies": 23,
+    "overlap": 18,
+    "detected_unique": 0,
+    "wec_unique": 5,
+    "overlap_rate": 78.26086956521739,
+    "detected_overlap": 100.0,
+    "wec_overlap": 78.26086956521739,
+    "coverage_score": 0.0,
+    "missing_rate": 21.73913043478261,
+    "overlap_cookies": [
+      "cs_fpid",
+      "_cb_svref",
+      "wt_rla",
+      "_hjTLDTest",
+      "_v__chartbeat3",
+      "_cb",
+      "_ga",
+      "undefined",
+      "_cbt",
+      "advanced_ads_visitor",
+      "_hjSession_2771467",
+      "_ga_LHZLTNFJ0B",
+      "srf:analytics:uuid",
+      "advanced_ads_page_impressions",
+      "tc_test_cookie",
+      "_hjSessionUser_2771467",
+      "vip-go-seg",
+      "_chartbeat2"
+    ],
+    "detected_unique_cookies": [],
+    "wec_unique_cookies": [
+      "_pc_c",
+      "_chartbeat4",
+      "wteid_292330999892453",
+      "_v__cb_cp",
+      "wtsid_292330999892453"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 19,
+    "wec_storage": 16,
+    "overlap": 15,
+    "detected_unique": 4,
+    "wec_unique": 1,
+    "overlap_rate": 75.0,
+    "detected_overlap": 78.94736842105263,
+    "wec_overlap": 93.75,
+    "coverage_score": 21.052631578947366,
+    "missing_rate": 6.25,
+    "overlap_storage": [
+      "survi::b601b1528c6e781d400658696eb40d49::allvisitor",
+      "survi::b601b1528c6e781d400658696eb40d49::singleTabId:undefined",
+      "_v__chartbeat3",
+      "_cb_svref",
+      "_v__chartbeat3_expires",
+      "_cb",
+      "_cb_expires",
+      "_cb_svref_expires",
+      "_chartbeat2",
+      "ucData",
+      "survi::b601b1528c6e781d400658696eb40d49::statusrequestHandler",
+      "srf:analytics:uuid",
+      "ucString",
+      "pillarbox_device_id",
+      "_chartbeat2_expires"
+    ],
+    "detected_unique_storage": [
+      "_hjLocalStorageTest",
+      "__probe__",
+      "__sandbox_test__",
+      "_cb_ls_test"
+    ],
+    "wec_unique_storage": [
+      "undefined"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 121,
+      "earliest_timestamp": 1755535522943,
+      "latest_timestamp": 1755535637184
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 61.53846153846154,
+    "tracking_coverage": 38.46153846153847,
+    "tracking_missing": 50.0,
+    "cookie_overlap": 100.0,
+    "cookie_coverage": 0.0,
+    "cookie_missing": 21.73913043478261,
+    "storage_overlap": 78.94736842105263,
+    "storage_coverage": 21.052631578947366,
+    "storage_missing": 6.25,
+    "total_overlap_rate": 80.16194331983806,
+    "total_coverage_rate": 29.75708502024292,
+    "total_missing_rate": 25.996376811594203
+  }
+}

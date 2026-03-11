@@ -1,0 +1,675 @@
+- name: _col_uuid
+  domain: clmbtech.com
+  path: /
+  value: 3d809511-74a9-4846-92eb-5bf8543e635e-1o9qk
+  expires: 2035-08-18T14:26:15.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ase.clmbtech.com/message?cid=2360:68&val_101=int:indiatimes.com/videocafe/news&val_102=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Flula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html&val_120=0&val_123=modilula%2C%20trumptariffs%2C%20indiabrazil%2C%20tradewar%2C%20multilateralism%2C%20brics2025%2C%20globalsouth%2C%20geopolitics%2C%20usindiarelations%2C%20usbraziltensions%2C%20economicsovereignty%2C%20breakingnews%2C%20globaltradeshift%2C%20diplomaticcall%2C%20tariffpolitics&val_101=2360:68&emh=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ase.clmbtech.com/message?cid=2360:68&val_101=int:indiatimes.com/videocafe/news&val_102=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Flula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html&val_120=0&val_123=modilula%2C%20trumptariffs%2C%20indiabrazil%2C%20tradewar%2C%20multilateralism%2C%20brics2025%2C%20globalsouth%2C%20geopolitics%2C%20usindiarelations%2C%20usbraziltensions%2C%20economicsovereignty%2C%20breakingnews%2C%20globaltradeshift%2C%20diplomaticcall%2C%20tariffpolitics&val_101=2360:68&emh=1
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/lula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html
+  expiresDays: 3650
+  session: false
+  firstPartyStorage: false
+- name: _suuid
+  domain: tvid.in
+  path: /
+  value: LTA5Tt7dAXI1A1XyderfH9HAoa0=
+  expires: 2030-08-19T14:26:17.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://tvid.in/log/pixel?lts=1755699977022&vj=1400&avstartup=2728&startup=2728&aj=500&ajbit=00000&adblock=-1&pt=2&stt=2&extn=m3u8&srcurl=blob%3Ahttps%3A%2F%2Fwww.indiatimes.com%2F9404d55f-d10a-426f-8794-7b33227be47c&url=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Flula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html&viewportst=-1&midad=3&vap=3&gdprn=2&apikey=indiatimesweb36it&k=1xvmxet9z9&mstime=1755699979948&ss=1xvmxet9z9.1755699976789.94.46624&pw=1100&ph=564&viewport=-1&tscnt=1&tstime=1837&tssize=437&ts1size=437&gdprcnsnt=2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://tvid.in/log/pixel?lts=1755699977022&vj=1400&avstartup=2728&startup=2728&aj=500&ajbit=00000&adblock=-1&pt=2&stt=2&extn=m3u8&srcurl=blob%3Ahttps%3A%2F%2Fwww.indiatimes.com%2F9404d55f-d10a-426f-8794-7b33227be47c&url=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Flula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html&viewportst=-1&midad=3&vap=3&gdprn=2&apikey=indiatimesweb36it&k=1xvmxet9z9&mstime=1755699979948&ss=1xvmxet9z9.1755699976789.94.46624&pw=1100&ph=564&viewport=-1&tscnt=1&tstime=1837&tssize=437&ts1size=437&gdprcnsnt=2
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/lula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html
+  expiresDays: 1825
+  session: false
+  firstPartyStorage: false
+- name: MUID
+  domain: clarity.ms
+  path: /
+  value: 044C8665E87E670103C2902BEC7E6915
+  expires: 2026-09-14T14:26:17.000Z
+  log:
+    stack:
+      - fileName: https://c.clarity.ms/c.gif
+        source: set in Set-Cookie HTTP response header for https://c.clarity.ms/c.gif
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/lula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: MUID
+  domain: bing.com
+  path: /
+  value: 24BF0AF7625565B82CC71CB963656476
+  expires: 2026-09-14T14:26:17.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=39AECA20D90B438C9654EDDE51BB61F8&RedC=c.clarity.ms&MXFR=044C8665E87E670103C2902BEC7E6915
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=39AECA20D90B438C9654EDDE51BB61F8&RedC=c.clarity.ms&MXFR=044C8665E87E670103C2902BEC7E6915
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/lula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: SRM_B
+  domain: c.bing.com
+  path: /
+  value: 24BF0AF7625565B82CC71CB963656476
+  expires: 2026-09-14T14:26:17.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=39AECA20D90B438C9654EDDE51BB61F8&RedC=c.clarity.ms&MXFR=044C8665E87E670103C2902BEC7E6915
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=39AECA20D90B438C9654EDDE51BB61F8&RedC=c.clarity.ms&MXFR=044C8665E87E670103C2902BEC7E6915
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/lula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: CLID
+  domain: www.clarity.ms
+  path: /
+  value: b430dab303224dd792db395718c5c05c.20250820.20260820
+  expires: 2026-08-20T14:26:15.000Z
+  log:
+    stack:
+      - fileName: https://www.clarity.ms/tag/s82bh2pg84
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.clarity.ms/tag/s82bh2pg84
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/lula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: _fbp
+  domain: com
+  path: /
+  value: fb.0.1755699980615.635821595630520353
+  expires: 2025-11-18T14:26:20.000Z
+  log:
+    stack:
+      - columnNumber: 1031
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: v
+        source: '    at v (https://connect.facebook.net/en_US/fbevents.js:294:1031)'
+      - columnNumber: 1582
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: x
+        source: '    at x (https://connect.facebook.net/en_US/fbevents.js:294:1582)'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/lula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: MR
+  domain: c.bing.com
+  path: /
+  value: '0'
+  expires: 2025-08-27T14:26:17.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=39AECA20D90B438C9654EDDE51BB61F8&RedC=c.clarity.ms&MXFR=044C8665E87E670103C2902BEC7E6915
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=39AECA20D90B438C9654EDDE51BB61F8&RedC=c.clarity.ms&MXFR=044C8665E87E670103C2902BEC7E6915
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/lula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: usid
+  domain: tvid.in
+  path: /
+  value: cdtEL5kCn1fWRqNyJTwSCwhfY/U=
+  expires: 2025-08-20T14:41:17.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://tvid.in/log/pixel?lts=1755699977022&vj=1400&avstartup=2728&startup=2728&aj=500&ajbit=00000&adblock=-1&pt=2&stt=2&extn=m3u8&srcurl=blob%3Ahttps%3A%2F%2Fwww.indiatimes.com%2F9404d55f-d10a-426f-8794-7b33227be47c&url=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Flula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html&viewportst=-1&midad=3&vap=3&gdprn=2&apikey=indiatimesweb36it&k=1xvmxet9z9&mstime=1755699979948&ss=1xvmxet9z9.1755699976789.94.46624&pw=1100&ph=564&viewport=-1&tscnt=1&tstime=1837&tssize=437&ts1size=437&gdprcnsnt=2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://tvid.in/log/pixel?lts=1755699977022&vj=1400&avstartup=2728&startup=2728&aj=500&ajbit=00000&adblock=-1&pt=2&stt=2&extn=m3u8&srcurl=blob%3Ahttps%3A%2F%2Fwww.indiatimes.com%2F9404d55f-d10a-426f-8794-7b33227be47c&url=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Flula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html&viewportst=-1&midad=3&vap=3&gdprn=2&apikey=indiatimesweb36it&k=1xvmxet9z9&mstime=1755699979948&ss=1xvmxet9z9.1755699976789.94.46624&pw=1100&ph=564&viewport=-1&tscnt=1&tstime=1837&tssize=437&ts1size=437&gdprcnsnt=2
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/lula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: test_cookie
+  domain: doubleclick.net
+  path: /
+  value: CheckForPermission
+  expires: 2025-08-20T14:41:16.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11033336200/?random=2023425410&cv=11&fst=1755699976808&bg=ffffff&guid=ON&async=1&en=purchase&gcl_ctr=1&gtm=45be58j0h2v898168248z871438083za200zb71438083zd71438083xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948813&u_w=800&u_h=600&url=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Flula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html&label=nCqfCOK7i4QYEIizjY0p&hn=www.googleadservices.com&frm=0&tiba=Lula%20Dials%20PM%20Modi%2C%20Extends%20Support%20Against%20Trump%27s%20%27unilateral%27%20tariffs&value=0&npa=0&auid=1881837994.1755699977&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&capi=1&_tu=Cg&fmt=3&ct_cookie_present=false&crd=CPLOsQIIobixAgjR1bECCLHBsQIIsMGxAgixw7ECCIrFsQIIwsmxAgi0xrECCPvYsQIIws-xAgjTxbECCOvMsQIIz86xAgjtzrECCP7OsQII1c-xAgju0LECCJfUsQJKB3RyaWdnZXJaAwoBAWIDCgED&eitems=ChEI8OSVxQYQysaY4rTj3pL2ARIdAH9b0jmvs83FPNKqLJrM64fAj-7tEjBvQ_Y0ses&fusion_key=ChAI8OSVxQYQ0sWutun6-dI3EiwAHcYm6FkY4qfUNOrqapo7nxB5iY1xCe5d6U69qWrxhRxJDGq9z_gcmesZaRoC9ok&pscrd=IhMI2d-8i8yZjwMVNk72CB26PCrrMgwIA2IICAAQABgAIAAyDAgEYggIABAAGAAgADIMCAdiCAgAEAAYACAAMgwICGIICAAQABgAIAAyDAgJYggIABAAGAAgADIMCApiCAgAEAAYACAAMgwIAmIICAAQABgAIAAyDAgLYggIABAAGAAgADIMCBViCAgAEAAYACAAMgwIH2IICAAQABgAIAAyDAgTYggIABAAGAAgADIMCBJiCAgAEAAYACAAOhtodHRwczovL3d3dy5pbmRpYXRpbWVzLmNvbS9CV0NoRUk4T1NWeFFZUWp1eW96OEhEaS11LUFSSXNBQ2VqLWJkb3l1Wm1QRm5JMkt2WGRWU1FDemhJOVpCc2h6Wm5FU1oxTkVlYWdTczN6aFVpSjFCT3NEY3oMCAliCAgAEAAYACAA
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11033336200/?random=2023425410&cv=11&fst=1755699976808&bg=ffffff&guid=ON&async=1&en=purchase&gcl_ctr=1&gtm=45be58j0h2v898168248z871438083za200zb71438083zd71438083xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948813&u_w=800&u_h=600&url=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Flula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html&label=nCqfCOK7i4QYEIizjY0p&hn=www.googleadservices.com&frm=0&tiba=Lula%20Dials%20PM%20Modi%2C%20Extends%20Support%20Against%20Trump%27s%20%27unilateral%27%20tariffs&value=0&npa=0&auid=1881837994.1755699977&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&capi=1&_tu=Cg&fmt=3&ct_cookie_present=false&crd=CPLOsQIIobixAgjR1bECCLHBsQIIsMGxAgixw7ECCIrFsQIIwsmxAgi0xrECCPvYsQIIws-xAgjTxbECCOvMsQIIz86xAgjtzrECCP7OsQII1c-xAgju0LECCJfUsQJKB3RyaWdnZXJaAwoBAWIDCgED&eitems=ChEI8OSVxQYQysaY4rTj3pL2ARIdAH9b0jmvs83FPNKqLJrM64fAj-7tEjBvQ_Y0ses&fusion_key=ChAI8OSVxQYQ0sWutun6-dI3EiwAHcYm6FkY4qfUNOrqapo7nxB5iY1xCe5d6U69qWrxhRxJDGq9z_gcmesZaRoC9ok&pscrd=IhMI2d-8i8yZjwMVNk72CB26PCrrMgwIA2IICAAQABgAIAAyDAgEYggIABAAGAAgADIMCAdiCAgAEAAYACAAMgwICGIICAAQABgAIAAyDAgJYggIABAAGAAgADIMCApiCAgAEAAYACAAMgwIAmIICAAQABgAIAAyDAgLYggIABAAGAAgADIMCBViCAgAEAAYACAAMgwIH2IICAAQABgAIAAyDAgTYggIABAAGAAgADIMCBJiCAgAEAAYACAAOhtodHRwczovL3d3dy5pbmRpYXRpbWVzLmNvbS9CV0NoRUk4T1NWeFFZUWp1eW96OEhEaS11LUFSSXNBQ2VqLWJkb3l1Wm1QRm5JMkt2WGRWU1FDemhJOVpCc2h6Wm5FU1oxTkVlYWdTczN6aFVpSjFCT3NEY3oMCAliCAgAEAAYACAA
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/lula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: ANONCHK
+  domain: c.clarity.ms
+  path: /
+  value: '0'
+  expires: 2025-08-20T14:36:17.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://c.clarity.ms/c.gif?ctsa=mr&CtsSyncId=39AECA20D90B438C9654EDDE51BB61F8&MUID=24BF0AF7625565B82CC71CB963656476
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://c.clarity.ms/c.gif?ctsa=mr&CtsSyncId=39AECA20D90B438C9654EDDE51BB61F8&MUID=24BF0AF7625565B82CC71CB963656476
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/lula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.713629258.1755699977
+  domain: indiatimes.com
+  path: /
+  expires: 1790259976.546655
+  size: 29
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:26:16.546Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 439
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-N0QYL21CPD&cx=c&gtm=45He58j0h2v71438083za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-N0QYL21CPD&cx=c&gtm=45He58j0h2v71438083za200:439:273)'
+      - columnNumber: 239
+        lineNumber: 441
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-N0QYL21CPD&cx=c&gtm=45He58j0h2v71438083za200
+        functionName: ws
+        source: '    at ws (https://www.googletagmanager.com/gtag/js?id=G-N0QYL21CPD&cx=c&gtm=45He58j0h2v71438083za200:441:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/lula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html
+  firstPartyStorage: false
+- name: _ga_N0QYL21CPD
+  value: GS2.1.s1755699976$o1$g0$t1755699976$j60$l0$h0
+  domain: indiatimes.com
+  path: /
+  expires: 1790259976.545359
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:26:16.545Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 439
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-N0QYL21CPD&cx=c&gtm=45He58j0h2v71438083za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-N0QYL21CPD&cx=c&gtm=45He58j0h2v71438083za200:439:273)'
+      - columnNumber: 239
+        lineNumber: 441
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-N0QYL21CPD&cx=c&gtm=45He58j0h2v71438083za200
+        functionName: ws
+        source: '    at ws (https://www.googletagmanager.com/gtag/js?id=G-N0QYL21CPD&cx=c&gtm=45He58j0h2v71438083za200:441:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/lula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html
+  firstPartyStorage: false
+- name: lgc_deviceid
+  value: em2ooxnqynpdwrw1vpmce06qj
+  domain: indiatimes.com
+  path: /
+  expires: 1790259976.309841
+  size: 37
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:26:16.309Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: >-
+          https://jsso.indiatimes.com/sso/crossdomain/getTicket?version=v1&callback=window.$cr.handleCentralSSOCallbackThroughJsonp
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://jsso.indiatimes.com/sso/crossdomain/getTicket?version=v1&callback=window.$cr.handleCentralSSOCallbackThroughJsonp
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/lula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html
+  firstPartyStorage: false
+- name: deviceid
+  value: em2ooxnqynpdwrw1vpmce06qj
+  domain: indiatimes.com
+  path: /
+  expires: 1790259976.309614
+  size: 33
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:26:16.309Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: >-
+          https://jsso.indiatimes.com/sso/crossdomain/getTicket?version=v1&callback=window.$cr.handleCentralSSOCallbackThroughJsonp
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://jsso.indiatimes.com/sso/crossdomain/getTicket?version=v1&callback=window.$cr.handleCentralSSOCallbackThroughJsonp
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/lula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html
+  firstPartyStorage: false
+- name: optout
+  value: '1'
+  domain: www.indiatimes.com
+  path: /
+  expires: 1787235976
+  size: 7
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:26:16.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 144332
+        lineNumber: 1
+        fileName: https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js:1:144332)'
+      - columnNumber: 16311
+        lineNumber: 1
+        fileName: >-
+          https://www.indiatimes.com/dist/Web-ImmersiveArticle.29c08824e7569feae71b.chunk.js
+        source: '    at https://www.indiatimes.com/dist/Web-ImmersiveArticle.29c08824e7569feae71b.chunk.js:1:16311'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/lula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html
+  firstPartyStorage: false
+- name: geo_continent
+  value: '"EU"'
+  domain: www.indiatimes.com
+  path: /
+  expires: 1787235976
+  size: 17
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:26:16.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 144332
+        lineNumber: 1
+        fileName: https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js:1:144332)'
+      - columnNumber: 268690
+        lineNumber: 1
+        fileName: https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js
+        source: '    at https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js:1:268690'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/lula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html
+  firstPartyStorage: false
+- name: geo_country
+  value: '"GB"'
+  domain: www.indiatimes.com
+  path: /
+  expires: 1787235976
+  size: 15
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:26:16.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 144332
+        lineNumber: 1
+        fileName: https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js:1:144332)'
+      - columnNumber: 268744
+        lineNumber: 1
+        fileName: https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js
+        source: '    at https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js:1:268744'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/lula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html
+  firstPartyStorage: false
+- name: geo_region_code
+  value: '"EN"'
+  domain: www.indiatimes.com
+  path: /
+  expires: 1787235976
+  size: 19
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:26:16.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 144332
+        lineNumber: 1
+        fileName: https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js:1:144332)'
+      - columnNumber: 268798
+        lineNumber: 1
+        fileName: https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js
+        source: '    at https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js:1:268798'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/lula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html
+  firstPartyStorage: false
+- name: geo_city
+  value: '"COVENTRY"'
+  domain: www.indiatimes.com
+  path: /
+  expires: 1787235976
+  size: 18
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:26:16.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 144332
+        lineNumber: 1
+        fileName: https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js:1:144332)'
+      - columnNumber: 268856
+        lineNumber: 1
+        fileName: https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js
+        source: '    at https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js:1:268856'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/lula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html
+  firstPartyStorage: false
+- name: _clck
+  value: gzwltu%5E2%5Efym%5E0%5E2058
+  domain: indiatimes.com
+  path: /
+  expires: 1787235976
+  size: 32
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:26:16.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 67965
+        lineNumber: 2
+        fileName: https://scripts.clarity.ms/0.8.25/clarity.js
+        functionName: fo
+        source: '    at fo (https://scripts.clarity.ms/0.8.25/clarity.js:2:67965)'
+      - columnNumber: 66374
+        lineNumber: 2
+        fileName: https://scripts.clarity.ms/0.8.25/clarity.js
+        functionName: io
+        source: '    at io (https://scripts.clarity.ms/0.8.25/clarity.js:2:66374)'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/lula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html
+  firstPartyStorage: false
+- name: _fbp
+  value: fb.1.1755699980615.635821595630520353
+  domain: indiatimes.com
+  path: /
+  expires: 1763475980
+  size: 41
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T14:26:20.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 1031
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: v
+        source: '    at v (https://connect.facebook.net/en_US/fbevents.js:294:1031)'
+      - columnNumber: 1368
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: w
+        source: '    at w (https://connect.facebook.net/en_US/fbevents.js:294:1368)'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/lula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html
+  firstPartyStorage: false
+- name: _gcl_au
+  value: 1.1.1881837994.1755699977
+  domain: indiatimes.com
+  path: /
+  expires: 1763475976
+  size: 32
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T14:26:16.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 402
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=AW-11033336200&cx=c&gtm=45je58j0h2v890808807za200zb71438083
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/destination?id=AW-11033336200&cx=c&gtm=45je58j0h2v890808807za200zb71438083:402:273)'
+      - columnNumber: 239
+        lineNumber: 404
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=AW-11033336200&cx=c&gtm=45je58j0h2v890808807za200zb71438083
+        functionName: ws
+        source: '    at ws (https://www.googletagmanager.com/gtag/destination?id=AW-11033336200&cx=c&gtm=45je58j0h2v890808807za200zb71438083:404:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/lula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html
+  firstPartyStorage: false
+- name: _clsk
+  value: 1tk6iij%5E1755699977412%5E1%5E1%5Es.clarity.ms%2Fcollect
+  domain: indiatimes.com
+  path: /
+  expires: 1755786377
+  size: 61
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:26:17.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 68075
+        lineNumber: 2
+        fileName: https://scripts.clarity.ms/0.8.25/clarity.js
+        functionName: fo
+        source: '    at fo (https://scripts.clarity.ms/0.8.25/clarity.js:2:68075)'
+      - columnNumber: 66050
+        lineNumber: 2
+        fileName: https://scripts.clarity.ms/0.8.25/clarity.js
+        functionName: ao
+        source: '    at ao (https://scripts.clarity.ms/0.8.25/clarity.js:2:66050)'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/lula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html
+  firstPartyStorage: false
+- name: _col_secure
+  value: 'false'
+  domain: indiatimes.com
+  path: /
+  expires: 1755707205
+  size: 16
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T16:26:45.000Z
+  expiresDays: 0.08
+  log:
+    stack:
+      - columnNumber: 17864
+        lineNumber: 7
+        fileName: https://static.clmbtech.com/ase/2360/68/aa.js
+        functionName: setCookie
+        source: '    at setCookie (https://static.clmbtech.com/ase/2360/68/aa.js:7:17864)'
+      - columnNumber: 47719
+        lineNumber: 7
+        fileName: https://static.clmbtech.com/ase/2360/68/aa.js
+        functionName: window.$cr.cc
+        source: '    at window.$cr.cc (https://static.clmbtech.com/ase/2360/68/aa.js:7:47719)'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/lula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html
+  firstPartyStorage: false
+- name: bounceClientVisit7535v
+  value: >-
+    N4IgNgDiBcIBYBcEQM4FIDMBBNAmAYnvgO6kB0AlgHYAmFAhghQLYCmKZAxgPbNEBuFGq26d6AM1ZEqrYugJgArmHoBaOvTApVEZqubc6q1gA8ErWtpSKIEbgCcEq+gHN61FE4T3FzVKsUqChVze01VBHp7CnFxbQA2RNwAFgBOMkRmMBAAGhB7GBAQAF8gA
+  domain: www.indiatimes.com
+  path: /
+  expires: 1755701777
+  size: 214
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:56:17.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 145752
+        lineNumber: 2
+        fileName: >-
+          https://assets.bounceexchange.com/assets/smart-tag/versioned/main-v2_cd42c22817422807ea45ea253b56a1a3.br.js
+        functionName: s.setBounceVisitCookieSingle [as setBounceVisitCookie]
+        source: '    at s.setBounceVisitCookieSingle [as setBounceVisitCookie] (https://assets.bounceexchange.com/assets/smart-tag/versioned/main-v2_cd42c22817422807ea45ea253b56a1a3.br.js:2:145752)'
+      - columnNumber: 402915
+        lineNumber: 2
+        fileName: >-
+          https://assets.bounceexchange.com/assets/smart-tag/versioned/main-v2_cd42c22817422807ea45ea253b56a1a3.br.js
+        functionName: Object.init_visit_cookie
+        source: '    at Object.init_visit_cookie (https://assets.bounceexchange.com/assets/smart-tag/versioned/main-v2_cd42c22817422807ea45ea253b56a1a3.br.js:2:402915)'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/lula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html
+  firstPartyStorage: false
+- name: SM
+  domain: c.clarity.ms
+  path: /
+  value: T
+  expires: -1
+  log:
+    stack:
+      - fileName: https://c.clarity.ms/c.gif
+        source: set in Set-Cookie HTTP response header for https://c.clarity.ms/c.gif
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/lula-dials-pm-modi-extends-support-against-trumps-unilateral-tariffs-666249.html
+  session: true
+  firstPartyStorage: false

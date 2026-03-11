@@ -1,0 +1,135 @@
+{
+  "url": "https://www.sbs.com.au/news/video/srebrenica-massacre-survivors-denounce-hatred-30-years-on/6frjxdwef",
+  "site_name": "sbs_com_au",
+  "analysis_timestamp": "2025-08-20T16:21:37.687235",
+  "tracking_domains": {
+    "detected_domains": 22,
+    "wec_domains": 9,
+    "overlap": 8,
+    "detected_unique": 14,
+    "wec_unique": 1,
+    "overlap_rate": 34.78260869565217,
+    "detected_overlap": 36.36363636363637,
+    "wec_overlap": 88.88888888888889,
+    "coverage_score": 63.63636363636363,
+    "missing_rate": 11.11111111111111,
+    "overlap_domains": [
+      "static.chartbeat.com",
+      "connect.facebook.net",
+      "ping.chartbeat.net",
+      "js-agent.newrelic.com",
+      "bam.nr-data.net",
+      "www.facebook.com",
+      "adobedc.demdex.net",
+      "ep2.adtrafficquality.google"
+    ],
+    "detected_unique_domains": [
+      "05050eef160c43d6c54d466d7833d1ba.safeframe.googlesyndication.com",
+      "accounts.google.com",
+      "fonts.googleapis.com",
+      "synchrobox.adswizz.com",
+      "ep1.adtrafficquality.google",
+      "cdn.adswizz.com",
+      "imasdk.googleapis.com",
+      "fonts.gstatic.com",
+      "securepubads.g.doubleclick.net",
+      "tagan.adlightning.com",
+      "delivery-cdn-cf.adswizz.com",
+      "pagead2.googlesyndication.com",
+      "s0.2mdn.net",
+      "synchroscript.deliveryengine.adswizz.com"
+    ],
+    "wec_unique_domains": [
+      "assets.adobedtm.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 11,
+    "wec_cookies": 14,
+    "overlap": 10,
+    "detected_unique": 1,
+    "wec_unique": 4,
+    "overlap_rate": 66.66666666666666,
+    "detected_overlap": 90.9090909090909,
+    "wec_overlap": 71.42857142857143,
+    "coverage_score": 9.090909090909092,
+    "missing_rate": 28.57142857142857,
+    "overlap_cookies": [
+      "_cb",
+      "browserWidth",
+      "kndctr_5BD3248D541C319B0A4C98C6_AdobeOrg_identity",
+      "com.adobe.alloy.getTld",
+      "kndctr_5BD3248D541C319B0A4C98C6_AdobeOrg_cluster",
+      "AMCV_5BD3248D541C319B0A4C98C6%40AdobeOrg",
+      "_chartbeat2",
+      "_cb_svref",
+      "_fbp",
+      "_cbt"
+    ],
+    "detected_unique_cookies": [
+      "kndctr_5BD3248D541C319B0A4C98C6_AdobeOrg_consent"
+    ],
+    "wec_unique_cookies": [
+      "__eoi",
+      "_chartbeat4",
+      "sessionId",
+      "demdex"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 11,
+    "wec_storage": 12,
+    "overlap": 10,
+    "detected_unique": 1,
+    "wec_unique": 2,
+    "overlap_rate": 76.92307692307693,
+    "detected_overlap": 90.9090909090909,
+    "wec_overlap": 83.33333333333334,
+    "coverage_score": 9.090909090909092,
+    "missing_rate": 16.666666666666664,
+    "overlap_storage": [
+      "_cb",
+      "_cb_svref_expires",
+      "lastExternalReferrerTime",
+      "_chartbeat2",
+      "lastExternalReferrer",
+      "NRBA_SESSION",
+      "originalVideoId",
+      "_cb_svref",
+      "_cb_expires",
+      "_chartbeat2_expires"
+    ],
+    "detected_unique_storage": [
+      "_cb_ls_test"
+    ],
+    "wec_unique_storage": [
+      "_fda__video-player",
+      "topicsLastReferenceTime"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 128,
+      "earliest_timestamp": 1755122261585,
+      "latest_timestamp": 1755122306987
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 36.36363636363637,
+    "tracking_coverage": 63.63636363636363,
+    "tracking_missing": 11.11111111111111,
+    "cookie_overlap": 90.9090909090909,
+    "cookie_coverage": 9.090909090909092,
+    "cookie_missing": 28.57142857142857,
+    "storage_overlap": 90.9090909090909,
+    "storage_coverage": 9.090909090909092,
+    "storage_missing": 16.666666666666664,
+    "total_overlap_rate": 72.72727272727273,
+    "total_coverage_rate": 27.27272727272727,
+    "total_missing_rate": 18.78306878306878
+  }
+}

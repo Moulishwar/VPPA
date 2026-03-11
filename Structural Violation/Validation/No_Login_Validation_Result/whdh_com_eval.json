@@ -1,0 +1,183 @@
+{
+  "url": "https://whdh.com/news/supreme-court-allows-trump-to-lay-off-nearly-1400-education-department-employees/",
+  "site_name": "whdh_com",
+  "analysis_timestamp": "2025-08-20T17:39:06.401934",
+  "tracking_domains": {
+    "detected_domains": 49,
+    "wec_domains": 26,
+    "overlap": 21,
+    "detected_unique": 28,
+    "wec_unique": 5,
+    "overlap_rate": 38.88888888888889,
+    "detected_overlap": 42.857142857142854,
+    "wec_overlap": 80.76923076923077,
+    "coverage_score": 57.14285714285714,
+    "missing_rate": 19.230769230769234,
+    "overlap_domains": [
+      "static.criteo.net",
+      "pixel.wp.com",
+      "id5-sync.com",
+      "lb.eu-1-id5-sync.com",
+      "region1.analytics.google.com",
+      "id.crwdcntrl.net",
+      "fundingchoicesmessages.google.com",
+      "match.adsrvr.org",
+      "ssp-sync.criteo.com",
+      "www.google-analytics.com",
+      "ap.lijit.com",
+      "gum.criteo.com",
+      "jadserve.postrelease.com",
+      "grid-bidder.criteo.com",
+      "stats.wp.com",
+      "www.googletagmanager.com",
+      "x.bidswitch.net",
+      "stats.g.doubleclick.net",
+      "lbs.eu-1-id5-sync.com",
+      "metrics.brightcove.com",
+      "cdn.id5-sync.com"
+    ],
+    "detected_unique_domains": [
+      "web.hb.ad.cpe.dotomi.com",
+      "trends.revcontent.com",
+      "s0.2mdn.net",
+      "aax.amazon-adsystem.com",
+      "www.google.co.uk",
+      "c.amazon-adsystem.com",
+      "pagead2.googlesyndication.com",
+      "fonts.gstatic.com",
+      "config.aps.amazon-adsystem.com",
+      "sync.intentiq.com",
+      "ic.tynt.com",
+      "cdn.tynt.com",
+      "s.ntv.io",
+      "edge.api.brightcove.com",
+      "fonts.googleapis.com",
+      "delivery.revcontent.com",
+      "gem.gbc.criteo.com",
+      "assets.revcontent.com",
+      "ag.gbc.criteo.com",
+      "t.pubmatic.com",
+      "lh3.googleusercontent.com",
+      "agent.intentiq.com",
+      "ads.pubmatic.com",
+      "imasdk.googleapis.com",
+      "bam.nr-data.net",
+      "securepubads.g.doubleclick.net",
+      "vjs.zencdn.net",
+      "js-agent.newrelic.com"
+    ],
+    "wec_unique_domains": [
+      "pixel-sync.sitescout.com",
+      "b1t-amsdc1.outbrain.com",
+      "data.adsrvr.org",
+      "dis.criteo.com",
+      "dsp.outbrainimg.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 18,
+    "wec_cookies": 19,
+    "overlap": 12,
+    "detected_unique": 6,
+    "wec_unique": 7,
+    "overlap_rate": 48.0,
+    "detected_overlap": 66.66666666666666,
+    "wec_overlap": 63.1578947368421,
+    "coverage_score": 33.33333333333333,
+    "missing_rate": 36.84210526315789,
+    "overlap_cookies": [
+      "cto_pub_test_tld",
+      "_pbjs_userid_consent_data",
+      "_ga_QXJHJHGXNH",
+      "cto_writeable",
+      "pbjs-unifiedid",
+      "cto_bundle",
+      "_pubcid_cst",
+      "_gat_gtag_UA_3368691_1",
+      "pbjs-unifiedid_cst",
+      "_gid",
+      "_pubcid",
+      "_ga"
+    ],
+    "detected_unique_cookies": [
+      "_gd1755525836773_sharedId",
+      "ntvSession",
+      "panoramaId",
+      "_gd1755525836771_sharedId",
+      "_ntv_uid",
+      "cto_bidid"
+    ],
+    "wec_unique_cookies": [
+      "opt_out",
+      "uid",
+      "_gd1755707937825_sharedId",
+      "id5",
+      "_gd1755707937841_sharedId",
+      "ljt_reader",
+      "optout"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 19,
+    "wec_storage": 16,
+    "overlap": 15,
+    "detected_unique": 4,
+    "wec_unique": 1,
+    "overlap_rate": 75.0,
+    "detected_overlap": 78.94736842105263,
+    "wec_overlap": 93.75,
+    "coverage_score": 21.052631578947366,
+    "missing_rate": 6.25,
+    "overlap_storage": [
+      "id5id_last",
+      "_iiq_sync_456059511",
+      "id5id_cst",
+      "id5id_exp",
+      "iiq",
+      "id5id_privacy_exp",
+      "_iiq_fdata",
+      "ntvSession",
+      "id5id",
+      "ntv_eids_v2",
+      "cto_bundle",
+      "c_us_privacy",
+      "IH_LGCL_TS",
+      "id5id_privacy",
+      "ib"
+    ],
+    "detected_unique_storage": [
+      "__id5test",
+      "NRBA_SESSION",
+      "prebid.cookieTest",
+      "criteo_localstorage_check"
+    ],
+    "wec_unique_storage": [
+      "ntv_tapi"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 72,
+      "earliest_timestamp": 1755525834689,
+      "latest_timestamp": 1755525839506
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 42.857142857142854,
+    "tracking_coverage": 57.14285714285714,
+    "tracking_missing": 19.230769230769234,
+    "cookie_overlap": 66.66666666666666,
+    "cookie_coverage": 33.33333333333333,
+    "cookie_missing": 36.84210526315789,
+    "storage_overlap": 78.94736842105263,
+    "storage_coverage": 21.052631578947366,
+    "storage_missing": 6.25,
+    "total_overlap_rate": 62.82372598162072,
+    "total_coverage_rate": 37.17627401837928,
+    "total_missing_rate": 20.774291497975707
+  }
+}

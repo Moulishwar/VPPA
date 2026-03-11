@@ -1,0 +1,164 @@
+{
+  "url": "https://www.dailymail.co.uk/video/news/video-3493467/Howard-Sterns-crude-Buttaface-Contest-2000s-resurfaces.html",
+  "site_name": "dailymail_co_uk_2",
+  "analysis_timestamp": "2025-08-20T15:20:22.498594",
+  "tracking_domains": {
+    "detected_domains": 16,
+    "wec_domains": 14,
+    "overlap": 8,
+    "detected_unique": 8,
+    "wec_unique": 6,
+    "overlap_rate": 36.36363636363637,
+    "detected_overlap": 50.0,
+    "wec_overlap": 57.14285714285714,
+    "coverage_score": 50.0,
+    "missing_rate": 42.857142857142854,
+    "overlap_domains": [
+      "rm-script.dotmetrics.net",
+      "c.go-mpulse.net",
+      "uk-script.dotmetrics.net",
+      "stats.g.doubleclick.net",
+      "dev.visualwebsiteoptimizer.com",
+      "region1.analytics.google.com",
+      "www.googletagmanager.com",
+      "s.go-mpulse.net"
+    ],
+    "detected_unique_domains": [
+      "s0.2mdn.net",
+      "www.google.co.uk",
+      "scripts.webcontentassessor.com",
+      "imasdk.googleapis.com",
+      "fonts.googleapis.com",
+      "pagead2.googlesyndication.com",
+      "684dd326.akstat.io",
+      "fonts.gstatic.com"
+    ],
+    "wec_unique_domains": [
+      "0217991c.akstat.io",
+      "t.dailymail.co.uk",
+      "www.dailymail.co.uk",
+      "hulkprod.anm.co.uk",
+      "cmp.dmgmediaprivacy.co.uk",
+      "crta.dailymail.co.uk"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 13,
+    "wec_cookies": 18,
+    "overlap": 11,
+    "detected_unique": 2,
+    "wec_unique": 7,
+    "overlap_rate": 55.00000000000001,
+    "detected_overlap": 84.61538461538461,
+    "wec_overlap": 61.111111111111114,
+    "coverage_score": 15.384615384615385,
+    "missing_rate": 38.88888888888889,
+    "overlap_cookies": [
+      "_vis_opt_s",
+      "_ga_C9F47K6NW6",
+      "dm_clientsegment",
+      "_vwo_sn",
+      "bm_lso",
+      "_vwo_uuid_v2",
+      "_vwo_ds",
+      "_vis_opt_test_cookie",
+      "RT",
+      "_ga",
+      "_vwo_uuid"
+    ],
+    "detected_unique_cookies": [
+      "apl.sk.op",
+      "autorefresh"
+    ],
+    "wec_unique_cookies": [
+      "bm_ss",
+      "AKA_A2",
+      "bm_s",
+      "bm_sv",
+      "gab",
+      "ak_bmsc",
+      "bm_so"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 18,
+    "wec_storage": 36,
+    "overlap": 16,
+    "detected_unique": 2,
+    "wec_unique": 20,
+    "overlap_rate": 42.10526315789473,
+    "detected_overlap": 88.88888888888889,
+    "wec_overlap": 44.44444444444444,
+    "coverage_score": 11.11111111111111,
+    "missing_rate": 55.55555555555556,
+    "overlap_storage": [
+      "mol-fe-tracking-referrer-session",
+      "dmg.cmp.uuid",
+      "rta3|t.dailymail.co.uk",
+      "MOL-FE-WEB-PULL_NOTIFICATION_CLICKS",
+      "mol-fe-tracking-referrer-external-session",
+      "mol-fe-previous-render-platform",
+      "mol-fe-segmentation.data",
+      "mol-fe-cookie-reinforcer",
+      "MOL-FE-WEB-PUSH_NOTIFICATION_CLICKS",
+      "_vwo_1072524_config",
+      "vwoSn",
+      "rta3|ted.dailymail.co.uk",
+      "mol-fe-tracking-lastNonInternalReferrer",
+      "hulk_pull-notification_shown_campaigns",
+      "_vwo_nls_q_1072524",
+      "mol-fe-multivariant-numbers"
+    ],
+    "detected_unique_storage": [
+      "__storage_test__",
+      "_boomr_clss"
+    ],
+    "wec_unique_storage": [
+      "mol.ads.mvt.tests.ozoneDmgID.probabilityDraw",
+      "mol.ads.mvt.tests.iasPerformance.selected",
+      "mol.ads.mvt.tests.stackAdaptPixel.selected",
+      "mol.ads.mvt.tests.TAM_video_size.probabilityDraw",
+      "mol.ads.mvt.tests.fraud2.probabilityDraw",
+      "mol.ads.mvt.tests.paywall.selected",
+      "mol.ads.mvt.tests.scheduler2.selected",
+      "loglevel",
+      "mol.ads.mvt.tests.scheduler2.probabilityDraw",
+      "mol.ads.mvt.tests.TAM_video_size.selected",
+      "mol.ads.mvt.tests.iasPerformance.probabilityDraw",
+      "mol.ads.mvt.tests.stackAdaptPixel.probabilityDraw",
+      "_vwo_nlsCache",
+      "mol.ads.mvt.tests.browser_audience_uk.probabilityDraw",
+      "volume",
+      "mol.ads.mvt.tests.controlUser.probabilityDraw",
+      "mol.ads.mvt.tests.ozoneDmgID.selected",
+      "mol.ads.mvt.tests.ozoneDmgID_uk.probabilityDraw",
+      "mol.ads.mvt.tests.paywall.probabilityDraw",
+      "mol.ads.mvt.tests.control_user.probabilityDraw"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 174,
+      "earliest_timestamp": 1755533109492,
+      "latest_timestamp": 1755533217132
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 50.0,
+    "tracking_coverage": 50.0,
+    "tracking_missing": 42.857142857142854,
+    "cookie_overlap": 84.61538461538461,
+    "cookie_coverage": 15.384615384615385,
+    "cookie_missing": 38.88888888888889,
+    "storage_overlap": 88.88888888888889,
+    "storage_coverage": 11.11111111111111,
+    "storage_missing": 55.55555555555556,
+    "total_overlap_rate": 74.5014245014245,
+    "total_coverage_rate": 25.4985754985755,
+    "total_missing_rate": 45.767195767195766
+  }
+}

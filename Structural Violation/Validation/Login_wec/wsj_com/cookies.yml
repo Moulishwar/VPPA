@@ -1,0 +1,49 @@
+- name: datadome
+  value: >-
+    ZeoNl3xVX0QQXFqVUQM4IOruy_aAJx279ckrUj8eGnW3B0ImNpEsJ9JVMyrKy~3Lzvj1fQfApLs5ekYfBWBgE8slmHZZBFEuY92T5hTzQjIzYVEOIIajjn~Rhz7Hw56H
+  domain: wsj.com
+  path: /
+  expires: 1787240201.610417
+  size: 136
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:36:41.610Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://www.wsj.com/video/series/wsj-take-on-the-week/are-stablecoins-the-future-of-payments-wsjs-take-on-the-week/7F98F1E8-02E7-44E3-870B-B5252C061242?mod=WSJvidctr_business_pos0
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.wsj.com/video/series/wsj-take-on-the-week/are-stablecoins-the-future-of-payments-wsjs-take-on-the-week/7F98F1E8-02E7-44E3-870B-B5252C061242?mod=WSJvidctr_business_pos0
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: dd_testcookie
+  domain: geo.captcha-delivery.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 506360
+        lineNumber: 577
+        fileName: >-
+          https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMAa0oGYsdFjBQAH80OCw==&cid=UuWOUpJ8cWgFSH7JDACeyP6oFzPzrfO2Qt2Jw1ARHJ6iM5gL7MrIUDLyblYwqnevBlwSl4hzSUuEI0R5t6MVfe6r8SoP8dud9bCdMr6X0y0hKY~~_JPht46cjNvYtaKp&referer=https%3A%2F%2Fwww.wsj.com%2Fvideo%2Fseries%2Fwsj-take-on-the-week%2Fare-stablecoins-the-future-of-payments-wsjs-take-on-the-week%2F7F98F1E8-02E7-44E3-870B-B5252C061242%3Fmod%3DWSJvidctr_business_pos0&hash=D428D51E28968797BC27FB9153435D&t=fe&s=47129&e=b63b3735f9cd979f48919118045c979ea3db597cb3ed8e6877a475b9c19f2841&ir=414%2C40%2C343%2C278%2C5&dm=dc_ir
+        source: '    at https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMAa0oGYsdFjBQAH80OCw==&cid=UuWOUpJ8cWgFSH7JDACeyP6oFzPzrfO2Qt2Jw1ARHJ6iM5gL7MrIUDLyblYwqnevBlwSl4hzSUuEI0R5t6MVfe6r8SoP8dud9bCdMr6X0y0hKY~~_JPht46cjNvYtaKp&referer=https%3A%2F%2Fwww.wsj.com%2Fvideo%2Fseries%2Fwsj-take-on-the-week%2Fare-stablecoins-the-future-of-payments-wsjs-take-on-the-week%2F7F98F1E8-02E7-44E3-870B-B5252C061242%3Fmod%3DWSJvidctr_business_pos0&hash=D428D51E28968797BC27FB9153435D&t=fe&s=47129&e=b63b3735f9cd979f48919118045c979ea3db597cb3ed8e6877a475b9c19f2841&ir=414%2C40%2C343%2C278%2C5&dm=dc_ir:577:506360'
+      - columnNumber: 507584
+        lineNumber: 577
+        fileName: >-
+          https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMAa0oGYsdFjBQAH80OCw==&cid=UuWOUpJ8cWgFSH7JDACeyP6oFzPzrfO2Qt2Jw1ARHJ6iM5gL7MrIUDLyblYwqnevBlwSl4hzSUuEI0R5t6MVfe6r8SoP8dud9bCdMr6X0y0hKY~~_JPht46cjNvYtaKp&referer=https%3A%2F%2Fwww.wsj.com%2Fvideo%2Fseries%2Fwsj-take-on-the-week%2Fare-stablecoins-the-future-of-payments-wsjs-take-on-the-week%2F7F98F1E8-02E7-44E3-870B-B5252C061242%3Fmod%3DWSJvidctr_business_pos0&hash=D428D51E28968797BC27FB9153435D&t=fe&s=47129&e=b63b3735f9cd979f48919118045c979ea3db597cb3ed8e6877a475b9c19f2841&ir=414%2C40%2C343%2C278%2C5&dm=dc_ir
+        functionName: aa.S
+        source: '    at aa.S (https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMAa0oGYsdFjBQAH80OCw==&cid=UuWOUpJ8cWgFSH7JDACeyP6oFzPzrfO2Qt2Jw1ARHJ6iM5gL7MrIUDLyblYwqnevBlwSl4hzSUuEI0R5t6MVfe6r8SoP8dud9bCdMr6X0y0hKY~~_JPht46cjNvYtaKp&referer=https%3A%2F%2Fwww.wsj.com%2Fvideo%2Fseries%2Fwsj-take-on-the-week%2Fare-stablecoins-the-future-of-payments-wsjs-take-on-the-week%2F7F98F1E8-02E7-44E3-870B-B5252C061242%3Fmod%3DWSJvidctr_business_pos0&hash=D428D51E28968797BC27FB9153435D&t=fe&s=47129&e=b63b3735f9cd979f48919118045c979ea3db597cb3ed8e6877a475b9c19f2841&ir=414%2C40%2C343%2C278%2C5&dm=dc_ir:577:507584)'
+    type: Cookie.JS
+    location: https://www.wsj.com
+  session: true
+  firstPartyStorage: false

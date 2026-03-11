@@ -1,0 +1,1503 @@
+- name: IMRID
+  domain: imrworldwide.com
+  path: /
+  value: 62db5080-7db8-11f0-8d0f-b368c9e3ab56
+  expires: 2026-09-14T11:25:33.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://secure-dcr.imrworldwide.com/cgi-bin/gn?prd=session&c9=devid,&c13=asid,PD12C0467-484A-43B1-8AE9-1DC91ED3A0CD&sessionId=jezofosu4nxnkvbrw0gnpeeylpoq71755689133&c16=sdkv,bj.6.0.0&uoo=&fp_id=&fp_cr_tm=&fp_acc_tm=&fp_emm_tm=&ve_id=&c30=bldv,6.0.0.734&uid2=&uid2_token=&hem_sha256=&hem_sha1=&hem_md5=&hem_unknown=&sdd=&retry=0
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://secure-dcr.imrworldwide.com/cgi-bin/gn?prd=session&c9=devid,&c13=asid,PD12C0467-484A-43B1-8AE9-1DC91ED3A0CD&sessionId=jezofosu4nxnkvbrw0gnpeeylpoq71755689133&c16=sdkv,bj.6.0.0&uoo=&fp_id=&fp_cr_tm=&fp_acc_tm=&fp_emm_tm=&ve_id=&c30=bldv,6.0.0.734&uid2=&uid2_token=&hem_sha256=&hem_sha1=&hem_md5=&hem_unknown=&sdd=&retry=0
+    type: Cookie.HTTP
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: api_uid
+  domain: temu.com
+  path: /
+  value: CnD9BmilsK5r4QBIEeNjAg==
+  expires: 2026-08-20T11:25:34.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://www.temu.com/api/adx/cm/pixel-taboola?id=5c4c6275-10b2-44d0-a17b-b338121f53a4-tuctf9f362e
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.temu.com/api/adx/cm/pixel-taboola?id=5c4c6275-10b2-44d0-a17b-b338121f53a4-tuctf9f362e
+    type: Cookie.HTTP
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: sp
+  domain: tvpixel.com
+  path: /
+  value: 34b94667-2a0a-49a2-a3e0-60c731abf9b9
+  expires: 2026-08-20T11:25:33.000Z
+  log:
+    stack:
+      - fileName: https://p.tvpixel.com/com.snowplowanalytics.snowplow/tp2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://p.tvpixel.com/com.snowplowanalytics.snowplow/tp2
+    type: Cookie.HTTP
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: demdex
+  domain: demdex.net
+  path: /
+  value: '10033029350878933342076720667346980192'
+  expires: 2026-02-16T11:25:31.000Z
+  log:
+    stack:
+      - fileName: https://nbcu.demdex.net/event?d_dil_ver=9.3&_ts=1755689141930
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://nbcu.demdex.net/event?d_dil_ver=9.3&_ts=1755689141930
+    type: Cookie.HTTP
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  expiresDays: 180
+  session: false
+  firstPartyStorage: false
+- name: _fbp
+  domain: net
+  path: /
+  value: fb.0.1755689134507.300759518422370583
+  expires: 2025-11-18T11:25:34.000Z
+  log:
+    stack:
+      - columnNumber: 1031
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: v
+        source: '    at v (https://connect.facebook.net/en_US/fbevents.js:294:1031)'
+      - columnNumber: 1582
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: x
+        source: '    at x (https://connect.facebook.net/en_US/fbevents.js:294:1582)'
+    type: Cookie.JS
+    location: https://www.today.com
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: _fbp
+  domain: doubleclick.net
+  path: /
+  value: fb.1.1755689134507.300759518422370583
+  expires: 2025-11-18T11:25:34.000Z
+  log:
+    stack:
+      - columnNumber: 1031
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: v
+        source: '    at v (https://connect.facebook.net/en_US/fbevents.js:294:1031)'
+      - columnNumber: 1582
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: x
+        source: '    at x (https://connect.facebook.net/en_US/fbevents.js:294:1582)'
+    type: Cookie.JS
+    location: https://www.today.com
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: _fbp
+  domain: fls.doubleclick.net
+  path: /
+  value: fb.2.1755689134507.300759518422370583
+  expires: 2025-11-18T11:25:34.000Z
+  log:
+    stack:
+      - columnNumber: 1031
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: v
+        source: '    at v (https://connect.facebook.net/en_US/fbevents.js:294:1031)'
+      - columnNumber: 1582
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: x
+        source: '    at x (https://connect.facebook.net/en_US/fbevents.js:294:1582)'
+    type: Cookie.JS
+    location: https://www.today.com
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: _fbp
+  domain: 8168974.fls.doubleclick.net
+  path: /
+  value: fb.3.1755689134507.300759518422370583
+  expires: 2025-11-18T11:25:34.000Z
+  log:
+    stack:
+      - columnNumber: 1031
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: v
+        source: '    at v (https://connect.facebook.net/en_US/fbevents.js:294:1031)'
+      - columnNumber: 1582
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: x
+        source: '    at x (https://connect.facebook.net/en_US/fbevents.js:294:1582)'
+    type: Cookie.JS
+    location: https://www.today.com
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: adEdition
+  domain: mps.nbcuni.com
+  path: /request/page/json/params
+  value: uk
+  expires: 2025-08-21T11:25:33.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://mps.nbcuni.com/request/page/json/params/?CALLBACK=mpsCallback&cat=home&cag%5Bplatform%5D=ramen&adunit=%2F2620%2Ftoday&type=bentovideo&content_id=mmvo244767813524&site=nbcnews-bento&path=%2Fvideo%2Fexplosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524&cag%5Badunit1%5D=2620&cag%5Badunit2%5D=today&title=Explosion%20at%20US%20Steel%20Plant%20Kills%202%20Injures%20At%20Least%2010%20Others&ismobile=false&NOLOAD=mpstools&USE_OVERLAY=0&IRSOURCE=false&ASYNC=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://mps.nbcuni.com/request/page/json/params/?CALLBACK=mpsCallback&cat=home&cag%5Bplatform%5D=ramen&adunit=%2F2620%2Ftoday&type=bentovideo&content_id=mmvo244767813524&site=nbcnews-bento&path=%2Fvideo%2Fexplosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524&cag%5Badunit1%5D=2620&cag%5Badunit2%5D=today&title=Explosion%20at%20US%20Steel%20Plant%20Kills%202%20Injures%20At%20Least%2010%20Others&ismobile=false&NOLOAD=mpstools&USE_OVERLAY=0&IRSOURCE=false&ASYNC=1
+    type: Cookie.HTTP
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  expiresDays: 1
+  session: false
+  firstPartyStorage: false
+- name: geoEdition
+  domain: mps.nbcuni.com
+  path: /request/page/json/params
+  value: uk
+  expires: 2025-08-21T11:25:33.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://mps.nbcuni.com/request/page/json/params/?CALLBACK=mpsCallback&cat=home&cag%5Bplatform%5D=ramen&adunit=%2F2620%2Ftoday&type=bentovideo&content_id=mmvo244767813524&site=nbcnews-bento&path=%2Fvideo%2Fexplosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524&cag%5Badunit1%5D=2620&cag%5Badunit2%5D=today&title=Explosion%20at%20US%20Steel%20Plant%20Kills%202%20Injures%20At%20Least%2010%20Others&ismobile=false&NOLOAD=mpstools&USE_OVERLAY=0&IRSOURCE=false&ASYNC=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://mps.nbcuni.com/request/page/json/params/?CALLBACK=mpsCallback&cat=home&cag%5Bplatform%5D=ramen&adunit=%2F2620%2Ftoday&type=bentovideo&content_id=mmvo244767813524&site=nbcnews-bento&path=%2Fvideo%2Fexplosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524&cag%5Badunit1%5D=2620&cag%5Badunit2%5D=today&title=Explosion%20at%20US%20Steel%20Plant%20Kills%202%20Injures%20At%20Least%2010%20Others&ismobile=false&NOLOAD=mpstools&USE_OVERLAY=0&IRSOURCE=false&ASYNC=1
+    type: Cookie.HTTP
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  expiresDays: 1
+  session: false
+  firstPartyStorage: false
+- name: adEdition
+  domain: mps.nbcuni.com
+  path: /fetch/ext
+  value: uk
+  expires: 2025-08-21T11:25:30.000Z
+  log:
+    stack:
+      - fileName: https://mps.nbcuni.com/fetch/ext/load-nbcnews-bento.js?nowrite=jq
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://mps.nbcuni.com/fetch/ext/load-nbcnews-bento.js?nowrite=jq
+    type: Cookie.HTTP
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  expiresDays: 1
+  session: false
+  firstPartyStorage: false
+- name: geoEdition
+  domain: mps.nbcuni.com
+  path: /fetch/ext
+  value: uk
+  expires: 2025-08-21T11:25:30.000Z
+  log:
+    stack:
+      - fileName: https://mps.nbcuni.com/fetch/ext/load-nbcnews-bento.js?nowrite=jq
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://mps.nbcuni.com/fetch/ext/load-nbcnews-bento.js?nowrite=jq
+    type: Cookie.HTTP
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  expiresDays: 1
+  session: false
+  firstPartyStorage: false
+- name: ak_bmsc
+  domain: nbcnews.com
+  path: /
+  value: >-
+    AACDCCC0A6CEBC73EFCE41B64342D01A~000000000000000000000000000000~YAAQYIR7XEvlN6yYAQAA2x86xxyOq+hI4guxNjFjMmUqMN/NzNlJ4xIwIeYobfTy4oQ7i2Wq9c9i9JrBwewDFcCVCAIohtmm0GP64lxh8yBSWDNvqwxh2FgQ8Rk/FLoRrsshuIxovWMx9Ts/AXr37cS6ph6V6KYVaOsCA9uESTaxN8DRWCP+1M3xQU+vtLIzJ0ljdseKYdCyoV1BtV5E4GrDx/1A24kJ+9nTguk0NUiT6WNV59pG5mDFfbZ4LReundGBTupuexYP4j0lQr4tbwgs4teT6SC4mtaXTA/gpo3xGHtI1rS9y7X+jHIcetRCSe06aB5oHOfXHD+QUG3gQEYsRRlw6VSGSpN4PMvJj5XXMkjFSuaYR7aEqhea7B8yT/xlfa/mwlSf4HN/
+  expires: 2025-08-20T13:25:31.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://nodeassets.nbcnews.com/cdnassets/projects/ramen/favicon/today/all-other-sizes-PNG.ico/manifest.json
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://nodeassets.nbcnews.com/cdnassets/projects/ramen/favicon/today/all-other-sizes-PNG.ico/manifest.json
+    type: Cookie.HTTP
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  expiresDays: 0.08
+  session: false
+  firstPartyStorage: false
+- name: __cf_bm
+  domain: temu.com
+  path: /
+  value: >-
+    jOV5Dno4EhDFGeQdAxQ6UNbUidNRJGBYnc9L364a18k-1755689134-1.0.1.1-38AQCb4D7fbgTsDXDdLfmdV7r7U9uTpThZ0oHKbz1jVFZ1D0ECaHBcMy7yRfiPRyeoM.a6OoIDCwKUdhBFmmvb1P3kaigpjB4iEicJz46jI
+  expires: 2025-08-20T11:55:34.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://www.temu.com/api/adx/cm/pixel-taboola?id=5c4c6275-10b2-44d0-a17b-b338121f53a4-tuctf9f362e
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.temu.com/api/adx/cm/pixel-taboola?id=5c4c6275-10b2-44d0-a17b-b338121f53a4-tuctf9f362e
+    type: Cookie.HTTP
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  expiresDays: 0.02
+  session: false
+  firstPartyStorage: false
+- name: test_cookie
+  domain: doubleclick.net
+  path: /
+  value: CheckForPermission
+  expires: 2025-08-20T11:40:32.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ad.doubleclick.net/activity;dc_pre=CKi6t9mjmY8DFaRbkQUdYNk2Ug;src=9899657;type=pagel0;cat=count0;ord=7979021220855;npa=0;auiddc=457375360.1755689133;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Windows;uapv=;uaw=0;frm=2;_tu=IFA;gtm=45fe58i1v9190757085za200zd9190757085;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=101509157~103116026~103200004~103233427~104527906~104528501~104684208~104684211~104948813;epver=2;dc_random=aKBWktEnT4NHlo3Mj5MHBNFgGFb0Epu_WQ;~oref=https%3A%2F%2F8168974.fls.doubleclick.net%2Factivityi%3Bdc_pre%3DCMGd5NijmY8DFfIDVQgdhvMPbA%3Bsrc%3D8168974%3Btype%3Dtoday0%3Bcat%3Dtoday0%3Bord%3D6316728890858%3Bnpa%3D0%3Bauiddc%3D457375360.1755689133%3Buaa%3D%3Buab%3D%3Buafvl%3D%3Buamb%3D0%3Buam%3D%3Buap%3DWindows%3Buapv%3D%3Buaw%3D0%3Bfrm%3D0%3B_tu%3DIFA%3Bgtm%3D45fe58j0h2v9190897070za200zd9190897070%3Bgcd%3D13l3l3l3l1l1%3Bdma%3D0%3Bdc_fmt%3D2%3Btag_exp%3D101509157~103116026~103200004~103233427~104527907~104528500~104630779~104630781~104684208~104684211~104948813~105102051%3Bepver%3D2%3Bdc_random%3Dj4ARyZokpSSBTo1Y4IUdBLIYRjrj87usYw%3B_dc_test%3D1%3B~oref%3Dhttps%253A%252F%252Fwww.today.com%252Fvideo%252Fexplosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524%3F?
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ad.doubleclick.net/activity;dc_pre=CKi6t9mjmY8DFaRbkQUdYNk2Ug;src=9899657;type=pagel0;cat=count0;ord=7979021220855;npa=0;auiddc=457375360.1755689133;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Windows;uapv=;uaw=0;frm=2;_tu=IFA;gtm=45fe58i1v9190757085za200zd9190757085;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=101509157~103116026~103200004~103233427~104527906~104528501~104684208~104684211~104948813;epver=2;dc_random=aKBWktEnT4NHlo3Mj5MHBNFgGFb0Epu_WQ;~oref=https%3A%2F%2F8168974.fls.doubleclick.net%2Factivityi%3Bdc_pre%3DCMGd5NijmY8DFfIDVQgdhvMPbA%3Bsrc%3D8168974%3Btype%3Dtoday0%3Bcat%3Dtoday0%3Bord%3D6316728890858%3Bnpa%3D0%3Bauiddc%3D457375360.1755689133%3Buaa%3D%3Buab%3D%3Buafvl%3D%3Buamb%3D0%3Buam%3D%3Buap%3DWindows%3Buapv%3D%3Buaw%3D0%3Bfrm%3D0%3B_tu%3DIFA%3Bgtm%3D45fe58j0h2v9190897070za200zd9190897070%3Bgcd%3D13l3l3l3l1l1%3Bdma%3D0%3Bdc_fmt%3D2%3Btag_exp%3D101509157~103116026~103200004~103233427~104527907~104528500~104630779~104630781~104684208~104684211~104948813~105102051%3Bepver%3D2%3Bdc_random%3Dj4ARyZokpSSBTo1Y4IUdBLIYRjrj87usYw%3B_dc_test%3D1%3B~oref%3Dhttps%253A%252F%252Fwww.today.com%252Fvideo%252Fexplosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524%3F?
+    type: Cookie.HTTP
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: dd_cookie_test_8f7cd6f9-e023-4b2d-b5fc-7b8df30c635e
+  domain: www.today.com
+  path: /
+  value: test
+  expires: 2025-08-20T11:26:32.000Z
+  log:
+    stack:
+      - columnNumber: 109112
+        lineNumber: 5
+        fileName: >-
+          https://nodeassets.nbcnews.com/_next/static/chunks/pages/_app-81e744f4e102490e.js
+        functionName: tC
+        source: '    at tC (https://nodeassets.nbcnews.com/_next/static/chunks/pages/_app-81e744f4e102490e.js:5:109112)'
+      - columnNumber: 188773
+        lineNumber: 5
+        fileName: >-
+          https://nodeassets.nbcnews.com/_next/static/chunks/pages/_app-81e744f4e102490e.js
+        source: '    at https://nodeassets.nbcnews.com/_next/static/chunks/pages/_app-81e744f4e102490e.js:5:188773'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _dp
+  domain: demdex.net
+  path: /
+  value: '1'
+  expires: 2025-08-20T11:26:32.000Z
+  log:
+    stack:
+      - columnNumber: 99
+        lineNumber: 6
+        fileName: https://nbcuni.demdex.net/dest5.html?d_nsid=0
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://nbcuni.demdex.net/dest5.html?d_nsid=0:6:99)'
+      - columnNumber: 147
+        lineNumber: 5
+        fileName: https://nbcuni.demdex.net/dest5.html?d_nsid=0
+        functionName: Object.canSetCookie
+        source: '    at Object.canSetCookie (https://nbcuni.demdex.net/dest5.html?d_nsid=0:5:147)'
+    type: Cookie.JS
+    location: https://www.today.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: parsely_uuid
+  domain: today.com
+  path: /
+  value: undefined
+  expires: 2025-08-20T11:25:32.000Z
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/today.com/p.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/today.com/p.js:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/today.com/p.js
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/today.com/p.js:7:28423)'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: bm_mi
+  domain: today.com
+  path: /
+  value: >-
+    4B8FF1039414095937F9E3C9409CAF8C~YAAQXkvdWK6SdquYAQAA1xo6xxwvf9QcIT+OcC+GY9GSv5OFJVvx0lDONf+LpjgmUSEDRFQkdNPI0kFr51erqiuKGT056qm04wUgEOoW/qZfCHnjvOXjeunDCwA4JII1ot1SPt+bhg330SvqJi5Mzi/ptxuz04W09Vb4cqcSN6QY5jmGjcse9f0ODnKQxE3WrGT1DhdM6NdzqoPENxk69be8ZQlbeqpLvNgBWIag/cymsqOnUFnZRzd9CzrTLpS4WJLDVBJWuSs/WK0Rlhku93CXbE4q0qBpGc1d8i0z7rJEFJ4iB7ndYnSTcZDZ+MLhqcn0z8joeYlywV2aUyGcs1fJmd1SG6XBZLS16BE+x7IB0xvBQyePJHxlnu38u6Y+/qBkh7vhzOY2ZQxK0Y5EmAYrRqls02xCOmwHVH4=~1
+  expires: 2025-08-20T11:25:30.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+    type: Cookie.HTTP
+    location: about:blank
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: s_ecid
+  value: MCMID%7C09863863868700340682057535852388800674
+  domain: today.com
+  path: /
+  expires: 1790249142.216749
+  size: 52
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:25:42.216Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: >-
+          https://aamt.today.com/b/ss/nbcutodaycomprod/1/JS-2.17.0/s38280005206099
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://aamt.today.com/b/ss/nbcutodaycomprod/1/JS-2.17.0/s38280005206099
+    type: Cookie.HTTP
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: iter_id
+  value: >-
+    eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhaWQiOiI2OGE1YjBiMWQxMmU2Mzg5OGUyZjViOTgiLCJjb21wYW55X2lkIjoiNjA5YzE5ZmFmOWUyYzgwMDAxYzU2NTFjIiwiaWF0IjoxNzU1Njg5MTM3fQ.gQ1K8wN59zYGHo9z5QtkhLlifYZpa2UZD0HfnDfHvjQ
+  domain: today.com
+  path: /
+  expires: 1790249137.919038
+  size: 210
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:25:37.919Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 920
+        lineNumber: 2
+        fileName: https://platform.iteratehq.com/match-prod-d8d3a28dbf24d5fb1ed8.js
+        functionName: o.i [as set]
+        source: '    at o.i [as set] (https://platform.iteratehq.com/match-prod-d8d3a28dbf24d5fb1ed8.js:2:920)'
+      - columnNumber: 48074
+        lineNumber: 2
+        fileName: https://platform.iteratehq.com/match-prod-d8d3a28dbf24d5fb1ed8.js
+        functionName: Object.saveAuth
+        source: '    at Object.saveAuth (https://platform.iteratehq.com/match-prod-d8d3a28dbf24d5fb1ed8.js:2:48074)'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: AMCV_A8AB776A5245B4220A490D44%40AdobeOrg
+  value: >-
+    1585540135%7CMCIDTS%7C20321%7CMCMID%7C09863863868700340682057535852388800674%7CMCAAMLH-1756293932%7C6%7CMCAAMB-1756293932%7C6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y%7CMCOPTOUT-1755696332s%7CNONE%7CMCAID%7CNONE%7CvVersion%7C4.4.0
+  domain: today.com
+  path: /
+  expires: 1790249132.95004
+  size: 280
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:25:32.950Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 14558
+        lineNumber: 115
+        functionName: Object.set
+        source: '    at Object.set (<anonymous>:115:14558)'
+      - columnNumber: 5448
+        lineNumber: 116
+        functionName: g.cookieWrite
+        source: '    at g.cookieWrite (<anonymous>:116:5448)'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: _parsely_visitor
+  value: >-
+    {%22id%22:%22pid=96766a08-403d-457b-948c-7c1a389ed0c9%22%2C%22session_count%22:1%2C%22last_session_ts%22:1755689133118}
+  domain: today.com
+  path: /
+  expires: 1789853136
+  size: 135
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T21:25:36.000Z
+  expiresDays: 395.42
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/today.com/p.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/today.com/p.js:7:28147)'
+      - columnNumber: 28354
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/today.com/p.js
+        functionName: n.extendExpiry
+        source: '    at n.extendExpiry (https://cdn.parsely.com/keys/today.com/p.js:7:28354)'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: _awl
+  value: >-
+    2.1755689135.5-b77268c8b26149ee52299110f0a6d1b7-6763652d6575726f70652d7765737431-0
+  domain: today.com
+  path: /
+  expires: 1789817136.668
+  size: 86
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T11:25:36.668Z
+  expiresDays: 395
+  firstPartyStorage: false
+- name: cto_bundle
+  value: >-
+    QRmC3l9iciUyQjUlMkJ0YkdRRTE1eG5BaFNRb05UN0lmVjNrcGdxNUJvTlFVR21lMG1tY09KNmw0c1drQWhQRlRrYXhRWFhTbktwQ1B4eUM1dEJvdzFBYXMlMkIwYWM4T2FyU250M2RET1BtN0V3VHZUazlTNCUzRA
+  domain: criteo.com
+  path: /
+  expires: 1789385134.351773
+  size: 172
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://today.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-09-14T11:25:34.351Z
+  expiresDays: 390
+  log:
+    stack:
+      - fileName: >-
+          https://gum.criteo.com/sync?c=72&r=2&j=TRC.getRTUS&us_privacy=1---&gdpr=0&gdpr_consent=&gdpr_pd=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://gum.criteo.com/sync?c=72&r=2&j=TRC.getRTUS&us_privacy=1---&gdpr=0&gdpr_consent=&gdpr_pd=
+    type: Cookie.HTTP
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: sailthru_content
+  value: 7954a97c9d6a8b13b5bb92c4804dd9de
+  domain: www.today.com
+  path: /
+  expires: 1787225136
+  size: 48
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:25:36.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 121945
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js
+        functionName: Object.create
+        source: '    at Object.create (https://ak.sail-horizon.com/spm/spm.v1.min.js:2:121945)'
+      - columnNumber: 122939
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js
+        functionName: Object.updateSailthruContentCookie
+        source: '    at Object.updateSailthruContentCookie (https://ak.sail-horizon.com/spm/spm.v1.min.js:2:122939)'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: sailthru_visitor
+  value: c7237151-04b0-4ff8-b3eb-e6f81d32d083
+  domain: www.today.com
+  path: /
+  expires: 1787225136
+  size: 52
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:25:36.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 121945
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js
+        functionName: Object.create
+        source: '    at Object.create (https://ak.sail-horizon.com/spm/spm.v1.min.js:2:121945)'
+      - columnNumber: 170933
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js
+        functionName: sr
+        source: '    at sr (https://ak.sail-horizon.com/spm/spm.v1.min.js:2:170933)'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: OptanonConsent
+  value: >-
+    isGpcEnabled=0&datestamp=Wed+Aug+20+2025+12%3A25%3A34+GMT%2B0100+(British+Summer+Time)&version=202309.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=d356dc5e-04dc-4c6e-ae88-58652cc7bdc6&interactionCount=0&landingPath=https%3A%2F%2Fwww.today.com%2Fvideo%2Fexplosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524&groups=1%3A1%2C4%3A1%2C9%3A1%2C7%3A1%2C14%3A1%2C12%3A1%2C11%3A1%2C13%3A1%2COOF%3A1%2CUSP%3A1
+  domain: today.com
+  path: /
+  expires: 1787225134
+  size: 446
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:25:34.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 21322
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js
+        functionName: Ht.setCookie
+        source: '    at Ht.setCookie (https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js:7:21322)'
+      - columnNumber: 19618
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js
+        functionName: Ht.writeCookieParam
+        source: '    at Ht.writeCookieParam (https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js:7:19618)'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: _dpm_id.db1a
+  value: >-
+    71769ded-b6ab-44a4-a50d-90d1cc5ec3a6.1755689133.1.1755689133.1755689133.2514bb3e-f1a9-4a1e-8b7f-3a6c55e54934
+  domain: today.com
+  path: /
+  expires: 1787225133
+  size: 120
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:25:33.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 68659
+        lineNumber: 31
+        fileName: >-
+          https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d
+        functionName: s.cookie
+        source: '    at s.cookie (https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d:31:68659)'
+      - columnNumber: 82187
+        lineNumber: 31
+        fileName: >-
+          https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d
+        functionName: Be
+        source: '    at Be (https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d:31:82187)'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: usprivacy
+  value: 1---
+  domain: www.today.com
+  path: /
+  expires: 1787225133
+  size: 13
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:25:33.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 20
+        lineNumber: 144
+        fileName: https://cdn.cookielaw.org/opt-out/otCCPAiab.js
+        functionName: createCookie
+        source: '    at createCookie (https://cdn.cookielaw.org/opt-out/otCCPAiab.js:144:20)'
+      - columnNumber: 4
+        lineNumber: 203
+        fileName: https://cdn.cookielaw.org/opt-out/otCCPAiab.js
+        functionName: Object.createPrivacyCookie [as create]
+        source: '    at Object.createPrivacyCookie [as create] (https://cdn.cookielaw.org/opt-out/otCCPAiab.js:203:4)'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: receive-cookie-deprecation
+  value: '1'
+  domain: doubleclick.net
+  path: /
+  expires: 1771241135.22991
+  size: 27
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://today.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T11:25:35.229Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: >-
+          https://ad.doubleclick.net/activity;dc_pre=CKi6t9mjmY8DFaRbkQUdYNk2Ug;src=9899657;type=pagel0;cat=count0;ord=7979021220855;npa=0;auiddc=457375360.1755689133;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Windows;uapv=;uaw=0;frm=2;_tu=IFA;gtm=45fe58i1v9190757085za200zd9190757085;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=101509157~103116026~103200004~103233427~104527906~104528501~104684208~104684211~104948813;epver=2;dc_random=aKBWktEnT4NHlo3Mj5MHBNFgGFb0Epu_WQ;~oref=https%3A%2F%2F8168974.fls.doubleclick.net%2Factivityi%3Bdc_pre%3DCMGd5NijmY8DFfIDVQgdhvMPbA%3Bsrc%3D8168974%3Btype%3Dtoday0%3Bcat%3Dtoday0%3Bord%3D6316728890858%3Bnpa%3D0%3Bauiddc%3D457375360.1755689133%3Buaa%3D%3Buab%3D%3Buafvl%3D%3Buamb%3D0%3Buam%3D%3Buap%3DWindows%3Buapv%3D%3Buaw%3D0%3Bfrm%3D0%3B_tu%3DIFA%3Bgtm%3D45fe58j0h2v9190897070za200zd9190897070%3Bgcd%3D13l3l3l3l1l1%3Bdma%3D0%3Bdc_fmt%3D2%3Btag_exp%3D101509157~103116026~103200004~103233427~104527907~104528500~104630779~104630781~104684208~104684211~104948813~105102051%3Bepver%3D2%3Bdc_random%3Dj4ARyZokpSSBTo1Y4IUdBLIYRjrj87usYw%3B_dc_test%3D1%3B~oref%3Dhttps%253A%252F%252Fwww.today.com%252Fvideo%252Fexplosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524%3F?
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ad.doubleclick.net/activity;dc_pre=CKi6t9mjmY8DFaRbkQUdYNk2Ug;src=9899657;type=pagel0;cat=count0;ord=7979021220855;npa=0;auiddc=457375360.1755689133;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Windows;uapv=;uaw=0;frm=2;_tu=IFA;gtm=45fe58i1v9190757085za200zd9190757085;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=101509157~103116026~103200004~103233427~104527906~104528501~104684208~104684211~104948813;epver=2;dc_random=aKBWktEnT4NHlo3Mj5MHBNFgGFb0Epu_WQ;~oref=https%3A%2F%2F8168974.fls.doubleclick.net%2Factivityi%3Bdc_pre%3DCMGd5NijmY8DFfIDVQgdhvMPbA%3Bsrc%3D8168974%3Btype%3Dtoday0%3Bcat%3Dtoday0%3Bord%3D6316728890858%3Bnpa%3D0%3Bauiddc%3D457375360.1755689133%3Buaa%3D%3Buab%3D%3Buafvl%3D%3Buamb%3D0%3Buam%3D%3Buap%3DWindows%3Buapv%3D%3Buaw%3D0%3Bfrm%3D0%3B_tu%3DIFA%3Bgtm%3D45fe58j0h2v9190897070za200zd9190897070%3Bgcd%3D13l3l3l3l1l1%3Bdma%3D0%3Bdc_fmt%3D2%3Btag_exp%3D101509157~103116026~103200004~103233427~104527907~104528500~104630779~104630781~104684208~104684211~104948813~105102051%3Bepver%3D2%3Bdc_random%3Dj4ARyZokpSSBTo1Y4IUdBLIYRjrj87usYw%3B_dc_test%3D1%3B~oref%3Dhttps%253A%252F%252Fwww.today.com%252Fvideo%252Fexplosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524%3F?
+    type: Cookie.HTTP
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: _gcl_au
+  value: 1.1.457375360.1755689133
+  domain: today.com
+  path: /
+  expires: 1763465133
+  size: 31
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T11:25:33.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 376
+        fileName: https://www.googletagmanager.com/gtag/js?id=DC-8168974
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=DC-8168974:376:273)'
+      - columnNumber: 239
+        lineNumber: 378
+        fileName: https://www.googletagmanager.com/gtag/js?id=DC-8168974
+        functionName: ws
+        source: '    at ws (https://www.googletagmanager.com/gtag/js?id=DC-8168974:378:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: adops_master_kvs
+  value: ''
+  domain: www.today.com
+  path: /
+  expires: 1760873134
+  size: 16
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T11:25:34.000Z
+  expiresDays: 60
+  firstPartyStorage: false
+- name: aam_uuid
+  value: '09413135549772407192030485119814676665'
+  domain: today.com
+  path: /
+  expires: 1758281142
+  size: 46
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T11:25:42.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 18962
+        lineNumber: 33
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (<anonymous>:33:18962)'
+      - columnNumber: 14717
+        lineNumber: 33
+        functionName: defaultCallback
+        source: '    at defaultCallback (<anonymous>:33:14717)'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: fw_vcid2
+  value: 174eef3a-9ed9-4a20-8b32-799bbe889f19
+  domain: www.today.com
+  path: /
+  expires: 1758281132
+  size: 44
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T11:25:32.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 6042
+        lineNumber: 1
+        fileName: >-
+          https://nodeassets.nbcnews.com/_next/static/chunks/8739-cf8db0f8d6a7ca7a.js
+        functionName: o
+        source: '    at o (https://nodeassets.nbcnews.com/_next/static/chunks/8739-cf8db0f8d6a7ca7a.js:1:6042)'
+      - columnNumber: 19001
+        lineNumber: 1
+        fileName: >-
+          https://nodeassets.nbcnews.com/_next/static/chunks/4007-108d820dfc386604.js
+        functionName: A
+        source: '    at A (https://nodeassets.nbcnews.com/_next/static/chunks/4007-108d820dfc386604.js:1:19001)'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: s_vnum
+  value: 1758281132920%26vn%3D1
+  domain: today.com
+  path: /
+  expires: 1758281132
+  size: 28
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T11:25:32.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 140
+        lineNumber: 48
+        functionName: AppMeasurement.a.c_w.a.cookieWrite
+        source: '    at AppMeasurement.a.c_w.a.cookieWrite (<anonymous>:48:140)'
+      - lineNumber: 21
+        fileName: ':353'
+        functionName: AppMeasurement.eval [as getVisitNum]
+        source: '    at AppMeasurement.eval [as getVisitNum] (:353:21'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: RT
+  value: >-
+    "z=1&dm=www.today.com&si=6f168fcd-56da-46cf-b1fd-82521bdb3461&ss=mejvz7sc&sl=1&tt=4os&bcn=%2F%2F0217991e.akstat.io%2F&ld=4ow"
+  domain: www.today.com
+  path: /
+  expires: 1756293937
+  size: 127
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T11:25:37.000Z
+  expiresDays: 7
+  log:
+    stack:
+      - columnNumber: 7313
+        lineNumber: 10
+        fileName: https://s.go-mpulse.net/boomerang/NNRUV-6MBQV-4TXDB-8TCWH-C36J3
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://s.go-mpulse.net/boomerang/NNRUV-6MBQV-4TXDB-8TCWH-C36J3:10:7313)'
+      - columnNumber: 124939
+        lineNumber: 10
+        fileName: https://s.go-mpulse.net/boomerang/NNRUV-6MBQV-4TXDB-8TCWH-C36J3
+        functionName: Object.updateCookie
+        source: '    at Object.updateCookie (https://s.go-mpulse.net/boomerang/NNRUV-6MBQV-4TXDB-8TCWH-C36J3:10:124939)'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: _lr_geo_location
+  value: GB
+  domain: www.today.com
+  path: /
+  expires: 1755775535.724633
+  size: 18
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T11:25:35.724Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 81910
+        lineNumber: 1
+        fileName: https://ats.rlcdn.com/ats.js
+        functionName: u
+        source: '    at u (https://ats.rlcdn.com/ats.js:1:81910)'
+      - columnNumber: 108256
+        lineNumber: 1
+        fileName: https://ats.rlcdn.com/ats.js
+        source: '    at https://ats.rlcdn.com/ats.js:1:108256'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: ak_bmsc
+  value: >-
+    59C073677857637ACDFA1DCBC4ED94C9~000000000000000000000000000000~YAAQXkvdWNmSdquYAQAAPyE6xxztr5O5fnsE2qk58B8kyh/A0uVhgOrreUdZPeTDt8Wki2ikEJRiXYaheZdtziE7nXCn59k+jBBrfxcCYtv5GRuYlh6Ar9hZJUYxyGEbcHrU0pj8r2vg52WZxqLFcJkyKPu5PUQ7PdaOTa+4GX14rYnuXUlqCPe4gQ8nZ1fpakYgVOdJna9ogoTtZQjavqFHN02XWqSiISA1tbXxIBjH7HJLZf0QLAlkJ6RFw6oxF6I//3NeYIHwGdfM3YSMlWNBc9xDqoIcCC7Y5zM3cV6kRLSKVqUj0acgbGNYFyqpFkrNQArovXGighLOQQuhX0mPi6CbO457dmxSZTTevbdCSvtXJEQSoukVCXDcSUSMSUFJ8iK01k2DpVMXU/GgMZ9h7osACjjJHUV1NeFv4ZaqZk4MwrseWZsv7CN/g+Q5HqRJPQi2qyTrjQdDVHlONlZuMaWTaWodhJ/Teup3QQX+KifXfi4=
+  domain: today.com
+  path: /
+  expires: 1755696331.156062
+  size: 571
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T13:25:31.156Z
+  expiresDays: 0.08
+  log:
+    stack:
+      - fileName: https://www.today.com/bentoapi/curatedList/tdcl00077889900/2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.today.com/bentoapi/curatedList/tdcl00077889900/2
+    type: Cookie.HTTP
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: prevVal_pn
+  value: >-
+    today%3Acanonical%20video%3Aexplosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  domain: today.com
+  path: /
+  expires: 1755690941
+  size: 113
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:55:41.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 140
+        lineNumber: 48
+        functionName: AppMeasurement.a.c_w.a.cookieWrite
+        source: '    at AppMeasurement.a.c_w.a.cookieWrite (<anonymous>:48:140)'
+      - lineNumber: 26
+        fileName: ':331'
+        functionName: AppMeasurement.eval [as getPreviousValue]
+        source: '    at AppMeasurement.eval [as getPreviousValue] (:331:26'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: s_invisit
+  value: 'true'
+  domain: today.com
+  path: /
+  expires: 1755690941
+  size: 13
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:55:41.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 140
+        lineNumber: 48
+        functionName: AppMeasurement.a.c_w.a.cookieWrite
+        source: '    at AppMeasurement.a.c_w.a.cookieWrite (<anonymous>:48:140)'
+      - lineNumber: 21
+        fileName: ':353'
+        functionName: AppMeasurement.eval [as getVisitNum]
+        source: '    at AppMeasurement.eval [as getVisitNum] (:353:21'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: _parsely_session
+  value: >-
+    {%22sid%22:1%2C%22surl%22:%22https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524%22%2C%22sref%22:%22%22%2C%22sts%22:1755689133118%2C%22slts%22:0}
+  domain: today.com
+  path: /
+  expires: 1755690936
+  size: 213
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:55:36.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/today.com/p.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/today.com/p.js:7:28147)'
+      - columnNumber: 28354
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/today.com/p.js
+        functionName: n.extendExpiry
+        source: '    at n.extendExpiry (https://cdn.parsely.com/keys/today.com/p.js:7:28354)'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: sailthru_pageviews
+  value: '1'
+  domain: www.today.com
+  path: /
+  expires: 1755690935
+  size: 19
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:55:35.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 121945
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js
+        functionName: Object.create
+        source: '    at Object.create (https://ak.sail-horizon.com/spm/spm.v1.min.js:2:121945)'
+      - columnNumber: 123101
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js
+        functionName: Object.updatePageviewsCookie
+        source: '    at Object.updatePageviewsCookie (https://ak.sail-horizon.com/spm/spm.v1.min.js:2:123101)'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: _dpm_ses.db1a
+  value: '*'
+  domain: today.com
+  path: /
+  expires: 1755690933
+  size: 14
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:55:33.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 68659
+        lineNumber: 31
+        fileName: >-
+          https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d
+        functionName: s.cookie
+        source: '    at s.cookie (https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d:31:68659)'
+      - columnNumber: 82187
+        lineNumber: 31
+        fileName: >-
+          https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d
+        functionName: Be
+        source: '    at Be (https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d:31:82187)'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: BI_UI_previousPage
+  value: direct
+  domain: today.com
+  path: /
+  expires: 1755690932
+  size: 24
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:55:32.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 25
+        lineNumber: 40
+        functionName: Object.write
+        source: '    at Object.write (<anonymous>:40:25)'
+      - columnNumber: 31
+        lineNumber: 83
+        functionName: Object.save
+        source: '    at Object.save (<anonymous>:83:31)'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: BI_UI_referrer
+  value: direct
+  domain: today.com
+  path: /
+  expires: 1755690932
+  size: 20
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:55:32.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 25
+        lineNumber: 40
+        functionName: Object.write
+        source: '    at Object.write (<anonymous>:40:25)'
+      - columnNumber: 31
+        lineNumber: 83
+        functionName: Object.save
+        source: '    at Object.save (<anonymous>:83:31)'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: _dd_s
+  value: rum=0&expire=1755690042902
+  domain: www.today.com
+  path: /
+  expires: 1755690043
+  size: 31
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:40:43.000Z
+  expiresDays: 0.01
+  log:
+    stack:
+      - columnNumber: 109112
+        lineNumber: 5
+        fileName: >-
+          https://nodeassets.nbcnews.com/_next/static/chunks/pages/_app-81e744f4e102490e.js
+        functionName: tC
+        source: '    at tC (https://nodeassets.nbcnews.com/_next/static/chunks/pages/_app-81e744f4e102490e.js:5:109112)'
+      - columnNumber: 200241
+        lineNumber: 5
+        fileName: >-
+          https://nodeassets.nbcnews.com/_next/static/chunks/pages/_app-81e744f4e102490e.js
+        functionName: e.type.o.persistSession
+        source: '    at e.type.o.persistSession (https://nodeassets.nbcnews.com/_next/static/chunks/pages/_app-81e744f4e102490e.js:5:200241)'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: BI_UI_icid
+  domain: today.com
+  path: /
+  value: 'true'
+  expires: 1970-01-01T00:00:00.000Z
+  log:
+    stack:
+      - columnNumber: 25
+        lineNumber: 40
+        functionName: Object.write
+        source: '    at Object.write (<anonymous>:40:25)'
+      - columnNumber: 24
+        lineNumber: 70
+        functionName: Object.remove
+        source: '    at Object.remove (<anonymous>:70:24)'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  expiresDays: -20320.48
+  session: false
+  firstPartyStorage: false
+- name: ng_geolocation
+  value: GB
+  domain: today.com
+  path: /
+  expires: -1
+  size: 16
+  httpOnly: false
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: https://www.today.com/bentoapi/curatedList/tdcl00077889900/2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.today.com/bentoapi/curatedList/tdcl00077889900/2
+    type: Cookie.HTTP
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: AMCVS_A8AB776A5245B4220A490D44%40AdobeOrg
+  value: '1'
+  domain: today.com
+  path: /
+  expires: -1
+  size: 42
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 14558
+        lineNumber: 115
+        functionName: Object.set
+        source: '    at Object.set (<anonymous>:115:14558)'
+      - columnNumber: 5448
+        lineNumber: 116
+        functionName: g.cookieWrite
+        source: '    at g.cookieWrite (<anonymous>:116:5448)'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: s_cc
+  value: 'true'
+  domain: today.com
+  path: /
+  expires: -1
+  size: 8
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 140
+        lineNumber: 48
+        functionName: AppMeasurement.a.c_w.a.cookieWrite
+        source: '    at AppMeasurement.a.c_w.a.cookieWrite (<anonymous>:48:140)'
+      - columnNumber: 397
+        lineNumber: 68
+        functionName: AppMeasurement.a.Pb
+        source: '    at AppMeasurement.a.Pb (<anonymous>:68:397)'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  firstPartyStorage: false
+- name: ng_geolocation
+  domain: nbcnews.com
+  path: /
+  value: GB
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://nodeassets.nbcnews.com/cdnassets/projects/ramen/favicon/today/all-other-sizes-PNG.ico/android-icon-192x192.png
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://nodeassets.nbcnews.com/cdnassets/projects/ramen/favicon/today/all-other-sizes-PNG.ico/android-icon-192x192.png
+    type: Cookie.HTTP
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  session: true
+  firstPartyStorage: false
+- name: test
+  domain: today.com
+  path: /
+  value: cookie
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 14558
+        lineNumber: 115
+        functionName: Object.set
+        source: '    at Object.set (<anonymous>:115:14558)'
+      - columnNumber: 15002
+        lineNumber: 115
+        functionName: $
+        source: '    at $ (<anonymous>:115:15002)'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  session: true
+  firstPartyStorage: false
+- name: _sp_root_domain_test_1755689133053
+  domain: com
+  path: /
+  value: _test_value_1755689133053
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 68659
+        lineNumber: 31
+        fileName: >-
+          https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d
+        functionName: s.cookie
+        source: '    at s.cookie (https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d:31:68659)'
+      - columnNumber: 68108
+        lineNumber: 31
+        fileName: >-
+          https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d
+        functionName: s.findRootDomain
+        source: '    at s.findRootDomain (https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d:31:68108)'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  session: true
+  firstPartyStorage: false
+- name: _sp_root_domain_test_1755689133053
+  domain: today.com
+  path: /
+  value: _test_value_1755689133053
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 68659
+        lineNumber: 31
+        fileName: >-
+          https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d
+        functionName: s.cookie
+        source: '    at s.cookie (https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d:31:68659)'
+      - columnNumber: 68108
+        lineNumber: 31
+        fileName: >-
+          https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d
+        functionName: s.findRootDomain
+        source: '    at s.findRootDomain (https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d:31:68108)'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  session: true
+  firstPartyStorage: false
+- name: cookies.js_dtest
+  domain: today.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/today.com/p.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/today.com/p.js:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/today.com/p.js
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/today.com/p.js:7:28423)'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  session: true
+  firstPartyStorage: false
+- name: mps_saved_location
+  domain: mps.nbcuni.com
+  path: /
+  value: >-
+    %2Frequest%2Fpage%2Fjson%2Fparams%2F%3FCALLBACK%3DmpsCallback%26cat%3Dhome%26cag%255Bplatform%255D%3Dramen%26adunit%3D%252F2620%252Ftoday%26type%3Dbentovideo%26content_id%3Dmmvo244767813524%26site%3Dnbcnews-bento%26path%3D%252Fvideo%252Fexplosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524%26cag%255Badunit1%255D%3D2620%26cag%255Badunit2%255D%3Dtoday%26title%3DExplosion%2520at%2520US%2520Steel%2520Plant%2520Kills%25202%2520Injures%2520At%2520Least%252010%2520Others%26ismobile%3Dfalse%26NOLOAD%3Dmpstools%26USE_OVERLAY%3D0%26IRSOURCE%3Dfalse%26ASYNC%3D1
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://mps.nbcuni.com/request/page/json/params/?CALLBACK=mpsCallback&cat=home&cag%5Bplatform%5D=ramen&adunit=%2F2620%2Ftoday&type=bentovideo&content_id=mmvo244767813524&site=nbcnews-bento&path=%2Fvideo%2Fexplosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524&cag%5Badunit1%5D=2620&cag%5Badunit2%5D=today&title=Explosion%20at%20US%20Steel%20Plant%20Kills%202%20Injures%20At%20Least%2010%20Others&ismobile=false&NOLOAD=mpstools&USE_OVERLAY=0&IRSOURCE=false&ASYNC=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://mps.nbcuni.com/request/page/json/params/?CALLBACK=mpsCallback&cat=home&cag%5Bplatform%5D=ramen&adunit=%2F2620%2Ftoday&type=bentovideo&content_id=mmvo244767813524&site=nbcnews-bento&path=%2Fvideo%2Fexplosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524&cag%5Badunit1%5D=2620&cag%5Badunit2%5D=today&title=Explosion%20at%20US%20Steel%20Plant%20Kills%202%20Injures%20At%20Least%2010%20Others&ismobile=false&NOLOAD=mpstools&USE_OVERLAY=0&IRSOURCE=false&ASYNC=1
+    type: Cookie.HTTP
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  session: true
+  firstPartyStorage: false
+- name: cookietest
+  domain: www.today.com
+  path: /video
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 21
+        lineNumber: 519
+        fileName: https://mps.nbcuni.com/fetch/ext/load-nbcnews-bento.js?nowrite=jq
+        functionName: Object.c
+        source: '    at Object.c (https://mps.nbcuni.com/fetch/ext/load-nbcnews-bento.js?nowrite=jq:519:21)'
+      - columnNumber: 16
+        lineNumber: 527
+        fileName: https://mps.nbcuni.com/fetch/ext/load-nbcnews-bento.js?nowrite=jq
+        functionName: Object.w
+        source: '    at Object.w (https://mps.nbcuni.com/fetch/ext/load-nbcnews-bento.js?nowrite=jq:527:16)'
+    type: Cookie.JS
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  session: true
+  firstPartyStorage: false
+- name: _cfuvid
+  domain: lightboxcdn.com
+  path: /
+  value: 2ZB4blNj69KRnOXcZGXVqJO0PfPGmn3SHdJDxlFEqrQ-1755689135384-0.0.1.1-604800000
+  expires: -1
+  log:
+    stack:
+      - fileName: https://www.lightboxcdn.com/static/fb_lightbox.2.1.5.css?cb=20240725
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.lightboxcdn.com/static/fb_lightbox.2.1.5.css?cb=20240725
+    type: Cookie.HTTP
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  session: true
+  firstPartyStorage: false
+- name: TiPMix
+  domain: api.lightboxcdn.com
+  path: /
+  value: '76.94630490264217'
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://api.lightboxcdn.com/z9gd/44095/www.today.com/jsonp/z?cb=1755689136431&dre=l&callback=jQuery112406849897418748904_1755689136422&_=1755689136423
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://api.lightboxcdn.com/z9gd/44095/www.today.com/jsonp/z?cb=1755689136431&dre=l&callback=jQuery112406849897418748904_1755689136422&_=1755689136423
+    type: Cookie.HTTP
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  session: true
+  firstPartyStorage: false
+- name: x-ms-routing-name
+  domain: api.lightboxcdn.com
+  path: /
+  value: self
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://api.lightboxcdn.com/z9gd/44095/www.today.com/jsonp/z?cb=1755689136431&dre=l&callback=jQuery112406849897418748904_1755689136422&_=1755689136423
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://api.lightboxcdn.com/z9gd/44095/www.today.com/jsonp/z?cb=1755689136431&dre=l&callback=jQuery112406849897418748904_1755689136422&_=1755689136423
+    type: Cookie.HTTP
+    location: >-
+      https://www.today.com/video/explosion-at-us-steel-plant-kills-2-injures-at-least-10-others-244767813524
+  session: true
+  firstPartyStorage: false

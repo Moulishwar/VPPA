@@ -1,0 +1,714 @@
+- url: >-
+    https://cmp.osano.com/16A1AnRt2Fn8i1unj/1edc45d9-1a78-48b2-9035-037b31df744a/osano.js
+  query: null
+  filter: '||cmp.osano.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:14:39 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with fanboy-annoyance.txt filter ||cmp.osano.com^
+  occurrances: 1
+- url: >-
+    https://www.bostonherald.com/wp-content/plugins/loader-wp/static/loader.min.js?ver=1.6.4
+  query:
+    ver: 1.6.4
+  filter: /loader-wp/static/loader.min.js?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:39 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter /loader-wp/static/loader.min.js?
+  occurrances: 1
+- url: https://cdn.sophi.io/sdks/paywall/1/stable/main.js?ver=6.8.2
+  query:
+    ver: 6.8.2
+  filter: '||sophi.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:39 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter ||sophi.io^$third-party
+  occurrances: 1
+- url: https://cdn.sophi.io/sdks/abtest/1207387832.js?ver=6.8.2
+  query:
+    ver: 6.8.2
+  filter: '||sophi.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:39 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter ||sophi.io^$third-party
+  occurrances: 1
+- url: https://cdn.parsely.com/keys/bostonherald.com/p.js?ver=3.20.6
+  query:
+    ver: 3.20.6
+  filter: '||parsely.com/keys/$script,third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:39 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter
+        ||parsely.com/keys/$script,third-party
+  occurrances: 1
+- url: https://stats.wp.com/e-202534.js
+  query: null
+  filter: '||stats.wp.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:39 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter ||stats.wp.com^
+  occurrances: 1
+- url: >-
+    https://cdn.p-n.io/pushly-sdk.min.js?domain_key=Rncqm88TXVNQmmtPBkhRPaN7L3XJCGZ33eJS&ver=6.8.2
+  query:
+    domain_key: Rncqm88TXVNQmmtPBkhRPaN7L3XJCGZ33eJS
+    ver: 6.8.2
+  filter: /pushly-sdk.min.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:39 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter /pushly-sdk.min.js
+  occurrances: 2
+- url: >-
+    https://www.bostonherald.com/wp-content/mu-plugins/jetpack-14.9/_inc/build/sharedaddy/sharing.min.js?ver=14.9.1
+  query:
+    ver: 14.9.1
+  filter: /sharedaddy/sharing.min.js
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:14:39 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with fanboy-annoyance.txt filter /sharedaddy/sharing.min.js
+  occurrances: 1
+- url: https://az416426.vo.msecnd.net/scripts/a/ai.0.js
+  query: null
+  filter: '||msecnd.net/scripts/a/ai.'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:40 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter ||msecnd.net/scripts/a/ai.
+  occurrances: 2
+- url: https://www.googletagmanager.com/gtm.js?id=GTM-TLFP4R
+  query:
+    id: GTM-TLFP4R
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:40 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 2
+- url: https://medianewsgroup.blueconic.net/DG/DEFAULT/cs?&callback=bc_json990
+  query:
+    '': null
+    callback: bc_json990
+  filter: '||blueconic.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:41 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter ||blueconic.net^$third-party
+  occurrances: 2
+- url: https://cmp.osano.com/
+  query: null
+  filter: '||cmp.osano.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:14:41 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with fanboy-annoyance.txt
+        filter ||cmp.osano.com^
+  occurrances: 1
+- url: >-
+    https://cmp.osano.com/16A1AnRt2Fn8i1unj/1edc45d9-1a78-48b2-9035-037b31df744a/osano-ui.js
+  query: null
+  filter: '||cmp.osano.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:14:41 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with fanboy-annoyance.txt filter ||cmp.osano.com^
+  occurrances: 1
+- url: >-
+    https://cmp.osano.com/16A1AnRt2Fn8i1unj/1edc45d9-1a78-48b2-9035-037b31df744a/en-gb.json
+  query: null
+  filter: '||cmp.osano.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:14:41 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with fanboy-annoyance.txt filter ||cmp.osano.com^
+  occurrances: 2
+- url: >-
+    https://pixel.wp.com/g.gif?v=ext&blog=153476095&post=4934839&tz=-4&srv=www.bostonherald.com&hp=vip&j=1%3A14.9.1&host=www.bostonherald.com&ref=&fcp=1488&rand=0.9556276752812553
+  query:
+    v: ext
+    blog: 153476095
+    post: 4934839
+    tz: -4
+    srv: www.bostonherald.com
+    hp: vip
+    j: 1:14.9.1
+    host: www.bostonherald.com
+    ref: ''
+    fcp: 1488
+    rand: 0.9556276752812553
+  filter: '||pixel.wp.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:41 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter ||pixel.wp.com^
+  occurrances: 1
+- url: https://www.googletagmanager.com/gtag/js?id=AW-11039169174
+  query:
+    id: AW-11039169174
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:41 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 3
+- url: https://sdk.mrf.io/statics/marfeel-sdk.js?id=5546
+  query:
+    id: 5546
+  filter: '||mrf.io/statics/marfeel-sdk.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:41 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter ||mrf.io/statics/marfeel-sdk.js
+  occurrances: 1
+- url: >-
+    https://www.googletagmanager.com/td?id=GTM-TLFP4R&v=3&t=t&pid=941211569&seq=1&exp=101509157~103116026~103200004~103233427~104684208~104684211&dl=www.bostonherald.com%2F2024%2F07%2F15%2Fvideo-the-trump-assassination-attempt-detailed%2F&tdp=GTM-TLFP4R;1194413;0;0;0&frm=0&rtg=1194413&slo=31&hlo=35&lst=1&bt=0&ct=3&z=0
+  query:
+    id: GTM-TLFP4R
+    v: 3
+    t: t
+    pid: 941211569
+    seq: 1
+    exp: 101509157~103116026~103200004~103233427~104684208~104684211
+    dl: >-
+      www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+    tdp: GTM-TLFP4R;1194413;0;0;0
+    frm: 0
+    rtg: 1194413
+    slo: 31
+    hlo: 35
+    lst: 1
+    bt: 0
+    ct: 3
+    z: 0
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:41 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: >-
+    https://sb.scorecardresearch.com/b?c1=2&c2=6035443&ns__t=1755699281786&ns_c=UTF-8&c8=Video%3A%20The%20Trump%20assassination%20attempt%20detailed%20in%20multiple%20views&c7=https%3A%2F%2Fwww.bostonherald.com%2F2024%2F07%2F15%2Fvideo-the-trump-assassination-attempt-detailed%2F&c9=
+  query:
+    c1: 2
+    c2: 6035443
+    ns__t: 1755699281786
+    ns_c: UTF-8
+    c8: 'Video: The Trump assassination attempt detailed in multiple views'
+    c7: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+    c9: ''
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:41 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: >-
+    https://www.googletagmanager.com/static/service_worker/5840/sw_iframe.html?origin=https%3A%2F%2Fwww.bostonherald.com
+  query:
+    origin: https://www.bostonherald.com
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:41 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||googletagmanager.com^
+  occurrances: 1
+- url: >-
+    https://paywall.sophi.io/hosts/www.bostonherald.com/decisions/me?content.id=4934839&page.section=Politics&visitor.type=anonymous&visitor.isReturning=false&visitor.visit.timezone=Europe%2FLondon&visitor.visit.referrer=direct&visitor.device.viewer=Chrome&visitor.device.os=Linux&visitor.device.type=&visitor.pageViewByArticleCount=1
+  query:
+    content.id: 4934839
+    page.section: Politics
+    visitor.type: anonymous
+    visitor.isReturning: false
+    visitor.visit.timezone: Europe/London
+    visitor.visit.referrer: direct
+    visitor.device.viewer: Chrome
+    visitor.device.os: Linux
+    visitor.device.type: ''
+    visitor.pageViewByArticleCount: 1
+  filter: '||sophi.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:42 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter ||sophi.io^$third-party
+  occurrances: 1
+- url: >-
+    https://f023.bostonherald.com/DG/DEFAULT/rest/rpc/989?referer=https%3A%2F%2Fwww.bostonherald.com%2F2024%2F07%2F15%2Fvideo-the-trump-assassination-attempt-detailed%2F&bcsessionid=&bctempid=&overruleReferrer=&time=2025-08-20T15%3A14%3A42%2B01%3A00&ts=1755699282194
+  query:
+    referer: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+    bcsessionid: ''
+    bctempid: ''
+    overruleReferrer: ''
+    time: '2025-08-20T15:14:42+01:00'
+    ts: 1755699282194
+  filter: /DG/DEFAULT/rest/*
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:42 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter /DG/DEFAULT/rest/*
+  occurrances: 4
+- url: >-
+    https://region1.google-analytics.com/g/collect?v=2&tid=G-MX7K631D6D&gtm=45je58i1v9135577761z871194413za200zb71194413zd71194413&_p=1755699280669&gcs=G10-&gcd=13m3l3m3m5l1&npa=1&dma_cps=-&dma=1&tcfd=14n4a&tag_exp=101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948813&cid=1821097049.1755699283&ecid=2010644256&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=denied&ec_mode=a&_s=1&sid=1755699282&sct=1&seg=0&dl=https%3A%2F%2Fwww.bostonherald.com%2F2024%2F07%2F15%2Fvideo-the-trump-assassination-attempt-detailed%2F&dt=Video%3A%20The%20Trump%20assassination%20attempt%20detailed%20in%20multiple%20views&tfd=3201
+  query:
+    v: 2
+    tid: G-MX7K631D6D
+    gtm: 45je58i1v9135577761z871194413za200zb71194413zd71194413
+    _p: 1755699280669
+    gcs: G10-
+    gcd: 13m3l3m3m5l1
+    npa: 1
+    dma_cps: '-'
+    dma: 1
+    tcfd: 14n4a
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948813
+    cid: 1821097049.17557
+    ecid: 2010644256
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: denied
+    ec_mode: a
+    _s: 1
+    sid: 1755699282
+    sct: 1
+    seg: 0
+    dl: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+    dt: 'Video: The Trump assassination attempt detailed in multiple views'
+    tfd: 3201
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:42 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter
+        ||google-analytics.com^$third-party
+  occurrances: 5
+- url: >-
+    https://api-mg2.db-ip.com/v2/p14891b727f063924f0d86d8a8e5063678abd2ac/self?_=1755699282712
+  query:
+    _: 1755699282712
+  filter: '||db-ip.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:42 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter ||db-ip.com^$third-party
+  occurrances: 1
+- url: https://ams-pageview-public.s3.amazonaws.com/1x1-pixel.png?id=e8cc1e6be83d
+  query:
+    id: e8cc1e6be83d
+  filter: '||ams-pageview-public.s3.amazonaws.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:42 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter
+        ||ams-pageview-public.s3.amazonaws.com^
+  occurrances: 1
+- url: https://cdn.id5-sync.com/api/1.0/id5-api.js
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:43 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter ||id5-sync.com^
+  occurrances: 1
+- url: >-
+    https://f023.bostonherald.com/DG/DEFAULT/rest/rpc/989/LB-Zone-2?referer=https%3A%2F%2Fwww.bostonherald.com%2F2024%2F07%2F15%2Fvideo-the-trump-assassination-attempt-detailed%2F&bcsessionid=&bctempid=547cef08-ba94-4adf-8b92-a6c93999876b&overruleReferrer=&time=2025-08-20T15%3A14%3A43%2B01%3A00&ts=1755699283229
+  query:
+    referer: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+    bcsessionid: ''
+    bctempid: 547cef08-ba94-4adf-8b92-a6c93999876b
+    overruleReferrer: ''
+    time: '2025-08-20T15:14:43+01:00'
+    ts: 1755699283229
+  filter: /DG/DEFAULT/rest/*
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:43 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter /DG/DEFAULT/rest/*
+  occurrances: 1
+- url: https://fundingchoicesmessages.google.com/i/138871148?ers=3
+  query:
+    ers: 3
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:14:43 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: https://cdn.pranmcpkx.com/index.js
+  query: null
+  filter: '||pranmcpkx.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:43 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter ||pranmcpkx.com^$third-party
+  occurrances: 1
+- url: >-
+    https://fundingchoicesmessages.google.com/el/AGSKWxXrwGS_mMZlgNtaQ2WpyeKnhKugrAhi50fcAWqxwilAx6Gvzj0zaDtofn31O04JlHTMdFLU8jArzaUWNmXSKTF6dbEN7DTny10sRWouIpbR_gYuSZYXJOHBOxjEUstUdh97awKhEw==
+  query: null
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:14:43 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: >-
+    https://fundingchoicesmessages.google.com/f/AGSKWxUtRnqwYku7kl1-D8Mms8mTORXf92uKd2j25vtpvk6VcX6ltGaaJ1cxppljMGr4lshvMkKX1W8-bf6mSfGK2RJI-VD-2yahjJwe5xqRxIGM5EO9PwA-_Kg1ArMQMBFDruyg40JvhA==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1Njk5MjgzLDY0MTAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly93d3cuYm9zdG9uaGVyYWxkLmNvbS8yMDI0LzA3LzE1L3ZpZGVvLXRoZS10cnVtcC1hc3Nhc3NpbmF0aW9uLWF0dGVtcHQtZGV0YWlsZWQvIixudWxsLFtbOCwicmctVFVSTzhEYnciXSxbOSwiZW4tR0IiXSxbMTksIjEiXSxbMTcsIlswXSJdLFsyNCwiIl0sWzI1LCJbWzMxMDYxNjkxLDMxMDYxNjkyXV0iXSxbMjksImZhbHNlIl1dXQ
+  query:
+    fccs: >-
+      W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1Njk5MjgzLDY0MTAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly93d3cuYm9zdG9uaGVyYWxkLmNvbS8yMDI0LzA3LzE1L3ZpZGVvLXRoZS10cnVtcC1hc3Nhc3NpbmF0aW9uLWF0dGVtcHQtZGV0YWlsZWQvIixudWxsLFtbOCwicmctVFVSTzhEYnciXSxbOSwiZW4tR0IiXSxbMTksIjEiXSxbMTcsIlswXSJdLFsyNCwiIl0sWzI1LCJbWzMxMDYxNjkxLDMxMDYxNjkyXV0iXSxbMjksImZhbHNlIl1dXQ
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:14:43 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: >-
+    https://prod-dfm-proxy-connext.azurewebsites.net/api/views?UserId=7d93d9f4713da51006fd068bcc5d410a&ConfigCode=SOPHIBOS&SiteCode=DFM&SettingsKey=NORCAL%2CBH
+  query:
+    UserId: 7d93d9f4713da51006fd068bcc5d410a
+    ConfigCode: SOPHIBOS
+    SiteCode: DFM
+    SettingsKey: NORCAL,BH
+  filter: '||azurewebsites.net/api/views?'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:44 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter ||azurewebsites.net/api/views?
+  occurrances: 2
+- url: https://js-agent.newrelic.com/nr-rum-1.295.0.min.js
+  query: null
+  filter: '||newrelic.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:44 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter ||newrelic.com^$third-party
+  occurrances: 1
+- url: https://dc.services.visualstudio.com/v2/track
+  query: null
+  filter: '||visualstudio.com/v2/track'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:44 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter ||visualstudio.com/v2/track
+  occurrances: 2
+- url: >-
+    https://pagead2.googlesyndication.com/pagead/gen_204?id=ama_stats&su=www.bostonherald.com&doc=complete&pg_h=5058&pg_w=1680&pg_hs=5058&c=0&aa_c=0&d=0&all_d=0&ard=0&all_ard=0&dt=d
+  query:
+    id: ama_stats
+    su: www.bostonherald.com
+    doc: complete
+    pg_h: 5058
+    pg_w: 1680
+    pg_hs: 5058
+    c: 0
+    aa_c: 0
+    d: 0
+    all_d: 0
+    ard: 0
+    all_ard: 0
+    dt: d
+  filter: /gen_204?$image,other,ping,script
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:44 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter
+        /gen_204?$image,other,ping,script
+  occurrances: 1
+- url: https://k.p-n.io/event-stream
+  query: null
+  filter: '||k.p-n.io/event-stream'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:44 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter ||k.p-n.io/event-stream
+  occurrances: 1
+- url: >-
+    https://bam.nr-data.net/1/7998548d3f?a=166617747&v=1.295.0&to=Ml0BbUEAXENYUBBfWAsXIlpHCF1eFkANWFAJXQ%3D%3D&rst=5620&ck=0&s=0&ref=https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/&ptid=8da4317a71a27dc3&ap=459&be=148&fe=5256&dc=1801&at=HhoWGwkaTxwbUkYMTBhF&perf=%7B%22timing%22:%7B%22of%22:1755699279341,%22n%22:0,%22f%22:1,%22dn%22:12,%22dne%22:13,%22c%22:13,%22s%22:31,%22ce%22:130,%22rq%22:130,%22rp%22:149,%22rpe%22:175,%22di%22:1781,%22ds%22:1943,%22de%22:1949,%22dc%22:5390,%22l%22:5391,%22le%22:5404%7D,%22navigation%22:%7B%7D%7D&fp=1348&fcp=1488
+  query:
+    a: 166617747
+    v: 1.295.0
+    to: Ml0BbUEAXENYUBBfWAsXIlpHCF1eFkANWFAJXQ==
+    rst: 5620
+    ck: 0
+    s: 0
+    ref: >-
+      https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+    ptid: 8da4317a71a27dc3
+    ap: 459
+    be: 148
+    fe: 5256
+    dc: 1801
+    at: HhoWGwkaTxwbUkYMTBhF
+    perf:
+      timing:
+        of: 1755699279341
+        'n': 0
+        f: 1
+        dn: 12
+        dne: 13
+        c: 13
+        s: 31
+        ce: 130
+        rq: 130
+        rp: 149
+        rpe: 175
+        di: 1781
+        ds: 1943
+        de: 1949
+        dc: 5390
+        l: 5391
+        le: 5404
+      navigation: {}
+    fp: 1348
+    fcp: 1488
+  filter: '||nr-data.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:44 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter ||nr-data.net^$third-party
+  occurrances: 1
+- url: >-
+    https://csi.gstatic.com/csi?v=2&s=pagead&action=csi_pagead&dmc=8&top=1&puid=1~mek20t8d&c=5775262007497415&e=31086815%2C31094144%2C83321072%2C31061691%2C31061692&ctx=1&met.9=1.2bh~2.2po&met.10=1_6.CAAQABjwhl8gsR0oAA~1_7.CAAQABjwhl8gsR0oAA~1_5.CAAQABjwhl8gsR0oAQ~1_4.CAAQABjwhl8gsR0oAQ~1_9.CAAQABjwhl8gsR0oAA~1_2.CAAQABjwhl8gsR0oAQ~1_3.CAAQABjwhl8gsR0oAQ~1_8.CAAQABjwhl8gsR0oAA~1_1.CAAQABjwhl8gsR0oAQ~1_6.CAAQABjwhl8gsB4oAQ~1_6.CAAQABjwhl8gjiooAA&met.3=112.369_1~113.46o_4&met.1=1.mek20q24~6.1~7.c~8.d~9.d~10.3m~11.v~12.3m~13.45~14.4w~15.49~16.1dh~17.1hz~18.1i5~19.45r~20.45r~21.464~22.11g~23.15c
+  query:
+    v: 2
+    s: pagead
+    action: csi_pagead
+    dmc: 8
+    top: 1
+    puid: 1~mek20t8d
+    c: 5775262007497415
+    e: 31086815,31094144,83321072,31061691,31061692
+    ctx: 1
+    met.9: 1.2bh~2.2po
+    met.10: >-
+      1_6.CAAQABjwhl8gsR0oAA~1_7.CAAQABjwhl8gsR0oAA~1_5.CAAQABjwhl8gsR0oAQ~1_4.CAAQABjwhl8gsR0oAQ~1_9.CAAQABjwhl8gsR0oAA~1_2.CAAQABjwhl8gsR0oAQ~1_3.CAAQABjwhl8gsR0oAQ~1_8.CAAQABjwhl8gsR0oAA~1_1.CAAQABjwhl8gsR0oAQ~1_6.CAAQABjwhl8gsB4oAQ~1_6.CAAQABjwhl8gjiooAA
+    met.3: 112.369_1~113.46o_4
+    met.1: >-
+      1.mek20q24~6.1~7.c~8.d~9.d~10.3m~11.v~12.3m~13.45~14.4w~15.49~16.1dh~17.1hz~18.1i5~19.45r~20.45r~21.464~22.11g~23.15c
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:46 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: https://events.newsroom.bi/ingest.php
+  query: null
+  filter: '||events.newsroom.bi^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:14:47 GMT
+  stack:
+    - fileName: >-
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+      source: >-
+        requested from
+        https://www.bostonherald.com/2024/07/15/video-the-trump-assassination-attempt-detailed/
+        and matched with easyprivacy.txt filter ||events.newsroom.bi^
+  occurrances: 1

@@ -1,0 +1,24 @@
+{"level":"info","message":"No proxy configuration found.","timestamp":"2025-08-20T15:37:20.547Z"}
+{"level":"info","message":"Chromium called  with following options: ","timestamp":"2025-08-20T15:37:20.550Z"}
+{"level":"info","message":"Done: Creating puppeteer chrome session","timestamp":"2025-08-20T15:37:21.524Z"}
+{"level":"info","message":"Run testHttps","timestamp":"2025-08-20T15:37:21.525Z"}
+{"level":"info","message":"Done: Testing connection using testHttps and testSSL","timestamp":"2025-08-20T15:37:22.174Z"}
+{"level":"info","message":"browsing now to https://x.com/oldtoons_/status/1920599608071221364/video/1","timestamp":"2025-08-20T15:37:22.174Z","type":"Browser"}
+{"level":"info","message":"Session Cookie (JS) set for host x.com with key gt.","timestamp":"2025-08-20T15:37:22.505Z"}
+{"level":"info","message":"LocalStorage filled with key(s) test for origin https://x.com.","timestamp":"2025-08-20T15:37:22.976Z"}
+{"level":"info","message":"LocalStorage filled with key(s) test for origin https://x.com.","timestamp":"2025-08-20T15:37:23.029Z"}
+{"level":"info","message":"LocalStorage filled with key(s) __ctst for origin https://x.com.","timestamp":"2025-08-20T15:37:23.152Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host x.com with key __cuid.","timestamp":"2025-08-20T15:37:23.549Z"}
+{"level":"info","message":"LocalStorage filled with key(s) __cuid for origin https://x.com.","timestamp":"2025-08-20T15:37:23.550Z"}
+{"level":"info","message":"LocalStorage filled with key(s) volume for origin https://x.com.","timestamp":"2025-08-20T15:37:27.211Z"}
+{"level":"info","message":"LocalStorage filled with key(s) volume for origin https://x.com.","timestamp":"2025-08-20T15:37:27.215Z"}
+{"level":"info","message":"Done: Loading page","timestamp":"2025-08-20T15:37:29.217Z"}
+{"level":"info","message":"Done: Collecting screenshots","timestamp":"2025-08-20T15:37:29.876Z"}
+{"level":"info","message":"Done: Collecting links","timestamp":"2025-08-20T15:37:29.886Z"}
+{"level":"info","message":"Done: Collecting forms","timestamp":"2025-08-20T15:37:29.889Z"}
+{"level":"info","message":"Done: Collecting cookies","timestamp":"2025-08-20T15:37:29.891Z"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:37:29.894Z","type":"Browser"}
+{"level":"info","message":"Done: Collecting local storage","timestamp":"2025-08-20T15:37:29.894Z"}
+{"level":"info","message":"Done: Collecting websocket log","timestamp":"2025-08-20T15:37:29.894Z"}
+{"level":"info","message":"Done: Browsing samples","timestamp":"2025-08-20T15:37:29.895Z"}
+{"level":"info","message":"Done: Ending session","timestamp":"2025-08-20T15:37:30.671Z"}

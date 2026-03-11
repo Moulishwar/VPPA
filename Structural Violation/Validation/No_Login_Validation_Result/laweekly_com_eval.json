@@ -1,0 +1,164 @@
+{
+  "url": "https://www.laweekly.com/beyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la/",
+  "site_name": "laweekly_com",
+  "analysis_timestamp": "2025-08-20T17:33:20.348458",
+  "tracking_domains": {
+    "detected_domains": 45,
+    "wec_domains": 21,
+    "overlap": 15,
+    "detected_unique": 30,
+    "wec_unique": 6,
+    "overlap_rate": 29.411764705882355,
+    "detected_overlap": 33.33333333333333,
+    "wec_overlap": 71.42857142857143,
+    "coverage_score": 66.66666666666666,
+    "missing_rate": 28.57142857142857,
+    "overlap_domains": [
+      "match.adsrvr.org",
+      "static.cloudflareinsights.com",
+      "stats.g.doubleclick.net",
+      "region1.analytics.google.com",
+      "ep2.adtrafficquality.google",
+      "trace-eu.mediago.io",
+      "js.adsrvr.org",
+      "play.google.com",
+      "maps.googleapis.com",
+      "fundingchoicesmessages.google.com",
+      "gtrace.mediago.io",
+      "images.mediago.io",
+      "www.googletagmanager.com",
+      "insight.adsrvr.org",
+      "www.youtube.com"
+    ],
+    "detected_unique_domains": [
+      "yt3.ggpht.com",
+      "securepubads.g.doubleclick.net",
+      "static.doubleclick.net",
+      "googleads.g.doubleclick.net",
+      "www.gstatic.com",
+      "resources.infolinks.com",
+      "encrypted-tbn3.gstatic.com",
+      "rt3075.infolinks.com",
+      "secure.gravatar.com",
+      "i.ytimg.com",
+      "idsync.rlcdn.com",
+      "www.google.com",
+      "unpkg.com",
+      "encrypted-tbn0.gstatic.com",
+      "clients1.google.com",
+      "encrypted-tbn1.gstatic.com",
+      "43c74b83c28bd887a871a4f04564ee6c.safeframe.googlesyndication.com",
+      "cse.google.com",
+      "encrypted-tbn2.gstatic.com",
+      "cdn-images.mailchimp.com",
+      "jnn-pa.googleapis.com",
+      "s3.amazonaws.com",
+      "pagead2.googlesyndication.com",
+      "router.infolinks.com",
+      "tpc.googlesyndication.com",
+      "www.google.co.uk",
+      "p.flipp.com",
+      "fonts.gstatic.com",
+      "ep1.adtrafficquality.google",
+      "fonts.googleapis.com"
+    ],
+    "wec_unique_domains": [
+      "gtracenep.admaster.cc",
+      "www.laweekly.com",
+      "assets.publicgood.com",
+      "advice.pgs.io",
+      "cdn-gateflipp.flippback.com",
+      "count.api.pgs.io"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 10,
+    "wec_cookies": 23,
+    "overlap": 6,
+    "detected_unique": 4,
+    "wec_unique": 17,
+    "overlap_rate": 22.22222222222222,
+    "detected_overlap": 60.0,
+    "wec_overlap": 26.08695652173913,
+    "coverage_score": 40.0,
+    "missing_rate": 73.91304347826086,
+    "overlap_cookies": [
+      "gCStest",
+      "__eoi",
+      "advanced_ads_visitor",
+      "_ga",
+      "_ga_HM7YVDE60T",
+      "logglytrackingsession"
+    ],
+    "detected_unique_cookies": [
+      "FCNEC",
+      "fc",
+      "pv",
+      "flipp-uid"
+    ],
+    "wec_unique_cookies": [
+      "dv0qai26lg6v2y6kl7yyc36brextdv7iuuyw05g",
+      "dv0qai26lg6v2y6kl7yyc36brextd1xq3yal3es1",
+      "dv0qai26lg6v2y6kl7yyc36brextdis122cfkk7j",
+      "VISITOR_INFO1_LIVE",
+      "dv0qai26lg6v2y6kl7yyc36brextd5z8w43kzs7k",
+      "AWSALB",
+      "VISITOR_PRIVACY_METADATA",
+      "cf_clearance",
+      "dv0qai26lg6v2y6kl7yyc36brextdjr0o56zz7w",
+      "dv0qai26lg6v2y6kl7yyc36brextdbygsjxoc7em",
+      "cuid",
+      "dv0qai26lg6v2y6kl7yyc36brextd79r2za8tp85",
+      "YSC",
+      "__Secure-ROLLOUT_TOKEN",
+      "dv0qai26lg6v2y6kl7yyc36brextddjf1kid3q1d",
+      "TESTCOOKIESENABLED",
+      "AWSALBCORS"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 3,
+    "wec_storage": 2,
+    "overlap": 2,
+    "detected_unique": 1,
+    "wec_unique": 0,
+    "overlap_rate": 66.66666666666666,
+    "detected_overlap": 66.66666666666666,
+    "wec_overlap": 100.0,
+    "coverage_score": 33.33333333333333,
+    "missing_rate": 0.0,
+    "overlap_storage": [
+      "d3dsd2VsLm8",
+      "il_cuid"
+    ],
+    "detected_unique_storage": [
+      "modernizr"
+    ],
+    "wec_unique_storage": []
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 41,
+      "earliest_timestamp": 1755522220066,
+      "latest_timestamp": 1755522283791
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 33.33333333333333,
+    "tracking_coverage": 66.66666666666666,
+    "tracking_missing": 28.57142857142857,
+    "cookie_overlap": 60.0,
+    "cookie_coverage": 40.0,
+    "cookie_missing": 73.91304347826086,
+    "storage_overlap": 66.66666666666666,
+    "storage_coverage": 33.33333333333333,
+    "storage_missing": 0.0,
+    "total_overlap_rate": 53.333333333333336,
+    "total_coverage_rate": 46.666666666666664,
+    "total_missing_rate": 51.242236024844715
+  }
+}

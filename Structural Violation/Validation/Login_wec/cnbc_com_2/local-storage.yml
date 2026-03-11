@@ -1,0 +1,527 @@
+https://www.cnbc.com:
+  BIConsole.scroll linkcall:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  BIConsole.OneTrust Init:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  BIConsole.loadMore:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  entitlementToken:
+    value:
+      authenticationToken: []
+      authorizationToken: []
+      userMeta: {}
+      mvpd: null
+      mvpdSelection: unknown
+      canAuthenticate: false
+      preauthorizationCache: []
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 92987
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.saveEntitlementTokenToStorage
+          source: '    at Je.saveEntitlementTokenToStorage (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:92987)'
+        - columnNumber: 90747
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.resetStorage
+          source: '    at Je.resetStorage (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:90747)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  BIConsole.waitForObjAvailable:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: Object.log
+          source: '    at Object.log (<anonymous>:55:29)'
+        - columnNumber: 27
+          lineNumber: 9
+          functionName: logger
+          source: '    at logger (<anonymous>:9:27)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  BIConsole.$t:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: Object.log
+          source: '    at Object.log (<anonymous>:55:29)'
+        - columnNumber: 31
+          lineNumber: 6
+          functionName: t.<anonymous>
+          source: '    at t.<anonymous> (<anonymous>:6:31)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  _cX_lastP1Time:
+    value: 1755699520723
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 3001
+          lineNumber: 6
+          fileName: https://cdn.cxense.com/cx.js
+          functionName: set
+          source: '    at set (https://cdn.cxense.com/cx.js:6:3001)'
+        - columnNumber: 50844
+          lineNumber: 6
+          fileName: https://cdn.cxense.com/cx.js
+          functionName: Object.set
+          source: '    at Object.set (https://cdn.cxense.com/cx.js:6:50844)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  BIConsole.BTE:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  BIConsole.uni_heartbeat:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  accessToken:
+    value:
+      accessToken: >-
+        eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiI5MWVkM2IxNC03NDM5LTRjMjItODQ5Mi1kYTgxYjlkYzJiYjQiLCJuYmYiOjE3NTU2OTk1MjEsImlzcyI6ImF1dGguYWRvYmUuY29tIiwic2NvcGVzIjoiY29uZmlnOmNsaWVudCxkZWNpc2lvbnM6Y2xpZW50LHBsYXRmb3JtOnNzbyxwcm9maWxlOmNsaWVudCx0b2tlbnM6Y2xpZW50IiwiZXhwIjoxNzU1NzIxMTIxLCJpYXQiOjE3NTU2OTk1MjF9.0EmEEuvOl4ob1OoD-Gd3oAyokqerP16L6ESajUzIgW1ijAH4aEUEK5vPiuKgJ2i9guWTw6WAgfbpqE7cNf7YxH5SoW9Bu6Hj444y9A2u24jqYrDADhf18GQmxcD2yvjnhHSSAL8uDq2N51u-uxmt9JY_xpAxYzJf6wfYkcoC8pVTHuJt1XnyKhalMdq89Yd6h3Ry4flNIsd1dfjkTSYVbHWtY2aPC7wOBe8WvrY0x9gDndo5g1SU12Q8TKM3qqn9JmV-oVemAV_229bNN6L24tVzEJvHh7ygcR0-RW_eXoXQCUOAxmDfzG6cT-SIkdf3xtnhB2iH5rjWMV2POnveuQ
+      expiresIn: 21600
+      tokenType: bearer
+      createdAt: 1755699521473
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 94477
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.saveDataToStorage
+          source: '    at Je.saveDataToStorage (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:94477)'
+        - columnNumber: 90633
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.resetStorage
+          source: '    at Je.resetStorage (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:90633)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  BIConsole.Nielsen DCR:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  BIConsole.bte_video_to_parsely:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  _ls_ttl:
+    value:
+      _cX_lastP1Time: meu28uz8
+      __tp-gaAccount: melhltfe
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 2205
+          lineNumber: 6
+          fileName: https://cdn.cxense.com/cx.js
+          functionName: r
+          source: '    at r (https://cdn.cxense.com/cx.js:6:2205)'
+        - columnNumber: 2954
+          lineNumber: 6
+          fileName: https://cdn.cxense.com/cx.js
+          source: '    at https://cdn.cxense.com/cx.js:6:2954'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  BIConsole.watchlist:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  BIConsole.market_banners_adobe:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  storageVersion:
+    value: 2
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 96254
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: new Je
+          source: '    at new Je (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:96254)'
+        - columnNumber: 80498
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.getInstance
+          source: '    at Je.getInstance (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:80498)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  jwplayerLocalId:
+    value: 5cxli51ilf2l
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 61888
+          lineNumber: 1
+          fileName: https://ssl.p.jwpcdn.com/player/v/8.22.2/jwpsrv.js
+          source: '    at https://ssl.p.jwpcdn.com/player/v/8.22.2/jwpsrv.js:1:61888'
+        - columnNumber: 62003
+          lineNumber: 1
+          fileName: https://ssl.p.jwpcdn.com/player/v/8.22.2/jwpsrv.js
+          functionName: It
+          source: '    at It (https://ssl.p.jwpcdn.com/player/v/8.22.2/jwpsrv.js:1:62003)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  BIConsole.uni_jw:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  BIConsole.zephr:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  regCode:
+    value: null
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 94477
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.saveDataToStorage
+          source: '    at Je.saveDataToStorage (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:94477)'
+        - columnNumber: 90678
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.resetStorage
+          source: '    at Je.resetStorage (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:90678)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  BIConsole.Affiliate Links:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  BIConsole.uni_mparticle:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  BIConsole.ADB VisitorAPI:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  jwplayer.bandwidthEstimate:
+    value: 13709930.241104351
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 100570
+          lineNumber: 10
+          fileName: >-
+            https://sc.cnbcfm.com/applications/cnbc.com/staticcontent/scripts/libraries/JW/jwplayer-8.22.2/jwplayer.js
+          functionName: e.<anonymous>
+          source: '    at e.<anonymous> (https://sc.cnbcfm.com/applications/cnbc.com/staticcontent/scripts/libraries/JW/jwplayer-8.22.2/jwplayer.js:10:100570)'
+        - columnNumber: 29272
+          lineNumber: 10
+          fileName: >-
+            https://sc.cnbcfm.com/applications/cnbc.com/staticcontent/scripts/libraries/JW/jwplayer-8.22.2/jwplayer.js
+          functionName: f
+          source: '    at f (https://sc.cnbcfm.com/applications/cnbc.com/staticcontent/scripts/libraries/JW/jwplayer-8.22.2/jwplayer.js:10:29272)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  BIConsole.uni_core:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  BIConsole.uni_streamsense:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 29
+          lineNumber: 55
+          functionName: log
+          source: '    at log (<anonymous>:55:29)'
+        - columnNumber: 9
+          lineNumber: 61
+          functionName: logger
+          source: '    at logger (<anonymous>:61:9)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  canWrite:
+    value: 'yes'
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 95096
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.isLocalStorageSpaceAvailable
+          source: '    at Je.isLocalStorageSpaceAvailable (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:95096)'
+        - columnNumber: 95859
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: new Je
+          source: '    at new Je (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:95859)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  applicationRegistration:
+    value:
+      clientId: 91ed3b14-7439-4c22-8492-da81b9dc2bb4
+      clientSecret: bdc42dc3-452e-43a3-8c14-f74a631aa88f
+      grantTypes:
+        - client_credentials
+      redirectURI:
+        - https://cnbc.com
+      createdAt: 1755699521183
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 94477
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.saveDataToStorage
+          source: '    at Je.saveDataToStorage (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:94477)'
+        - columnNumber: 90576
+          lineNumber: 1
+          fileName: https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js
+          functionName: Je.resetStorage
+          source: '    at Je.resetStorage (https://entitlement.auth.adobe.com/entitlement/v4/AccessEnabler.js:1:90576)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  __tp-gaAccount:
+    value: disabled
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 37088
+          lineNumber: 1
+          fileName: https://cdn.tinypass.com/api/tinypass.min.js
+          functionName: set
+          source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:37088)'
+        - columnNumber: 75379
+          lineNumber: 1
+          fileName: https://cdn.tinypass.com/api/tinypass.min.js
+          functionName: Object.set
+          source: '    at Object.set (https://cdn.tinypass.com/api/tinypass.min.js:1:75379)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html
+  _cX_atfr:
+    value: >-
+      &altm=1755699520690&arnd=mek25vumxl97vzca&aatm=7&axtl=&awsz=1680x927&amvw=2641x2568&ascp=100x927&aclk=0&ause=8
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 3001
+          lineNumber: 6
+          fileName: https://cdn.cxense.com/cx.js
+          functionName: set
+          source: '    at set (https://cdn.cxense.com/cx.js:6:3001)'
+        - columnNumber: 50844
+          lineNumber: 6
+          fileName: https://cdn.cxense.com/cx.js
+          functionName: Object.set
+          source: '    at Object.set (https://cdn.cxense.com/cx.js:6:50844)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.cnbc.com/video/2025/06/10/why-elon-musk-opposes-trumps-bill.html

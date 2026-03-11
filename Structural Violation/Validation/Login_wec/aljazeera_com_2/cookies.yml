@@ -1,0 +1,359 @@
+- name: __cf_bm
+  domain: onesignal.com
+  path: /
+  value: >-
+    8RGqcRRcFM9t9nDlqxZ8jMXUot2nH6lB7c6jq4yCdPU-1755698416-1.0.1.1-gbTqEofCW7RaTNZoYQlkC3C5EodP1JGi_L7WJ0cVHtGg.Z91MsRFKxLHn4JVuWGAYZ472eihLt6EqYWnvOys6DwjenRmmzbYtDjYIPLt2S8
+  expires: 2025-08-20T14:30:16.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.es6.js?v=160502
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.es6.js?v=160502
+    type: Cookie.HTTP
+    location: >-
+      https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+  expiresDays: 0.02
+  session: false
+  firstPartyStorage: false
+- name: _chartbeat4
+  domain: aljazeera.com
+  path: /
+  value: t=DRJlamQY36k9GzLhCxt8TdjU8Vd&E=0&x=511&c=0.06&y=1438&w=927
+  expires: 2025-08-20T14:01:20.000Z
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.1717486213.1755698417
+  domain: aljazeera.com
+  path: /
+  expires: 1790258417.21671
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:00:17.216Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 460
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-XN9JB9Q0M1
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-XN9JB9Q0M1:460:273)'
+      - columnNumber: 239
+        lineNumber: 462
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-XN9JB9Q0M1
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-XN9JB9Q0M1:462:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+  firstPartyStorage: false
+- name: _ga_XN9JB9Q0M1
+  value: GS2.1.s1755698417$o1$g0$t1755698417$j60$l0$h0
+  domain: aljazeera.com
+  path: /
+  expires: 1790258417.215813
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:00:17.215Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 460
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-XN9JB9Q0M1
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-XN9JB9Q0M1:460:273)'
+      - columnNumber: 239
+        lineNumber: 462
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-XN9JB9Q0M1
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-XN9JB9Q0M1:462:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+  firstPartyStorage: false
+- name: _cb
+  value: C1xvtzgSKAqCxrtQH
+  domain: aljazeera.com
+  path: /
+  expires: 1789826417
+  size: 20
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:00:17.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+  firstPartyStorage: false
+- name: _chartbeat2
+  value: .1755698416999.1755698416999.1.DYtfazCX9UHQDq4ByWCI6KSyDhV2og.1
+  domain: aljazeera.com
+  path: /
+  expires: 1789826417
+  size: 74
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:00:17.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+  firstPartyStorage: false
+- name: OptanonConsent
+  value: >-
+    isGpcEnabled=0&datestamp=Wed+Aug+20+2025+15%3A00%3A17+GMT%2B0100+(British+Summer+Time)&version=202503.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=b096010f-b67c-47d0-9b83-eacc7773c683&interactionCount=0&isAnonUser=1&landingPath=https%3A%2F%2Fwww.aljazeera.com%2Fvideo%2Ffeatured-documentaries%2F2025%2F5%2F28%2Ffight-for-the-pacific-episode-2-fallout&groups=C0001%3A1%2CC0007%3A1%2CC0002%3A0%2CC0003%3A0%2CC0004%3A0%2CC0005%3A0%2CV2STACK42%3A0
+  domain: aljazeera.com
+  path: /
+  expires: 1787234417
+  size: 468
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:00:17.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 36899
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202503.2.0/otBannerSdk.js
+        functionName: Dt.setCookie
+        source: '    at Dt.setCookie (https://cdn.cookielaw.org/scripttemplates/202503.2.0/otBannerSdk.js:7:36899)'
+      - columnNumber: 34820
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202503.2.0/otBannerSdk.js
+        functionName: Dt.writeCookieParam
+        source: '    at Dt.writeCookieParam (https://cdn.cookielaw.org/scripttemplates/202503.2.0/otBannerSdk.js:7:34820)'
+    type: Cookie.JS
+    location: >-
+      https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+  firstPartyStorage: false
+- name: AMP_9e2bdeb55f
+  value: >-
+    JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJkM2RjZDk5Yy1lNjk4LTQ2MzItOTI2OC03MDA4NjRlNGMzOTklMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzU1Njk4NDE3MDg5JTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlMkMlMjJsYXN0RXZlbnRUaW1lJTIyJTNBMTc1NTY5ODQxNzUzOCUyQyUyMmxhc3RFdmVudElkJTIyJTNBMSU3RA==
+  domain: aljazeera.com
+  path: /
+  expires: 1787234417
+  size: 262
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:00:17.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 29675
+        lineNumber: 1
+        fileName: https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz
+        functionName: e.<anonymous>
+        source: '    at e.<anonymous> (https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz:1:29675)'
+      - columnNumber: 2282
+        lineNumber: 1
+        fileName: https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz
+        source: '    at https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz:1:2282'
+    type: Cookie.JS
+    location: >-
+      https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+  firstPartyStorage: false
+- name: _cb_svref
+  value: external
+  domain: aljazeera.com
+  path: /
+  expires: 1755700217
+  size: 17
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:30:17.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+  firstPartyStorage: false
+- name: _splunk_rum_sid
+  value: >-
+    %7B%22id%22%3A%228604724bbc1ebcc1a80dc7e0a70a93da%22%2C%22startTime%22%3A1755698416935%7D
+  domain: www.aljazeera.com
+  path: /
+  expires: 1755699316.936145
+  size: 104
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:15:16.936Z
+  expiresDays: 0.01
+  log:
+    stack:
+      - columnNumber: 124926
+        lineNumber: 2
+        fileName: https://www.aljazeera.com/thirdparty/splunk-otel-web.min.js?v=0.19.1
+        functionName: Object.set
+        source: '    at Object.set (https://www.aljazeera.com/thirdparty/splunk-otel-web.min.js?v=0.19.1:2:124926)'
+      - columnNumber: 131507
+        lineNumber: 2
+        fileName: https://www.aljazeera.com/thirdparty/splunk-otel-web.min.js?v=0.19.1
+        functionName: ls
+        source: '    at ls (https://www.aljazeera.com/thirdparty/splunk-otel-web.min.js?v=0.19.1:2:131507)'
+    type: Cookie.JS
+    location: >-
+      https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+  firstPartyStorage: false
+- name: _cbt
+  domain: aljazeera.com
+  path: /video/featured-documentaries/2025/5/28
+  value: _cbt
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 390
+        lineNumber: 16
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: Xa
+        source: '    at Xa (https://static.chartbeat.com/js/chartbeat.js:16:390)'
+      - columnNumber: 128
+        lineNumber: 34
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: Rb
+        source: '    at Rb (https://static.chartbeat.com/js/chartbeat.js:34:128)'
+    type: Cookie.JS
+    location: >-
+      https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+  session: true
+  firstPartyStorage: false
+- name: AMP_TEST
+  domain: www.aljazeera.com
+  path: /
+  value: JTIyMTc1NTY5ODQxNzA4MyUyMg==
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 29675
+        lineNumber: 1
+        fileName: https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz
+        functionName: e.<anonymous>
+        source: '    at e.<anonymous> (https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz:1:29675)'
+      - columnNumber: 2282
+        lineNumber: 1
+        fileName: https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz
+        source: '    at https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz:1:2282'
+    type: Cookie.JS
+    location: >-
+      https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+  session: true
+  firstPartyStorage: false
+- name: AMP_TLDTEST
+  domain: aljazeera.com
+  path: /
+  value: MQ==
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 29675
+        lineNumber: 1
+        fileName: https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz
+        functionName: e.<anonymous>
+        source: '    at e.<anonymous> (https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz:1:29675)'
+      - columnNumber: 2282
+        lineNumber: 1
+        fileName: https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz
+        source: '    at https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz:1:2282'
+    type: Cookie.JS
+    location: >-
+      https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+  session: true
+  firstPartyStorage: false

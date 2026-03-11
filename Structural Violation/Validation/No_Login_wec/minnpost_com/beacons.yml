@@ -1,0 +1,59 @@
+- url: https://licensebuttons.net/l/by-nd/4.0/88x31.png
+  query: null
+  filter: '||licensebuttons.net^$image,third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:22:10 GMT
+  stack:
+    - fileName: >-
+        https://www.minnpost.com/inside-minnpost/2019/05/video-at-minnroast-duluth-mayor-emily-larson-on-being-superior/
+      source: >-
+        requested from
+        https://www.minnpost.com/inside-minnpost/2019/05/video-at-minnroast-duluth-mayor-emily-larson-on-being-superior/
+        and matched with fanboy-annoyance.txt filter
+        ||licensebuttons.net^$image,third-party
+  occurrances: 1
+- url: https://s0.wp.com/wp-content/js/bilmur.min.js?m=202533
+  query:
+    m: 202533
+  filter: '||wp.com/wp-content/js/bilmur.min.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:10 GMT
+  stack:
+    - fileName: >-
+        https://www.minnpost.com/inside-minnpost/2019/05/video-at-minnroast-duluth-mayor-emily-larson-on-being-superior/
+      source: >-
+        requested from
+        https://www.minnpost.com/inside-minnpost/2019/05/video-at-minnroast-duluth-mayor-emily-larson-on-being-superior/
+        and matched with easyprivacy.txt filter
+        ||wp.com/wp-content/js/bilmur.min.js
+  occurrances: 1
+- url: https://cdn.parsely.com/keys/minnpost.com/p.js?ver=3.20.6
+  query:
+    ver: 3.20.6
+  filter: '||parsely.com/keys/$script,third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:22:10 GMT
+  stack:
+    - fileName: >-
+        https://www.minnpost.com/inside-minnpost/2019/05/video-at-minnroast-duluth-mayor-emily-larson-on-being-superior/
+      source: >-
+        requested from
+        https://www.minnpost.com/inside-minnpost/2019/05/video-at-minnroast-duluth-mayor-emily-larson-on-being-superior/
+        and matched with easyprivacy.txt filter
+        ||parsely.com/keys/$script,third-party
+  occurrances: 1
+- url: >-
+    https://www.minnpost.com/wp-content/plugins/jetpack/_inc/build/sharedaddy/sharing.min.js?ver=15.0-a.3
+  query:
+    ver: 15.0-a.3
+  filter: /sharedaddy/sharing.min.js
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:22:10 GMT
+  stack:
+    - fileName: >-
+        https://www.minnpost.com/inside-minnpost/2019/05/video-at-minnroast-duluth-mayor-emily-larson-on-being-superior/
+      source: >-
+        requested from
+        https://www.minnpost.com/inside-minnpost/2019/05/video-at-minnroast-duluth-mayor-emily-larson-on-being-superior/
+        and matched with fanboy-annoyance.txt filter /sharedaddy/sharing.min.js
+  occurrances: 1

@@ -1,0 +1,463 @@
+- name: _chartbeat4
+  domain: salon.com
+  path: /
+  value: t=kE_wkflYneu6WyFBeKmPKCLKEKA&E=0&x=1379&c=0.05&y=2306&w=927
+  expires: 2025-08-20T15:21:49.000Z
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: https://www.salon.com/tv/video/uoqakmyo_ho
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: TESTCOOKIESENABLED
+  domain: www.youtube.com
+  path: /
+  value: '1'
+  expires: 2025-08-20T15:21:47.000Z
+  log:
+    stack:
+      - columnNumber: 471
+        lineNumber: 8318
+        fileName: >-
+          https://www.youtube.com/s/player/3d3ba064/player_ias.vflset/en_GB/base.js
+        functionName: g.R.set
+        source: '    at g.R.set (https://www.youtube.com/s/player/3d3ba064/player_ias.vflset/en_GB/base.js:8318:471)'
+      - columnNumber: 663
+        lineNumber: 8317
+        fileName: >-
+          https://www.youtube.com/s/player/3d3ba064/player_ias.vflset/en_GB/base.js
+        functionName: g.R.isEnabled
+        source: '    at g.R.isEnabled (https://www.youtube.com/s/player/3d3ba064/player_ias.vflset/en_GB/base.js:8317:663)'
+    type: Cookie.JS
+    location: https://www.salon.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _ga_7VPPFM7ET6
+  value: GS2.1.s1755703247$o1$g0$t1755703249$j58$l0$h260531901
+  domain: salon.com
+  path: /
+  expires: 1790263249.45824
+  size: 67
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:20:49.458Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 529
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-7VPPFM7ET6&cx=c&gtm=45He58i1v9195960881za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-7VPPFM7ET6&cx=c&gtm=45He58i1v9195960881za200:529:273)'
+      - columnNumber: 239
+        lineNumber: 531
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-7VPPFM7ET6&cx=c&gtm=45He58i1v9195960881za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-7VPPFM7ET6&cx=c&gtm=45He58i1v9195960881za200:531:239)'
+    type: Cookie.JS
+    location: https://www.salon.com/tv/video/uoqakmyo_ho
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.287263884.1755703247
+  domain: salon.com
+  path: /
+  expires: 1790263247.168595
+  size: 29
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:20:47.168Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 529
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-7VPPFM7ET6&cx=c&gtm=45He58i1v9195960881za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-7VPPFM7ET6&cx=c&gtm=45He58i1v9195960881za200:529:273)'
+      - columnNumber: 239
+        lineNumber: 531
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-7VPPFM7ET6&cx=c&gtm=45He58i1v9195960881za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-7VPPFM7ET6&cx=c&gtm=45He58i1v9195960881za200:531:239)'
+    type: Cookie.JS
+    location: https://www.salon.com/tv/video/uoqakmyo_ho
+  firstPartyStorage: false
+- name: _cb
+  value: nLPltBR6v11x9QGm
+  domain: salon.com
+  path: /
+  expires: 1789831246
+  size: 19
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:20:46.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: https://www.salon.com/tv/video/uoqakmyo_ho
+  firstPartyStorage: false
+- name: _chartbeat2
+  value: .1755703246901.1755703246901.1.CAYXCYBqg-0vDDcCWWzkb2GBsBNLP.1
+  domain: salon.com
+  path: /
+  expires: 1789831246
+  size: 73
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:20:46.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: https://www.salon.com/tv/video/uoqakmyo_ho
+  firstPartyStorage: false
+- name: VISITOR_PRIVACY_METADATA
+  value: CgJHQhIEGgAgYg%3D%3D
+  domain: youtube.com
+  path: /
+  expires: 1771255246.899966
+  size: 44
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://salon.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T15:20:46.899Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/uoqAkMYO_Ho?feature=oembed
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/uoqAkMYO_Ho?feature=oembed
+    type: Cookie.HTTP
+    location: https://www.salon.com/tv/video/uoqakmyo_ho
+  firstPartyStorage: false
+- name: VISITOR_INFO1_LIVE
+  value: WrAqA2aWwk8
+  domain: youtube.com
+  path: /
+  expires: 1771255246.899907
+  size: 29
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://salon.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T15:20:46.899Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/uoqAkMYO_Ho?feature=oembed
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/uoqAkMYO_Ho?feature=oembed
+    type: Cookie.HTTP
+    location: https://www.salon.com/tv/video/uoqakmyo_ho
+  firstPartyStorage: false
+- name: __Secure-ROLLOUT_TOKEN
+  value: CIizj8nk5Za6ywEQqOHZotiZjwMYqOHZotiZjwM%3D
+  domain: youtube.com
+  path: /
+  expires: 1771255246.899809
+  size: 64
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://salon.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T15:20:46.899Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/uoqAkMYO_Ho?feature=oembed
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/uoqAkMYO_Ho?feature=oembed
+    type: Cookie.HTTP
+    location: https://www.salon.com/tv/video/uoqakmyo_ho
+  firstPartyStorage: false
+- name: AWSALBCORS
+  value: >-
+    TIwXZVNFC/q6vpGa4s6EU6qyGF12sl1+8Ry/8QyAlDzWMvqOrFWIQD7gY1xlGImCgHEHNNEz6w4s45uGfBb+hWvqgXk7YB/40HPMbyOJnrGMdCmMR1etnx3KKOl6
+  domain: www.salon.com
+  path: /
+  expires: 1756308047.748382
+  size: 134
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T15:20:47.748Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: https://www.salon.com/app/themes/salon/favicon.ico
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.salon.com/app/themes/salon/favicon.ico
+    type: Cookie.HTTP
+    location: https://www.salon.com/tv/video/uoqakmyo_ho
+  firstPartyStorage: false
+- name: AWSALB
+  value: >-
+    TIwXZVNFC/q6vpGa4s6EU6qyGF12sl1+8Ry/8QyAlDzWMvqOrFWIQD7gY1xlGImCgHEHNNEz6w4s45uGfBb+hWvqgXk7YB/40HPMbyOJnrGMdCmMR1etnx3KKOl6
+  domain: www.salon.com
+  path: /
+  expires: 1756308047.748332
+  size: 130
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T15:20:47.748Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: https://www.salon.com/app/themes/salon/favicon.ico
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.salon.com/app/themes/salon/favicon.ico
+    type: Cookie.HTTP
+    location: https://www.salon.com/tv/video/uoqakmyo_ho
+  firstPartyStorage: false
+- name: AWSALBTGCORS
+  value: >-
+    uRNt5YPDrcTGZ9LWCjhZhd3wO6khe/c6li6YtWkvfQxE+ICSaZjMNWMZDoWP1XSr5pgQX8jplGA9Vj1KHDCd/B1rfzw56Brh/ai1VQt2jnTpLNYE5ZgcLZcefHRHERLF1PL2QGD99hhLnZ4pYUcca1P4wLaMsg8AkiNlseaWflZZo0m27AU=
+  domain: www.salon.com
+  path: /
+  expires: 1756308047.748279
+  size: 192
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T15:20:47.748Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: https://www.salon.com/app/themes/salon/favicon.ico
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.salon.com/app/themes/salon/favicon.ico
+    type: Cookie.HTTP
+    location: https://www.salon.com/tv/video/uoqakmyo_ho
+  firstPartyStorage: false
+- name: AWSALBTG
+  value: >-
+    uRNt5YPDrcTGZ9LWCjhZhd3wO6khe/c6li6YtWkvfQxE+ICSaZjMNWMZDoWP1XSr5pgQX8jplGA9Vj1KHDCd/B1rfzw56Brh/ai1VQt2jnTpLNYE5ZgcLZcefHRHERLF1PL2QGD99hhLnZ4pYUcca1P4wLaMsg8AkiNlseaWflZZo0m27AU=
+  domain: www.salon.com
+  path: /
+  expires: 1756308047.748145
+  size: 188
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T15:20:47.748Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: https://www.salon.com/app/themes/salon/favicon.ico
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.salon.com/app/themes/salon/favicon.ico
+    type: Cookie.HTTP
+    location: https://www.salon.com/tv/video/uoqakmyo_ho
+  firstPartyStorage: false
+- name: _gid
+  value: GA1.2.1152667226.1755703247
+  domain: salon.com
+  path: /
+  expires: 1755789646
+  size: 31
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T15:20:46.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 401
+        lineNumber: 69
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: ma
+        source: '    at ma (https://www.google-analytics.com/analytics.js:69:401)'
+    type: Cookie.JS
+    location: https://www.salon.com/tv/video/uoqakmyo_ho
+  firstPartyStorage: false
+- name: _cb_svref
+  value: external
+  domain: salon.com
+  path: /
+  expires: 1755705046
+  size: 17
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:50:46.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: https://www.salon.com/tv/video/uoqakmyo_ho
+  firstPartyStorage: false
+- name: YSC
+  value: w7Gvo0BE7dw
+  domain: youtube.com
+  path: /
+  expires: -1
+  size: 14
+  httpOnly: true
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://salon.com
+    hasCrossSiteAncestor: true
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/uoqAkMYO_Ho?feature=oembed
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/uoqAkMYO_Ho?feature=oembed
+    type: Cookie.HTTP
+    location: https://www.salon.com/tv/video/uoqakmyo_ho
+  firstPartyStorage: false
+- name: _cbt
+  domain: salon.com
+  path: /tv/video
+  value: _cbt
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 390
+        lineNumber: 16
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: Xa
+        source: '    at Xa (https://static.chartbeat.com/js/chartbeat.js:16:390)'
+      - columnNumber: 128
+        lineNumber: 34
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: Rb
+        source: '    at Rb (https://static.chartbeat.com/js/chartbeat.js:34:128)'
+    type: Cookie.JS
+    location: https://www.salon.com/tv/video/uoqakmyo_ho
+  session: true
+  firstPartyStorage: false

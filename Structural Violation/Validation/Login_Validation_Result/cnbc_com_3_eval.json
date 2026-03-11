@@ -1,0 +1,182 @@
+{
+  "url": "https://www.cnbc.com/video/2025/08/04/no-tariff-driven-trade-diversion-as-no-economy-has-a-tariff-advantage.html",
+  "site_name": "cnbc_com_3",
+  "analysis_timestamp": "2025-08-20T15:19:17.658288",
+  "tracking_domains": {
+    "detected_domains": 29,
+    "wec_domains": 14,
+    "overlap": 11,
+    "detected_unique": 18,
+    "wec_unique": 3,
+    "overlap_rate": 34.375,
+    "detected_overlap": 37.93103448275862,
+    "wec_overlap": 78.57142857142857,
+    "coverage_score": 62.06896551724138,
+    "missing_rate": 21.428571428571427,
+    "overlap_domains": [
+      "prd.jwpltx.com",
+      "id.cxense.com",
+      "cdn.cxense.com",
+      "vtrk.doubleverify.com",
+      "comcluster.cxense.com",
+      "c2.piano.io",
+      "geolocation.onetrust.com",
+      "sb.scorecardresearch.com",
+      "dpm.demdex.net",
+      "p1cluster.cxense.com",
+      "cdn.cookielaw.org"
+    ],
+    "detected_unique_domains": [
+      "micro.rubiconproject.com",
+      "cdn.tinypass.com",
+      "config.aps.amazon-adsystem.com",
+      "ssl.p.jwpcdn.com",
+      "29773.v.fwmrm.net",
+      "pagead2.googlesyndication.com",
+      "www.google.com",
+      "c.amazon-adsystem.com",
+      "entitlement.auth.adobe.com",
+      "entitlements.jwplayer.com",
+      "buy.tinypass.com",
+      "mssl.fwmrm.net",
+      "dashboard.tinypass.com",
+      "www.gstatic.com",
+      "fonts.gstatic.com",
+      "pub.doubleverify.com",
+      "securepubads.g.doubleclick.net",
+      "sp.auth.adobe.com"
+    ],
+    "wec_unique_domains": [
+      "www.cnbc.com",
+      "www.nbcudigitaladops.com",
+      "assets.adobedtm.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 25,
+    "wec_cookies": 28,
+    "overlap": 18,
+    "detected_unique": 7,
+    "wec_unique": 10,
+    "overlap_rate": 51.42857142857142,
+    "detected_overlap": 72.0,
+    "wec_overlap": 64.28571428571429,
+    "coverage_score": 28.000000000000004,
+    "missing_rate": 35.714285714285715,
+    "overlap_cookies": [
+      "xbc",
+      "test",
+      "client_version",
+      "usprivacy",
+      "_dd_s",
+      "cookietest",
+      "__pat",
+      "__tbc",
+      "OptanonConsent",
+      "client_type",
+      "adops_master_kvs",
+      "BI_UI_RVAffiliateDocID",
+      "cX_P",
+      "_pcid",
+      "_cookie_test",
+      "cX_G",
+      "_pctx",
+      "__pvi"
+    ],
+    "detected_unique_cookies": [
+      "dsToken",
+      "userSession",
+      "bedrocktrk",
+      "dd_cookie_test_45abbb9b-32f3-4bf1-bec9-be756f5c38fc",
+      "userEmail",
+      "userId",
+      "accessToken"
+    ],
+    "wec_unique_cookies": [
+      "geoEdition",
+      "adEdition",
+      "mps_saved_location",
+      "akaas_CNBC_Audience_Segmentation",
+      "region",
+      "AWSALB",
+      "AWSALBCORS",
+      "sess-id",
+      "dd_cookie_test_0e82650e-44e1-46d7-b08c-8fe8a3379006",
+      "gckp"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 29,
+    "wec_storage": 30,
+    "overlap": 28,
+    "detected_unique": 1,
+    "wec_unique": 2,
+    "overlap_rate": 90.32258064516128,
+    "detected_overlap": 96.55172413793103,
+    "wec_overlap": 93.33333333333333,
+    "coverage_score": 3.4482758620689653,
+    "missing_rate": 6.666666666666667,
+    "overlap_storage": [
+      "_ls_ttl",
+      "__tp-gaAccount",
+      "BIConsole.zephr",
+      "BIConsole.$t",
+      "BIConsole.Nielsen DCR",
+      "BIConsole.bte_video_to_parsely",
+      "BIConsole.ADB VisitorAPI",
+      "BIConsole.uni_heartbeat",
+      "accessToken",
+      "BIConsole.OneTrust Init",
+      "BIConsole.waitForObjAvailable",
+      "regCode",
+      "BIConsole.uni_streamsense",
+      "canWrite",
+      "BIConsole.uni_jw",
+      "BIConsole.uni_core",
+      "applicationRegistration",
+      "entitlementToken",
+      "BIConsole.scroll linkcall",
+      "storageVersion",
+      "_cX_lastP1Time",
+      "BIConsole.market_banners_adobe",
+      "BIConsole.watchlist",
+      "BIConsole.loadMore",
+      "BIConsole.uni_mparticle",
+      "BIConsole.Affiliate Links",
+      "BIConsole.BTE",
+      "_cX_atfr"
+    ],
+    "detected_unique_storage": [
+      "_cX_check"
+    ],
+    "wec_unique_storage": [
+      "jwplayer.bandwidthEstimate",
+      "jwplayerLocalId"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 881,
+      "earliest_timestamp": 1755537773653,
+      "latest_timestamp": 1755537889426
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 37.93103448275862,
+    "tracking_coverage": 62.06896551724138,
+    "tracking_missing": 21.428571428571427,
+    "cookie_overlap": 72.0,
+    "cookie_coverage": 28.000000000000004,
+    "cookie_missing": 35.714285714285715,
+    "storage_overlap": 96.55172413793103,
+    "storage_coverage": 3.4482758620689653,
+    "storage_missing": 6.666666666666667,
+    "total_overlap_rate": 68.82758620689656,
+    "total_coverage_rate": 31.17241379310345,
+    "total_missing_rate": 21.26984126984127
+  }
+}

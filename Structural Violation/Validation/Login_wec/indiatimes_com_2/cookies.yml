@@ -1,0 +1,675 @@
+- name: _col_uuid
+  domain: clmbtech.com
+  path: /
+  value: 85bbfdcb-4fe2-4c31-a7a0-c5457b46be56-6mc0
+  expires: 2035-08-18T14:26:32.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ase.clmbtech.com/message?cid=2360:68&val_101=int:indiatimes.com/videocafe/news&val_102=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Fkenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html&val_120=0&val_123=nairobi%2C%20planecrash%2C%20airambulance%2C%20amrefflyingdoctors%2C%20kenya%2C%20aviationsafety%2C%20cessnacitation%2C%20nairobinews%2C%20aircrashinvestigation%2C%20tragedy%2C%20wilsonairport%2C%20kiambucounty%2C%20ruiru&val_101=2360:68&emh=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ase.clmbtech.com/message?cid=2360:68&val_101=int:indiatimes.com/videocafe/news&val_102=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Fkenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html&val_120=0&val_123=nairobi%2C%20planecrash%2C%20airambulance%2C%20amrefflyingdoctors%2C%20kenya%2C%20aviationsafety%2C%20cessnacitation%2C%20nairobinews%2C%20aircrashinvestigation%2C%20tragedy%2C%20wilsonairport%2C%20kiambucounty%2C%20ruiru&val_101=2360:68&emh=1
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+  expiresDays: 3650
+  session: false
+  firstPartyStorage: false
+- name: _suuid
+  domain: tvid.in
+  path: /
+  value: Xt6I1VpSSdTMEpbIJtzMgN0TOzI=
+  expires: 2030-08-19T14:26:34.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://tvid.in/log/pixel?lts=1755699993702&vj=1400&avstartup=2798&startup=2798&aj=500&ajbit=00000&adblock=-1&pt=2&stt=2&extn=m3u8&srcurl=blob%3Ahttps%3A%2F%2Fwww.indiatimes.com%2F13e14012-bf86-431c-95c7-10ddd3ad28e8&url=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Fkenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html&viewportst=100&midad=3&vap=3&gdprn=2&apikey=indiatimesweb36it&k=1xvmxed9z9&mstime=1755699996720&ss=1xvmxed9z9.1755699993511.14.4348&pw=1100&ph=564&viewport=100&tscnt=1&tstime=1993&tssize=518&ts1size=518&gdprcnsnt=2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://tvid.in/log/pixel?lts=1755699993702&vj=1400&avstartup=2798&startup=2798&aj=500&ajbit=00000&adblock=-1&pt=2&stt=2&extn=m3u8&srcurl=blob%3Ahttps%3A%2F%2Fwww.indiatimes.com%2F13e14012-bf86-431c-95c7-10ddd3ad28e8&url=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Fkenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html&viewportst=100&midad=3&vap=3&gdprn=2&apikey=indiatimesweb36it&k=1xvmxed9z9&mstime=1755699996720&ss=1xvmxed9z9.1755699993511.14.4348&pw=1100&ph=564&viewport=100&tscnt=1&tstime=1993&tssize=518&ts1size=518&gdprcnsnt=2
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+  expiresDays: 1825
+  session: false
+  firstPartyStorage: false
+- name: MUID
+  domain: clarity.ms
+  path: /
+  value: 323602F9D9E46C67398A14B7DDE46257
+  expires: 2026-09-14T14:26:34.000Z
+  log:
+    stack:
+      - fileName: https://c.clarity.ms/c.gif
+        source: set in Set-Cookie HTTP response header for https://c.clarity.ms/c.gif
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: MUID
+  domain: bing.com
+  path: /
+  value: 2C569D2B75296BEE02618B6574716A8A
+  expires: 2026-09-14T14:26:34.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=A6A0F8BF2F584EC1A7B3A47DF176637B&RedC=c.clarity.ms&MXFR=323602F9D9E46C67398A14B7DDE46257
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=A6A0F8BF2F584EC1A7B3A47DF176637B&RedC=c.clarity.ms&MXFR=323602F9D9E46C67398A14B7DDE46257
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: SRM_B
+  domain: c.bing.com
+  path: /
+  value: 2C569D2B75296BEE02618B6574716A8A
+  expires: 2026-09-14T14:26:34.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=A6A0F8BF2F584EC1A7B3A47DF176637B&RedC=c.clarity.ms&MXFR=323602F9D9E46C67398A14B7DDE46257
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=A6A0F8BF2F584EC1A7B3A47DF176637B&RedC=c.clarity.ms&MXFR=323602F9D9E46C67398A14B7DDE46257
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: CLID
+  domain: www.clarity.ms
+  path: /
+  value: 83500db698ee4f5084302895104e998a.20250820.20260820
+  expires: 2026-08-20T14:26:32.000Z
+  log:
+    stack:
+      - fileName: https://www.clarity.ms/tag/s82bh2pg84
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.clarity.ms/tag/s82bh2pg84
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: _fbp
+  domain: com
+  path: /
+  value: fb.0.1755699997954.33060922426074473
+  expires: 2025-11-18T14:26:37.000Z
+  log:
+    stack:
+      - columnNumber: 1031
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: v
+        source: '    at v (https://connect.facebook.net/en_US/fbevents.js:294:1031)'
+      - columnNumber: 1582
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: x
+        source: '    at x (https://connect.facebook.net/en_US/fbevents.js:294:1582)'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: MR
+  domain: c.bing.com
+  path: /
+  value: '0'
+  expires: 2025-08-27T14:26:34.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=A6A0F8BF2F584EC1A7B3A47DF176637B&RedC=c.clarity.ms&MXFR=323602F9D9E46C67398A14B7DDE46257
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=A6A0F8BF2F584EC1A7B3A47DF176637B&RedC=c.clarity.ms&MXFR=323602F9D9E46C67398A14B7DDE46257
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: usid
+  domain: tvid.in
+  path: /
+  value: s2HJu5Im1LLnh6z/ElNZmuWKJGY=
+  expires: 2025-08-20T14:41:34.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://tvid.in/log/pixel?lts=1755699993702&vj=1400&avstartup=2798&startup=2798&aj=500&ajbit=00000&adblock=-1&pt=2&stt=2&extn=m3u8&srcurl=blob%3Ahttps%3A%2F%2Fwww.indiatimes.com%2F13e14012-bf86-431c-95c7-10ddd3ad28e8&url=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Fkenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html&viewportst=100&midad=3&vap=3&gdprn=2&apikey=indiatimesweb36it&k=1xvmxed9z9&mstime=1755699996720&ss=1xvmxed9z9.1755699993511.14.4348&pw=1100&ph=564&viewport=100&tscnt=1&tstime=1993&tssize=518&ts1size=518&gdprcnsnt=2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://tvid.in/log/pixel?lts=1755699993702&vj=1400&avstartup=2798&startup=2798&aj=500&ajbit=00000&adblock=-1&pt=2&stt=2&extn=m3u8&srcurl=blob%3Ahttps%3A%2F%2Fwww.indiatimes.com%2F13e14012-bf86-431c-95c7-10ddd3ad28e8&url=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Fkenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html&viewportst=100&midad=3&vap=3&gdprn=2&apikey=indiatimesweb36it&k=1xvmxed9z9&mstime=1755699996720&ss=1xvmxed9z9.1755699993511.14.4348&pw=1100&ph=564&viewport=100&tscnt=1&tstime=1993&tssize=518&ts1size=518&gdprcnsnt=2
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: test_cookie
+  domain: doubleclick.net
+  path: /
+  value: CheckForPermission
+  expires: 2025-08-20T14:41:33.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11033336200/?random=817541546&cv=11&fst=1755699993539&bg=ffffff&guid=ON&async=1&en=purchase&gcl_ctr=1&gtm=45be58i1v898168248z871438083za200zb71438083zd71438083xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527906~104528500~104684208~104684211~104948812~104948813&u_w=800&u_h=600&url=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Fkenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html&label=nCqfCOK7i4QYEIizjY0p&hn=www.googleadservices.com&frm=0&tiba=Kenya%20Plane%20Crashes%20in%20Residential%20Area%20%7C%206%20Dead%20After%20Nairobi%20Air%20Ambulance%20Disaster&value=0&npa=0&auid=1001235309.1755699994&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&capi=1&_tu=Cg&fmt=3&ct_cookie_present=false&crd=CPLOsQIIobixAgjR1bECCLHBsQIIsMGxAgixw7ECCIrFsQIIwsmxAgi0xrECCPvYsQIIws-xAgjTxbECCOvMsQIIz86xAgjtzrECCP7OsQII1c-xAgju0LECCJfUsQJKJnRyaWdnZXI9ZXZlbnQtc291cmNlO25hdmlnYXRpb24tc291cmNlWgMKAQFiAwoBAw&eitems=ChEI8OSVxQYQysaY4rTj3pL2ARIdAH9b0jkXaZtyjSBz1sN8ozbD95cPFhz1YK_5hzM&fusion_key=ChAI8OSVxQYQ0sWutun6-dI3EiwAHcYm6HeLmvs9s3lg97q9frfbCQWsc8FWvfw_IoSkNnCdyEyi_7K3_qvinxoCV5U&pscrd=IhMI8pS6k8yZjwMVqEodCR126RUgMgwIA2IICAAQABgAIAAyDAgEYggIABAAGAAgADIMCAdiCAgAEAAYACAAMgwICGIICAAQABgAIAAyDAgJYggIABAAGAAgADIMCApiCAgAEAAYACAAMgwIAmIICAAQABgAIAAyDAgLYggIABAAGAAgADIMCBViCAgAEAAYACAAMgwIH2IICAAQABgAIAAyDAgTYggIABAAGAAgADIMCBJiCAgAEAAYACAAOhtodHRwczovL3d3dy5pbmRpYXRpbWVzLmNvbS9CVkNoRUk4T1NWeFFZUWp1eW96OEhEaS11LUFSSXJBQ2VqLWJlWDJ6V0dVa1RqbEVQZXk0SG5EWjFZNDNSV2hiVkktQVFTeGM5WER4S1otZjUyTW1DRlNnegwICWIICAAQABgAIAA
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11033336200/?random=817541546&cv=11&fst=1755699993539&bg=ffffff&guid=ON&async=1&en=purchase&gcl_ctr=1&gtm=45be58i1v898168248z871438083za200zb71438083zd71438083xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527906~104528500~104684208~104684211~104948812~104948813&u_w=800&u_h=600&url=https%3A%2F%2Fwww.indiatimes.com%2Fvideocafe%2Fnews%2Fkenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html&label=nCqfCOK7i4QYEIizjY0p&hn=www.googleadservices.com&frm=0&tiba=Kenya%20Plane%20Crashes%20in%20Residential%20Area%20%7C%206%20Dead%20After%20Nairobi%20Air%20Ambulance%20Disaster&value=0&npa=0&auid=1001235309.1755699994&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&capi=1&_tu=Cg&fmt=3&ct_cookie_present=false&crd=CPLOsQIIobixAgjR1bECCLHBsQIIsMGxAgixw7ECCIrFsQIIwsmxAgi0xrECCPvYsQIIws-xAgjTxbECCOvMsQIIz86xAgjtzrECCP7OsQII1c-xAgju0LECCJfUsQJKJnRyaWdnZXI9ZXZlbnQtc291cmNlO25hdmlnYXRpb24tc291cmNlWgMKAQFiAwoBAw&eitems=ChEI8OSVxQYQysaY4rTj3pL2ARIdAH9b0jkXaZtyjSBz1sN8ozbD95cPFhz1YK_5hzM&fusion_key=ChAI8OSVxQYQ0sWutun6-dI3EiwAHcYm6HeLmvs9s3lg97q9frfbCQWsc8FWvfw_IoSkNnCdyEyi_7K3_qvinxoCV5U&pscrd=IhMI8pS6k8yZjwMVqEodCR126RUgMgwIA2IICAAQABgAIAAyDAgEYggIABAAGAAgADIMCAdiCAgAEAAYACAAMgwICGIICAAQABgAIAAyDAgJYggIABAAGAAgADIMCApiCAgAEAAYACAAMgwIAmIICAAQABgAIAAyDAgLYggIABAAGAAgADIMCBViCAgAEAAYACAAMgwIH2IICAAQABgAIAAyDAgTYggIABAAGAAgADIMCBJiCAgAEAAYACAAOhtodHRwczovL3d3dy5pbmRpYXRpbWVzLmNvbS9CVkNoRUk4T1NWeFFZUWp1eW96OEhEaS11LUFSSXJBQ2VqLWJlWDJ6V0dVa1RqbEVQZXk0SG5EWjFZNDNSV2hiVkktQVFTeGM5WER4S1otZjUyTW1DRlNnegwICWIICAAQABgAIAA
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: ANONCHK
+  domain: c.clarity.ms
+  path: /
+  value: '0'
+  expires: 2025-08-20T14:36:34.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://c.clarity.ms/c.gif?ctsa=mr&CtsSyncId=A6A0F8BF2F584EC1A7B3A47DF176637B&MUID=2C569D2B75296BEE02618B6574716A8A
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://c.clarity.ms/c.gif?ctsa=mr&CtsSyncId=A6A0F8BF2F584EC1A7B3A47DF176637B&MUID=2C569D2B75296BEE02618B6574716A8A
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.62501443.1755699993
+  domain: indiatimes.com
+  path: /
+  expires: 1790259993.26373
+  size: 28
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:26:33.263Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 437
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-N0QYL21CPD&cx=c&gtm=45He58i1v71438083za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-N0QYL21CPD&cx=c&gtm=45He58i1v71438083za200:437:273)'
+      - columnNumber: 239
+        lineNumber: 439
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-N0QYL21CPD&cx=c&gtm=45He58i1v71438083za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-N0QYL21CPD&cx=c&gtm=45He58i1v71438083za200:439:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+  firstPartyStorage: false
+- name: _ga_N0QYL21CPD
+  value: GS2.1.s1755699993$o1$g0$t1755699993$j60$l0$h0
+  domain: indiatimes.com
+  path: /
+  expires: 1790259993.262347
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:26:33.262Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 437
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-N0QYL21CPD&cx=c&gtm=45He58i1v71438083za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-N0QYL21CPD&cx=c&gtm=45He58i1v71438083za200:437:273)'
+      - columnNumber: 239
+        lineNumber: 439
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-N0QYL21CPD&cx=c&gtm=45He58i1v71438083za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-N0QYL21CPD&cx=c&gtm=45He58i1v71438083za200:439:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+  firstPartyStorage: false
+- name: lgc_deviceid
+  value: 22nyvrdpxtn95sgvbbn7q1aij
+  domain: indiatimes.com
+  path: /
+  expires: 1790259993.051322
+  size: 37
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:26:33.051Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: >-
+          https://jsso.indiatimes.com/sso/crossdomain/getTicket?version=v1&callback=window.$cr.handleCentralSSOCallbackThroughJsonp
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://jsso.indiatimes.com/sso/crossdomain/getTicket?version=v1&callback=window.$cr.handleCentralSSOCallbackThroughJsonp
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+  firstPartyStorage: false
+- name: deviceid
+  value: 22nyvrdpxtn95sgvbbn7q1aij
+  domain: indiatimes.com
+  path: /
+  expires: 1790259993.051129
+  size: 33
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:26:33.051Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: >-
+          https://jsso.indiatimes.com/sso/crossdomain/getTicket?version=v1&callback=window.$cr.handleCentralSSOCallbackThroughJsonp
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://jsso.indiatimes.com/sso/crossdomain/getTicket?version=v1&callback=window.$cr.handleCentralSSOCallbackThroughJsonp
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+  firstPartyStorage: false
+- name: optout
+  value: '1'
+  domain: www.indiatimes.com
+  path: /
+  expires: 1787235993
+  size: 7
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:26:33.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 144332
+        lineNumber: 1
+        fileName: https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js:1:144332)'
+      - columnNumber: 16311
+        lineNumber: 1
+        fileName: >-
+          https://www.indiatimes.com/dist/Web-ImmersiveArticle.29c08824e7569feae71b.chunk.js
+        source: '    at https://www.indiatimes.com/dist/Web-ImmersiveArticle.29c08824e7569feae71b.chunk.js:1:16311'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+  firstPartyStorage: false
+- name: geo_continent
+  value: '"EU"'
+  domain: www.indiatimes.com
+  path: /
+  expires: 1787235993
+  size: 17
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:26:33.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 144332
+        lineNumber: 1
+        fileName: https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js:1:144332)'
+      - columnNumber: 268690
+        lineNumber: 1
+        fileName: https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js
+        source: '    at https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js:1:268690'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+  firstPartyStorage: false
+- name: geo_country
+  value: '"GB"'
+  domain: www.indiatimes.com
+  path: /
+  expires: 1787235993
+  size: 15
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:26:33.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 144332
+        lineNumber: 1
+        fileName: https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js:1:144332)'
+      - columnNumber: 268744
+        lineNumber: 1
+        fileName: https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js
+        source: '    at https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js:1:268744'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+  firstPartyStorage: false
+- name: geo_region_code
+  value: '"EN"'
+  domain: www.indiatimes.com
+  path: /
+  expires: 1787235993
+  size: 19
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:26:33.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 144332
+        lineNumber: 1
+        fileName: https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js:1:144332)'
+      - columnNumber: 268798
+        lineNumber: 1
+        fileName: https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js
+        source: '    at https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js:1:268798'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+  firstPartyStorage: false
+- name: geo_city
+  value: '"COVENTRY"'
+  domain: www.indiatimes.com
+  path: /
+  expires: 1787235993
+  size: 18
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:26:33.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 144332
+        lineNumber: 1
+        fileName: https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js:1:144332)'
+      - columnNumber: 268856
+        lineNumber: 1
+        fileName: https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js
+        source: '    at https://www.indiatimes.com/dist/main.e76f71216cd8793f63bf.chunk.js:1:268856'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+  firstPartyStorage: false
+- name: _clck
+  value: cxgdq8%5E2%5Efym%5E0%5E2058
+  domain: indiatimes.com
+  path: /
+  expires: 1787235993
+  size: 32
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:26:33.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 67965
+        lineNumber: 2
+        fileName: https://scripts.clarity.ms/0.8.25/clarity.js
+        functionName: fo
+        source: '    at fo (https://scripts.clarity.ms/0.8.25/clarity.js:2:67965)'
+      - columnNumber: 66374
+        lineNumber: 2
+        fileName: https://scripts.clarity.ms/0.8.25/clarity.js
+        functionName: io
+        source: '    at io (https://scripts.clarity.ms/0.8.25/clarity.js:2:66374)'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+  firstPartyStorage: false
+- name: _fbp
+  value: fb.1.1755699997954.33060922426074473
+  domain: indiatimes.com
+  path: /
+  expires: 1763475997
+  size: 40
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T14:26:37.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 1031
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: v
+        source: '    at v (https://connect.facebook.net/en_US/fbevents.js:294:1031)'
+      - columnNumber: 1368
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: w
+        source: '    at w (https://connect.facebook.net/en_US/fbevents.js:294:1368)'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+  firstPartyStorage: false
+- name: _gcl_au
+  value: 1.1.1001235309.1755699994
+  domain: indiatimes.com
+  path: /
+  expires: 1763475993
+  size: 32
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T14:26:33.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 400
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=AW-11033336200&cx=c&gtm=45je58i1v890808807za200zb71438083
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/destination?id=AW-11033336200&cx=c&gtm=45je58i1v890808807za200zb71438083:400:273)'
+      - columnNumber: 239
+        lineNumber: 402
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=AW-11033336200&cx=c&gtm=45je58i1v890808807za200zb71438083
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/destination?id=AW-11033336200&cx=c&gtm=45je58i1v890808807za200zb71438083:402:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+  firstPartyStorage: false
+- name: _clsk
+  value: 3uj4fe%5E1755699994180%5E1%5E1%5Es.clarity.ms%2Fcollect
+  domain: indiatimes.com
+  path: /
+  expires: 1755786394
+  size: 60
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:26:34.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 68075
+        lineNumber: 2
+        fileName: https://scripts.clarity.ms/0.8.25/clarity.js
+        functionName: fo
+        source: '    at fo (https://scripts.clarity.ms/0.8.25/clarity.js:2:68075)'
+      - columnNumber: 66050
+        lineNumber: 2
+        fileName: https://scripts.clarity.ms/0.8.25/clarity.js
+        functionName: ao
+        source: '    at ao (https://scripts.clarity.ms/0.8.25/clarity.js:2:66050)'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+  firstPartyStorage: false
+- name: _col_secure
+  value: 'false'
+  domain: indiatimes.com
+  path: /
+  expires: 1755707221
+  size: 16
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T16:27:01.000Z
+  expiresDays: 0.08
+  log:
+    stack:
+      - columnNumber: 17864
+        lineNumber: 7
+        fileName: https://static.clmbtech.com/ase/2360/68/aa.js
+        functionName: setCookie
+        source: '    at setCookie (https://static.clmbtech.com/ase/2360/68/aa.js:7:17864)'
+      - columnNumber: 47719
+        lineNumber: 7
+        fileName: https://static.clmbtech.com/ase/2360/68/aa.js
+        functionName: window.$cr.cc
+        source: '    at window.$cr.cc (https://static.clmbtech.com/ase/2360/68/aa.js:7:47719)'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+  firstPartyStorage: false
+- name: bounceClientVisit7535v
+  value: >-
+    N4IgNgDiBcIBYBcEQM4FIDMBBNAmAYnvgO6kB0AlgHYAmFAhghQLYCmKZAxgPbNEBuFGq26d6AM1ZEqrYugIBrVlQCe9ALQQw9Ges4Aneijjt11dfvZDlTemHX1LGgGzrh9Gg-EJW+9VXoKfW4AIwoHIIdmEIBXbSpOVjcKFCMfP2dM3AAWZzJEZjAQABoQfRgQEABfIA
+  domain: www.indiatimes.com
+  path: /
+  expires: 1755701793
+  size: 223
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:56:33.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 145752
+        lineNumber: 2
+        fileName: >-
+          https://assets.bounceexchange.com/assets/smart-tag/versioned/main-v2_cd42c22817422807ea45ea253b56a1a3.br.js
+        functionName: s.setBounceVisitCookieSingle [as setBounceVisitCookie]
+        source: '    at s.setBounceVisitCookieSingle [as setBounceVisitCookie] (https://assets.bounceexchange.com/assets/smart-tag/versioned/main-v2_cd42c22817422807ea45ea253b56a1a3.br.js:2:145752)'
+      - columnNumber: 402915
+        lineNumber: 2
+        fileName: >-
+          https://assets.bounceexchange.com/assets/smart-tag/versioned/main-v2_cd42c22817422807ea45ea253b56a1a3.br.js
+        functionName: Object.init_visit_cookie
+        source: '    at Object.init_visit_cookie (https://assets.bounceexchange.com/assets/smart-tag/versioned/main-v2_cd42c22817422807ea45ea253b56a1a3.br.js:2:402915)'
+    type: Cookie.JS
+    location: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+  firstPartyStorage: false
+- name: SM
+  domain: c.clarity.ms
+  path: /
+  value: T
+  expires: -1
+  log:
+    stack:
+      - fileName: https://c.clarity.ms/c.gif
+        source: set in Set-Cookie HTTP response header for https://c.clarity.ms/c.gif
+    type: Cookie.HTTP
+    location: >-
+      https://www.indiatimes.com/videocafe/news/kenya-plane-crashes-in-residential-area-6-dead-after-nairobi-air-ambulance-disaster-666246.html
+  session: true
+  firstPartyStorage: false

@@ -1,0 +1,617 @@
+https://www.ft.com:
+  spoor-id:
+    value: db676a21-a59d-4209-b0ea-6a2d58b427bf
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 4348
+          lineNumber: 1
+          fileName: >-
+            https://www.ft.com/__assets/hashed/page-kit/financial-times-o-tracking.327a83a109de.bundle.js
+          functionName: Object.save
+          source: '    at Object.save (https://www.ft.com/__assets/hashed/page-kit/financial-times-o-tracking.327a83a109de.bundle.js:1:4348)'
+        - columnNumber: 5383
+          lineNumber: 1
+          fileName: >-
+            https://www.ft.com/__assets/hashed/page-kit/financial-times-o-tracking.327a83a109de.bundle.js
+          functionName: E.write
+          source: '    at E.write (https://www.ft.com/__assets/hashed/page-kit/financial-times-o-tracking.327a83a109de.bundle.js:1:5383)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ft.com/video/d70764be-05d4-4a81-95f7-163bb00cd8fc?playlist-name=section-c91b1fad-1097-468b-be82-9a8ff717d54c&playlist-offset=4
+  _sp_non_keyed_local_state:
+    value:
+      gdpr:
+        _sp_v1_data: '1151827'
+        _sp_v1_p: '403'
+      usnat:
+        _sp_v1_data: '1151825'
+        _sp_v1_p: '712'
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 14487
+          lineNumber: 1
+          fileName: >-
+            https://consent-manager.ft.com/unified/wrapperMessagingWithoutDetection.js
+          functionName: t.localStorageOperation
+          source: '    at t.localStorageOperation (https://consent-manager.ft.com/unified/wrapperMessagingWithoutDetection.js:1:14487)'
+        - columnNumber: 19508
+          lineNumber: 1
+          fileName: >-
+            https://consent-manager.ft.com/unified/wrapperMessagingWithoutDetection.js
+          functionName: t.setLocalState
+          source: '    at t.setLocalState (https://consent-manager.ft.com/unified/wrapperMessagingWithoutDetection.js:1:19508)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ft.com/video/d70764be-05d4-4a81-95f7-163bb00cd8fc?playlist-name=section-c91b1fad-1097-468b-be82-9a8ff717d54c&playlist-offset=4
+  _sp_user_consent_31642:
+    value:
+      gdpr:
+        authId: null
+        uuid: f4250cde-2a27-4f1b-8259-68fd20fa5deb
+        getMessageAlways: false
+        applies: true
+        actions: []
+        euconsent: >-
+          CQWcqAAQWcqAAAGABCENB3FgAAAAAELAAAwIAAAN-gEgA_AD8AO4AhABFgF5gL_AbQA34AYJABAHcOgAgDuHgAQAfkAAIAfiEAEAdxSAEAH4AiwA.YAAACFgAAAAA
+        grants:
+          5f1b2fbdb8e05c306e139f26:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb3e9: true
+              64a5910e8ed78606ddbbb407: false
+              64a5910e8ed78606ddbbb425: false
+              64a5910e8ed78606ddbbb44f: true
+              64a5910e8ed78606ddbbb473: true
+              64a5910e8ed78606ddbbb491: true
+          5f1b2fbeb8e05c306e139f60:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb3e9: true
+              64a5910e8ed78606ddbbb407: false
+              64a5910e8ed78606ddbbb425: false
+              64a5910e8ed78606ddbbb44f: true
+              64a5910e8ed78606ddbbb473: true
+              64a5910e8ed78606ddbbb491: true
+          5e7ced57b8e05c5a7d171cda:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb3e9: false
+              64a5910e8ed78606ddbbb407: false
+              64a5910e8ed78606ddbbb425: false
+              64a5910e8ed78606ddbbb44f: false
+              64a5910e8ed78606ddbbb491: false
+          5e37fc3e56a5e6615502f9c5:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb44f: false
+          5f117325b8e05c065164a42c:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb3e9: false
+              64a5910e8ed78606ddbbb407: false
+              64a5910e8ed78606ddbbb425: false
+              64a5910e8ed78606ddbbb44f: true
+              64a5910e8ed78606ddbbb491: false
+          5e37fc3e56a5e66147767221:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb3e9: false
+              64a5910e8ed78606ddbbb407: false
+              64a5910e8ed78606ddbbb425: false
+              64a5910e8ed78606ddbbb44f: false
+          5e37fc3e56a5e6615502f9c9:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb44f: false
+              64a5910e8ed78606ddbbb46e: false
+          5efefe25b8e05c06542b2a77:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb44f: false
+              64a5910e8ed78606ddbbb46e: false
+              64a5910e8ed78606ddbbb473: false
+              64a5910e8ed78606ddbbb491: false
+          5f0838a5b8e05c109c2b8404:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb44f: false
+              64a5910e8ed78606ddbbb473: false
+          60a7812ca228635201070a83:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb3e9: false
+              64a5910e8ed78606ddbbb44f: false
+              64a5910e8ed78606ddbbb491: false
+          5e7ced57b8e05c485246cce2:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb3e9: false
+              64a5910e8ed78606ddbbb407: false
+              64a5910e8ed78606ddbbb425: false
+              64a5910e8ed78606ddbbb44f: false
+          5f1aada6b8e05c306c0597d7:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb3e9: true
+              64a5910e8ed78606ddbbb407: false
+              64a5910e8ed78606ddbbb425: false
+              64a5910e8ed78606ddbbb44f: true
+              64a5910e8ed78606ddbbb473: true
+              64a5910e8ed78606ddbbb491: true
+          5e37fc3e56a5e66147767233:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb3e9: false
+              64a5910e8ed78606ddbbb407: false
+              64a5910e8ed78606ddbbb425: false
+              64a5910e8ed78606ddbbb44f: false
+              64a5910e8ed78606ddbbb473: false
+              64a5910e8ed78606ddbbb491: false
+          5f2d22a6b8e05c02aa283b3c:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb3e9: false
+              64a5910e8ed78606ddbbb407: false
+              64a5910e8ed78606ddbbb425: false
+              64a5910e8ed78606ddbbb44f: false
+              64a5910e8ed78606ddbbb473: false
+              64a5910e8ed78606ddbbb491: false
+          5ef5c3a5b8e05c69980eaa5b:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb407: false
+              64a5910e8ed78606ddbbb491: false
+          5f369a02b8e05c2f2d546a40:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb3e9: false
+              64a5910e8ed78606ddbbb46e: false
+              64a5910e8ed78606ddbbb473: false
+          5f1aada5b8e05c306e139f01:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb3e9: false
+              64a5910e8ed78606ddbbb407: false
+              64a5910e8ed78606ddbbb425: false
+              64a5910e8ed78606ddbbb44f: false
+              64a5910e8ed78606ddbbb46e: false
+              64a5910e8ed78606ddbbb473: true
+              64a5910e8ed78606ddbbb491: true
+          5ee34ea4b8e05c16353f5bb7:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb44f: false
+              64a5910e8ed78606ddbbb46e: false
+              64a5910e8ed78606ddbbb473: false
+              64a5910e8ed78606ddbbb491: false
+          5e865b36b8e05c48537f60a7:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb3e9: false
+              64a5910e8ed78606ddbbb407: false
+              64a5910e8ed78606ddbbb425: false
+              64a5910e8ed78606ddbbb44f: false
+              64a5910e8ed78606ddbbb491: false
+          5fa51b27a2286307ce61b623:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb3e9: true
+              64a5910e8ed78606ddbbb407: false
+              64a5910e8ed78606ddbbb425: false
+              64a5910e8ed78606ddbbb44f: false
+              64a5910e8ed78606ddbbb46e: false
+              64a5910e8ed78606ddbbb473: false
+              64a5910e8ed78606ddbbb491: false
+          5f1b2fbeb8e05c30686fd74c:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb3e9: true
+              64a5910e8ed78606ddbbb407: false
+              64a5910e8ed78606ddbbb425: false
+              64a5910e8ed78606ddbbb44f: true
+              64a5910e8ed78606ddbbb473: true
+              64a5910e8ed78606ddbbb491: true
+          5eb559cfb8e05c2bbe33f3f3:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb3e9: false
+              64a5910e8ed78606ddbbb407: false
+              64a5910e8ed78606ddbbb425: false
+              64a5910e8ed78606ddbbb44f: false
+              64a5910e8ed78606ddbbb46e: false
+              64a5910e8ed78606ddbbb473: false
+              64a5910e8ed78606ddbbb491: false
+          5e7ced57b8e05c4854221bba:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb3e9: false
+              64a5910e8ed78606ddbbb407: false
+              64a5910e8ed78606ddbbb425: false
+              64a5910e8ed78606ddbbb44f: false
+              64a5910e8ed78606ddbbb491: false
+          67447b194f9aeec15b59f7e4:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb3e9: false
+              64a5910e8ed78606ddbbb44f: false
+          5e7ced57b8e05c4854221bc5:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb3e9: false
+              64a5910e8ed78606ddbbb407: false
+              64a5910e8ed78606ddbbb425: false
+              64a5910e8ed78606ddbbb44f: false
+              64a5910e8ed78606ddbbb46e: false
+              64a5910e8ed78606ddbbb473: false
+              64a5910e8ed78606ddbbb491: false
+          5f369a02b8e05c308701f829:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb3e9: false
+              64a5910e8ed78606ddbbb407: false
+              64a5910e8ed78606ddbbb425: false
+              64a5910e8ed78606ddbbb44f: false
+              64a5910e8ed78606ddbbb473: false
+              64a5910e8ed78606ddbbb491: false
+          5f23e826b8e05c0c0d4fdb8e:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb3e9: true
+              64a5910e8ed78606ddbbb407: false
+              64a5910e8ed78606ddbbb425: false
+              64a5910e8ed78606ddbbb44f: true
+              64a5910e8ed78606ddbbb473: true
+              64a5910e8ed78606ddbbb491: false
+          5fdc7a2fa2286360b24ef388:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb3e9: false
+              64a5910e8ed78606ddbbb407: false
+              64a5910e8ed78606ddbbb425: false
+              64a5910e8ed78606ddbbb44f: false
+              64a5910e8ed78606ddbbb46e: false
+              64a5910e8ed78606ddbbb473: false
+              64a5910e8ed78606ddbbb491: false
+          62a312aa293cdf1b5e6a2509:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3c9: false
+              64a5910e8ed78606ddbbb3e9: false
+              64a5910e8ed78606ddbbb407: false
+              64a5910e8ed78606ddbbb425: false
+              64a5910e8ed78606ddbbb44f: false
+              64a5910e8ed78606ddbbb473: false
+              64a5910e8ed78606ddbbb491: false
+          5ec515cab8e05c6bd60edc5f:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3e9: false
+              64a5910e8ed78606ddbbb425: false
+              64a5910e8ed78606ddbbb46e: false
+              64a5910e8ed78606ddbbb473: false
+          5e7ced57b8e05c47e418b74c:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3e9: false
+              64a5910e8ed78606ddbbb425: false
+              64a5910e8ed78606ddbbb44f: false
+              64a5910e8ed78606ddbbb491: false
+          5e37fc3e56a5e6615502f9c7:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb3e9: true
+              64a5910e8ed78606ddbbb44f: true
+              64a5910e8ed78606ddbbb491: false
+          5f92a628a228635d69558c37:
+            vendorGrant: true
+            purposeGrants:
+              64a5910e8ed78606ddbbb3e9: true
+              64a5910e8ed78606ddbbb44f: true
+          60cc6b2da228632d8e254476:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb44f: false
+              64a5910e8ed78606ddbbb46e: false
+              64a5910e8ed78606ddbbb491: false
+          6650c04a4f9aee5bdd32db5c:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb44f: false
+              64a5910e8ed78606ddbbb46e: false
+              64a5910e8ed78606ddbbb491: false
+          5e7ced57b8e05c485246ccf3:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb44f: true
+              64a5910e8ed78606ddbbb491: false
+          5eab3d5bb8e05c48537f61a0:
+            vendorGrant: true
+            purposeGrants:
+              64a5910e8ed78606ddbbb44f: true
+          6103ca2da22863869d1e656a:
+            vendorGrant: false
+            purposeGrants:
+              64a5910e8ed78606ddbbb46e: false
+        addtlConsent: 2~~dv.
+        customVendorsResponse:
+          consentedVendors:
+            - _id: 5f1b2fbdb8e05c306e139f26
+              name: Evidon
+              vendorType: CUSTOM
+            - _id: 5f1b2fbeb8e05c306e139f60
+              name: gskinner
+              vendorType: CUSTOM
+            - _id: 5f1b2fbeb8e05c30686fd74c
+              name: Vimeo
+              vendorType: CUSTOM
+          consentedPurposes: []
+          legIntPurposes:
+            - _id: 64a5910e8ed78606ddbbb3e9
+              name: Use limited data to select advertising
+            - _id: 64a5910e8ed78606ddbbb44f
+              name: Measure advertising performance
+            - _id: 64a5910e8ed78606ddbbb473
+              name: >-
+                Understand audiences through statistics or combinations of data
+                from different sources
+            - _id: 64a5910e8ed78606ddbbb491
+              name: Develop and improve services
+        dateCreated: '2025-08-20T14:25:09.635Z'
+        expirationDate: '2026-08-20T14:25:09.635Z'
+        consentStatus:
+          rejectedAny: false
+          rejectedLI: false
+          consentedAll: false
+          granularStatus:
+            vendorConsent: NONE
+            vendorLegInt: ALL
+            purposeConsent: NONE
+            purposeLegInt: ALL
+            previousOptInAll: false
+            defaultConsent: true
+          hasConsentData: false
+          consentedToAny: false
+      usnat:
+        authId: null
+        uuid: null
+        applicableSections: []
+        applies: false
+        legislation: fallback
+        categories: []
+        dateCreated: '2025-08-20T14:25:09.774Z'
+        expirationDate: '2026-08-20T14:25:09.774Z'
+        consentStatus:
+          rejectedAny: false
+          consentedToAll: true
+          consentedToAny: false
+          granularStatus:
+            sellStatus: false
+            shareStatus: false
+            sensitiveDataStatus: false
+            gpcStatus: false
+          hasConsentData: false
+          previousOptInAll: false
+        consentStrings: []
+        userConsents:
+          applies: false
+          categories:
+            - _id: 648c9c48e17a3c7a82360c54
+              systemId: 3
+              consented: true
+            - _id: 66585d5a658d37a934ac750a
+              consented: true
+          vendors:
+            - _id: 5e7ced57b8e05c47e418b74c
+              consented: true
+            - _id: 5fa51b27a2286307ce61b623
+              consented: true
+            - _id: 5e37fc3e56a5e6615502f9c5
+              consented: true
+            - _id: 6650c04a4f9aee5bdd32db5c
+              consented: true
+            - _id: 5f1aada5b8e05c306e139f01
+              consented: true
+            - _id: 5f1b2fbdb8e05c306e139f26
+              consented: true
+            - _id: 5f1b2fbeb8e05c306e139f60
+              consented: true
+            - _id: 60cc6b2da228632d8e254476
+              consented: true
+            - _id: 5e7ced57b8e05c5a7d171cda
+              consented: true
+            - _id: 5f117325b8e05c065164a42c
+              consented: true
+            - _id: 5e37fc3e56a5e6615502f9c9
+              consented: true
+            - _id: 5efefe25b8e05c06542b2a77
+              consented: true
+            - _id: 5e37fc3e56a5e6615502f9c7
+              consented: true
+            - _id: 5f0838a5b8e05c109c2b8404
+              consented: true
+            - _id: 5e7ced57b8e05c485246cce2
+              consented: true
+            - _id: 5f1aada6b8e05c306c0597d7
+              consented: true
+            - _id: 5e37fc3e56a5e66147767233
+              consented: true
+            - _id: 5f92a628a228635d69558c37
+              consented: true
+            - _id: 5f2d22a6b8e05c02aa283b3c
+              consented: true
+            - _id: 5eab3d5bb8e05c48537f61a0
+              consented: true
+            - _id: 5ef5c3a5b8e05c69980eaa5b
+              consented: true
+            - _id: 5f369a02b8e05c2f2d546a40
+              consented: true
+            - _id: 5e37fc3e56a5e66147767239
+              consented: true
+            - _id: 5ee34ea4b8e05c16353f5bb7
+              consented: true
+            - _id: 5e865b36b8e05c48537f60a7
+              consented: true
+            - _id: 60a7812ca228635201070a83
+              consented: true
+            - _id: 5e542b3a4cd8884eb41b5a6b
+              consented: true
+            - _id: 5f23e826b8e05c0c0d4fdb8e
+              consented: true
+            - _id: 5fdc7a2fa2286360b24ef388
+              consented: true
+            - _id: 5e542b3a4cd8884eb41b5a78
+              consented: true
+            - _id: 5f058de25a5bf00f8a26895d
+              consented: true
+            - _id: 6103ca2da22863869d1e656a
+              consented: true
+            - _id: 5f1b2fbeb8e05c30686fd74c
+              consented: true
+            - _id: 5e7ced57b8e05c4854221bba
+              consented: true
+            - _id: 67447b194f9aeec15b59f7e4
+              consented: true
+            - _id: 5e7ced57b8e05c4854221bc5
+              consented: true
+            - _id: 5e37fc3e56a5e66147767221
+              consented: true
+            - _id: 5ec515cab8e05c6bd60edc5f
+              consented: true
+            - _id: 5e7ced57b8e05c485246ccf3
+              consented: true
+        actions:
+          - type: inline
+            url: ''
+            js: >-
+              const regions = {
+                          "usnat" : false
+                      };
+              localStorage.setItem("ft_sp_marketing_optout", 
+              JSON.stringify(regions));
+            tagManager: null
+            _id: 68a5bf365899a0ed70712cc1
+      version: 1
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 14487
+          lineNumber: 1
+          fileName: >-
+            https://consent-manager.ft.com/unified/wrapperMessagingWithoutDetection.js
+          functionName: t.localStorageOperation
+          source: '    at t.localStorageOperation (https://consent-manager.ft.com/unified/wrapperMessagingWithoutDetection.js:1:14487)'
+        - columnNumber: 19965
+          lineNumber: 1
+          fileName: >-
+            https://consent-manager.ft.com/unified/wrapperMessagingWithoutDetection.js
+          functionName: t.setUserConsentDataInLocalStorage
+          source: '    at t.setUserConsentDataInLocalStorage (https://consent-manager.ft.com/unified/wrapperMessagingWithoutDetection.js:1:19965)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ft.com/video/d70764be-05d4-4a81-95f7-163bb00cd8fc?playlist-name=section-c91b1fad-1097-468b-be82-9a8ff717d54c&playlist-offset=4
+  ft_sp_marketing_optout:
+    value:
+      usnat: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 11023
+          lineNumber: 1
+          fileName: >-
+            https://consent-manager.ft.com/unified/wrapperMessagingWithoutDetection.js
+          functionName: eval
+          source: '    at eval (https://consent-manager.ft.com/unified/wrapperMessagingWithoutDetection.js:1:11023'
+        - columnNumber: 11038
+          lineNumber: 1
+          fileName: >-
+            https://consent-manager.ft.com/unified/wrapperMessagingWithoutDetection.js
+          functionName: t.executeAction
+          source: '    at t.executeAction (https://consent-manager.ft.com/unified/wrapperMessagingWithoutDetection.js:1:11038)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ft.com/video/d70764be-05d4-4a81-95f7-163bb00cd8fc?playlist-name=section-c91b1fad-1097-468b-be82-9a8ff717d54c&playlist-offset=4
+  o-tracking_session:
+    value:
+      value: cmek2e8g000002z6uau0z2b9p
+      expiry: 1755701710438
+      timestamp: 1755699909697
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 4348
+          lineNumber: 1
+          fileName: >-
+            https://www.ft.com/__assets/hashed/page-kit/financial-times-o-tracking.327a83a109de.bundle.js
+          functionName: Object.save
+          source: '    at Object.save (https://www.ft.com/__assets/hashed/page-kit/financial-times-o-tracking.327a83a109de.bundle.js:1:4348)'
+        - columnNumber: 5383
+          lineNumber: 1
+          fileName: >-
+            https://www.ft.com/__assets/hashed/page-kit/financial-times-o-tracking.327a83a109de.bundle.js
+          functionName: E.write
+          source: '    at E.write (https://www.ft.com/__assets/hashed/page-kit/financial-times-o-tracking.327a83a109de.bundle.js:1:5383)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ft.com/video/d70764be-05d4-4a81-95f7-163bb00cd8fc?playlist-name=section-c91b1fad-1097-468b-be82-9a8ff717d54c&playlist-offset=4
+  _sp_local_state:
+    value:
+      gdpr:
+        mmsCookies:
+          - >-
+            _sp_v1_ss=1:H4sIAAAAAAAAAItWqo5RKimOUbLKK83J0YlRSkVil4AlqmtrlXTgyqKRGXkghkFtLC59OCWUYgEO1mB4eQAAAA%3D%3D
+        propertyId: 31642
+        messageId: 1349676
+      usnat:
+        mmsCookies:
+          - >-
+            _sp_v1_ss=1:H4sIAAAAAAAAAItWqo5RKimOUbLKK83J0YlRSkVil4AlqmtrlXRopCyaGPWxlNoXCwAjwOFo5gAAAA%3D%3D
+        propertyId: 31642
+        messageId: 0
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 14487
+          lineNumber: 1
+          fileName: >-
+            https://consent-manager.ft.com/unified/wrapperMessagingWithoutDetection.js
+          functionName: t.localStorageOperation
+          source: '    at t.localStorageOperation (https://consent-manager.ft.com/unified/wrapperMessagingWithoutDetection.js:1:14487)'
+        - columnNumber: 19430
+          lineNumber: 1
+          fileName: >-
+            https://consent-manager.ft.com/unified/wrapperMessagingWithoutDetection.js
+          functionName: t.setLocalState
+          source: '    at t.setLocalState (https://consent-manager.ft.com/unified/wrapperMessagingWithoutDetection.js:1:19430)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.ft.com/video/d70764be-05d4-4a81-95f7-163bb00cd8fc?playlist-name=section-c91b1fad-1097-468b-be82-9a8ff717d54c&playlist-offset=4

@@ -1,0 +1,25 @@
+- name: GUCS
+  value: AUA59PXN
+  domain: yahoo.com
+  path: /
+  expires: 1755701665.600583
+  size: 12
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:54:25.600Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - fileName: >-
+          https://finance.yahoo.com/video/pfizer-caterpillar-marriott-market-movers-122100343.html
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://finance.yahoo.com/video/pfizer-caterpillar-marriott-market-movers-122100343.html
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false

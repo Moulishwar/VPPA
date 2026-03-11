@@ -1,0 +1,648 @@
+- name: gCStest
+  domain: www.laweekly.com
+  path: /beyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la
+  value: '16382274'
+  expires: 2030-01-01T00:00:00.000Z
+  log:
+    stack:
+      - columnNumber: 104581
+        lineNumber: 1
+        fileName: https://resources.infolinks.com/js/2003.005-4.011/ice.js
+        functionName: n.getCookieSupport
+        source: '    at n.getCookieSupport (https://resources.infolinks.com/js/2003.005-4.011/ice.js:1:104581)'
+      - columnNumber: 164071
+        lineNumber: 1
+        fileName: https://resources.infolinks.com/js/2003.005-4.011/ice.js
+        functionName: n.prepareImpression
+        source: '    at n.prepareImpression (https://resources.infolinks.com/js/2003.005-4.011/ice.js:1:164071)'
+    type: Cookie.JS
+    location: >-
+      https://www.laweekly.com/beyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la/
+  expiresDays: 1594.53
+  session: false
+  firstPartyStorage: true
+- name: cuid
+  domain: infolinks.com
+  path: /
+  value: 7cf56845-521a-4a4b-b043-2d2d1f623831
+  expires: 2027-08-20T11:21:12.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://router.infolinks.com/gsd?evt=afterGSD&pid=3100830&wsid=0&pdom=www.laweekly.com&purl=https%3A%2F%2Fwww.laweekly.com%2Fbeyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la%2F&jsv=2003.005-4.011&_cb=17556888730310
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://router.infolinks.com/gsd?evt=afterGSD&pid=3100830&wsid=0&pdom=www.laweekly.com&purl=https%3A%2F%2Fwww.laweekly.com%2Fbeyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la%2F&jsv=2003.005-4.011&_cb=17556888730310
+    type: Cookie.HTTP
+    location: >-
+      https://www.laweekly.com/beyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la/
+  expiresDays: 730
+  session: false
+  firstPartyStorage: false
+- name: AWSALB
+  domain: count.api.pgs.io
+  path: /
+  value: >-
+    y9ZSWXANwWGV4O0TEINQCfzfbpVHd/uNs69SIrzVBRJsE5MKexxkQlaW7fKtrYjj/lnNzRgP3yOsxBYvWvqwO0xNnwHIp8XLgXL3yhshZBn1eEHtF1Dl6PHXKuta
+  expires: 2025-08-27T11:21:13.000Z
+  log:
+    stack:
+      - fileName: https://count.api.pgs.io/count
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://count.api.pgs.io/count
+    type: Cookie.HTTP
+    location: >-
+      https://www.laweekly.com/beyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la/
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: AWSALBCORS
+  domain: count.api.pgs.io
+  path: /
+  value: >-
+    y9ZSWXANwWGV4O0TEINQCfzfbpVHd/uNs69SIrzVBRJsE5MKexxkQlaW7fKtrYjj/lnNzRgP3yOsxBYvWvqwO0xNnwHIp8XLgXL3yhshZBn1eEHtF1Dl6PHXKuta
+  expires: 2025-08-27T11:21:13.000Z
+  log:
+    stack:
+      - fileName: https://count.api.pgs.io/count
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://count.api.pgs.io/count
+    type: Cookie.HTTP
+    location: >-
+      https://www.laweekly.com/beyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la/
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: TESTCOOKIESENABLED
+  domain: www.youtube.com
+  path: /
+  value: '1'
+  expires: 2025-08-20T11:22:14.000Z
+  log:
+    stack:
+      - columnNumber: 471
+        lineNumber: 8317
+        fileName: >-
+          https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js
+        functionName: g.k.set
+        source: '    at g.k.set (https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js:8317:471)'
+      - columnNumber: 663
+        lineNumber: 8316
+        fileName: >-
+          https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js
+        functionName: g.k.isEnabled
+        source: '    at g.k.isEnabled (https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js:8316:663)'
+    type: Cookie.JS
+    location: https://www.laweekly.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: dv0qai26lg6v2y6kl7yyc36brextdj7ce576gog9
+  domain: googlesyndication.com
+  path: /
+  value: d55g55q8trj
+  expires: 2025-08-20T11:21:16.000Z
+  log:
+    stack:
+      - columnNumber: 17567
+        lineNumber: 1
+        functionName: i
+        source: '    at i (<anonymous>:1:17567)'
+      - columnNumber: 18033
+        lineNumber: 1
+        functionName: o
+        source: '    at o (<anonymous>:1:18033)'
+    type: Cookie.JS
+    location: https://www.laweekly.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: dv0qai26lg6v2y6kl7yyc36brextdj7ce576gog9
+  domain: safeframe.googlesyndication.com
+  path: /
+  value: d55g55q8trj
+  expires: 2025-08-20T11:21:16.000Z
+  log:
+    stack:
+      - columnNumber: 17567
+        lineNumber: 1
+        functionName: i
+        source: '    at i (<anonymous>:1:17567)'
+      - columnNumber: 18033
+        lineNumber: 1
+        functionName: o
+        source: '    at o (<anonymous>:1:18033)'
+    type: Cookie.JS
+    location: https://www.laweekly.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: dv0qai26lg6v2y6kl7yyc36brextdj7ce576gog9
+  domain: 749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com
+  path: /
+  value: d55g55q8trj
+  expires: 2025-08-20T11:21:16.000Z
+  log:
+    stack:
+      - columnNumber: 17567
+        lineNumber: 1
+        functionName: i
+        source: '    at i (<anonymous>:1:17567)'
+      - columnNumber: 18033
+        lineNumber: 1
+        functionName: o
+        source: '    at o (<anonymous>:1:18033)'
+    type: Cookie.JS
+    location: https://www.laweekly.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: dv0qai26lg6v2y6kl7yyc36brextdvwde1u3o6mk
+  domain: 749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com
+  path: /
+  value: a5jgiimvudv
+  expires: 2025-08-20T11:21:16.000Z
+  log:
+    stack:
+      - columnNumber: 17567
+        lineNumber: 1
+        functionName: i
+        source: '    at i (<anonymous>:1:17567)'
+      - columnNumber: 18335
+        lineNumber: 1
+        functionName: Object.available
+        source: '    at Object.available (<anonymous>:1:18335)'
+    type: Cookie.JS
+    location: https://www.laweekly.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: dv0qai26lg6v2y6kl7yyc36brextd336jl89dixj
+  domain: googlesyndication.com
+  path: /
+  value: ryx2nh0vxic
+  expires: 2025-08-20T11:21:16.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17857
+        functionName: r
+        source: '    at r (https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17857)'
+      - fileName: >-
+          https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17391
+        functionName: o
+        source: '    at o (https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17391)'
+    type: Cookie.JS
+    location: https://www.laweekly.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: dv0qai26lg6v2y6kl7yyc36brextd336jl89dixj
+  domain: safeframe.googlesyndication.com
+  path: /
+  value: ryx2nh0vxic
+  expires: 2025-08-20T11:21:16.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17857
+        functionName: r
+        source: '    at r (https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17857)'
+      - fileName: >-
+          https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17391
+        functionName: o
+        source: '    at o (https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17391)'
+    type: Cookie.JS
+    location: https://www.laweekly.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: dv0qai26lg6v2y6kl7yyc36brextd336jl89dixj
+  domain: 749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com
+  path: /
+  value: ryx2nh0vxic
+  expires: 2025-08-20T11:21:16.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17857
+        functionName: r
+        source: '    at r (https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17857)'
+      - fileName: >-
+          https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17391
+        functionName: o
+        source: '    at o (https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17391)'
+    type: Cookie.JS
+    location: https://www.laweekly.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: dv0qai26lg6v2y6kl7yyc36brextdgavrse47gi
+  domain: 749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com
+  path: /
+  value: j8wha6zggsc
+  expires: 2025-08-20T11:21:16.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17857
+        functionName: r
+        source: '    at r (https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17857)'
+      - fileName: >-
+          https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17089
+        functionName: Object.available
+        source: '    at Object.available (https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17089)'
+    type: Cookie.JS
+    location: https://www.laweekly.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: dv0qai26lg6v2y6kl7yyc36brextd0sz6dzf7xvy
+  domain: googlesyndication.com
+  path: /
+  value: x9r53ywlwu
+  expires: 2025-08-20T11:21:15.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17849
+        functionName: i
+        source: '    at i (https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17849)'
+      - fileName: >-
+          https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17383
+        functionName: o
+        source: '    at o (https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17383)'
+    type: Cookie.JS
+    location: https://www.laweekly.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: dv0qai26lg6v2y6kl7yyc36brextd0sz6dzf7xvy
+  domain: safeframe.googlesyndication.com
+  path: /
+  value: x9r53ywlwu
+  expires: 2025-08-20T11:21:15.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17849
+        functionName: i
+        source: '    at i (https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17849)'
+      - fileName: >-
+          https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17383
+        functionName: o
+        source: '    at o (https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17383)'
+    type: Cookie.JS
+    location: https://www.laweekly.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: dv0qai26lg6v2y6kl7yyc36brextd0sz6dzf7xvy
+  domain: 749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com
+  path: /
+  value: x9r53ywlwu
+  expires: 2025-08-20T11:21:15.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17849
+        functionName: i
+        source: '    at i (https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17849)'
+      - fileName: >-
+          https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17383
+        functionName: o
+        source: '    at o (https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17383)'
+    type: Cookie.JS
+    location: https://www.laweekly.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: dv0qai26lg6v2y6kl7yyc36brextdzoora3zycu
+  domain: 749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com
+  path: /
+  value: b9uw3spnwy
+  expires: 2025-08-20T11:21:15.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17849
+        functionName: i
+        source: '    at i (https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17849)'
+      - fileName: >-
+          https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17081
+        functionName: Object.available
+        source: '    at Object.available (https://749f3192f73d925c8441548b2ab670d0.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:18:-17081)'
+    type: Cookie.JS
+    location: https://www.laweekly.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _ga_HM7YVDE60T
+  value: GS2.1.s1755688872$o1$g0$t1755688879$j53$l0$h0
+  domain: laweekly.com
+  path: /
+  expires: 1790248879.795096
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:21:19.795Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 485
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-HM7YVDE60T
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-HM7YVDE60T:485:273)'
+      - columnNumber: 239
+        lineNumber: 487
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-HM7YVDE60T
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-HM7YVDE60T:487:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.laweekly.com/beyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la/
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.42081738.1755688873
+  domain: laweekly.com
+  path: /
+  expires: 1790248872.880716
+  size: 28
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:21:12.880Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 485
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-HM7YVDE60T
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-HM7YVDE60T:485:273)'
+      - columnNumber: 239
+        lineNumber: 487
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-HM7YVDE60T
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-HM7YVDE60T:487:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.laweekly.com/beyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la/
+  firstPartyStorage: false
+- name: cf_clearance
+  value: >-
+    JdOLEr7gpFPVR82KQ2Xk68iil6JK4siT6x.paofYKVI-1755688872-1.2.1.1-xizVVLb1bArHjlB3UpuuSVXA7FP0ImAvsqHdBB2z8RKKDPEhu8XS6fdSoptOpOFA4XPjlb6S8nGe05Vl1Jq8zEmY8z.5jfMB.wrednOEEhhtecRIr0QP2pEpKhJWYVmr1tLc0661ny_nXCJiJS9NyT9Vu_YuxTSh1E28f94WeZ7VJtMGxCd69TeT3Vcj7ph4XZSzdtVz7Az9CyMeNiw2bHJHBWy9KOdifgPuzr1Sts4
+  domain: laweekly.com
+  path: /
+  expires: 1787224873.463217
+  size: 310
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://laweekly.com
+    hasCrossSiteAncestor: false
+  expiresUTC: 2026-08-20T11:21:13.463Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://www.laweekly.com/cdn-cgi/challenge-platform/h/b/jsd/r/0.33212208147227945:1755685608:WPxX9btKQvRAmtKwj8K2XO9nTYS6AMMi1di9uIvMbbo/97218173bf700f12
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.laweekly.com/cdn-cgi/challenge-platform/h/b/jsd/r/0.33212208147227945:1755685608:WPxX9btKQvRAmtKwj8K2XO9nTYS6AMMi1di9uIvMbbo/97218173bf700f12
+    type: Cookie.HTTP
+    location: >-
+      https://www.laweekly.com/beyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la/
+  firstPartyStorage: false
+- name: __Secure-ROLLOUT_TOKEN
+  value: CNO83IO98LjQ7gEQyJHg3KKZjwMYv_Pz3KKZjwM%3D
+  domain: youtube.com
+  path: /
+  expires: 1771240873.892186
+  size: 64
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://laweekly.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T11:21:13.892Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: >-
+          https://www.youtube.com/embed/TPEowMxgUAQ?enablejsapi=1&origin=https%3A%2F%2Fwww.laweekly.com&widgetid=1&forigin=https%3A%2F%2Fwww.laweekly.com%2Fbeyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la%2F&aoriginsup=1&vf=6
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/TPEowMxgUAQ?enablejsapi=1&origin=https%3A%2F%2Fwww.laweekly.com&widgetid=1&forigin=https%3A%2F%2Fwww.laweekly.com%2Fbeyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la%2F&aoriginsup=1&vf=6
+    type: Cookie.HTTP
+    location: >-
+      https://www.laweekly.com/beyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la/
+  firstPartyStorage: false
+- name: VISITOR_PRIVACY_METADATA
+  value: CgJHQhIEGgAgYw%3D%3D
+  domain: youtube.com
+  path: /
+  expires: 1771240873.892121
+  size: 44
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://laweekly.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T11:21:13.892Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: >-
+          https://www.youtube.com/embed/TPEowMxgUAQ?enablejsapi=1&origin=https%3A%2F%2Fwww.laweekly.com&widgetid=1&forigin=https%3A%2F%2Fwww.laweekly.com%2Fbeyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la%2F&aoriginsup=1&vf=6
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/TPEowMxgUAQ?enablejsapi=1&origin=https%3A%2F%2Fwww.laweekly.com&widgetid=1&forigin=https%3A%2F%2Fwww.laweekly.com%2Fbeyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la%2F&aoriginsup=1&vf=6
+    type: Cookie.HTTP
+    location: >-
+      https://www.laweekly.com/beyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la/
+  firstPartyStorage: false
+- name: VISITOR_INFO1_LIVE
+  value: esWSxLEGktM
+  domain: youtube.com
+  path: /
+  expires: 1771240873.891974
+  size: 29
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://laweekly.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T11:21:13.891Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: >-
+          https://www.youtube.com/embed/TPEowMxgUAQ?enablejsapi=1&origin=https%3A%2F%2Fwww.laweekly.com&widgetid=1&forigin=https%3A%2F%2Fwww.laweekly.com%2Fbeyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la%2F&aoriginsup=1&vf=6
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/TPEowMxgUAQ?enablejsapi=1&origin=https%3A%2F%2Fwww.laweekly.com&widgetid=1&forigin=https%3A%2F%2Fwww.laweekly.com%2Fbeyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la%2F&aoriginsup=1&vf=6
+    type: Cookie.HTTP
+    location: >-
+      https://www.laweekly.com/beyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la/
+  firstPartyStorage: false
+- name: __eoi
+  value: >-
+    ID=324d2bbd7a74d657:T=1755688872:RT=1755688872:S=AA-AfjZTi7_Xjw_ZIvrOqvDsVKr3
+  domain: laweekly.com
+  path: /
+  expires: 1771240872
+  size: 82
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T11:21:12.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 293301
+        lineNumber: 19
+        fileName: >-
+          https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508180101/pubads_impl.js?cb=31094172
+        functionName: _.t.set
+        source: '    at _.t.set (https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508180101/pubads_impl.js?cb=31094172:19:293301)'
+      - columnNumber: 43296
+        lineNumber: 19
+        fileName: >-
+          https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508180101/pubads_impl.js?cb=31094172
+        functionName: Bj
+        source: '    at Bj (https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508180101/pubads_impl.js?cb=31094172:19:43296)'
+    type: Cookie.JS
+    location: >-
+      https://www.laweekly.com/beyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la/
+  firstPartyStorage: false
+- name: advanced_ads_visitor
+  value: '%7B%22browser_width%22%3A1680%7D'
+  domain: www.laweekly.com
+  path: /
+  expires: 1758280873
+  size: 52
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T11:21:13.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 2175
+        lineNumber: 1
+        fileName: >-
+          https://www.laweekly.com/wp-content/plugins/advanced-ads/public/assets/js/advanced.min.js
+        functionName: Object.set_cookie_sec
+        source: '    at Object.set_cookie_sec (https://www.laweekly.com/wp-content/plugins/advanced-ads/public/assets/js/advanced.min.js:1:2175)'
+      - columnNumber: 2038
+        lineNumber: 1
+        fileName: >-
+          https://www.laweekly.com/wp-content/plugins/advanced-ads/public/assets/js/advanced.min.js
+        functionName: Object.set_cookie
+        source: '    at Object.set_cookie (https://www.laweekly.com/wp-content/plugins/advanced-ads/public/assets/js/advanced.min.js:1:2038)'
+    type: Cookie.JS
+    location: >-
+      https://www.laweekly.com/beyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la/
+  firstPartyStorage: false
+- name: logglytrackingsession
+  value: aec4e157-c16d-4b9d-8ef1-1d03cd0fb111
+  domain: www.laweekly.com
+  path: /beyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la
+  expires: -1
+  size: 57
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 3855
+        lineNumber: 1
+        fileName: https://resources.infolinks.com/js/2003.005-4.011/ice.js
+        functionName: logglyTracker.setCookie
+        source: '    at logglyTracker.setCookie (https://resources.infolinks.com/js/2003.005-4.011/ice.js:1:3855)'
+      - columnNumber: 2845
+        lineNumber: 1
+        fileName: https://resources.infolinks.com/js/2003.005-4.011/ice.js
+        functionName: logglyTracker.setSession
+        source: '    at logglyTracker.setSession (https://resources.infolinks.com/js/2003.005-4.011/ice.js:1:2845)'
+    type: Cookie.JS
+    location: >-
+      https://www.laweekly.com/beyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la/
+  firstPartyStorage: true
+- name: YSC
+  value: nMGZZBFKjdU
+  domain: youtube.com
+  path: /
+  expires: -1
+  size: 14
+  httpOnly: true
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://laweekly.com
+    hasCrossSiteAncestor: true
+  log:
+    stack:
+      - fileName: https://www.youtube.com/iframe_api
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/iframe_api
+    type: Cookie.HTTP
+    location: >-
+      https://www.laweekly.com/beyond-the-bagel-boom-western-bagel-celebrates-78-years-in-la/
+  firstPartyStorage: false

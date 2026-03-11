@@ -1,0 +1,449 @@
+- name: test_cookie
+  domain: doubleclick.net
+  path: /
+  value: CheckForPermission
+  expires: 2025-08-20T15:44:46.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://securepubads.g.doubleclick.net/pagead/ima_ppub_config?ippd=https%3A%2F%2Fwww.vox.com%2Fvideos%2F457718%2Fthrifting-vintage-livestream-selling-video
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://securepubads.g.doubleclick.net/pagead/ima_ppub_config?ippd=https%3A%2F%2Fwww.vox.com%2Fvideos%2F457718%2Fthrifting-vintage-livestream-selling-video
+    type: Cookie.HTTP
+    location: >-
+      https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: parsely_uuid
+  domain: vox.com
+  path: /
+  value: undefined
+  expires: 2025-08-20T15:29:45.000Z
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/vox.com/p.js?gtm_ver=3.2
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/vox.com/p.js?gtm_ver=3.2:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/vox.com/p.js?gtm_ver=3.2
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/vox.com/p.js?gtm_ver=3.2:7:28423)'
+    type: Cookie.JS
+    location: >-
+      https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: blaize_tracking_id
+  value: 1c832366-a7ff-42bf-b1b8-c1940a49b25a
+  domain: www.vox.com
+  path: /
+  expires: 1790263788.243877
+  size: 54
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:29:48.243Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: https://www.vox.com/zephr/feature-decisions
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.vox.com/zephr/feature-decisions
+    type: Cookie.HTTP
+    location: >-
+      https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+  firstPartyStorage: false
+- name: vmidv1
+  value: 9009794f-efbd-48d1-a2f0-49f443ef4e9d
+  domain: www.vox.com
+  path: /
+  expires: 1790263785.03391
+  size: 42
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:29:45.033Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: >-
+          https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: _parsely_visitor
+  value: >-
+    {%22id%22:%22pid=da238b93-cc03-43d7-a3f2-8a530442888f%22%2C%22session_count%22:1%2C%22last_session_ts%22:1755703786661}
+  domain: vox.com
+  path: /
+  expires: 1789867786
+  size: 135
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-20T01:29:46.000Z
+  expiresDays: 395.42
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/vox.com/p.js?gtm_ver=3.2
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/vox.com/p.js?gtm_ver=3.2:7:28147)'
+      - columnNumber: 28250
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/vox.com/p.js?gtm_ver=3.2
+        functionName: n.setJSON
+        source: '    at n.setJSON (https://cdn.parsely.com/keys/vox.com/p.js?gtm_ver=3.2:7:28250)'
+    type: Cookie.JS
+    location: >-
+      https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+  firstPartyStorage: false
+- name: _awl
+  value: >-
+    2.1755703786.5-0298696dc26172028bbcd41dd658bc7d-6763652d6575726f70652d7765737431-0
+  domain: vox.com
+  path: /
+  expires: 1789831787.422
+  size: 86
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:29:47.422Z
+  expiresDays: 395
+  firstPartyStorage: false
+- name: OptanonConsent
+  value: >-
+    isGpcEnabled=0&datestamp=Wed+Aug+20+2025+16%3A29%3A47+GMT%2B0100+(British+Summer+Time)&version=202504.1.0&browserGpcFlag=0&isIABGlobal=false&consentId=3d1509e5-8f8f-4474-ad4e-4c45977a788c&interactionCount=0&isAnonUser=1&landingPath=https%3A%2F%2Fwww.vox.com%2Fvideos%2F457718%2Fthrifting-vintage-livestream-selling-video&groups=C0001%3A1%2CC0003%3A0%2CC0002%3A0%2CC0005%3A0%2CC0004%3A0&hosts=H369%3A1%2CH236%3A1%2CH27%3A1%2CH167%3A1%2CH388%3A0%2CH390%3A0%2CH514%3A0%2CH518%3A0%2CH94%3A0%2CH544%3A0%2CH548%3A0%2CH497%3A0%2CH509%3A0%2CH539%3A0%2CH102%3A0%2CH11%3A0%2CH487%3A0%2CH513%3A0%2CH297%3A0%2CH517%3A0%2CH531%3A0%2CH46%3A0%2CH371%3A0%2CH555%3A0%2CH496%3A0%2CH499%3A0%2CH503%3A0%2CH463%3A0%2CH12%3A0%2CH281%3A0%2CH448%3A0%2CH505%3A0%2CH510%3A0%2CH251%3A0%2CH71%3A0%2CH515%3A0%2CH488%3A0%2CH516%3A0%2CH19%3A0%2CH520%3A0%2CH522%3A0%2CH284%3A0%2CH80%3A0%2CH524%3A0%2CH22%3A0%2CH525%3A0%2CH180%3A0%2CH530%3A0%2CH298%3A0%2CH532%3A0%2CH484%3A0%2CH536%3A0%2CH538%3A0%2CH38%3A0%2CH41%3A0%2CH171%3A0%2CH546%3A0%2CH549%3A0%2CH550%3A0%2CH59%3A0%2CH553%3A0%2CH554%3A0%2CH556%3A0&genVendors=
+  domain: vox.com
+  path: /
+  expires: 1787239787
+  size: 1096
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:29:47.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 36966
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202504.1.0/otBannerSdk.js
+        functionName: Dt.setCookie
+        source: '    at Dt.setCookie (https://cdn.cookielaw.org/scripttemplates/202504.1.0/otBannerSdk.js:7:36966)'
+      - columnNumber: 34887
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202504.1.0/otBannerSdk.js
+        functionName: Dt.writeCookieParam
+        source: '    at Dt.writeCookieParam (https://cdn.cookielaw.org/scripttemplates/202504.1.0/otBannerSdk.js:7:34887)'
+    type: Cookie.JS
+    location: >-
+      https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+  firstPartyStorage: false
+- name: VISITOR_PRIVACY_METADATA
+  value: CgJHQhIEGgAgOw%3D%3D
+  domain: youtube.com
+  path: /
+  expires: 1771255790.630096
+  size: 44
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://vox.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T15:29:50.630Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: >-
+          https://www.youtube.com/embed/QtaIEj645gM?controls=1&modestbranding=1&showInfo=0&timedEvents=%5Bobject%20Object%5D&start=0&enables_google_analytics=true&enables_simple_reach=false&parsely_site_id&chartbeat_account_id&fs=1&ima_ad_url=http%3A%2F%2Fpubads.g.doubleclick.net%2Fgampad%2Fads%3Fsz%3D480x360%257C480x361%26ad_rule%3D0%26gdfp_req%3D1%26env%3Dvp%26output%3Dvast%26unviewed_position_start%3D1%26iu%3D%2F172968584%2Fyoutube_pfp%26cmsid%3D2453711%26cust_params%3Dkeywords%253D%2526kpeid%253DLXo7UDZvByw2ixzpQCufnA%2526kvid%253DQtaIEj645gM%2526provider_code%253DVDC%2526type_code%253DPOP%26vid%3Dvolume-567cd4191&id=120269&type=youtube&title=Is%20this%20the%20future%20of%20thrifting%3F&player_ready=true&autoplay=false&placement=article&start_time=0&tracking=article%3Amiddle&widget_referrer=https%3A%2F%2Fwww.vox.com%2Fvideos%2F457718%2Fthrifting-vintage-livestream-selling-video&embed_config=%7B%22autonavRelatedVideos%22%3Atrue%2C%22disableRelatedVideos%22%3Afalse%2C%22relatedChannels%22%3A%5B%22LXo7UDZvByw2ixzpQCufnA%22%5D%2C%22relatedVideos%22%3A%5B%5D%2C%22adsConfig%22%3A%7B%22disableAds%22%3Atrue%7D%2C%22enableIma%22%3Atrue%7D&enablejsapi=1&origin=https%3A%2F%2Fvolume.vox-cdn.com&widgetid=1&forigin=https%3A%2F%2Fvolume.vox-cdn.com%2Fembed%2F567cd4191%3Fautoplay%3Dfalse%26loop%3Dtrue%26placement%3Darticle%26player_type%3Dyoutube%26tracking%3Darticle%3Amiddle&aoriginsup=1&aorigins=https%3A%2F%2Fwww.vox.com&gporigin=https%3A%2F%2Fwww.vox.com%2Fvideos%2F457718%2Fthrifting-vintage-livestream-selling-video&vf=6
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/QtaIEj645gM?controls=1&modestbranding=1&showInfo=0&timedEvents=%5Bobject%20Object%5D&start=0&enables_google_analytics=true&enables_simple_reach=false&parsely_site_id&chartbeat_account_id&fs=1&ima_ad_url=http%3A%2F%2Fpubads.g.doubleclick.net%2Fgampad%2Fads%3Fsz%3D480x360%257C480x361%26ad_rule%3D0%26gdfp_req%3D1%26env%3Dvp%26output%3Dvast%26unviewed_position_start%3D1%26iu%3D%2F172968584%2Fyoutube_pfp%26cmsid%3D2453711%26cust_params%3Dkeywords%253D%2526kpeid%253DLXo7UDZvByw2ixzpQCufnA%2526kvid%253DQtaIEj645gM%2526provider_code%253DVDC%2526type_code%253DPOP%26vid%3Dvolume-567cd4191&id=120269&type=youtube&title=Is%20this%20the%20future%20of%20thrifting%3F&player_ready=true&autoplay=false&placement=article&start_time=0&tracking=article%3Amiddle&widget_referrer=https%3A%2F%2Fwww.vox.com%2Fvideos%2F457718%2Fthrifting-vintage-livestream-selling-video&embed_config=%7B%22autonavRelatedVideos%22%3Atrue%2C%22disableRelatedVideos%22%3Afalse%2C%22relatedChannels%22%3A%5B%22LXo7UDZvByw2ixzpQCufnA%22%5D%2C%22relatedVideos%22%3A%5B%5D%2C%22adsConfig%22%3A%7B%22disableAds%22%3Atrue%7D%2C%22enableIma%22%3Atrue%7D&enablejsapi=1&origin=https%3A%2F%2Fvolume.vox-cdn.com&widgetid=1&forigin=https%3A%2F%2Fvolume.vox-cdn.com%2Fembed%2F567cd4191%3Fautoplay%3Dfalse%26loop%3Dtrue%26placement%3Darticle%26player_type%3Dyoutube%26tracking%3Darticle%3Amiddle&aoriginsup=1&aorigins=https%3A%2F%2Fwww.vox.com&gporigin=https%3A%2F%2Fwww.vox.com%2Fvideos%2F457718%2Fthrifting-vintage-livestream-selling-video&vf=6
+    type: Cookie.HTTP
+    location: >-
+      https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+  firstPartyStorage: false
+- name: VISITOR_INFO1_LIVE
+  value: k_PFnK__xOQ
+  domain: youtube.com
+  path: /
+  expires: 1771255790.630019
+  size: 29
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://vox.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T15:29:50.630Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: >-
+          https://www.youtube.com/embed/QtaIEj645gM?controls=1&modestbranding=1&showInfo=0&timedEvents=%5Bobject%20Object%5D&start=0&enables_google_analytics=true&enables_simple_reach=false&parsely_site_id&chartbeat_account_id&fs=1&ima_ad_url=http%3A%2F%2Fpubads.g.doubleclick.net%2Fgampad%2Fads%3Fsz%3D480x360%257C480x361%26ad_rule%3D0%26gdfp_req%3D1%26env%3Dvp%26output%3Dvast%26unviewed_position_start%3D1%26iu%3D%2F172968584%2Fyoutube_pfp%26cmsid%3D2453711%26cust_params%3Dkeywords%253D%2526kpeid%253DLXo7UDZvByw2ixzpQCufnA%2526kvid%253DQtaIEj645gM%2526provider_code%253DVDC%2526type_code%253DPOP%26vid%3Dvolume-567cd4191&id=120269&type=youtube&title=Is%20this%20the%20future%20of%20thrifting%3F&player_ready=true&autoplay=false&placement=article&start_time=0&tracking=article%3Amiddle&widget_referrer=https%3A%2F%2Fwww.vox.com%2Fvideos%2F457718%2Fthrifting-vintage-livestream-selling-video&embed_config=%7B%22autonavRelatedVideos%22%3Atrue%2C%22disableRelatedVideos%22%3Afalse%2C%22relatedChannels%22%3A%5B%22LXo7UDZvByw2ixzpQCufnA%22%5D%2C%22relatedVideos%22%3A%5B%5D%2C%22adsConfig%22%3A%7B%22disableAds%22%3Atrue%7D%2C%22enableIma%22%3Atrue%7D&enablejsapi=1&origin=https%3A%2F%2Fvolume.vox-cdn.com&widgetid=1&forigin=https%3A%2F%2Fvolume.vox-cdn.com%2Fembed%2F567cd4191%3Fautoplay%3Dfalse%26loop%3Dtrue%26placement%3Darticle%26player_type%3Dyoutube%26tracking%3Darticle%3Amiddle&aoriginsup=1&aorigins=https%3A%2F%2Fwww.vox.com&gporigin=https%3A%2F%2Fwww.vox.com%2Fvideos%2F457718%2Fthrifting-vintage-livestream-selling-video&vf=6
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/QtaIEj645gM?controls=1&modestbranding=1&showInfo=0&timedEvents=%5Bobject%20Object%5D&start=0&enables_google_analytics=true&enables_simple_reach=false&parsely_site_id&chartbeat_account_id&fs=1&ima_ad_url=http%3A%2F%2Fpubads.g.doubleclick.net%2Fgampad%2Fads%3Fsz%3D480x360%257C480x361%26ad_rule%3D0%26gdfp_req%3D1%26env%3Dvp%26output%3Dvast%26unviewed_position_start%3D1%26iu%3D%2F172968584%2Fyoutube_pfp%26cmsid%3D2453711%26cust_params%3Dkeywords%253D%2526kpeid%253DLXo7UDZvByw2ixzpQCufnA%2526kvid%253DQtaIEj645gM%2526provider_code%253DVDC%2526type_code%253DPOP%26vid%3Dvolume-567cd4191&id=120269&type=youtube&title=Is%20this%20the%20future%20of%20thrifting%3F&player_ready=true&autoplay=false&placement=article&start_time=0&tracking=article%3Amiddle&widget_referrer=https%3A%2F%2Fwww.vox.com%2Fvideos%2F457718%2Fthrifting-vintage-livestream-selling-video&embed_config=%7B%22autonavRelatedVideos%22%3Atrue%2C%22disableRelatedVideos%22%3Afalse%2C%22relatedChannels%22%3A%5B%22LXo7UDZvByw2ixzpQCufnA%22%5D%2C%22relatedVideos%22%3A%5B%5D%2C%22adsConfig%22%3A%7B%22disableAds%22%3Atrue%7D%2C%22enableIma%22%3Atrue%7D&enablejsapi=1&origin=https%3A%2F%2Fvolume.vox-cdn.com&widgetid=1&forigin=https%3A%2F%2Fvolume.vox-cdn.com%2Fembed%2F567cd4191%3Fautoplay%3Dfalse%26loop%3Dtrue%26placement%3Darticle%26player_type%3Dyoutube%26tracking%3Darticle%3Amiddle&aoriginsup=1&aorigins=https%3A%2F%2Fwww.vox.com&gporigin=https%3A%2F%2Fwww.vox.com%2Fvideos%2F457718%2Fthrifting-vintage-livestream-selling-video&vf=6
+    type: Cookie.HTTP
+    location: >-
+      https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+  firstPartyStorage: false
+- name: __Secure-ROLLOUT_TOKEN
+  value: CNOg3_HKvteVYBCoyKyk2pmPAxio-7Sk2pmPAw%3D%3D
+  domain: youtube.com
+  path: /
+  expires: 1771255790.629761
+  size: 66
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://vox.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T15:29:50.629Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: >-
+          https://www.youtube.com/embed/QtaIEj645gM?controls=1&modestbranding=1&showInfo=0&timedEvents=%5Bobject%20Object%5D&start=0&enables_google_analytics=true&enables_simple_reach=false&parsely_site_id&chartbeat_account_id&fs=1&ima_ad_url=http%3A%2F%2Fpubads.g.doubleclick.net%2Fgampad%2Fads%3Fsz%3D480x360%257C480x361%26ad_rule%3D0%26gdfp_req%3D1%26env%3Dvp%26output%3Dvast%26unviewed_position_start%3D1%26iu%3D%2F172968584%2Fyoutube_pfp%26cmsid%3D2453711%26cust_params%3Dkeywords%253D%2526kpeid%253DLXo7UDZvByw2ixzpQCufnA%2526kvid%253DQtaIEj645gM%2526provider_code%253DVDC%2526type_code%253DPOP%26vid%3Dvolume-567cd4191&id=120269&type=youtube&title=Is%20this%20the%20future%20of%20thrifting%3F&player_ready=true&autoplay=false&placement=article&start_time=0&tracking=article%3Amiddle&widget_referrer=https%3A%2F%2Fwww.vox.com%2Fvideos%2F457718%2Fthrifting-vintage-livestream-selling-video&embed_config=%7B%22autonavRelatedVideos%22%3Atrue%2C%22disableRelatedVideos%22%3Afalse%2C%22relatedChannels%22%3A%5B%22LXo7UDZvByw2ixzpQCufnA%22%5D%2C%22relatedVideos%22%3A%5B%5D%2C%22adsConfig%22%3A%7B%22disableAds%22%3Atrue%7D%2C%22enableIma%22%3Atrue%7D&enablejsapi=1&origin=https%3A%2F%2Fvolume.vox-cdn.com&widgetid=1&forigin=https%3A%2F%2Fvolume.vox-cdn.com%2Fembed%2F567cd4191%3Fautoplay%3Dfalse%26loop%3Dtrue%26placement%3Darticle%26player_type%3Dyoutube%26tracking%3Darticle%3Amiddle&aoriginsup=1&aorigins=https%3A%2F%2Fwww.vox.com&gporigin=https%3A%2F%2Fwww.vox.com%2Fvideos%2F457718%2Fthrifting-vintage-livestream-selling-video&vf=6
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/QtaIEj645gM?controls=1&modestbranding=1&showInfo=0&timedEvents=%5Bobject%20Object%5D&start=0&enables_google_analytics=true&enables_simple_reach=false&parsely_site_id&chartbeat_account_id&fs=1&ima_ad_url=http%3A%2F%2Fpubads.g.doubleclick.net%2Fgampad%2Fads%3Fsz%3D480x360%257C480x361%26ad_rule%3D0%26gdfp_req%3D1%26env%3Dvp%26output%3Dvast%26unviewed_position_start%3D1%26iu%3D%2F172968584%2Fyoutube_pfp%26cmsid%3D2453711%26cust_params%3Dkeywords%253D%2526kpeid%253DLXo7UDZvByw2ixzpQCufnA%2526kvid%253DQtaIEj645gM%2526provider_code%253DVDC%2526type_code%253DPOP%26vid%3Dvolume-567cd4191&id=120269&type=youtube&title=Is%20this%20the%20future%20of%20thrifting%3F&player_ready=true&autoplay=false&placement=article&start_time=0&tracking=article%3Amiddle&widget_referrer=https%3A%2F%2Fwww.vox.com%2Fvideos%2F457718%2Fthrifting-vintage-livestream-selling-video&embed_config=%7B%22autonavRelatedVideos%22%3Atrue%2C%22disableRelatedVideos%22%3Afalse%2C%22relatedChannels%22%3A%5B%22LXo7UDZvByw2ixzpQCufnA%22%5D%2C%22relatedVideos%22%3A%5B%5D%2C%22adsConfig%22%3A%7B%22disableAds%22%3Atrue%7D%2C%22enableIma%22%3Atrue%7D&enablejsapi=1&origin=https%3A%2F%2Fvolume.vox-cdn.com&widgetid=1&forigin=https%3A%2F%2Fvolume.vox-cdn.com%2Fembed%2F567cd4191%3Fautoplay%3Dfalse%26loop%3Dtrue%26placement%3Darticle%26player_type%3Dyoutube%26tracking%3Darticle%3Amiddle&aoriginsup=1&aorigins=https%3A%2F%2Fwww.vox.com&gporigin=https%3A%2F%2Fwww.vox.com%2Fvideos%2F457718%2Fthrifting-vintage-livestream-selling-video&vf=6
+    type: Cookie.HTTP
+    location: >-
+      https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+  firstPartyStorage: false
+- name: blaize_session
+  value: fe2729f3-fbeb-4fd9-84b3-3afaeaf8b304
+  domain: www.vox.com
+  path: /
+  expires: 1767799788.243847
+  size: 50
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-01-07T15:29:48.243Z
+  expiresDays: 140
+  log:
+    stack:
+      - fileName: https://www.vox.com/zephr/feature-decisions
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.vox.com/zephr/feature-decisions
+    type: Cookie.HTTP
+    location: >-
+      https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+  firstPartyStorage: false
+- name: AWSALBCORS
+  value: >-
+    dNEEEIR6o3m/ejlxGgTrDm8IjHgyxiXaNnTH8cF/J5gz+OFZ/Ni9+yoafEywJ5dra9s6ipPXqDBzrfyJQyJ1Gmv6bX8hw6b4RaQsyhIT/Fic9yS2xOVO0YCLWH3l
+  domain: www.vox.com
+  path: /
+  expires: 1756308588.995196
+  size: 134
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T15:29:48.995Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: https://www.vox.com/blaize/datalayer
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.vox.com/blaize/datalayer
+    type: Cookie.HTTP
+    location: >-
+      https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+  firstPartyStorage: false
+- name: AWSALB
+  value: >-
+    dNEEEIR6o3m/ejlxGgTrDm8IjHgyxiXaNnTH8cF/J5gz+OFZ/Ni9+yoafEywJ5dra9s6ipPXqDBzrfyJQyJ1Gmv6bX8hw6b4RaQsyhIT/Fic9yS2xOVO0YCLWH3l
+  domain: www.vox.com
+  path: /
+  expires: 1756308588.995005
+  size: 130
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T15:29:48.995Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: https://www.vox.com/blaize/datalayer
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.vox.com/blaize/datalayer
+    type: Cookie.HTTP
+    location: >-
+      https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+  firstPartyStorage: false
+- name: _vm_consent_type
+  value: opt-in
+  domain: www.vox.com
+  path: /
+  expires: 1755790185.356069
+  size: 22
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T15:29:45.356Z
+  expiresDays: 1
+  log:
+    stack:
+      - fileName: https://www.vox.com/_next/static/chunks/pages/_app-0e94006669aeb59e.js
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.vox.com/_next/static/chunks/pages/_app-0e94006669aeb59e.js
+    type: Cookie.HTTP
+    location: >-
+      https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+  firstPartyStorage: false
+- name: _parsely_session
+  value: >-
+    {%22sid%22:1%2C%22surl%22:%22https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video%22%2C%22sref%22:%22%22%2C%22sts%22:1755703786661%2C%22slts%22:0}
+  domain: vox.com
+  path: /
+  expires: 1755705586
+  size: 186
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:59:46.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/vox.com/p.js?gtm_ver=3.2
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/vox.com/p.js?gtm_ver=3.2:7:28147)'
+      - columnNumber: 28354
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/vox.com/p.js?gtm_ver=3.2
+        functionName: n.extendExpiry
+        source: '    at n.extendExpiry (https://cdn.parsely.com/keys/vox.com/p.js?gtm_ver=3.2:7:28354)'
+    type: Cookie.JS
+    location: >-
+      https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+  firstPartyStorage: false
+- name: YSC
+  value: 0zMY58fazsQ
+  domain: youtube.com
+  path: /
+  expires: -1
+  size: 14
+  httpOnly: true
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://vox.com
+    hasCrossSiteAncestor: true
+  log:
+    stack:
+      - fileName: https://www.youtube.com/iframe_api?ima=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/iframe_api?ima=1
+    type: Cookie.HTTP
+    location: >-
+      https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+  firstPartyStorage: false
+- name: cookies.js_dtest
+  domain: vox.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/vox.com/p.js?gtm_ver=3.2
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/vox.com/p.js?gtm_ver=3.2:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/vox.com/p.js?gtm_ver=3.2
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/vox.com/p.js?gtm_ver=3.2:7:28423)'
+    type: Cookie.JS
+    location: >-
+      https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+  session: true
+  firstPartyStorage: false

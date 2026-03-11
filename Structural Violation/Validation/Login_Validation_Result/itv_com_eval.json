@@ -1,0 +1,137 @@
+{
+  "url": "https://www.itv.com/watch/under-the-bridge/10a6597",
+  "site_name": "itv_com",
+  "analysis_timestamp": "2025-08-20T15:27:18.821599",
+  "tracking_domains": {
+    "detected_domains": 17,
+    "wec_domains": 8,
+    "overlap": 4,
+    "detected_unique": 13,
+    "wec_unique": 4,
+    "overlap_rate": 19.047619047619047,
+    "detected_overlap": 23.52941176470588,
+    "wec_overlap": 50.0,
+    "coverage_score": 76.47058823529412,
+    "missing_rate": 50.0,
+    "overlap_domains": [
+      "region1.analytics.google.com",
+      "stats.g.doubleclick.net",
+      "api.lab.eu.amplitude.com",
+      "www.googletagmanager.com"
+    ],
+    "detected_unique_domains": [
+      "14090464.fls.doubleclick.net",
+      "www.google.co.uk",
+      "www.ojrq.net",
+      "ssl.google-analytics.com",
+      "adservice.google.com",
+      "itvx.sjv.io",
+      "utt.impactcdn.com",
+      "ad.doubleclick.net",
+      "analytics.tiktok.com",
+      "toots-a.akamaihd.net",
+      "www.facebook.com",
+      "www.google.com",
+      "connect.facebook.net"
+    ],
+    "wec_unique_domains": [
+      "app.10ft.itv.com",
+      "region1.google-analytics.com",
+      "cscript-cdn-irl.cassiecloud.com",
+      "cpt.itv.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 23,
+    "wec_cookies": 8,
+    "overlap": 4,
+    "detected_unique": 19,
+    "wec_unique": 4,
+    "overlap_rate": 14.814814814814813,
+    "detected_overlap": 17.391304347826086,
+    "wec_overlap": 50.0,
+    "coverage_score": 82.6086956521739,
+    "missing_rate": 50.0,
+    "overlap_cookies": [
+      "Itv.Session",
+      "Itv.Cid",
+      "_ga_D6PQ6YDTQK",
+      "_ga"
+    ],
+    "detected_unique_cookies": [
+      "_ttp",
+      "__utmc",
+      "_tt_enable_cookie",
+      "IR_20019",
+      "IR_PI",
+      "IR_gbd",
+      "__utma",
+      "SyrenisCookieConsentDate_213aea86-31e5-43f3-8d6b-e01ba0d420c7",
+      "SyrenisCookieFormConsent_213aea86-31e5-43f3-8d6b-e01ba0d420c7",
+      "_gcl_au",
+      "__utmv",
+      "__utmt_UA-17825253-53",
+      "__utmz",
+      "_fbp",
+      "__utmb",
+      "ttcsid_CFPQM43C77U6J4U0JLG0",
+      "SyrenisGuid_213aea86-31e5-43f3-8d6b-e01ba0d420c7",
+      "ttcsid",
+      "SyrenisCookiePrivacyLink_213aea86-31e5-43f3-8d6b-e01ba0d420c7"
+    ],
+    "wec_unique_cookies": [
+      "bm_sz",
+      "_abck",
+      "_ga_K7KV5F0ST7",
+      "mid"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 6,
+    "wec_storage": 1,
+    "overlap": 1,
+    "detected_unique": 5,
+    "wec_unique": 0,
+    "overlap_rate": 16.666666666666664,
+    "detected_overlap": 16.666666666666664,
+    "wec_overlap": 100.0,
+    "coverage_score": 83.33333333333334,
+    "missing_rate": 0.0,
+    "overlap_storage": [
+      "amp-exp-$default_instance-7d0ko5"
+    ],
+    "detected_unique_storage": [
+      "lastExternalReferrer",
+      "Itv.ConsentValues",
+      "dummy",
+      "lastExternalReferrerTime",
+      "_gcl_ls"
+    ],
+    "wec_unique_storage": []
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 76,
+      "earliest_timestamp": 1755446744096,
+      "latest_timestamp": 1755446818945
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 23.52941176470588,
+    "tracking_coverage": 76.47058823529412,
+    "tracking_missing": 50.0,
+    "cookie_overlap": 17.391304347826086,
+    "cookie_coverage": 82.6086956521739,
+    "cookie_missing": 50.0,
+    "storage_overlap": 16.666666666666664,
+    "storage_coverage": 83.33333333333334,
+    "storage_missing": 0.0,
+    "total_overlap_rate": 19.195794259732875,
+    "total_coverage_rate": 80.80420574026712,
+    "total_missing_rate": 50.0
+  }
+}

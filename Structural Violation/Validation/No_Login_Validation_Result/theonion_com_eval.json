@@ -1,0 +1,158 @@
+{
+  "url": "https://theonion.com/white-house-evacuated-after-trans-alarm-goes-off-2/",
+  "site_name": "theonion_com",
+  "analysis_timestamp": "2025-08-20T17:36:44.421525",
+  "tracking_domains": {
+    "detected_domains": 36,
+    "wec_domains": 15,
+    "overlap": 15,
+    "detected_unique": 21,
+    "wec_unique": 0,
+    "overlap_rate": 41.66666666666667,
+    "detected_overlap": 41.66666666666667,
+    "wec_overlap": 100.0,
+    "coverage_score": 58.333333333333336,
+    "missing_rate": 0.0,
+    "overlap_domains": [
+      "www.googletagmanager.com",
+      "fundingchoicesmessages.google.com",
+      "play.google.com",
+      "fid.agkn.com",
+      "lb.eu-1-id5-sync.com",
+      "region1.google-analytics.com",
+      "stats.wp.com",
+      "www.youtube.com",
+      "p.typekit.net",
+      "gum.criteo.com",
+      "cdn.id5-sync.com",
+      "ams-pageview-public.s3.amazonaws.com",
+      "id5-sync.com",
+      "cdn.parsely.com",
+      "pixel.wp.com"
+    ],
+    "detected_unique_domains": [
+      "dn0qt3r0xannq.cloudfront.net",
+      "c.amazon-adsystem.com",
+      "lexicon.33across.com",
+      "config.aps.amazon-adsystem.com",
+      "lh3.googleusercontent.com",
+      "i.ytimg.com",
+      "api.parsely.com",
+      "jnn-pa.googleapis.com",
+      "p1.parsely.com",
+      "static.doubleclick.net",
+      "securepubads.g.doubleclick.net",
+      "fonts.googleapis.com",
+      "www.google.com",
+      "htlbid.com",
+      "googleads.g.doubleclick.net",
+      "pagead2.googlesyndication.com",
+      "js.gumgum.com",
+      "fonts.gstatic.com",
+      "g2.gumgum.com",
+      "event-ingestor.judy.pnap.aditude.cloud",
+      "yt3.ggpht.com"
+    ],
+    "wec_unique_domains": []
+  },
+  "cookies": {
+    "detected_cookies": 13,
+    "wec_cookies": 15,
+    "overlap": 9,
+    "detected_unique": 4,
+    "wec_unique": 6,
+    "overlap_rate": 47.368421052631575,
+    "detected_overlap": 69.23076923076923,
+    "wec_overlap": 60.0,
+    "coverage_score": 30.76923076923077,
+    "missing_rate": 40.0,
+    "overlap_cookies": [
+      "parsely_uuid",
+      "cw-test-20250625-prebid-v2-test-1-99",
+      "tk_ai",
+      "_parsely_visitor",
+      "cookies.js_dtest",
+      "cw-test-20250227-request-viewable-v7-90-10",
+      "_parsely_session",
+      "tk_tc",
+      "cw-test-htlbid-tude0-100"
+    ],
+    "detected_unique_cookies": [
+      "cw-test-bcss-50",
+      "cto_bidid",
+      "tk_aip",
+      "33acrossId"
+    ],
+    "wec_unique_cookies": [
+      "TESTCOOKIESENABLED",
+      "__Secure-ROLLOUT_TOKEN",
+      "YSC",
+      "id5",
+      "VISITOR_INFO1_LIVE",
+      "VISITOR_PRIVACY_METADATA"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 21,
+    "wec_storage": 20,
+    "overlap": 20,
+    "detected_unique": 1,
+    "wec_unique": 0,
+    "overlap_rate": 95.23809523809523,
+    "detected_overlap": 95.23809523809523,
+    "wec_overlap": 100.0,
+    "coverage_score": 4.761904761904762,
+    "missing_rate": 0.0,
+    "overlap_storage": [
+      "_sharedid_exp",
+      "id5id_cst",
+      "ditu_tude_meta_sampled",
+      "id5id_exp",
+      "_sharedid",
+      "_sharedid_cst",
+      "rcik",
+      "id5id_1016_nb_exp",
+      "id5id",
+      "cwglt",
+      "cwgl",
+      "rciv",
+      "id5id_1016_nb",
+      "ditu_session",
+      "id5id_privacy_exp",
+      "ditu_identity_providers_sampled",
+      "tude-raven-sampling-bucket",
+      "ditu_user",
+      "id5id_privacy",
+      "id5id_last"
+    ],
+    "detected_unique_storage": [
+      "prebid.cookieTest"
+    ],
+    "wec_unique_storage": []
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 84,
+      "earliest_timestamp": 1755524893315,
+      "latest_timestamp": 1755524898750
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 41.66666666666667,
+    "tracking_coverage": 58.333333333333336,
+    "tracking_missing": 0.0,
+    "cookie_overlap": 69.23076923076923,
+    "cookie_coverage": 30.76923076923077,
+    "cookie_missing": 40.0,
+    "storage_overlap": 95.23809523809523,
+    "storage_coverage": 4.761904761904762,
+    "storage_missing": 0.0,
+    "total_overlap_rate": 68.71184371184371,
+    "total_coverage_rate": 31.288156288156287,
+    "total_missing_rate": 40.0
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "url": "https://www.foxnews.com/video/6373849221112",
+  "site_name": "foxnews_com",
+  "analysis_timestamp": "2025-08-20T17:32:08.823342",
+  "tracking_domains": {
+    "detected_domains": 21,
+    "wec_domains": 9,
+    "overlap": 6,
+    "detected_unique": 15,
+    "wec_unique": 3,
+    "overlap_rate": 25.0,
+    "detected_overlap": 28.57142857142857,
+    "wec_overlap": 66.66666666666666,
+    "coverage_score": 71.42857142857143,
+    "missing_rate": 33.33333333333333,
+    "overlap_domains": [
+      "prod.fennec.atp.fox",
+      "pix.pub",
+      "dpm.demdex.net",
+      "www.datadoghq-browser-agent.com",
+      "js.appboycdn.com",
+      "sdk.iad-05.braze.com"
+    ],
+    "detected_unique_domains": [
+      "b.trueanthem.com",
+      "cdn.segment.com",
+      "foxnews.hb.omtrdc.net",
+      "sp.auth.adobe.com",
+      "www.google.com",
+      "foxnewsplayer-a.akamaihd.net",
+      "entitlement.auth.adobe.com",
+      "fonts.googleapis.com",
+      "client.aps.amazon-adsystem.com",
+      "c.amazon-adsystem.com",
+      "time.akamai.com",
+      "static.trueanthem.com",
+      "fonts.gstatic.com",
+      "config.aps.amazon-adsystem.com",
+      "www.gstatic.com"
+    ],
+    "wec_unique_domains": [
+      "www.knotch-cdn.com",
+      "frontdoor.knotch.it",
+      "smetrics.foxnews.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 19,
+    "wec_cookies": 33,
+    "overlap": 17,
+    "detected_unique": 2,
+    "wec_unique": 16,
+    "overlap_rate": 48.57142857142857,
+    "detected_overlap": 89.47368421052632,
+    "wec_overlap": 51.515151515151516,
+    "coverage_score": 10.526315789473683,
+    "missing_rate": 48.484848484848484,
+    "overlap_cookies": [
+      "s_cc",
+      "FXN_flk",
+      "UID_STATE",
+      "ab.storage.deviceId.275a5f1b-9bdf-455f-ba87-81c7b20ce830",
+      "EID",
+      "AMCVS_17FC406C5357BA6E0A490D4D%40AdobeOrg",
+      "__gg_xid",
+      "ab.storage.sessionId.275a5f1b-9bdf-455f-ba87-81c7b20ce830",
+      "test",
+      "AMCV_17FC406C5357BA6E0A490D4D%40AdobeOrg",
+      "s_pers",
+      "s_sess",
+      "_lr_env",
+      "ab._gd",
+      "cookietest",
+      "kn_cs_visitor_id",
+      "_dd_s"
+    ],
+    "detected_unique_cookies": [
+      "dd_cookie_test_fb88e891-d9bd-4dfc-be66-c92872706c84",
+      "FXN_o_cmp"
+    ],
+    "wec_unique_cookies": [
+      "bm_so",
+      "dd_cookie_test_2293c19c-de40-4e52-9ee1-63422959fd44",
+      "AKA_A2",
+      "AWSALB",
+      "client_version",
+      "bm_sv",
+      "s_ecid",
+      "bm_s",
+      "bm_lso",
+      "xid",
+      "AWSALBCORS",
+      "_foxid_busso",
+      "pyxis_session_id",
+      "bm_ss",
+      "client_type",
+      "ak_bmsc"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 25,
+    "wec_storage": 26,
+    "overlap": 19,
+    "detected_unique": 6,
+    "wec_unique": 7,
+    "overlap_rate": 59.375,
+    "detected_overlap": 76.0,
+    "wec_overlap": 73.07692307692307,
+    "coverage_score": 24.0,
+    "missing_rate": 26.923076923076923,
+    "overlap_storage": [
+      "ab.storage.requestAttempts.275a5f1b-9bdf-455f-ba87-81c7b20ce830",
+      "EID",
+      "ab.storage.sessionId.275a5f1b-9bdf-455f-ba87-81c7b20ce830",
+      "ab.storage.serverConfig.275a5f1b-9bdf-455f-ba87-81c7b20ce830",
+      "boi",
+      "anon_fpid",
+      "ab.storage.sdk_metadata.275a5f1b-9bdf-455f-ba87-81c7b20ce830",
+      "fxn_cstore__videoIsAuth",
+      "watched",
+      "ab.storage.deviceId.275a5f1b-9bdf-455f-ba87-81c7b20ce830",
+      "ab.storage.session_id_for_cached_metadata.275a5f1b-9bdf-455f-ba87-81c7b20ce830",
+      "ab.storage.lastReqToEndpoint.275a5f1b-9bdf-455f-ba87-81c7b20ce830",
+      "ab.storage.messagingSessionStart.275a5f1b-9bdf-455f-ba87-81c7b20ce830",
+      "fxn_cstore__myfox_converted",
+      "xid",
+      "ab.storage.lastSdkReq.275a5f1b-9bdf-455f-ba87-81c7b20ce830",
+      "ab.storage.triggers.ts.275a5f1b-9bdf-455f-ba87-81c7b20ce830",
+      "ab.storage.device.275a5f1b-9bdf-455f-ba87-81c7b20ce830",
+      "ab.storage.triggers.275a5f1b-9bdf-455f-ba87-81c7b20ce830"
+    ],
+    "detected_unique_storage": [
+      "__coretest_localStorage",
+      "testkey",
+      "ab.storage.events.275a5f1b-9bdf-455f-ba87-81c7b20ce830",
+      "ab.test",
+      "ab.storage.attributes.275a5f1b-9bdf-455f-ba87-81c7b20ce830",
+      "bsp_view"
+    ],
+    "wec_unique_storage": [
+      "applicationRegistration",
+      "canWrite",
+      "_foxid__foxid_anon",
+      "regCode",
+      "entitlementToken",
+      "accessToken",
+      "storageVersion"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 267,
+      "earliest_timestamp": 1755522031102,
+      "latest_timestamp": 1755522084838
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 28.57142857142857,
+    "tracking_coverage": 71.42857142857143,
+    "tracking_missing": 33.33333333333333,
+    "cookie_overlap": 89.47368421052632,
+    "cookie_coverage": 10.526315789473683,
+    "cookie_missing": 48.484848484848484,
+    "storage_overlap": 76.0,
+    "storage_coverage": 24.0,
+    "storage_missing": 26.923076923076923,
+    "total_overlap_rate": 64.68170426065163,
+    "total_coverage_rate": 35.31829573934837,
+    "total_missing_rate": 36.247086247086244
+  }
+}

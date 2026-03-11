@@ -1,0 +1,424 @@
+- name: ajs_anonymous_id
+  domain: www.meidasplus.com
+  path: /
+  value: '%22e755b188-6b4b-4cee-8e50-c8f690ba5437%22'
+  expires: 2026-08-20T14:46:56.000Z
+  log:
+    stack:
+      - columnNumber: 1227
+        lineNumber: 1
+        fileName: https://substackcdn.com/bundle/static/js/9078.11db29a3.js
+        functionName: i [as set]
+        source: '    at i [as set] (https://substackcdn.com/bundle/static/js/9078.11db29a3.js:1:1227)'
+      - columnNumber: 2778
+        lineNumber: 1
+        fileName: https://substackcdn.com/bundle/static/js/5126.1bcd6c3a.js
+        functionName: u
+        source: '    at u (https://substackcdn.com/bundle/static/js/5126.1bcd6c3a.js:1:2778)'
+    type: Cookie.JS
+    location: https://www.meidasplus.com/p/meiselas-and-lev-ukraine-update
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: ajs_anonymous_id
+  domain: substack.com
+  path: /
+  value: '%225c3c832a-f312-417a-8e0f-86f2eb2663b5%22'
+  expires: 2026-08-20T14:46:56.000Z
+  log:
+    stack:
+      - columnNumber: 917
+        lineNumber: 1
+        fileName: https://substackcdn.com/bundle/static/js/4017.ba5337ed.js
+        functionName: r [as set]
+        source: '    at r [as set] (https://substackcdn.com/bundle/static/js/4017.ba5337ed.js:1:917)'
+      - columnNumber: 1074
+        lineNumber: 1
+        fileName: https://substackcdn.com/bundle/static/js/7680.d23c752d.js
+        functionName: _
+        source: '    at _ (https://substackcdn.com/bundle/static/js/7680.d23c752d.js:1:1074)'
+    type: Cookie.JS
+    location: https://www.meidasplus.com
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: ab_experiment_sampled
+  domain: substack.com
+  path: /
+  value: '%22false%22'
+  expires: 2026-08-20T14:46:55.000Z
+  log:
+    stack:
+      - fileName: https://substack.com/channel-frame
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/channel-frame
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/meiselas-and-lev-ukraine-update
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: ab_testing_id
+  domain: substack.com
+  path: /
+  value: '%2281aa2ec8-1d83-4cac-9a86-64d2ac0fe0ca%22'
+  expires: 2026-08-20T14:46:55.000Z
+  log:
+    stack:
+      - fileName: https://substack.com/channel-frame
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/channel-frame
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/meiselas-and-lev-ukraine-update
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: ab_experiment_sampled
+  domain: www.meidasplus.com
+  path: /
+  value: '%22false%22'
+  expires: 2026-08-20T14:46:54.000Z
+  log:
+    stack:
+      - fileName: https://www.meidasplus.com/p/meiselas-and-lev-ukraine-update
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.meidasplus.com/p/meiselas-and-lev-ukraine-update
+    type: Cookie.HTTP
+    location: about:blank
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: ab_testing_id
+  domain: www.meidasplus.com
+  path: /
+  value: '%22c64978f4-8073-42ea-a189-3b539b251623%22'
+  expires: 2026-08-20T14:46:54.000Z
+  log:
+    stack:
+      - fileName: https://www.meidasplus.com/p/meiselas-and-lev-ukraine-update
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.meidasplus.com/p/meiselas-and-lev-ukraine-update
+    type: Cookie.HTTP
+    location: about:blank
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: cookie_storage_key
+  domain: substack.com
+  path: /
+  value: 13f9fec6-7a35-4d8e-89b9-a11352dfba8b
+  expires: 2025-11-18T14:46:55.000Z
+  log:
+    stack:
+      - fileName: https://substack.com/channel-frame
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/channel-frame
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/meiselas-and-lev-ukraine-update
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: substack.lli
+  domain: substack.com
+  path: /
+  value: '0'
+  expires: 2025-11-18T14:46:55.000Z
+  log:
+    stack:
+      - fileName: https://substack.com/session-attribution-frame
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/session-attribution-frame
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/meiselas-and-lev-ukraine-update
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: AWSALBTG
+  domain: substack.com
+  path: /
+  value: >-
+    LF0aUPyhZbltMH+PHjUKrJoV+fKeF1eBv0cPmpIED54vKPwPV/1t6dlEUNffDmrrAxfgAwG63GE97YjJ9qr9TUsLrJo4K6sqnHjZC6QZ7g71QjAHlsSXC8fd8XSiNhCENqMq2R/LC0i8D+UdqZNrYKdTuYCsmXnMIdGQdU2z47Dk
+  expires: 2025-08-27T14:46:55.000Z
+  log:
+    stack:
+      - fileName: https://substack.com/channel-frame
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/channel-frame
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/meiselas-and-lev-ukraine-update
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: AWSALBTGCORS
+  domain: substack.com
+  path: /
+  value: >-
+    LF0aUPyhZbltMH+PHjUKrJoV+fKeF1eBv0cPmpIED54vKPwPV/1t6dlEUNffDmrrAxfgAwG63GE97YjJ9qr9TUsLrJo4K6sqnHjZC6QZ7g71QjAHlsSXC8fd8XSiNhCENqMq2R/LC0i8D+UdqZNrYKdTuYCsmXnMIdGQdU2z47Dk
+  expires: 2025-08-27T14:46:55.000Z
+  log:
+    stack:
+      - fileName: https://substack.com/channel-frame
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/channel-frame
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/meiselas-and-lev-ukraine-update
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: __cf_bm
+  domain: substack.com
+  path: /
+  value: >-
+    JPtZuuxrI88mlowL8iqu56O9ZdDwOxLZv183MDCtDFY-1755701215-1.0.1.1-zl5Gfct5IFNxVPhea_mGs6fnXEDcxwNrIYwD0ikS47gQkWWYh5juil1qoul9Cr5ahaYGHCWsRpIE62gxpMG.2z7d3yif3RKGQBxSAndlNxE
+  expires: 2025-08-20T15:16:55.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://substack.com/cdn-cgi/challenge-platform/h/b/jsd/r/0.628158639619468:1755699935:QomwrTwNGTSlNT-zbsROqf_j_wdZHYecA_Eh1VNXe8g/9722aed668e90764
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/cdn-cgi/challenge-platform/h/b/jsd/r/0.628158639619468:1755699935:QomwrTwNGTSlNT-zbsROqf_j_wdZHYecA_Eh1VNXe8g/9722aed668e90764
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/meiselas-and-lev-ukraine-update
+  expiresDays: 0.02
+  session: false
+  firstPartyStorage: false
+- name: muxData
+  value: sid=13fd7a8b-da9a-4c68-a55f-886bbb70d503&sst=1755701221836&sex=1755702723599
+  domain: www.meidasplus.com
+  path: /
+  expires: 1790261223.599559
+  size: 83
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:47:03.599Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 950
+        lineNumber: 11
+        fileName: https://substackcdn.com/bundle/static/js/async/5590.c6b3d056.js
+        functionName: a [as set]
+        source: '    at a [as set] (https://substackcdn.com/bundle/static/js/async/5590.c6b3d056.js:11:950)'
+      - columnNumber: 26279
+        lineNumber: 5
+        fileName: https://substackcdn.com/bundle/static/js/async/5590.c6b3d056.js
+        functionName: ec
+        source: '    at ec (https://substackcdn.com/bundle/static/js/async/5590.c6b3d056.js:5:26279)'
+    type: Cookie.JS
+    location: https://www.meidasplus.com/p/meiselas-and-lev-ukraine-update
+  firstPartyStorage: false
+- name: cf_clearance
+  value: >-
+    ESe5YUQe22gNP3s5oLRLdgT8c7q_BTENczFrDRW4XWo-1755701216-1.2.1.1-rEkEaaX_BLTNtyUCN5gdIju2RFlCpu.QITDkiO9N7bdIhWgdUC24H9ZkR8GY3wdjxr9oMIAQrrGZRTRbrwBsQ5pt5OHkGSg5CXErzM5uYehjdrT0Rm2kDSfxFbzPvC3XB.CE9gL462eo331TxOP5gUJ0gRoFYoHKpNXRyb.hzAFiENFcJZECMNn8RVgj4l5QZoujBdz7Li1edlzNNjuxESfzWnR1HzXt1itVgGwhVXM
+  domain: substack.com
+  path: /
+  expires: 1787237216.825191
+  size: 310
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://meidasplus.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-08-20T14:46:56.825Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://substack.com/cdn-cgi/challenge-platform/h/b/jsd/r/0.628158639619468:1755699935:QomwrTwNGTSlNT-zbsROqf_j_wdZHYecA_Eh1VNXe8g/9722aed668e90764
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/cdn-cgi/challenge-platform/h/b/jsd/r/0.628158639619468:1755699935:QomwrTwNGTSlNT-zbsROqf_j_wdZHYecA_Eh1VNXe8g/9722aed668e90764
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/meiselas-and-lev-ukraine-update
+  firstPartyStorage: false
+- name: cookie_storage_key
+  value: b81c996a-f80c-4ccb-a88d-b07fc8f65462
+  domain: www.meidasplus.com
+  path: /
+  expires: 1763477217.235762
+  size: 54
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T14:46:57.235Z
+  expiresDays: 90
+  log:
+    stack:
+      - fileName: https://www.meidasplus.com/api/v1/post/170989405/facepile
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.meidasplus.com/api/v1/post/170989405/facepile
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/meiselas-and-lev-ukraine-update
+  firstPartyStorage: false
+- name: AWSALBTGCORS
+  value: >-
+    I03cciHs7qvizUGXew9zUGGi9ghngv2b02HCsO+pwE7RlXx9du9FVUCz3ugk90anMhtiH1oIf/KlBaRjufRzmg6SGjHz3W6Pd+Ne2UuOLk0eOo6e+/Qw5TIxRfzerYiP1JVDe0WhHyuOJGZKof6Cuzfv4yc8wh+ETvXNQsfV62t+
+  domain: www.meidasplus.com
+  path: /
+  expires: 1756306021.70439
+  size: 184
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T14:47:01.704Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: >-
+          https://www.meidasplus.com/api/v1/video/upload/cf600635-bd83-4f58-bcb0-c76e943d7e6f/src?override_publication_id=3078900&preview=false&type=hls
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.meidasplus.com/api/v1/video/upload/cf600635-bd83-4f58-bcb0-c76e943d7e6f/src?override_publication_id=3078900&preview=false&type=hls
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/meiselas-and-lev-ukraine-update
+  firstPartyStorage: false
+- name: AWSALBTG
+  value: >-
+    I03cciHs7qvizUGXew9zUGGi9ghngv2b02HCsO+pwE7RlXx9du9FVUCz3ugk90anMhtiH1oIf/KlBaRjufRzmg6SGjHz3W6Pd+Ne2UuOLk0eOo6e+/Qw5TIxRfzerYiP1JVDe0WhHyuOJGZKof6Cuzfv4yc8wh+ETvXNQsfV62t+
+  domain: www.meidasplus.com
+  path: /
+  expires: 1756306021.704088
+  size: 180
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T14:47:01.704Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: >-
+          https://www.meidasplus.com/api/v1/video/upload/cf600635-bd83-4f58-bcb0-c76e943d7e6f/src?override_publication_id=3078900&preview=false&type=hls
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.meidasplus.com/api/v1/video/upload/cf600635-bd83-4f58-bcb0-c76e943d7e6f/src?override_publication_id=3078900&preview=false&type=hls
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/meiselas-and-lev-ukraine-update
+  firstPartyStorage: false
+- name: __cf_bm
+  value: >-
+    PRJqKntl_WP8jE4_0MaI6mEDp3Y70VB2xRGbdCQMTY4-1755701214-1.0.1.1-yYgs5.AQaEQo2_NUpvl_U9AoEPI_frrQ7dDCPN8GPav71r8o_l6K5FOyDcFH3BNGOk3YbVZhx6vo1jInnBw991NVn8aFTWyeCFnvF9u55Fk
+  domain: www.meidasplus.com
+  path: /
+  expires: 1755703014.926561
+  size: 177
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:16:54.926Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - fileName: https://www.meidasplus.com/p/meiselas-and-lev-ukraine-update
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.meidasplus.com/p/meiselas-and-lev-ukraine-update
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: disable_experiments
+  value: '1'
+  domain: www.meidasplus.com
+  path: /
+  expires: -1
+  size: 20
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: https://www.meidasplus.com/api/v1/post/170989405/facepile
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.meidasplus.com/api/v1/post/170989405/facepile
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/meiselas-and-lev-ukraine-update
+  firstPartyStorage: false
+- name: disable_html_pixels
+  domain: substack.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - fileName: https://substack.com/channel-frame
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/channel-frame
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/meiselas-and-lev-ukraine-update
+  session: true
+  firstPartyStorage: false
+- name: disable_experiments
+  domain: substack.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - fileName: https://substack.com/channel-frame
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://substack.com/channel-frame
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/meiselas-and-lev-ukraine-update
+  session: true
+  firstPartyStorage: false
+- name: disable_html_pixels
+  domain: www.meidasplus.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://www.meidasplus.com/api/v1/video/upload/cf600635-bd83-4f58-bcb0-c76e943d7e6f/storyboard
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.meidasplus.com/api/v1/video/upload/cf600635-bd83-4f58-bcb0-c76e943d7e6f/storyboard
+    type: Cookie.HTTP
+    location: https://www.meidasplus.com/p/meiselas-and-lev-ukraine-update
+  session: true
+  firstPartyStorage: false

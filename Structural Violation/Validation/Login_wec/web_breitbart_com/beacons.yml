@@ -1,0 +1,31 @@
+- url: https://www.googletagmanager.com/gtag/js?id=G-TGN43V0D5C,G-TL091ZDND0
+  query:
+    id: G-TGN43V0D5C,G-TL091ZDND0
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:36:23 GMT
+  stack:
+    - fileName: >-
+        https://web.breitbart.com/videos/virginians-donate-gather-supplies-to-help-hurricane-helene-victims-in-north-carolina-gaqc57bjegv9nhfp76vcsu
+      source: >-
+        requested from
+        https://web.breitbart.com/videos/virginians-donate-gather-supplies-to-help-hurricane-helene-victims-in-north-carolina-gaqc57bjegv9nhfp76vcsu
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: >-
+    https://sentry-vs.cpptl.co/api/18/envelope/?sentry_key=f0f22f8b5a6f1e5ab5becc4689122b8e&sentry_version=7&sentry_client=sentry.javascript.nextjs%2F7.29.0
+  query:
+    sentry_key: f0f22f8b5a6f1e5ab5becc4689122b8e
+    sentry_version: 7
+    sentry_client: sentry.javascript.nextjs/7.29.0
+  filter: /?sentry_key=
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:36:24 GMT
+  stack:
+    - fileName: >-
+        https://web.breitbart.com/videos/virginians-donate-gather-supplies-to-help-hurricane-helene-victims-in-north-carolina-gaqc57bjegv9nhfp76vcsu
+      source: >-
+        requested from
+        https://web.breitbart.com/videos/virginians-donate-gather-supplies-to-help-hurricane-helene-victims-in-north-carolina-gaqc57bjegv9nhfp76vcsu
+        and matched with easyprivacy.txt filter /?sentry_key=
+  occurrances: 1

@@ -1,0 +1,194 @@
+https://sat7plus.org:
+  npaw.data:
+    value:
+      q:
+        h: infinity-c36.youboranqs01.com
+        pt: '5'
+        st: '120'
+        c: V_30039751_cdxf602981lvcl17
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 339629
+          lineNumber: 2
+          fileName: >-
+            https://artifact.plugin.npaw.com/artifactory/plugins/js/7.2.27/NpawPlugin-es5.js
+          functionName: t.setLocal
+          source: '    at t.setLocal (https://artifact.plugin.npaw.com/artifactory/plugins/js/7.2.27/NpawPlugin-es5.js:2:339629)'
+        - columnNumber: 341652
+          lineNumber: 2
+          fileName: >-
+            https://artifact.plugin.npaw.com/artifactory/plugins/js/7.2.27/NpawPlugin-es5.js
+          functionName: t.setStorages
+          source: '    at t.setStorages (https://artifact.plugin.npaw.com/artifactory/plugins/js/7.2.27/NpawPlugin-es5.js:2:341652)'
+      type: Storage.LocalStorage
+      location: https://sat7plus.org/episode/18536?continue=2
+  lastExternalReferrerTime:
+    value: 1755703263168
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 234
+          lineNumber: 60
+          fileName: >-
+            https://connect.facebook.net/signals/config/493484071675466?v=2.9.225&r=stable&domain=sat7plus.org&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137
+          functionName: d
+          source: '    at d (https://connect.facebook.net/signals/config/493484071675466?v=2.9.225&r=stable&domain=sat7plus.org&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137:60:234)'
+        - columnNumber: 1130
+          lineNumber: 105
+          fileName: >-
+            https://connect.facebook.net/signals/config/493484071675466?v=2.9.225&r=stable&domain=sat7plus.org&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137
+          functionName: a.plugin
+          source: '    at a.plugin (https://connect.facebook.net/signals/config/493484071675466?v=2.9.225&r=stable&domain=sat7plus.org&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137:105:1130)'
+      type: Storage.LocalStorage
+      location: https://sat7plus.org/episode/18536?continue=2
+  npaw.sessionExpire:
+    value: 120
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 339629
+          lineNumber: 2
+          fileName: >-
+            https://artifact.plugin.npaw.com/artifactory/plugins/js/7.2.27/NpawPlugin-es5.js
+          functionName: t.setLocal
+          source: '    at t.setLocal (https://artifact.plugin.npaw.com/artifactory/plugins/js/7.2.27/NpawPlugin-es5.js:2:339629)'
+        - columnNumber: 327015
+          lineNumber: 2
+          fileName: >-
+            https://artifact.plugin.npaw.com/artifactory/plugins/js/7.2.27/NpawPlugin-es5.js
+          functionName: t.setData
+          source: '    at t.setData (https://artifact.plugin.npaw.com/artifactory/plugins/js/7.2.27/NpawPlugin-es5.js:2:327015)'
+      type: Storage.LocalStorage
+      location: https://sat7plus.org/episode/18536?continue=2
+  topicsLastReferenceTime:
+    value: 1755703266584
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 234
+          lineNumber: 60
+          fileName: >-
+            https://connect.facebook.net/signals/config/493484071675466?v=2.9.225&r=stable&domain=sat7plus.org&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137
+          functionName: d
+          source: '    at d (https://connect.facebook.net/signals/config/493484071675466?v=2.9.225&r=stable&domain=sat7plus.org&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137:60:234)'
+        - columnNumber: 1246
+          lineNumber: 121
+          fileName: >-
+            https://connect.facebook.net/signals/config/493484071675466?v=2.9.225&r=stable&domain=sat7plus.org&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137
+          functionName: z
+          source: '    at z (https://connect.facebook.net/signals/config/493484071675466?v=2.9.225&r=stable&domain=sat7plus.org&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137:121:1246)'
+      type: Storage.LocalStorage
+      location: https://sat7plus.org/episode/18536?continue=2
+  npaw.dataTime:
+    value: 1755703268315
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 339629
+          lineNumber: 2
+          fileName: >-
+            https://artifact.plugin.npaw.com/artifactory/plugins/js/7.2.27/NpawPlugin-es5.js
+          functionName: t.setLocal
+          source: '    at t.setLocal (https://artifact.plugin.npaw.com/artifactory/plugins/js/7.2.27/NpawPlugin-es5.js:2:339629)'
+        - columnNumber: 341652
+          lineNumber: 2
+          fileName: >-
+            https://artifact.plugin.npaw.com/artifactory/plugins/js/7.2.27/NpawPlugin-es5.js
+          functionName: t.setStorages
+          source: '    at t.setStorages (https://artifact.plugin.npaw.com/artifactory/plugins/js/7.2.27/NpawPlugin-es5.js:2:341652)'
+      type: Storage.LocalStorage
+      location: https://sat7plus.org/episode/18536?continue=2
+  lastExternalReferrer:
+    value: empty
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 234
+          lineNumber: 60
+          fileName: >-
+            https://connect.facebook.net/signals/config/493484071675466?v=2.9.225&r=stable&domain=sat7plus.org&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137
+          functionName: d
+          source: '    at d (https://connect.facebook.net/signals/config/493484071675466?v=2.9.225&r=stable&domain=sat7plus.org&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137:60:234)'
+        - columnNumber: 1013
+          lineNumber: 105
+          fileName: >-
+            https://connect.facebook.net/signals/config/493484071675466?v=2.9.225&r=stable&domain=sat7plus.org&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137
+          functionName: a.plugin
+          source: '    at a.plugin (https://connect.facebook.net/signals/config/493484071675466?v=2.9.225&r=stable&domain=sat7plus.org&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137:105:1013)'
+      type: Storage.LocalStorage
+      location: https://sat7plus.org/episode/18536?continue=2
+  kwikplayer-volume-volume:
+    value: 1
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 1642
+          lineNumber: 1
+          fileName: >-
+            https://player.kwikmotion.com/packages/videojs-persistvolume/videojs.persistvolume.min.js
+          functionName: setStorageItem
+          source: '    at setStorageItem (https://player.kwikmotion.com/packages/videojs-persistvolume/videojs.persistvolume.min.js:1:1642)'
+        - columnNumber: 2087
+          lineNumber: 1
+          fileName: >-
+            https://player.kwikmotion.com/packages/videojs-persistvolume/videojs.persistvolume.min.js
+          functionName: c.<anonymous>
+          source: '    at c.<anonymous> (https://player.kwikmotion.com/packages/videojs-persistvolume/videojs.persistvolume.min.js:1:2087)'
+      type: Storage.LocalStorage
+      location: https://sat7plus.org/episode/18536?continue=2
+  kwikplayer-volume-mute:
+    value: true
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 3111
+          lineNumber: 1
+          fileName: https://sat7plus.org/_nuxt/Bxux2BiO.js
+          functionName: 'y'
+          source: '    at y (https://sat7plus.org/_nuxt/Bxux2BiO.js:1:3111)'
+        - columnNumber: 2612
+          lineNumber: 1
+          fileName: https://sat7plus.org/_nuxt/Bxux2BiO.js
+          functionName: Array.<anonymous>
+          source: '    at Array.<anonymous> (https://sat7plus.org/_nuxt/Bxux2BiO.js:1:2612)'
+      type: Storage.LocalStorage
+      location: https://sat7plus.org/episode/18536?continue=2
+  npaw.accCode:
+    value: wps
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 339629
+          lineNumber: 2
+          fileName: >-
+            https://artifact.plugin.npaw.com/artifactory/plugins/js/7.2.27/NpawPlugin-es5.js
+          functionName: t.setLocal
+          source: '    at t.setLocal (https://artifact.plugin.npaw.com/artifactory/plugins/js/7.2.27/NpawPlugin-es5.js:2:339629)'
+        - columnNumber: 341652
+          lineNumber: 2
+          fileName: >-
+            https://artifact.plugin.npaw.com/artifactory/plugins/js/7.2.27/NpawPlugin-es5.js
+          functionName: t.setStorages
+          source: '    at t.setStorages (https://artifact.plugin.npaw.com/artifactory/plugins/js/7.2.27/NpawPlugin-es5.js:2:341652)'
+      type: Storage.LocalStorage
+      location: https://sat7plus.org/episode/18536?continue=2
+  npaw.session:
+    value: V_30039751_cdxf602981lvcl17
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 339629
+          lineNumber: 2
+          fileName: >-
+            https://artifact.plugin.npaw.com/artifactory/plugins/js/7.2.27/NpawPlugin-es5.js
+          functionName: t.setLocal
+          source: '    at t.setLocal (https://artifact.plugin.npaw.com/artifactory/plugins/js/7.2.27/NpawPlugin-es5.js:2:339629)'
+        - columnNumber: 341652
+          lineNumber: 2
+          fileName: >-
+            https://artifact.plugin.npaw.com/artifactory/plugins/js/7.2.27/NpawPlugin-es5.js
+          functionName: t.setStorages
+          source: '    at t.setStorages (https://artifact.plugin.npaw.com/artifactory/plugins/js/7.2.27/NpawPlugin-es5.js:2:341652)'
+      type: Storage.LocalStorage
+      location: https://sat7plus.org/episode/18536?continue=2

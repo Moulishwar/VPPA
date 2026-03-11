@@ -1,0 +1,256 @@
+- url: https://cscript-cdn-irl.cassiecloud.com/loader.js
+  query: null
+  filter: '||cscript-cdn-irl.cassiecloud.com/loader.js'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:27:08 GMT
+  stack:
+    - fileName: https://www.itv.com/watch/under-the-bridge/10a6597
+      source: >-
+        requested from https://www.itv.com/watch/under-the-bridge/10a6597 and
+        matched with fanboy-annoyance.txt filter
+        ||cscript-cdn-irl.cassiecloud.com/loader.js
+  occurrances: 1
+- url: https://app.10ft.itv.com/itvstatic/assets/cookies-prompt/cassie-init-v2.js
+  query: null
+  filter: '||itv.com/itvstatic/assets/cookies-prompt/'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:27:08 GMT
+  stack:
+    - fileName: https://www.itv.com/watch/under-the-bridge/10a6597
+      source: >-
+        requested from https://www.itv.com/watch/under-the-bridge/10a6597 and
+        matched with fanboy-annoyance.txt filter
+        ||itv.com/itvstatic/assets/cookies-prompt/
+  occurrances: 1
+- url: https://app.10ft.itv.com/itvstatic/assets/cookies-prompt/cassie-v2.css
+  query: null
+  filter: '||itv.com/itvstatic/assets/cookies-prompt/'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:27:08 GMT
+  stack:
+    - fileName: https://www.itv.com/watch/under-the-bridge/10a6597
+      source: >-
+        requested from https://www.itv.com/watch/under-the-bridge/10a6597 and
+        matched with fanboy-annoyance.txt filter
+        ||itv.com/itvstatic/assets/cookies-prompt/
+  occurrances: 1
+- url: https://www.googletagmanager.com/gtm.js?id=GTM-MXQXBVC
+  query:
+    id: GTM-MXQXBVC
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:27:08 GMT
+  stack:
+    - fileName: https://www.itv.com/watch/under-the-bridge/10a6597
+      source: >-
+        requested from https://www.itv.com/watch/under-the-bridge/10a6597 and
+        matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: >-
+    https://www.googletagmanager.com/gtag/js?id=G-D6PQ6YDTQK&cx=c&gtm=45He58i1v830813885za200
+  query:
+    id: G-D6PQ6YDTQK
+    cx: c
+    gtm: 45He58i1v830813885za200
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:27:10 GMT
+  stack:
+    - fileName: https://www.itv.com/watch/under-the-bridge/10a6597
+      source: >-
+        requested from https://www.itv.com/watch/under-the-bridge/10a6597 and
+        matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 2
+- url: https://api.lab.eu.amplitude.com/sdk/v2/vardata?v=0
+  query:
+    v: 0
+  filter: '||amplitude.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:27:10 GMT
+  stack:
+    - fileName: https://www.itv.com/watch/under-the-bridge/10a6597
+      source: >-
+        requested from https://www.itv.com/watch/under-the-bridge/10a6597 and
+        matched with easyprivacy.txt filter ||amplitude.com^$third-party
+  occurrances: 2
+- url: >-
+    https://region1.analytics.google.com/g/collect?v=2&tid=G-D6PQ6YDTQK&gtm=45je58i1v881693057z8830813885za200zb830813885zd830813885&_p=1755700028694&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105102050&cid=560681901.1755700031&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=&_s=1&uid=&dl=https%3A%2F%2Fwww.itv.com%2Fwatch%2Funder-the-bridge%2F10a6597&sid=1755700030&sct=1&seg=0&dt=Under%20The%20Bridge%20-%20Watch%20Episode%20-%20ITVX&en=screen_view_itv&_fv=1&_nsi=1&_ss=2&ep.programme=under%20the%20bridge&epn.custom_timestamp=1755700030568&ep.product_itv=hub-itvx&ep.platform_itv=dotcom&ep.marketing_opt_in=false&ep.screen_name=hub.episode-list.under-the-bridge.10-6597&ep.screen_type=episode-list&ep.version_number=dotcom_2.395.1&ep.user_agent_custom=Mozilla%2F5.0%20(X11%3B%20Linux%20x86_64)%20AppleWebKit%2F537.36%20(KHTML%2Clike%20Gecko)%20Chrome%2F126.0.6478.126%20Safari%2F537.36&ep.genre=drama-and-soaps&ep.content_id=tbtchj9&epn.series=1&epn.episode=1&ep.content_type_itv=avod&up.user_itv_id=&up.subscribed=false&up.profile_id=&up.itv_device_id=24366962-5e0d-478d-9fd0-a3e58f8f66b3&tfd=2242
+  query:
+    v: 2
+    tid: G-D6PQ6YDTQK
+    gtm: 45je58i1v881693057z8830813885za200zb830813885zd830813885
+    _p: 1755700028694
+    _gaz: 1
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    dma: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105102050
+    cid: 560681901.17557
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: ''
+    _s: 1
+    uid: ''
+    dl: https://www.itv.com/watch/under-the-bridge/10a6597
+    sid: 1755700030
+    sct: 1
+    seg: 0
+    dt: Under The Bridge - Watch Episode - ITVX
+    en: screen_view_itv
+    _fv: 1
+    _nsi: 1
+    _ss: 2
+    ep.programme: under the bridge
+    epn.custom_timestamp: 1755700030568
+    ep.product_itv: hub-itvx
+    ep.platform_itv: dotcom
+    ep.marketing_opt_in: false
+    ep.screen_name: hub.episode-list.under-the-bridge.10-6597
+    ep.screen_type: episode-list
+    ep.version_number: dotcom_2.395.1
+    ep.user_agent_custom: >-
+      Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML,like Gecko)
+      Chrome/126.0.6478.126 Safari/537.36
+    ep.genre: drama-and-soaps
+    ep.content_id: tbtchj9
+    epn.series: 1
+    epn.episode: 1
+    ep.content_type_itv: avod
+    up.user_itv_id: ''
+    up.subscribed: false
+    up.profile_id: ''
+    up.itv_device_id: 24366962-5e0d-478d-9fd0-a3e58f8f66b3
+    tfd: 2242
+  filter: '||analytics.google.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:27:10 GMT
+  stack:
+    - fileName: https://www.itv.com/watch/under-the-bridge/10a6597
+      source: >-
+        requested from https://www.itv.com/watch/under-the-bridge/10a6597 and
+        matched with easyprivacy.txt filter ||analytics.google.com^$third-party
+  occurrances: 14
+- url: >-
+    https://stats.g.doubleclick.net/g/collect?v=2&tid=G-D6PQ6YDTQK&cid=560681901.1755700031&gtm=45je58i1v881693057z8830813885za200zb830813885zd830813885&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105102050
+  query:
+    v: 2
+    tid: G-D6PQ6YDTQK
+    cid: 560681901.17557
+    gtm: 45je58i1v881693057z8830813885za200zb830813885zd830813885
+    aip: 1
+    dma: 0
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    frm: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105102050
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:27:10 GMT
+  stack:
+    - fileName: https://www.itv.com/watch/under-the-bridge/10a6597
+      source: >-
+        requested from https://www.itv.com/watch/under-the-bridge/10a6597 and
+        matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://region1.google-analytics.com/privacy-sandbox/register-conversion?_c=1&cid=1457862500.1755700031&dbk=1124043211822560821&dma=0&en=page_view&gtm=45je58i1v881693057za200zb830813885zd830813885&npa=0&tid=G-D6PQ6YDTQK&dl=https%3A%2F%2Fwww.itv.com%3F
+  query:
+    _c: 1
+    cid: 1457862500.17557
+    dbk: 1124043211822560800
+    dma: 0
+    en: page_view
+    gtm: 45je58i1v881693057za200zb830813885zd830813885
+    npa: 0
+    tid: G-D6PQ6YDTQK
+    dl: https://www.itv.com?
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:27:10 GMT
+  stack:
+    - fileName: https://www.itv.com/watch/under-the-bridge/10a6597
+      source: >-
+        requested from https://www.itv.com/watch/under-the-bridge/10a6597 and
+        matched with easyprivacy.txt filter ||google-analytics.com^$third-party
+  occurrances: 11
+- url: >-
+    https://region1.google-analytics.com/g/collect?v=2&tid=G-K7KV5F0ST7&gtm=45je58i1v893488485za200zb830813885zd830813885&_p=1755700028694&gcd=13l3l3l3l1l1&npa=0&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813&cid=1457862500.1755700031&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=&_eu=AEA&_s=1&uid=&sid=1755700033&sct=1&seg=0&dl=https%3A%2F%2Fwww.itv.com%2Fwatch%2Funder-the-bridge%2F10a6597&dt=Under%20The%20Bridge%20-%20Watch%20Episode%20-%20ITVX&en=scroll&_fv=1&_ss=2&ep.user_agent_custom=Mozilla%2F5.0%20(X11%3B%20Linux%20x86_64)%20AppleWebKit%2F537.36%20(KHTML%2Clike%20Gecko)%20Chrome%2F126.0.6478.126%20Safari%2F537.36&ep.product_itv=hub-itvx&ep.platform_itv=dotcom&ep.marketing_opt_in=false&ep.programme=under%20the%20bridge&epn.percent_scrolled=90&up.user_itv_id=&up.subscribed=false&up.profile_id=&tfd=5045
+  query:
+    v: 2
+    tid: G-K7KV5F0ST7
+    gtm: 45je58i1v893488485za200zb830813885zd830813885
+    _p: 1755700028694
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    dma: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813
+    cid: 1457862500.17557
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: ''
+    _eu: AEA
+    _s: 1
+    uid: ''
+    sid: 1755700033
+    sct: 1
+    seg: 0
+    dl: https://www.itv.com/watch/under-the-bridge/10a6597
+    dt: Under The Bridge - Watch Episode - ITVX
+    en: scroll
+    _fv: 1
+    _ss: 2
+    ep.user_agent_custom: >-
+      Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML,like Gecko)
+      Chrome/126.0.6478.126 Safari/537.36
+    ep.product_itv: hub-itvx
+    ep.platform_itv: dotcom
+    ep.marketing_opt_in: false
+    ep.programme: under the bridge
+    epn.percent_scrolled: 90
+    up.user_itv_id: ''
+    up.subscribed: false
+    up.profile_id: ''
+    tfd: 5045
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:27:13 GMT
+  stack:
+    - fileName: https://www.itv.com/watch/under-the-bridge/10a6597
+      source: >-
+        requested from https://www.itv.com/watch/under-the-bridge/10a6597 and
+        matched with easyprivacy.txt filter ||google-analytics.com^$third-party
+  occurrances: 1
+- url: https://cpt.itv.com/0.0.4/event
+  query: null
+  filter: '||cpt.itv.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:27:13 GMT
+  stack:
+    - fileName: https://www.itv.com/watch/under-the-bridge/10a6597
+      source: >-
+        requested from https://www.itv.com/watch/under-the-bridge/10a6597 and
+        matched with easyprivacy.txt filter ||cpt.itv.com^
+  occurrances: 1

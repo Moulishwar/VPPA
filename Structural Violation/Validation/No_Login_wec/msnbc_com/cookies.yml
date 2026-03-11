@@ -1,0 +1,1462 @@
+- name: api_uid
+  domain: temu.com
+  path: /
+  value: CnDAkmilr/ZSGwBjEQYgAg==
+  expires: 2026-08-20T11:22:30.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://www.temu.com/api/adx/cm/pixel-taboola?id=5fc27552-196f-44b5-95d2-ce6583fa1ffa-tuctf9f3576
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.temu.com/api/adx/cm/pixel-taboola?id=5fc27552-196f-44b5-95d2-ce6583fa1ffa-tuctf9f3576
+    type: Cookie.HTTP
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: sp
+  domain: tvpixel.com
+  path: /
+  value: 8155fc7f-2aa0-4345-8b66-6f53ff16106c
+  expires: 2026-08-20T11:22:30.000Z
+  log:
+    stack:
+      - fileName: https://p.tvpixel.com/com.snowplowanalytics.snowplow/tp2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://p.tvpixel.com/com.snowplowanalytics.snowplow/tp2
+    type: Cookie.HTTP
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: _s
+  domain: app.link
+  path: /
+  value: L1oc%2F3aLVQ4ToblmmUUQVqCoxPeqgN8GHs%2BefwYfb83au3qHrULIvwW1GFchLmrr
+  expires: 2026-08-20T11:22:29.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://app.link/_r?sdk=web2.86.4&branch_key=key_live_fxpFNYyMpPYm3bpk1qrZRgcfrtent4bR&callback=branch_callback__0
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://app.link/_r?sdk=web2.86.4&branch_key=key_live_fxpFNYyMpPYm3bpk1qrZRgcfrtent4bR&callback=branch_callback__0
+    type: Cookie.HTTP
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: demdex
+  domain: demdex.net
+  path: /
+  value: '40729221984318445894219723869114461908'
+  expires: 2026-02-16T11:22:28.000Z
+  log:
+    stack:
+      - fileName: https://nbcu.demdex.net/event?d_dil_ver=9.3&_ts=1755688959034
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://nbcu.demdex.net/event?d_dil_ver=9.3&_ts=1755688959034
+    type: Cookie.HTTP
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  expiresDays: 180
+  session: false
+  firstPartyStorage: false
+- name: adEdition
+  domain: mps.nbcuni.com
+  path: /request/page/json/params
+  value: uk
+  expires: 2025-08-21T11:22:30.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://mps.nbcuni.com/request/page/json/params/?CALLBACK=mpsCallback&cat=home&cag%5Bplatform%5D=ramen&adunit=%2F2620%2Fmsnbc&type=bentovideo&content_id=mmvo240834629669&site=nbcnews-bento&path=%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669&cag%5Badunit1%5D=2620&cag%5Badunit2%5D=msnbc&title=Musk%20turns%20on%20GOP%20suggests%20we%20fire%20all%20politicians%20who%20voted%20for%20MAGA%20bill&ismobile=false&NOLOAD=mpstools&USE_OVERLAY=0&IRSOURCE=false&ASYNC=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://mps.nbcuni.com/request/page/json/params/?CALLBACK=mpsCallback&cat=home&cag%5Bplatform%5D=ramen&adunit=%2F2620%2Fmsnbc&type=bentovideo&content_id=mmvo240834629669&site=nbcnews-bento&path=%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669&cag%5Badunit1%5D=2620&cag%5Badunit2%5D=msnbc&title=Musk%20turns%20on%20GOP%20suggests%20we%20fire%20all%20politicians%20who%20voted%20for%20MAGA%20bill&ismobile=false&NOLOAD=mpstools&USE_OVERLAY=0&IRSOURCE=false&ASYNC=1
+    type: Cookie.HTTP
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  expiresDays: 1
+  session: false
+  firstPartyStorage: false
+- name: geoEdition
+  domain: mps.nbcuni.com
+  path: /request/page/json/params
+  value: uk
+  expires: 2025-08-21T11:22:30.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://mps.nbcuni.com/request/page/json/params/?CALLBACK=mpsCallback&cat=home&cag%5Bplatform%5D=ramen&adunit=%2F2620%2Fmsnbc&type=bentovideo&content_id=mmvo240834629669&site=nbcnews-bento&path=%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669&cag%5Badunit1%5D=2620&cag%5Badunit2%5D=msnbc&title=Musk%20turns%20on%20GOP%20suggests%20we%20fire%20all%20politicians%20who%20voted%20for%20MAGA%20bill&ismobile=false&NOLOAD=mpstools&USE_OVERLAY=0&IRSOURCE=false&ASYNC=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://mps.nbcuni.com/request/page/json/params/?CALLBACK=mpsCallback&cat=home&cag%5Bplatform%5D=ramen&adunit=%2F2620%2Fmsnbc&type=bentovideo&content_id=mmvo240834629669&site=nbcnews-bento&path=%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669&cag%5Badunit1%5D=2620&cag%5Badunit2%5D=msnbc&title=Musk%20turns%20on%20GOP%20suggests%20we%20fire%20all%20politicians%20who%20voted%20for%20MAGA%20bill&ismobile=false&NOLOAD=mpstools&USE_OVERLAY=0&IRSOURCE=false&ASYNC=1
+    type: Cookie.HTTP
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  expiresDays: 1
+  session: false
+  firstPartyStorage: false
+- name: adEdition
+  domain: mps.nbcuni.com
+  path: /fetch/ext
+  value: uk
+  expires: 2025-08-21T11:22:27.000Z
+  log:
+    stack:
+      - fileName: https://mps.nbcuni.com/fetch/ext/load-nbcnews-bento.js?nowrite=jq
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://mps.nbcuni.com/fetch/ext/load-nbcnews-bento.js?nowrite=jq
+    type: Cookie.HTTP
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  expiresDays: 1
+  session: false
+  firstPartyStorage: false
+- name: geoEdition
+  domain: mps.nbcuni.com
+  path: /fetch/ext
+  value: uk
+  expires: 2025-08-21T11:22:27.000Z
+  log:
+    stack:
+      - fileName: https://mps.nbcuni.com/fetch/ext/load-nbcnews-bento.js?nowrite=jq
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://mps.nbcuni.com/fetch/ext/load-nbcnews-bento.js?nowrite=jq
+    type: Cookie.HTTP
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  expiresDays: 1
+  session: false
+  firstPartyStorage: false
+- name: ak_bmsc
+  domain: nbcnews.com
+  path: /
+  value: >-
+    46E6712E801AF8ECEF6FC7F823D61098~000000000000000000000000000000~YAAQYIR7XAblN6yYAQAASFM3xxzYmJqJG/I1ghhYGeXsn67a4G6NI0dmRLk0lwveQH/C5ltQATWWHe5RqCaJ31RJK1R5ggmxBQaqczLbRDkzGE03+U3p2WFfXIdBHhlJVHLbKYXBNz+740S2EK9JFKQEiGTF1ssE39quuBcFZlzQAhOmFIor1dMUYxIck43j7ClbeW3TdTs533nJzS2QJTg3kEyek6vAXB3GDO5oCmUJxKYztgN0JC/ek59PjtaDXFfUPrOzTtn0RNW02W+dOiqXs+xb9DnIINp7XFQVsvsPGkNHOH6C2LbNqZsCsw0jRRr1JlT0AtmhUcV34QPKAN8gexdtwKkdwS1IekoSq9p9s11z1iNzH23eihX0S3HS3iC1hRHzrpKR58ht
+  expires: 2025-08-20T13:22:28.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://nodeassets.nbcnews.com/cdnassets/projects/ramen/favicon/msnbc/all-other-sizes-PNG.ico/manifest.json
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://nodeassets.nbcnews.com/cdnassets/projects/ramen/favicon/msnbc/all-other-sizes-PNG.ico/manifest.json
+    type: Cookie.HTTP
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  expiresDays: 0.08
+  session: false
+  firstPartyStorage: false
+- name: __cf_bm
+  domain: temu.com
+  path: /
+  value: >-
+    .LFaRdlr.KyO2emQf_gZ1mDx8X06dCGgsR49QpqsMGw-1755688950-1.0.1.1-XUSR5jdmWnXkC5q6xUdp_jYGV5g4ZuNMklwt8vNz.P917foiVwY8bqkKJK1Blf_VJjUr1fYcoVFc8cWB_7NnHRkySkXX.Q00BeEJ7EtBYqY
+  expires: 2025-08-20T11:52:30.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://www.temu.com/api/adx/cm/pixel-taboola?id=5fc27552-196f-44b5-95d2-ce6583fa1ffa-tuctf9f3576
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.temu.com/api/adx/cm/pixel-taboola?id=5fc27552-196f-44b5-95d2-ce6583fa1ffa-tuctf9f3576
+    type: Cookie.HTTP
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  expiresDays: 0.02
+  session: false
+  firstPartyStorage: false
+- name: test_cookie
+  domain: doubleclick.net
+  path: /
+  value: CheckForPermission
+  expires: 2025-08-20T11:37:28.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://8168974.fls.doubleclick.net/activityi;dc_pre=CJvEi4GjmY8DFX4IVQgdFcILTg;src=8168974;type=msnbc0;cat=msnbc0;ord=6035067976281;npa=0;auiddc=1730444160.1755688950;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Windows;uapv=;uaw=0;frm=0;_tu=IFA;gtm=45fe58i1v9190897070za200zd9190897070;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105102050;epver=2;dc_random=zk1rTCzJBFtKmpzZ7lBrVcWVChyXVkEElg;_dc_test=1;~oref=https%3A%2F%2Fwww.msnbc.com%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669?
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://8168974.fls.doubleclick.net/activityi;dc_pre=CJvEi4GjmY8DFX4IVQgdFcILTg;src=8168974;type=msnbc0;cat=msnbc0;ord=6035067976281;npa=0;auiddc=1730444160.1755688950;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Windows;uapv=;uaw=0;frm=0;_tu=IFA;gtm=45fe58i1v9190897070za200zd9190897070;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105102050;epver=2;dc_random=zk1rTCzJBFtKmpzZ7lBrVcWVChyXVkEElg;_dc_test=1;~oref=https%3A%2F%2Fwww.msnbc.com%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669?
+    type: Cookie.HTTP
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: _dp
+  domain: demdex.net
+  path: /
+  value: '1'
+  expires: 2025-08-20T11:23:29.000Z
+  log:
+    stack:
+      - columnNumber: 99
+        lineNumber: 6
+        fileName: https://nbcuni.demdex.net/dest5.html?d_nsid=0
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://nbcuni.demdex.net/dest5.html?d_nsid=0:6:99)'
+      - columnNumber: 147
+        lineNumber: 5
+        fileName: https://nbcuni.demdex.net/dest5.html?d_nsid=0
+        functionName: Object.canSetCookie
+        source: '    at Object.canSetCookie (https://nbcuni.demdex.net/dest5.html?d_nsid=0:5:147)'
+    type: Cookie.JS
+    location: https://www.msnbc.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: dd_cookie_test_4f53ba05-e858-4c15-8ec5-f9affe7aef2f
+  domain: www.msnbc.com
+  path: /
+  value: test
+  expires: 2025-08-20T11:23:28.000Z
+  log:
+    stack:
+      - columnNumber: 109112
+        lineNumber: 5
+        fileName: >-
+          https://nodeassets.nbcnews.com/_next/static/chunks/pages/_app-81e744f4e102490e.js
+        functionName: tC
+        source: '    at tC (https://nodeassets.nbcnews.com/_next/static/chunks/pages/_app-81e744f4e102490e.js:5:109112)'
+      - columnNumber: 188773
+        lineNumber: 5
+        fileName: >-
+          https://nodeassets.nbcnews.com/_next/static/chunks/pages/_app-81e744f4e102490e.js
+        source: '    at https://nodeassets.nbcnews.com/_next/static/chunks/pages/_app-81e744f4e102490e.js:5:188773'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: parsely_uuid
+  domain: msnbc.com
+  path: /
+  value: undefined
+  expires: 2025-08-20T11:22:28.000Z
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/msnbc.com/p.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/msnbc.com/p.js:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/msnbc.com/p.js
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/msnbc.com/p.js:7:28423)'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: bm_mi
+  domain: msnbc.com
+  path: /
+  value: >-
+    ADCAE0C28C06FC3A752965622CAA8A8B~YAAQnj4SAmcgea6YAQAARk03xxwBut3LTmNYK8vaksv4qyGHx5vDXTOYrziFo+Q8WwzXRn28N1Z7nLdzHxRN3yDqme+S+wx8qXwc2lBhv7D/i7fcSOMJPVHixWoanzYgFEH3tVK7WS76y7fGcAIDIqmtLACMF+0yttkA7kjuv7RHHQhbwT/ZWNLCguip3u5BAjKuySOL+o0FVUVf3TWQ0hCWzDgX3PAz0bekaOsTgfPxLpRu08Qb0D/bwxxwB4RTcm/qJRdT930qo8Uj0SGtxuglSoOF1gCzEtYx15cKIfPnGU/Cf5ng9dgnym4mWNMpfQTRU0SsaKe+a+0maEYQyS+XSrgT7l1rzWj/sbxmYoX0+5mq5ysbwPHax8you645Wc/iDaRw0gM5VMb3k+rvHOiGWIAcMnS1/ErDiPFajdFHH2D4Nc98trMH7OjwdGWV7g==~1
+  expires: 2025-08-20T11:22:27.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+    type: Cookie.HTTP
+    location: about:blank
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: s_ecid
+  value: MCMID%7C40965237800527045594238822955433589526
+  domain: msnbc.com
+  path: /
+  expires: 1790248959.083407
+  size: 52
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:22:39.083Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: https://aamt.msnbc.com/b/ss/msnbcdotcom/1/JS-2.17.0/s31177294215262
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://aamt.msnbc.com/b/ss/msnbcdotcom/1/JS-2.17.0/s31177294215262
+    type: Cookie.HTTP
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: iter_id
+  value: >-
+    eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhaWQiOiI2OGE1YWZmNzFiYzgyMmQyNDY3OTY2MGUiLCJjb21wYW55X2lkIjoiNjA5YzE5ZmFmOWUyYzgwMDAxYzU2NTFjIiwiaWF0IjoxNzU1Njg4OTUxfQ.F8IkS7FwB0juSlNJ1w7n6SjYFdPlYnPtQfl6BjKOJHM
+  domain: msnbc.com
+  path: /
+  expires: 1790248952.467495
+  size: 210
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:22:32.467Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 920
+        lineNumber: 2
+        fileName: https://platform.iteratehq.com/match-prod-d8d3a28dbf24d5fb1ed8.js
+        functionName: o.i [as set]
+        source: '    at o.i [as set] (https://platform.iteratehq.com/match-prod-d8d3a28dbf24d5fb1ed8.js:2:920)'
+      - columnNumber: 48074
+        lineNumber: 2
+        fileName: https://platform.iteratehq.com/match-prod-d8d3a28dbf24d5fb1ed8.js
+        functionName: Object.saveAuth
+        source: '    at Object.saveAuth (https://platform.iteratehq.com/match-prod-d8d3a28dbf24d5fb1ed8.js:2:48074)'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: AMCV_A8AB776A5245B4220A490D44%40AdobeOrg
+  value: >-
+    1585540135%7CMCIDTS%7C20321%7CMCMID%7C40965237800527045594238822955433589526%7CMCAAMLH-1756293749%7C6%7CMCAAMB-1756293749%7C6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y%7CMCOPTOUT-1755696149s%7CNONE%7CMCAID%7CNONE%7CvVersion%7C4.4.0
+  domain: msnbc.com
+  path: /
+  expires: 1790248949.27907
+  size: 280
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:22:29.279Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 14558
+        lineNumber: 115
+        functionName: Object.set
+        source: '    at Object.set (<anonymous>:115:14558)'
+      - columnNumber: 5448
+        lineNumber: 116
+        functionName: g.cookieWrite
+        source: '    at g.cookieWrite (<anonymous>:116:5448)'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: _parsely_visitor
+  value: >-
+    {%22id%22:%22pid=5e1db140-a89b-42e0-9558-39dc42f2b25f%22%2C%22session_count%22:1%2C%22last_session_ts%22:1755688949471}
+  domain: msnbc.com
+  path: /
+  expires: 1789852952
+  size: 135
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T21:22:32.000Z
+  expiresDays: 395.42
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/msnbc.com/p.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/msnbc.com/p.js:7:28147)'
+      - columnNumber: 28354
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/msnbc.com/p.js
+        functionName: n.extendExpiry
+        source: '    at n.extendExpiry (https://cdn.parsely.com/keys/msnbc.com/p.js:7:28354)'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: _awl
+  value: >-
+    2.1755688950.5-9ed4b02b37a41454e70f9d175d84c1df-6763652d6575726f70652d7765737431-0
+  domain: msnbc.com
+  path: /
+  expires: 1789816951.149
+  size: 86
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T11:22:31.149Z
+  expiresDays: 395
+  firstPartyStorage: false
+- name: cto_bundle
+  value: >-
+    CIddy181ZGZDckNuM2hYcDY5MkdkZWclMkZJWVQ1SE4wbW00QVM0UjVlWHBLd3c0JTJGdXFMQ3o4T0tpT0J3SE9kYUwwR1RXRWtONzZBM1BOVnVVc3hkTjNDYjdHJTJGcDIlMkJBazNZR1lNaUxVJTJCc1d1UUxXVGMlM0Q
+  domain: criteo.com
+  path: /
+  expires: 1789384950.053706
+  size: 177
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://msnbc.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-09-14T11:22:30.053Z
+  expiresDays: 390
+  log:
+    stack:
+      - fileName: >-
+          https://gum.criteo.com/sync?c=72&r=2&j=TRC.getRTUS&us_privacy=1---&gdpr=0&gdpr_consent=&gdpr_pd=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://gum.criteo.com/sync?c=72&r=2&j=TRC.getRTUS&us_privacy=1---&gdpr=0&gdpr_consent=&gdpr_pd=
+    type: Cookie.HTTP
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: _dpm_id.9a04
+  value: >-
+    a2d3f055-2062-4e63-a235-eb7e26387b56.1755688950.1.1755688950.1755688950.1453547f-5a12-4ce8-a4ee-49f2aaae333b
+  domain: msnbc.com
+  path: /
+  expires: 1787224950
+  size: 120
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:22:30.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 68659
+        lineNumber: 31
+        fileName: >-
+          https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d
+        functionName: s.cookie
+        source: '    at s.cookie (https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d:31:68659)'
+      - columnNumber: 82187
+        lineNumber: 31
+        fileName: >-
+          https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d
+        functionName: Be
+        source: '    at Be (https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d:31:82187)'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: OptanonConsent
+  value: >-
+    isGpcEnabled=0&datestamp=Wed+Aug+20+2025+12%3A22%3A30+GMT%2B0100+(British+Summer+Time)&version=202309.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=61ac7ab9-e61b-4803-ba34-efdac0b31f39&interactionCount=0&landingPath=https%3A%2F%2Fwww.msnbc.com%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669&groups=1%3A1%2C4%3A1%2C9%3A1%2C12%3A1%2C11%3A1%2C13%3A1%2COOF%3A1%2CUSP%3A1
+  domain: msnbc.com
+  path: /
+  expires: 1787224950
+  size: 450
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:22:30.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 21322
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js
+        functionName: Ht.setCookie
+        source: '    at Ht.setCookie (https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js:7:21322)'
+      - columnNumber: 19618
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js
+        functionName: Ht.writeCookieParam
+        source: '    at Ht.writeCookieParam (https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js:7:19618)'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: sailthru_content
+  value: ca35cf504c2ab5778c9c381a97cdc174
+  domain: www.msnbc.com
+  path: /
+  expires: 1787224950
+  size: 48
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:22:30.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 121945
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js
+        functionName: Object.create
+        source: '    at Object.create (https://ak.sail-horizon.com/spm/spm.v1.min.js:2:121945)'
+      - columnNumber: 122939
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js
+        functionName: Object.updateSailthruContentCookie
+        source: '    at Object.updateSailthruContentCookie (https://ak.sail-horizon.com/spm/spm.v1.min.js:2:122939)'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: sailthru_visitor
+  value: 2e1d9edd-e1e9-403b-a2c1-ee2e620e5a73
+  domain: www.msnbc.com
+  path: /
+  expires: 1787224950
+  size: 52
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:22:30.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 121945
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js
+        functionName: Object.create
+        source: '    at Object.create (https://ak.sail-horizon.com/spm/spm.v1.min.js:2:121945)'
+      - columnNumber: 170933
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js
+        functionName: sr
+        source: '    at sr (https://ak.sail-horizon.com/spm/spm.v1.min.js:2:170933)'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: usprivacy
+  value: 1---
+  domain: www.msnbc.com
+  path: /
+  expires: 1787224949
+  size: 13
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:22:29.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 20
+        lineNumber: 144
+        fileName: https://cdn.cookielaw.org/opt-out/otCCPAiab.js
+        functionName: createCookie
+        source: '    at createCookie (https://cdn.cookielaw.org/opt-out/otCCPAiab.js:144:20)'
+      - columnNumber: 4
+        lineNumber: 203
+        fileName: https://cdn.cookielaw.org/opt-out/otCCPAiab.js
+        functionName: Object.createPrivacyCookie [as create]
+        source: '    at Object.createPrivacyCookie [as create] (https://cdn.cookielaw.org/opt-out/otCCPAiab.js:203:4)'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: receive-cookie-deprecation
+  value: '1'
+  domain: doubleclick.net
+  path: /
+  expires: 1771240949.80459
+  size: 27
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://msnbc.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T11:22:29.804Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: >-
+          https://8168974.fls.doubleclick.net/activityi;dc_pre=CJvEi4GjmY8DFX4IVQgdFcILTg;src=8168974;type=msnbc0;cat=msnbc0;ord=6035067976281;npa=0;auiddc=1730444160.1755688950;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Windows;uapv=;uaw=0;frm=0;_tu=IFA;gtm=45fe58i1v9190897070za200zd9190897070;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105102050;epver=2;dc_random=zk1rTCzJBFtKmpzZ7lBrVcWVChyXVkEElg;_dc_test=1;~oref=https%3A%2F%2Fwww.msnbc.com%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669?
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://8168974.fls.doubleclick.net/activityi;dc_pre=CJvEi4GjmY8DFX4IVQgdFcILTg;src=8168974;type=msnbc0;cat=msnbc0;ord=6035067976281;npa=0;auiddc=1730444160.1755688950;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Windows;uapv=;uaw=0;frm=0;_tu=IFA;gtm=45fe58i1v9190897070za200zd9190897070;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105102050;epver=2;dc_random=zk1rTCzJBFtKmpzZ7lBrVcWVChyXVkEElg;_dc_test=1;~oref=https%3A%2F%2Fwww.msnbc.com%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669?
+    type: Cookie.HTTP
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: _gcl_au
+  value: 1.1.1730444160.1755688950
+  domain: msnbc.com
+  path: /
+  expires: 1763464949
+  size: 32
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T11:22:29.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 374
+        fileName: https://www.googletagmanager.com/gtag/js?id=DC-8168974
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=DC-8168974:374:273)'
+      - columnNumber: 239
+        lineNumber: 376
+        fileName: https://www.googletagmanager.com/gtag/js?id=DC-8168974
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=DC-8168974:376:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: adops_master_kvs
+  value: ''
+  domain: www.msnbc.com
+  path: /
+  expires: 1760872951
+  size: 16
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T11:22:31.000Z
+  expiresDays: 60
+  firstPartyStorage: false
+- name: aam_uuid
+  value: '40694686529217958924211777716726600461'
+  domain: msnbc.com
+  path: /
+  expires: 1758280957
+  size: 46
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T11:22:37.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 18962
+        lineNumber: 33
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (<anonymous>:33:18962)'
+      - columnNumber: 14717
+        lineNumber: 33
+        functionName: defaultCallback
+        source: '    at defaultCallback (<anonymous>:33:14717)'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: s_vnum
+  value: 1758280949270%26vn%3D1
+  domain: msnbc.com
+  path: /
+  expires: 1758280949
+  size: 28
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T11:22:29.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 140
+        lineNumber: 48
+        functionName: AppMeasurement.a.c_w.a.cookieWrite
+        source: '    at AppMeasurement.a.c_w.a.cookieWrite (<anonymous>:48:140)'
+      - lineNumber: 21
+        fileName: ':353'
+        functionName: AppMeasurement.eval [as getVisitNum]
+        source: '    at AppMeasurement.eval [as getVisitNum] (:353:21'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: fw_vcid2
+  value: 89fe0932-ac09-4e41-8bc9-31fca2e60f5e
+  domain: www.msnbc.com
+  path: /
+  expires: 1758280949
+  size: 44
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T11:22:29.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 6042
+        lineNumber: 1
+        fileName: >-
+          https://nodeassets.nbcnews.com/_next/static/chunks/8739-cf8db0f8d6a7ca7a.js
+        functionName: o
+        source: '    at o (https://nodeassets.nbcnews.com/_next/static/chunks/8739-cf8db0f8d6a7ca7a.js:1:6042)'
+      - columnNumber: 19001
+        lineNumber: 1
+        fileName: >-
+          https://nodeassets.nbcnews.com/_next/static/chunks/4007-108d820dfc386604.js
+        functionName: A
+        source: '    at A (https://nodeassets.nbcnews.com/_next/static/chunks/4007-108d820dfc386604.js:1:19001)'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: akaas_MSNBC
+  value: 1756552948~rv=86~id=54d5ff5e8ee2b3ec769f47bac6817276~rn=
+  domain: www.msnbc.com
+  path: /
+  expires: 1756552949.655332
+  size: 67
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-30T11:22:29.655Z
+  expiresDays: 10
+  log:
+    stack:
+      - fileName: https://www.msnbc.com/akam/13/pixel_64c89a9f
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.msnbc.com/akam/13/pixel_64c89a9f
+    type: Cookie.HTTP
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: akaas_MSNBC_custom
+  value: 1756552948~rv=86~id=54d5ff5e8ee2b3ec769f47bac6817276~rn=
+  domain: www.msnbc.com
+  path: /
+  expires: 1756552949.655185
+  size: 74
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-30T11:22:29.655Z
+  expiresDays: 10
+  log:
+    stack:
+      - fileName: https://www.msnbc.com/akam/13/pixel_64c89a9f
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.msnbc.com/akam/13/pixel_64c89a9f
+    type: Cookie.HTTP
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: _lr_geo_location
+  value: GB
+  domain: www.msnbc.com
+  path: /
+  expires: 1755775352.122086
+  size: 18
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T11:22:32.122Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 81910
+        lineNumber: 1
+        fileName: https://ats.rlcdn.com/ats.js
+        functionName: u
+        source: '    at u (https://ats.rlcdn.com/ats.js:1:81910)'
+      - columnNumber: 108256
+        lineNumber: 1
+        fileName: https://ats.rlcdn.com/ats.js
+        source: '    at https://ats.rlcdn.com/ats.js:1:108256'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: ak_bmsc
+  value: >-
+    8815C199A03C36BE43945469FE730B06~000000000000000000000000000000~YAAQnj4SAhohea6YAQAAtlQ3xxwBvOchxzJeP0FOjH8F2TDu5dmz6rogvwp/vCvZX/Q1d1PgQcATEzLMs5L38iRdQT1bllyZFpO1uGvNAzvi8uEPsjGn1Q/y2NZLnuxxoPbmVmGwJ9+FVgMEwgyEF9rTOS1ZOXR2w39QHB8dwkVdXe5Ur6PXi8RQWPcIOwr8DGECBtrSnIwaZ+acOkpUj5EoLhxC29+eaL1OU59kZciTu0L1W+UWRHLno1Z1UBkk3npqWyDjwiJtazXznc3OIcmykfq92A2i4j8epyRViFuqloYS7U9Pvgm6d7CuHOUBusSuz8rjutae+zvVVpolel9FlYDd54aPs+SHldngIaZbpPf7dXk8+WKGUzmC3nm3m9M3jrb28clJHarhz+DFAgN5yM2o2KcaX6pyNivtuLDsUfhWIFOcsL3fK/wq278NaOmbxzSBBm4pm0Xr/NuPd5vMIRLHIlfhKqAKL84=
+  domain: msnbc.com
+  path: /
+  expires: 1755696147.655393
+  size: 559
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T13:22:27.655Z
+  expiresDays: 0.08
+  log:
+    stack:
+      - fileName: https://www.msnbc.com/akam/13/pixel_64c89a9f
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.msnbc.com/akam/13/pixel_64c89a9f
+    type: Cookie.HTTP
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: prevVal_pn
+  value: >-
+    msnbc%3Acanonical%20video%3Amusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  domain: msnbc.com
+  path: /
+  expires: 1755690757
+  size: 125
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:52:37.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 140
+        lineNumber: 48
+        functionName: AppMeasurement.a.c_w.a.cookieWrite
+        source: '    at AppMeasurement.a.c_w.a.cookieWrite (<anonymous>:48:140)'
+      - lineNumber: 26
+        fileName: ':331'
+        functionName: AppMeasurement.eval [as getPreviousValue]
+        source: '    at AppMeasurement.eval [as getPreviousValue] (:331:26'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: s_invisit
+  value: 'true'
+  domain: msnbc.com
+  path: /
+  expires: 1755690757
+  size: 13
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:52:37.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 140
+        lineNumber: 48
+        functionName: AppMeasurement.a.c_w.a.cookieWrite
+        source: '    at AppMeasurement.a.c_w.a.cookieWrite (<anonymous>:48:140)'
+      - lineNumber: 21
+        fileName: ':353'
+        functionName: AppMeasurement.eval [as getVisitNum]
+        source: '    at AppMeasurement.eval [as getVisitNum] (:353:21'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: _parsely_session
+  value: >-
+    {%22sid%22:1%2C%22surl%22:%22https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669%22%2C%22sref%22:%22%22%2C%22sts%22:1755688949471%2C%22slts%22:0}
+  domain: msnbc.com
+  path: /
+  expires: 1755690752
+  size: 232
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:52:32.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/msnbc.com/p.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/msnbc.com/p.js:7:28147)'
+      - columnNumber: 28354
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/msnbc.com/p.js
+        functionName: n.extendExpiry
+        source: '    at n.extendExpiry (https://cdn.parsely.com/keys/msnbc.com/p.js:7:28354)'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: _dpm_ses.9a04
+  value: '*'
+  domain: msnbc.com
+  path: /
+  expires: 1755690750
+  size: 14
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:52:30.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 68659
+        lineNumber: 31
+        fileName: >-
+          https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d
+        functionName: s.cookie
+        source: '    at s.cookie (https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d:31:68659)'
+      - columnNumber: 82187
+        lineNumber: 31
+        fileName: >-
+          https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d
+        functionName: Be
+        source: '    at Be (https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d:31:82187)'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: sailthru_pageviews
+  value: '1'
+  domain: www.msnbc.com
+  path: /
+  expires: 1755690750
+  size: 19
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:52:30.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 121945
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js
+        functionName: Object.create
+        source: '    at Object.create (https://ak.sail-horizon.com/spm/spm.v1.min.js:2:121945)'
+      - columnNumber: 123101
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js
+        functionName: Object.updatePageviewsCookie
+        source: '    at Object.updatePageviewsCookie (https://ak.sail-horizon.com/spm/spm.v1.min.js:2:123101)'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: BI_UI_previousPage
+  value: direct
+  domain: msnbc.com
+  path: /
+  expires: 1755690748
+  size: 24
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:52:28.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 25
+        lineNumber: 40
+        functionName: Object.write
+        source: '    at Object.write (<anonymous>:40:25)'
+      - columnNumber: 31
+        lineNumber: 83
+        functionName: Object.save
+        source: '    at Object.save (<anonymous>:83:31)'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: BI_UI_referrer
+  value: direct
+  domain: msnbc.com
+  path: /
+  expires: 1755690748
+  size: 20
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:52:28.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 25
+        lineNumber: 40
+        functionName: Object.write
+        source: '    at Object.write (<anonymous>:40:25)'
+      - columnNumber: 31
+        lineNumber: 83
+        functionName: Object.save
+        source: '    at Object.save (<anonymous>:83:31)'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: _dd_s
+  value: rum=0&expire=1755689857881
+  domain: www.msnbc.com
+  path: /
+  expires: 1755689859
+  size: 31
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:37:39.000Z
+  expiresDays: 0.01
+  log:
+    stack:
+      - columnNumber: 109112
+        lineNumber: 5
+        fileName: >-
+          https://nodeassets.nbcnews.com/_next/static/chunks/pages/_app-81e744f4e102490e.js
+        functionName: tC
+        source: '    at tC (https://nodeassets.nbcnews.com/_next/static/chunks/pages/_app-81e744f4e102490e.js:5:109112)'
+      - columnNumber: 200241
+        lineNumber: 5
+        fileName: >-
+          https://nodeassets.nbcnews.com/_next/static/chunks/pages/_app-81e744f4e102490e.js
+        functionName: e.type.o.persistSession
+        source: '    at e.type.o.persistSession (https://nodeassets.nbcnews.com/_next/static/chunks/pages/_app-81e744f4e102490e.js:5:200241)'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: BI_UI_icid
+  domain: msnbc.com
+  path: /
+  value: 'true'
+  expires: 1970-01-01T00:00:00.000Z
+  log:
+    stack:
+      - columnNumber: 25
+        lineNumber: 40
+        functionName: Object.write
+        source: '    at Object.write (<anonymous>:40:25)'
+      - columnNumber: 24
+        lineNumber: 70
+        functionName: Object.remove
+        source: '    at Object.remove (<anonymous>:70:24)'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  expiresDays: -20320.47
+  session: false
+  firstPartyStorage: false
+- name: ng_geolocation
+  value: GB
+  domain: msnbc.com
+  path: /
+  expires: -1
+  size: 16
+  httpOnly: false
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: https://www.msnbc.com/services/miniPlayerTease/msnbc
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.msnbc.com/services/miniPlayerTease/msnbc
+    type: Cookie.HTTP
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: AMCVS_A8AB776A5245B4220A490D44%40AdobeOrg
+  value: '1'
+  domain: msnbc.com
+  path: /
+  expires: -1
+  size: 42
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 14558
+        lineNumber: 115
+        functionName: Object.set
+        source: '    at Object.set (<anonymous>:115:14558)'
+      - columnNumber: 5448
+        lineNumber: 116
+        functionName: g.cookieWrite
+        source: '    at g.cookieWrite (<anonymous>:116:5448)'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: s_cc
+  value: 'true'
+  domain: msnbc.com
+  path: /
+  expires: -1
+  size: 8
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 140
+        lineNumber: 48
+        functionName: AppMeasurement.a.c_w.a.cookieWrite
+        source: '    at AppMeasurement.a.c_w.a.cookieWrite (<anonymous>:48:140)'
+      - columnNumber: 397
+        lineNumber: 68
+        functionName: AppMeasurement.a.Pb
+        source: '    at AppMeasurement.a.Pb (<anonymous>:68:397)'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: webNotifSoftOptin
+  value: 1%2C
+  domain: www.msnbc.com
+  path: /
+  expires: -1
+  size: 21
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 2540
+        lineNumber: 5
+        fileName: >-
+          https://nodeassets.nbcnews.com/_next/static/chunks/pages/_app-81e744f4e102490e.js
+        functionName: e.set
+        source: '    at e.set (https://nodeassets.nbcnews.com/_next/static/chunks/pages/_app-81e744f4e102490e.js:5:2540)'
+      - columnNumber: 3430
+        lineNumber: 1
+        fileName: >-
+          https://nodeassets.nbcnews.com/_next/static/chunks/2047.2b09bd33e2dfea9e.js
+        functionName: k
+        source: '    at k (https://nodeassets.nbcnews.com/_next/static/chunks/2047.2b09bd33e2dfea9e.js:1:3430)'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  firstPartyStorage: false
+- name: ng_geolocation
+  domain: nbcnews.com
+  path: /
+  value: GB
+  expires: -1
+  log:
+    stack:
+      - fileName: https://nodeassets.nbcnews.com/_next/static/media/dots.de495359.svg
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://nodeassets.nbcnews.com/_next/static/media/dots.de495359.svg
+    type: Cookie.HTTP
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  session: true
+  firstPartyStorage: false
+- name: test
+  domain: msnbc.com
+  path: /
+  value: cookie
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 14558
+        lineNumber: 115
+        functionName: Object.set
+        source: '    at Object.set (<anonymous>:115:14558)'
+      - columnNumber: 15002
+        lineNumber: 115
+        functionName: $
+        source: '    at $ (<anonymous>:115:15002)'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  session: true
+  firstPartyStorage: false
+- name: cookies.js_dtest
+  domain: msnbc.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/msnbc.com/p.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/msnbc.com/p.js:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/msnbc.com/p.js
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/msnbc.com/p.js:7:28423)'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  session: true
+  firstPartyStorage: false
+- name: _sp_root_domain_test_1755688950007
+  domain: com
+  path: /
+  value: _test_value_1755688950007
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 68659
+        lineNumber: 31
+        fileName: >-
+          https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d
+        functionName: s.cookie
+        source: '    at s.cookie (https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d:31:68659)'
+      - columnNumber: 68108
+        lineNumber: 31
+        fileName: >-
+          https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d
+        functionName: s.findRootDomain
+        source: '    at s.findRootDomain (https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d:31:68108)'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  session: true
+  firstPartyStorage: false
+- name: _sp_root_domain_test_1755688950007
+  domain: msnbc.com
+  path: /
+  value: _test_value_1755688950007
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 68659
+        lineNumber: 31
+        fileName: >-
+          https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d
+        functionName: s.cookie
+        source: '    at s.cookie (https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d:31:68659)'
+      - columnNumber: 68108
+        lineNumber: 31
+        fileName: >-
+          https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d
+        functionName: s.findRootDomain
+        source: '    at s.findRootDomain (https://c.tvpixel.com/js/current/dpm_pixel_min.js?aid=nbcu-3dcc5105-25e1-45bf-9fba-c85842909d0d:31:68108)'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  session: true
+  firstPartyStorage: false
+- name: _cfuvid
+  domain: lightboxcdn.com
+  path: /
+  value: L053YVa35SANgXAA7NOV8cEvOIEPnRznhLicfMwqAME-1755688949681-0.0.1.1-604800000
+  expires: -1
+  log:
+    stack:
+      - fileName: https://www.lightboxcdn.com/static/fb_lightbox.2.1.5.css?cb=20240725
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.lightboxcdn.com/static/fb_lightbox.2.1.5.css?cb=20240725
+    type: Cookie.HTTP
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  session: true
+  firstPartyStorage: false
+- name: mps_saved_location
+  domain: mps.nbcuni.com
+  path: /
+  value: >-
+    %2Frequest%2Fpage%2Fjson%2Fparams%2F%3FCALLBACK%3DmpsCallback%26cat%3Dhome%26cag%255Bplatform%255D%3Dramen%26adunit%3D%252F2620%252Fmsnbc%26type%3Dbentovideo%26content_id%3Dmmvo240834629669%26site%3Dnbcnews-bento%26path%3D%252Fall-in%252Fwatch%252Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669%26cag%255Badunit1%255D%3D2620%26cag%255Badunit2%255D%3Dmsnbc%26title%3DMusk%2520turns%2520on%2520GOP%2520suggests%2520we%2520fire%2520all%2520politicians%2520who%2520voted%2520for%2520MAGA%2520bill%26ismobile%3Dfalse%26NOLOAD%3Dmpstools%26USE_OVERLAY%3D0%26IRSOURCE%3Dfalse%26ASYNC%3D1
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://mps.nbcuni.com/request/page/json/params/?CALLBACK=mpsCallback&cat=home&cag%5Bplatform%5D=ramen&adunit=%2F2620%2Fmsnbc&type=bentovideo&content_id=mmvo240834629669&site=nbcnews-bento&path=%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669&cag%5Badunit1%5D=2620&cag%5Badunit2%5D=msnbc&title=Musk%20turns%20on%20GOP%20suggests%20we%20fire%20all%20politicians%20who%20voted%20for%20MAGA%20bill&ismobile=false&NOLOAD=mpstools&USE_OVERLAY=0&IRSOURCE=false&ASYNC=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://mps.nbcuni.com/request/page/json/params/?CALLBACK=mpsCallback&cat=home&cag%5Bplatform%5D=ramen&adunit=%2F2620%2Fmsnbc&type=bentovideo&content_id=mmvo240834629669&site=nbcnews-bento&path=%2Fall-in%2Fwatch%2Fmusk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669&cag%5Badunit1%5D=2620&cag%5Badunit2%5D=msnbc&title=Musk%20turns%20on%20GOP%20suggests%20we%20fire%20all%20politicians%20who%20voted%20for%20MAGA%20bill&ismobile=false&NOLOAD=mpstools&USE_OVERLAY=0&IRSOURCE=false&ASYNC=1
+    type: Cookie.HTTP
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  session: true
+  firstPartyStorage: false
+- name: cookietest
+  domain: www.msnbc.com
+  path: /all-in/watch
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 21
+        lineNumber: 519
+        fileName: https://mps.nbcuni.com/fetch/ext/load-nbcnews-bento.js?nowrite=jq
+        functionName: Object.c
+        source: '    at Object.c (https://mps.nbcuni.com/fetch/ext/load-nbcnews-bento.js?nowrite=jq:519:21)'
+      - columnNumber: 16
+        lineNumber: 527
+        fileName: https://mps.nbcuni.com/fetch/ext/load-nbcnews-bento.js?nowrite=jq
+        functionName: Object.w
+        source: '    at Object.w (https://mps.nbcuni.com/fetch/ext/load-nbcnews-bento.js?nowrite=jq:527:16)'
+    type: Cookie.JS
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  session: true
+  firstPartyStorage: false
+- name: TiPMix
+  domain: api.lightboxcdn.com
+  path: /
+  value: '80.73261838524269'
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://api.lightboxcdn.com/z9gd/45153/www.msnbc.com/jsonp/z?cb=1755688950978&dre=l&callback=jQuery36406395529991802479_1755688950965&_=1755688950966
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://api.lightboxcdn.com/z9gd/45153/www.msnbc.com/jsonp/z?cb=1755688950978&dre=l&callback=jQuery36406395529991802479_1755688950965&_=1755688950966
+    type: Cookie.HTTP
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  session: true
+  firstPartyStorage: false
+- name: x-ms-routing-name
+  domain: api.lightboxcdn.com
+  path: /
+  value: self
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://api.lightboxcdn.com/z9gd/45153/www.msnbc.com/jsonp/z?cb=1755688950978&dre=l&callback=jQuery36406395529991802479_1755688950965&_=1755688950966
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://api.lightboxcdn.com/z9gd/45153/www.msnbc.com/jsonp/z?cb=1755688950978&dre=l&callback=jQuery36406395529991802479_1755688950965&_=1755688950966
+    type: Cookie.HTTP
+    location: >-
+      https://www.msnbc.com/all-in/watch/musk-turns-on-gop-suggests-we-fire-all-politicians-who-voted-for-maga-bill-240834629669
+  session: true
+  firstPartyStorage: false

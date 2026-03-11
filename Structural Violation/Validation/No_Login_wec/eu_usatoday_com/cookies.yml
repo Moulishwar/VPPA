@@ -1,0 +1,132 @@
+- name: OptanonConsent
+  value: >-
+    isGpcEnabled=0&datestamp=Wed+Aug+20+2025+12%3A19%3A37+GMT%2B0100+(British+Summer+Time)&version=202507.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=8baf43c7-a89c-4c3b-b11b-24ec9ee177e2&interactionCount=0&isAnonUser=1&landingPath=https%3A%2F%2Feu.usatoday.com%2Fvideos%2Fnews%2Fpolitics%2F2025%2F08%2F11%2Fpresident-trump-may-reclassify-marijuana-under-federal-law%2F85617978007%2F&groups=1%3A1%2CBG250%3A0%2C3%3A0%2C2%3A0%2C4%3A0%2C5%3A0%2CV2STACK42%3A0&genVendors=V12%3A0%2CV13%3A0%2CV8%3A1%2CV10%3A1%2CV9%3A1%2CV7%3A1%2CV1%3A1%2C
+  domain: usatoday.com
+  path: /
+  expires: 1771240777
+  size: 555
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T11:19:37.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 37059
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202507.1.0/otBannerSdk.js
+        functionName: xt.setCookie
+        source: '    at xt.setCookie (https://cdn.cookielaw.org/scripttemplates/202507.1.0/otBannerSdk.js:7:37059)'
+      - columnNumber: 34980
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202507.1.0/otBannerSdk.js
+        functionName: xt.writeCookieParam
+        source: '    at xt.writeCookieParam (https://cdn.cookielaw.org/scripttemplates/202507.1.0/otBannerSdk.js:7:34980)'
+    type: Cookie.JS
+    location: >-
+      https://eu.usatoday.com/videos/news/politics/2025/08/11/president-trump-may-reclassify-marijuana-under-federal-law/85617978007/
+  firstPartyStorage: false
+- name: gca_lcu
+  value: >-
+    https://www.usatoday.com/videos/news/politics/2025/08/11/president-trump-may-reclassify-marijuana-under-federal-law/85617978007/
+  domain: usatoday.com
+  path: /
+  expires: 1755775177.878
+  size: 135
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T11:19:37.878Z
+  expiresDays: 1
+  firstPartyStorage: false
+- name: gca_rs
+  value: direct
+  domain: usatoday.com
+  path: /
+  expires: 1755775177.878
+  size: 12
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T11:19:37.878Z
+  expiresDays: 1
+  firstPartyStorage: false
+- name: gup_clientid
+  domain: eu.usatoday.com
+  path: /
+  value: '0'
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://eu.usatoday.com/videos/news/politics/2025/08/11/president-trump-may-reclassify-marijuana-under-federal-law/85617978007/
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://eu.usatoday.com/videos/news/politics/2025/08/11/president-trump-may-reclassify-marijuana-under-federal-law/85617978007/
+    type: Cookie.HTTP
+    location: about:blank
+  session: true
+  firstPartyStorage: false
+- name: gup_clientid
+  domain: usatoday.com
+  path: /
+  value: '0'
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://eu.usatoday.com/videos/news/politics/2025/08/11/president-trump-may-reclassify-marijuana-under-federal-law/85617978007/
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://eu.usatoday.com/videos/news/politics/2025/08/11/president-trump-may-reclassify-marijuana-under-federal-law/85617978007/
+    type: Cookie.HTTP
+    location: about:blank
+  session: true
+  firstPartyStorage: false
+- name: gup_anonid
+  domain: usatoday.com
+  path: /
+  value: '0'
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://eu.usatoday.com/videos/news/politics/2025/08/11/president-trump-may-reclassify-marijuana-under-federal-law/85617978007/
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://eu.usatoday.com/videos/news/politics/2025/08/11/president-trump-may-reclassify-marijuana-under-federal-law/85617978007/
+    type: Cookie.HTTP
+    location: about:blank
+  session: true
+  firstPartyStorage: false
+- name: gup_lng
+  domain: usatoday.com
+  path: /
+  value: '0'
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://eu.usatoday.com/videos/news/politics/2025/08/11/president-trump-may-reclassify-marijuana-under-federal-law/85617978007/
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://eu.usatoday.com/videos/news/politics/2025/08/11/president-trump-may-reclassify-marijuana-under-federal-law/85617978007/
+    type: Cookie.HTTP
+    location: about:blank
+  session: true
+  firstPartyStorage: false

@@ -1,0 +1,650 @@
+- name: wteid_292330999892453
+  domain: srf.ch
+  path: /
+  value: '4175570343900724473'
+  expires: 2026-02-16T15:23:59.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://data.srf.ch/292330999892453/wt?p=457,swi.eng.web.swissinfo.ch.swissinfo.swiss-abroad.why-is-the-swiss-flag-square%3F.89757123,1,800x600,24,1,1755703439099,0,800x600,0&la=en&cg1=SWI&cg2=web&cg3=swissinfo.ch&cg5=Why-is-the-Swiss-flag-square%3F&cg10=89757123&cg11=Swissinfo&cg12=swiss-abroad&mc=ignore%253Dignore&cp1=Video&cp5=beat-Swiss-Abroad%3BCulture%3Bvertical-video-9x16&cp8=instagram&cp10=Alexandra-Andrist%3BSara-Pasino%3BCamille-K%C3%BCndig&cp14=Swissinfo&cp15=swiss-abroad&cp32=2025.08.07&cp36=2025.08.07&cp53=Instagram&cp54=192&cp55=swissinfo.ch&cp56=Original&cp62=eng&cp70=beat-Swiss-Abroad_Culture_vertical-video-9x16&cs16=no_login&np=&pu=https%3A%2F%2Fwww.swissinfo.ch%2Feng%2Fswiss-abroad%2Fwhy-is-the-swiss-flag-square%2F89757123
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://data.srf.ch/292330999892453/wt?p=457,swi.eng.web.swissinfo.ch.swissinfo.swiss-abroad.why-is-the-swiss-flag-square%3F.89757123,1,800x600,24,1,1755703439099,0,800x600,0&la=en&cg1=SWI&cg2=web&cg3=swissinfo.ch&cg5=Why-is-the-Swiss-flag-square%3F&cg10=89757123&cg11=Swissinfo&cg12=swiss-abroad&mc=ignore%253Dignore&cp1=Video&cp5=beat-Swiss-Abroad%3BCulture%3Bvertical-video-9x16&cp8=instagram&cp10=Alexandra-Andrist%3BSara-Pasino%3BCamille-K%C3%BCndig&cp14=Swissinfo&cp15=swiss-abroad&cp32=2025.08.07&cp36=2025.08.07&cp53=Instagram&cp54=192&cp55=swissinfo.ch&cp56=Original&cp62=eng&cp70=beat-Swiss-Abroad_Culture_vertical-video-9x16&cs16=no_login&np=&pu=https%3A%2F%2Fwww.swissinfo.ch%2Feng%2Fswiss-abroad%2Fwhy-is-the-swiss-flag-square%2F89757123
+    type: Cookie.HTTP
+    location: >-
+      https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  expiresDays: 180
+  session: false
+  firstPartyStorage: false
+- name: _chartbeat4
+  domain: swissinfo.ch
+  path: /
+  value: t=C3wJZMBS7E8w3HAKTDOgeD4DWpCNl&E=0&x=1938&c=0.05&y=2865&w=927
+  expires: 2025-08-20T15:25:03.000Z
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _v__cb_cp
+  domain: swissinfo.ch
+  path: /
+  value: CWTVNKUqlEAkP27PBB27hKD3cM7S
+  expires: 2025-08-20T15:25:03.000Z
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _ga_LHZLTNFJ0B
+  value: GS2.1.s1755703439$o1$g0$t1755703442$j57$l0$h0
+  domain: swissinfo.ch
+  path: /
+  expires: 1790263442.524417
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:24:02.524Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 522
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-LHZLTNFJ0B
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-LHZLTNFJ0B:522:273)'
+      - columnNumber: 239
+        lineNumber: 524
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-LHZLTNFJ0B
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-LHZLTNFJ0B:524:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  firstPartyStorage: false
+- name: srf:analytics:uuid
+  value: 1d4987d9-f447-41e7-9842-f904d0beca6d
+  domain: swissinfo.ch
+  path: /
+  expires: 1790263439.934757
+  size: 54
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:23:59.934Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 11704
+        lineNumber: 11
+        fileName: >-
+          https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2
+        functionName: tC.setCookie
+        source: '    at tC.setCookie (https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2:11:11704)'
+      - columnNumber: 4
+        lineNumber: 176
+        fileName: https://colibri-js.akamaized.net/penguin/tc_SRGGD_11.js
+        source: '    at https://colibri-js.akamaized.net/penguin/tc_SRGGD_11.js:176:4'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.591526280.1755703440
+  domain: swissinfo.ch
+  path: /
+  expires: 1790263439.56894
+  size: 29
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:23:59.568Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 522
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-LHZLTNFJ0B
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-LHZLTNFJ0B:522:273)'
+      - columnNumber: 239
+        lineNumber: 524
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-LHZLTNFJ0B
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-LHZLTNFJ0B:524:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  firstPartyStorage: false
+- name: undefined
+  value: 7567a1fa-4994-48c9-807e-7aff475eb669
+  domain: www.swissinfo.ch
+  path: /
+  expires: 1790263439.150267
+  size: 45
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:23:59.150Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 773
+        lineNumber: 103
+        fileName: >-
+          https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2
+        functionName: extendUUIDCookieLifetime
+        source: '    at extendUUIDCookieLifetime (https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2:103:773)'
+      - columnNumber: 63
+        lineNumber: 104
+        fileName: >-
+          https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2
+        functionName: getOrCreateUUID
+        source: '    at getOrCreateUUID (https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2:104:63)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  firstPartyStorage: false
+- name: advanced_ads_page_impressions
+  value: '%7B%22expires%22%3A2071063438%2C%22data%22%3A1%7D'
+  domain: www.swissinfo.ch
+  path: /
+  expires: 1790263438.137764
+  size: 78
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:23:58.137Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 2175
+        lineNumber: 7
+        fileName: >-
+          https://www.swissinfo.ch/eng/_static/??-eJyNjl0KAjEMhC9kN6tYfRLPUpuwpPTPpt3F21tlxX0SYSAMM/MRWLLiaH1DEnBd90blsZ4hcByc7OBXSQWeiqm0LdsUK8UK2beJo4DB2URLqAwK5HbzbMGIUH3jPum/BJVLgpCwedoEMwvXVF5L5Mqpj/rP8LUr/hou+7M+6nE8nLR7AozoX0E=
+        functionName: Object.set_cookie_sec
+        source: '    at Object.set_cookie_sec (https://www.swissinfo.ch/eng/_static/??-eJyNjl0KAjEMhC9kN6tYfRLPUpuwpPTPpt3F21tlxX0SYSAMM/MRWLLiaH1DEnBd90blsZ4hcByc7OBXSQWeiqm0LdsUK8UK2beJo4DB2URLqAwK5HbzbMGIUH3jPum/BJVLgpCwedoEMwvXVF5L5Mqpj/rP8LUr/hou+7M+6nE8nLR7AozoX0E=:7:2175)'
+      - columnNumber: 379
+        lineNumber: 8
+        fileName: >-
+          https://www.swissinfo.ch/eng/_static/??-eJyNjl0KAjEMhC9kN6tYfRLPUpuwpPTPpt3F21tlxX0SYSAMM/MRWLLiaH1DEnBd90blsZ4hcByc7OBXSQWeiqm0LdsUK8UK2beJo4DB2URLqAwK5HbzbMGIUH3jPum/BJVLgpCwedoEMwvXVF5L5Mqpj/rP8LUr/hou+7M+6nE8nLR7AozoX0E=
+        functionName: i.save
+        source: '    at i.save (https://www.swissinfo.ch/eng/_static/??-eJyNjl0KAjEMhC9kN6tYfRLPUpuwpPTPpt3F21tlxX0SYSAMM/MRWLLiaH1DEnBd90blsZ4hcByc7OBXSQWeiqm0LdsUK8UK2beJo4DB2URLqAwK5HbzbMGIUH3jPum/BJVLgpCwedoEMwvXVF5L5Mqpj/rP8LUr/hou+7M+6nE8nLR7AozoX0E=:8:379)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  firstPartyStorage: false
+- name: _cb
+  value: B6nzwBDHfrJ8wz-S
+  domain: swissinfo.ch
+  path: /
+  expires: 1789831440
+  size: 19
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:24:00.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  firstPartyStorage: false
+- name: _chartbeat2
+  value: .1755703440106.1755703440106.1.CcbmONB4mtWF8SacACfczje4X75A.1
+  domain: swissinfo.ch
+  path: /
+  expires: 1789831440
+  size: 72
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:24:00.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  firstPartyStorage: false
+- name: _v__chartbeat3
+  value: D6O3XuDQ4GKjDLq8UN
+  domain: swissinfo.ch
+  path: /
+  expires: 1789831440
+  size: 32
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:24:00.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  firstPartyStorage: false
+- name: _hjSessionUser_2771467
+  value: >-
+    eyJpZCI6ImRiYzYxMGM2LTNiMmItNWIwMS1iNzdlLWQ0ODJkN2ZhODgyOSIsImNyZWF0ZWQiOjE3NTU3MDM0NDAyMDUsImV4aXN0aW5nIjpmYWxzZX0=
+  domain: swissinfo.ch
+  path: /
+  expires: 1787239440
+  size: 138
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:24:00.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 228224
+        lineNumber: 4
+        fileName: https://script.hotjar.com/modules.79484904679daf64371c.js
+        functionName: Object.o [as set]
+        source: '    at Object.o [as set] (https://script.hotjar.com/modules.79484904679daf64371c.js:4:228224)'
+      - columnNumber: 209358
+        lineNumber: 4
+        fileName: https://script.hotjar.com/modules.79484904679daf64371c.js
+        functionName: u._setCookie
+        source: '    at u._setCookie (https://script.hotjar.com/modules.79484904679daf64371c.js:4:209358)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  firstPartyStorage: false
+- name: vip-go-seg
+  value: ''
+  domain: www.swissinfo.ch
+  path: /
+  expires: 1787239439.237958
+  size: 10
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:23:59.237Z
+  expiresDays: 365
+  firstPartyStorage: false
+- name: cs_fpid
+  value: '1755703439948_29921435'
+  domain: swissinfo.ch
+  path: /
+  expires: 1771255439
+  size: 29
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T15:23:59.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 16
+        lineNumber: 224
+        fileName: https://colibri-js.akamaized.net/penguin/tc_SRGGD_11.js
+        source: '    at https://colibri-js.akamaized.net/penguin/tc_SRGGD_11.js:224:16'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  firstPartyStorage: false
+- name: advanced_ads_visitor
+  value: '%7B%22browser_width%22%3A1680%7D'
+  domain: www.swissinfo.ch
+  path: /
+  expires: 1758295439
+  size: 52
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:23:59.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 2175
+        lineNumber: 7
+        fileName: >-
+          https://www.swissinfo.ch/eng/_static/??-eJyNjl0KAjEMhC9kN6tYfRLPUpuwpPTPpt3F21tlxX0SYSAMM/MRWLLiaH1DEnBd90blsZ4hcByc7OBXSQWeiqm0LdsUK8UK2beJo4DB2URLqAwK5HbzbMGIUH3jPum/BJVLgpCwedoEMwvXVF5L5Mqpj/rP8LUr/hou+7M+6nE8nLR7AozoX0E=
+        functionName: Object.set_cookie_sec
+        source: '    at Object.set_cookie_sec (https://www.swissinfo.ch/eng/_static/??-eJyNjl0KAjEMhC9kN6tYfRLPUpuwpPTPpt3F21tlxX0SYSAMM/MRWLLiaH1DEnBd90blsZ4hcByc7OBXSQWeiqm0LdsUK8UK2beJo4DB2URLqAwK5HbzbMGIUH3jPum/BJVLgpCwedoEMwvXVF5L5Mqpj/rP8LUr/hou+7M+6nE8nLR7AozoX0E=:7:2175)'
+      - columnNumber: 2038
+        lineNumber: 7
+        fileName: >-
+          https://www.swissinfo.ch/eng/_static/??-eJyNjl0KAjEMhC9kN6tYfRLPUpuwpPTPpt3F21tlxX0SYSAMM/MRWLLiaH1DEnBd90blsZ4hcByc7OBXSQWeiqm0LdsUK8UK2beJo4DB2URLqAwK5HbzbMGIUH3jPum/BJVLgpCwedoEMwvXVF5L5Mqpj/rP8LUr/hou+7M+6nE8nLR7AozoX0E=
+        functionName: Object.set_cookie
+        source: '    at Object.set_cookie (https://www.swissinfo.ch/eng/_static/??-eJyNjl0KAjEMhC9kN6tYfRLPUpuwpPTPpt3F21tlxX0SYSAMM/MRWLLiaH1DEnBd90blsZ4hcByc7OBXSQWeiqm0LdsUK8UK2beJo4DB2URLqAwK5HbzbMGIUH3jPum/BJVLgpCwedoEMwvXVF5L5Mqpj/rP8LUr/hou+7M+6nE8nLR7AozoX0E=:7:2038)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  firstPartyStorage: false
+- name: _cb_svref
+  value: external
+  domain: swissinfo.ch
+  path: /
+  expires: 1755705240
+  size: 17
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:54:00.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  firstPartyStorage: false
+- name: _hjSession_2771467
+  value: >-
+    eyJpZCI6IjNlY2RkNzE2LTdkMDAtNDExMC05NDFlLWUxZWUwOGVlOTE4MCIsImMiOjE3NTU3MDM0NDAyMDcsInMiOjAsInIiOjAsInNiIjowLCJzciI6MCwic2UiOjAsImZzIjoxLCJzcCI6MX0=
+  domain: swissinfo.ch
+  path: /
+  expires: 1755705240
+  size: 166
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:54:00.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 228224
+        lineNumber: 4
+        fileName: https://script.hotjar.com/modules.79484904679daf64371c.js
+        functionName: Object.o [as set]
+        source: '    at Object.o [as set] (https://script.hotjar.com/modules.79484904679daf64371c.js:4:228224)'
+      - columnNumber: 209358
+        lineNumber: 4
+        fileName: https://script.hotjar.com/modules.79484904679daf64371c.js
+        functionName: u._setCookie
+        source: '    at u._setCookie (https://script.hotjar.com/modules.79484904679daf64371c.js:4:209358)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  firstPartyStorage: false
+- name: wt_rla
+  value: 292330999892453%2C1%2C1755703439102
+  domain: swissinfo.ch
+  path: /
+  expires: -1
+  size: 41
+  httpOnly: false
+  secure: false
+  session: true
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 741
+        lineNumber: 92
+        fileName: >-
+          https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2
+        functionName: c
+        source: '    at c (https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2:92:741'
+      - columnNumber: 741
+        lineNumber: 92
+        fileName: >-
+          https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2
+        functionName: a.setCookie
+        source: '    at a.setCookie (https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2:92:741'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  firstPartyStorage: false
+- name: _pc_c
+  domain: swi.overlay.yepnews.eu
+  path: /
+  value: 2daf98a5-8fcf-4018-a021-16aa617a9ab3
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 39
+        lineNumber: 54
+        fileName: >-
+          https://swi.overlay.yepnews.eu/event.html?page=event&type=article_read&source=SWI&id=ebu_news_tracker_article_read&article_id=89757123&language=en&sampling_rate=100&page_uri=aHR0cHMlM0ElMkYlMkZ3d3cuc3dpc3NpbmZvLmNoJTJGZW5nJTJGc3dpc3MtYWJyb2FkJTJGd2h5LWlzLXRoZS1zd2lzcy1mbGFnLXNxdWFyZSUyRjg5NzU3MTIz&cnst=true
+        functionName: createEvent
+        source: '    at createEvent (https://swi.overlay.yepnews.eu/event.html?page=event&type=article_read&source=SWI&id=ebu_news_tracker_article_read&article_id=89757123&language=en&sampling_rate=100&page_uri=aHR0cHMlM0ElMkYlMkZ3d3cuc3dpc3NpbmZvLmNoJTJGZW5nJTJGc3dpc3MtYWJyb2FkJTJGd2h5LWlzLXRoZS1zd2lzcy1mbGFnLXNxdWFyZSUyRjg5NzU3MTIz&cnst=true:54:39)'
+      - columnNumber: 39
+        lineNumber: 103
+        fileName: >-
+          https://swi.overlay.yepnews.eu/event.html?page=event&type=article_read&source=SWI&id=ebu_news_tracker_article_read&article_id=89757123&language=en&sampling_rate=100&page_uri=aHR0cHMlM0ElMkYlMkZ3d3cuc3dpc3NpbmZvLmNoJTJGZW5nJTJGc3dpc3MtYWJyb2FkJTJGd2h5LWlzLXRoZS1zd2lzcy1mbGFnLXNxdWFyZSUyRjg5NzU3MTIz&cnst=true
+        functionName: sendEvent
+        source: '    at sendEvent (https://swi.overlay.yepnews.eu/event.html?page=event&type=article_read&source=SWI&id=ebu_news_tracker_article_read&article_id=89757123&language=en&sampling_rate=100&page_uri=aHR0cHMlM0ElMkYlMkZ3d3cuc3dpc3NpbmZvLmNoJTJGZW5nJTJGc3dpc3MtYWJyb2FkJTJGd2h5LWlzLXRoZS1zd2lzcy1mbGFnLXNxdWFyZSUyRjg5NzU3MTIz&cnst=true:103:39)'
+    type: Cookie.JS
+    location: https://www.swissinfo.ch
+  session: true
+  firstPartyStorage: false
+- name: wtsid_292330999892453
+  domain: srf.ch
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://data.srf.ch/292330999892453/wt?p=457,swi.eng.web.swissinfo.ch.swissinfo.swiss-abroad.why-is-the-swiss-flag-square%3F.89757123,1,800x600,24,1,1755703439099,0,800x600,0&la=en&cg1=SWI&cg2=web&cg3=swissinfo.ch&cg5=Why-is-the-Swiss-flag-square%3F&cg10=89757123&cg11=Swissinfo&cg12=swiss-abroad&mc=ignore%253Dignore&cp1=Video&cp5=beat-Swiss-Abroad%3BCulture%3Bvertical-video-9x16&cp8=instagram&cp10=Alexandra-Andrist%3BSara-Pasino%3BCamille-K%C3%BCndig&cp14=Swissinfo&cp15=swiss-abroad&cp32=2025.08.07&cp36=2025.08.07&cp53=Instagram&cp54=192&cp55=swissinfo.ch&cp56=Original&cp62=eng&cp70=beat-Swiss-Abroad_Culture_vertical-video-9x16&cs16=no_login&np=&pu=https%3A%2F%2Fwww.swissinfo.ch%2Feng%2Fswiss-abroad%2Fwhy-is-the-swiss-flag-square%2F89757123
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://data.srf.ch/292330999892453/wt?p=457,swi.eng.web.swissinfo.ch.swissinfo.swiss-abroad.why-is-the-swiss-flag-square%3F.89757123,1,800x600,24,1,1755703439099,0,800x600,0&la=en&cg1=SWI&cg2=web&cg3=swissinfo.ch&cg5=Why-is-the-Swiss-flag-square%3F&cg10=89757123&cg11=Swissinfo&cg12=swiss-abroad&mc=ignore%253Dignore&cp1=Video&cp5=beat-Swiss-Abroad%3BCulture%3Bvertical-video-9x16&cp8=instagram&cp10=Alexandra-Andrist%3BSara-Pasino%3BCamille-K%C3%BCndig&cp14=Swissinfo&cp15=swiss-abroad&cp32=2025.08.07&cp36=2025.08.07&cp53=Instagram&cp54=192&cp55=swissinfo.ch&cp56=Original&cp62=eng&cp70=beat-Swiss-Abroad_Culture_vertical-video-9x16&cs16=no_login&np=&pu=https%3A%2F%2Fwww.swissinfo.ch%2Feng%2Fswiss-abroad%2Fwhy-is-the-swiss-flag-square%2F89757123
+    type: Cookie.HTTP
+    location: >-
+      https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  session: true
+  firstPartyStorage: false
+- name: tc_test_cookie
+  domain: swissinfo.ch
+  path: /
+  value: p6szp9r0c
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 12432
+        lineNumber: 11
+        fileName: https://colibri-js.akamaized.net/penguin/tc_SRGGD_11.js
+        functionName: tC.cookieCheck
+        source: '    at tC.cookieCheck (https://colibri-js.akamaized.net/penguin/tc_SRGGD_11.js:11:12432)'
+      - columnNumber: 13309
+        lineNumber: 11
+        fileName: >-
+          https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2
+        functionName: tC.domain
+        source: '    at tC.domain (https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2:11:13309)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  session: true
+  firstPartyStorage: false
+- name: tc_test_cookie
+  domain: www.swissinfo.ch
+  path: /
+  value: wb9ze2q49
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 12432
+        lineNumber: 11
+        fileName: https://colibri-js.akamaized.net/penguin/tc_SRGGD_11.js
+        functionName: tC.cookieCheck
+        source: '    at tC.cookieCheck (https://colibri-js.akamaized.net/penguin/tc_SRGGD_11.js:11:12432)'
+      - columnNumber: 12804
+        lineNumber: 11
+        fileName: >-
+          https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2
+        functionName: tC.isSameSiteContext
+        source: '    at tC.isSameSiteContext (https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2:11:12804)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  session: true
+  firstPartyStorage: false
+- name: _cbt
+  domain: swissinfo.ch
+  path: /eng/swiss-abroad/why-is-the-swiss-flag-square
+  value: _cbt
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 211
+        lineNumber: 18
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: mb
+        source: '    at mb (https://static.chartbeat.com/js/chartbeat_video.js:18:211)'
+      - columnNumber: 128
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: jc
+        source: '    at jc (https://static.chartbeat.com/js/chartbeat_video.js:36:128)'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  session: true
+  firstPartyStorage: false
+- name: _hjTLDTest
+  domain: swissinfo.ch
+  path: /
+  value: .swissinfo.ch
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 228224
+        lineNumber: 4
+        fileName: https://script.hotjar.com/modules.79484904679daf64371c.js
+        functionName: Object.o [as set]
+        source: '    at Object.o [as set] (https://script.hotjar.com/modules.79484904679daf64371c.js:4:228224)'
+      - columnNumber: 113617
+        lineNumber: 4
+        fileName: https://script.hotjar.com/modules.79484904679daf64371c.js
+        source: '    at https://script.hotjar.com/modules.79484904679daf64371c.js:4:113617'
+    type: Cookie.JS
+    location: >-
+      https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  session: true
+  firstPartyStorage: false

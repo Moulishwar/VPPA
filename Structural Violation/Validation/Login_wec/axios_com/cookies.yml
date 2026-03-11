@@ -1,0 +1,1093 @@
+- name: _pctx
+  domain: cdn.cxense.com
+  path: /
+  value: '%7Bu%7DN4IgrgzgpgThIC4B2YA2qA05owMoBcBDfSREQpAeyRCwgEt8oBJAE0RXQF8g'
+  expires: 2026-09-19T14:05:03.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 27191
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: v
+        source: '    at v (https://cdn.cxense.com/cx.js:6:27191)'
+    type: Cookie.JS
+    location: https://www.axios.com
+  expiresDays: 395
+  session: false
+  firstPartyStorage: false
+- name: gckp
+  domain: cxense.com
+  path: /
+  value: 2jm75w2h9alyl10x29381n0p26
+  expires: 2026-08-20T14:05:03.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://id.cxense.com/public/user/id?json=%7B%22identities%22%3A%5B%7B%22type%22%3A%22ckp%22%2C%22id%22%3A%22mek1ocf9fkzm7vlt%22%7D%2C%7B%22type%22%3A%22lst%22%2C%22id%22%3A%223rt8ljnfi3kpn312akkv8i4t6j%22%7D%2C%7B%22type%22%3A%22cst%22%2C%22id%22%3A%223rt8ljnfi3kpn312akkv8i4t6j%22%7D%5D%7D&callback=cXJsonpCB1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://id.cxense.com/public/user/id?json=%7B%22identities%22%3A%5B%7B%22type%22%3A%22ckp%22%2C%22id%22%3A%22mek1ocf9fkzm7vlt%22%7D%2C%7B%22type%22%3A%22lst%22%2C%22id%22%3A%223rt8ljnfi3kpn312akkv8i4t6j%22%7D%2C%7B%22type%22%3A%22cst%22%2C%22id%22%3A%223rt8ljnfi3kpn312akkv8i4t6j%22%7D%5D%7D&callback=cXJsonpCB1
+    type: Cookie.HTTP
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: TESTCOOKIESENABLED
+  domain: www.youtube.com
+  path: /
+  value: '1'
+  expires: 2025-08-20T14:06:01.000Z
+  log:
+    stack:
+      - columnNumber: 471
+        lineNumber: 8317
+        fileName: >-
+          https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js
+        functionName: g.k.set
+        source: '    at g.k.set (https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js:8317:471)'
+      - columnNumber: 663
+        lineNumber: 8316
+        fileName: >-
+          https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js
+        functionName: g.k.isEnabled
+        source: '    at g.k.isEnabled (https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_GB/base.js:8316:663)'
+    type: Cookie.JS
+    location: https://www.axios.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: cxense.com
+  path: /
+  value: mek1odgdvz6chn
+  expires: 2025-08-20T14:05:33.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: https://www.axios.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: cdn.cxense.com
+  path: /
+  value: mek1odgdvz6chn
+  expires: 2025-08-20T14:05:33.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: https://www.axios.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: com
+  path: /
+  value: mek1oce4nhgtsq
+  expires: 2025-08-20T14:05:31.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: axios.com
+  path: /
+  value: mek1oce4nhgtsq
+  expires: 2025-08-20T14:05:31.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: parsely_uuid
+  domain: axios.com
+  path: /
+  value: undefined
+  expires: 2025-08-20T14:05:01.000Z
+  log:
+    stack:
+      - columnNumber: 27693
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/axios.com/p.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/axios.com/p.js:7:27693)'
+      - columnNumber: 27969
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/axios.com/p.js
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/axios.com/p.js:7:27969)'
+    type: Cookie.JS
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: _ga_L57KHWNV81
+  value: GS2.1.s1755698702$o1$g0$t1755698707$j55$l0$h151292517
+  domain: axios.com
+  path: /
+  expires: 1790258707.94876
+  size: 67
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:05:07.948Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 507
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-L57KHWNV81&cx=c&gtm=45He58i1v848430672za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-L57KHWNV81&cx=c&gtm=45He58i1v848430672za200:507:273)'
+      - columnNumber: 239
+        lineNumber: 509
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-L57KHWNV81&cx=c&gtm=45He58i1v848430672za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-L57KHWNV81&cx=c&gtm=45He58i1v848430672za200:509:239)'
+    type: Cookie.JS
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.2.937339436.1755698702
+  domain: axios.com
+  path: /
+  expires: 1790258707.907196
+  size: 29
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:05:07.907Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 15
+        lineNumber: 70
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: ma
+        source: '    at ma (https://www.google-analytics.com/analytics.js:70:15)'
+    type: Cookie.JS
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  firstPartyStorage: false
+- name: xbc
+  value: '%7Bkpex%7Dz4gDyuREyumkhydqzGP_d6BSqjQWThwKXwfkXtgQ9fI'
+  domain: axios.com
+  path: /
+  expires: 1790258702.197106
+  size: 56
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:05:02.197Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  firstPartyStorage: false
+- name: __tbc
+  value: '%7Bkpex%7DJq8yzd3f-ELtcJ1k5G9rIXUHsPDoxz6g8CSUN6uJ1JfoSDTa9iZSQ4N7NSuRvSoU'
+  domain: axios.com
+  path: /
+  expires: 1790258702.19278
+  size: 79
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:05:02.192Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  firstPartyStorage: false
+- name: _parsely_visitor
+  value: >-
+    {%22id%22:%22pid=ec09751d-424e-4134-b390-fa25713ce048%22%2C%22session_count%22:1%2C%22last_session_ts%22:1755698702162}
+  domain: axios.com
+  path: /
+  expires: 1789862702
+  size: 135
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-20T00:05:02.000Z
+  expiresDays: 395.42
+  log:
+    stack:
+      - columnNumber: 27693
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/axios.com/p.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/axios.com/p.js:7:27693)'
+      - columnNumber: 27900
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/axios.com/p.js
+        functionName: n.extendExpiry
+        source: '    at n.extendExpiry (https://cdn.parsely.com/keys/axios.com/p.js:7:27900)'
+    type: Cookie.JS
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  firstPartyStorage: false
+- name: cX_G
+  value: cx%3A3rtl1mvg5y9aqf7vzd7ko108p%3A3q82hbx06augs
+  domain: axios.com
+  path: /
+  expires: 1789826703
+  size: 50
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:05:03.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 52354
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.set
+        source: '    at Object.set (https://cdn.cxense.com/cx.js:6:52354)'
+    type: Cookie.JS
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  firstPartyStorage: false
+- name: cX_P
+  value: mek1ocf9fkzm7vlt
+  domain: axios.com
+  path: /
+  expires: 1789826702
+  size: 20
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:05:02.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 52354
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.set
+        source: '    at Object.set (https://cdn.cxense.com/cx.js:6:52354)'
+    type: Cookie.JS
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  firstPartyStorage: false
+- name: _pctx
+  value: >-
+    %7Bu%7DN4IgrgzgpgThIC4B2YA2qA05owMoBcBDfSREQpAeyRCwgEt8oBJAEzIFYAObjgBj4AWAOxcATADYAzNy6C%2BXEAF8gA
+  domain: axios.com
+  path: /
+  expires: 1789826701
+  size: 104
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:05:01.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 61388
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: f
+        source: '    at f (https://cdn.tinypass.com/api/tinypass.min.js:1:61388)'
+    type: Cookie.JS
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  firstPartyStorage: false
+- name: _pcid
+  value: '%7B%22browserId%22%3A%22mek1ocf9fkzm7vlt%22%7D'
+  domain: axios.com
+  path: /
+  expires: 1789826701
+  size: 51
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:05:01.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 61388
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: f
+        source: '    at f (https://cdn.tinypass.com/api/tinypass.min.js:1:61388)'
+    type: Cookie.JS
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  firstPartyStorage: false
+- name: ab.storage.sessionId.959814dc-b86e-4d59-84fb-f76571921b95
+  value: >-
+    %7B%22g%22%3A%22016f419c-16b9-b88c-fe20-69d3fbe38c26%22%2C%22e%22%3A1755700504814%2C%22c%22%3A1755698703738%2C%22l%22%3A1755698704814%7D
+  domain: axios.com
+  path: /
+  expires: 1787255644
+  size: 193
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T19:54:04.000Z
+  expiresDays: 365.24
+  log:
+    stack:
+      - columnNumber: 79
+        lineNumber: 69
+        fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+        functionName: Ib.store
+        source: '    at Ib.store (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:69:79)'
+      - columnNumber: 239
+        lineNumber: 73
+        fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+        functionName: Mb.store
+        source: '    at Mb.store (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:73:239)'
+    type: Cookie.JS
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  firstPartyStorage: false
+- name: ab.storage.deviceId.959814dc-b86e-4d59-84fb-f76571921b95
+  value: >-
+    %7B%22g%22%3A%220331ae0d-4a21-9da2-420c-14afa82ef740%22%2C%22c%22%3A1755698703741%2C%22l%22%3A1755698703741%7D
+  domain: axios.com
+  path: /
+  expires: 1787255643
+  size: 166
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T19:54:03.000Z
+  expiresDays: 365.24
+  log:
+    stack:
+      - columnNumber: 79
+        lineNumber: 69
+        fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+        functionName: Ib.store
+        source: '    at Ib.store (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:69:79)'
+      - columnNumber: 239
+        lineNumber: 73
+        fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+        functionName: Mb.store
+        source: '    at Mb.store (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:73:239)'
+    type: Cookie.JS
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  firstPartyStorage: false
+- name: ajs_anonymous_id
+  value: 0bba1199-39a7-4342-97a0-4835d0df1630
+  domain: axios.com
+  path: /
+  expires: 1787234704
+  size: 52
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:05:04.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 63798
+        lineNumber: 1
+        fileName: >-
+          https://cdn.segment.com/analytics.js/v1/8Bxs8EXrN1KTMOhB35ZOEpUnhj4sUE6N/analytics.min.js
+        functionName: Object.r [as set]
+        source: '    at Object.r [as set] (https://cdn.segment.com/analytics.js/v1/8Bxs8EXrN1KTMOhB35ZOEpUnhj4sUE6N/analytics.min.js:1:63798)'
+      - columnNumber: 65769
+        lineNumber: 1
+        fileName: >-
+          https://cdn.segment.com/analytics.js/v1/8Bxs8EXrN1KTMOhB35ZOEpUnhj4sUE6N/analytics.min.js
+        functionName: e.set
+        source: '    at e.set (https://cdn.segment.com/analytics.js/v1/8Bxs8EXrN1KTMOhB35ZOEpUnhj4sUE6N/analytics.min.js:1:65769)'
+    type: Cookie.JS
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  firstPartyStorage: false
+- name: ax
+  value: >-
+    eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI4NTE2NzQ0MS02NTliLTQ5ODItYTAxZC0yZmU2YTRlOGNmOTYiLCJzdGF0dXMiOiIxIiwiZXhwIjoxNzg3MjM0Njk5fQ.Dto_XulkHjicdEEQXonNO_Za7ndoFH5KXuPaSM7g1FZTmAL42_hbI-f0W93c0iu52A7IbLry8S_7OIzFLL2IxQ
+  domain: axios.com
+  path: /
+  expires: 1787234699.712092
+  size: 232
+  httpOnly: true
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:04:59.712Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: __eoi
+  value: >-
+    ID=936b77a588b70f79:T=1755698701:RT=1755698701:S=AA-AfjYfLoAG2_h7z8raON1eW3X4
+  domain: axios.com
+  path: /
+  expires: 1771250701
+  size: 82
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T14:05:01.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 292869
+        lineNumber: 19
+        fileName: >-
+          https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508140101/pubads_impl.js
+        functionName: _.t.set
+        source: '    at _.t.set (https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508140101/pubads_impl.js:19:292869)'
+      - columnNumber: 42896
+        lineNumber: 19
+        fileName: >-
+          https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508140101/pubads_impl.js
+        functionName: xj
+        source: '    at xj (https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508140101/pubads_impl.js:19:42896)'
+    type: Cookie.JS
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  firstPartyStorage: false
+- name: VISITOR_PRIVACY_METADATA
+  value: CgJHQhIEGgAgYw%3D%3D
+  domain: youtube.com
+  path: /
+  expires: 1771250700.346922
+  size: 44
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://axios.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T14:05:00.346Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/v_6gYa0pr4Y
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/v_6gYa0pr4Y
+    type: Cookie.HTTP
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  firstPartyStorage: false
+- name: VISITOR_INFO1_LIVE
+  value: 9s2nlMOzauE
+  domain: youtube.com
+  path: /
+  expires: 1771250700.346869
+  size: 29
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://axios.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T14:05:00.346Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/v_6gYa0pr4Y
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/v_6gYa0pr4Y
+    type: Cookie.HTTP
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  firstPartyStorage: false
+- name: __Secure-ROLLOUT_TOKEN
+  value: CNid-Zehsq38bxDqstiqx5mPAxjqstiqx5mPAw%3D%3D
+  domain: youtube.com
+  path: /
+  expires: 1771250700.346762
+  size: 66
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://axios.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T14:05:00.346Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/v_6gYa0pr4Y
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/v_6gYa0pr4Y
+    type: Cookie.HTTP
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  firstPartyStorage: false
+- name: __pat
+  value: '-14400000'
+  domain: axios.com
+  path: /
+  expires: 1758290702
+  size: 14
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T14:05:02.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  firstPartyStorage: false
+- name: _gid
+  value: GA1.2.2132245589.1755698702
+  domain: axios.com
+  path: /
+  expires: 1755785107
+  size: 31
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:05:07.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 401
+        lineNumber: 69
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: ma
+        source: '    at ma (https://www.google-analytics.com/analytics.js:69:401)'
+    type: Cookie.JS
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  firstPartyStorage: false
+- name: __pvi
+  value: >-
+    eyJpZCI6InYtbWVrMW9jZmc1czdiM284cCIsImRvbWFpbiI6Ii5heGlvcy5jb20iLCJ0aW1lIjoxNzU1Njk4NzAyMTk1fQ%3D%3D
+  domain: axios.com
+  path: /
+  expires: 1755785102
+  size: 105
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:05:02.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  firstPartyStorage: false
+- name: _parsely_session
+  value: >-
+    {%22sid%22:1%2C%22surl%22:%22https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino%22%2C%22sref%22:%22%22%2C%22sts%22:1755698702162%2C%22slts%22:0}
+  domain: axios.com
+  path: /
+  expires: 1755700502
+  size: 176
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:35:02.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 27693
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/axios.com/p.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/axios.com/p.js:7:27693)'
+      - columnNumber: 27900
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/axios.com/p.js
+        functionName: n.extendExpiry
+        source: '    at n.extendExpiry (https://cdn.parsely.com/keys/axios.com/p.js:7:27900)'
+    type: Cookie.JS
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  firstPartyStorage: false
+- name: __cf_bm
+  value: >-
+    2R06Jn_GqGUAoOYmDMStkgBtwduyL39NwtiphgkQ3I4-1755698699-1.0.1.1-KVFl6j9hnSUBH4kzLKx6eYT2jXrtALuI1UQWBhGkT68N6wbu1t7aj9q88RISh_f3HPPgDbLayByQnRxJDmC_IF4GunF6Zp761DcpiSHzdK8
+  domain: axios.com
+  path: /
+  expires: 1755700499.712413
+  size: 177
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:34:59.712Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - fileName: >-
+          https://static.axios.com/fonts/axios-site/nb_international_pro_regular.woff2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://static.axios.com/fonts/axios-site/nb_international_pro_regular.woff2
+    type: Cookie.HTTP
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  firstPartyStorage: false
+- name: _gat_UA-87586659-18
+  value: '1'
+  domain: axios.com
+  path: /
+  expires: 1755698762
+  size: 20
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:06:02.000Z
+  expiresDays: 0
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 25
+        lineNumber: 84
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: Qd
+        source: '    at Qd (https://www.google-analytics.com/analytics.js:84:25)'
+    type: Cookie.JS
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  firstPartyStorage: false
+- name: YSC
+  value: 1KIjeHBD9Ng
+  domain: youtube.com
+  path: /
+  expires: -1
+  size: 14
+  httpOnly: true
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://axios.com
+    hasCrossSiteAncestor: true
+  log:
+    stack:
+      - fileName: https://www.youtube.com/embed/v_6gYa0pr4Y
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/v_6gYa0pr4Y
+    type: Cookie.HTTP
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  firstPartyStorage: false
+- name: next-auth.csrf-token
+  value: >-
+    b22b0de3efdd9ab773887bc8409e67645df3a37f646923f0b2ec1b8a3e918dfe%7Cac00f8f193d6b6a5b5773234fb733453e09ae2d5862b2170db5a935cf5030320
+  domain: www.axios.com
+  path: /
+  expires: -1
+  size: 151
+  httpOnly: true
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: https://www.axios.com/api/auth/session
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.axios.com/api/auth/session
+    type: Cookie.HTTP
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  firstPartyStorage: false
+- name: __Secure-next-auth.callback-url
+  value: https%3A%2F%2Fwww.axios.com
+  domain: www.axios.com
+  path: /
+  expires: -1
+  size: 58
+  httpOnly: true
+  secure: true
+  session: true
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: https://www.axios.com/api/auth/session
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.axios.com/api/auth/session
+    type: Cookie.HTTP
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  firstPartyStorage: false
+- name: cookies.js_dtest
+  domain: axios.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 27693
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/axios.com/p.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/axios.com/p.js:7:27693)'
+      - columnNumber: 27969
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/axios.com/p.js
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/axios.com/p.js:7:27969)'
+    type: Cookie.JS
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  session: true
+  firstPartyStorage: false
+- name: LANG
+  domain: tinypass.com
+  path: /
+  value: en_US
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://buy.tinypass.com/checkout/template/cacheableShow.html?aid=XQmwsw8Mpu&templateId=OTHQERVROF7V&templateVariantId=OTVYANZDELYO5&offerId=fakeOfferId&experienceId=EXZ0Z679SVE1&iframeId=offer_389642ecc5f6c82ec117-0&displayMode=inline&widget=template&url=https%3A%2F%2Fwww.axios.com%2F2022%2F12%2F20%2Fus-homeownership-gap-black-latino
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://buy.tinypass.com/checkout/template/cacheableShow.html?aid=XQmwsw8Mpu&templateId=OTHQERVROF7V&templateVariantId=OTVYANZDELYO5&offerId=fakeOfferId&experienceId=EXZ0Z679SVE1&iframeId=offer_389642ecc5f6c82ec117-0&displayMode=inline&widget=template&url=https%3A%2F%2Fwww.axios.com%2F2022%2F12%2F20%2Fus-homeownership-gap-black-latino
+    type: Cookie.HTTP
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  session: true
+  firstPartyStorage: false
+- name: __tld__
+  domain: axios.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 63798
+        lineNumber: 1
+        fileName: >-
+          https://cdn.segment.com/analytics.js/v1/8Bxs8EXrN1KTMOhB35ZOEpUnhj4sUE6N/analytics.min.js
+        functionName: Object.r [as set]
+        source: '    at Object.r [as set] (https://cdn.segment.com/analytics.js/v1/8Bxs8EXrN1KTMOhB35ZOEpUnhj4sUE6N/analytics.min.js:1:63798)'
+      - columnNumber: 65024
+        lineNumber: 1
+        fileName: >-
+          https://cdn.segment.com/analytics.js/v1/8Bxs8EXrN1KTMOhB35ZOEpUnhj4sUE6N/analytics.min.js
+        functionName: X
+        source: '    at X (https://cdn.segment.com/analytics.js/v1/8Bxs8EXrN1KTMOhB35ZOEpUnhj4sUE6N/analytics.min.js:1:65024)'
+    type: Cookie.JS
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  session: true
+  firstPartyStorage: false
+- name: weird_get_top_level_domain
+  domain: com
+  path: /
+  value: cookie
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 23250
+        lineNumber: 1
+        fileName: >-
+          https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1
+        functionName: Object.r [as getTopDomain]
+        source: '    at Object.r [as getTopDomain] (https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1:1:23250)'
+      - columnNumber: 14972
+        lineNumber: 1
+        fileName: >-
+          https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1
+        functionName: Object.removeCookie
+        source: '    at Object.removeCookie (https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1:1:14972)'
+    type: Cookie.JS
+    location: https://www.axios.com
+  session: true
+  firstPartyStorage: false
+- name: weird_get_top_level_domain
+  domain: tinypass.com
+  path: /
+  value: cookie
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 23250
+        lineNumber: 1
+        fileName: >-
+          https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1
+        functionName: Object.r [as getTopDomain]
+        source: '    at Object.r [as getTopDomain] (https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1:1:23250)'
+      - columnNumber: 14972
+        lineNumber: 1
+        fileName: >-
+          https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1
+        functionName: Object.removeCookie
+        source: '    at Object.removeCookie (https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1:1:14972)'
+    type: Cookie.JS
+    location: https://www.axios.com
+  session: true
+  firstPartyStorage: false
+- name: weird_get_top_level_domain
+  domain: buy.tinypass.com
+  path: /
+  value: cookie
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 23250
+        lineNumber: 1
+        fileName: >-
+          https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1
+        functionName: Object.r [as getTopDomain]
+        source: '    at Object.r [as getTopDomain] (https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1:1:23250)'
+      - columnNumber: 14972
+        lineNumber: 1
+        fileName: >-
+          https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1
+        functionName: Object.removeCookie
+        source: '    at Object.removeCookie (https://buy.tinypass.com/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA?compressed=true&v=16.558.1:1:14972)'
+    type: Cookie.JS
+    location: https://www.axios.com
+  session: true
+  firstPartyStorage: false
+- name: ab._gd
+  domain: axios.com
+  path: /2022/12/20
+  value: ab._gd
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 332
+        lineNumber: 66
+        fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+        functionName: new Ib
+        source: '    at new Ib (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:66:332)'
+      - columnNumber: 481
+        lineNumber: 244
+        fileName: https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js
+        functionName: Object.Hd [as initialize]
+        source: '    at Object.Hd [as initialize] (https://js.appboycdn.com/web-sdk/3.5/appboy.no-amd.min.js:244:481)'
+    type: Cookie.JS
+    location: https://www.axios.com/2022/12/20/us-homeownership-gap-black-latino
+  session: true
+  firstPartyStorage: false

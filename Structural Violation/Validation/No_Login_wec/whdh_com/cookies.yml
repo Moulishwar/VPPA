@@ -1,0 +1,564 @@
+- name: uid
+  domain: criteo.com
+  path: /
+  value: 8a891f63-2368-4f03-8200-3612fdadfe6c
+  expires: 2026-09-14T11:26:46.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://gum.criteo.com/syncframe?origin=publishertag&topUrl=whdh.com#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22whdh.com%22,%22topUrl%22:%22whdh.com%22,%22version%22:162,%22origin%22:%22publishertag%22,%22requestId%22:%220.9947913169911399%22}
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://gum.criteo.com/syncframe?origin=publishertag&topUrl=whdh.com#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22whdh.com%22,%22topUrl%22:%22whdh.com%22,%22version%22:162,%22origin%22:%22publishertag%22,%22requestId%22:%220.9947913169911399%22}
+    type: Cookie.HTTP
+    location: >-
+      https://whdh.com/news/supreme-court-allows-trump-to-lay-off-nearly-1400-education-department-employees/
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: opt_out
+  domain: postrelease.com
+  path: /
+  value: '1'
+  expires: 2026-08-20T11:26:47.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://jadserve.postrelease.com/trk.gif?ntv_ui=63e2cf66-dbeb-4589-91c1-906c777deeb3&ntv_fl=HGgkWi7HsszqLze2khdj1mbl0SyAWgWWnA8pW3vwcn9TqOAOLp7HuO_3RRltYFr0_cADzjKheb6TFRKude_N0V2tqAAOZcVzSVhoWW3P2fzoo0fLc6hAtwhOfMG6_osjhWQgGpcJmQsYbdQ6sPrPg7W3VtIo4dv3_tHSdOrqXTE2eNbw0ayaSCT6aTNhde3jXOZnDV6ee0BuIwf4ip8Qkk1HmW7g8i03rqLnB0-JYNXHIbxCzWnhVJF1x9bFKxYvesklJHIBeQiCmB8H1lab4EAYbQGdNbDtSrVtTahVJ7dWImd-xCjpB0F8G-OV_Bt9&ntv_ht=97ClaAA&ntv_at=303,302&ntv_a=AAAAAAAAAAjvYQA&ord=1755689207915&ntv_dpl=1011,1033,1005,1006,101966,1007&ntv_it
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://jadserve.postrelease.com/trk.gif?ntv_ui=63e2cf66-dbeb-4589-91c1-906c777deeb3&ntv_fl=HGgkWi7HsszqLze2khdj1mbl0SyAWgWWnA8pW3vwcn9TqOAOLp7HuO_3RRltYFr0_cADzjKheb6TFRKude_N0V2tqAAOZcVzSVhoWW3P2fzoo0fLc6hAtwhOfMG6_osjhWQgGpcJmQsYbdQ6sPrPg7W3VtIo4dv3_tHSdOrqXTE2eNbw0ayaSCT6aTNhde3jXOZnDV6ee0BuIwf4ip8Qkk1HmW7g8i03rqLnB0-JYNXHIbxCzWnhVJF1x9bFKxYvesklJHIBeQiCmB8H1lab4EAYbQGdNbDtSrVtTahVJ7dWImd-xCjpB0F8G-OV_Bt9&ntv_ht=97ClaAA&ntv_at=303,302&ntv_a=AAAAAAAAAAjvYQA&ord=1755689207915&ntv_dpl=1011,1033,1005,1006,101966,1007&ntv_it
+    type: Cookie.HTTP
+    location: >-
+      https://whdh.com/news/supreme-court-allows-trump-to-lay-off-nearly-1400-education-department-employees/
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: id5
+  domain: id5-sync.com
+  path: /
+  value: 906e72c9-e776-7a56-9ab2-4745fd6a80b0#1755689207260#1
+  expires: 2025-11-18T11:26:47.000Z
+  log:
+    stack:
+      - fileName: https://id5-sync.com/bounce
+        source: set in Set-Cookie HTTP response header for https://id5-sync.com/bounce
+    type: Cookie.HTTP
+    location: >-
+      https://whdh.com/news/supreme-court-allows-trump-to-lay-off-nearly-1400-education-department-employees/
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: cto_pub_test_tld
+  domain: whdh.com
+  path: /
+  value: test
+  expires: 2025-08-20T12:26:47.000Z
+  log:
+    stack:
+      - columnNumber: 36090
+        lineNumber: 1
+        fileName: https://static.criteo.net/js/ld/publishertag.js?ver=68
+        functionName: e.setCookieString
+        source: '    at e.setCookieString (https://static.criteo.net/js/ld/publishertag.js?ver=68:1:36090)'
+      - columnNumber: 35462
+        lineNumber: 1
+        fileName: https://static.criteo.net/js/ld/publishertag.js?ver=68
+        functionName: e.setCookie
+        source: '    at e.setCookie (https://static.criteo.net/js/ld/publishertag.js?ver=68:1:35462)'
+    type: Cookie.JS
+    location: >-
+      https://whdh.com/news/supreme-court-allows-trump-to-lay-off-nearly-1400-education-department-employees/
+  expiresDays: 0.04
+  session: false
+  firstPartyStorage: false
+- name: cto_writeable
+  domain: whdh.com
+  path: /
+  value: '1'
+  expires: 2025-08-20T12:26:46.000Z
+  log:
+    stack:
+      - columnNumber: 36090
+        lineNumber: 1
+        fileName: https://static.criteo.net/js/ld/publishertag.js?ver=68
+        functionName: e.setCookieString
+        source: '    at e.setCookieString (https://static.criteo.net/js/ld/publishertag.js?ver=68:1:36090)'
+      - columnNumber: 35462
+        lineNumber: 1
+        fileName: https://static.criteo.net/js/ld/publishertag.js?ver=68
+        functionName: e.setCookie
+        source: '    at e.setCookie (https://static.criteo.net/js/ld/publishertag.js?ver=68:1:35462)'
+    type: Cookie.JS
+    location: >-
+      https://whdh.com/news/supreme-court-allows-trump-to-lay-off-nearly-1400-education-department-employees/
+  expiresDays: 0.04
+  session: false
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.1627987563.1755689207
+  domain: whdh.com
+  path: /
+  expires: 1790249206.732033
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:26:46.732Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 443
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-QXJHJHGXNH&cx=c&gtm=457e58i1za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-QXJHJHGXNH&cx=c&gtm=457e58i1za200:443:273)'
+      - columnNumber: 239
+        lineNumber: 445
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-QXJHJHGXNH&cx=c&gtm=457e58i1za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-QXJHJHGXNH&cx=c&gtm=457e58i1za200:445:239)'
+    type: Cookie.JS
+    location: >-
+      https://whdh.com/news/supreme-court-allows-trump-to-lay-off-nearly-1400-education-department-employees/
+  firstPartyStorage: false
+- name: _ga_QXJHJHGXNH
+  value: GS2.1.s1755689206$o1$g0$t1755689206$j60$l0$h0
+  domain: whdh.com
+  path: /
+  expires: 1790249206.731096
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:26:46.731Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 443
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-QXJHJHGXNH&cx=c&gtm=457e58i1za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-QXJHJHGXNH&cx=c&gtm=457e58i1za200:443:273)'
+      - columnNumber: 239
+        lineNumber: 445
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-QXJHJHGXNH&cx=c&gtm=457e58i1za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-QXJHJHGXNH&cx=c&gtm=457e58i1za200:445:239)'
+    type: Cookie.JS
+    location: >-
+      https://whdh.com/news/supreme-court-allows-trump-to-lay-off-nearly-1400-education-department-employees/
+  firstPartyStorage: false
+- name: cto_bundle
+  value: >-
+    ZVFfnV9iQW9LdzQ1bjElMkJMcFdwNTA1NUp4M3IlMkZkQkh0ck1ESzFYN3JFWTNwS2FJalpTWmpmeCUyQm4lMkJuUE1EaHl3cVJaV3QlMkY3M3JPVUVMT2clMkZuUzRDYyUyRlpGWXFydWxNaFZ4eHFMaEpLcjZkVWJSWnlBJTNE
+  domain: criteo.com
+  path: /
+  expires: 1789385207.485173
+  size: 182
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://whdh.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-09-14T11:26:47.485Z
+  expiresDays: 390
+  log:
+    stack:
+      - fileName: >-
+          https://gum.criteo.com/sid/json?origin=publishertag&domain=whdh.com&sn=ChromeSyncframe&so=0&topUrl=whdh.com&topicsavail=1&fledgeavail=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://gum.criteo.com/sid/json?origin=publishertag&domain=whdh.com&sn=ChromeSyncframe&so=0&topUrl=whdh.com&topicsavail=1&fledgeavail=1
+    type: Cookie.HTTP
+    location: >-
+      https://whdh.com/news/supreme-court-allows-trump-to-lay-off-nearly-1400-education-department-employees/
+  firstPartyStorage: false
+- name: cto_bundle
+  value: >-
+    obxRAl9TczZERyUyRkFKZXpvWHltNiUyRmxUUGoxUkhkTldkRUhlQnp6Qmw3QjdMOUwlMkJlRDJDSEpDeE9aekE1bVR0aWRTdmdNaGFDVTJIUVRUMTElMkZjQzEzREcxbiUyQlRQbm1jM0hSWkslMkJNS1AzQmNvcTlyRlZqcW9hYnlhaktaR2s3SjFZZkZoQQ
+  domain: whdh.com
+  path: /
+  expires: 1789385207
+  size: 204
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-14T11:26:47.000Z
+  expiresDays: 390
+  log:
+    stack:
+      - columnNumber: 36090
+        lineNumber: 1
+        fileName: https://static.criteo.net/js/ld/publishertag.js?ver=68
+        functionName: e.setCookieString
+        source: '    at e.setCookieString (https://static.criteo.net/js/ld/publishertag.js?ver=68:1:36090)'
+      - columnNumber: 35462
+        lineNumber: 1
+        fileName: https://static.criteo.net/js/ld/publishertag.js?ver=68
+        functionName: e.setCookie
+        source: '    at e.setCookie (https://static.criteo.net/js/ld/publishertag.js?ver=68:1:35462)'
+    type: Cookie.JS
+    location: >-
+      https://whdh.com/news/supreme-court-allows-trump-to-lay-off-nearly-1400-education-department-employees/
+  firstPartyStorage: false
+- name: _pubcid
+  value: 81e0de81-85a3-4a9e-937a-f878b0aa0151
+  domain: whdh.com
+  path: /
+  expires: 1771241207
+  size: 43
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T11:26:47.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://whdh.com/news/supreme-court-allows-trump-to-lay-off-nearly-1400-education-department-employees/
+  firstPartyStorage: false
+- name: _pubcid_cst
+  value: zix7LPQsHA%3D%3D
+  domain: whdh.com
+  path: /
+  expires: 1771241207
+  size: 27
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T11:26:47.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://whdh.com/news/supreme-court-allows-trump-to-lay-off-nearly-1400-education-department-employees/
+  firstPartyStorage: false
+- name: pbjs-unifiedid
+  value: >-
+    %7B%22TDID_LOOKUP%22%3A%22FALSE%22%2C%22TDID_CREATED_AT%22%3A%222025-08-20T11%3A26%3A47%22%7D
+  domain: whdh.com
+  path: /
+  expires: 1760873208
+  size: 107
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T11:26:48.000Z
+  expiresDays: 60
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://whdh.com/news/supreme-court-allows-trump-to-lay-off-nearly-1400-education-department-employees/
+  firstPartyStorage: false
+- name: pbjs-unifiedid_cst
+  value: zix7LPQsHA%3D%3D
+  domain: whdh.com
+  path: /
+  expires: 1760873208
+  size: 34
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T11:26:48.000Z
+  expiresDays: 60
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://whdh.com/news/supreme-court-allows-trump-to-lay-off-nearly-1400-education-department-employees/
+  firstPartyStorage: false
+- name: _pbjs_userid_consent_data
+  value: '3524755945110770'
+  domain: whdh.com
+  path: /
+  expires: 1758281207
+  size: 41
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T11:26:47.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 95363
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/160835/4933/pwt.js
+        functionName: a
+        source: '    at a (https://ads.pubmatic.com/AdServer/js/pwt/160835/4933/pwt.js:1:95363)'
+      - columnNumber: 94531
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/160835/4933/pwt.js
+        functionName: g
+        source: '    at g (https://ads.pubmatic.com/AdServer/js/pwt/160835/4933/pwt.js:1:94531)'
+    type: Cookie.JS
+    location: >-
+      https://whdh.com/news/supreme-court-allows-trump-to-lay-off-nearly-1400-education-department-employees/
+  firstPartyStorage: false
+- name: _gid
+  value: GA1.2.1214766227.1755689207
+  domain: whdh.com
+  path: /
+  expires: 1755775606
+  size: 31
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T11:26:46.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 401
+        lineNumber: 69
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: ma
+        source: '    at ma (https://www.google-analytics.com/analytics.js:69:401)'
+    type: Cookie.JS
+    location: >-
+      https://whdh.com/news/supreme-court-allows-trump-to-lay-off-nearly-1400-education-department-employees/
+  firstPartyStorage: false
+- name: _gat_gtag_UA_3368691_1
+  value: '1'
+  domain: whdh.com
+  path: /
+  expires: 1755689266
+  size: 23
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:27:46.000Z
+  expiresDays: 0
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 25
+        lineNumber: 84
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: Qd
+        source: '    at Qd (https://www.google-analytics.com/analytics.js:84:25)'
+    type: Cookie.JS
+    location: >-
+      https://whdh.com/news/supreme-court-allows-trump-to-lay-off-nearly-1400-education-department-employees/
+  firstPartyStorage: false
+- name: optout
+  domain: criteo.com
+  path: /
+  value: '0'
+  expires: 1970-01-01T00:00:00.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://gum.criteo.com/syncframe?origin=publishertag&topUrl=whdh.com#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22whdh.com%22,%22topUrl%22:%22whdh.com%22,%22version%22:162,%22origin%22:%22publishertag%22,%22requestId%22:%220.9947913169911399%22}
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://gum.criteo.com/syncframe?origin=publishertag&topUrl=whdh.com#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22whdh.com%22,%22topUrl%22:%22whdh.com%22,%22version%22:162,%22origin%22:%22publishertag%22,%22requestId%22:%220.9947913169911399%22}
+    type: Cookie.HTTP
+    location: >-
+      https://whdh.com/news/supreme-court-allows-trump-to-lay-off-nearly-1400-education-department-employees/
+  expiresDays: -20320.48
+  session: false
+  firstPartyStorage: false
+- name: _gd1755689207779_sharedId
+  domain: whdh.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://whdh.com/news/supreme-court-allows-trump-to-lay-off-nearly-1400-education-department-employees/
+  session: true
+  firstPartyStorage: false
+- name: _gd1755689207779_sharedId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://whdh.com/news/supreme-court-allows-trump-to-lay-off-nearly-1400-education-department-employees/
+  session: true
+  firstPartyStorage: false
+- name: _gd1755689207793_sharedId
+  domain: whdh.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://whdh.com/news/supreme-court-allows-trump-to-lay-off-nearly-1400-education-department-employees/
+  session: true
+  firstPartyStorage: false
+- name: _gd1755689207793_sharedId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://whdh.com/news/supreme-court-allows-trump-to-lay-off-nearly-1400-education-department-employees/
+  session: true
+  firstPartyStorage: false
+- name: ljt_reader
+  domain: lijit.com
+  path: /
+  value: LMpuADZH_5-nkgNOTESNcB78
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://ap.lijit.com/dsp/google/cookiematch/dv?gdpr=&gdpr_consent=&gpp_sid=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ap.lijit.com/dsp/google/cookiematch/dv?gdpr=&gdpr_consent=&gpp_sid=
+    type: Cookie.HTTP
+    location: >-
+      https://whdh.com/news/supreme-court-allows-trump-to-lay-off-nearly-1400-education-department-employees/
+  session: true
+  firstPartyStorage: false

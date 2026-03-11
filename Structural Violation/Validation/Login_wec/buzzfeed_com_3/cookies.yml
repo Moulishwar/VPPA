@@ -1,0 +1,706 @@
+- name: bf-geo-country
+  domain: abeagle-public.buzzfeed.com
+  path: /
+  value: GB
+  expires: 2025-08-21T14:16:34.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://abeagle-public.buzzfeed.com/public/v3/experiment_variants?experiment_names=consent_management_onetrust%3BTimeSpentRO_1%3BOOVIDEO-see-more-from-the-cast&user_id=9316233052&source=buzz_web
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://abeagle-public.buzzfeed.com/public/v3/experiment_variants?experiment_names=consent_management_onetrust%3BTimeSpentRO_1%3BOOVIDEO-see-more-from-the-cast&user_id=9316233052&source=buzz_web
+    type: Cookie.HTTP
+    location: https://www.buzzfeed.com/watch/video/65442
+  expiresDays: 1
+  session: false
+  firstPartyStorage: false
+- name: bf-geo-region
+  domain: abeagle-public.buzzfeed.com
+  path: /
+  value: COV
+  expires: 2025-08-21T14:16:34.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://abeagle-public.buzzfeed.com/public/v3/experiment_variants?experiment_names=consent_management_onetrust%3BTimeSpentRO_1%3BOOVIDEO-see-more-from-the-cast&user_id=9316233052&source=buzz_web
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://abeagle-public.buzzfeed.com/public/v3/experiment_variants?experiment_names=consent_management_onetrust%3BTimeSpentRO_1%3BOOVIDEO-see-more-from-the-cast&user_id=9316233052&source=buzz_web
+    type: Cookie.HTTP
+    location: https://www.buzzfeed.com/watch/video/65442
+  expiresDays: 1
+  session: false
+  firstPartyStorage: false
+- name: TESTCOOKIESENABLED
+  domain: www.youtube.com
+  path: /
+  value: '1'
+  expires: 2025-08-20T14:17:36.000Z
+  log:
+    stack:
+      - columnNumber: 471
+        lineNumber: 8317
+        fileName: >-
+          https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_US/base.js
+        functionName: g.k.set
+        source: '    at g.k.set (https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_US/base.js:8317:471)'
+      - columnNumber: 663
+        lineNumber: 8316
+        fileName: >-
+          https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_US/base.js
+        functionName: g.k.isEnabled
+        source: '    at g.k.isEnabled (https://www.youtube.com/s/player/093288cd/player_ias.vflset/en_US/base.js:8316:663)'
+    type: Cookie.JS
+    location: https://www.buzzfeed.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _ga_LHKZPVTNWC
+  value: GS2.2.s1755699395$o1$g0$t1755699398$j57$l0$h0
+  domain: buzzfeed.com
+  path: /
+  expires: 1790259398.970455
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:16:38.970Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 482
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-LHKZPVTNWC&cx=c&_slc=1
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-LHKZPVTNWC&cx=c&_slc=1:482:273)'
+      - columnNumber: 400
+        lineNumber: 484
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-LHKZPVTNWC&cx=c&_slc=1
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-LHKZPVTNWC&cx=c&_slc=1:484:400)'
+    type: Cookie.JS
+    location: https://www.buzzfeed.com/watch/video/65442
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.2.1920724738.1755699395
+  domain: buzzfeed.com
+  path: /
+  expires: 1790259395.076629
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:16:35.076Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 15
+        lineNumber: 70
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: ma
+        source: '    at ma (https://www.google-analytics.com/analytics.js:70:15)'
+    type: Cookie.JS
+    location: https://www.buzzfeed.com/watch/video/65442
+  firstPartyStorage: false
+- name: bf_visit
+  value: u%3D.vyVkzKjq5n%26uuid%3De5158be9-93b9-4834-8ffc-44dce1b6ff17%26v%3D2
+  domain: buzzfeed.com
+  path: /
+  expires: 1790259394.422323
+  size: 77
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:16:34.422Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 50654
+        lineNumber: 6
+        fileName: >-
+          https://www.buzzfeed.com/static-assets/bf-header-ui/bfo/app.b2b94efc4f3a6c49cc01.js
+        functionName: en
+        source: '    at en (https://www.buzzfeed.com/static-assets/bf-header-ui/bfo/app.b2b94efc4f3a6c49cc01.js:6:50654)'
+      - columnNumber: 58155
+        lineNumber: 6
+        fileName: >-
+          https://www.buzzfeed.com/static-assets/bf-header-ui/bfo/app.b2b94efc4f3a6c49cc01.js
+        functionName: hn
+        source: '    at hn (https://www.buzzfeed.com/static-assets/bf-header-ui/bfo/app.b2b94efc4f3a6c49cc01.js:6:58155)'
+    type: Cookie.JS
+    location: https://www.buzzfeed.com/watch/video/65442
+  firstPartyStorage: false
+- name: OptanonConsent
+  value: >-
+    isGpcEnabled=0&datestamp=Wed+Aug+20+2025+15%3A16%3A35+GMT%2B0100+(British+Summer+Time)&version=202507.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=35bb5ded-e725-48bc-b781-71e4eedefdc3&interactionCount=0&isAnonUser=1&landingPath=https%3A%2F%2Fwww.buzzfeed.com%2Fwatch%2Fvideo%2F65442&groups=V2STACK42%3A0%2CC0001%3A1%2CC0003%3A0%2CC0002%3A0%2CC0004%3A0%2CC0005%3A0
+  domain: buzzfeed.com
+  path: /
+  expires: 1787235395
+  size: 388
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:16:35.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 37059
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202507.1.0/otBannerSdk.js
+        functionName: xt.setCookie
+        source: '    at xt.setCookie (https://cdn.cookielaw.org/scripttemplates/202507.1.0/otBannerSdk.js:7:37059)'
+      - columnNumber: 34980
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202507.1.0/otBannerSdk.js
+        functionName: xt.writeCookieParam
+        source: '    at xt.writeCookieParam (https://cdn.cookielaw.org/scripttemplates/202507.1.0/otBannerSdk.js:7:34980)'
+    type: Cookie.JS
+    location: https://www.buzzfeed.com/watch/video/65442
+  firstPartyStorage: false
+- name: __Secure-ROLLOUT_TOKEN
+  value: CKu81bnN2a_llwEQ_bXt9cmZjwMYzvKC9smZjwM%3D
+  domain: youtube.com
+  path: /
+  expires: 1771251395.218247
+  size: 64
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://buzzfeed.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T14:16:35.218Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: >-
+          https://www.youtube.com/embed/My05O0qE6C4?autoplay=1&cc_load_policy=0&controls=1&disablekb=0&enablejsapi=1&fs=1&hl=en&iv_load_policy=1&loop=0&modestbranding=0&playsinline=1&rel=0&showinfo=0&embed_config=%7B%22adsConfig%22%3A%7B%22nonPersonalizedAd%22%3Atrue%7D%7D&origin=https%3A%2F%2Fwww.buzzfeed.com&widgetid=1&forigin=https%3A%2F%2Fwww.buzzfeed.com%2Fwatch%2Fvideo%2F65442&aoriginsup=1&vf=6
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/My05O0qE6C4?autoplay=1&cc_load_policy=0&controls=1&disablekb=0&enablejsapi=1&fs=1&hl=en&iv_load_policy=1&loop=0&modestbranding=0&playsinline=1&rel=0&showinfo=0&embed_config=%7B%22adsConfig%22%3A%7B%22nonPersonalizedAd%22%3Atrue%7D%7D&origin=https%3A%2F%2Fwww.buzzfeed.com&widgetid=1&forigin=https%3A%2F%2Fwww.buzzfeed.com%2Fwatch%2Fvideo%2F65442&aoriginsup=1&vf=6
+    type: Cookie.HTTP
+    location: https://www.buzzfeed.com/watch/video/65442
+  firstPartyStorage: false
+- name: VISITOR_PRIVACY_METADATA
+  value: CgJHQhIEGgAgIQ%3D%3D
+  domain: youtube.com
+  path: /
+  expires: 1771251395.218204
+  size: 44
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://buzzfeed.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T14:16:35.218Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: >-
+          https://www.youtube.com/embed/My05O0qE6C4?autoplay=1&cc_load_policy=0&controls=1&disablekb=0&enablejsapi=1&fs=1&hl=en&iv_load_policy=1&loop=0&modestbranding=0&playsinline=1&rel=0&showinfo=0&embed_config=%7B%22adsConfig%22%3A%7B%22nonPersonalizedAd%22%3Atrue%7D%7D&origin=https%3A%2F%2Fwww.buzzfeed.com&widgetid=1&forigin=https%3A%2F%2Fwww.buzzfeed.com%2Fwatch%2Fvideo%2F65442&aoriginsup=1&vf=6
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/My05O0qE6C4?autoplay=1&cc_load_policy=0&controls=1&disablekb=0&enablejsapi=1&fs=1&hl=en&iv_load_policy=1&loop=0&modestbranding=0&playsinline=1&rel=0&showinfo=0&embed_config=%7B%22adsConfig%22%3A%7B%22nonPersonalizedAd%22%3Atrue%7D%7D&origin=https%3A%2F%2Fwww.buzzfeed.com&widgetid=1&forigin=https%3A%2F%2Fwww.buzzfeed.com%2Fwatch%2Fvideo%2F65442&aoriginsup=1&vf=6
+    type: Cookie.HTTP
+    location: https://www.buzzfeed.com/watch/video/65442
+  firstPartyStorage: false
+- name: VISITOR_INFO1_LIVE
+  value: cQkt9P4oV70
+  domain: youtube.com
+  path: /
+  expires: 1771251395.218113
+  size: 29
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://buzzfeed.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T14:16:35.218Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: >-
+          https://www.youtube.com/embed/My05O0qE6C4?autoplay=1&cc_load_policy=0&controls=1&disablekb=0&enablejsapi=1&fs=1&hl=en&iv_load_policy=1&loop=0&modestbranding=0&playsinline=1&rel=0&showinfo=0&embed_config=%7B%22adsConfig%22%3A%7B%22nonPersonalizedAd%22%3Atrue%7D%7D&origin=https%3A%2F%2Fwww.buzzfeed.com&widgetid=1&forigin=https%3A%2F%2Fwww.buzzfeed.com%2Fwatch%2Fvideo%2F65442&aoriginsup=1&vf=6
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/embed/My05O0qE6C4?autoplay=1&cc_load_policy=0&controls=1&disablekb=0&enablejsapi=1&fs=1&hl=en&iv_load_policy=1&loop=0&modestbranding=0&playsinline=1&rel=0&showinfo=0&embed_config=%7B%22adsConfig%22%3A%7B%22nonPersonalizedAd%22%3Atrue%7D%7D&origin=https%3A%2F%2Fwww.buzzfeed.com&widgetid=1&forigin=https%3A%2F%2Fwww.buzzfeed.com%2Fwatch%2Fvideo%2F65442&aoriginsup=1&vf=6
+    type: Cookie.HTTP
+    location: https://www.buzzfeed.com/watch/video/65442
+  firstPartyStorage: false
+- name: gdpr
+  value: 'true'
+  domain: www.buzzfeed.com
+  path: /
+  expires: 1756908994.174868
+  size: 8
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-03T14:16:34.174Z
+  expiresDays: 14
+  log:
+    stack:
+      - fileName: https://www.buzzfeed.com/watch/video/65442
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.buzzfeed.com/watch/video/65442
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: country
+  value: uk
+  domain: buzzfeed.com
+  path: /
+  expires: 1756908994.174435
+  size: 9
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-03T14:16:34.174Z
+  expiresDays: 14
+  log:
+    stack:
+      - fileName: https://www.buzzfeed.com/watch/video/65442
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.buzzfeed.com/watch/video/65442
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: _gid
+  value: GA1.2.964724599.1755699395
+  domain: buzzfeed.com
+  path: /
+  expires: 1755785795
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:16:35.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 401
+        lineNumber: 69
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: ma
+        source: '    at ma (https://www.google-analytics.com/analytics.js:69:401)'
+    type: Cookie.JS
+    location: https://www.buzzfeed.com/watch/video/65442
+  firstPartyStorage: false
+- name: TimeSpentRO_1
+  value: 'on'
+  domain: www.buzzfeed.com
+  path: /
+  expires: 1755785795
+  size: 15
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:16:35.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 32918
+        lineNumber: 1
+        fileName: >-
+          https://www.buzzfeed.com/static-assets/bf-videos/_next/static/awwOLY_HyCGyHXfQnJA0r/pages/_app.js
+        functionName: Object.set
+        source: '    at Object.set (https://www.buzzfeed.com/static-assets/bf-videos/_next/static/awwOLY_HyCGyHXfQnJA0r/pages/_app.js:1:32918)'
+      - columnNumber: 15442
+        lineNumber: 1
+        fileName: >-
+          https://www.buzzfeed.com/static-assets/bf-videos/_next/static/chunks/12.b1baf188b468cac20194.js
+        functionName: w
+        source: '    at w (https://www.buzzfeed.com/static-assets/bf-videos/_next/static/chunks/12.b1baf188b468cac20194.js:1:15442)'
+    type: Cookie.JS
+    location: https://www.buzzfeed.com/watch/video/65442
+  firstPartyStorage: false
+- name: TimeSpentRO_1_version
+  value: '1'
+  domain: www.buzzfeed.com
+  path: /
+  expires: 1755785795
+  size: 22
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:16:35.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 32918
+        lineNumber: 1
+        fileName: >-
+          https://www.buzzfeed.com/static-assets/bf-videos/_next/static/awwOLY_HyCGyHXfQnJA0r/pages/_app.js
+        functionName: Object.set
+        source: '    at Object.set (https://www.buzzfeed.com/static-assets/bf-videos/_next/static/awwOLY_HyCGyHXfQnJA0r/pages/_app.js:1:32918)'
+      - columnNumber: 15442
+        lineNumber: 1
+        fileName: >-
+          https://www.buzzfeed.com/static-assets/bf-videos/_next/static/chunks/12.b1baf188b468cac20194.js
+        functionName: w
+        source: '    at w (https://www.buzzfeed.com/static-assets/bf-videos/_next/static/chunks/12.b1baf188b468cac20194.js:1:15442)'
+    type: Cookie.JS
+    location: https://www.buzzfeed.com/watch/video/65442
+  firstPartyStorage: false
+- name: TimeSpentRO_1_metadata
+  value: >-
+    %7B%22id%22%3A1091%2C%22version%22%3A1%2C%22resolved%22%3Afalse%2C%22is_feature_flag%22%3Atrue%2C%22value%22%3A%22on%22%2C%22variant_id%22%3A1%2C%22payload%22%3Anull%7D
+  domain: www.buzzfeed.com
+  path: /
+  expires: 1755785795
+  size: 190
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:16:35.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 32918
+        lineNumber: 1
+        fileName: >-
+          https://www.buzzfeed.com/static-assets/bf-videos/_next/static/awwOLY_HyCGyHXfQnJA0r/pages/_app.js
+        functionName: Object.set
+        source: '    at Object.set (https://www.buzzfeed.com/static-assets/bf-videos/_next/static/awwOLY_HyCGyHXfQnJA0r/pages/_app.js:1:32918)'
+      - columnNumber: 15442
+        lineNumber: 1
+        fileName: >-
+          https://www.buzzfeed.com/static-assets/bf-videos/_next/static/chunks/12.b1baf188b468cac20194.js
+        functionName: w
+        source: '    at w (https://www.buzzfeed.com/static-assets/bf-videos/_next/static/chunks/12.b1baf188b468cac20194.js:1:15442)'
+    type: Cookie.JS
+    location: https://www.buzzfeed.com/watch/video/65442
+  firstPartyStorage: false
+- name: OOVIDEO-see-more-from-the-cast
+  value: 'on'
+  domain: www.buzzfeed.com
+  path: /
+  expires: 1755785795
+  size: 32
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:16:35.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 32918
+        lineNumber: 1
+        fileName: >-
+          https://www.buzzfeed.com/static-assets/bf-videos/_next/static/awwOLY_HyCGyHXfQnJA0r/pages/_app.js
+        functionName: Object.set
+        source: '    at Object.set (https://www.buzzfeed.com/static-assets/bf-videos/_next/static/awwOLY_HyCGyHXfQnJA0r/pages/_app.js:1:32918)'
+      - columnNumber: 15442
+        lineNumber: 1
+        fileName: >-
+          https://www.buzzfeed.com/static-assets/bf-videos/_next/static/chunks/12.b1baf188b468cac20194.js
+        functionName: w
+        source: '    at w (https://www.buzzfeed.com/static-assets/bf-videos/_next/static/chunks/12.b1baf188b468cac20194.js:1:15442)'
+    type: Cookie.JS
+    location: https://www.buzzfeed.com/watch/video/65442
+  firstPartyStorage: false
+- name: OOVIDEO-see-more-from-the-cast_version
+  value: '4'
+  domain: www.buzzfeed.com
+  path: /
+  expires: 1755785795
+  size: 39
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:16:35.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 32918
+        lineNumber: 1
+        fileName: >-
+          https://www.buzzfeed.com/static-assets/bf-videos/_next/static/awwOLY_HyCGyHXfQnJA0r/pages/_app.js
+        functionName: Object.set
+        source: '    at Object.set (https://www.buzzfeed.com/static-assets/bf-videos/_next/static/awwOLY_HyCGyHXfQnJA0r/pages/_app.js:1:32918)'
+      - columnNumber: 15442
+        lineNumber: 1
+        fileName: >-
+          https://www.buzzfeed.com/static-assets/bf-videos/_next/static/chunks/12.b1baf188b468cac20194.js
+        functionName: w
+        source: '    at w (https://www.buzzfeed.com/static-assets/bf-videos/_next/static/chunks/12.b1baf188b468cac20194.js:1:15442)'
+    type: Cookie.JS
+    location: https://www.buzzfeed.com/watch/video/65442
+  firstPartyStorage: false
+- name: OOVIDEO-see-more-from-the-cast_metadata
+  value: >-
+    %7B%22id%22%3A666%2C%22version%22%3A4%2C%22resolved%22%3Afalse%2C%22is_feature_flag%22%3Afalse%2C%22value%22%3A%22on%22%2C%22variant_id%22%3A2%2C%22payload%22%3Anull%7D
+  domain: www.buzzfeed.com
+  path: /
+  expires: 1755785795
+  size: 207
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:16:35.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 32918
+        lineNumber: 1
+        fileName: >-
+          https://www.buzzfeed.com/static-assets/bf-videos/_next/static/awwOLY_HyCGyHXfQnJA0r/pages/_app.js
+        functionName: Object.set
+        source: '    at Object.set (https://www.buzzfeed.com/static-assets/bf-videos/_next/static/awwOLY_HyCGyHXfQnJA0r/pages/_app.js:1:32918)'
+      - columnNumber: 15442
+        lineNumber: 1
+        fileName: >-
+          https://www.buzzfeed.com/static-assets/bf-videos/_next/static/chunks/12.b1baf188b468cac20194.js
+        functionName: w
+        source: '    at w (https://www.buzzfeed.com/static-assets/bf-videos/_next/static/chunks/12.b1baf188b468cac20194.js:1:15442)'
+    type: Cookie.JS
+    location: https://www.buzzfeed.com/watch/video/65442
+  firstPartyStorage: false
+- name: bf-geo-country
+  value: GB
+  domain: buzzfeed.com
+  path: /
+  expires: 1755785794.174841
+  size: 16
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:16:34.174Z
+  expiresDays: 1
+  log:
+    stack:
+      - fileName: https://www.buzzfeed.com/watch/video/65442
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.buzzfeed.com/watch/video/65442
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: bf-browser-language
+  value: en-GB,en
+  domain: buzzfeed.com
+  path: /
+  expires: 1755785794.174791
+  size: 27
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:16:34.174Z
+  expiresDays: 1
+  log:
+    stack:
+      - fileName: https://www.buzzfeed.com/watch/video/65442
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.buzzfeed.com/watch/video/65442
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: bf-xdomain-session-uuid
+  value: fdf21a1b-de29-4bef-b117-fa19a9928fee
+  domain: buzzfeed.com
+  path: /
+  expires: 1755701194
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:46:34.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 6132
+        lineNumber: 1
+        fileName: >-
+          https://www.buzzfeed.com/static-assets/bf-videos/_next/static/chunks/clientTracking.9c2753d9d0fa25c4a69e.js
+        functionName: Object.set
+        source: '    at Object.set (https://www.buzzfeed.com/static-assets/bf-videos/_next/static/chunks/clientTracking.9c2753d9d0fa25c4a69e.js:1:6132)'
+      - columnNumber: 21371
+        lineNumber: 1
+        fileName: >-
+          https://www.buzzfeed.com/static-assets/bf-videos/_next/static/chunks/clientTracking.9c2753d9d0fa25c4a69e.js
+        functionName: J.transformKey
+        source: '    at J.transformKey (https://www.buzzfeed.com/static-assets/bf-videos/_next/static/chunks/clientTracking.9c2753d9d0fa25c4a69e.js:1:21371)'
+    type: Cookie.JS
+    location: https://www.buzzfeed.com/watch/video/65442
+  firstPartyStorage: false
+- name: _gat
+  value: '1'
+  domain: buzzfeed.com
+  path: /
+  expires: 1755699455
+  size: 5
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:17:35.000Z
+  expiresDays: 0
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 25
+        lineNumber: 84
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: Qd
+        source: '    at Qd (https://www.google-analytics.com/analytics.js:84:25)'
+    type: Cookie.JS
+    location: https://www.buzzfeed.com/watch/video/65442
+  firstPartyStorage: false
+- name: _xsrf
+  value: d94qdb5ynkb
+  domain: www.buzzfeed.com
+  path: /
+  expires: -1
+  size: 16
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 184599
+        lineNumber: 6
+        fileName: >-
+          https://www.buzzfeed.com/static-assets/bf-header-ui/bfo/app.b2b94efc4f3a6c49cc01.js
+        functionName: a.value
+        source: '    at a.value (https://www.buzzfeed.com/static-assets/bf-header-ui/bfo/app.b2b94efc4f3a6c49cc01.js:6:184599)'
+      - columnNumber: 8558
+        lineNumber: 1
+        fileName: >-
+          https://www.buzzfeed.com/static-assets/bf-header-ui/bfo/app.b2b94efc4f3a6c49cc01.js
+        source: '    at https://www.buzzfeed.com/static-assets/bf-header-ui/bfo/app.b2b94efc4f3a6c49cc01.js:1:8558'
+    type: Cookie.JS
+    location: https://www.buzzfeed.com/watch/video/65442
+  firstPartyStorage: false
+- name: YSC
+  value: F2Ms13-Vo0k
+  domain: youtube.com
+  path: /
+  expires: -1
+  size: 14
+  httpOnly: true
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://buzzfeed.com
+    hasCrossSiteAncestor: true
+  log:
+    stack:
+      - fileName: https://www.youtube.com/iframe_api
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/iframe_api
+    type: Cookie.HTTP
+    location: https://www.buzzfeed.com/watch/video/65442
+  firstPartyStorage: false

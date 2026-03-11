@@ -1,0 +1,1002 @@
+- name: _rxuuid
+  domain: 1rx.io
+  path: /
+  value: >-
+    %7B%22rx_uuid%22%3A%22RX-f79aa80f-a412-421e-b50f-63dccd866842-003%22%2C%22zdxidn%22%3A%222064%22%2C%22nxtrdr%22%3A%22https%3A%2F%2Fvpb-server.jwplayer.com%2Fsetuid%3Fbidder%3Dunruly%26gdpr%3D%26gdpr_consent%3D%26f%3Di%26uid%3D%5BRX_UUID%5D%22%7D
+  expires: 2026-08-20T14:01:38.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://sync.1rx.io/usersync2/rmphb?gdpr=&gdpr_consent=&us_privacy=&redir=https%3A%2F%2Fvpb-server.jwplayer.com%2Fsetuid%3Fbidder%3Dunruly%26gdpr%3D%26gdpr_consent%3D%26f%3Di%26uid%3D%5BRX_UUID%5D
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sync.1rx.io/usersync2/rmphb?gdpr=&gdpr_consent=&us_privacy=&redir=https%3A%2F%2Fvpb-server.jwplayer.com%2Fsetuid%3Fbidder%3Dunruly%26gdpr%3D%26gdpr_consent%3D%26f%3Di%26uid%3D%5BRX_UUID%5D
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: BCSessionID
+  domain: ap.blueconic.net
+  path: /DG/DEFAULT
+  value: 022e3bfa-5952-47d5-968d-550f3d4e8582
+  expires: 2026-08-20T14:01:36.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ap.blueconic.net/DG/DEFAULT/cs?bcsessionid=022e3bfa-5952-47d5-968d-550f3d4e8582&&callback=bc_json531
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ap.blueconic.net/DG/DEFAULT/cs?bcsessionid=022e3bfa-5952-47d5-968d-550f3d4e8582&&callback=bc_json531
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: opt_out
+  domain: postrelease.com
+  path: /
+  value: '1'
+  expires: 2026-08-20T14:01:36.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://jadserve.postrelease.com/privacyConsent?ntv_pl=1097657&ntv_gdpr_consent=&ntv_it
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://jadserve.postrelease.com/privacyConsent?ntv_pl=1097657&ntv_gdpr_consent=&ntv_it
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: KTPCACOOKIE
+  domain: pubmatic.com
+  path: /
+  value: 'YES'
+  expires: 2025-11-18T14:01:40.000Z
+  log:
+    stack:
+      - columnNumber: 14726
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/user_sync.html?kdntuid=1&p=160964
+        functionName: ax
+        source: '    at ax (https://ads.pubmatic.com/AdServer/js/user_sync.html?kdntuid=1&p=160964:1:14726)'
+      - columnNumber: 19382
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/user_sync.html?kdntuid=1&p=160964
+        functionName: j
+        source: '    at j (https://ads.pubmatic.com/AdServer/js/user_sync.html?kdntuid=1&p=160964:1:19382)'
+    type: Cookie.JS
+    location: https://apnews.com
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: uids
+  domain: vpb-server.jwplayer.com
+  path: /
+  value: >-
+    eyJ0ZW1wVUlEcyI6eyJ1bnJ1bHkiOnsidWlkIjoiT1BUT1VUIiwiZXhwaXJlcyI6IjIwMjUtMDktMDNUMTQ6MDE6MzguNjYyOTU1MzUxWiJ9fSwiYmRheSI6IjIwMjUtMDgtMjBUMTQ6MDE6MzguNjYyOTQzMzMxWiJ9
+  expires: 2025-11-18T14:01:38.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://vpb-server.jwplayer.com/setuid?bidder=unruly&gdpr=&gdpr_consent=&f=i&uid=OPTOUT
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://vpb-server.jwplayer.com/setuid?bidder=unruly&gdpr=&gdpr_consent=&f=i&uid=OPTOUT
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: id5
+  domain: id5-sync.com
+  path: /
+  value: 5e78ffc8-c8d9-7bfd-99b3-2204e1680b76#1755698497933#1
+  expires: 2025-11-18T14:01:37.000Z
+  log:
+    stack:
+      - fileName: https://id5-sync.com/bounce
+        source: set in Set-Cookie HTTP response header for https://id5-sync.com/bounce
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: AWSALB
+  domain: ap.blueconic.net
+  path: /
+  value: >-
+    yvRZ4tkVdHPdb7BPD4lsKyVJWttLpzeszvUt42s+g55rf+5AT72Mj9Wqy8mPgvEHJRXFNoQfkvOuzhDnEOqybCpkAaYy0y/oQQ5n/DUauDZhLw5Xo3vGeYLAsS11
+  expires: 2025-08-27T14:01:36.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ap.blueconic.net/DG/DEFAULT/cs?bcsessionid=022e3bfa-5952-47d5-968d-550f3d4e8582&&callback=bc_json531
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ap.blueconic.net/DG/DEFAULT/cs?bcsessionid=022e3bfa-5952-47d5-968d-550f3d4e8582&&callback=bc_json531
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: AWSALBCORS
+  domain: ap.blueconic.net
+  path: /
+  value: >-
+    yvRZ4tkVdHPdb7BPD4lsKyVJWttLpzeszvUt42s+g55rf+5AT72Mj9Wqy8mPgvEHJRXFNoQfkvOuzhDnEOqybCpkAaYy0y/oQQ5n/DUauDZhLw5Xo3vGeYLAsS11
+  expires: 2025-08-27T14:01:36.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ap.blueconic.net/DG/DEFAULT/cs?bcsessionid=022e3bfa-5952-47d5-968d-550f3d4e8582&&callback=bc_json531
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ap.blueconic.net/DG/DEFAULT/cs?bcsessionid=022e3bfa-5952-47d5-968d-550f3d4e8582&&callback=bc_json531
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: __cf_bm
+  domain: onesignal.com
+  path: /
+  value: >-
+    lC5KZF13vPxddtCK3CQCDnFjmP1nXLpHIE5sipgl_tk-1755698495-1.0.1.1-6fNlCCeuTARPuvX0MapdZAAvHrIdh.XUO1qMSweXXIRzoAw1.4WaQkMfyMdXUWlDVd0HYj7dUW0adfPOvBX4hJx_8g9Ug.p6ZeQDIwP.TMI
+  expires: 2025-08-20T14:31:35.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://api.onesignal.com/sync/0c528696-c296-41ee-924b-10d2f3b7a1af/web?callback=__jp0
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://api.onesignal.com/sync/0c528696-c296-41ee-924b-10d2f3b7a1af/web?callback=__jp0
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  expiresDays: 0.02
+  session: false
+  firstPartyStorage: false
+- name: BCTempID
+  domain: apcdp.apnews.com
+  path: /DG/DEFAULT
+  value: 022e3bfa-5952-47d5-968d-550f3d4e8582
+  expires: 2025-08-20T14:11:36.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://apcdp.apnews.com/DG/DEFAULT/rest/rpc/529/LB-Zone-1?referer=https%3A%2F%2Fapnews.com%2Fvideo%2Fhurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2&bcsessionid=&bctempid=022e3bfa-5952-47d5-968d-550f3d4e8582&overruleReferrer=&time=2025-08-20T15%3A01%3A36%2B01%3A00&ts=1755698496820
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://apcdp.apnews.com/DG/DEFAULT/rest/rpc/529/LB-Zone-1?referer=https%3A%2F%2Fapnews.com%2Fvideo%2Fhurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2&bcsessionid=&bctempid=022e3bfa-5952-47d5-968d-550f3d4e8582&overruleReferrer=&time=2025-08-20T15%3A01%3A36%2B01%3A00&ts=1755698496820
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: BCTempID
+  domain: apnews.com
+  path: /
+  value: 022e3bfa-5952-47d5-968d-550f3d4e8582
+  expires: 2025-08-20T14:11:36.000Z
+  log:
+    stack:
+      - columnNumber: 103
+        lineNumber: 127
+        fileName: https://apcdp.apnews.com/script.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://apcdp.apnews.com/script.js:127:103)'
+      - columnNumber: 390
+        lineNumber: 124
+        fileName: https://apcdp.apnews.com/script.js
+        functionName: Object.setBcId
+        source: '    at Object.setBcId (https://apcdp.apnews.com/script.js:124:390)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: BCSessionID
+  value: 022e3bfa-5952-47d5-968d-550f3d4e8582
+  domain: apcdp.apnews.com
+  path: /DG/DEFAULT
+  expires: 1790258496.963443
+  size: 47
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:01:36.963Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: >-
+          https://apcdp.apnews.com/DG/DEFAULT/rest/rpc/529/LB-Zone-1?referer=https%3A%2F%2Fapnews.com%2Fvideo%2Fhurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2&bcsessionid=&bctempid=022e3bfa-5952-47d5-968d-550f3d4e8582&overruleReferrer=&time=2025-08-20T15%3A01%3A36%2B01%3A00&ts=1755698496820
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://apcdp.apnews.com/DG/DEFAULT/rest/rpc/529/LB-Zone-1?referer=https%3A%2F%2Fapnews.com%2Fvideo%2Fhurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2&bcsessionid=&bctempid=022e3bfa-5952-47d5-968d-550f3d4e8582&overruleReferrer=&time=2025-08-20T15%3A01%3A36%2B01%3A00&ts=1755698496820
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  firstPartyStorage: false
+- name: blaize_tracking_id
+  value: 531dea80-ee73-435d-b30d-c8d12d162146
+  domain: apnews.com
+  path: /
+  expires: 1790258496.88369
+  size: 54
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:01:36.883Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: https://apnews.com/zephr/feature-decisions
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://apnews.com/zephr/feature-decisions
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  firstPartyStorage: false
+- name: _awl
+  value: >-
+    2.1755698496.5-780c87b158c8a8482052912400c1601d-6763652d6575726f70652d7765737431-0
+  domain: apnews.com
+  path: /
+  expires: 1789826497.326
+  size: 86
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:01:37.326Z
+  expiresDays: 395
+  firstPartyStorage: false
+- name: _vfa
+  value: >-
+    apnews%2Ecom.00000000-0000-4000-8000-3caf4df03307.4167369b-3a34-467a-9d88-d9044a769b0c.1755698496.1755698496.1755698496.1
+  domain: apnews.com
+  path: /
+  expires: 1787234503.884268
+  size: 125
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:01:43.884Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 335157
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: a
+        source: '    at a (https://cdn.viafoura.net/vf-v2.js:3:335157)'
+      - columnNumber: 231324
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: E.write
+        source: '    at E.write (https://cdn.viafoura.net/vf-v2.js:3:231324)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  firstPartyStorage: false
+- name: OptanonConsent
+  value: >-
+    isGpcEnabled=0&datestamp=Wed+Aug+20+2025+15%3A01%3A38+GMT%2B0100+(British+Summer+Time)&version=202504.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=1c01e8ab-ae0f-4710-bf6a-bc5c1f867768&interactionCount=0&isAnonUser=1&landingPath=https%3A%2F%2Fapnews.com%2Fvideo%2Fhurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2&groups=1%3A1%2C2%3A0%2C3%3A0%2C4%3A0%2C8%3A0%2CV2STACK42%3A0&genVendors=V3%3A0%2CV6%3A1%2CV5%3A0%2C
+  domain: apnews.com
+  path: /
+  expires: 1787234498
+  size: 496
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:01:38.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 36966
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202504.1.0/otBannerSdk.js
+        functionName: Dt.setCookie
+        source: '    at Dt.setCookie (https://cdn.cookielaw.org/scripttemplates/202504.1.0/otBannerSdk.js:7:36966)'
+      - columnNumber: 34887
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202504.1.0/otBannerSdk.js
+        functionName: Dt.writeCookieParam
+        source: '    at Dt.writeCookieParam (https://cdn.cookielaw.org/scripttemplates/202504.1.0/otBannerSdk.js:7:34887)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  firstPartyStorage: false
+- name: _pubcid
+  value: 7b8e80b5-7d8d-4007-b011-bde0c4283c1b
+  domain: apnews.com
+  path: /
+  expires: 1771250497
+  size: 43
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T14:01:37.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  firstPartyStorage: false
+- name: _pubcid_cst
+  value: zix7LPQsHA%3D%3D
+  domain: apnews.com
+  path: /
+  expires: 1771250497
+  size: 27
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T14:01:37.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  firstPartyStorage: false
+- name: blaize_session
+  value: 9e5fc9f0-02f2-49c6-9009-a92993895613
+  domain: apnews.com
+  path: /
+  expires: 1767794496.883655
+  size: 50
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-01-07T14:01:36.883Z
+  expiresDays: 140
+  log:
+    stack:
+      - fileName: https://apnews.com/zephr/feature-decisions
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://apnews.com/zephr/feature-decisions
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  firstPartyStorage: false
+- name: pbjs-unifiedid
+  value: >-
+    %7B%22TDID_LOOKUP%22%3A%22FALSE%22%2C%22TDID_CREATED_AT%22%3A%222025-08-20T14%3A01%3A37%22%7D
+  domain: apnews.com
+  path: /
+  expires: 1760882498
+  size: 107
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T14:01:38.000Z
+  expiresDays: 60
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  firstPartyStorage: false
+- name: pbjs-unifiedid_cst
+  value: zix7LPQsHA%3D%3D
+  domain: apnews.com
+  path: /
+  expires: 1760882498
+  size: 34
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T14:01:38.000Z
+  expiresDays: 60
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  firstPartyStorage: false
+- name: _pbjs_userid_consent_data
+  value: '3524755945110770'
+  domain: apnews.com
+  path: /
+  expires: 1758290496
+  size: 41
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T14:01:36.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 89418
+        lineNumber: 1
+        fileName: https://ssl.p.jwpcdn.com/player/v/8.38.3/bidding.js
+        source: '    at https://ssl.p.jwpcdn.com/player/v/8.38.3/bidding.js:1:89418'
+      - columnNumber: 88881
+        lineNumber: 1
+        fileName: https://ssl.p.jwpcdn.com/player/v/8.38.3/bidding.js
+        functionName: h
+        source: '    at h (https://ssl.p.jwpcdn.com/player/v/8.38.3/bidding.js:1:88881)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  firstPartyStorage: false
+- name: AWSALBCORS
+  value: >-
+    BHS3fwJrOnkyiOtn0nqvyScD2DbJJ2yOEm/rpyGQi3UuasQ/JrgFf0cOTKZfdqHfJm7JhgSAqF450b18yBDNmf5MH2u2/vUtyKNBiicFcOzR87+Es582Wn69ZIHW
+  domain: apcdp.apnews.com
+  path: /
+  expires: 1756303303.382571
+  size: 134
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T14:01:43.382Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: >-
+          https://apcdp.apnews.com/DG/DEFAULT/rest/rpc/529?referer=https%3A%2F%2Fapnews.com%2Fvideo%2Fhurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2&bcsessionid=022e3bfa-5952-47d5-968d-550f3d4e8582&bctempid=&overruleReferrer=&time=2025-08-20T15%3A01%3A43%2B01%3A00&ts=1755698503148
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://apcdp.apnews.com/DG/DEFAULT/rest/rpc/529?referer=https%3A%2F%2Fapnews.com%2Fvideo%2Fhurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2&bcsessionid=022e3bfa-5952-47d5-968d-550f3d4e8582&bctempid=&overruleReferrer=&time=2025-08-20T15%3A01%3A43%2B01%3A00&ts=1755698503148
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  firstPartyStorage: false
+- name: AWSALB
+  value: >-
+    BHS3fwJrOnkyiOtn0nqvyScD2DbJJ2yOEm/rpyGQi3UuasQ/JrgFf0cOTKZfdqHfJm7JhgSAqF450b18yBDNmf5MH2u2/vUtyKNBiicFcOzR87+Es582Wn69ZIHW
+  domain: apcdp.apnews.com
+  path: /
+  expires: 1756303303.382248
+  size: 130
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T14:01:43.382Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: >-
+          https://apcdp.apnews.com/DG/DEFAULT/rest/rpc/529?referer=https%3A%2F%2Fapnews.com%2Fvideo%2Fhurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2&bcsessionid=022e3bfa-5952-47d5-968d-550f3d4e8582&bctempid=&overruleReferrer=&time=2025-08-20T15%3A01%3A43%2B01%3A00&ts=1755698503148
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://apcdp.apnews.com/DG/DEFAULT/rest/rpc/529?referer=https%3A%2F%2Fapnews.com%2Fvideo%2Fhurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2&bcsessionid=022e3bfa-5952-47d5-968d-550f3d4e8582&bctempid=&overruleReferrer=&time=2025-08-20T15%3A01%3A43%2B01%3A00&ts=1755698503148
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  firstPartyStorage: false
+- name: AWSALBCORS
+  value: >-
+    nQpuSoE9U6Y2dOz6A1vyT+7aHQuO1O3lAs7TGui7zKSdMrpf9YQtNd6O3gmlW8MxqWqkMYZ9H3EFspe7MOtN0kvWpICUPaMn8LA7s7ZHo8Aa9+gI48QMvT6DNUNy
+  domain: apnews.com
+  path: /
+  expires: 1756303296.883615
+  size: 134
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T14:01:36.883Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: https://apnews.com/zephr/feature-decisions
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://apnews.com/zephr/feature-decisions
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  firstPartyStorage: false
+- name: AWSALB
+  value: >-
+    nQpuSoE9U6Y2dOz6A1vyT+7aHQuO1O3lAs7TGui7zKSdMrpf9YQtNd6O3gmlW8MxqWqkMYZ9H3EFspe7MOtN0kvWpICUPaMn8LA7s7ZHo8Aa9+gI48QMvT6DNUNy
+  domain: apnews.com
+  path: /
+  expires: 1756303296.883481
+  size: 130
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T14:01:36.883Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: https://apnews.com/zephr/feature-decisions
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://apnews.com/zephr/feature-decisions
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  firstPartyStorage: false
+- name: _vfb
+  value: apnews%2Ecom.00000000-0000-4000-8000-3caf4df03307.4.10.1755698496....
+  domain: apnews.com
+  path: /
+  expires: 1755700303.881308
+  size: 73
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:31:43.881Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 335157
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: a
+        source: '    at a (https://cdn.viafoura.net/vf-v2.js:3:335157)'
+      - columnNumber: 231324
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: E.write
+        source: '    at E.write (https://cdn.viafoura.net/vf-v2.js:3:231324)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  firstPartyStorage: false
+- name: __cf_bm
+  value: >-
+    5Ws3bs6zMdP0iiC3vCEIL7dYKvwv012cLfNAGon1qZA-1755698494-1.0.1.1-cNa6gGR4EoEDJcd3pNyIOOL.mn6aOqpdA9.GBpKEF1ytkJX.1ILosOj1Ry8.5kWMhNm5Gt2KBKMY4mf6lLPV8Dtq.JGIfn25Und7mFGLW5uVHHz3TWpbT0X3_2Y_m5xz
+  domain: apnews.com
+  path: /
+  expires: 1755700295.260716
+  size: 198
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:31:35.260Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - fileName: >-
+          https://assets.apnews.com/resource/00000188-2a81-d28a-a1fd-7bfb6ccb0000/assets/fonts/APCustomFont/APW05-Bold.3be6a0cf2309813e292bcbf849d6fa97.woff2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://assets.apnews.com/resource/00000188-2a81-d28a-a1fd-7bfb6ccb0000/assets/fonts/APCustomFont/APW05-Bold.3be6a0cf2309813e292bcbf849d6fa97.woff2
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  firstPartyStorage: false
+- name: _vfz
+  value: >-
+    apnews%2Ecom.00000000-0000-4000-8000-3caf4df03307.1755698496.1.medium=direct|source=|sharer_uuid=|terms=
+  domain: apnews.com
+  path: /
+  expires: 1755698863.882519
+  size: 108
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:07:43.882Z
+  expiresDays: 0
+  firstPartyStorage: false
+- name: _vfz
+  value: >-
+    apnews%2Ecom.00000000-0000-4000-8000-3caf4df03307.1755698496.1.medium=direct|source=|sharer_uuid=|terms=
+  domain: apnews.com
+  path: /
+  expires: 1755698857.187466
+  size: 108
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:07:37.187Z
+  expiresDays: 0
+  log:
+    stack:
+      - columnNumber: 335157
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: a
+        source: '    at a (https://cdn.viafoura.net/vf-v2.js:3:335157)'
+      - columnNumber: 231324
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: E.write
+        source: '    at E.write (https://cdn.viafoura.net/vf-v2.js:3:231324)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  firstPartyStorage: false
+- name: BCSessionID
+  value: 022e3bfa-5952-47d5-968d-550f3d4e8582
+  domain: apnews.com
+  path: /
+  expires: -1
+  size: 47
+  httpOnly: false
+  secure: true
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 103
+        lineNumber: 127
+        fileName: https://apcdp.apnews.com/script.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://apcdp.apnews.com/script.js:127:103)'
+      - columnNumber: 293
+        lineNumber: 124
+        fileName: https://apcdp.apnews.com/script.js
+        functionName: Object.setBcId
+        source: '    at Object.setBcId (https://apcdp.apnews.com/script.js:124:293)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  firstPartyStorage: false
+- name: _vf_rd_test_1755698497174
+  domain: com
+  path: /
+  value: _test_1755698497174
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 25746
+        lineNumber: 1
+        fileName: https://cdn.viafoura.net/entry/index.js
+        functionName: he
+        source: '    at he (https://cdn.viafoura.net/entry/index.js:1:25746)'
+      - columnNumber: 25547
+        lineNumber: 1
+        fileName: https://cdn.viafoura.net/entry/index.js
+        source: '    at https://cdn.viafoura.net/entry/index.js:1:25547'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  session: true
+  firstPartyStorage: false
+- name: ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/
+  domain: apnews.com
+  path: /video
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 6978
+        lineNumber: 2
+        fileName: >-
+          https://assets.bounceexchange.com/assets/smart-tag/versioned/cjs_min_c84323e2726f3e99b307ab7740c6434b.js
+        source: '    at https://assets.bounceexchange.com/assets/smart-tag/versioned/cjs_min_c84323e2726f3e99b307ab7740c6434b.js:2:6978'
+      - columnNumber: 7155
+        lineNumber: 2
+        fileName: >-
+          https://assets.bounceexchange.com/assets/smart-tag/versioned/cjs_min_c84323e2726f3e99b307ab7740c6434b.js
+        functionName: '166'
+        source: '    at 166 (https://assets.bounceexchange.com/assets/smart-tag/versioned/cjs_min_c84323e2726f3e99b307ab7740c6434b.js:2:7155)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  session: true
+  firstPartyStorage: false
+- name: _gd1755698497806_sharedId
+  domain: apnews.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  session: true
+  firstPartyStorage: false
+- name: _gd1755698497806_sharedId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  session: true
+  firstPartyStorage: false
+- name: _gd1755698497837_sharedId
+  domain: apnews.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  session: true
+  firstPartyStorage: false
+- name: _gd1755698497837_sharedId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  session: true
+  firstPartyStorage: false
+- name: HAPLB8G
+  domain: go.sonobi.com
+  path: /
+  value: s85196|aKXVR
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://sync.go.sonobi.com/us.gif?loc=https%3A%2F%2Fvpb-server.jwplayer.com%2Fsetuid%3Fbidder%3Dsonobi%26gdpr%3D%26gdpr_consent%3D%26f%3Di%26uid%3D%5BUID%5D
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sync.go.sonobi.com/us.gif?loc=https%3A%2F%2Fvpb-server.jwplayer.com%2Fsetuid%3Fbidder%3Dsonobi%26gdpr%3D%26gdpr_consent%3D%26f%3Di%26uid%3D%5BUID%5D
+    type: Cookie.HTTP
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  session: true
+  firstPartyStorage: false
+- name: _vf_rd_test_1755698503694
+  domain: com
+  path: /
+  value: _test_1755698503694
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 335157
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: a
+        source: '    at a (https://cdn.viafoura.net/vf-v2.js:3:335157)'
+      - columnNumber: 334870
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        source: '    at https://cdn.viafoura.net/vf-v2.js:3:334870'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  session: true
+  firstPartyStorage: false
+- name: _vf_rd_test_1755698503699
+  domain: com
+  path: /
+  value: _test_1755698503699
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 335157
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: a
+        source: '    at a (https://cdn.viafoura.net/vf-v2.js:3:335157)'
+      - columnNumber: 334870
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        source: '    at https://cdn.viafoura.net/vf-v2.js:3:334870'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  session: true
+  firstPartyStorage: false
+- name: _vf_rd_test_1755698503879
+  domain: com
+  path: /
+  value: _test_1755698503879
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 335157
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: a
+        source: '    at a (https://cdn.viafoura.net/vf-v2.js:3:335157)'
+      - columnNumber: 334870
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        source: '    at https://cdn.viafoura.net/vf-v2.js:3:334870'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  session: true
+  firstPartyStorage: false
+- name: _vf_rd_test_1755698503883
+  domain: com
+  path: /
+  value: _test_1755698503883
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 335157
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: a
+        source: '    at a (https://cdn.viafoura.net/vf-v2.js:3:335157)'
+      - columnNumber: 334870
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        source: '    at https://cdn.viafoura.net/vf-v2.js:3:334870'
+    type: Cookie.JS
+    location: >-
+      https://apnews.com/video/hurricane-erin-weakens-to-category-3-as-forecasters-wait-for-northward-turn-f00dbf7351dd4cf2a18ddcab1c5421c2
+  session: true
+  firstPartyStorage: false

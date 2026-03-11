@@ -1,0 +1,473 @@
+- url: https://www.googletagmanager.com/gtag/js?id=UA-2557762-1
+  query:
+    id: UA-2557762-1
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:27:08 GMT
+  stack:
+    - fileName: >-
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+      source: >-
+        requested from
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 2
+- url: https://static.criteo.net/js/ld/publishertag.js?ver=68
+  query:
+    ver: 68
+  filter: '||criteo.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:27:08 GMT
+  stack:
+    - fileName: >-
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+      source: >-
+        requested from
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+        and matched with easyprivacy.txt filter ||criteo.net^$third-party
+  occurrances: 1
+- url: https://stats.wp.com/e-202534.js
+  query: null
+  filter: '||stats.wp.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:27:08 GMT
+  stack:
+    - fileName: >-
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+      source: >-
+        requested from
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+        and matched with easyprivacy.txt filter ||stats.wp.com^
+  occurrances: 1
+- url: https://www.google-analytics.com/analytics.js
+  query: null
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:27:09 GMT
+  stack:
+    - fileName: >-
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+      source: >-
+        requested from
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+        and matched with easyprivacy.txt filter
+        ||google-analytics.com^$third-party
+  occurrances: 1
+- url: https://fundingchoicesmessages.google.com/i/1055211?ers=3
+  query:
+    ers: 3
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:27:09 GMT
+  stack:
+    - fileName: >-
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+      source: >-
+        requested from
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: https://ap.lijit.com/rtb/bid?src=prebid_prebid_9.44.1
+  query:
+    src: prebid_prebid_9.44.1
+  filter: /ap.lijit.com/*
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:27:09 GMT
+  stack:
+    - fileName: >-
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+      source: >-
+        requested from
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+        and matched with easyprivacy.txt filter /ap.lijit.com/*
+  occurrances: 1
+- url: >-
+    https://grid-bidder.criteo.com/openrtb_2_5/pbjs/auction/request?profileId=207&av=37&wv=9.44.1&cb=62099320514&lsavail=1&networkId=7533
+  query:
+    profileId: 207
+    av: 37
+    wv: 9.44.1
+    cb: 62099320514
+    lsavail: 1
+    networkId: 7533
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:27:09 GMT
+  stack:
+    - fileName: >-
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+      source: >-
+        requested from
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+        and matched with easyprivacy.txt filter ||criteo.com^$third-party
+  occurrances: 1
+- url: >-
+    https://metrics.brightcove.com/v2/tracker?domain=videocloud&platform=video-js&session=ba7704d2e56e04749d308d83&account=4368278029001&destination=https%3A%2F%2Fwsvn.com%2Fentertainment%2Fbite-with-belkys%2Fone-pot-penne-ragu-belkys%2F&platform_version=6.67.7&player=players.brightcove.com%2F4368278029001%2FHyZhqV2ePb_default&player_name=Default%20Player%202017&source=&event=player_init&time=1755689229915&autoplay=false&seq=0
+  query:
+    domain: videocloud
+    platform: video-js
+    session: ba7704d2e56e04749d308d83
+    account: 4368278029001
+    destination: https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+    platform_version: 6.67.7
+    player: players.brightcove.com/4368278029001/HyZhqV2ePb_default
+    player_name: Default Player 2017
+    source: ''
+    event: player_init
+    time: 1755689229915
+    autoplay: false
+    seq: 0
+  filter: '||metrics.brightcove.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:27:09 GMT
+  stack:
+    - fileName: >-
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+      source: >-
+        requested from
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+        and matched with easyprivacy.txt filter ||metrics.brightcove.com^
+  occurrances: 5
+- url: >-
+    https://pixel.wp.com/g.gif?v=ext&blog=174089892&post=1599683&tz=-4&srv=wsvn.com&hp=vip&j=1%3A14.9.1&host=wsvn.com&ref=&fcp=1472&rand=0.7476922554881051
+  query:
+    v: ext
+    blog: 174089892
+    post: 1599683
+    tz: -4
+    srv: wsvn.com
+    hp: vip
+    j: 1:14.9.1
+    host: wsvn.com
+    ref: ''
+    fcp: 1472
+    rand: 0.7476922554881051
+  filter: '||pixel.wp.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:27:10 GMT
+  stack:
+    - fileName: >-
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+      source: >-
+        requested from
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+        and matched with easyprivacy.txt filter ||pixel.wp.com^
+  occurrances: 1
+- url: >-
+    https://gum.criteo.com/syncframe?origin=publishertag&topUrl=wsvn.com#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22wsvn.com%22,%22topUrl%22:%22wsvn.com%22,%22version%22:162,%22origin%22:%22publishertag%22,%22requestId%22:%220.7631290088794347%22}
+  query:
+    origin: publishertag
+    topUrl: wsvn.com
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:27:10 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||criteo.com^$third-party
+  occurrances: 1
+- url: >-
+    https://region1.analytics.google.com/g/collect?v=2&tid=G-Q87N8M5L0T&gtm=45je58i1v9118203146za200&_p=1755689228752&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948811~104948813~105102050&cid=738913592.1755689231&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=&_eu=AAAI&_s=1&sid=1755689230&sct=1&seg=0&dl=https%3A%2F%2Fwsvn.com%2Fentertainment%2Fbite-with-belkys%2Fone-pot-penne-ragu-belkys%2F&dt=One%20Pot%20Penne%20Ragu%20%2F%20Belkys%20-%20WSVN%207News%20%7C%20Miami%20News%2C%20Weather%2C%20Sports%20%7C%20Fort%20Lauderdale&en=page_view&_fv=1&_ss=1&tfd=2426
+  query:
+    v: 2
+    tid: G-Q87N8M5L0T
+    gtm: 45je58i1v9118203146za200
+    _p: 1755689228752
+    _gaz: 1
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    dma: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948811~104948813~105102050
+    cid: 738913592.1755689
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: ''
+    _eu: AAAI
+    _s: 1
+    sid: 1755689230
+    sct: 1
+    seg: 0
+    dl: https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+    dt: >-
+      One Pot Penne Ragu / Belkys - WSVN 7News | Miami News, Weather, Sports |
+      Fort Lauderdale
+    en: page_view
+    _fv: 1
+    _ss: 1
+    tfd: 2426
+  filter: '||analytics.google.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:27:10 GMT
+  stack:
+    - fileName: >-
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+      source: >-
+        requested from
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+        and matched with easyprivacy.txt filter
+        ||analytics.google.com^$third-party
+  occurrances: 1
+- url: >-
+    https://stats.g.doubleclick.net/g/collect?v=2&tid=G-Q87N8M5L0T&cid=738913592.1755689231&gtm=45je58i1v9118203146za200&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948811~104948813~105102050
+  query:
+    v: 2
+    tid: G-Q87N8M5L0T
+    cid: 738913592.1755689
+    gtm: 45je58i1v9118203146za200
+    aip: 1
+    dma: 0
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    frm: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948811~104948813~105102050
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:27:10 GMT
+  stack:
+    - fileName: >-
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+      source: >-
+        requested from
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://fundingchoicesmessages.google.com/el/AGSKWxWxrZ7oygbo8BIUVgGXQXYYQP1Cto_NuRcVm4EX4OL5pWe_X7QEpk_glCsimO5AS6ykPSR5phBZEGfKCtS6C-2HJN5game4CHQmqjL70LQYfcxtDxRcuzRwQ9bxpjVb2ZiRd_aTxg==
+  query: null
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:27:11 GMT
+  stack:
+    - fileName: >-
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+      source: >-
+        requested from
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 3
+- url: >-
+    https://fundingchoicesmessages.google.com/f/AGSKWxXDmQ5Y13r_zw9CTncaSoA9--f6XJbB0Q3ZB4ny5HOxURrbtMAGOh9AxQJ0kVpp5HZ7CA14KBSAusvoQn1YMVL1wUfeOe--CgVvGhIIFmqVyxFHZvzH7vML7ExgomRrluuqNtdoyQ==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1Njg5MjMxLDE0NjAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly93c3ZuLmNvbS9lbnRlcnRhaW5tZW50L2JpdGUtd2l0aC1iZWxreXMvb25lLXBvdC1wZW5uZS1yYWd1LWJlbGt5cy8iLG51bGwsW1s4LCJyZy1UVVJPOERidyJdLFs5LCJlbi1HQiJdLFsxOSwiMSJdLFsyNCwiIl0sWzI5LCJmYWxzZSJdXV0
+  query:
+    fccs: >-
+      W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1Njg5MjMxLDE0NjAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly93c3ZuLmNvbS9lbnRlcnRhaW5tZW50L2JpdGUtd2l0aC1iZWxreXMvb25lLXBvdC1wZW5uZS1yYWd1LWJlbGt5cy8iLG51bGwsW1s4LCJyZy1UVVJPOERidyJdLFs5LCJlbi1HQiJdLFsxOSwiMSJdLFsyNCwiIl0sWzI5LCJmYWxzZSJdXV0
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:27:11 GMT
+  stack:
+    - fileName: >-
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+      source: >-
+        requested from
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: >-
+    https://jadserve.postrelease.com/trk.gif?ntv_at=394&ntv_usid=6178937&ntv_pl=1111907
+  query:
+    ntv_at: 394
+    ntv_usid: 6178937
+    ntv_pl: 1111907
+  filter: /trk.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:27:11 GMT
+  stack:
+    - fileName: >-
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+      source: >-
+        requested from
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+        and matched with easyprivacy.txt filter /trk.gif?
+  occurrances: 4
+- url: >-
+    https://gum.criteo.com/sid/json?origin=prebid&topUrl=https%3A%2F%2Fwsvn.com%2F&domain=wsvn.com&bundle=ylbhCF8lMkJDbWNmNWJaRzU0SyUyRmRSQWFWJTJCeERBOWFSUkZNNFFZcmVjbkJ1MlZhdmgwZ3VERkJ4aGZUNTg3bUolMkZqJTJCS3VQcjRtMlMlMkI5Vk9pJTJCYllPYVg3JTJGcndsOHdCNURyR1cyZDNpUDBGQWlQdWR2MXdNelRQSXRFek8xM1pPanhENCUyRmpaZw&cw=1&pbt=1&lsw=1
+  query:
+    origin: prebid
+    topUrl: https://wsvn.com/
+    domain: wsvn.com
+    bundle: >-
+      ylbhCF8lMkJDbWNmNWJaRzU0SyUyRmRSQWFWJTJCeERBOWFSUkZNNFFZcmVjbkJ1MlZhdmgwZ3VERkJ4aGZUNTg3bUolMkZqJTJCS3VQcjRtMlMlMkI5Vk9pJTJCYllPYVg3JTJGcndsOHdCNURyR1cyZDNpUDBGQWlQdWR2MXdNelRQSXRFek8xM1pPanhENCUyRmpaZw
+    cw: 1
+    pbt: 1
+    lsw: 1
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:27:12 GMT
+  stack:
+    - fileName: >-
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+      source: >-
+        requested from
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+        and matched with easyprivacy.txt filter ||criteo.com^$third-party
+  occurrances: 1
+- url: https://id5-sync.com/api/config/prebid
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:27:12 GMT
+  stack:
+    - fileName: >-
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+      source: >-
+        requested from
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+        and matched with easyprivacy.txt filter ||id5-sync.com^
+  occurrances: 1
+- url: https://cdn.id5-sync.com/api/1.0/id5PrebidModule.js
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:27:12 GMT
+  stack:
+    - fileName: >-
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+      source: >-
+        requested from
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+        and matched with easyprivacy.txt filter ||id5-sync.com^
+  occurrances: 1
+- url: https://id.crwdcntrl.net/id?c=17207
+  query:
+    c: 17207
+  filter: '||crwdcntrl.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:27:12 GMT
+  stack:
+    - fileName: >-
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+      source: >-
+        requested from
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+        and matched with easyprivacy.txt filter ||crwdcntrl.net^
+  occurrances: 1
+- url: https://match.adsrvr.org/track/rid?ttd_pid=pubmatic&fmt=json
+  query:
+    ttd_pid: pubmatic
+    fmt: json
+  filter: '||adsrvr.org^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:27:12 GMT
+  stack:
+    - fileName: >-
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+      source: >-
+        requested from
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+        and matched with easyprivacy.txt filter ||adsrvr.org^$third-party
+  occurrances: 1
+- url: https://id5-sync.com/bounce
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:27:12 GMT
+  stack:
+    - fileName: >-
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+      source: >-
+        requested from
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+        and matched with easyprivacy.txt filter ||id5-sync.com^
+  occurrances: 1
+- url: https://lbs.eu-1-id5-sync.com/lbs/v1
+  query: null
+  filter: '||eu-1-id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:27:12 GMT
+  stack:
+    - fileName: >-
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+      source: >-
+        requested from
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+        and matched with easyprivacy.txt filter ||eu-1-id5-sync.com^
+  occurrances: 1
+- url: https://lb.eu-1-id5-sync.com/lb/v1
+  query: null
+  filter: '||eu-1-id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:27:12 GMT
+  stack:
+    - fileName: >-
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+      source: >-
+        requested from
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+        and matched with easyprivacy.txt filter ||eu-1-id5-sync.com^
+  occurrances: 1
+- url: https://eventer-player.bqstreamer.com/tr
+  query: null
+  filter: '||bqstreamer.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:27:13 GMT
+  stack:
+    - source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||bqstreamer.com^
+  occurrances: 1
+- url: https://ssp-sync.criteo.com/user-sync/redirect?profile=207&gpp=
+  query:
+    profile: 207
+    gpp: ''
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:27:13 GMT
+  stack:
+    - fileName: >-
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+      source: >-
+        requested from
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+        and matched with easyprivacy.txt filter ||criteo.com^$third-party
+  occurrances: 1
+- url: >-
+    https://dis.criteo.com/dis/usersync.aspx?r=73&p=207&dis=0&url=https%3a%2f%2fssp-sync.criteo.com%2fuser-sync%2fredirect%3fuid%3d%40%40CRITEO_USERID%40%40%26dised%3dtrue%26gdpr%3d%26gdprapplies%3dFalse%26ccpa%3d%26gpp%3d%26gpp_sid%3d%26profile%3d207%26redir%3d&gdpr=&gdpr_consent=&gpp=&gpp_sid=
+  query:
+    r: 73
+    p: 207
+    dis: 0
+    url: >-
+      https://ssp-sync.criteo.com/user-sync/redirect?uid=@@CRITEO_USERID@@&dised=true&gdpr=&gdprapplies=False&ccpa=&gpp=&gpp_sid=&profile=207&redir=
+    gdpr: ''
+    gdpr_consent: ''
+    gpp: ''
+    gpp_sid: ''
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:27:13 GMT
+  stack:
+    - fileName: >-
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+      source: >-
+        requested from
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+        and matched with easyprivacy.txt filter ||criteo.com^$third-party
+  occurrances: 1
+- url: https://id5-sync.com/gm/v3
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:27:13 GMT
+  stack:
+    - fileName: >-
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+      source: >-
+        requested from
+        https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+        and matched with easyprivacy.txt filter ||id5-sync.com^
+  occurrances: 1

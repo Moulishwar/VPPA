@@ -1,0 +1,50 @@
+{"level":"info","message":"No proxy configuration found.","timestamp":"2025-08-20T15:19:40.582Z"}
+{"level":"info","message":"Chromium called  with following options: ","timestamp":"2025-08-20T15:19:40.584Z"}
+{"level":"info","message":"Done: Creating puppeteer chrome session","timestamp":"2025-08-20T15:19:41.416Z"}
+{"level":"info","message":"Run testHttps","timestamp":"2025-08-20T15:19:41.417Z"}
+{"level":"error","message":"testHttps: MaxRedirectsError: Redirected 10 times. Aborting.","timestamp":"2025-08-20T15:19:57.891Z"}
+{"error":{"code":"ERR_TOO_MANY_REDIRECTS","name":"MaxRedirectsError","options":{"agent":{},"allowGetBody":false,"cacheOptions":{},"context":{},"decompress":true,"enableUnixSockets":false,"followRedirect":true,"headers":{"accept-encoding":"gzip, deflate, br","user-agent":"got (https://github.com/sindresorhus/got)"},"hooks":{"afterResponse":[],"beforeError":[],"beforeRedirect":[],"beforeRequest":[],"beforeRetry":[],"init":[]},"http2":false,"https":{"rejectUnauthorized":false},"ignoreInvalidCookies":false,"isStream":false,"maxRedirects":10,"method":"GET","methodRewriting":false,"pagination":{"backoff":0,"countLimit":null,"requestLimit":10000,"stackAllItems":false},"password":"","prefixUrl":"","resolveBodyOnly":false,"responseType":"text","retry":{"backoffLimit":null,"errorCodes":["ETIMEDOUT","ECONNRESET","EADDRINUSE","ECONNREFUSED","EPIPE","ENOTFOUND","ENETUNREACH","EAI_AGAIN"],"limit":2,"methods":["GET","PUT","HEAD","DELETE","OPTIONS","TRACE"],"noise":100,"statusCodes":[408,413,429,500,502,503,504,521,522,524]},"setHost":true,"throwHttpErrors":true,"timeout":{},"url":"https://rumble.com/v6xd2kq-sen.-mark-finchem-discusses-actblue-mortgage-fraud-probe-on-stinchfield-ton.html?e9s=src_v1_cvp","username":""},"timings":{"connect":1755703196443,"end":1755703197890,"lookup":1755703196443,"phases":{"dns":0,"download":2,"firstByte":1445,"request":0,"tcp":0,"tls":0,"total":1447,"wait":0},"response":1755703197888,"secureConnect":1755703196443,"socket":1755703196443,"start":1755703196443,"upload":1755703196443}},"level":"error","message":"testHttps:","timestamp":"2025-08-20T15:19:57.892Z"}
+{"level":"info","message":"Done: Testing connection using testHttps and testSSL","timestamp":"2025-08-20T15:19:57.892Z"}
+{"level":"info","message":"browsing now to https://rumble.com/v6xd2kq-sen.-mark-finchem-discusses-actblue-mortgage-fraud-probe-on-stinchfield-ton.html?e9s=src_v1_cvp","timestamp":"2025-08-20T15:19:57.892Z","type":"Browser"}
+{"level":"info","message":"LocalStorage filled with key(s) volume for origin https://rumble.com.","timestamp":"2025-08-20T15:20:00.951Z"}
+{"level":"info","message":"LocalStorage filled with key(s) mute for origin https://rumble.com.","timestamp":"2025-08-20T15:20:00.953Z"}
+{"level":"info","message":"LocalStorage filled with key(s) p_rwt_t for origin https://rumble.com.","timestamp":"2025-08-20T15:20:00.955Z"}
+{"level":"info","message":"LocalStorage filled with key(s) p_rwt_v for origin https://rumble.com.","timestamp":"2025-08-20T15:20:00.956Z"}
+{"level":"info","message":"LocalStorage filled with key(s) p_rwt_t for origin https://rumble.com.","timestamp":"2025-08-20T15:20:01.381Z"}
+{"level":"info","message":"LocalStorage filled with key(s) p_rwt_v for origin https://rumble.com.","timestamp":"2025-08-20T15:20:01.383Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host rumble.com with key abt__ga_1NHX4PCCT5.","timestamp":"2025-08-20T15:20:01.882Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host rumble.com with key abt__ga_1NHX4PCCT5.","timestamp":"2025-08-20T15:20:01.884Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host rumble.com with key abt__ga.","timestamp":"2025-08-20T15:20:01.885Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cids for origin https://rumble.com.","timestamp":"2025-08-20T15:20:01.953Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host rumble.com with key _cids.","timestamp":"2025-08-20T15:20:01.955Z"}
+{"level":"info","message":"LocalStorage filled with key(s) p_rwt_t for origin https://rumble.com.","timestamp":"2025-08-20T15:20:01.956Z"}
+{"level":"info","message":"LocalStorage filled with key(s) p_rwt_v for origin https://rumble.com.","timestamp":"2025-08-20T15:20:01.957Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cids for origin https://rumble.com.","timestamp":"2025-08-20T15:20:01.959Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host rumble.com with key _cids.","timestamp":"2025-08-20T15:20:01.960Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cids for origin https://rumble.com.","timestamp":"2025-08-20T15:20:01.987Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host rumble.com with key _cids.","timestamp":"2025-08-20T15:20:01.989Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _mgDimsData1804501 for origin https://d2.ads.rmbl.ws.","timestamp":"2025-08-20T15:20:03.274Z"}
+{"level":"info","message":"LocalStorage filled with key(s) svspr for origin https://d2.ads.rmbl.ws.","timestamp":"2025-08-20T15:20:03.420Z"}
+{"level":"info","message":"LocalStorage filled with key(s) svsds for origin https://d2.ads.rmbl.ws.","timestamp":"2025-08-20T15:20:03.422Z"}
+{"level":"info","message":"LocalStorage filled with key(s) isSupportBlurEvent for origin https://d2.ads.rmbl.ws.","timestamp":"2025-08-20T15:20:03.429Z"}
+{"level":"info","message":"LocalStorage filled with key(s) transitionType for origin https://d2.ads.rmbl.ws.","timestamp":"2025-08-20T15:20:03.430Z"}
+{"level":"info","message":"Session Cookie (JS) set for host d2.ads.rmbl.ws with key cookietest.","timestamp":"2025-08-20T15:20:03.610Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host d2.ads.rmbl.ws with key cookietest.","timestamp":"2025-08-20T15:20:03.611Z"}
+{"level":"info","message":"LocalStorage filled with key(s) mgSnapShot for origin https://d2.ads.rmbl.ws.","timestamp":"2025-08-20T15:20:03.619Z"}
+{"level":"info","message":"LocalStorage filled with key(s) mgSnapShotExpired for origin https://d2.ads.rmbl.ws.","timestamp":"2025-08-20T15:20:03.620Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _mgDimsData1804501 for origin https://d2.ads.rmbl.ws.","timestamp":"2025-08-20T15:20:03.797Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host rumble.com with key __ssid.","timestamp":"2025-08-20T15:20:05.063Z"}
+{"level":"info","message":"Session Cookie (JS) set for host rumble.com with key cookietest.","timestamp":"2025-08-20T15:20:05.125Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host rumble.com with key cookietest.","timestamp":"2025-08-20T15:20:05.126Z"}
+{"level":"info","message":"Done: Loading page","timestamp":"2025-08-20T15:20:05.332Z"}
+{"level":"info","message":"Done: Collecting screenshots","timestamp":"2025-08-20T15:20:06.338Z"}
+{"level":"info","message":"Done: Collecting links","timestamp":"2025-08-20T15:20:06.377Z"}
+{"level":"info","message":"Done: Collecting forms","timestamp":"2025-08-20T15:20:06.380Z"}
+{"level":"info","message":"Done: Collecting cookies","timestamp":"2025-08-20T15:20:06.383Z"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:20:06.388Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:20:06.389Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:20:06.391Z","type":"Browser"}
+{"level":"info","message":"Done: Collecting local storage","timestamp":"2025-08-20T15:20:06.392Z"}
+{"level":"info","message":"Done: Collecting websocket log","timestamp":"2025-08-20T15:20:06.392Z"}
+{"level":"info","message":"Done: Browsing samples","timestamp":"2025-08-20T15:20:06.393Z"}
+{"level":"info","message":"Done: Ending session","timestamp":"2025-08-20T15:20:06.678Z"}

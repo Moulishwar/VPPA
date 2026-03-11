@@ -1,0 +1,182 @@
+{"level":"info","message":"No proxy configuration found.","timestamp":"2025-08-20T15:11:02.269Z"}
+{"level":"info","message":"Chromium called  with following options: ","timestamp":"2025-08-20T15:11:02.271Z"}
+{"level":"info","message":"Done: Creating puppeteer chrome session","timestamp":"2025-08-20T15:11:03.083Z"}
+{"level":"info","message":"Run testHttps","timestamp":"2025-08-20T15:11:03.084Z"}
+{"level":"error","message":"testHttps: HTTPError: Response code 403 (Forbidden)","timestamp":"2025-08-20T15:11:03.306Z"}
+{"error":{"code":"ERR_NON_2XX_3XX_RESPONSE","name":"HTTPError","options":{"agent":{},"allowGetBody":false,"cacheOptions":{},"context":{},"decompress":true,"enableUnixSockets":false,"followRedirect":false,"headers":{"accept-encoding":"gzip, deflate, br","user-agent":"got (https://github.com/sindresorhus/got)"},"hooks":{"afterResponse":[],"beforeError":[],"beforeRedirect":[],"beforeRequest":[],"beforeRetry":[],"init":[]},"http2":false,"https":{},"ignoreInvalidCookies":false,"isStream":false,"maxRedirects":10,"method":"GET","methodRewriting":false,"pagination":{"backoff":0,"countLimit":null,"requestLimit":10000,"stackAllItems":false},"password":"","prefixUrl":"","resolveBodyOnly":false,"responseType":"text","retry":{"backoffLimit":null,"errorCodes":["ETIMEDOUT","ECONNRESET","EADDRINUSE","ECONNREFUSED","EPIPE","ENOTFOUND","ENETUNREACH","EAI_AGAIN"],"limit":2,"methods":["GET","PUT","HEAD","DELETE","OPTIONS","TRACE"],"noise":100,"statusCodes":[408,413,429,500,502,503,504,521,522,524]},"setHost":true,"throwHttpErrors":true,"timeout":{},"url":"https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523","username":""},"timings":{"connect":1755702663219,"end":1755702663304,"lookup":1755702663145,"phases":{"dns":50,"download":2,"firstByte":63,"request":0,"tcp":74,"tls":20,"total":210,"wait":1},"response":1755702663302,"secureConnect":1755702663239,"socket":1755702663095,"start":1755702663094,"upload":1755702663239}},"level":"error","message":"testHttps:","timestamp":"2025-08-20T15:11:03.306Z"}
+{"level":"error","message":"testHttps: HTTPError: Response code 403 (Forbidden)","timestamp":"2025-08-20T15:11:03.443Z"}
+{"error":{"code":"ERR_NON_2XX_3XX_RESPONSE","name":"HTTPError","options":{"agent":{},"allowGetBody":false,"cacheOptions":{},"context":{},"decompress":true,"enableUnixSockets":false,"followRedirect":true,"headers":{"accept-encoding":"gzip, deflate, br","user-agent":"got (https://github.com/sindresorhus/got)"},"hooks":{"afterResponse":[],"beforeError":[],"beforeRedirect":[],"beforeRequest":[],"beforeRetry":[],"init":[]},"http2":false,"https":{"rejectUnauthorized":false},"ignoreInvalidCookies":false,"isStream":false,"maxRedirects":10,"method":"GET","methodRewriting":false,"pagination":{"backoff":0,"countLimit":null,"requestLimit":10000,"stackAllItems":false},"password":"","prefixUrl":"","resolveBodyOnly":false,"responseType":"text","retry":{"backoffLimit":null,"errorCodes":["ETIMEDOUT","ECONNRESET","EADDRINUSE","ECONNREFUSED","EPIPE","ENOTFOUND","ENETUNREACH","EAI_AGAIN"],"limit":2,"methods":["GET","PUT","HEAD","DELETE","OPTIONS","TRACE"],"noise":100,"statusCodes":[408,413,429,500,502,503,504,521,522,524]},"setHost":true,"throwHttpErrors":true,"timeout":{},"url":"http://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523","username":""},"timings":{"connect":1755702663420,"end":1755702663442,"lookup":1755702663308,"phases":{"dns":0,"download":0,"firstByte":22,"request":0,"tcp":112,"total":134,"wait":0},"response":1755702663442,"socket":1755702663308,"start":1755702663308,"upload":1755702663420}},"level":"error","message":"testHttps:","timestamp":"2025-08-20T15:11:03.443Z"}
+{"level":"info","message":"Done: Testing connection using testHttps and testSSL","timestamp":"2025-08-20T15:11:03.444Z"}
+{"level":"info","message":"browsing now to https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523","timestamp":"2025-08-20T15:11:03.444Z","type":"Browser"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.ndtv.com with key __usrCntry.","timestamp":"2025-08-20T15:11:06.102Z"}
+{"level":"info","message":"Session Cookie (JS) set for host ndtv.com with key _cbt.","timestamp":"2025-08-20T15:11:06.106Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _cbt.","timestamp":"2025-08-20T15:11:06.107Z"}
+{"level":"info","message":"Session Cookie (JS) set for host ndtv.com with key _cbt.","timestamp":"2025-08-20T15:11:06.108Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _cbt.","timestamp":"2025-08-20T15:11:06.109Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cb_ls_test for origin https://www.ndtv.com.","timestamp":"2025-08-20T15:11:06.110Z"}
+{"level":"info","message":"Session Cookie (JS) set for host ndtv.com with key _cbt.","timestamp":"2025-08-20T15:11:06.490Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _cbt.","timestamp":"2025-08-20T15:11:06.491Z"}
+{"level":"info","message":"Session Cookie (JS) set for host ndtv.com with key _cbt.","timestamp":"2025-08-20T15:11:06.491Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _cbt.","timestamp":"2025-08-20T15:11:06.492Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cb_ls_test for origin https://www.ndtv.com.","timestamp":"2025-08-20T15:11:06.492Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cb for origin https://www.ndtv.com.","timestamp":"2025-08-20T15:11:06.497Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cb_expires for origin https://www.ndtv.com.","timestamp":"2025-08-20T15:11:06.497Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _cb.","timestamp":"2025-08-20T15:11:06.498Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _chartbeat2 for origin https://www.ndtv.com.","timestamp":"2025-08-20T15:11:06.498Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _chartbeat2_expires for origin https://www.ndtv.com.","timestamp":"2025-08-20T15:11:06.499Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _chartbeat2.","timestamp":"2025-08-20T15:11:06.499Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cb_svref for origin https://www.ndtv.com.","timestamp":"2025-08-20T15:11:06.500Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cb_svref_expires for origin https://www.ndtv.com.","timestamp":"2025-08-20T15:11:06.500Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _cb_svref.","timestamp":"2025-08-20T15:11:06.500Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.ndtv.com with key _cb_svref.","timestamp":"2025-08-20T15:11:06.501Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cb_svref for origin https://www.ndtv.com.","timestamp":"2025-08-20T15:11:06.501Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cb_svref_expires for origin https://www.ndtv.com.","timestamp":"2025-08-20T15:11:06.502Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _cb_svref.","timestamp":"2025-08-20T15:11:06.502Z"}
+{"level":"info","message":"Session Cookie (JS) set for host ndtv.com with key _cbt.","timestamp":"2025-08-20T15:11:06.505Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _cbt.","timestamp":"2025-08-20T15:11:06.505Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.ndtv.com with key _cb_svref.","timestamp":"2025-08-20T15:11:06.507Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.ndtv.com with key _cb_svref.","timestamp":"2025-08-20T15:11:06.507Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cb_svref for origin https://www.ndtv.com.","timestamp":"2025-08-20T15:11:06.508Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _cb_svref_expires for origin https://www.ndtv.com.","timestamp":"2025-08-20T15:11:06.508Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _cb_svref.","timestamp":"2025-08-20T15:11:06.509Z"}
+{"level":"info","message":"LocalStorage filled with key(s) prebid.cookieTest for origin https://www.ndtv.com.","timestamp":"2025-08-20T15:11:06.649Z"}
+{"level":"info","message":"LocalStorage filled with key(s) prebid.cookieTest for origin https://www.ndtv.com.","timestamp":"2025-08-20T15:11:06.650Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _rdc1755702666659.","timestamp":"2025-08-20T15:11:06.651Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _rdc1755702666659.","timestamp":"2025-08-20T15:11:06.660Z"}
+{"level":"info","message":"Session Cookie (JS) set for host www.ndtv.com with key _gd1755702666671_sharedId.","timestamp":"2025-08-20T15:11:06.662Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.ndtv.com with key _gd1755702666671_sharedId.","timestamp":"2025-08-20T15:11:06.665Z"}
+{"level":"info","message":"Session Cookie (JS) set for host ndtv.com with key _gd1755702666671_sharedId.","timestamp":"2025-08-20T15:11:06.665Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _gd1755702666671_sharedId.","timestamp":"2025-08-20T15:11:06.666Z"}
+{"level":"info","message":"Session Cookie (JS) set for host com with key _gd1755702666671_sharedId.","timestamp":"2025-08-20T15:11:06.666Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _gd1755702666671_sharedId.","timestamp":"2025-08-20T15:11:06.667Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _sharedID.","timestamp":"2025-08-20T15:11:06.668Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _sharedID_cst.","timestamp":"2025-08-20T15:11:06.669Z"}
+{"level":"info","message":"LocalStorage filled with key(s) prebid.cookieTest for origin https://www.ndtv.com.","timestamp":"2025-08-20T15:11:06.670Z"}
+{"level":"info","message":"Session Cookie (JS) set for host www.ndtv.com with key _gd1755702666684_sharedId.","timestamp":"2025-08-20T15:11:06.678Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.ndtv.com with key _gd1755702666684_sharedId.","timestamp":"2025-08-20T15:11:06.710Z"}
+{"level":"info","message":"Session Cookie (JS) set for host ndtv.com with key _gd1755702666684_sharedId.","timestamp":"2025-08-20T15:11:06.712Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _gd1755702666684_sharedId.","timestamp":"2025-08-20T15:11:06.731Z"}
+{"level":"info","message":"Session Cookie (JS) set for host com with key _gd1755702666684_sharedId.","timestamp":"2025-08-20T15:11:06.733Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _gd1755702666684_sharedId.","timestamp":"2025-08-20T15:11:06.734Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _sharedID.","timestamp":"2025-08-20T15:11:06.734Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _sharedID_cst.","timestamp":"2025-08-20T15:11:06.735Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.ndtv.com with key pbjs-unifiedid.","timestamp":"2025-08-20T15:11:06.996Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.ndtv.com with key pbjs-unifiedid_cst.","timestamp":"2025-08-20T15:11:06.998Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _gcl_au.","timestamp":"2025-08-20T15:11:07.097Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _gcl_ls for origin https://www.ndtv.com.","timestamp":"2025-08-20T15:11:07.098Z"}
+{"level":"info","message":"LocalStorage filled with key(s) UINFO for origin https://www.ndtv.com.","timestamp":"2025-08-20T15:11:07.143Z"}
+{"level":"info","message":"Session Cookie (JS) set for host www.ndtv.com with key _gd1755702667172_33acrossId.","timestamp":"2025-08-20T15:11:07.164Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.ndtv.com with key _gd1755702667172_33acrossId.","timestamp":"2025-08-20T15:11:07.174Z"}
+{"level":"info","message":"Session Cookie (JS) set for host ndtv.com with key _gd1755702667172_33acrossId.","timestamp":"2025-08-20T15:11:07.175Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _gd1755702667172_33acrossId.","timestamp":"2025-08-20T15:11:07.176Z"}
+{"level":"info","message":"Session Cookie (JS) set for host com with key _gd1755702667172_33acrossId.","timestamp":"2025-08-20T15:11:07.176Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _gd1755702667172_33acrossId.","timestamp":"2025-08-20T15:11:07.177Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key 33acrossId.","timestamp":"2025-08-20T15:11:07.177Z"}
+{"level":"info","message":"Session Cookie (JS) set for host www.ndtv.com with key _gd1755702667186_33acrossId.","timestamp":"2025-08-20T15:11:07.177Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.ndtv.com with key _gd1755702667186_33acrossId.","timestamp":"2025-08-20T15:11:07.178Z"}
+{"level":"info","message":"Session Cookie (JS) set for host ndtv.com with key _gd1755702667186_33acrossId.","timestamp":"2025-08-20T15:11:07.179Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _gd1755702667186_33acrossId.","timestamp":"2025-08-20T15:11:07.180Z"}
+{"level":"info","message":"Session Cookie (JS) set for host com with key _gd1755702667186_33acrossId.","timestamp":"2025-08-20T15:11:07.180Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _gd1755702667186_33acrossId.","timestamp":"2025-08-20T15:11:07.181Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key 33acrossId_last.","timestamp":"2025-08-20T15:11:07.181Z"}
+{"level":"info","message":"Session Cookie (JS) set for host www.ndtv.com with key _gd1755702667190_33acrossId.","timestamp":"2025-08-20T15:11:07.182Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.ndtv.com with key _gd1755702667190_33acrossId.","timestamp":"2025-08-20T15:11:07.183Z"}
+{"level":"info","message":"Session Cookie (JS) set for host ndtv.com with key _gd1755702667190_33acrossId.","timestamp":"2025-08-20T15:11:07.184Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _gd1755702667190_33acrossId.","timestamp":"2025-08-20T15:11:07.185Z"}
+{"level":"info","message":"Session Cookie (JS) set for host com with key _gd1755702667190_33acrossId.","timestamp":"2025-08-20T15:11:07.185Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _gd1755702667190_33acrossId.","timestamp":"2025-08-20T15:11:07.194Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key 33acrossId_exp.","timestamp":"2025-08-20T15:11:07.195Z"}
+{"level":"info","message":"Session Cookie (JS) set for host www.ndtv.com with key _gd1755702667204_33acrossId.","timestamp":"2025-08-20T15:11:07.195Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.ndtv.com with key _gd1755702667204_33acrossId.","timestamp":"2025-08-20T15:11:07.196Z"}
+{"level":"info","message":"Session Cookie (JS) set for host ndtv.com with key _gd1755702667204_33acrossId.","timestamp":"2025-08-20T15:11:07.197Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _gd1755702667204_33acrossId.","timestamp":"2025-08-20T15:11:07.197Z"}
+{"level":"info","message":"Session Cookie (JS) set for host com with key _gd1755702667204_33acrossId.","timestamp":"2025-08-20T15:11:07.197Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _gd1755702667204_33acrossId.","timestamp":"2025-08-20T15:11:07.198Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key 33acrossId_cst.","timestamp":"2025-08-20T15:11:07.198Z"}
+{"level":"info","message":"Session Cookie (JS) set for host www.ndtv.com with key _gd1755702667207_33acrossId.","timestamp":"2025-08-20T15:11:07.199Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.ndtv.com with key _gd1755702667207_33acrossId.","timestamp":"2025-08-20T15:11:07.199Z"}
+{"level":"info","message":"Session Cookie (JS) set for host ndtv.com with key _gd1755702667207_33acrossId.","timestamp":"2025-08-20T15:11:07.200Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _gd1755702667207_33acrossId.","timestamp":"2025-08-20T15:11:07.201Z"}
+{"level":"info","message":"Session Cookie (JS) set for host com with key _gd1755702667207_33acrossId.","timestamp":"2025-08-20T15:11:07.201Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _gd1755702667207_33acrossId.","timestamp":"2025-08-20T15:11:07.202Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key 33acrossIdFp.","timestamp":"2025-08-20T15:11:07.202Z"}
+{"level":"info","message":"Session Cookie (JS) set for host www.ndtv.com with key _gd1755702667210_33acrossId.","timestamp":"2025-08-20T15:11:07.202Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.ndtv.com with key _gd1755702667210_33acrossId.","timestamp":"2025-08-20T15:11:07.203Z"}
+{"level":"info","message":"Session Cookie (JS) set for host ndtv.com with key _gd1755702667210_33acrossId.","timestamp":"2025-08-20T15:11:07.203Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _gd1755702667210_33acrossId.","timestamp":"2025-08-20T15:11:07.203Z"}
+{"level":"info","message":"Session Cookie (JS) set for host com with key _gd1755702667210_33acrossId.","timestamp":"2025-08-20T15:11:07.204Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _gd1755702667210_33acrossId.","timestamp":"2025-08-20T15:11:07.204Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key 33acrossIdHm.","timestamp":"2025-08-20T15:11:07.205Z"}
+{"level":"info","message":"Session Cookie (JS) set for host www.ndtv.com with key _gd1755702667213_33acrossId.","timestamp":"2025-08-20T15:11:07.205Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host www.ndtv.com with key _gd1755702667213_33acrossId.","timestamp":"2025-08-20T15:11:07.205Z"}
+{"level":"info","message":"Session Cookie (JS) set for host ndtv.com with key _gd1755702667213_33acrossId.","timestamp":"2025-08-20T15:11:07.206Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _gd1755702667213_33acrossId.","timestamp":"2025-08-20T15:11:07.206Z"}
+{"level":"info","message":"Session Cookie (JS) set for host com with key _gd1755702667213_33acrossId.","timestamp":"2025-08-20T15:11:07.207Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host com with key _gd1755702667213_33acrossId.","timestamp":"2025-08-20T15:11:07.207Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key 33acrossIdTp.","timestamp":"2025-08-20T15:11:07.208Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key panoramaId.","timestamp":"2025-08-20T15:11:07.426Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key __utma.","timestamp":"2025-08-20T15:11:07.452Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key __utmb.","timestamp":"2025-08-20T15:11:07.453Z"}
+{"level":"info","message":"Session Cookie (JS) set for host ndtv.com with key __utmc.","timestamp":"2025-08-20T15:11:07.453Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key __utmz.","timestamp":"2025-08-20T15:11:07.453Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key __utmv.","timestamp":"2025-08-20T15:11:07.454Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key __utmt.","timestamp":"2025-08-20T15:11:07.455Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key __utma.","timestamp":"2025-08-20T15:11:07.456Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key __utmb.","timestamp":"2025-08-20T15:11:07.457Z"}
+{"level":"info","message":"Session Cookie (JS) set for host ndtv.com with key __utmc.","timestamp":"2025-08-20T15:11:07.458Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key __utmz.","timestamp":"2025-08-20T15:11:07.458Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key __utmv.","timestamp":"2025-08-20T15:11:07.458Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key __utma.","timestamp":"2025-08-20T15:11:07.459Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key __utmb.","timestamp":"2025-08-20T15:11:07.459Z"}
+{"level":"info","message":"Session Cookie (JS) set for host ndtv.com with key __utmc.","timestamp":"2025-08-20T15:11:07.459Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key __utmz.","timestamp":"2025-08-20T15:11:07.460Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key __utmv.","timestamp":"2025-08-20T15:11:07.460Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key __utma.","timestamp":"2025-08-20T15:11:07.460Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key __utmb.","timestamp":"2025-08-20T15:11:07.461Z"}
+{"level":"info","message":"Session Cookie (JS) set for host ndtv.com with key __utmc.","timestamp":"2025-08-20T15:11:07.461Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key __utmz.","timestamp":"2025-08-20T15:11:07.461Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key __utmv.","timestamp":"2025-08-20T15:11:07.461Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _ga_XQCGTLW8NV.","timestamp":"2025-08-20T15:11:07.561Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _ga_XQCGTLW8NV.","timestamp":"2025-08-20T15:11:07.565Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _ga.","timestamp":"2025-08-20T15:11:07.566Z"}
+{"level":"info","message":"LocalStorage filled with key(s) __id5test for origin https://www.ndtv.com.","timestamp":"2025-08-20T15:11:07.818Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _ga_WHYDFTB5HJ.","timestamp":"2025-08-20T15:11:07.921Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _ga_WHYDFTB5HJ.","timestamp":"2025-08-20T15:11:07.923Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _ga.","timestamp":"2025-08-20T15:11:07.924Z"}
+{"level":"info","message":"LocalStorage filled with key(s) id5id_privacy_exp for origin https://www.ndtv.com.","timestamp":"2025-08-20T15:11:08.267Z"}
+{"level":"info","message":"LocalStorage filled with key(s) id5id_privacy for origin https://www.ndtv.com.","timestamp":"2025-08-20T15:11:08.267Z"}
+{"level":"info","message":"LocalStorage filled with key(s) id5id_exp for origin https://www.ndtv.com.","timestamp":"2025-08-20T15:11:08.268Z"}
+{"level":"info","message":"LocalStorage filled with key(s) id5id_cst for origin https://www.ndtv.com.","timestamp":"2025-08-20T15:11:08.269Z"}
+{"level":"info","message":"LocalStorage filled with key(s) id5id for origin https://www.ndtv.com.","timestamp":"2025-08-20T15:11:08.269Z"}
+{"level":"info","message":"LocalStorage filled with key(s) id5id_last for origin https://www.ndtv.com.","timestamp":"2025-08-20T15:11:08.269Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key __eoi.","timestamp":"2025-08-20T15:11:08.477Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _ga_EDK4P8CHKM.","timestamp":"2025-08-20T15:11:08.613Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _ga_EDK4P8CHKM.","timestamp":"2025-08-20T15:11:08.614Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _ga.","timestamp":"2025-08-20T15:11:08.616Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _ga_XQCGTLW8NV.","timestamp":"2025-08-20T15:11:09.047Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _ga_XQCGTLW8NV.","timestamp":"2025-08-20T15:11:09.048Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key tvc_adBlocker_check.","timestamp":"2025-08-20T15:11:09.083Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key __utma.","timestamp":"2025-08-20T15:11:09.131Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key __utmb.","timestamp":"2025-08-20T15:11:09.132Z"}
+{"level":"info","message":"Session Cookie (JS) set for host ndtv.com with key __utmc.","timestamp":"2025-08-20T15:11:09.132Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key __utmz.","timestamp":"2025-08-20T15:11:09.133Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key __utmv.","timestamp":"2025-08-20T15:11:09.133Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _ga_EDK4P8CHKM.","timestamp":"2025-08-20T15:11:09.160Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _ga_EDK4P8CHKM.","timestamp":"2025-08-20T15:11:09.179Z"}
+{"level":"info","message":"Done: Loading page","timestamp":"2025-08-20T15:11:11.869Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _ga_XQCGTLW8NV.","timestamp":"2025-08-20T15:11:13.134Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _ga_XQCGTLW8NV.","timestamp":"2025-08-20T15:11:13.135Z"}
+{"level":"info","message":"Done: Collecting screenshots","timestamp":"2025-08-20T15:11:14.368Z"}
+{"level":"info","message":"Done: Collecting links","timestamp":"2025-08-20T15:11:14.437Z"}
+{"level":"info","message":"Done: Collecting forms","timestamp":"2025-08-20T15:11:14.460Z"}
+{"level":"info","message":"Done: Collecting cookies","timestamp":"2025-08-20T15:11:14.463Z"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:11:14.471Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:11:14.474Z","type":"Browser"}
+{"level":"warn","message":"Protocol error (DOMStorage.getDOMStorageItems): Frame not found for the given storage id","timestamp":"2025-08-20T15:11:14.475Z","type":"Browser"}
+{"level":"info","message":"Done: Collecting local storage","timestamp":"2025-08-20T15:11:14.476Z"}
+{"level":"info","message":"Done: Collecting websocket log","timestamp":"2025-08-20T15:11:14.476Z"}
+{"level":"info","message":"Done: Browsing samples","timestamp":"2025-08-20T15:11:14.477Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _chartbeat4 for origin https://www.ndtv.com.","timestamp":"2025-08-20T15:11:14.592Z"}
+{"level":"info","message":"LocalStorage filled with key(s) _chartbeat4_expires for origin https://www.ndtv.com.","timestamp":"2025-08-20T15:11:14.593Z"}
+{"level":"info","message":"Persistant Cookie (JS) set for host ndtv.com with key _chartbeat4.","timestamp":"2025-08-20T15:11:14.594Z"}
+{"level":"info","message":"Done: Ending session","timestamp":"2025-08-20T15:11:14.894Z"}

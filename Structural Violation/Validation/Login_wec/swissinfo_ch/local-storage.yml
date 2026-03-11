@@ -1,0 +1,537 @@
+https://www.swissinfo.ch:
+  survi::b601b1528c6e781d400658696eb40d49::statusrequestHandler:
+    value:
+      handlerId: ff31b637-5c50-458a-b605-9ee37255fdcd
+      maximumTime: 1755703445026
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 185270
+          lineNumber: 1
+          fileName: https://surveys-static-prd.survicate-cdn.com/widget_core-28.0.11.js
+          functionName: t.BrowserLocalStorage.setItem
+          source: '    at t.BrowserLocalStorage.setItem (https://surveys-static-prd.survicate-cdn.com/widget_core-28.0.11.js:1:185270)'
+        - columnNumber: 21919
+          lineNumber: 1
+          fileName: https://surveys-static-prd.survicate-cdn.com/widget_core-28.0.11.js
+          source: '    at https://surveys-static-prd.survicate-cdn.com/widget_core-28.0.11.js:1:21919'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  _cb:
+    value: B6nzwBDHfrJ8wz-S
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 87
+          lineNumber: 38
+          fileName: https://static.chartbeat.com/js/chartbeat_video.js
+          functionName: I.create
+          source: '    at I.create (https://static.chartbeat.com/js/chartbeat_video.js:38:87)'
+        - columnNumber: 534
+          lineNumber: 38
+          fileName: https://static.chartbeat.com/js/chartbeat_video.js
+          functionName: q.create
+          source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:534)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  srf:analytics:uuid:
+    value: 1d4987d9-f447-41e7-9842-f904d0beca6d
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 25207
+          lineNumber: 11
+          fileName: https://colibri-js.akamaized.net/penguin/tc_SRGGD_11.js
+          functionName: Object.set
+          source: '    at Object.set (https://colibri-js.akamaized.net/penguin/tc_SRGGD_11.js:11:25207)'
+        - columnNumber: 492
+          lineNumber: 175
+          fileName: https://colibri-js.akamaized.net/penguin/tc_SRGGD_11.js
+          source: '    at https://colibri-js.akamaized.net/penguin/tc_SRGGD_11.js:175:492'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  _chartbeat2:
+    value: .1755703440106.1755703440106.1.CcbmONB4mtWF8SacACfczje4X75A.1
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 87
+          lineNumber: 38
+          fileName: https://static.chartbeat.com/js/chartbeat_video.js
+          functionName: I.create
+          source: '    at I.create (https://static.chartbeat.com/js/chartbeat_video.js:38:87)'
+        - columnNumber: 534
+          lineNumber: 38
+          fileName: https://static.chartbeat.com/js/chartbeat_video.js
+          functionName: q.create
+          source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:534)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  survi::b601b1528c6e781d400658696eb40d49::allvisitor:
+    value:
+      attributes: {}
+      displayedSurveys: []
+      engagedSurveys: []
+      identities: {}
+      initialSurveysEngagement: []
+      tags: []
+      uuid: 33b51463-38c9-4d61-8aba-7e9e18d15df1
+      validation:
+        previousValidatedUserId: null
+        timestamp: null
+      visitsCount: 1
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 185270
+          lineNumber: 1
+          fileName: https://surveys-static-prd.survicate-cdn.com/widget_core-28.0.11.js
+          functionName: t.BrowserLocalStorage.setItem
+          source: '    at t.BrowserLocalStorage.setItem (https://surveys-static-prd.survicate-cdn.com/widget_core-28.0.11.js:1:185270)'
+        - columnNumber: 21919
+          lineNumber: 1
+          fileName: https://surveys-static-prd.survicate-cdn.com/widget_core-28.0.11.js
+          source: '    at https://surveys-static-prd.survicate-cdn.com/widget_core-28.0.11.js:1:21919'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  pillarbox_device_id:
+    value: 116a46cb-8b96-45d7-abea-bfa5004de0d7
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 734020
+          lineNumber: 2
+          fileName: >-
+            https://www.swissinfo.ch/eng/wp-content/themes/swissinfo-theme/assets/pillarbox.umd.min.js?ver=1.21.1
+          functionName: Yp.deviceId
+          source: '    at Yp.deviceId (https://www.swissinfo.ch/eng/wp-content/themes/swissinfo-theme/assets/pillarbox.umd.min.js?ver=1.21.1:2:734020)'
+        - columnNumber: 733551
+          lineNumber: 2
+          fileName: >-
+            https://www.swissinfo.ch/eng/wp-content/themes/swissinfo-theme/assets/pillarbox.umd.min.js?ver=1.21.1
+          functionName: Yp.startEventData
+          source: '    at Yp.startEventData (https://www.swissinfo.ch/eng/wp-content/themes/swissinfo-theme/assets/pillarbox.umd.min.js?ver=1.21.1:2:733551)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  undefined:
+    value: 7567a1fa-4994-48c9-807e-7aff475eb669
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 135
+          lineNumber: 103
+          fileName: >-
+            https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2
+          functionName: setData
+          source: '    at setData (https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2:103:135)'
+        - columnNumber: 17
+          lineNumber: 104
+          fileName: >-
+            https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2
+          functionName: getOrCreateUUID
+          source: '    at getOrCreateUUID (https://www.swissinfo.ch/eng/wp-content/client-mu-plugins/vendor/inpsyde/swissinfo-linked-data/assets/tag-commander/tc_SWI_15.js?v=98.2:104:17)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  ucString:
+    value: >-
+      N4IgbgpgTgzglgewHYgFwEYA0ICucBq08yaIAzAHQBsAnBeiNgMbIAuUCANp9AJIAmpGugBGADggQATOnQBWMgEMA7OJFSaVdGIAsOkehqL0ABgBmJqmfQ6TiuRBNTz/CGYjK9/E/xlnlVCboymJUgticikgA5jiK0RCkECjYMBCsrHAxaKBwgqggNGAAMgDWUAC2AO4AtGSM4ESIKAXoUpQ6dFJSyg2sAJ4ADokFAOIAIgAKAEogAL7YOIP8iqwQ/ACCrGjBcnLKJmQ6ZGI0lovLq+sAQv2kyLxIcJmKnJPxEMUIiuEgTFAQK6bbYYZR7A5HE5nKjYAEARzwAPy7BwEFSrFWOBgpAAygB5ACyAFEAPobADC5KJkwAKkTxn0hiMQLwCZNirxybwaQ0ABaKGC80iKKRyUVmRRiETrKhWRRmMxGEQ0SQ6YLKA6GGRMJj8fbKKRMXS6wyuFVaZT8EQiRRkBz+MQNNJQMBwJgQATY1AAbRAvKkAE0wAAxKgARREVTxgzknDkDXJOFGclYSCQk34+HQAAlODiQABdOZAA
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 10554
+          lineNumber: 4
+          fileName: https://web.cmp.usercentrics.eu/ui/v/3.69.1/WebSdk.lib.ed238ab8.js
+          functionName: u.setConsentString
+          source: '    at u.setConsentString (https://web.cmp.usercentrics.eu/ui/v/3.69.1/WebSdk.lib.ed238ab8.js:4:10554)'
+        - columnNumber: 2310
+          lineNumber: 4
+          fileName: https://web.cmp.usercentrics.eu/ui/v/3.69.1/WebSdk.lib.ed238ab8.js
+          source: '    at https://web.cmp.usercentrics.eu/ui/v/3.69.1/WebSdk.lib.ed238ab8.js:4:2310'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  _cb_expires:
+    value: 1789831440107
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 102
+          lineNumber: 38
+          fileName: https://static.chartbeat.com/js/chartbeat_video.js
+          functionName: I.create
+          source: '    at I.create (https://static.chartbeat.com/js/chartbeat_video.js:38:102)'
+        - columnNumber: 534
+          lineNumber: 38
+          fileName: https://static.chartbeat.com/js/chartbeat_video.js
+          functionName: q.create
+          source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:534)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  survi::b601b1528c6e781d400658696eb40d49::singleTabId:undefined:
+    value: df46323a-d5a3-473d-8296-ccae5b08ecf3
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 185270
+          lineNumber: 1
+          fileName: https://surveys-static-prd.survicate-cdn.com/widget_core-28.0.11.js
+          functionName: t.BrowserLocalStorage.setItem
+          source: '    at t.BrowserLocalStorage.setItem (https://surveys-static-prd.survicate-cdn.com/widget_core-28.0.11.js:1:185270)'
+        - columnNumber: 21919
+          lineNumber: 1
+          fileName: https://surveys-static-prd.survicate-cdn.com/widget_core-28.0.11.js
+          source: '    at https://surveys-static-prd.survicate-cdn.com/widget_core-28.0.11.js:1:21919'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  _cb_svref:
+    value: external
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 87
+          lineNumber: 38
+          fileName: https://static.chartbeat.com/js/chartbeat_video.js
+          functionName: I.create
+          source: '    at I.create (https://static.chartbeat.com/js/chartbeat_video.js:38:87)'
+        - columnNumber: 534
+          lineNumber: 38
+          fileName: https://static.chartbeat.com/js/chartbeat_video.js
+          functionName: q.create
+          source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:534)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  ucData:
+    value:
+      gcm:
+        adsDataRedaction: true
+        adStorage: denied
+        adPersonalization: denied
+        adUserData: denied
+        analyticsStorage: denied
+      consent:
+        services:
+          r1HocEjOiWm:
+            name: Cloudinary
+            consent: true
+          B1WMgcNodi-7:
+            name: comScore
+            consent: true
+          rJJjcVouoZ7:
+            name: gstatic.com
+            consent: true
+          N5uvpK-j:
+            name: Mixpanel
+            consent: true
+          ry3w9Vo_oZ7:
+            name: Stripe
+            consent: true
+          ryi2qNjOsbX:
+            name: TagCommander Reporting
+            consent: true
+          H1Vl5NidjWX:
+            name: Usercentrics Consent Management Platform
+            consent: true
+          rktWq4jdiZ7:
+            name: Webtrekk Control Cookie
+            consent: true
+          r1oD9Eoujbm:
+            name: AB Tasty
+            consent: false
+          Vvy-A21oAZWq9B:
+            name: akstat.io
+            consent: false
+          J39GyuWQq:
+            name: Amazon Web Services
+            consent: false
+          8PPpEyLsSmothZ:
+            name: api.smartocto.com
+            consent: false
+          cBl03wBXG:
+            name: Apple Sign-in
+            consent: false
+          8JWoogwUY:
+            name: Automattic
+            consent: false
+          pFPZLFiOD:
+            name: Baidu Advertising
+            consent: false
+          H38x9ldNmwckeQ:
+            name: brevo
+            consent: false
+          3uVXyQAEl:
+            name: Buzzsprout
+            consent: false
+          HJbZqVodjZX:
+            name: Chartbeat
+            consent: false
+          HkIVcNiuoZX:
+            name: Cloudflare
+            consent: false
+          BJ_ocNjds-X:
+            name: cloudfront.net
+            consent: false
+          8Nxb4ZtSa:
+            name: DataWrapper
+            consent: false
+          qPxKi1dh_USlbW:
+            name: Dialogue
+            consent: false
+          9V8bg4D63:
+            name: DoubleClick Ad
+            consent: false
+          jyFq_6ZxPyZlLI:
+            name: EBU.io
+            consent: false
+          1XvFW-Y2k:
+            name: Facebook
+            consent: false
+          ko1w5PpFl:
+            name: Facebook Pixel
+            consent: false
+          XYQZBUojc:
+            name: Facebook Social Plugins
+            consent: false
+          r5-Z_erQ0:
+            name: Facebook Videos
+            consent: false
+          X0wJtpzqX:
+            name: Flickr
+            consent: false
+          kbmJpLAUf:
+            name: Flourish
+            consent: false
+          KwLLR5Kr9NBTXO:
+            name: Google Ads
+            consent: false
+          HkocEodjb7:
+            name: Google Analytics
+            consent: false
+          TKnk30Aqz1JesQ:
+            name: Google Analytics 4
+            consent: false
+          f4iZ3mAm5:
+            name: Google Captcha
+            consent: false
+          bms_SDJMG:
+            name: Google Cloud
+            consent: false
+          HkPBYFofN:
+            name: Google Fonts
+            consent: false
+          wgTnPe7i1:
+            name: Google Forms
+            consent: false
+          S1pcEj_jZX:
+            name: Google Maps
+            consent: false
+          XJGT8f-58:
+            name: Google Sign-In
+            consent: false
+          BJ59EidsWQ:
+            name: Google Tag Manager
+            consent: false
+          qvkzz7qPe:
+            name: Google Translate
+            consent: false
+          BkWrc4j_s-Q:
+            name: Gravatar
+            consent: false
+          S1-CRlIJF:
+            name: Heroku
+            consent: false
+          ZcFuHWT95WA8N0:
+            name: Heroku Ballot
+            consent: false
+          S1kgcNo_j-m:
+            name: Hotjar
+            consent: false
+          5mFOQEt3GW01Nx:
+            name: ingestion.smartocto.com
+            consent: false
+          SyUQ54odobQ:
+            name: Instagram Content
+            consent: false
+          SJNrcVo_o-7:
+            name: JetPack (WordPress Plugin)
+            consent: false
+          Sy7BcNo_ib7:
+            name: jQuery
+            consent: false
+          F-REmjGq7:
+            name: JSDelivr
+            consent: false
+          h2YvF6QbwOp5l5:
+            name: Logora
+            consent: true
+          Ouzxu26Rv:
+            name: Mapp Intelligence Full Feature Tracking
+            consent: false
+          jzMEq56vW:
+            name: Microsoft Clarity
+            consent: false
+          MsFie1C8:
+            name: Newsletter2Go
+            consent: false
+          HJQo5EjOoW7:
+            name: nr-data.net
+            consent: false
+          sjAWaw1cW:
+            name: Parse.ly
+            consent: false
+          9Q2qrmB3:
+            name: Pinterest
+            consent: false
+          Hko_qNsui-Q:
+            name: reCAPTCHA
+            consent: false
+          H_j03b6g:
+            name: Reddit
+            consent: false
+          7xfU2HmXKKDCUy:
+            name: RTS
+            consent: false
+          d_5HNF7Yc:
+            name: Salesforce
+            consent: false
+          oozO4Himv:
+            name: Sendinblue
+            consent: false
+          CuG5tnnPdV1HlS:
+            name: Smartvote
+            consent: true
+          CguMb4Rq:
+            name: Spotify
+            consent: false
+          12ryilAqQ9oDXO:
+            name: SRG Letterbox Player
+            consent: false
+          HP8P5a0nm1QteX:
+            name: SRGSSR
+            consent: false
+          LysmJ39cp6jzCj:
+            name: tentacles.smartocto.com
+            consent: false
+          Z0TcXjY0P:
+            name: TikTok
+            consent: false
+          Skj79NodobQ:
+            name: Twitter Advertising
+            consent: false
+          BJTzqNi_i-m:
+            name: Twitter Plugin
+            consent: false
+          HyEX5Nidi-m:
+            name: Vimeo
+            consent: false
+          HytX5Voui-7:
+            name: WordPress.com Stats
+            consent: false
+          HDgHqlS_c:
+            name: Yahoo
+            consent: false
+          uD_wezSuIacijC:
+            name: youtube
+            consent: false
+          BJz7qNsdj-7:
+            name: YouTube Video
+            consent: false
+      ui:
+        language: en
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 10665
+          lineNumber: 4
+          fileName: https://web.cmp.usercentrics.eu/ui/v/3.69.1/WebSdk.lib.ed238ab8.js
+          functionName: u.setUcData
+          source: '    at u.setUcData (https://web.cmp.usercentrics.eu/ui/v/3.69.1/WebSdk.lib.ed238ab8.js:4:10665)'
+        - columnNumber: 10830
+          lineNumber: 4
+          fileName: https://web.cmp.usercentrics.eu/ui/v/3.69.1/WebSdk.lib.ed238ab8.js
+          functionName: u.setGcmData
+          source: '    at u.setGcmData (https://web.cmp.usercentrics.eu/ui/v/3.69.1/WebSdk.lib.ed238ab8.js:4:10830)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  _chartbeat2_expires:
+    value: 1789831440109
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 102
+          lineNumber: 38
+          fileName: https://static.chartbeat.com/js/chartbeat_video.js
+          functionName: I.create
+          source: '    at I.create (https://static.chartbeat.com/js/chartbeat_video.js:38:102)'
+        - columnNumber: 534
+          lineNumber: 38
+          fileName: https://static.chartbeat.com/js/chartbeat_video.js
+          functionName: q.create
+          source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:534)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  _v__chartbeat3_expires:
+    value: 1789831440128
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 102
+          lineNumber: 38
+          fileName: https://static.chartbeat.com/js/chartbeat_video.js
+          functionName: I.create
+          source: '    at I.create (https://static.chartbeat.com/js/chartbeat_video.js:38:102)'
+        - columnNumber: 534
+          lineNumber: 38
+          fileName: https://static.chartbeat.com/js/chartbeat_video.js
+          functionName: q.create
+          source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:534)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  _cb_svref_expires:
+    value: 1755705240132
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 102
+          lineNumber: 38
+          fileName: https://static.chartbeat.com/js/chartbeat_video.js
+          functionName: I.create
+          source: '    at I.create (https://static.chartbeat.com/js/chartbeat_video.js:38:102)'
+        - columnNumber: 534
+          lineNumber: 38
+          fileName: https://static.chartbeat.com/js/chartbeat_video.js
+          functionName: q.create
+          source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:534)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123
+  _v__chartbeat3:
+    value: D6O3XuDQ4GKjDLq8UN
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 87
+          lineNumber: 38
+          fileName: https://static.chartbeat.com/js/chartbeat_video.js
+          functionName: I.create
+          source: '    at I.create (https://static.chartbeat.com/js/chartbeat_video.js:38:87)'
+        - columnNumber: 534
+          lineNumber: 38
+          fileName: https://static.chartbeat.com/js/chartbeat_video.js
+          functionName: q.create
+          source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:534)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.swissinfo.ch/eng/swiss-abroad/why-is-the-swiss-flag-square/89757123

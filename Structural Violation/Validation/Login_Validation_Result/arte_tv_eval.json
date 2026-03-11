@@ -1,0 +1,104 @@
+{
+  "url": "https://www.arte.tv/en/videos/123318-000-A/emotional-architecture-1959/",
+  "site_name": "arte_tv",
+  "analysis_timestamp": "2025-08-20T15:02:09.817643",
+  "tracking_domains": {
+    "detected_domains": 5,
+    "wec_domains": 4,
+    "overlap": 1,
+    "detected_unique": 4,
+    "wec_unique": 3,
+    "overlap_rate": 12.5,
+    "detected_overlap": 20.0,
+    "wec_overlap": 25.0,
+    "coverage_score": 80.0,
+    "missing_rate": 75.0,
+    "overlap_domains": [
+      "auth.estat.com"
+    ],
+    "detected_unique_domains": [
+      "mesure.streaming.estat.com",
+      "creatives.sascdn.com",
+      "www14.smartadserver.com",
+      "www.gstatic.com"
+    ],
+    "wec_unique_domains": [
+      "static-cdn.arte.tv",
+      "cdn-gl.nmrodam.com",
+      "www.arte.tv"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 2,
+    "wec_cookies": 5,
+    "overlap": 2,
+    "detected_unique": 0,
+    "wec_unique": 3,
+    "overlap_rate": 40.0,
+    "detected_overlap": 100.0,
+    "wec_overlap": 40.0,
+    "coverage_score": 0.0,
+    "missing_rate": 60.0,
+    "overlap_cookies": [
+      "nol_fpid",
+      "validated-age"
+    ],
+    "detected_unique_cookies": [],
+    "wec_unique_cookies": [
+      "ABV",
+      "AUTH_SESSION_ID_LEGACY",
+      "AUTH_SESSION_ID"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 9,
+    "wec_storage": 7,
+    "overlap": 7,
+    "detected_unique": 2,
+    "wec_unique": 0,
+    "overlap_rate": 77.77777777777779,
+    "detected_overlap": 77.77777777777779,
+    "wec_overlap": 100.0,
+    "coverage_score": 22.22222222222222,
+    "missing_rate": 0.0,
+    "overlap_storage": [
+      "videojs-vhs",
+      "t_auth_replay",
+      "ds_user_v6",
+      "t_datas_replay",
+      "t_queue_replay",
+      "vast-client-total-calls-timeout",
+      "vast-client-total-calls"
+    ],
+    "detected_unique_storage": [
+      "oidc.ef19139b9fc544bca23593fcb4f53a06",
+      "__VASTStorage__"
+    ],
+    "wec_unique_storage": []
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 113,
+      "earliest_timestamp": 1755447244289,
+      "latest_timestamp": 1755447299975
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 20.0,
+    "tracking_coverage": 80.0,
+    "tracking_missing": 75.0,
+    "cookie_overlap": 100.0,
+    "cookie_coverage": 0.0,
+    "cookie_missing": 60.0,
+    "storage_overlap": 77.77777777777779,
+    "storage_coverage": 22.22222222222222,
+    "storage_missing": 0.0,
+    "total_overlap_rate": 65.92592592592592,
+    "total_coverage_rate": 51.111111111111114,
+    "total_missing_rate": 67.5
+  }
+}

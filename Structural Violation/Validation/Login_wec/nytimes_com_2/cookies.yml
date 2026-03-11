@@ -1,0 +1,733 @@
+- name: nyt-check3pc
+  domain: static01.nyt.com
+  path: /
+  value: 'true'
+  expires: 2025-08-20T15:18:34.000Z
+  log:
+    stack:
+      - columnNumber: 25
+        lineNumber: 11
+        fileName: https://static01.nyt.com/ads/tpc-check.html
+        functionName: setCookie
+        source: '    at setCookie (https://static01.nyt.com/ads/tpc-check.html:11:25)'
+      - columnNumber: 5
+        lineNumber: 40
+        fileName: https://static01.nyt.com/ads/tpc-check.html
+        source: '    at https://static01.nyt.com/ads/tpc-check.html:40:5'
+    type: Cookie.JS
+    location: https://www.nytimes.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _chartbeat4
+  domain: nytimes.com
+  path: /
+  value: t=BFlvd6duTa_DGlAHzBjyNhkCne-n0&E=0&x=3094&c=0.07&y=4057&w=927
+  expires: 2025-08-20T15:14:40.000Z
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _v__cb_cp
+  domain: nytimes.com
+  path: /
+  value: BK0CwNBjIjAcBsl1oljHw3YCWymbx
+  expires: 2025-08-20T15:14:40.000Z
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: dd_cookie_test_20732733-3a47-4406-8b0f-4a44f12f714c
+  domain: www.nytimes.com
+  path: /
+  value: test
+  expires: 2025-08-20T15:14:34.000Z
+  log:
+    stack:
+      - columnNumber: 6141
+        lineNumber: 1
+        fileName: https://www.datadoghq-browser-agent.com/us1/v6/datadog-rum.js
+        functionName: dt
+        source: '    at dt (https://www.datadoghq-browser-agent.com/us1/v6/datadog-rum.js:1:6141)'
+      - columnNumber: 8371
+        lineNumber: 1
+        fileName: https://www.datadoghq-browser-agent.com/us1/v6/datadog-rum.js
+        source: '    at https://www.datadoghq-browser-agent.com/us1/v6/datadog-rum.js:1:8371'
+    type: Cookie.JS
+    location: >-
+      https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: iter_id
+  value: >-
+    eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhaWQiOiI2OGE1ZTYyMDFiYzgyMmQyNDY1NzAwY2QiLCJjb21wYW55X2lkIjoiNWMwOThiM2QxNjU0YzEwMDAxMmM2OGY5IiwiaWF0IjoxNzU1NzAyODE2fQ.jWCdLzOlwmpyzhV-iwMpWrurj4Cw-Aq3CwwivgC2YkM
+  domain: nytimes.com
+  path: /
+  expires: 1790262816.95745
+  size: 210
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:13:36.957Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 920
+        lineNumber: 2
+        fileName: https://platform.iteratehq.com/match-prod-d8d3a28dbf24d5fb1ed8.js
+        functionName: o.i [as set]
+        source: '    at o.i [as set] (https://platform.iteratehq.com/match-prod-d8d3a28dbf24d5fb1ed8.js:2:920)'
+      - columnNumber: 48074
+        lineNumber: 2
+        fileName: https://platform.iteratehq.com/match-prod-d8d3a28dbf24d5fb1ed8.js
+        functionName: Object.saveAuth
+        source: '    at Object.saveAuth (https://platform.iteratehq.com/match-prod-d8d3a28dbf24d5fb1ed8.js:2:48074)'
+    type: Cookie.JS
+    location: >-
+      https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html
+  firstPartyStorage: false
+- name: gpp-string
+  value: '",,DBABLA~BVQqAAAAAABo.QA"'
+  domain: nytimes.com
+  path: /
+  expires: 1789872815.699246
+  size: 36
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-20T02:53:35.699Z
+  expiresDays: 395.49
+  log:
+    stack:
+      - fileName: https://purr.nytimes.com/v1/purr-cache
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://purr.nytimes.com/v1/purr-cache
+    type: Cookie.HTTP
+    location: >-
+      https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html
+  firstPartyStorage: false
+- name: purr-pref-agent
+  value: <G_<C_<T0<Tp1_<Tp2_<Tp3_<Tp4_<Tp7_<a0_
+  domain: nytimes.com
+  path: /
+  expires: 1789872815.699192
+  size: 53
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-20T02:53:35.699Z
+  expiresDays: 395.49
+  log:
+    stack:
+      - fileName: https://purr.nytimes.com/v1/purr-cache
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://purr.nytimes.com/v1/purr-cache
+    type: Cookie.HTTP
+    location: >-
+      https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html
+  firstPartyStorage: false
+- name: purr-cache
+  value: <G_<C_<T0<Tp1_<Tp2_<Tp3_<Tp4_<Tp7_<a0_<K0<S0<r<ua
+  domain: nytimes.com
+  path: /
+  expires: 1789872815.698993
+  size: 59
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-20T02:53:35.698Z
+  expiresDays: 395.49
+  log:
+    stack:
+      - fileName: https://purr.nytimes.com/v1/purr-cache
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://purr.nytimes.com/v1/purr-cache
+    type: Cookie.HTTP
+    location: >-
+      https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html
+  firstPartyStorage: false
+- name: _cb
+  value: Bmi6cwDxdcbqmr77h
+  domain: nytimes.com
+  path: /
+  expires: 1789830815
+  size: 20
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:13:35.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html
+  firstPartyStorage: false
+- name: _chartbeat2
+  value: .1755702815944.1755702815944.1.Ch9143DZqfd1C-8Aa0WuKCpm_hWt.1
+  domain: nytimes.com
+  path: /
+  expires: 1789830815
+  size: 72
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:13:35.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html
+  firstPartyStorage: false
+- name: _v__chartbeat3
+  value: BDWUVECBp2veBZuqFp
+  domain: nytimes.com
+  path: /
+  expires: 1789830815
+  size: 32
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:13:35.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html
+  firstPartyStorage: false
+- name: nyt-a
+  value: PBwCKjSzVDHdtzXcOzyYcc
+  domain: nytimes.com
+  path: /
+  expires: 1787238819.357148
+  size: 27
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:13:39.357Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: _dd_s
+  value: aid=b271fadb-5ba9-41c7-9823-a21318d54924&rum=0&expire=1755703718903
+  domain: www.nytimes.com
+  path: /
+  expires: 1787238818
+  size: 72
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://nytimes.com
+    hasCrossSiteAncestor: false
+  expiresUTC: 2026-08-20T15:13:38.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 6141
+        lineNumber: 1
+        fileName: https://www.datadoghq-browser-agent.com/us1/v6/datadog-rum.js
+        functionName: dt
+        source: '    at dt (https://www.datadoghq-browser-agent.com/us1/v6/datadog-rum.js:1:6141)'
+      - columnNumber: 8513
+        lineNumber: 1
+        fileName: https://www.datadoghq-browser-agent.com/us1/v6/datadog-rum.js
+        functionName: Bt
+        source: '    at Bt (https://www.datadoghq-browser-agent.com/us1/v6/datadog-rum.js:1:8513)'
+    type: Cookie.JS
+    location: >-
+      https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html
+  firstPartyStorage: false
+- name: datadome
+  value: >-
+    VYu8X~J_7HWw4pjeh97j5fPvi65JhKSFVJoOipKNphOvLiXGSSIGwrE9CMioPw1ZuuDTC6XxVTTS~MgY_rgNfiLIcEDzXbUzdp3oUcZR6lSS97WboZjph5UILIFMs3NY
+  domain: www.nytimes.com
+  path: /
+  expires: 1787238816.28832
+  size: 136
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:13:36.288Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 94736
+        lineNumber: 2
+        fileName: https://dd.nytimes.com/tags.js
+        functionName: t.exports.setCookie
+        source: '    at t.exports.setCookie (https://dd.nytimes.com/tags.js:2:94736)'
+      - columnNumber: 107884
+        lineNumber: 2
+        fileName: https://dd.nytimes.com/tags.js
+        functionName: d.onreadystatechange
+        source: '    at d.onreadystatechange (https://dd.nytimes.com/tags.js:2:107884)'
+    type: Cookie.JS
+    location: >-
+      https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html
+  firstPartyStorage: false
+- name: nyt-jkidd
+  value: >-
+    uid=0&lastRequest=1755702815309&activeDays=%5B0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C1%5D&adv=1&a7dv=1&a14dv=1&a21dv=1&lastKnownType=anon&newsStartDate=&entitlements=
+  domain: nytimes.com
+  path: /
+  expires: 1787238815.709604
+  size: 252
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:13:35.709Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://a.nytimes.com/svc/nyt/data-layer?assetUrl=https%3A%2F%2Fwww.nytimes.com%2Fvideo%2Fworld%2Fmiddleeast%2F100000010331461%2Fgaza-city-israel-hamas-war.html&caller_id=nyt-vi&jkcb=1755702815310&referrer=&sourceApp=nyt-vi
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://a.nytimes.com/svc/nyt/data-layer?assetUrl=https%3A%2F%2Fwww.nytimes.com%2Fvideo%2Fworld%2Fmiddleeast%2F100000010331461%2Fgaza-city-israel-hamas-war.html&caller_id=nyt-vi&jkcb=1755702815310&referrer=&sourceApp=nyt-vi
+    type: Cookie.HTTP
+    location: >-
+      https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html
+  firstPartyStorage: false
+- name: jkidd-p
+  value: prevPage=&currPage=
+  domain: a.nytimes.com
+  path: /
+  expires: 1787238815.709297
+  size: 26
+  httpOnly: true
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:13:35.709Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://a.nytimes.com/svc/nyt/data-layer?assetUrl=https%3A%2F%2Fwww.nytimes.com%2Fvideo%2Fworld%2Fmiddleeast%2F100000010331461%2Fgaza-city-israel-hamas-war.html&caller_id=nyt-vi&jkcb=1755702815310&referrer=&sourceApp=nyt-vi
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://a.nytimes.com/svc/nyt/data-layer?assetUrl=https%3A%2F%2Fwww.nytimes.com%2Fvideo%2Fworld%2Fmiddleeast%2F100000010331461%2Fgaza-city-israel-hamas-war.html&caller_id=nyt-vi&jkcb=1755702815310&referrer=&sourceApp=nyt-vi
+    type: Cookie.HTTP
+    location: >-
+      https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html
+  firstPartyStorage: false
+- name: sessionIndex
+  value: 1|1755702814272|PBwCKjSzVDHdtzXcOzyYcc|1755702814272
+  domain: et.nytimes.com
+  path: /
+  expires: 1787238814.72162
+  size: 64
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:13:34.721Z
+  expiresDays: 365
+  firstPartyStorage: false
+- name: nyt-purr
+  value: cfhhpnahhudlhulssdds2fdnd
+  domain: nytimes.com
+  path: /
+  expires: 1787238814.127304
+  size: 33
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:13:34.127Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: RT
+  value: >-
+    "z=1&dm=nytimes.com&si=f197d806-7d67-44ae-b111-76048c4f4a3f&ss=mek44hbn&sl=1&tt=1zh&bcn=%2F%2F0217991c.akstat.io%2F&ld=22x"
+  domain: nytimes.com
+  path: /
+  expires: 1756307616
+  size: 125
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T15:13:36.000Z
+  expiresDays: 7
+  log:
+    stack:
+      - columnNumber: 7128
+        lineNumber: 10
+        fileName: https://s.go-mpulse.net/boomerang/ATH8A-MAMN8-XPXCH-N5KAX-8D239
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://s.go-mpulse.net/boomerang/ATH8A-MAMN8-XPXCH-N5KAX-8D239:10:7128)'
+      - columnNumber: 118775
+        lineNumber: 10
+        fileName: https://s.go-mpulse.net/boomerang/ATH8A-MAMN8-XPXCH-N5KAX-8D239
+        functionName: Object.updateCookie
+        source: '    at Object.updateCookie (https://s.go-mpulse.net/boomerang/ATH8A-MAMN8-XPXCH-N5KAX-8D239:10:118775)'
+    type: Cookie.JS
+    location: >-
+      https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html
+  firstPartyStorage: false
+- name: et-ppvid
+  value: >-
+    https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html=qwIuT56tSWqFqHxUdM7Esd0E
+  domain: et.nytimes.com
+  path: /
+  expires: 1755789219.357641
+  size: 127
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T15:13:39.357Z
+  expiresDays: 1
+  firstPartyStorage: false
+- name: nyt-gdpr
+  value: '1'
+  domain: nytimes.com
+  path: /
+  expires: 1755724419.028656
+  size: 9
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T21:13:39.028Z
+  expiresDays: 0.25
+  log:
+    stack:
+      - fileName: >-
+          https://www.nytimes.com/vi-assets/static-assets/siteIndexContent-4d1c7861bfd46f3ee58c.js
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.nytimes.com/vi-assets/static-assets/siteIndexContent-4d1c7861bfd46f3ee58c.js
+    type: Cookie.HTTP
+    location: >-
+      https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html
+  firstPartyStorage: false
+- name: sessionActive
+  value: 'true'
+  domain: et.nytimes.com
+  path: /
+  expires: 1755704619.357507
+  size: 17
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:43:39.357Z
+  expiresDays: 0.02
+  firstPartyStorage: false
+- name: _cb_svref
+  value: external
+  domain: nytimes.com
+  path: /
+  expires: 1755704615
+  size: 17
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:43:35.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html
+  firstPartyStorage: false
+- name: datadome
+  domain: nytimes.com
+  path: /
+  value: '0'
+  expires: 1970-01-01T00:00:00.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://www.nytimes.com/vi-assets/static-assets/siteIndexContent-4d1c7861bfd46f3ee58c.js
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.nytimes.com/vi-assets/static-assets/siteIndexContent-4d1c7861bfd46f3ee58c.js
+    type: Cookie.HTTP
+    location: >-
+      https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html
+  expiresDays: -20320.63
+  session: false
+  firstPartyStorage: false
+- name: nyt-traceid
+  value: 000000000000000075c4114a59433407
+  domain: nytimes.com
+  path: /
+  expires: -1
+  size: 43
+  httpOnly: false
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: >-
+          https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: jkidd-s
+  value: referrer=&landing=&start=1755702815309&isNew=1&pageIndex=1
+  domain: a.nytimes.com
+  path: /
+  expires: -1
+  size: 65
+  httpOnly: true
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: >-
+          https://a.nytimes.com/svc/nyt/data-layer?assetUrl=https%3A%2F%2Fwww.nytimes.com%2Fvideo%2Fworld%2Fmiddleeast%2F100000010331461%2Fgaza-city-israel-hamas-war.html&caller_id=nyt-vi&jkcb=1755702815310&referrer=&sourceApp=nyt-vi
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://a.nytimes.com/svc/nyt/data-layer?assetUrl=https%3A%2F%2Fwww.nytimes.com%2Fvideo%2Fworld%2Fmiddleeast%2F100000010331461%2Fgaza-city-israel-hamas-war.html&caller_id=nyt-vi&jkcb=1755702815310&referrer=&sourceApp=nyt-vi
+    type: Cookie.HTTP
+    location: >-
+      https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html
+  firstPartyStorage: false
+- name: GCLB
+  domain: www.nytimes.com
+  path: /
+  value: '"fb38e2dadc9e00eb"'
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://www.nytimes.com/statsig/rgstr?k=client-AkrHGgWqd8ygLMakFYSt6a5N7t1RFjTPb6XlY95T3hb&st=js-on-device-eval-client&sv=3.12.1&t=1755702815773&sid=21db8c98-696a-4026-85c5-637bc72be203&ec=3
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.nytimes.com/statsig/rgstr?k=client-AkrHGgWqd8ygLMakFYSt6a5N7t1RFjTPb6XlY95T3hb&st=js-on-device-eval-client&sv=3.12.1&t=1755702815773&sid=21db8c98-696a-4026-85c5-637bc72be203&ec=3
+    type: Cookie.HTTP
+    location: >-
+      https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html
+  session: true
+  firstPartyStorage: false
+- name: _cbt
+  domain: nytimes.com
+  path: /video/world/middleeast/100000010331461
+  value: _cbt
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 211
+        lineNumber: 18
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: mb
+        source: '    at mb (https://static.chartbeat.com/js/chartbeat_video.js:18:211)'
+      - columnNumber: 128
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: jc
+        source: '    at jc (https://static.chartbeat.com/js/chartbeat_video.js:36:128)'
+    type: Cookie.JS
+    location: >-
+      https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html
+  session: true
+  firstPartyStorage: false
+- name: dd_testcookie
+  domain: www.nytimes.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 53157
+        lineNumber: 2
+        fileName: https://dd.nytimes.com/tags.js
+        functionName: In.D
+        source: '    at In.D (https://dd.nytimes.com/tags.js:2:53157)'
+      - columnNumber: 24965
+        lineNumber: 2
+        fileName: https://dd.nytimes.com/tags.js
+        source: '    at https://dd.nytimes.com/tags.js:2:24965'
+    type: Cookie.JS
+    location: >-
+      https://www.nytimes.com/video/world/middleeast/100000010331461/gaza-city-israel-hamas-war.html
+  session: true
+  firstPartyStorage: false

@@ -1,0 +1,135 @@
+- url: https://s0.wp.com/wp-content/js/bilmur.min.js?m=202533
+  query:
+    m: 202533
+  filter: '||wp.com/wp-content/js/bilmur.min.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:46 GMT
+  stack:
+    - fileName: >-
+        https://timesofsandiego.com/sports/2014/04/11/u-s-womens-soccer-team-beats-china-3-0-qualcomm/
+      source: >-
+        requested from
+        https://timesofsandiego.com/sports/2014/04/11/u-s-womens-soccer-team-beats-china-3-0-qualcomm/
+        and matched with easyprivacy.txt filter
+        ||wp.com/wp-content/js/bilmur.min.js
+  occurrances: 1
+- url: https://cdn.parsely.com/keys/timesofsandiego.com/p.js?ver=3.20.6
+  query:
+    ver: 3.20.6
+  filter: '||parsely.com/keys/$script,third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:46 GMT
+  stack:
+    - fileName: >-
+        https://timesofsandiego.com/sports/2014/04/11/u-s-womens-soccer-team-beats-china-3-0-qualcomm/
+      source: >-
+        requested from
+        https://timesofsandiego.com/sports/2014/04/11/u-s-womens-soccer-team-beats-china-3-0-qualcomm/
+        and matched with easyprivacy.txt filter
+        ||parsely.com/keys/$script,third-party
+  occurrances: 1
+- url: >-
+    https://timesofsandiego.com/wp-content/plugins/jetpack/_inc/build/sharedaddy/sharing.min.js?ver=15.0-a.3
+  query:
+    ver: 15.0-a.3
+  filter: /sharedaddy/sharing.min.js
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:24:46 GMT
+  stack:
+    - fileName: >-
+        https://timesofsandiego.com/sports/2014/04/11/u-s-womens-soccer-team-beats-china-3-0-qualcomm/
+      source: >-
+        requested from
+        https://timesofsandiego.com/sports/2014/04/11/u-s-womens-soccer-team-beats-china-3-0-qualcomm/
+        and matched with fanboy-annoyance.txt filter /sharedaddy/sharing.min.js
+  occurrances: 1
+- url: >-
+    https://api.pinterest.com/v1/urls/count.json?callback=WPCOMSharing.update_pinterest_count&url=https%3A%2F%2Ftimesofsandiego.com%2Fsports%2F2014%2F04%2F11%2Fu-s-womens-soccer-team-beats-china-3-0-qualcomm%2F
+  query:
+    callback: WPCOMSharing.update_pinterest_count
+    url: >-
+      https://timesofsandiego.com/sports/2014/04/11/u-s-womens-soccer-team-beats-china-3-0-qualcomm/
+  filter: '||pinterest.com/v1/urls/count.json$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:24:47 GMT
+  stack:
+    - fileName: >-
+        https://timesofsandiego.com/sports/2014/04/11/u-s-womens-soccer-team-beats-china-3-0-qualcomm/
+      source: >-
+        requested from
+        https://timesofsandiego.com/sports/2014/04/11/u-s-womens-soccer-team-beats-china-3-0-qualcomm/
+        and matched with fanboy-annoyance.txt filter
+        ||pinterest.com/v1/urls/count.json$third-party
+  occurrances: 1
+- url: >-
+    https://pixel.wp.com/g.gif?v=wpcom-no-pv&x_sharing-count-request=pinterest&r=0.9110679661089174
+  query:
+    v: wpcom-no-pv
+    x_sharing-count-request: pinterest
+    r: 0.9110679661089174
+  filter: '||pixel.wp.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:47 GMT
+  stack:
+    - fileName: >-
+        https://timesofsandiego.com/sports/2014/04/11/u-s-womens-soccer-team-beats-china-3-0-qualcomm/
+      source: >-
+        requested from
+        https://timesofsandiego.com/sports/2014/04/11/u-s-womens-soccer-team-beats-china-3-0-qualcomm/
+        and matched with easyprivacy.txt filter ||pixel.wp.com^
+  occurrances: 1
+- url: https://www.youtube.com/generate_204?17Z9cg
+  query:
+    17Z9cg: null
+  filter: /generate_204?$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:48 GMT
+  stack:
+    - fileName: https://www.youtube.com/embed/_qVpRPgAWzc?feature=oembed
+      source: >-
+        requested from https://www.youtube.com/embed/_qVpRPgAWzc?feature=oembed
+        and matched with easyprivacy.txt filter /generate_204?$image
+  occurrances: 1
+- url: https://play.google.com/log?hasfast=true&authuser=0&format=json
+  query:
+    hasfast: true
+    authuser: 0
+    format: json
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:48 GMT
+  stack:
+    - fileName: https://www.youtube.com/embed/_qVpRPgAWzc?feature=oembed
+      source: >-
+        requested from https://www.youtube.com/embed/_qVpRPgAWzc?feature=oembed
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://cdn.privacy-mgmt.com/wrapper/v2/pv-data?hasCsp=true&env=prod&ch=47213235149078830851364545950706927&scriptVersion=4.37.1&scriptType=unified
+  query:
+    hasCsp: true
+    env: prod
+    ch: 4.721323514907883e+34
+    scriptVersion: 4.37.1
+    scriptType: unified
+  filter: /v2/pv-data?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:48 GMT
+  stack:
+    - source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        /v2/pv-data?
+  occurrances: 2
+- url: https://www.youtube.com/youtubei/v1/log_event?alt=json
+  query:
+    alt: json
+  filter: '||youtube.com/youtubei/v1/log_event?'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:24:50 GMT
+  stack:
+    - fileName: https://www.youtube.com/embed/_qVpRPgAWzc?feature=oembed
+      source: >-
+        requested from https://www.youtube.com/embed/_qVpRPgAWzc?feature=oembed
+        and matched with easyprivacy.txt filter
+        ||youtube.com/youtubei/v1/log_event?
+  occurrances: 1

@@ -1,0 +1,1352 @@
+- name: ar_debug
+  domain: region1.google-analytics.com
+  path: /
+  value: '1'
+  expires: 2025-11-18T15:11:30.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://region1.google-analytics.com/privacy-sandbox/register-conversion?_c=1&cid=1068881337.1755702691&dbk=17484198376004894318&dma=0&en=page_view&gtm=45je58i1v873431283z876535019za200zb76535019zd76535019&npa=0&tid=G-XQCGTLW8NV&dl=https%3A%2F%2Fwww.ndtv.com%3F
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://region1.google-analytics.com/privacy-sandbox/register-conversion?_c=1&cid=1068881337.1755702691&dbk=17484198376004894318&dma=0&en=page_view&gtm=45je58i1v873431283z876535019za200zb76535019zd76535019&npa=0&tid=G-XQCGTLW8NV&dl=https%3A%2F%2Fwww.ndtv.com%3F
+    type: Cookie.HTTP
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: id5
+  domain: id5-sync.com
+  path: /
+  value: ce3ef79f-4298-7e81-b635-38816ecd5b35#1755702689761#1
+  expires: 2025-11-18T15:11:29.000Z
+  log:
+    stack:
+      - fileName: https://id5-sync.com/bounce
+        source: set in Set-Cookie HTTP response header for https://id5-sync.com/bounce
+    type: Cookie.HTTP
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: _chartbeat4
+  domain: ndtv.com
+  path: /
+  value: t=Dk5iEHCBg3mtBF0ew7CEnuUsCTRZAR&E=0&x=2768&c=0.13&y=3695&w=927
+  expires: 2025-08-20T15:12:37.000Z
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _rdc1755702689965
+  domain: ndtv.com
+  path: /
+  value: writeable
+  expires: 2025-08-20T15:11:39.000Z
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _ga_EDK4P8CHKM
+  value: GS2.1.s1755702691$o1$g0$t1755702692$j59$l0$h0
+  domain: ndtv.com
+  path: /
+  expires: 1790262692.295161
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:11:32.295Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 493
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=G-EDK4P8CHKM&cx=c&gtm=45je58i1v873431283za200zb76535019
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/destination?id=G-EDK4P8CHKM&cx=c&gtm=45je58i1v873431283za200zb76535019:493:273)'
+      - columnNumber: 239
+        lineNumber: 495
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=G-EDK4P8CHKM&cx=c&gtm=45je58i1v873431283za200zb76535019
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/destination?id=G-EDK4P8CHKM&cx=c&gtm=45je58i1v873431283za200zb76535019:495:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  firstPartyStorage: false
+- name: __utma
+  value: 165355488.1068881337.1755702691.1755702691.1755702691.1
+  domain: ndtv.com
+  path: /
+  expires: 1790262692.272617
+  size: 61
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:11:32.272Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 222
+        lineNumber: 28
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: X
+        source: '    at X (https://ssl.google-analytics.com/ga.js:28:222)'
+      - columnNumber: 654
+        lineNumber: 39
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: Xc
+        source: '    at Xc (https://ssl.google-analytics.com/ga.js:39:654)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  firstPartyStorage: false
+- name: _ga_XQCGTLW8NV
+  value: GS2.1.s1755702690$o1$g0$t1755702692$j58$l0$h719774048
+  domain: ndtv.com
+  path: /
+  expires: 1790262692.21609
+  size: 67
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:11:32.216Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 534
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-XQCGTLW8NV&cx=c&gtm=45He58i1v76535019za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-XQCGTLW8NV&cx=c&gtm=45He58i1v76535019za200:534:273)'
+      - columnNumber: 239
+        lineNumber: 536
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-XQCGTLW8NV&cx=c&gtm=45He58i1v76535019za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-XQCGTLW8NV&cx=c&gtm=45He58i1v76535019za200:536:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.1068881337.1755702691
+  domain: ndtv.com
+  path: /
+  expires: 1790262691.129747
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:11:31.129Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 493
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=G-EDK4P8CHKM&cx=c&gtm=45je58i1v873431283za200zb76535019
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/destination?id=G-EDK4P8CHKM&cx=c&gtm=45je58i1v873431283za200zb76535019:493:273)'
+      - columnNumber: 239
+        lineNumber: 495
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=G-EDK4P8CHKM&cx=c&gtm=45je58i1v873431283za200zb76535019
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/destination?id=G-EDK4P8CHKM&cx=c&gtm=45je58i1v873431283za200zb76535019:495:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  firstPartyStorage: false
+- name: _ga_WHYDFTB5HJ
+  value: GS2.1.s1755702690$o1$g0$t1755702690$j60$l0$h0
+  domain: ndtv.com
+  path: /
+  expires: 1790262691.032451
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:11:31.032Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 477
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=G-WHYDFTB5HJ&cx=c&gtm=45je58i1v873431283za200zb76535019
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/destination?id=G-WHYDFTB5HJ&cx=c&gtm=45je58i1v873431283za200zb76535019:477:273)'
+      - columnNumber: 239
+        lineNumber: 479
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=G-WHYDFTB5HJ&cx=c&gtm=45je58i1v873431283za200zb76535019
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/destination?id=G-WHYDFTB5HJ&cx=c&gtm=45je58i1v873431283za200zb76535019:479:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  firstPartyStorage: false
+- name: _cb
+  value: DCX6IIDnMZ98DD8eO8
+  domain: ndtv.com
+  path: /
+  expires: 1789830689
+  size: 21
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:11:29.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  firstPartyStorage: false
+- name: _chartbeat2
+  value: .1755702689857.1755702689857.1.WME8-Cn9PXE7OQ1NBfhW6ACCtgHg.1
+  domain: ndtv.com
+  path: /
+  expires: 1789830689
+  size: 72
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:11:29.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  firstPartyStorage: false
+- name: __utmz
+  value: 165355488.1755702691.1.1.utmcsr=(direct)|utmccn=(direct)|utmcmd=(none)
+  domain: ndtv.com
+  path: /
+  expires: 1771470692
+  size: 76
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-19T03:11:32.000Z
+  expiresDays: 182.5
+  log:
+    stack:
+      - columnNumber: 222
+        lineNumber: 28
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: X
+        source: '    at X (https://ssl.google-analytics.com/ga.js:28:222)'
+      - columnNumber: 769
+        lineNumber: 39
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: Xc
+        source: '    at Xc (https://ssl.google-analytics.com/ga.js:39:769)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  firstPartyStorage: false
+- name: __eoi
+  value: >-
+    ID=ba34368e3ca2ecb4:T=1755702690:RT=1755702690:S=AA-Afja9D-x8KZVr8izrXRcEiBvt
+  domain: ndtv.com
+  path: /
+  expires: 1771254690
+  size: 82
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T15:11:30.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 293
+        lineNumber: 615
+        fileName: https://imasdk.googleapis.com/js/sdkloader/ima3.js
+        functionName: m.set
+        source: '    at m.set (https://imasdk.googleapis.com/js/sdkloader/ima3.js:615:293)'
+      - columnNumber: 237
+        lineNumber: 618
+        fileName: https://imasdk.googleapis.com/js/sdkloader/ima3.js
+        functionName: zT
+        source: '    at zT (https://imasdk.googleapis.com/js/sdkloader/ima3.js:618:237)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  firstPartyStorage: false
+- name: _gcl_au
+  value: 1.1.1299017476.1755702690
+  domain: ndtv.com
+  path: /
+  expires: 1763478690
+  size: 32
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T15:11:30.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 502
+        fileName: https://www.googletagmanager.com/gtm.js?id=GTM-N2R2KQQ
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtm.js?id=GTM-N2R2KQQ:502:273)'
+      - columnNumber: 239
+        lineNumber: 504
+        fileName: https://www.googletagmanager.com/gtm.js?id=GTM-N2R2KQQ
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtm.js?id=GTM-N2R2KQQ:504:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  firstPartyStorage: false
+- name: pbjs-unifiedid
+  value: >-
+    %7B%22TDID_LOOKUP%22%3A%22FALSE%22%2C%22TDID_CREATED_AT%22%3A%222025-08-20T15%3A11%3A29%22%7D
+  domain: www.ndtv.com
+  path: /
+  expires: 1760886690
+  size: 107
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T15:11:30.000Z
+  expiresDays: 60
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  firstPartyStorage: false
+- name: pbjs-unifiedid_cst
+  value: zix7LPQsHA%3D%3D
+  domain: www.ndtv.com
+  path: /
+  expires: 1760886690
+  size: 34
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T15:11:30.000Z
+  expiresDays: 60
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  firstPartyStorage: false
+- name: _sharedID
+  value: 424b5e4b-c326-4b3d-a6b4-915d4602ca66
+  domain: ndtv.com
+  path: /
+  expires: 1758294689
+  size: 45
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:11:29.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  firstPartyStorage: false
+- name: _sharedID_cst
+  value: zix7LPQsHA%3D%3D
+  domain: ndtv.com
+  path: /
+  expires: 1758294689
+  size: 29
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:11:29.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  firstPartyStorage: false
+- name: __usrCntry
+  value: GB
+  domain: www.ndtv.com
+  path: /
+  expires: 1755789089
+  size: 12
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T15:11:29.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 29
+        lineNumber: 105
+        fileName: >-
+          https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+        functionName: setCookie
+        source: '    at setCookie (https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408:105:29)'
+      - columnNumber: 21
+        lineNumber: 596
+        fileName: >-
+          https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+        source: '    at https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408:596:21'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  firstPartyStorage: false
+- name: english_session
+  value: >-
+    eyJpdiI6Iko0cHlDWi92SDZsQ01acXhtaHdsMXc9PSIsInZhbHVlIjoiMmt1VENwT1lkcnFvMWdrNTBUcW5ybFFJMlBVTzRsY3hVU1RNUHRtRUoydk91OFhDbWNTRjJreXJ0VzhITC9zNDdFd29UL2hWR2ZOUnVOV0tlVXJqQWNBMitYV2xuUTdhaE8xZFkybTZpZlhzczY5ZHpMTndmcC83ZWRodFFxL0ciLCJtYWMiOiI4ZjRhNzRmYTUwMzk1MjUxMzIxZTQ1NDVhNzg4YTI4YTg2NTU1ZmZhMGMxZGU2NjQ1ZmMwYTE4NGUzZWI3ZjA3IiwidGFnIjoiIn0%3D
+  domain: www.ndtv.com
+  path: /
+  expires: 1755709889.065805
+  size: 357
+  httpOnly: true
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T17:11:29.065Z
+  expiresDays: 0.08
+  log:
+    stack:
+      - fileName: >-
+          https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: XSRF-TOKEN
+  value: >-
+    eyJpdiI6ImI1SklTU1UyeG9ZZ2w5SmJiUnZvR1E9PSIsInZhbHVlIjoiYXU5U05TblBxekNBMTdiUWhaa3NIRWtuT0syaXFqcUE5RWZ2R0lyL0FlSlk5VXNKOWZaQkZxRHJycUhpditvV1lKNis4aytyeTRaMFNYbEJidlo0cmZZaXp3bTZHVjV3VnJNem9ONHh2STVIVlF5RlR3aDZmTElDR21NTUk3YVkiLCJtYWMiOiI4ZDAxZWQ4ZjNmZjlmMmI1ZTc2Nzg4YTA2OTRjOTVlMmI0Y2VkZDVkMzg1MDRhMWEyYjg1NjdjMGQ2NDhjNGM2IiwidGFnIjoiIn0%3D
+  domain: www.ndtv.com
+  path: /
+  expires: 1755709889.065613
+  size: 352
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T17:11:29.065Z
+  expiresDays: 0.08
+  log:
+    stack:
+      - fileName: >-
+          https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: tvc_adBlocker_check
+  value: '1'
+  domain: ndtv.com
+  path: /
+  expires: 1755704492
+  size: 20
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:41:32.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 28
+        lineNumber: 5
+        fileName: https://www.googletagmanager.com/gtm.js?id=GTM-N2R2KQQ
+        functionName: Function.eval
+        source: '    at Function.eval (https://www.googletagmanager.com/gtm.js?id=GTM-N2R2KQQ:5:28'
+      - columnNumber: 497
+        lineNumber: 202
+        fileName: https://www.googletagmanager.com/gtm.js?id=GTM-N2R2KQQ
+        functionName: La.H
+        source: '    at La.H (https://www.googletagmanager.com/gtm.js?id=GTM-N2R2KQQ:202:497)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  firstPartyStorage: false
+- name: __utmb
+  value: 165355488.4.9.1755702692271
+  domain: ndtv.com
+  path: /
+  expires: 1755704492
+  size: 33
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:41:32.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 222
+        lineNumber: 28
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: X
+        source: '    at X (https://ssl.google-analytics.com/ga.js:28:222)'
+      - columnNumber: 688
+        lineNumber: 39
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: Xc
+        source: '    at Xc (https://ssl.google-analytics.com/ga.js:39:688)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  firstPartyStorage: false
+- name: _cb_svref
+  value: external
+  domain: ndtv.com
+  path: /
+  expires: 1755704489
+  size: 17
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:41:29.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  firstPartyStorage: false
+- name: __utmt
+  value: '1'
+  domain: ndtv.com
+  path: /
+  expires: 1755703290
+  size: 7
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:21:30.000Z
+  expiresDays: 0.01
+  log:
+    stack:
+      - columnNumber: 222
+        lineNumber: 28
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: X
+        source: '    at X (https://ssl.google-analytics.com/ga.js:28:222)'
+      - columnNumber: 265
+        lineNumber: 57
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: hf
+        source: '    at hf (https://ssl.google-analytics.com/ga.js:57:265)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  firstPartyStorage: false
+- name: __utmc
+  value: '165355488'
+  domain: ndtv.com
+  path: /
+  expires: -1
+  size: 15
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 222
+        lineNumber: 28
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: X
+        source: '    at X (https://ssl.google-analytics.com/ga.js:28:222)'
+      - columnNumber: 722
+        lineNumber: 39
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: Xc
+        source: '    at Xc (https://ssl.google-analytics.com/ga.js:39:722)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  firstPartyStorage: false
+- name: _cbt
+  domain: ndtv.com
+  path: /video
+  value: _cbt
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 390
+        lineNumber: 16
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: Xa
+        source: '    at Xa (https://static.chartbeat.com/js/chartbeat.js:16:390)'
+      - columnNumber: 128
+        lineNumber: 34
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: Rb
+        source: '    at Rb (https://static.chartbeat.com/js/chartbeat.js:34:128)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702689975_sharedId
+  domain: www.ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702689975_sharedId
+  domain: ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702689975_sharedId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702689986_sharedId
+  domain: www.ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702689986_sharedId
+  domain: ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702689986_sharedId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702690295_33acrossId
+  domain: www.ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702690295_33acrossId
+  domain: ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702690295_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702690311_33acrossId
+  domain: www.ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702690311_33acrossId
+  domain: ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702690311_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702690318_33acrossId
+  domain: www.ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702690318_33acrossId
+  domain: ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702690318_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702690322_33acrossId
+  domain: www.ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702690322_33acrossId
+  domain: ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702690322_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702690328_33acrossId
+  domain: www.ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702690328_33acrossId
+  domain: ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702690328_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702690331_33acrossId
+  domain: www.ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702690331_33acrossId
+  domain: ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702690331_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702690334_33acrossId
+  domain: www.ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702690334_33acrossId
+  domain: ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702690334_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-says-bihar-deputy-chief-minister-has-2-voter-ids-he-replies-978408
+  session: true
+  firstPartyStorage: false

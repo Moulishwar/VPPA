@@ -1,0 +1,697 @@
+- name: __cf_bm
+  domain: onesignal.com
+  path: /
+  value: >-
+    Uc7etuwpWSitf_RWm4Pc0ry.9kmyJqD8DcBiabv4jF8-1755703683-1.0.1.1-Uqf44WE7SIurbubOFHja98pvumIcm3ypfuxC3eTxO9eaXcOIRnbxwFPA0vpw3U_ZIoTE434OgEZfa6BYCuiytImatcmntPO69jsaeQQ5MBk
+  expires: 2025-08-20T15:58:03.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://api.onesignal.com/sync/33b5f1fd-593a-463b-85d4-72b0af659279/web?callback=__jp0
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://api.onesignal.com/sync/33b5f1fd-593a-463b-85d4-72b0af659279/web?callback=__jp0
+    type: Cookie.HTTP
+    location: >-
+      https://www.thesun.co.uk/video/tv/36156517/love-island-finalist-sparks-concern-after-being-spotted-crying-behind-maya-jama/
+  expiresDays: 0.02
+  session: false
+  firstPartyStorage: false
+- name: _parsely_visitor
+  domain: thesun.co.uk
+  path: /
+  value: undefined
+  expires: 2025-08-20T15:28:03.000Z
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/thesun.co.uk/p.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/thesun.co.uk/p.js:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/thesun.co.uk/p.js
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/thesun.co.uk/p.js:7:28423)'
+    type: Cookie.JS
+    location: >-
+      https://www.thesun.co.uk/video/tv/36156517/love-island-finalist-sparks-concern-after-being-spotted-crying-behind-maya-jama/
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: parsely_uuid
+  domain: thesun.co.uk
+  path: /
+  value: undefined
+  expires: 2025-08-20T15:28:03.000Z
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/thesun.co.uk/p.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/thesun.co.uk/p.js:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/thesun.co.uk/p.js
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/thesun.co.uk/p.js:7:28423)'
+    type: Cookie.JS
+    location: >-
+      https://www.thesun.co.uk/video/tv/36156517/love-island-finalist-sparks-concern-after-being-spotted-crying-behind-maya-jama/
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: _parsely_session
+  domain: thesun.co.uk
+  path: /
+  value: undefined
+  expires: 2025-08-20T15:28:03.000Z
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/thesun.co.uk/p.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/thesun.co.uk/p.js:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/thesun.co.uk/p.js
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/thesun.co.uk/p.js:7:28423)'
+    type: Cookie.JS
+    location: >-
+      https://www.thesun.co.uk/video/tv/36156517/love-island-finalist-sparks-concern-after-being-spotted-crying-behind-maya-jama/
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: _parsely_slot_click
+  domain: thesun.co.uk
+  path: /
+  value: undefined
+  expires: 2025-08-20T15:28:03.000Z
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/thesun.co.uk/p.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/thesun.co.uk/p.js:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/thesun.co.uk/p.js
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/thesun.co.uk/p.js:7:28423)'
+    type: Cookie.JS
+    location: >-
+      https://www.thesun.co.uk/video/tv/36156517/love-island-finalist-sparks-concern-after-being-spotted-crying-behind-maya-jama/
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: _nuk_sp_id_
+  value: 4a586923-e3d3-40a2-98df-a4e170af4dd2
+  domain: thesun.co.uk
+  path: /
+  expires: 1787239685.431642
+  size: 47
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:28:05.431Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: https://sac.thesun.co.uk/com.snowplowanalytics.snowplow/tp2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sac.thesun.co.uk/com.snowplowanalytics.snowplow/tp2
+    type: Cookie.HTTP
+    location: >-
+      https://www.thesun.co.uk/video/tv/36156517/love-island-finalist-sparks-concern-after-being-spotted-crying-behind-maya-jama/
+  firstPartyStorage: false
+- name: rc_id2
+  value: 436aa352-7dda-11f0-a639-cdcda8cdd8fb
+  domain: thesun.co.uk
+  path: /
+  expires: 1787239684.434753
+  size: 42
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:28:04.434Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: https://pac.thesun.co.uk/track
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://pac.thesun.co.uk/track
+    type: Cookie.HTTP
+    location: >-
+      https://www.thesun.co.uk/video/tv/36156517/love-island-finalist-sparks-concern-after-being-spotted-crying-behind-maya-jama/
+  firstPartyStorage: false
+- name: rc_id1
+  value: 436aa352-7dda-11f0-a639-cdcda8cdd8fb
+  domain: thesun.co.uk
+  path: /
+  expires: 1787239684.434671
+  size: 42
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:28:04.434Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: https://pac.thesun.co.uk/track
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://pac.thesun.co.uk/track
+    type: Cookie.HTTP
+    location: >-
+      https://www.thesun.co.uk/video/tv/36156517/love-island-finalist-sparks-concern-after-being-spotted-crying-behind-maya-jama/
+  firstPartyStorage: false
+- name: utag_main_v_id
+  value: 0198c8182a01006616a96cadd70005069007b06100590
+  domain: thesun.co.uk
+  path: /
+  expires: 1787239684
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:28:04.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 16
+        lineNumber: 102
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.writeCookie
+        source: '    at Object.writeCookie (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:102:16)'
+      - columnNumber: 13
+        lineNumber: 100
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.prepareAndWriteCookies
+        source: '    at Object.prepareAndWriteCookies (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:100:13)'
+    type: Cookie.JS
+    location: >-
+      https://www.thesun.co.uk/video/tv/36156517/love-island-finalist-sparks-concern-after-being-spotted-crying-behind-maya-jama/
+  firstPartyStorage: false
+- name: utag_main__sn
+  value: '1'
+  domain: thesun.co.uk
+  path: /
+  expires: 1787239684
+  size: 14
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:28:04.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 16
+        lineNumber: 102
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.writeCookie
+        source: '    at Object.writeCookie (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:102:16)'
+      - columnNumber: 13
+        lineNumber: 100
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.prepareAndWriteCookies
+        source: '    at Object.prepareAndWriteCookies (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:100:13)'
+    type: Cookie.JS
+    location: >-
+      https://www.thesun.co.uk/video/tv/36156517/love-island-finalist-sparks-concern-after-being-spotted-crying-behind-maya-jama/
+  firstPartyStorage: false
+- name: _nuk_sp_id.9caf
+  value: >-
+    .1755703684.1.1755703684..561ebe28-0e63-4712-84ff-42e9815b7be2..4a3d8584-5506-45f8-8dbd-53c6b5aa39f0.1755703684042.2
+  domain: thesun.co.uk
+  path: /
+  expires: 1787239684
+  size: 131
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:28:04.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 11246
+        lineNumber: 7
+        fileName: https://nid.thesun.co.uk/prod/sp/nid_sp.js
+        functionName: M
+        source: '    at M (https://nid.thesun.co.uk/prod/sp/nid_sp.js:7:11246)'
+      - columnNumber: 18644
+        lineNumber: 7
+        fileName: https://nid.thesun.co.uk/prod/sp/nid_sp.js
+        functionName: A
+        source: '    at A (https://nid.thesun.co.uk/prod/sp/nid_sp.js:7:18644)'
+    type: Cookie.JS
+    location: >-
+      https://www.thesun.co.uk/video/tv/36156517/love-island-finalist-sparks-concern-after-being-spotted-crying-behind-maya-jama/
+  firstPartyStorage: false
+- name: nuPixelApp
+  value: j%3A%7B%22id%22%3A%22436aa350-7dda-11f0-a639-cdcda8cdd8fb%22%7D
+  domain: thesun.co.uk
+  path: /
+  expires: 1787239683.990066
+  size: 73
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:28:03.990Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: https://pac.thesun.co.uk/track
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://pac.thesun.co.uk/track
+    type: Cookie.HTTP
+    location: >-
+      https://www.thesun.co.uk/video/tv/36156517/love-island-finalist-sparks-concern-after-being-spotted-crying-behind-maya-jama/
+  firstPartyStorage: false
+- name: _sp_su
+  value: 'false'
+  domain: thesun.co.uk
+  path: /
+  expires: 1787239683.849072
+  size: 11
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:28:03.849Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 10552
+        lineNumber: 1
+        fileName: >-
+          https://cmp.cdn.thesun.co.uk/unified/wrapperMessagingWithoutDetection.js
+        functionName: t.setCookiesAction
+        source: '    at t.setCookiesAction (https://cmp.cdn.thesun.co.uk/unified/wrapperMessagingWithoutDetection.js:1:10552)'
+      - columnNumber: 16277
+        lineNumber: 1
+        fileName: >-
+          https://cmp.cdn.thesun.co.uk/unified/wrapperMessagingWithoutDetection.js
+        functionName: t.sampleUser
+        source: '    at t.sampleUser (https://cmp.cdn.thesun.co.uk/unified/wrapperMessagingWithoutDetection.js:1:16277)'
+    type: Cookie.JS
+    location: >-
+      https://www.thesun.co.uk/video/tv/36156517/love-island-finalist-sparks-concern-after-being-spotted-crying-behind-maya-jama/
+  firstPartyStorage: false
+- name: nukt_mem
+  value: s=1755703683591
+  domain: thesun.co.uk
+  path: /
+  expires: 1787239683
+  size: 23
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:28:03.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 70
+        lineNumber: 268
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: utag.handler.extend
+        source: '    at utag.handler.extend (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:268:70)'
+      - columnNumber: 24
+        lineNumber: 124
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.RE
+        source: '    at Object.RE (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:124:24)'
+    type: Cookie.JS
+    location: >-
+      https://www.thesun.co.uk/video/tv/36156517/love-island-finalist-sparks-concern-after-being-spotted-crying-behind-maya-jama/
+  firstPartyStorage: false
+- name: _ngn_pb_p
+  value: >-
+    eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..zi3XP01YpDAD5HYD.d5cSmtfIgWN0wQGnDe8UpAI3NgqSq9AL-EqdZ3xL3ctmsoUnETbFB9q6DrG1D9e0RjHNX-abmuqYOVU6NFAFgAwJI_wupH6NSTLYOyNW9OpE_mzYz08TDlbZndsjMQWbX5BmnGo2ADBtjviE22Id4oRWakyoTBSDPBjyknHSpa2So8_24CsPu7dvKmQtjC1p-zmi980YBELdgnBtK7gN4IgpmyS_l2ZOZzA-G_EQLpZhJzh9ZeVclS1Sho0WWczAeKio23Y7KfHeLvulOwx_xAFNtxq5soUxtv8FznA_LfqJ._JBXTyhXRK7FdNBDPkdX_A
+  domain: www.thesun.co.uk
+  path: /
+  expires: 1755790082.912489
+  size: 390
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T15:28:02.912Z
+  expiresDays: 1
+  log:
+    stack:
+      - fileName: >-
+          https://www.thesun.co.uk/video/tv/36156517/love-island-finalist-sparks-concern-after-being-spotted-crying-behind-maya-jama/
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.thesun.co.uk/video/tv/36156517/love-island-finalist-sparks-concern-after-being-spotted-crying-behind-maya-jama/
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: utag_main_ses_id
+  value: 1755703683591%3Bexp-session
+  domain: thesun.co.uk
+  path: /
+  expires: 1755705484
+  size: 43
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:58:04.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 16
+        lineNumber: 102
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.writeCookie
+        source: '    at Object.writeCookie (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:102:16)'
+      - columnNumber: 13
+        lineNumber: 100
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.prepareAndWriteCookies
+        source: '    at Object.prepareAndWriteCookies (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:100:13)'
+    type: Cookie.JS
+    location: >-
+      https://www.thesun.co.uk/video/tv/36156517/love-island-finalist-sparks-concern-after-being-spotted-crying-behind-maya-jama/
+  firstPartyStorage: false
+- name: utag_main__pn
+  value: 1%3Bexp-session
+  domain: thesun.co.uk
+  path: /
+  expires: 1755705484
+  size: 28
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:58:04.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 16
+        lineNumber: 102
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.writeCookie
+        source: '    at Object.writeCookie (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:102:16)'
+      - columnNumber: 13
+        lineNumber: 100
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.prepareAndWriteCookies
+        source: '    at Object.prepareAndWriteCookies (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:100:13)'
+    type: Cookie.JS
+    location: >-
+      https://www.thesun.co.uk/video/tv/36156517/love-island-finalist-sparks-concern-after-being-spotted-crying-behind-maya-jama/
+  firstPartyStorage: false
+- name: _nuk_sp_ses.9caf
+  value: '*'
+  domain: thesun.co.uk
+  path: /
+  expires: 1755705484
+  size: 17
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:58:04.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 11246
+        lineNumber: 7
+        fileName: https://nid.thesun.co.uk/prod/sp/nid_sp.js
+        functionName: M
+        source: '    at M (https://nid.thesun.co.uk/prod/sp/nid_sp.js:7:11246)'
+      - columnNumber: 18644
+        lineNumber: 7
+        fileName: https://nid.thesun.co.uk/prod/sp/nid_sp.js
+        functionName: A
+        source: '    at A (https://nid.thesun.co.uk/prod/sp/nid_sp.js:7:18644)'
+    type: Cookie.JS
+    location: >-
+      https://www.thesun.co.uk/video/tv/36156517/love-island-finalist-sparks-concern-after-being-spotted-crying-behind-maya-jama/
+  firstPartyStorage: false
+- name: utag_main__se
+  value: 2%3Bexp-session
+  domain: thesun.co.uk
+  path: /
+  expires: 1755705484
+  size: 28
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:58:04.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 16
+        lineNumber: 102
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.writeCookie
+        source: '    at Object.writeCookie (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:102:16)'
+      - columnNumber: 13
+        lineNumber: 100
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.prepareAndWriteCookies
+        source: '    at Object.prepareAndWriteCookies (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:100:13)'
+    type: Cookie.JS
+    location: >-
+      https://www.thesun.co.uk/video/tv/36156517/love-island-finalist-sparks-concern-after-being-spotted-crying-behind-maya-jama/
+  firstPartyStorage: false
+- name: utag_main__ss
+  value: 0%3Bexp-session
+  domain: thesun.co.uk
+  path: /
+  expires: 1755705484
+  size: 28
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:58:04.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 16
+        lineNumber: 102
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.writeCookie
+        source: '    at Object.writeCookie (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:102:16)'
+      - columnNumber: 13
+        lineNumber: 100
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.prepareAndWriteCookies
+        source: '    at Object.prepareAndWriteCookies (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:100:13)'
+    type: Cookie.JS
+    location: >-
+      https://www.thesun.co.uk/video/tv/36156517/love-island-finalist-sparks-concern-after-being-spotted-crying-behind-maya-jama/
+  firstPartyStorage: false
+- name: utag_main__st
+  value: 1755705484267%3Bexp-session
+  domain: thesun.co.uk
+  path: /
+  expires: 1755705484
+  size: 40
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:58:04.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 16
+        lineNumber: 102
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.writeCookie
+        source: '    at Object.writeCookie (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:102:16)'
+      - columnNumber: 13
+        lineNumber: 100
+        fileName: >-
+          https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js
+        functionName: Object.prepareAndWriteCookies
+        source: '    at Object.prepareAndWriteCookies (https://tags.tiqcdn.com/utag/newsinternational/thesun.web.2017/prod/utag.js:100:13)'
+    type: Cookie.JS
+    location: >-
+      https://www.thesun.co.uk/video/tv/36156517/love-island-finalist-sparks-concern-after-being-spotted-crying-behind-maya-jama/
+  firstPartyStorage: false
+- name: nuk_customer_country_code
+  value: GB
+  domain: www.thesun.co.uk
+  path: /
+  expires: -1
+  size: 27
+  httpOnly: false
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: >-
+          https://www.thesun.co.uk/wp-content/uploads/2016/04/icon-e1459786005667.png?strip=all&w=32
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.thesun.co.uk/wp-content/uploads/2016/04/icon-e1459786005667.png?strip=all&w=32
+    type: Cookie.HTTP
+    location: >-
+      https://www.thesun.co.uk/video/tv/36156517/love-island-finalist-sparks-concern-after-being-spotted-crying-behind-maya-jama/
+  firstPartyStorage: false
+- name: nuPixelAppSession
+  value: j%3A%7B%22id%22%3A%22436aa351-7dda-11f0-a639-cdcda8cdd8fb%22%7D
+  domain: pac.thesun.co.uk
+  path: /
+  expires: -1
+  size: 80
+  httpOnly: true
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: https://pac.thesun.co.uk/track
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://pac.thesun.co.uk/track
+    type: Cookie.HTTP
+    location: >-
+      https://www.thesun.co.uk/video/tv/36156517/love-island-finalist-sparks-concern-after-being-spotted-crying-behind-maya-jama/
+  firstPartyStorage: false
+- name: cookies.js_dtest
+  domain: co.uk
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/thesun.co.uk/p.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/thesun.co.uk/p.js:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/thesun.co.uk/p.js
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/thesun.co.uk/p.js:7:28423)'
+    type: Cookie.JS
+    location: >-
+      https://www.thesun.co.uk/video/tv/36156517/love-island-finalist-sparks-concern-after-being-spotted-crying-behind-maya-jama/
+  session: true
+  firstPartyStorage: false
+- name: cookies.js_dtest
+  domain: thesun.co.uk
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/thesun.co.uk/p.js
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/thesun.co.uk/p.js:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/thesun.co.uk/p.js
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/thesun.co.uk/p.js:7:28423)'
+    type: Cookie.JS
+    location: >-
+      https://www.thesun.co.uk/video/tv/36156517/love-island-finalist-sparks-concern-after-being-spotted-crying-behind-maya-jama/
+  session: true
+  firstPartyStorage: false

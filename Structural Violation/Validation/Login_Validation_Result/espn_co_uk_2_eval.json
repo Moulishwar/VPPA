@@ -1,0 +1,164 @@
+{
+  "url": "https://www.espn.co.uk/video/clip/_/id/45969318",
+  "site_name": "espn_co_uk_2",
+  "analysis_timestamp": "2025-08-20T15:22:36.269253",
+  "tracking_domains": {
+    "detected_domains": 15,
+    "wec_domains": 2,
+    "overlap": 1,
+    "detected_unique": 14,
+    "wec_unique": 1,
+    "overlap_rate": 6.25,
+    "detected_overlap": 6.666666666666667,
+    "wec_overlap": 50.0,
+    "coverage_score": 93.33333333333333,
+    "missing_rate": 50.0,
+    "overlap_domains": [
+      "cdn.cookielaw.org"
+    ],
+    "detected_unique_domains": [
+      "disney.demdex.net",
+      "espn.hb-api.omtrdc.net",
+      "www.gstatic.com",
+      "pagead2.googlesyndication.com",
+      "doh.cq0.co",
+      "sinfo.dtcidev.co",
+      "sw88.espn.com",
+      "securepubads.g.doubleclick.net",
+      "fundingchoicesmessages.google.com",
+      "sp.auth.adobe.com",
+      "entitlement.auth.adobe.com",
+      "www.google.com",
+      "www.googletagservices.com",
+      "fastlane.rubiconproject.com"
+    ],
+    "wec_unique_domains": [
+      "dcf.espn.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 24,
+    "wec_cookies": 18,
+    "overlap": 12,
+    "detected_unique": 12,
+    "wec_unique": 6,
+    "overlap_rate": 40.0,
+    "detected_overlap": 50.0,
+    "wec_overlap": 66.66666666666666,
+    "coverage_score": 50.0,
+    "missing_rate": 33.33333333333333,
+    "overlap_cookies": [
+      "OptanonConsent",
+      "s_ensNonIab",
+      "s_ensNR",
+      "country",
+      "block.check",
+      "dtcAuth",
+      "s_ensRegion",
+      "s_ensCDS",
+      "_dcf",
+      "userZip",
+      "hashedIp",
+      "__fitt-sess-device.prod"
+    ],
+    "detected_unique_cookies": [
+      "client_version",
+      "AMCV_EE0201AC512D2BE80A490D4C%40AdobeOrg",
+      "AMCVS_EE0201AC512D2BE80A490D4C%40AdobeOrg",
+      "s_ac",
+      "espn-nav-layer",
+      "TEST_AMCV_COOKIE_WRITE",
+      "tvid",
+      "espn-nav-item",
+      "client_type",
+      "espn-prev-page",
+      "s_cc",
+      "_rdc1755533473789"
+    ],
+    "wec_unique_cookies": [
+      "region",
+      "connectionspeed",
+      "edition",
+      "userab_1",
+      "SWID",
+      "edition-view"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 33,
+    "wec_storage": 16,
+    "overlap": 15,
+    "detected_unique": 18,
+    "wec_unique": 1,
+    "overlap_rate": 44.11764705882353,
+    "detected_overlap": 45.45454545454545,
+    "wec_overlap": 93.75,
+    "coverage_score": 54.54545454545454,
+    "missing_rate": 6.25,
+    "overlap_storage": [
+      "__bam_sdk_device_grant--espn-a9b93989_prod",
+      "ESPNWatchSDK.Client.deviceId",
+      "__bam_sdk_access--espn-a9b93989_prod",
+      "Conviva.sdkConfig",
+      "ESPNWatchSDK.Client.partner",
+      "__bam_sdk_serverTime",
+      "__bam_sdk_feature_flags--espn-a9b93989_prod",
+      "ESPNWatchSDK.Client.platform",
+      "excludeIds",
+      "__bam_sdk_session_info--espn-a9b93989_prod",
+      "recent-favs-key",
+      "iconLoaderFitt",
+      "ESPNWatchSDK.Client.version",
+      "TWDC-DTCI_ENSIGHTEN_PRIVACY_TLD-www.espn.co.uk",
+      "geo"
+    ],
+    "detected_unique_storage": [
+      "entitlementToken",
+      1755533461671,
+      "canWrite",
+      "TWDC-DTCI_ENSIGHTEN_BLOCKED_URLS",
+      "testlocalkey",
+      "__storage_test__",
+      "storage_feature_test",
+      "applicationRegistration",
+      "accessToken",
+      "TWDC-DTCI_ENSIGHTEN_ALLOWED_URLS",
+      "__disney_web_player_local_storage",
+      "regCode",
+      "visionAnonId",
+      "storageVersion",
+      "watchsdk.web_adobe_pass_authenticator.state",
+      "FanManager.anonSwid",
+      "visionSession",
+      "visionEvents"
+    ],
+    "wec_unique_storage": [
+      ""
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 199,
+      "earliest_timestamp": 1755533461056,
+      "latest_timestamp": 1755533568721
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 6.666666666666667,
+    "tracking_coverage": 93.33333333333333,
+    "tracking_missing": 50.0,
+    "cookie_overlap": 50.0,
+    "cookie_coverage": 50.0,
+    "cookie_missing": 33.33333333333333,
+    "storage_overlap": 45.45454545454545,
+    "storage_coverage": 54.54545454545454,
+    "storage_missing": 6.25,
+    "total_overlap_rate": 34.04040404040404,
+    "total_coverage_rate": 65.95959595959594,
+    "total_missing_rate": 29.86111111111111
+  }
+}

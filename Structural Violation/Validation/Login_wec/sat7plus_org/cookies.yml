@@ -1,0 +1,400 @@
+- name: MUID
+  domain: bing.com
+  path: /
+  value: 2473BA762B6065AC1442AC382A5064F6
+  expires: 2026-09-14T15:21:03.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=7615451DF18E47F5843CAF87F302BF2A&RedC=c.clarity.ms&MXFR=2B66770C690A6C29056961426D0A62E6
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=7615451DF18E47F5843CAF87F302BF2A&RedC=c.clarity.ms&MXFR=2B66770C690A6C29056961426D0A62E6
+    type: Cookie.HTTP
+    location: https://sat7plus.org/episode/18536?continue=2
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: SRM_B
+  domain: c.bing.com
+  path: /
+  value: 2473BA762B6065AC1442AC382A5064F6
+  expires: 2026-09-14T15:21:03.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=7615451DF18E47F5843CAF87F302BF2A&RedC=c.clarity.ms&MXFR=2B66770C690A6C29056961426D0A62E6
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=7615451DF18E47F5843CAF87F302BF2A&RedC=c.clarity.ms&MXFR=2B66770C690A6C29056961426D0A62E6
+    type: Cookie.HTTP
+    location: https://sat7plus.org/episode/18536?continue=2
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: MUID
+  domain: clarity.ms
+  path: /
+  value: 2B66770C690A6C29056961426D0A62E6
+  expires: 2026-09-14T15:21:02.000Z
+  log:
+    stack:
+      - fileName: https://c.clarity.ms/c.gif
+        source: set in Set-Cookie HTTP response header for https://c.clarity.ms/c.gif
+    type: Cookie.HTTP
+    location: https://sat7plus.org/episode/18536?continue=2
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: CLID
+  domain: www.clarity.ms
+  path: /
+  value: 4fdff9b79f814096ac8c68d9c2cbac3f.20250820.20260820
+  expires: 2026-08-20T15:21:02.000Z
+  log:
+    stack:
+      - fileName: https://www.clarity.ms/tag/ll6be6f8jn?ref=gtm2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.clarity.ms/tag/ll6be6f8jn?ref=gtm2
+    type: Cookie.HTTP
+    location: https://sat7plus.org/episode/18536?continue=2
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: _fbp
+  domain: org
+  path: /
+  value: fb.0.1755703263185.551170620582792903
+  expires: 2025-11-18T15:21:03.000Z
+  log:
+    stack:
+      - columnNumber: 1031
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: v
+        source: '    at v (https://connect.facebook.net/en_US/fbevents.js:294:1031)'
+      - columnNumber: 1582
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: x
+        source: '    at x (https://connect.facebook.net/en_US/fbevents.js:294:1582)'
+    type: Cookie.JS
+    location: https://sat7plus.org/episode/18536?continue=2
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: MR
+  domain: c.bing.com
+  path: /
+  value: '0'
+  expires: 2025-08-27T15:21:03.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=7615451DF18E47F5843CAF87F302BF2A&RedC=c.clarity.ms&MXFR=2B66770C690A6C29056961426D0A62E6
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=7615451DF18E47F5843CAF87F302BF2A&RedC=c.clarity.ms&MXFR=2B66770C690A6C29056961426D0A62E6
+    type: Cookie.HTTP
+    location: https://sat7plus.org/episode/18536?continue=2
+  expiresDays: 7
+  session: false
+  firstPartyStorage: false
+- name: test_cookie
+  domain: doubleclick.net
+  path: /
+  value: CheckForPermission
+  expires: 2025-08-20T15:36:02.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://googleads.g.doubleclick.net/pagead/viewthroughconversion/393571334/?random=1755703262957&cv=11&fst=1755703262957&bg=ffffff&guid=ON&async=1&gtm=45be58i1v9201801696z8841320593za200zb841320593zd841320593xea&gcd=13l3l3R3l5l1&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527906~104528500~104684208~104684211~104948813&u_w=800&u_h=600&url=https%3A%2F%2Fsat7plus.org%2Fepisode%2F18536%3Fcontinue%3D2&hn=www.googleadservices.com&frm=0&npa=0&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&_tu=Cg&rfmt=3&fmt=4
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://googleads.g.doubleclick.net/pagead/viewthroughconversion/393571334/?random=1755703262957&cv=11&fst=1755703262957&bg=ffffff&guid=ON&async=1&gtm=45be58i1v9201801696z8841320593za200zb841320593zd841320593xea&gcd=13l3l3R3l5l1&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527906~104528500~104684208~104684211~104948813&u_w=800&u_h=600&url=https%3A%2F%2Fsat7plus.org%2Fepisode%2F18536%3Fcontinue%3D2&hn=www.googleadservices.com&frm=0&npa=0&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&_tu=Cg&rfmt=3&fmt=4
+    type: Cookie.HTTP
+    location: https://sat7plus.org/episode/18536?continue=2
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: ANONCHK
+  domain: c.clarity.ms
+  path: /
+  value: '0'
+  expires: 2025-08-20T15:31:03.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://c.clarity.ms/c.gif?ctsa=mr&CtsSyncId=7615451DF18E47F5843CAF87F302BF2A&MUID=2473BA762B6065AC1442AC382A5064F6
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://c.clarity.ms/c.gif?ctsa=mr&CtsSyncId=7615451DF18E47F5843CAF87F302BF2A&MUID=2473BA762B6065AC1442AC382A5064F6
+    type: Cookie.HTTP
+    location: https://sat7plus.org/episode/18536?continue=2
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: _ga_C34NGEVKVG
+  value: GS2.1.s1755703262$o1$g0$t1755703262$j60$l0$h1750269388
+  domain: sat7plus.org
+  path: /
+  expires: 1790263262.658991
+  size: 68
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:21:02.658Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 530
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-C34NGEVKVG&cx=c&gtm=45He58i1v841320593za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-C34NGEVKVG&cx=c&gtm=45He58i1v841320593za200:530:273)'
+      - columnNumber: 239
+        lineNumber: 532
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-C34NGEVKVG&cx=c&gtm=45He58i1v841320593za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-C34NGEVKVG&cx=c&gtm=45He58i1v841320593za200:532:239)'
+    type: Cookie.JS
+    location: https://sat7plus.org/episode/18536?continue=2
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.1882362908.1755703263
+  domain: sat7plus.org
+  path: /
+  expires: 1790263262.616943
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:21:02.616Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 530
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-C34NGEVKVG&cx=c&gtm=45He58i1v841320593za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-C34NGEVKVG&cx=c&gtm=45He58i1v841320593za200:530:273)'
+      - columnNumber: 239
+        lineNumber: 532
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-C34NGEVKVG&cx=c&gtm=45He58i1v841320593za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-C34NGEVKVG&cx=c&gtm=45He58i1v841320593za200:532:239)'
+    type: Cookie.JS
+    location: https://sat7plus.org/episode/18536?continue=2
+  firstPartyStorage: false
+- name: _pk_id.0.a77b
+  value: 0fe6b91658e5685f.1755703267.1.1755703269.1755703267
+  domain: sat7plus.org
+  path: /
+  expires: 1789658467
+  size: 64
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-17T15:21:07.000Z
+  expiresDays: 393
+  log:
+    stack:
+      - columnNumber: 18237
+        lineNumber: 1
+        fileName: >-
+          https://player.kwikmotion.com/packages/videojs-stat/videojs-kwikstat.min.js?ver=0.3
+        functionName: setCookie
+        source: '    at setCookie (https://player.kwikmotion.com/packages/videojs-stat/videojs-kwikstat.min.js?ver=0.3:1:18237)'
+      - columnNumber: 26572
+        lineNumber: 1
+        fileName: >-
+          https://player.kwikmotion.com/packages/videojs-stat/videojs-kwikstat.min.js?ver=0.3
+        functionName: setVisitorIdCookie
+        source: '    at setVisitorIdCookie (https://player.kwikmotion.com/packages/videojs-stat/videojs-kwikstat.min.js?ver=0.3:1:26572)'
+    type: Cookie.JS
+    location: https://sat7plus.org/episode/18536?continue=2
+  firstPartyStorage: false
+- name: _clck
+  value: 1l79y3p%5E2%5Efym%5E0%5E2058
+  domain: sat7plus.org
+  path: /
+  expires: 1787239263
+  size: 33
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:21:03.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 67965
+        lineNumber: 2
+        fileName: https://scripts.clarity.ms/0.8.25/clarity.js
+        functionName: fo
+        source: '    at fo (https://scripts.clarity.ms/0.8.25/clarity.js:2:67965)'
+      - columnNumber: 66374
+        lineNumber: 2
+        fileName: https://scripts.clarity.ms/0.8.25/clarity.js
+        functionName: io
+        source: '    at io (https://scripts.clarity.ms/0.8.25/clarity.js:2:66374)'
+    type: Cookie.JS
+    location: https://sat7plus.org/episode/18536?continue=2
+  firstPartyStorage: false
+- name: sat7plus.saved_locale
+  value: en
+  domain: sat7plus.org
+  path: /
+  expires: 1787239262.357416
+  size: 23
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:21:02.357Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 6254
+        lineNumber: 12
+        fileName: https://sat7plus.org/_nuxt/B-HcvBqm.js
+        functionName: Object.set
+        source: '    at Object.set (https://sat7plus.org/_nuxt/B-HcvBqm.js:12:6254)'
+      - columnNumber: 499
+        lineNumber: 17
+        fileName: https://sat7plus.org/_nuxt/B-HcvBqm.js
+        functionName: o
+        source: '    at o (https://sat7plus.org/_nuxt/B-HcvBqm.js:17:499)'
+    type: Cookie.JS
+    location: https://sat7plus.org/episode/18536?continue=2
+  firstPartyStorage: false
+- name: _fbp
+  value: fb.1.1755703263185.551170620582792903
+  domain: sat7plus.org
+  path: /
+  expires: 1763479266
+  size: 41
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T15:21:06.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 1031
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: v
+        source: '    at v (https://connect.facebook.net/en_US/fbevents.js:294:1031)'
+      - columnNumber: 1368
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: w
+        source: '    at w (https://connect.facebook.net/en_US/fbevents.js:294:1368)'
+    type: Cookie.JS
+    location: https://sat7plus.org/episode/18536?continue=2
+  firstPartyStorage: false
+- name: _clsk
+  value: 1jzk4p7%5E1755703263835%5E1%5E1%5Es.clarity.ms%2Fcollect
+  domain: sat7plus.org
+  path: /
+  expires: 1755789663
+  size: 61
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T15:21:03.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 68075
+        lineNumber: 2
+        fileName: https://scripts.clarity.ms/0.8.25/clarity.js
+        functionName: fo
+        source: '    at fo (https://scripts.clarity.ms/0.8.25/clarity.js:2:68075)'
+      - columnNumber: 66050
+        lineNumber: 2
+        fileName: https://scripts.clarity.ms/0.8.25/clarity.js
+        functionName: ao
+        source: '    at ao (https://scripts.clarity.ms/0.8.25/clarity.js:2:66050)'
+    type: Cookie.JS
+    location: https://sat7plus.org/episode/18536?continue=2
+  firstPartyStorage: false
+- name: _pk_ses.0.a77b
+  value: '*'
+  domain: sat7plus.org
+  path: /
+  expires: 1755705068
+  size: 15
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:51:08.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 18237
+        lineNumber: 1
+        fileName: >-
+          https://player.kwikmotion.com/packages/videojs-stat/videojs-kwikstat.min.js?ver=0.3
+        functionName: setCookie
+        source: '    at setCookie (https://player.kwikmotion.com/packages/videojs-stat/videojs-kwikstat.min.js?ver=0.3:1:18237)'
+      - columnNumber: 27604
+        lineNumber: 1
+        fileName: >-
+          https://player.kwikmotion.com/packages/videojs-stat/videojs-kwikstat.min.js?ver=0.3
+        functionName: setSessionCookie
+        source: '    at setSessionCookie (https://player.kwikmotion.com/packages/videojs-stat/videojs-kwikstat.min.js?ver=0.3:1:27604)'
+    type: Cookie.JS
+    location: https://sat7plus.org/episode/18536?continue=2
+  firstPartyStorage: false
+- name: SM
+  domain: c.clarity.ms
+  path: /
+  value: T
+  expires: -1
+  log:
+    stack:
+      - fileName: https://c.clarity.ms/c.gif
+        source: set in Set-Cookie HTTP response header for https://c.clarity.ms/c.gif
+    type: Cookie.HTTP
+    location: https://sat7plus.org/episode/18536?continue=2
+  session: true
+  firstPartyStorage: false

@@ -1,0 +1,1094 @@
+- name: TEST_AMCV_COOKIE
+  domain: globalnews.ca
+  path: /
+  value: T
+  expires: 2027-08-20T11:20:16.000Z
+  log:
+    stack:
+      - columnNumber: 49965
+        lineNumber: 2
+        fileName: >-
+          https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/vendor/adobe/app-measurement-v222.js
+        functionName: Object.set
+        source: '    at Object.set (https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/vendor/adobe/app-measurement-v222.js:2:49965)'
+      - columnNumber: 63689
+        lineNumber: 2
+        fileName: >-
+          https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/vendor/adobe/app-measurement-v222.js
+        functionName: Ee.f.cookieWrite
+        source: '    at Ee.f.cookieWrite (https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/vendor/adobe/app-measurement-v222.js:2:63689)'
+    type: Cookie.JS
+    location: https://globalnews.ca
+  expiresDays: 730
+  session: false
+  firstPartyStorage: false
+- name: sp
+  domain: ecollector-corus.sophi.io
+  path: /
+  value: 0eab3cb0-5763-4125-b389-8c05578156ec
+  expires: 2026-08-20T11:20:16.000Z
+  log:
+    stack:
+      - fileName: https://ecollector-corus.sophi.io/com.snowplowanalytics.snowplow/tp2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ecollector-corus.sophi.io/com.snowplowanalytics.snowplow/tp2
+    type: Cookie.HTTP
+    location: >-
+      https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: everest_g_v2
+  domain: everesttech.net
+  path: /
+  value: g_surferid~aKWvbwAAAJg1RgNx
+  expires: 2026-08-20T11:20:15.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://cm.everesttech.net/cm/dd?d_uuid=65989128735560362354338071103057914299
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://cm.everesttech.net/cm/dd?d_uuid=65989128735560362354338071103057914299
+    type: Cookie.HTTP
+    location: >-
+      https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: demdex
+  domain: demdex.net
+  path: /
+  value: '65989128735560362354338071103057914299'
+  expires: 2026-02-16T11:20:14.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://dpm.demdex.net/id?d_visid_ver=4.4.0&d_fieldgroup=AAM&d_rtbd=json&d_ver=2&d_orgid=5F34123F5245B4A70A490D45%40AdobeOrg&d_nsid=0&d_mid=66116436668683345594352348636496907503&d_blob=6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y&ts=1755688816820
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://dpm.demdex.net/id?d_visid_ver=4.4.0&d_fieldgroup=AAM&d_rtbd=json&d_ver=2&d_orgid=5F34123F5245B4A70A490D45%40AdobeOrg&d_nsid=0&d_mid=66116436668683345594352348636496907503&d_blob=6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y&ts=1755688816820
+    type: Cookie.HTTP
+    location: >-
+      https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  expiresDays: 180
+  session: false
+  firstPartyStorage: false
+- name: pxid
+  domain: f7e98148-cb09-4cf1-9b9f-b5aee3465d6e.prmutv.co
+  path: /
+  value: 6194b02d-b6a6-4f8a-aa7c-c248541c960a
+  expires: 2025-11-20T11:20:15.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://f7e98148-cb09-4cf1-9b9f-b5aee3465d6e.prmutv.co/v2.0/pxid?k=2e14a473-6c86-4a13-b06d-59143665c372
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://f7e98148-cb09-4cf1-9b9f-b5aee3465d6e.prmutv.co/v2.0/pxid?k=2e14a473-6c86-4a13-b06d-59143665c372
+    type: Cookie.HTTP
+    location: >-
+      https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  expiresDays: 92
+  session: false
+  firstPartyStorage: false
+- name: __cf_bm
+  domain: onesignal.com
+  path: /
+  value: >-
+    _9xVQytPoprP0Dk2H2wNHFSht78ZSX8oLKQNatRbeQE-1755688814-1.0.1.1-8EU7eWIalRIRxyI.3vkB2lH1cOAB3VxW8_8Y7ph82zGeyWFG5cezZkw_FJILAlbNbwZX8B.FTBp0ci2DItkd.HwJ90bC_syHUY4Rxfj0SrE
+  expires: 2025-08-20T11:50:14.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://onesignal.com/api/v1/sync/8beb7996-b996-4ce8-a474-d488ab96be6b/web?callback=__jp0
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://onesignal.com/api/v1/sync/8beb7996-b996-4ce8-a474-d488ab96be6b/web?callback=__jp0
+    type: Cookie.HTTP
+    location: >-
+      https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  expiresDays: 0.02
+  session: false
+  firstPartyStorage: false
+- name: _v__cb_cp
+  domain: globalnews.ca
+  path: /
+  value: Be0iq9CYae2qBuGY8gKPtpLCL_siI
+  expires: 2025-08-20T11:21:17.000Z
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: https://globalnews.ca
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _dp
+  domain: demdex.net
+  path: /
+  value: '1'
+  expires: 2025-08-20T11:21:15.000Z
+  log:
+    stack:
+      - columnNumber: 99
+        lineNumber: 6
+        fileName: https://shaw.demdex.net/dest5.html?d_nsid=0
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://shaw.demdex.net/dest5.html?d_nsid=0:6:99)'
+      - columnNumber: 147
+        lineNumber: 5
+        fileName: https://shaw.demdex.net/dest5.html?d_nsid=0
+        functionName: Object.canSetCookie
+        source: '    at Object.canSetCookie (https://shaw.demdex.net/dest5.html?d_nsid=0:5:147)'
+    type: Cookie.JS
+    location: https://globalnews.ca
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: s_ecid
+  value: MCMID%7C66116436668683345594352348636496907503
+  domain: globalnews.ca
+  path: /
+  expires: 1790248819.752503
+  size: 52
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:20:19.752Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: >-
+          https://smetrics.globalnews.ca/b/ss/corus-tv-globalnews/1/JS-2.22.0/s37498607732652
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://smetrics.globalnews.ca/b/ss/corus-tv-globalnews/1/JS-2.22.0/s37498607732652
+    type: Cookie.HTTP
+    location: >-
+      https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  firstPartyStorage: false
+- name: _sp_duid
+  value: 31f84685-c8e5-4063-b448-f0e3c5d1cd46
+  domain: globalnews.ca
+  path: /
+  expires: 1790248817.474334
+  size: 44
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:20:17.474Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 3874
+        lineNumber: 1
+        fileName: https://cdn.sophi.io/corus/sophi.min.js
+        functionName: l
+        source: '    at l (https://cdn.sophi.io/corus/sophi.min.js:1:3874)'
+      - columnNumber: 101959
+        lineNumber: 1
+        fileName: https://cdn.sophi.io/corus/sophi.min.js
+        source: '    at https://cdn.sophi.io/corus/sophi.min.js:1:101959'
+    type: Cookie.JS
+    location: >-
+      https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  firstPartyStorage: false
+- name: sophiTagid.c459
+  value: >-
+    31f84685-c8e5-4063-b448-f0e3c5d1cd46.1755688817.1.1755688817.1755688817.17aaf67c-2cb6-440f-adc4-b5356f05313f
+  domain: globalnews.ca
+  path: /
+  expires: 1790248817.47264
+  size: 123
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:20:17.472Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 43359
+        lineNumber: 1
+        fileName: https://cdn.sophi.io/corus/sophi.min.js
+        functionName: S
+        source: '    at S (https://cdn.sophi.io/corus/sophi.min.js:1:43359)'
+      - columnNumber: 64956
+        lineNumber: 1
+        fileName: https://cdn.sophi.io/corus/sophi.min.js
+        functionName: Z
+        source: '    at Z (https://cdn.sophi.io/corus/sophi.min.js:1:64956)'
+    type: Cookie.JS
+    location: >-
+      https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  firstPartyStorage: false
+- name: AMCV_5F34123F5245B4A70A490D45%40AdobeOrg
+  value: >-
+    1585540135%7CMCMID%7C66116436668683345594352348636496907503%7CMCAAMLH-1756293616%7C6%7CMCAAMB-1756293616%7C6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y%7CMCOPTOUT-1755696016s%7CNONE%7CMCSYNCSOP%7C411-20328%7CvVersion%7C4.4.0%7CMCIDTS%7C20321%7CMCAID%7CNONE
+  domain: globalnews.ca
+  path: /
+  expires: 1790248816.850506
+  size: 304
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:20:16.850Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 49965
+        lineNumber: 2
+        fileName: >-
+          https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/vendor/adobe/app-measurement-v222.js
+        functionName: Object.set
+        source: '    at Object.set (https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/vendor/adobe/app-measurement-v222.js:2:49965)'
+      - columnNumber: 63689
+        lineNumber: 2
+        fileName: >-
+          https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/vendor/adobe/app-measurement-v222.js
+        functionName: Ee.f.cookieWrite
+        source: '    at Ee.f.cookieWrite (https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/vendor/adobe/app-measurement-v222.js:2:63689)'
+    type: Cookie.JS
+    location: https://globalnews.ca
+  firstPartyStorage: false
+- name: _cb
+  value: B-dv0iDOafTjBM7OcT
+  domain: globalnews.ca
+  path: /
+  expires: 1789816817
+  size: 21
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T11:20:17.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: https://globalnews.ca
+  firstPartyStorage: false
+- name: _v__chartbeat3
+  value: Dgy_lisX6V5CLAETx
+  domain: globalnews.ca
+  path: /
+  expires: 1789816817
+  size: 31
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T11:20:17.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: https://globalnews.ca
+  firstPartyStorage: false
+- name: _chartbeat2
+  value: .1755688816652.1755688817818.1.BMiyRdD-aHxeBugkkTCOGFqHCiHvtS.2
+  domain: globalnews.ca
+  path: /
+  expires: 1789816817
+  size: 74
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T11:20:17.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: https://globalnews.ca
+  firstPartyStorage: false
+- name: _vwo_uuid_v2
+  value: D81740ABDFB12865EDBD9688584D7D500|c593dc2ebe1f3dab61b072502dfe2505
+  domain: globalnews.ca
+  path: /
+  expires: 1787311217
+  size: 78
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-21T11:20:17.000Z
+  expiresDays: 366
+  log:
+    stack:
+      - columnNumber: 225
+        lineNumber: 3
+        fileName: >-
+          https://dev.visualwebsiteoptimizer.com/j.php?a=632106&u=https%3A%2F%2Fglobalnews.ca%2Fvideo%2F11210661%2Fcant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs&f=1&r=0.9907267156307876&vn=1.1
+        functionName: f
+        source: '    at f (https://dev.visualwebsiteoptimizer.com/j.php?a=632106&u=https%3A%2F%2Fglobalnews.ca%2Fvideo%2F11210661%2Fcant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs&f=1&r=0.9907267156307876&vn=1.1:3:225)'
+      - columnNumber: 961
+        lineNumber: 3
+        fileName: >-
+          https://dev.visualwebsiteoptimizer.com/j.php?a=632106&u=https%3A%2F%2Fglobalnews.ca%2Fvideo%2F11210661%2Fcant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs&f=1&r=0.9907267156307876&vn=1.1
+        source: '    at https://dev.visualwebsiteoptimizer.com/j.php?a=632106&u=https%3A%2F%2Fglobalnews.ca%2Fvideo%2F11210661%2Fcant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs&f=1&r=0.9907267156307876&vn=1.1:3:961'
+    type: Cookie.JS
+    location: >-
+      https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  firstPartyStorage: false
+- name: _vwo_uuid
+  value: D81740ABDFB12865EDBD9688584D7D500
+  domain: globalnews.ca
+  path: /
+  expires: 1787245768
+  size: 42
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T17:09:28.000Z
+  expiresDays: 365.24
+  log:
+    stack:
+      - columnNumber: 24612
+        lineNumber: 2
+        fileName: >-
+          https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-39c04f82b46ccfabfd5792bc1320bbe8.br.js
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-39c04f82b46ccfabfd5792bc1320bbe8.br.js:2:24612)'
+      - columnNumber: 32297
+        lineNumber: 2
+        fileName: >-
+          https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-39c04f82b46ccfabfd5792bc1320bbe8.br.js
+        functionName: Object._create
+        source: '    at Object._create (https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-39c04f82b46ccfabfd5792bc1320bbe8.br.js:2:32297)'
+    type: Cookie.JS
+    location: >-
+      https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  firstPartyStorage: false
+- name: __binsUID
+  value: daddaeae-627a-4c99-a355-71ccd8dd68c0
+  domain: globalnews.ca
+  path: /
+  expires: 1787224818
+  size: 45
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T11:20:18.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 24612
+        lineNumber: 2
+        fileName: >-
+          https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-39c04f82b46ccfabfd5792bc1320bbe8.br.js
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-39c04f82b46ccfabfd5792bc1320bbe8.br.js:2:24612)'
+      - columnNumber: 48836
+        lineNumber: 1
+        fileName: https://cdn.insiad.com/ins-ag/ins-ag.min.js
+        functionName: n.setCookie
+        source: '    at n.setCookie (https://cdn.insiad.com/ins-ag/ins-ag.min.js:1:48836)'
+    type: Cookie.JS
+    location: >-
+      https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  firstPartyStorage: false
+- name: permutive-id
+  value: c80df106-9f45-44ff-bf8d-4ca849f1743f
+  domain: globalnews.ca
+  path: /
+  expires: 1771590017
+  size: 48
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-20T12:20:17.000Z
+  expiresDays: 184.04
+  log:
+    stack:
+      - columnNumber: 195741
+        lineNumber: 1
+        fileName: >-
+          https://f7e98148-cb09-4cf1-9b9f-b5aee3465d6e.edge.permutive.app/f7e98148-cb09-4cf1-9b9f-b5aee3465d6e-web.js
+        functionName: u.setCookie
+        source: '    at u.setCookie (https://f7e98148-cb09-4cf1-9b9f-b5aee3465d6e.edge.permutive.app/f7e98148-cb09-4cf1-9b9f-b5aee3465d6e-web.js:1:195741)'
+      - columnNumber: 166227
+        lineNumber: 1
+        fileName: >-
+          https://f7e98148-cb09-4cf1-9b9f-b5aee3465d6e.edge.permutive.app/f7e98148-cb09-4cf1-9b9f-b5aee3465d6e-web.js
+        functionName: u.setCookie
+        source: '    at u.setCookie (https://f7e98148-cb09-4cf1-9b9f-b5aee3465d6e.edge.permutive.app/f7e98148-cb09-4cf1-9b9f-b5aee3465d6e-web.js:1:166227)'
+    type: Cookie.JS
+    location: https://globalnews.ca
+  firstPartyStorage: false
+- name: __eoi
+  value: >-
+    ID=06a0a324c39ec9b9:T=1755688816:RT=1755688816:S=AA-AfjbY-fRucmICERsvV9BLUjr9
+  domain: globalnews.ca
+  path: /
+  expires: 1771240816
+  size: 82
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T11:20:16.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 24612
+        lineNumber: 2
+        fileName: >-
+          https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-39c04f82b46ccfabfd5792bc1320bbe8.br.js
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-39c04f82b46ccfabfd5792bc1320bbe8.br.js:2:24612)'
+      - columnNumber: 292869
+        lineNumber: 19
+        fileName: >-
+          https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508140101/pubads_impl.js?cb=31094144
+        functionName: _.t.set
+        source: '    at _.t.set (https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508140101/pubads_impl.js?cb=31094144:19:292869)'
+    type: Cookie.JS
+    location: >-
+      https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  firstPartyStorage: false
+- name: _vis_opt_s
+  value: 1%7C
+  domain: globalnews.ca
+  path: /
+  expires: 1764328816
+  size: 14
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-28T11:20:16.000Z
+  expiresDays: 100
+  log:
+    stack:
+      - columnNumber: 24612
+        lineNumber: 2
+        fileName: >-
+          https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-39c04f82b46ccfabfd5792bc1320bbe8.br.js
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-39c04f82b46ccfabfd5792bc1320bbe8.br.js:2:24612)'
+      - columnNumber: 25149
+        lineNumber: 2
+        fileName: >-
+          https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-39c04f82b46ccfabfd5792bc1320bbe8.br.js
+        functionName: re
+        source: '    at re (https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-39c04f82b46ccfabfd5792bc1320bbe8.br.js:2:25149)'
+    type: Cookie.JS
+    location: >-
+      https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  firstPartyStorage: false
+- name: _wpcom_geo
+  value: gnca-national
+  domain: globalnews.ca
+  path: /
+  expires: 1763468417
+  size: 23
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T12:20:17.000Z
+  expiresDays: 90.04
+  log:
+    stack:
+      - columnNumber: 1116
+        lineNumber: 2
+        fileName: >-
+          https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/js/vendor~monetize~main~article~hybrid~radioplayer.bundle.js?ver=9pefce3TAg60ZmXaRb2QQdRWIx8%3D
+        functionName: t [as set]
+        source: '    at t [as set] (https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/js/vendor~monetize~main~article~hybrid~radioplayer.bundle.js?ver=9pefce3TAg60ZmXaRb2QQdRWIx8%3D:2:1116)'
+      - columnNumber: 88016
+        lineNumber: 2
+        fileName: >-
+          https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/js/common~main~hybrid.bundle.js?ver=h2wsFX7v83mnb1Sgh2zuMnNG4Xc%3D
+        functionName: Object.saveRegion
+        source: '    at Object.saveRegion (https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/js/common~main~hybrid.bundle.js?ver=h2wsFX7v83mnb1Sgh2zuMnNG4Xc%3D:2:88016)'
+    type: Cookie.JS
+    location: >-
+      https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  firstPartyStorage: false
+- name: _wpcom_geo_exp
+  value: gnca-national
+  domain: globalnews.ca
+  path: /
+  expires: 1760872817
+  size: 27
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T11:20:17.000Z
+  expiresDays: 60
+  log:
+    stack:
+      - columnNumber: 1116
+        lineNumber: 2
+        fileName: >-
+          https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/js/vendor~monetize~main~article~hybrid~radioplayer.bundle.js?ver=9pefce3TAg60ZmXaRb2QQdRWIx8%3D
+        functionName: t [as set]
+        source: '    at t [as set] (https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/js/vendor~monetize~main~article~hybrid~radioplayer.bundle.js?ver=9pefce3TAg60ZmXaRb2QQdRWIx8%3D:2:1116)'
+      - columnNumber: 88080
+        lineNumber: 2
+        fileName: >-
+          https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/js/common~main~hybrid.bundle.js?ver=h2wsFX7v83mnb1Sgh2zuMnNG4Xc%3D
+        functionName: Object.saveRegion
+        source: '    at Object.saveRegion (https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/js/common~main~hybrid.bundle.js?ver=h2wsFX7v83mnb1Sgh2zuMnNG4Xc%3D:2:88080)'
+    type: Cookie.JS
+    location: >-
+      https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  firstPartyStorage: false
+- name: vip-go-seg
+  value: vc-v1__gnca-region_--_gnca-national
+  domain: globalnews.ca
+  path: /
+  expires: 1758280816.201606
+  size: 45
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T11:20:16.201Z
+  expiresDays: 30
+  log:
+    stack:
+      - fileName: https://globalnews.ca/gnca-ajax/blank
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://globalnews.ca/gnca-ajax/blank
+    type: Cookie.HTTP
+    location: >-
+      https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  firstPartyStorage: false
+- name: _vwo_ds
+  value: 3%241755688814%3A32.99254108%3A%3A
+  domain: globalnews.ca
+  path: /
+  expires: 1758280816
+  size: 41
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T11:20:16.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 24612
+        lineNumber: 2
+        fileName: >-
+          https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-39c04f82b46ccfabfd5792bc1320bbe8.br.js
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-39c04f82b46ccfabfd5792bc1320bbe8.br.js:2:24612)'
+      - columnNumber: 32297
+        lineNumber: 2
+        fileName: >-
+          https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-39c04f82b46ccfabfd5792bc1320bbe8.br.js
+        functionName: Object._create
+        source: '    at Object._create (https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-39c04f82b46ccfabfd5792bc1320bbe8.br.js:2:32297)'
+    type: Cookie.JS
+    location: >-
+      https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  firstPartyStorage: false
+- name: gncaGeoDetected
+  value: '1'
+  domain: globalnews.ca
+  path: /
+  expires: 1755775215
+  size: 16
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T11:20:15.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 29
+        lineNumber: 127
+        fileName: >-
+          https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+        functionName: geoSetCookie
+        source: '    at geoSetCookie (https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs:127:29)'
+      - columnNumber: 13
+        lineNumber: 154
+        fileName: >-
+          https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+        source: '    at https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs:154:13'
+    type: Cookie.JS
+    location: >-
+      https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  firstPartyStorage: false
+- name: _vwo_sn
+  value: 0%3A2
+  domain: globalnews.ca
+  path: /
+  expires: 1755690623
+  size: 12
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:50:23.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 24612
+        lineNumber: 2
+        fileName: >-
+          https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-39c04f82b46ccfabfd5792bc1320bbe8.br.js
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-39c04f82b46ccfabfd5792bc1320bbe8.br.js:2:24612)'
+      - columnNumber: 32297
+        lineNumber: 2
+        fileName: >-
+          https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-39c04f82b46ccfabfd5792bc1320bbe8.br.js
+        functionName: Object._create
+        source: '    at Object._create (https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-39c04f82b46ccfabfd5792bc1320bbe8.br.js:2:32297)'
+    type: Cookie.JS
+    location: >-
+      https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  firstPartyStorage: false
+- name: __binsSID
+  value: aa23dbf9-1d1c-44e9-8f88-bd9074a40125
+  domain: globalnews.ca
+  path: /
+  expires: 1755690618
+  size: 45
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:50:18.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 24612
+        lineNumber: 2
+        fileName: >-
+          https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-39c04f82b46ccfabfd5792bc1320bbe8.br.js
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-39c04f82b46ccfabfd5792bc1320bbe8.br.js:2:24612)'
+      - columnNumber: 48836
+        lineNumber: 1
+        fileName: https://cdn.insiad.com/ins-ag/ins-ag.min.js
+        functionName: n.setCookie
+        source: '    at n.setCookie (https://cdn.insiad.com/ins-ag/ins-ag.min.js:1:48836)'
+    type: Cookie.JS
+    location: >-
+      https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  firstPartyStorage: false
+- name: sophiTagses.c459
+  value: '*'
+  domain: globalnews.ca
+  path: /
+  expires: 1755690617
+  size: 17
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:50:17.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 43359
+        lineNumber: 1
+        fileName: https://cdn.sophi.io/corus/sophi.min.js
+        functionName: S
+        source: '    at S (https://cdn.sophi.io/corus/sophi.min.js:1:43359)'
+      - columnNumber: 64956
+        lineNumber: 1
+        fileName: https://cdn.sophi.io/corus/sophi.min.js
+        functionName: Z
+        source: '    at Z (https://cdn.sophi.io/corus/sophi.min.js:1:64956)'
+    type: Cookie.JS
+    location: >-
+      https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  firstPartyStorage: false
+- name: _cb_svref
+  value: >-
+    https%3A%2F%2Fglobalnews.ca%2Fvideo%2F11210661%2Fcant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  domain: globalnews.ca
+  path: /
+  expires: 1755690617
+  size: 149
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:50:17.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: https://globalnews.ca
+  firstPartyStorage: false
+- name: AMCVS_5F34123F5245B4A70A490D45%40AdobeOrg
+  value: '1'
+  domain: globalnews.ca
+  path: /
+  expires: -1
+  size: 42
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 49965
+        lineNumber: 2
+        fileName: >-
+          https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/vendor/adobe/app-measurement-v222.js?ver=34e9ac94d0
+        functionName: Object.set
+        source: '    at Object.set (https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/vendor/adobe/app-measurement-v222.js?ver=34e9ac94d0:2:49965)'
+      - columnNumber: 63689
+        lineNumber: 2
+        fileName: >-
+          https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/vendor/adobe/app-measurement-v222.js?ver=34e9ac94d0
+        functionName: Ee.f.cookieWrite
+        source: '    at Ee.f.cookieWrite (https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/vendor/adobe/app-measurement-v222.js?ver=34e9ac94d0:2:63689)'
+    type: Cookie.JS
+    location: >-
+      https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  firstPartyStorage: false
+- name: s_cc
+  value: 'true'
+  domain: globalnews.ca
+  path: /
+  expires: -1
+  size: 8
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 4734
+        lineNumber: 2
+        fileName: >-
+          https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/vendor/adobe/app-measurement-v222.js
+        functionName: AppMeasurement.t.c_w.t.cookieWrite
+        source: '    at AppMeasurement.t.c_w.t.cookieWrite (https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/vendor/adobe/app-measurement-v222.js:2:4734)'
+      - columnNumber: 15288
+        lineNumber: 2
+        fileName: >-
+          https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/vendor/adobe/app-measurement-v222.js
+        functionName: AppMeasurement.t.Sb
+        source: '    at AppMeasurement.t.Sb (https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/vendor/adobe/app-measurement-v222.js:2:15288)'
+    type: Cookie.JS
+    location: https://globalnews.ca
+  firstPartyStorage: false
+- name: _vis_opt_test_cookie
+  value: '1'
+  domain: globalnews.ca
+  path: /
+  expires: -1
+  size: 21
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 24612
+        lineNumber: 2
+        fileName: >-
+          https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-39c04f82b46ccfabfd5792bc1320bbe8.br.js
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-39c04f82b46ccfabfd5792bc1320bbe8.br.js:2:24612)'
+      - columnNumber: 25149
+        lineNumber: 2
+        fileName: >-
+          https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-39c04f82b46ccfabfd5792bc1320bbe8.br.js
+        functionName: re
+        source: '    at re (https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-39c04f82b46ccfabfd5792bc1320bbe8.br.js:2:25149)'
+    type: Cookie.JS
+    location: >-
+      https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  firstPartyStorage: false
+- name: test
+  domain: globalnews.ca
+  path: /
+  value: cookie
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 49965
+        lineNumber: 2
+        fileName: >-
+          https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/vendor/adobe/app-measurement-v222.js
+        functionName: Object.set
+        source: '    at Object.set (https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/vendor/adobe/app-measurement-v222.js:2:49965)'
+      - columnNumber: 50409
+        lineNumber: 2
+        fileName: >-
+          https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/vendor/adobe/app-measurement-v222.js
+        functionName: V
+        source: '    at V (https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/vendor/adobe/app-measurement-v222.js:2:50409)'
+    type: Cookie.JS
+    location: https://globalnews.ca
+  session: true
+  firstPartyStorage: false
+- name: everest_session_v2
+  domain: everesttech.net
+  path: /
+  value: aKWvbwAAAJg1RwNx
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://cm.everesttech.net/cm/dd?d_uuid=65989128735560362354338071103057914299
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://cm.everesttech.net/cm/dd?d_uuid=65989128735560362354338071103057914299
+    type: Cookie.HTTP
+    location: >-
+      https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  session: true
+  firstPartyStorage: false
+- name: _sp_root_domain_test_1755688816589
+  domain: ca
+  path: /
+  value: _test_value_1755688816589
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 43359
+        lineNumber: 1
+        fileName: https://cdn.sophi.io/corus/sophi.min.js
+        functionName: S
+        source: '    at S (https://cdn.sophi.io/corus/sophi.min.js:1:43359)'
+      - columnNumber: 43043
+        lineNumber: 1
+        fileName: https://cdn.sophi.io/corus/sophi.min.js
+        functionName: T
+        source: '    at T (https://cdn.sophi.io/corus/sophi.min.js:1:43043)'
+    type: Cookie.JS
+    location: >-
+      https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  session: true
+  firstPartyStorage: false
+- name: _sp_root_domain_test_1755688816589
+  domain: globalnews.ca
+  path: /
+  value: _test_value_1755688816589
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 43359
+        lineNumber: 1
+        fileName: https://cdn.sophi.io/corus/sophi.min.js
+        functionName: S
+        source: '    at S (https://cdn.sophi.io/corus/sophi.min.js:1:43359)'
+      - columnNumber: 43043
+        lineNumber: 1
+        fileName: https://cdn.sophi.io/corus/sophi.min.js
+        functionName: T
+        source: '    at T (https://cdn.sophi.io/corus/sophi.min.js:1:43043)'
+    type: Cookie.JS
+    location: >-
+      https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  session: true
+  firstPartyStorage: false
+- name: _cbt
+  domain: globalnews.ca
+  path: /
+  value: _cbt
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 211
+        lineNumber: 18
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: mb
+        source: '    at mb (https://static.chartbeat.com/js/chartbeat_video.js:18:211)'
+      - columnNumber: 128
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: jc
+        source: '    at jc (https://static.chartbeat.com/js/chartbeat_video.js:36:128)'
+    type: Cookie.JS
+    location: https://globalnews.ca
+  session: true
+  firstPartyStorage: false
+- name: _sp_root_domain_test_1755688817466
+  domain: ca
+  path: /
+  value: _test_value_1755688817466
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 43359
+        lineNumber: 1
+        fileName: https://cdn.sophi.io/corus/sophi.min.js
+        functionName: S
+        source: '    at S (https://cdn.sophi.io/corus/sophi.min.js:1:43359)'
+      - columnNumber: 43043
+        lineNumber: 1
+        fileName: https://cdn.sophi.io/corus/sophi.min.js
+        functionName: T
+        source: '    at T (https://cdn.sophi.io/corus/sophi.min.js:1:43043)'
+    type: Cookie.JS
+    location: >-
+      https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  session: true
+  firstPartyStorage: false
+- name: _sp_root_domain_test_1755688817466
+  domain: globalnews.ca
+  path: /
+  value: _test_value_1755688817466
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 43359
+        lineNumber: 1
+        fileName: https://cdn.sophi.io/corus/sophi.min.js
+        functionName: S
+        source: '    at S (https://cdn.sophi.io/corus/sophi.min.js:1:43359)'
+      - columnNumber: 43043
+        lineNumber: 1
+        fileName: https://cdn.sophi.io/corus/sophi.min.js
+        functionName: T
+        source: '    at T (https://cdn.sophi.io/corus/sophi.min.js:1:43043)'
+    type: Cookie.JS
+    location: >-
+      https://globalnews.ca/video/11210661/cant-be-kicked-around-any-longer-doug-ford-suggests-slapping-us-with-25-retaliatory-tariffs
+  session: true
+  firstPartyStorage: false

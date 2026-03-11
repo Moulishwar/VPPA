@@ -1,0 +1,611 @@
+- url: https://www.googletagmanager.com/gtm.js?id=GTM-T6SHNP
+  query:
+    id: GTM-T6SHNP
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:39:01 GMT
+  stack:
+    - fileName: >-
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+      source: >-
+        requested from
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://fundingchoicesmessages.google.com/i/pub-5330923290342169?ers=1
+  query:
+    ers: 1
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:39:02 GMT
+  stack:
+    - fileName: >-
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+      source: >-
+        requested from
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: >-
+    https://rumble.com/l/view...6v6i0g.b00t5e?p=2.3&r=150102171&ref=https%3A%2F%2Fwww.zerohedge.com%2F&gt=2
+  query:
+    p: 2.3
+    r: 150102171
+    ref: https://www.zerohedge.com/
+    gt: 2
+  filter: '||rumble.com/l/'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:39:02 GMT
+  stack:
+    - fileName: https://rumble.com/embed/v6v6i0g/?pub=4
+      source: >-
+        requested from https://rumble.com/embed/v6v6i0g/?pub=4 and matched with
+        easyprivacy.txt filter ||rumble.com/l/
+  occurrances: 1
+- url: https://secure.cdn.fastclick.net/js/pubcid/latest/pubcid.min.js
+  query: null
+  filter: /pubcid.min.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:39:02 GMT
+  stack:
+    - fileName: >-
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+      source: >-
+        requested from
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+        and matched with easyprivacy.txt filter /pubcid.min.js
+  occurrances: 1
+- url: https://cdn.id5-sync.com/api/1.0/id5-api.js
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:39:02 GMT
+  stack:
+    - fileName: >-
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+      source: >-
+        requested from
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+        and matched with easyprivacy.txt filter ||id5-sync.com^
+  occurrances: 1
+- url: https://fundingchoicesmessages.google.com/i/21841313772?ers=3
+  query:
+    ers: 3
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:39:02 GMT
+  stack:
+    - fileName: >-
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+      source: >-
+        requested from
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: https://id5-sync.com/api/config/prebid
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:39:02 GMT
+  stack:
+    - fileName: >-
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+      source: >-
+        requested from
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+        and matched with easyprivacy.txt filter ||id5-sync.com^
+  occurrances: 1
+- url: https://cdn.id5-sync.com/api/1.0/id5PrebidModule.js
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:39:02 GMT
+  stack:
+    - fileName: >-
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+      source: >-
+        requested from
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+        and matched with easyprivacy.txt filter ||id5-sync.com^
+  occurrances: 1
+- url: https://match.adsrvr.org/track/rid?ttd_pid=cin08sv&fmt=json
+  query:
+    ttd_pid: cin08sv
+    fmt: json
+  filter: '||adsrvr.org^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:39:02 GMT
+  stack:
+    - fileName: >-
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+      source: >-
+        requested from
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+        and matched with easyprivacy.txt filter ||adsrvr.org^$third-party
+  occurrances: 1
+- url: >-
+    https://fundingchoicesmessages.google.com/el/AGSKWxXGnweDRSBiiJh-tySlLgefG5dqOXzzIpRXNeaalfPDPul_K9mjRSlDXyJH6hVxZVLTnMJ9UkuRVdaDhMU8S0ARCxTnjGTWEiiTv6AoWzA0iZVPEURuHQYJmu5lkO-XPR5J4NN53g==
+  query: null
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:39:03 GMT
+  stack:
+    - fileName: >-
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+      source: >-
+        requested from
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 7
+- url: >-
+    https://fundingchoicesmessages.google.com/f/AGSKWxXp6ap32jK4twoPs6zp6rgA3LziJa2haG1rtIUaUrzO0clOIqcNjW_cNdPAcyEGe022ogspRFiih5fcSDn2Ta6X9HTbYFzLruUx_Zy3ZXJT12TlnFKFnHhelt7W5iJPqajZ1jdnCA==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1NzA0MzQzLDExODAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzcsMTldXSwiaHR0cHM6Ly93d3cuemVyb2hlZGdlLmNvbS9wb2xpdGljYWwvZXhwZWN0LXZpb2xlbmNlLWxhcnJ5LWtsYXltYW4tc2F5cy10cnVtcC1tdXN0LXRha2Utb3V0LWRlZXAtc3RhdGUtbm93IixudWxsLFtbOCwicmctVFVSTzhEYnciXSxbOSwiZW4tR0IiXSxbMTksIjEiXSxbMjQsIiJdLFsyOSwiZmFsc2UiXV1d
+  query:
+    fccs: >-
+      W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1NzA0MzQzLDExODAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzcsMTldXSwiaHR0cHM6Ly93d3cuemVyb2hlZGdlLmNvbS9wb2xpdGljYWwvZXhwZWN0LXZpb2xlbmNlLWxhcnJ5LWtsYXltYW4tc2F5cy10cnVtcC1tdXN0LXRha2Utb3V0LWRlZXAtc3RhdGUtbm93IixudWxsLFtbOCwicmctVFVSTzhEYnciXSxbOSwiZW4tR0IiXSxbMTksIjEiXSxbMjQsIiJdLFsyOSwiZmFsc2UiXV1d
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:39:03 GMT
+  stack:
+    - fileName: >-
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+      source: >-
+        requested from
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: >-
+    https://rumble.com/l/a..4.gdmvn.6v6i0g..oc.1575vvu?p=2.3&r=150102171&ref=https%3A%2F%2Fwww.zerohedge.com%2F&t=6&a=0&art=0&atype=0&et=1098&gt=2
+  query:
+    p: 2.3
+    r: 150102171
+    ref: https://www.zerohedge.com/
+    t: 6
+    a: 0
+    art: 0
+    atype: 0
+    et: 1098
+    gt: 2
+  filter: '||rumble.com/l/'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:39:03 GMT
+  stack:
+    - fileName: https://rumble.com/embed/v6v6i0g/?pub=4
+      source: >-
+        requested from https://rumble.com/embed/v6v6i0g/?pub=4 and matched with
+        easyprivacy.txt filter ||rumble.com/l/
+  occurrances: 2
+- url: >-
+    https://www.googletagmanager.com/gtag/js?id=G-FKZN68L2SQ&cx=c&gtm=45He58i1h1v72077925za200
+  query:
+    id: G-FKZN68L2SQ
+    cx: c
+    gtm: 45He58i1h1v72077925za200
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:39:03 GMT
+  stack:
+    - fileName: >-
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+      source: >-
+        requested from
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://secure.quantserve.com/quant.js
+  query: null
+  filter: '||quantserve.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:39:03 GMT
+  stack:
+    - fileName: >-
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+      source: >-
+        requested from
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+        and matched with easyprivacy.txt filter ||quantserve.com^
+  occurrances: 1
+- url: https://secure.statcounter.com/counter/counter.js
+  query: null
+  filter: '||statcounter.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:39:03 GMT
+  stack:
+    - fileName: >-
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+      source: >-
+        requested from
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+        and matched with easyprivacy.txt filter ||statcounter.com^$third-party
+  occurrances: 1
+- url: https://id5-sync.com/bounce
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:39:03 GMT
+  stack:
+    - fileName: >-
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+      source: >-
+        requested from
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+        and matched with easyprivacy.txt filter ||id5-sync.com^
+  occurrances: 1
+- url: https://lbs.eu-1-id5-sync.com/lbs/v1
+  query: null
+  filter: '||eu-1-id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:39:03 GMT
+  stack:
+    - fileName: >-
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+      source: >-
+        requested from
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+        and matched with easyprivacy.txt filter ||eu-1-id5-sync.com^
+  occurrances: 1
+- url: https://lb.eu-1-id5-sync.com/lb/v1
+  query: null
+  filter: '||eu-1-id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:39:03 GMT
+  stack:
+    - fileName: >-
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+      source: >-
+        requested from
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+        and matched with easyprivacy.txt filter ||eu-1-id5-sync.com^
+  occurrances: 1
+- url: >-
+    https://c.statcounter.com/t.php?sc_project=4867115&u1=5782A20B0373491FBF3920C135756B30&java=1&security=9ace1fa5&sc_snum=1&sess=832758&p=0&pv=NaN&rcat=d&rdom=d&rdomg=new&bb=1&jg=new&rr=1.1.1.1.1.1.1.1.1&resolution=800&h=600&camefrom=&u=https%3A//www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now&t=%22Expect%20Violence%22%20-%20Larry%20Klayman%20Says%20Trump%20Must%20Take%20Out%20Deep%20State%20Now%20%7C%20ZeroHedge&invisible=1&sc_rum_e_s=3442&sc_rum_e_e=3601&sc_rum_f_s=0&sc_rum_f_e=3254&get_config=true
+  query:
+    sc_project: 4867115
+    u1: 5782A20B0373491FBF3920C135756B30
+    java: 1
+    security: 9ace1fa5
+    sc_snum: 1
+    sess: 832758
+    p: 0
+    pv: NaN
+    rcat: d
+    rdom: d
+    rdomg: new
+    bb: 1
+    jg: new
+    rr: 1.1.1.1.1.1.1.1.1
+    resolution: 800
+    h: 600
+    camefrom: ''
+    u: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+    t: >-
+      "Expect Violence" - Larry Klayman Says Trump Must Take Out Deep State Now
+      | ZeroHedge
+    invisible: 1
+    sc_rum_e_s: 3442
+    sc_rum_e_e: 3601
+    sc_rum_f_s: 0
+    sc_rum_f_e: 3254
+    get_config: true
+  filter: '||statcounter.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:39:04 GMT
+  stack:
+    - fileName: >-
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+      source: >-
+        requested from
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+        and matched with easyprivacy.txt filter ||statcounter.com^$third-party
+  occurrances: 1
+- url: >-
+    https://region1.analytics.google.com/g/collect?v=2&tid=G-FKZN68L2SQ&gtm=45je58i1h1v880860362z872077925za200zb72077925zd72077925&_p=1755704341928&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&tcfd=1000g&tag_exp=101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948813~105102052~105347236&cid=286816339.1755704344&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=&_s=1&sid=1755704344&sct=1&seg=0&dl=https%3A%2F%2Fwww.zerohedge.com%2Fpolitical%2Fexpect-violence-larry-klayman-says-trump-must-take-out-deep-state-now&dt=%22Expect%20Violence%22%20-%20Larry%20Klayman%20Says%20Trump%20Must%20Take%20Out%20Deep%20State%20Now%20%7C%20ZeroHedge&en=page_view&_fv=1&_nsi=1&_ss=1&ep.url=%2Fpolitical%2Fexpect-violence-larry-klayman-says-trump-must-take-out-deep-state-now&tfd=3888
+  query:
+    v: 2
+    tid: G-FKZN68L2SQ
+    gtm: 45je58i1h1v880860362z872077925za200zb72077925zd72077925
+    _p: 1755704341928
+    _gaz: 1
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    dma: 0
+    tcfd: 1000g
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948813~105102052~105347236
+    cid: 286816339.1755704
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: ''
+    _s: 1
+    sid: 1755704344
+    sct: 1
+    seg: 0
+    dl: >-
+      https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+    dt: >-
+      "Expect Violence" - Larry Klayman Says Trump Must Take Out Deep State Now
+      | ZeroHedge
+    en: page_view
+    _fv: 1
+    _nsi: 1
+    _ss: 1
+    ep.url: >-
+      /political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+    tfd: 3888
+  filter: '||analytics.google.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:39:04 GMT
+  stack:
+    - fileName: >-
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+      source: >-
+        requested from
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+        and matched with easyprivacy.txt filter
+        ||analytics.google.com^$third-party
+  occurrances: 3
+- url: >-
+    https://stats.g.doubleclick.net/g/collect?v=2&tid=G-FKZN68L2SQ&cid=286816339.1755704344&gtm=45je58i1h1v880860362z872077925za200zb72077925zd72077925&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948813~105102052~105347236
+  query:
+    v: 2
+    tid: G-FKZN68L2SQ
+    cid: 286816339.1755704
+    gtm: 45je58i1h1v880860362z872077925za200zb72077925zd72077925
+    aip: 1
+    dma: 0
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    frm: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948813~105102052~105347236
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:39:04 GMT
+  stack:
+    - fileName: >-
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+      source: >-
+        requested from
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: https://rules.quantcount.com/rules-p-1yk5_U8fZJWsq.js
+  query: null
+  filter: '||quantcount.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:39:04 GMT
+  stack:
+    - fileName: >-
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+      source: >-
+        requested from
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+        and matched with easyprivacy.txt filter ||quantcount.com^$third-party
+  occurrances: 1
+- url: https://id5-sync.com/gm/v3
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:39:04 GMT
+  stack:
+    - fileName: >-
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+      source: >-
+        requested from
+        https://www.zerohedge.com/political/expect-violence-larry-klayman-says-trump-must-take-out-deep-state-now
+        and matched with easyprivacy.txt filter ||id5-sync.com^
+  occurrances: 1
+- url: >-
+    https://sync.inmobi.com/oRTB?gdpr=0&gdpr_consent=&us_privacy=1YN-&&redirect=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D344%26uid%3D%7BID5UID%7D
+  query:
+    gdpr: 0
+    gdpr_consent: ''
+    us_privacy: 1YN-
+    '': null
+    redirect: >-
+      https://ads.servenobid.com/sync?origin=https%3A%2F%2Fwww.zerohedge.com%2F&pid=344&uid={ID5UID}
+  filter: '||inmobi.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:39:06 GMT
+  stack:
+    - fileName: https://public.servenobid.com/sync.html
+      source: >-
+        requested from https://public.servenobid.com/sync.html and matched with
+        fanboy-annoyance.txt filter ||inmobi.com^$third-party
+  occurrances: 1
+- url: >-
+    https://ap.lijit.com/pixel?pid=273657&3pid=273657&gdpr=0&gdpr_consent=&us_privacy=1YN-&&redir=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D310%26uid%3D%24UID
+  query:
+    pid: 273657
+    3pid: 273657
+    gdpr: 0
+    gdpr_consent: ''
+    us_privacy: 1YN-
+    '': null
+    redir: >-
+      https://ads.servenobid.com/sync?origin=https%3A%2F%2Fwww.zerohedge.com%2F&pid=310&uid=$UID
+  filter: /ap.lijit.com/*
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:39:06 GMT
+  stack:
+    - fileName: https://public.servenobid.com/sync.html
+      source: >-
+        requested from https://public.servenobid.com/sync.html and matched with
+        easyprivacy.txt filter /ap.lijit.com/*
+  occurrances: 1
+- url: >-
+    https://x.bidswitch.net/sync?ssp=gumgum2&user_id=e_43cb1e03-634e-444c-83d6-c83ed461d7a0&gdpr=0&gdpr_consent=&us_privacy=1---
+  query:
+    ssp: gumgum2
+    user_id: e_43cb1e03-634e-444c-83d6-c83ed461d7a0
+    gdpr: 0
+    gdpr_consent: ''
+    us_privacy: 1---
+  filter: '||bidswitch.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:39:07 GMT
+  stack:
+    - fileName: >-
+        https://g2.gumgum.com/usync/13926?gdpr=0&gdpr_consent=&us_privacy=1---&r=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D309%26uid%3D
+      source: >-
+        requested from
+        https://g2.gumgum.com/usync/13926?gdpr=0&gdpr_consent=&us_privacy=1---&r=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D309%26uid%3D
+        and matched with easyprivacy.txt filter ||bidswitch.net^
+  occurrances: 2
+- url: https://pr-bh.ybp.yahoo.com/sync/gumgum?gdpr=0&gdpr_consent=
+  query:
+    gdpr: 0
+    gdpr_consent: ''
+  filter: '||pr-bh.ybp.yahoo.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:39:07 GMT
+  stack:
+    - fileName: >-
+        https://g2.gumgum.com/usync/13926?gdpr=0&gdpr_consent=&us_privacy=1---&r=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D309%26uid%3D
+      source: >-
+        requested from
+        https://g2.gumgum.com/usync/13926?gdpr=0&gdpr_consent=&us_privacy=1---&r=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D309%26uid%3D
+        and matched with easyprivacy.txt filter ||pr-bh.ybp.yahoo.com^
+  occurrances: 1
+- url: >-
+    https://cms.quantserve.com/pixel/p-EtBqU4Lj3YbAv.gif?idmatch=0&gdpr=0&gdpr_consent=
+  query:
+    idmatch: 0
+    gdpr: 0
+    gdpr_consent: ''
+  filter: '||quantserve.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:39:07 GMT
+  stack:
+    - fileName: >-
+        https://ssbsync.smartadserver.com/api/sync?callerId=9&gdpr=0&gdpr_consent=&us_privacy=1YN-&&redirect=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D317%26uid%3D%24UID
+      source: >-
+        requested from
+        https://ssbsync.smartadserver.com/api/sync?callerId=9&gdpr=0&gdpr_consent=&us_privacy=1YN-&&redirect=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D317%26uid%3D%24UID
+        and matched with easyprivacy.txt filter ||quantserve.com^
+  occurrances: 1
+- url: >-
+    https://match.adsrvr.org/track/cmf/generic?ttd_pid=smart-adserver&ttd_tpi=1&gdpr=0&gdpr_consent=
+  query:
+    ttd_pid: smart-adserver
+    ttd_tpi: 1
+    gdpr: 0
+    gdpr_consent: ''
+  filter: '||adsrvr.org^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:39:07 GMT
+  stack:
+    - fileName: >-
+        https://ssbsync.smartadserver.com/api/sync?callerId=9&gdpr=0&gdpr_consent=&us_privacy=1YN-&&redirect=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D317%26uid%3D%24UID
+      source: >-
+        requested from
+        https://ssbsync.smartadserver.com/api/sync?callerId=9&gdpr=0&gdpr_consent=&us_privacy=1YN-&&redirect=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D317%26uid%3D%24UID
+        and matched with easyprivacy.txt filter ||adsrvr.org^$third-party
+  occurrances: 1
+- url: >-
+    https://t.adx.opera.com/pub/sync?pubid=pub10682794419520&us_privacy=&gdpr=0&gdpr_consent=
+  query:
+    pubid: pub10682794419520
+    us_privacy: ''
+    gdpr: 0
+    gdpr_consent: ''
+  filter: '||t.adx.opera.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:39:07 GMT
+  stack:
+    - fileName: >-
+        https://ssbsync.smartadserver.com/api/sync?callerId=9&gdpr=0&gdpr_consent=&us_privacy=1YN-&&redirect=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D317%26uid%3D%24UID
+      source: >-
+        requested from
+        https://ssbsync.smartadserver.com/api/sync?callerId=9&gdpr=0&gdpr_consent=&us_privacy=1YN-&&redirect=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D317%26uid%3D%24UID
+        and matched with easyprivacy.txt filter ||t.adx.opera.com^
+  occurrances: 1
+- url: >-
+    https://x.bidswitch.net/ul_cb/sync?ssp=gumgum2&user_id=e_43cb1e03-634e-444c-83d6-c83ed461d7a0&gdpr=0&gdpr_consent=&us_privacy=1---
+  query:
+    ssp: gumgum2
+    user_id: e_43cb1e03-634e-444c-83d6-c83ed461d7a0
+    gdpr: 0
+    gdpr_consent: ''
+    us_privacy: 1---
+  filter: '||bidswitch.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:39:08 GMT
+  stack:
+    - fileName: >-
+        https://g2.gumgum.com/usync/13926?gdpr=0&gdpr_consent=&us_privacy=1---&r=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D309%26uid%3D
+      source: >-
+        requested from
+        https://g2.gumgum.com/usync/13926?gdpr=0&gdpr_consent=&us_privacy=1---&r=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D309%26uid%3D
+        and matched with easyprivacy.txt filter ||bidswitch.net^
+  occurrances: 1
+- url: >-
+    https://sync.inmobi.com/sync?redirect=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D344%26uid%3D%7BID5UID%7D&gdpr_consent=&gdpr=0&us_privacy=1YN-&gdpr_pd=&source=5&google_push=&retry=
+  query:
+    redirect: >-
+      https://ads.servenobid.com/sync?origin=https%3A%2F%2Fwww.zerohedge.com%2F&pid=344&uid={ID5UID}
+    gdpr_consent: ''
+    gdpr: 0
+    us_privacy: 1YN-
+    gdpr_pd: ''
+    source: 5
+    google_push: ''
+    retry: ''
+  filter: '||inmobi.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:39:08 GMT
+  stack:
+    - fileName: https://public.servenobid.com/sync.html
+      source: >-
+        requested from https://public.servenobid.com/sync.html and matched with
+        fanboy-annoyance.txt filter ||inmobi.com^$third-party
+  occurrances: 2
+- url: >-
+    https://b1sync.outbrain.com/usersync/gumgum/?cb=https%3A%2F%2Fusersync.gumgum.com%2Fusersync%3Fb%3Dzem%26i%3D__ZUID__&gdpr=0&gdpr_consent=&puid=e_43cb1e03-634e-444c-83d6-c83ed461d7a0&s=2&us_privacy=1---
+  query:
+    cb: https://usersync.gumgum.com/usersync?b=zem&i=__ZUID__
+    gdpr: 0
+    gdpr_consent: ''
+    puid: e_43cb1e03-634e-444c-83d6-c83ed461d7a0
+    s: 2
+    us_privacy: 1---
+  filter: '||outbrain.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:39:08 GMT
+  stack:
+    - fileName: >-
+        https://g2.gumgum.com/usync/13926?gdpr=0&gdpr_consent=&us_privacy=1---&r=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D309%26uid%3D
+      source: >-
+        requested from
+        https://g2.gumgum.com/usync/13926?gdpr=0&gdpr_consent=&us_privacy=1---&r=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D309%26uid%3D
+        and matched with easyprivacy.txt filter ||outbrain.com^$third-party
+  occurrances: 1
+- url: https://t.adx.opera.com/sync?vendor=60369&pubid=pub10682794419520
+  query:
+    vendor: 60369
+    pubid: pub10682794419520
+  filter: '||t.adx.opera.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:39:09 GMT
+  stack:
+    - fileName: >-
+        https://ssbsync.smartadserver.com/api/sync?callerId=9&gdpr=0&gdpr_consent=&us_privacy=1YN-&&redirect=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D317%26uid%3D%24UID
+      source: >-
+        requested from
+        https://ssbsync.smartadserver.com/api/sync?callerId=9&gdpr=0&gdpr_consent=&us_privacy=1YN-&&redirect=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.zerohedge.com%252F%26pid%3D317%26uid%3D%24UID
+        and matched with easyprivacy.txt filter ||t.adx.opera.com^
+  occurrances: 1

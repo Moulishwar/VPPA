@@ -1,0 +1,113 @@
+{
+  "url": "https://www.pbs.org/video/when-whales-could-walk-spanish-dub-auah3j/",
+  "site_name": "pbs_org",
+  "analysis_timestamp": "2025-08-20T16:14:34.466126",
+  "tracking_domains": {
+    "detected_domains": 8,
+    "wec_domains": 5,
+    "overlap": 3,
+    "detected_unique": 5,
+    "wec_unique": 2,
+    "overlap_rate": 30.0,
+    "detected_overlap": 37.5,
+    "wec_overlap": 60.0,
+    "coverage_score": 62.5,
+    "missing_rate": 40.0,
+    "overlap_domains": [
+      "o260369.ingest.us.sentry.io",
+      "www.googletagmanager.com",
+      "region1.google-analytics.com"
+    ],
+    "detected_unique_domains": [
+      "pagead2.googlesyndication.com",
+      "vjs.zencdn.net",
+      "s0.2mdn.net",
+      "securepubads.g.doubleclick.net",
+      "imasdk.googleapis.com"
+    ],
+    "wec_unique_domains": [
+      "cdn.ketchjs.com",
+      "global.ketchcdn.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 5,
+    "wec_cookies": 11,
+    "overlap": 4,
+    "detected_unique": 1,
+    "wec_unique": 7,
+    "overlap_rate": 33.33333333333333,
+    "detected_overlap": 80.0,
+    "wec_overlap": 36.36363636363637,
+    "coverage_score": 20.0,
+    "missing_rate": 63.63636363636363,
+    "overlap_cookies": [
+      "_ga_QCNNW9XL0J",
+      "_ga",
+      "_ga_NRJXYGH3RW",
+      "pbsol.country_id"
+    ],
+    "detected_unique_cookies": [
+      "hideUrgentMessage"
+    ],
+    "wec_unique_cookies": [
+      "FCCDCF",
+      "pbsol.user_is_unlocalized",
+      "_swb",
+      "django_language",
+      "_ketch_consent_v1_",
+      "_swb_consent_",
+      "muxData"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 4,
+    "wec_storage": 6,
+    "overlap": 3,
+    "detected_unique": 1,
+    "wec_unique": 3,
+    "overlap_rate": 42.857142857142854,
+    "detected_overlap": 75.0,
+    "wec_overlap": 50.0,
+    "coverage_score": 25.0,
+    "missing_rate": 50.0,
+    "overlap_storage": [
+      "profile",
+      "continuous-play",
+      "station-confirmed"
+    ],
+    "detected_unique_storage": [
+      "__storage_test__"
+    ],
+    "wec_unique_storage": [
+      "_swb_consent_",
+      "_ketch_consent_v1_",
+      "_swb_consent__metadata"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 39,
+      "earliest_timestamp": 1755446834118,
+      "latest_timestamp": 1755446839757
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 37.5,
+    "tracking_coverage": 62.5,
+    "tracking_missing": 40.0,
+    "cookie_overlap": 80.0,
+    "cookie_coverage": 20.0,
+    "cookie_missing": 63.63636363636363,
+    "storage_overlap": 75.0,
+    "storage_coverage": 25.0,
+    "storage_missing": 50.0,
+    "total_overlap_rate": 64.16666666666667,
+    "total_coverage_rate": 35.833333333333336,
+    "total_missing_rate": 51.21212121212121
+  }
+}

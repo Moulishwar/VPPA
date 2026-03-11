@@ -1,0 +1,256 @@
+https://www.vox.com:
+  btUserIsFromRestrictedCountry:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 39448
+          lineNumber: 1
+          fileName: https://btloader.com/tag?o=6315858775244800&upapi=true
+          functionName: ae
+          source: '    at ae (https://btloader.com/tag?o=6315858775244800&upapi=true:1:39448)'
+        - columnNumber: 96614
+          lineNumber: 1
+          fileName: https://btloader.com/tag?o=6315858775244800&upapi=true
+          source: '    at https://btloader.com/tag?o=6315858775244800&upapi=true:1:96614'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+  vox_article_readcount_reset_date:
+    value: 1758382185823
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 1138
+          lineNumber: 15
+          fileName: >-
+            https://www.vox.com/_next/static/chunks/pages/_app-0e94006669aeb59e.js
+          functionName: k
+          source: '    at k (https://www.vox.com/_next/static/chunks/pages/_app-0e94006669aeb59e.js:15:1138)'
+        - columnNumber: 1412
+          lineNumber: 15
+          fileName: >-
+            https://www.vox.com/_next/static/chunks/pages/_app-0e94006669aeb59e.js
+          functionName: w
+          source: '    at w (https://www.vox.com/_next/static/chunks/pages/_app-0e94006669aeb59e.js:15:1412)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+  vox_article_readcount_count:
+    value: 1
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 1340
+          lineNumber: 15
+          fileName: >-
+            https://www.vox.com/_next/static/chunks/pages/_app-0e94006669aeb59e.js
+          functionName: T
+          source: '    at T (https://www.vox.com/_next/static/chunks/pages/_app-0e94006669aeb59e.js:15:1340)'
+        - columnNumber: 1417
+          lineNumber: 15
+          fileName: >-
+            https://www.vox.com/_next/static/chunks/pages/_app-0e94006669aeb59e.js
+          functionName: w
+          source: '    at w (https://www.vox.com/_next/static/chunks/pages/_app-0e94006669aeb59e.js:15:1417)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+  csg_uid:
+    value: 80bbf6f0-7dda-11f0-9c14-d90007492010
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 305313
+          lineNumber: 2
+          fileName: https://cdn.concert.io/lib/concert-ads/v2-latest/concert_ads.js
+          functionName: yr
+          source: '    at yr (https://cdn.concert.io/lib/concert-ads/v2-latest/concert_ads.js:2:305313)'
+        - columnNumber: 304439
+          lineNumber: 2
+          fileName: https://cdn.concert.io/lib/concert-ads/v2-latest/concert_ads.js
+          source: '    at https://cdn.concert.io/lib/concert-ads/v2-latest/concert_ads.js:2:304439'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+  IXWRAPPERLiveRampIp:
+    value:
+      t: 1755703787331
+      d:
+        response: error
+        version: 1.3.0
+        data: API returned error response 451
+      e: 1755790187331
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 5459
+          lineNumber: 1
+          fileName: https://js-sec.indexww.com/ht/p/183789-71940066017360.js
+          functionName: Object.a [as setData]
+          source: '    at Object.a [as setData] (https://js-sec.indexww.com/ht/p/183789-71940066017360.js:1:5459)'
+        - columnNumber: 22879
+          lineNumber: 1
+          fileName: https://js-sec.indexww.com/ht/p/183789-71940066017360.js
+          functionName: v
+          source: '    at v (https://js-sec.indexww.com/ht/p/183789-71940066017360.js:1:22879)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+  BT_AA_DETECTION:
+    value:
+      ab: false
+      aa: true
+      nlf: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 46852
+          lineNumber: 1
+          fileName: https://btloader.com/tag?o=6315858775244800&upapi=true
+          functionName: r.updateCacheResult
+          source: '    at r.updateCacheResult (https://btloader.com/tag?o=6315858775244800&upapi=true:1:46852)'
+        - columnNumber: 51871
+          lineNumber: 1
+          fileName: https://btloader.com/tag?o=6315858775244800&upapi=true
+          functionName: r.<anonymous>
+          source: '    at r.<anonymous> (https://btloader.com/tag?o=6315858775244800&upapi=true:1:51871)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+  _pubcid_exp:
+    value: Thu, 20 Aug 2026 15:29:48 GMT
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 64545
+          lineNumber: 4
+          fileName: https://secure.cdn.fastclick.net/js/pubcid/latest/pubcid.min.js
+          functionName: a
+          source: '    at a (https://secure.cdn.fastclick.net/js/pubcid/latest/pubcid.min.js:4:64545)'
+        - columnNumber: 64366
+          lineNumber: 4
+          fileName: https://secure.cdn.fastclick.net/js/pubcid/latest/pubcid.min.js
+          functionName: e.writeValue
+          source: '    at e.writeValue (https://secure.cdn.fastclick.net/js/pubcid/latest/pubcid.min.js:4:64366)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+  btUserCountryExpiry:
+    value: 1755704088455
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 39361
+          lineNumber: 1
+          fileName: https://btloader.com/tag?o=6315858775244800&upapi=true
+          functionName: ae
+          source: '    at ae (https://btloader.com/tag?o=6315858775244800&upapi=true:1:39361)'
+        - columnNumber: 96614
+          lineNumber: 1
+          fileName: https://btloader.com/tag?o=6315858775244800&upapi=true
+          source: '    at https://btloader.com/tag?o=6315858775244800&upapi=true:1:96614'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+  btUserCountry:
+    value: GB
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 39319
+          lineNumber: 1
+          fileName: https://btloader.com/tag?o=6315858775244800&upapi=true
+          functionName: ae
+          source: '    at ae (https://btloader.com/tag?o=6315858775244800&upapi=true:1:39319)'
+        - columnNumber: 96614
+          lineNumber: 1
+          fileName: https://btloader.com/tag?o=6315858775244800&upapi=true
+          source: '    at https://btloader.com/tag?o=6315858775244800&upapi=true:1:96614'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+  IXWRAPPERMerkleIp:
+    value:
+      t: 1755703787418
+      d:
+        response: error
+        version: 1.4.2
+        data: API returned error response 403
+      e: 1755790187418
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 5459
+          lineNumber: 1
+          fileName: https://js-sec.indexww.com/ht/p/183789-71940066017360.js
+          functionName: Object.a [as setData]
+          source: '    at Object.a [as setData] (https://js-sec.indexww.com/ht/p/183789-71940066017360.js:1:5459)'
+        - columnNumber: 22879
+          lineNumber: 1
+          fileName: https://js-sec.indexww.com/ht/p/183789-71940066017360.js
+          functionName: v
+          source: '    at v (https://js-sec.indexww.com/ht/p/183789-71940066017360.js:1:22879)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+  IXWRAPPERAdserverOrgIp:
+    value:
+      t: 1755703787327
+      d:
+        response: error
+        version: 1.3.0
+        data: response does not contain TDID
+      e: 1755790187327
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 5459
+          lineNumber: 1
+          fileName: https://js-sec.indexww.com/ht/p/183789-71940066017360.js
+          functionName: Object.a [as setData]
+          source: '    at Object.a [as setData] (https://js-sec.indexww.com/ht/p/183789-71940066017360.js:1:5459)'
+        - columnNumber: 22879
+          lineNumber: 1
+          fileName: https://js-sec.indexww.com/ht/p/183789-71940066017360.js
+          functionName: v
+          source: '    at v (https://js-sec.indexww.com/ht/p/183789-71940066017360.js:1:22879)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+  loglevel:
+    value: WARN
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 22422
+          lineNumber: 4
+          fileName: https://secure.cdn.fastclick.net/js/pubcid/latest/pubcid.min.js
+          functionName: d
+          source: '    at d (https://secure.cdn.fastclick.net/js/pubcid/latest/pubcid.min.js:4:22422)'
+        - columnNumber: 23458
+          lineNumber: 4
+          fileName: https://secure.cdn.fastclick.net/js/pubcid/latest/pubcid.min.js
+          functionName: f.setLevel
+          source: '    at f.setLevel (https://secure.cdn.fastclick.net/js/pubcid/latest/pubcid.min.js:4:23458)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video
+  _pubcid:
+    value: f83c8a46-6682-4b03-97b5-1447a8e77b35
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 64573
+          lineNumber: 4
+          fileName: https://secure.cdn.fastclick.net/js/pubcid/latest/pubcid.min.js
+          functionName: a
+          source: '    at a (https://secure.cdn.fastclick.net/js/pubcid/latest/pubcid.min.js:4:64573)'
+        - columnNumber: 64366
+          lineNumber: 4
+          fileName: https://secure.cdn.fastclick.net/js/pubcid/latest/pubcid.min.js
+          functionName: e.writeValue
+          source: '    at e.writeValue (https://secure.cdn.fastclick.net/js/pubcid/latest/pubcid.min.js:4:64366)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.vox.com/videos/457718/thrifting-vintage-livestream-selling-video

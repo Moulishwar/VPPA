@@ -1,0 +1,47 @@
+- url: https://www.facebook.com/ajax/qm/?__a=1&__user=0&__comet_req=15&jazoest=2908
+  query:
+    __a: 1
+    __user: 0
+    __comet_req: 15
+    jazoest: 2908
+  filter: '||facebook.com/ajax/qm/'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:23:06 GMT
+  stack:
+    - fileName: https://www.facebook.com/GuinnessWorldRecords/videos/1467340331067686/
+      source: >-
+        requested from
+        https://www.facebook.com/GuinnessWorldRecords/videos/1467340331067686/
+        and matched with easyprivacy.txt filter ||facebook.com/ajax/qm/
+  occurrances: 1
+- url: >-
+    https://www.facebook.com/ajax/bz?__a=1&__aaid=0&__ccg=EXCELLENT&__comet_req=15&__crn=comet.fbweb.CometVideoHomeLOEVideoPermalinkRoute&__hs=20320.HYP%3Acomet_loggedout_pkg.2.1...0&__hsi=7540673162812989267&__req=1&__rev=1026113219&__s=%3A%3Ayz4md4&__spin_b=trunk&__spin_r=1026113219&__spin_t=1755699786&__user=0&dpr=1&jazoest=2908&lsd=AVqGLKDmZJQ&ph=C3
+  query:
+    __a: 1
+    __aaid: 0
+    __ccg: EXCELLENT
+    __comet_req: 15
+    __crn: comet.fbweb.CometVideoHomeLOEVideoPermalinkRoute
+    __hs: 20320.HYP:comet_loggedout_pkg.2.1...0
+    __hsi: 7540673162812989000
+    __req: 1
+    __rev: 1026113219
+    __s: '::yz4md4'
+    __spin_b: trunk
+    __spin_r: 1026113219
+    __spin_t: 1755699786
+    __user: 0
+    dpr: 1
+    jazoest: 2908
+    lsd: AVqGLKDmZJQ
+    ph: C3
+  filter: /ajax/bz?_
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:23:07 GMT
+  stack:
+    - fileName: https://www.facebook.com/GuinnessWorldRecords/videos/1467340331067686/
+      source: >-
+        requested from
+        https://www.facebook.com/GuinnessWorldRecords/videos/1467340331067686/
+        and matched with easyprivacy.txt filter /ajax/bz?_
+  occurrances: 5

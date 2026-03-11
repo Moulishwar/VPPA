@@ -1,0 +1,106 @@
+- name: __cuid
+  value: d3b1f40426d347cbbaf31ceb047019fe
+  domain: x.com
+  path: /
+  expires: 1790264243
+  size: 38
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:37:23.000Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 195555
+        lineNumber: 1
+        fileName: https://abs.twimg.com/responsive-web/client-web/main.b8241bda.js
+        functionName: td
+        source: '    at td (https://abs.twimg.com/responsive-web/client-web/main.b8241bda.js:1:195555)'
+      - columnNumber: 296494
+        lineNumber: 1
+        fileName: https://abs.twimg.com/responsive-web/client-web/main.b8241bda.js
+        functionName: $v
+        source: '    at $v (https://abs.twimg.com/responsive-web/client-web/main.b8241bda.js:1:296494)'
+    type: Cookie.JS
+    location: https://x.com/oldtoons_/status/1920599608071221364/video/1
+  firstPartyStorage: false
+- name: guest_id
+  value: v1%3A175570424197559916
+  domain: x.com
+  path: /
+  expires: 1789918642.396409
+  size: 31
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-20T15:37:22.396Z
+  expiresDays: 396
+  log:
+    stack:
+      - fileName: https://x.com/oldtoons_/status/1920599608071221364/video/1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://x.com/oldtoons_/status/1920599608071221364/video/1
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: gt
+  value: '1958191635478577624'
+  domain: x.com
+  path: /
+  expires: 1755713242.517835
+  size: 21
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T18:07:22.517Z
+  expiresDays: 0.1
+  log:
+    stack:
+      - columnNumber: 6953
+        lineNumber: 342
+        fileName: https://x.com/oldtoons_/status/1920599608071221364/video/1
+        source: '    at https://x.com/oldtoons_/status/1920599608071221364/video/1:342:6953'
+    type: Cookie.JS
+    location: https://x.com/oldtoons_/status/1920599608071221364/video/1
+  firstPartyStorage: false
+- name: __cf_bm
+  value: >-
+    DGlsDCsZsVuUieEUOYDjACsxJy_Rbe79QVCPF4n2rbA-1755704242-1.0.1.1-sgsvstzShgI8e2jd65QJO8uConteBtH10rmTt3rjAa5_MhI7cjD2GPYH.t6UAxYBaoAr4FaSwOHYFi8m4WaZUkwFrXO6LJlDqW3pgmUYjM4
+  domain: x.com
+  path: /
+  expires: 1755706042.396671
+  size: 177
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T16:07:22.396Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - fileName: https://api.x.com/1.1/onboarding/sso_init.json
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://api.x.com/1.1/onboarding/sso_init.json
+    type: Cookie.HTTP
+    location: https://api.x.com/1.1/onboarding/sso_init.json
+  firstPartyStorage: false

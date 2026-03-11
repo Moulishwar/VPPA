@@ -1,0 +1,152 @@
+- name: __Host-GAPS
+  domain: accounts.google.com
+  path: /
+  value: 1:EhD-s0tHSLemk7GSITgL0oW7PbXyyA:jSQV8fx3eiBUyTCx
+  expires: 2027-08-20T15:37:47.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://accounts.google.com/InteractiveLogin?continue=https://www.youtube.com/signin?action_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den-GB%26next%3D%252Fsignin_passive%26feature%3Dpassive&hl=en-GB&passive=true&service=youtube&uilel=3&ifkv=AdBytiPr6W-AZoyPlS5ji78huDsihoD27t2alehWEDT_IQqA_NKGQynNyPd_1iLeXVUmaPC4flKG6g
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://accounts.google.com/InteractiveLogin?continue=https://www.youtube.com/signin?action_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den-GB%26next%3D%252Fsignin_passive%26feature%3Dpassive&hl=en-GB&passive=true&service=youtube&uilel=3&ifkv=AdBytiPr6W-AZoyPlS5ji78huDsihoD27t2alehWEDT_IQqA_NKGQynNyPd_1iLeXVUmaPC4flKG6g
+    type: Cookie.HTTP
+    location: https://www.youtube.com/watch?v=hiNoTmsrT2s&themeRefresh=1
+  expiresDays: 730
+  session: false
+  firstPartyStorage: false
+- name: TESTCOOKIESENABLED
+  domain: www.youtube.com
+  path: /
+  value: '1'
+  expires: 2025-08-20T15:38:47.000Z
+  log:
+    stack:
+      - columnNumber: 452
+        lineNumber: 5477
+        fileName: >-
+          https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.PtJP0bByI2c.es5.O/am=AAAABA/d=0/br=1/rs=AGKMywF3kt_jbrmQIdc7zJ2Xbx3HztoRnA
+        functionName: _.W.set
+        source: '    at _.W.set (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.PtJP0bByI2c.es5.O/am=AAAABA/d=0/br=1/rs=AGKMywF3kt_jbrmQIdc7zJ2Xbx3HztoRnA:5477:452)'
+      - columnNumber: 296
+        lineNumber: 1320
+        fileName: >-
+          https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.PtJP0bByI2c.es5.O/am=AAAABA/d=0/br=1/rs=AGKMywF3kt_jbrmQIdc7zJ2Xbx3HztoRnA
+        functionName: _.jG
+        source: '    at _.jG (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.PtJP0bByI2c.es5.O/am=AAAABA/d=0/br=1/rs=AGKMywF3kt_jbrmQIdc7zJ2Xbx3HztoRnA:1320:296)'
+    type: Cookie.JS
+    location: https://www.youtube.com/watch?v=hiNoTmsrT2s
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: PREF
+  value: tz=Europe.London&f6=40000000&f7=100
+  domain: youtube.com
+  path: /
+  expires: 1790264275.593863
+  size: 39
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:37:55.593Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 452
+        lineNumber: 5477
+        fileName: >-
+          https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.PtJP0bByI2c.es5.O/am=AAAABA/d=0/br=1/rs=AGKMywF3kt_jbrmQIdc7zJ2Xbx3HztoRnA
+        functionName: _.W.set
+        source: '    at _.W.set (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.PtJP0bByI2c.es5.O/am=AAAABA/d=0/br=1/rs=AGKMywF3kt_jbrmQIdc7zJ2Xbx3HztoRnA:5477:452)'
+      - columnNumber: 31
+        lineNumber: 1318
+        fileName: >-
+          https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.PtJP0bByI2c.es5.O/am=AAAABA/d=0/br=1/rs=AGKMywF3kt_jbrmQIdc7zJ2Xbx3HztoRnA
+        functionName: _.$L
+        source: '    at _.$L (https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.PtJP0bByI2c.es5.O/am=AAAABA/d=0/br=1/rs=AGKMywF3kt_jbrmQIdc7zJ2Xbx3HztoRnA:1318:31)'
+    type: Cookie.JS
+    location: https://www.youtube.com/watch?v=hiNoTmsrT2s
+  firstPartyStorage: false
+- name: VISITOR_PRIVACY_METADATA
+  value: CgJHQhIEGgAgHg%3D%3D
+  domain: youtube.com
+  path: /
+  expires: 1789832269.15316
+  size: 44
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://youtube.com
+    hasCrossSiteAncestor: false
+  expiresUTC: 2026-09-19T15:37:49.153Z
+  expiresDays: 395
+  log:
+    stack:
+      - fileName: https://www.youtube.com/watch?v=hiNoTmsrT2s&themeRefresh=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/watch?v=hiNoTmsrT2s&themeRefresh=1
+    type: Cookie.HTTP
+    location: https://www.youtube.com/watch?v=hiNoTmsrT2s
+  firstPartyStorage: false
+- name: __Secure-YEC
+  value: CgtGMlZRaUFiaU1ocyjM15fFBjIKCgJHQhIEGgAgHg%3D%3D
+  domain: youtube.com
+  path: /
+  expires: 1789832265.152869
+  size: 60
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:37:45.152Z
+  expiresDays: 395
+  log:
+    stack:
+      - fileName: https://www.youtube.com/watch?v=hiNoTmsrT2s&themeRefresh=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/watch?v=hiNoTmsrT2s&themeRefresh=1
+    type: Cookie.HTTP
+    location: https://www.youtube.com/watch?v=hiNoTmsrT2s
+  firstPartyStorage: false
+- name: YSC
+  value: WmQI8Mfd34M
+  domain: youtube.com
+  path: /
+  expires: -1
+  size: 14
+  httpOnly: true
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://youtube.com
+    hasCrossSiteAncestor: false
+  log:
+    stack:
+      - fileName: https://www.youtube.com/watch?v=hiNoTmsrT2s
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.youtube.com/watch?v=hiNoTmsrT2s
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false

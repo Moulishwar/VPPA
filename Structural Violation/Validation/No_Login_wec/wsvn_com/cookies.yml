@@ -1,0 +1,642 @@
+- name: uid
+  domain: criteo.com
+  path: /
+  value: 18c90f4a-7585-475c-a3fc-2d598e9c7294
+  expires: 2026-09-14T11:27:05.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://gum.criteo.com/syncframe?origin=publishertag&topUrl=wsvn.com#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22wsvn.com%22,%22topUrl%22:%22wsvn.com%22,%22version%22:162,%22origin%22:%22publishertag%22,%22requestId%22:%220.7631290088794347%22}
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://gum.criteo.com/syncframe?origin=publishertag&topUrl=wsvn.com#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22wsvn.com%22,%22topUrl%22:%22wsvn.com%22,%22version%22:162,%22origin%22:%22publishertag%22,%22requestId%22:%220.7631290088794347%22}
+    type: Cookie.HTTP
+    location: https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: opt_out
+  domain: postrelease.com
+  path: /
+  value: '1'
+  expires: 2026-08-20T11:27:11.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://jadserve.postrelease.com/trk.gif?ntv_at=304&ntv_ui=330ca83b-1a2d-4bb0-823d-d06714fbc7eb&ntv_a=AAAAAAAAAAZPcQA&ntv_ht=D7GlaAA&ntv_fl=l9EGhf9H45jQelywryE1SXaIMi8YXLay6BCVz8i_y_3TA8GR_QjGb38gpuBl7dxATN9mHGYgFBAmzLE_6So5-hGJ6WDX7GNQytxBjbJK6T0Z1lqZc7QYsm3pxi9bEM5XiOqyuSsldrNXwh_bJSIHUIoWChPtGfKeJb2S-MVDWlQQ9EnqtAfvD6ULuyrKSDn6h42M4tcELZoQ0PpZVZhkGPH6SBuamE28uLgeF6uDp03sGW78TeFs-YWKSuHRodeJQ6JY6UNRSa-q2K4vLKmBafnhTxgJrXyOFhHULl_6evbUQAxg7VpO_NHirj3TY3nryl4rl9EN7olBSgPcWWrR7GTb-OSXeXcXbAEoAJ_2DxnPbHTOLOTIHy90im3Adn3G&ord=-703340775&ntv_ift=0&ntv_it
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://jadserve.postrelease.com/trk.gif?ntv_at=304&ntv_ui=330ca83b-1a2d-4bb0-823d-d06714fbc7eb&ntv_a=AAAAAAAAAAZPcQA&ntv_ht=D7GlaAA&ntv_fl=l9EGhf9H45jQelywryE1SXaIMi8YXLay6BCVz8i_y_3TA8GR_QjGb38gpuBl7dxATN9mHGYgFBAmzLE_6So5-hGJ6WDX7GNQytxBjbJK6T0Z1lqZc7QYsm3pxi9bEM5XiOqyuSsldrNXwh_bJSIHUIoWChPtGfKeJb2S-MVDWlQQ9EnqtAfvD6ULuyrKSDn6h42M4tcELZoQ0PpZVZhkGPH6SBuamE28uLgeF6uDp03sGW78TeFs-YWKSuHRodeJQ6JY6UNRSa-q2K4vLKmBafnhTxgJrXyOFhHULl_6evbUQAxg7VpO_NHirj3TY3nryl4rl9EN7olBSgPcWWrR7GTb-OSXeXcXbAEoAJ_2DxnPbHTOLOTIHy90im3Adn3G&ord=-703340775&ntv_ift=0&ntv_it
+    type: Cookie.HTTP
+    location: https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: id5
+  domain: id5-sync.com
+  path: /
+  value: e47a16a8-d36b-79c8-8d64-5a23ca790988#1755689231449#1
+  expires: 2025-11-18T11:27:11.000Z
+  log:
+    stack:
+      - fileName: https://id5-sync.com/bounce
+        source: set in Set-Cookie HTTP response header for https://id5-sync.com/bounce
+    type: Cookie.HTTP
+    location: https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: cto_pub_test_tld
+  domain: wsvn.com
+  path: /
+  value: test
+  expires: 2025-08-20T12:27:10.000Z
+  log:
+    stack:
+      - columnNumber: 36090
+        lineNumber: 1
+        fileName: https://static.criteo.net/js/ld/publishertag.js?ver=68
+        functionName: e.setCookieString
+        source: '    at e.setCookieString (https://static.criteo.net/js/ld/publishertag.js?ver=68:1:36090)'
+      - columnNumber: 35462
+        lineNumber: 1
+        fileName: https://static.criteo.net/js/ld/publishertag.js?ver=68
+        functionName: e.setCookie
+        source: '    at e.setCookie (https://static.criteo.net/js/ld/publishertag.js?ver=68:1:35462)'
+    type: Cookie.JS
+    location: https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+  expiresDays: 0.04
+  session: false
+  firstPartyStorage: false
+- name: cto_writeable
+  domain: wsvn.com
+  path: /
+  value: '1'
+  expires: 2025-08-20T12:27:09.000Z
+  log:
+    stack:
+      - columnNumber: 36090
+        lineNumber: 1
+        fileName: https://static.criteo.net/js/ld/publishertag.js?ver=68
+        functionName: e.setCookieString
+        source: '    at e.setCookieString (https://static.criteo.net/js/ld/publishertag.js?ver=68:1:36090)'
+      - columnNumber: 35462
+        lineNumber: 1
+        fileName: https://static.criteo.net/js/ld/publishertag.js?ver=68
+        functionName: e.setCookie
+        source: '    at e.setCookie (https://static.criteo.net/js/ld/publishertag.js?ver=68:1:35462)'
+    type: Cookie.JS
+    location: https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+  expiresDays: 0.04
+  session: false
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.738913592.1755689231
+  domain: wsvn.com
+  path: /
+  expires: 1790249230.903184
+  size: 29
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:27:10.903Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 429
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-Q87N8M5L0T&cx=c&gtm=457e58i1za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-Q87N8M5L0T&cx=c&gtm=457e58i1za200:429:273)'
+      - columnNumber: 239
+        lineNumber: 431
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-Q87N8M5L0T&cx=c&gtm=457e58i1za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-Q87N8M5L0T&cx=c&gtm=457e58i1za200:431:239)'
+    type: Cookie.JS
+    location: https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+  firstPartyStorage: false
+- name: _ga_Q87N8M5L0T
+  value: GS2.1.s1755689230$o1$g0$t1755689230$j60$l0$h0
+  domain: wsvn.com
+  path: /
+  expires: 1790249230.901559
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:27:10.901Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 429
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-Q87N8M5L0T&cx=c&gtm=457e58i1za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-Q87N8M5L0T&cx=c&gtm=457e58i1za200:429:273)'
+      - columnNumber: 239
+        lineNumber: 431
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-Q87N8M5L0T&cx=c&gtm=457e58i1za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-Q87N8M5L0T&cx=c&gtm=457e58i1za200:431:239)'
+    type: Cookie.JS
+    location: https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+  firstPartyStorage: false
+- name: cto_bundle
+  value: >-
+    2urEEl83SExDR00zUW9BcnJsU1lYZVAlMkJlMyUyQmJmWTZUYWxNYzR6MlNRZTg2Uk9KamRzaFNIWVY1bjdlczgxalBtbzhZQUwwY0dFeXhKOXYzY2gyUHROJTJGUDRHajI5Y00xNmF4RGs3THZRMSUyQkZuJTJGOFklM0Q
+  domain: criteo.com
+  path: /
+  expires: 1789385230.900038
+  size: 177
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://wsvn.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-09-14T11:27:10.900Z
+  expiresDays: 390
+  log:
+    stack:
+      - fileName: >-
+          https://gum.criteo.com/sid/json?origin=publishertag&domain=wsvn.com&sn=ChromeSyncframe&so=0&topUrl=wsvn.com&topicsavail=1&fledgeavail=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://gum.criteo.com/sid/json?origin=publishertag&domain=wsvn.com&sn=ChromeSyncframe&so=0&topUrl=wsvn.com&topicsavail=1&fledgeavail=1
+    type: Cookie.HTTP
+    location: https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+  firstPartyStorage: false
+- name: cto_bundle
+  value: >-
+    ylbhCF8lMkJDbWNmNWJaRzU0SyUyRmRSQWFWJTJCeERBOWFSUkZNNFFZcmVjbkJ1MlZhdmgwZ3VERkJ4aGZUNTg3bUolMkZqJTJCS3VQcjRtMlMlMkI5Vk9pJTJCYllPYVg3JTJGcndsOHdCNURyR1cyZDNpUDBGQWlQdWR2MXdNelRQSXRFek8xM1pPanhENCUyRmpaZw
+  domain: wsvn.com
+  path: /
+  expires: 1789385230
+  size: 212
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-14T11:27:10.000Z
+  expiresDays: 390
+  log:
+    stack:
+      - columnNumber: 36090
+        lineNumber: 1
+        fileName: https://static.criteo.net/js/ld/publishertag.js?ver=68
+        functionName: e.setCookieString
+        source: '    at e.setCookieString (https://static.criteo.net/js/ld/publishertag.js?ver=68:1:36090)'
+      - columnNumber: 35462
+        lineNumber: 1
+        fileName: https://static.criteo.net/js/ld/publishertag.js?ver=68
+        functionName: e.setCookie
+        source: '    at e.setCookie (https://static.criteo.net/js/ld/publishertag.js?ver=68:1:35462)'
+    type: Cookie.JS
+    location: https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+  firstPartyStorage: false
+- name: mm-user-id
+  value: LDka7gn3CzXzbv9Y
+  domain: wsvn.com
+  path: /
+  expires: 1771590432
+  size: 26
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-20T12:27:12.000Z
+  expiresDays: 184.04
+  log:
+    stack:
+      - columnNumber: 878378
+        lineNumber: 1
+        fileName: https://mp.mmvideocdn.com/mini-player/prod/voltax_mp.js
+        functionName: d
+        source: '    at d (https://mp.mmvideocdn.com/mini-player/prod/voltax_mp.js:1:878378)'
+      - columnNumber: 827610
+        lineNumber: 1
+        fileName: https://mp.mmvideocdn.com/mini-player/prod/voltax_mp.js
+        functionName: new t
+        source: '    at new t (https://mp.mmvideocdn.com/mini-player/prod/voltax_mp.js:1:827610)'
+    type: Cookie.JS
+    location: https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+  firstPartyStorage: false
+- name: _pubcid
+  value: 8b2936ef-1187-4374-a383-d27084be7dc5
+  domain: wsvn.com
+  path: /
+  expires: 1771241232
+  size: 43
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T11:27:12.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+  firstPartyStorage: false
+- name: _pubcid_cst
+  value: zix7LPQsHA%3D%3D
+  domain: wsvn.com
+  path: /
+  expires: 1771241232
+  size: 27
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T11:27:12.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+  firstPartyStorage: false
+- name: receive-cookie-deprecation
+  value: '1'
+  domain: prebid.media.net
+  path: /
+  expires: 1771241229.983378
+  size: 27
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://wsvn.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T11:27:09.983Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://prebid.media.net/rtb/prebid?cid=8CUG3YO32
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://prebid.media.net/rtb/prebid?cid=8CUG3YO32
+    type: Cookie.HTTP
+    location: https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+  firstPartyStorage: false
+- name: pbjs-unifiedid
+  value: >-
+    %7B%22TDID_LOOKUP%22%3A%22FALSE%22%2C%22TDID_CREATED_AT%22%3A%222025-08-20T11%3A27%3A11%22%7D
+  domain: wsvn.com
+  path: /
+  expires: 1760873232
+  size: 107
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T11:27:12.000Z
+  expiresDays: 60
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+  firstPartyStorage: false
+- name: pbjs-unifiedid_cst
+  value: zix7LPQsHA%3D%3D
+  domain: wsvn.com
+  path: /
+  expires: 1760873232
+  size: 34
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T11:27:12.000Z
+  expiresDays: 60
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+  firstPartyStorage: false
+- name: _pbjs_userid_consent_data
+  value: '3524755945110770'
+  domain: wsvn.com
+  path: /
+  expires: 1758281231
+  size: 41
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T11:27:11.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 95363
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/160835/4933/pwt.js
+        functionName: a
+        source: '    at a (https://ads.pubmatic.com/AdServer/js/pwt/160835/4933/pwt.js:1:95363)'
+      - columnNumber: 94531
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/160835/4933/pwt.js
+        functionName: g
+        source: '    at g (https://ads.pubmatic.com/AdServer/js/pwt/160835/4933/pwt.js:1:94531)'
+    type: Cookie.JS
+    location: https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+  firstPartyStorage: false
+- name: _gid
+  value: GA1.2.2109806941.1755689231
+  domain: wsvn.com
+  path: /
+  expires: 1755775630
+  size: 31
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T11:27:10.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 401
+        lineNumber: 69
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: ma
+        source: '    at ma (https://www.google-analytics.com/analytics.js:69:401)'
+    type: Cookie.JS
+    location: https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+  firstPartyStorage: false
+- name: mm-src-01jbrhfa433x0ch4
+  value: https://mp.mmvideocdn.com/mini-player/prod/voltax_mp.js
+  domain: wsvn.com
+  path: /entertainment/bite-with-belkys/one-pot-penne-ragu-belkys
+  expires: 1755691032.477741
+  size: 78
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:57:12.477Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 29
+        lineNumber: 23
+        fileName: https://embed.sendtonews.com/player3/embedcode.js?fk=9aokp2lf
+        source: '    at https://embed.sendtonews.com/player3/embedcode.js?fk=9aokp2lf:23:29'
+      - columnNumber: 6
+        lineNumber: 41
+        fileName: https://embed.sendtonews.com/player3/embedcode.js?fk=9aokp2lf
+        source: '    at https://embed.sendtonews.com/player3/embedcode.js?fk=9aokp2lf:41:6'
+    type: Cookie.JS
+    location: https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+  firstPartyStorage: true
+- name: mm-session-id
+  value: QpkLYGm6X7Ycx1yI
+  domain: wsvn.com
+  path: /
+  expires: 1755691032
+  size: 29
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:57:12.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 878378
+        lineNumber: 1
+        fileName: https://mp.mmvideocdn.com/mini-player/prod/voltax_mp.js
+        functionName: d
+        source: '    at d (https://mp.mmvideocdn.com/mini-player/prod/voltax_mp.js:1:878378)'
+      - columnNumber: 827653
+        lineNumber: 1
+        fileName: https://mp.mmvideocdn.com/mini-player/prod/voltax_mp.js
+        functionName: new t
+        source: '    at new t (https://mp.mmvideocdn.com/mini-player/prod/voltax_mp.js:1:827653)'
+    type: Cookie.JS
+    location: https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+  firstPartyStorage: false
+- name: _gat_gtag_UA_2557762_1
+  value: '1'
+  domain: wsvn.com
+  path: /
+  expires: 1755689290
+  size: 23
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T11:28:10.000Z
+  expiresDays: 0
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 25
+        lineNumber: 84
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: Qd
+        source: '    at Qd (https://www.google-analytics.com/analytics.js:84:25)'
+    type: Cookie.JS
+    location: https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+  firstPartyStorage: false
+- name: optout
+  domain: criteo.com
+  path: /
+  value: '0'
+  expires: 1970-01-01T00:00:00.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://gum.criteo.com/syncframe?origin=publishertag&topUrl=wsvn.com#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22wsvn.com%22,%22topUrl%22:%22wsvn.com%22,%22version%22:162,%22origin%22:%22publishertag%22,%22requestId%22:%220.7631290088794347%22}
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://gum.criteo.com/syncframe?origin=publishertag&topUrl=wsvn.com#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22wsvn.com%22,%22topUrl%22:%22wsvn.com%22,%22version%22:162,%22origin%22:%22publishertag%22,%22requestId%22:%220.7631290088794347%22}
+    type: Cookie.HTTP
+    location: https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+  expiresDays: -20320.48
+  session: false
+  firstPartyStorage: false
+- name: _gd1755689232023_sharedId
+  domain: wsvn.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+  session: true
+  firstPartyStorage: false
+- name: _gd1755689232023_sharedId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+  session: true
+  firstPartyStorage: false
+- name: _gd1755689232036_sharedId
+  domain: wsvn.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+  session: true
+  firstPartyStorage: false
+- name: _gd1755689232036_sharedId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: https://wsvn.com/entertainment/bite-with-belkys/one-pot-penne-ragu-belkys/
+  session: true
+  firstPartyStorage: false

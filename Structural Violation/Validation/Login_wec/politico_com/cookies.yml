@@ -1,0 +1,2377 @@
+- name: cookieTest
+  domain: www.asadcdn.com
+  path: /
+  value: '1'
+  expires: 2999-12-31T23:59:59.000Z
+  log:
+    stack:
+      - columnNumber: 25
+        lineNumber: 101
+        fileName: >-
+          https://www.asadcdn.com/adlib/libmodules/extensions/almwg.ec679a9a.html?ref=https%3A%2F%2Fwww.politico.com&branch=abtest&tsn=9194202044990&siteName=politico
+        source: '    at https://www.asadcdn.com/adlib/libmodules/extensions/almwg.ec679a9a.html?ref=https%3A%2F%2Fwww.politico.com&branch=abtest&tsn=9194202044990&siteName=politico:101:25'
+    type: Cookie.JS
+    location: https://www.politico.com
+  expiresDays: 355879.36
+  session: false
+  firstPartyStorage: false
+- name: personalization_id
+  domain: twitter.com
+  path: /
+  value: '"v1_v4AEgjHFBP50f8RNc+oCTQ=="'
+  expires: 2027-08-20T15:15:03.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://analytics.twitter.com/i/adsct?bci=3&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=2&event_id=c59ae495-244a-4c2c-8229-1fb5a835be41&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=226d3d9e-ff49-4e53-b957-7eea62c598e0&tw_document_href=https%3A%2F%2Fwww.politico.com%2Fvideo%2F2025%2F05%2F24%2Fad-greatest-nation-biden-for-president-1628636&tw_iframe_status=0&tw_order_quantity=0&tw_sale_amount=0&txn_id=nyj3v&type=javascript&version=2.3.33
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://analytics.twitter.com/i/adsct?bci=3&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=2&event_id=c59ae495-244a-4c2c-8229-1fb5a835be41&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=226d3d9e-ff49-4e53-b957-7eea62c598e0&tw_document_href=https%3A%2F%2Fwww.politico.com%2Fvideo%2F2025%2F05%2F24%2Fad-greatest-nation-biden-for-president-1628636&tw_iframe_status=0&tw_order_quantity=0&tw_sale_amount=0&txn_id=nyj3v&type=javascript&version=2.3.33
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 730
+  session: false
+  firstPartyStorage: false
+- name: muc_ads
+  domain: t.co
+  path: /
+  value: 26e8fee3-e21a-4000-9dc7-4cba359b7a9b
+  expires: 2027-08-20T15:15:03.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://t.co/i/adsct?bci=3&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=2&event_id=c59ae495-244a-4c2c-8229-1fb5a835be41&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=226d3d9e-ff49-4e53-b957-7eea62c598e0&tw_document_href=https%3A%2F%2Fwww.politico.com%2Fvideo%2F2025%2F05%2F24%2Fad-greatest-nation-biden-for-president-1628636&tw_iframe_status=0&tw_order_quantity=0&tw_sale_amount=0&txn_id=nyj3v&type=javascript&version=2.3.33
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://t.co/i/adsct?bci=3&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=2&event_id=c59ae495-244a-4c2c-8229-1fb5a835be41&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=226d3d9e-ff49-4e53-b957-7eea62c598e0&tw_document_href=https%3A%2F%2Fwww.politico.com%2Fvideo%2F2025%2F05%2F24%2Fad-greatest-nation-biden-for-president-1628636&tw_iframe_status=0&tw_order_quantity=0&tw_sale_amount=0&txn_id=nyj3v&type=javascript&version=2.3.33
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 730
+  session: false
+  firstPartyStorage: false
+- name: IMRID
+  domain: imrworldwide.com
+  path: /
+  value: 7363be90-7dd8-11f0-b580-d31dccc2e3e3
+  expires: 2026-09-14T15:15:05.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://secure-dcr.imrworldwide.com/cgi-bin/gn?prd=session&c9=devid,&c13=asid,PE72C6984-84A4-4249-898F-414DD7A977DB&sessionId=hoikhsrnunghl13cdkqg0nhtycje61755702905&c16=sdkv,bj.6.0.0&uoo=&fp_id=fsxyztrjqtq6hweusnxmfq4zmqwul1755702905&fp_cr_tm=1755702905235&fp_acc_tm=1755702905235&fp_emm_tm=1755702905235&ve_id=&c30=bldv,6.0.0.734&uid2=&uid2_token=&hem_sha256=&hem_sha1=&hem_md5=&hem_unknown=&sdd=&retry=0
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://secure-dcr.imrworldwide.com/cgi-bin/gn?prd=session&c9=devid,&c13=asid,PE72C6984-84A4-4249-898F-414DD7A977DB&sessionId=hoikhsrnunghl13cdkqg0nhtycje61755702905&c16=sdkv,bj.6.0.0&uoo=&fp_id=fsxyztrjqtq6hweusnxmfq4zmqwul1755702905&fp_cr_tm=1755702905235&fp_acc_tm=1755702905235&fp_emm_tm=1755702905235&ve_id=&c30=bldv,6.0.0.734&uid2=&uid2_token=&hem_sha256=&hem_sha1=&hem_md5=&hem_unknown=&sdd=&retry=0
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: uid
+  domain: criteo.com
+  path: /
+  value: 7eab4ad3-6a9c-47e2-9fe6-05e5421318d8
+  expires: 2026-09-14T15:14:57.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://dis.criteo.com/dis/usersync.aspx?r=73&p=342&dis=0&url=https%3a%2f%2fssp-sync.criteo.com%2fuser-sync%2fredirect%3fuid%3d%40%40CRITEO_USERID%40%40%26dised%3dtrue%26gdpr%3d%26gdprapplies%3dFalse%26ccpa%3d%26gpp%3d%26gpp_sid%3d%26profile%3d342%26redir%3dhttps%253A%252F%252Fcsync.smilewanted.com%252Fset_partner_userid_get%252Fcriteo%252F%2524%7bCRITEO_USER_ID%7d&gdpr=&gdpr_consent=&gpp=&gpp_sid=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://dis.criteo.com/dis/usersync.aspx?r=73&p=342&dis=0&url=https%3a%2f%2fssp-sync.criteo.com%2fuser-sync%2fredirect%3fuid%3d%40%40CRITEO_USERID%40%40%26dised%3dtrue%26gdpr%3d%26gdprapplies%3dFalse%26ccpa%3d%26gpp%3d%26gpp_sid%3d%26profile%3d342%26redir%3dhttps%253A%252F%252Fcsync.smilewanted.com%252Fset_partner_userid_get%252Fcriteo%252F%2524%7bCRITEO_USER_ID%7d&gdpr=&gdpr_consent=&gpp=&gpp_sid=
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: sw_user_params_infos
+  domain: smilewanted.com
+  path: /
+  value: >-
+    8sdRREvsw7LjLys0YvGw89N5CvbVtQrqmCgtTMzqnEjjaJ8wAgwtQTVUBE0aPKKJDLAXvJGCzUbmQLbCSdrpOQETzxb2ORoHNPFOLNmDEN6Mia0dNse%2BBrdIA0FOk2u6l3%2BxjZVCgqyNnu%2FBs7AnsA%3D%3D
+  expires: 2026-08-20T21:04:16.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://csync.smilewanted.com/getuid?source=prebid-server&gdpr=0&gdpr_consent=&us_privacy=&redirect=https%3A%2F%2Fib.adnxs.com%2Fprebid%2Fsetuid%3Fbidder%3Dsmilewanted%26gdpr%3D0%26gdpr_consent%3D%26f%3Di%26uid%3D%24UID
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://csync.smilewanted.com/getuid?source=prebid-server&gdpr=0&gdpr_consent=&us_privacy=&redirect=https%3A%2F%2Fib.adnxs.com%2Fprebid%2Fsetuid%3Fbidder%3Dsmilewanted%26gdpr%3D0%26gdpr_consent%3D%26f%3Di%26uid%3D%24UID
+    type: Cookie.HTTP
+    location: >-
+      https://csync.smilewanted.com/getuid?source=prebid-server&gdpr=0&gdpr_consent=&us_privacy=&redirect=https%3A%2F%2Fib.adnxs.com%2Fprebid%2Fsetuid%3Fbidder%3Dsmilewanted%26gdpr%3D0%26gdpr_consent%3D%26f%3Di%26uid%3D%24UID
+  expiresDays: 365.24
+  session: false
+  firstPartyStorage: false
+- name: g
+  domain: creativecdn.com
+  path: /
+  value: FVJFz0E01EmkIDzcUFJB_1755702906062
+  expires: 2026-08-20T15:15:06.000Z
+  log:
+    stack:
+      - fileName: https://creativecdn.com/cm-notify?pi=vidoomy
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://creativecdn.com/cm-notify?pi=vidoomy
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: dc
+  domain: betweendigital.com
+  path: /
+  value: lux1
+  expires: 2026-08-20T15:15:06.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ads.betweendigital.com/match?bidder_id=45128&callback_url=https%3A%2F%2Fcsync.smilewanted.com%2Fset_partner_userid_get%2Fbetweenx2%2F${USER_ID}&crf=1&rts=8812864934240613261
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ads.betweendigital.com/match?bidder_id=45128&callback_url=https%3A%2F%2Fcsync.smilewanted.com%2Fset_partner_userid_get%2Fbetweenx2%2F${USER_ID}&crf=1&rts=8812864934240613261
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: tuuid
+  domain: betweendigital.com
+  path: /
+  value: 87af719f-f531-52e8-82a8-fac2ea0d1cb8
+  expires: 2026-08-20T15:15:06.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ads.betweendigital.com/match?bidder_id=45128&callback_url=https%3A%2F%2Fcsync.smilewanted.com%2Fset_partner_userid_get%2Fbetweenx2%2F${USER_ID}&crf=1&rts=8812864934240613261
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ads.betweendigital.com/match?bidder_id=45128&callback_url=https%3A%2F%2Fcsync.smilewanted.com%2Fset_partner_userid_get%2Fbetweenx2%2F${USER_ID}&crf=1&rts=8812864934240613261
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: ut
+  domain: betweendigital.com
+  path: /
+  value: aKXmegAC6hjU5fujJeCxDPuVy3JM0qlBF15lgQ==
+  expires: 2026-08-20T15:15:06.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ads.betweendigital.com/match?bidder_id=45128&callback_url=https%3A%2F%2Fcsync.smilewanted.com%2Fset_partner_userid_get%2Fbetweenx2%2F${USER_ID}&crf=1&rts=8812864934240613261
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ads.betweendigital.com/match?bidder_id=45128&callback_url=https%3A%2F%2Fcsync.smilewanted.com%2Fset_partner_userid_get%2Fbetweenx2%2F${USER_ID}&crf=1&rts=8812864934240613261
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: ss
+  domain: betweendigital.com
+  path: /
+  value: '1'
+  expires: 2026-08-20T15:15:06.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ads.betweendigital.com/match?bidder_id=45128&callback_url=https%3A%2F%2Fcsync.smilewanted.com%2Fset_partner_userid_get%2Fbetweenx2%2F${USER_ID}&crf=1&rts=8812864934240613261
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ads.betweendigital.com/match?bidder_id=45128&callback_url=https%3A%2F%2Fcsync.smilewanted.com%2Fset_partner_userid_get%2Fbetweenx2%2F${USER_ID}&crf=1&rts=8812864934240613261
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: uid
+  domain: server.smartytech.io
+  path: /
+  value: 2d9272c3-a3ef-4bc8-93e6-882b93fdcf64
+  expires: 2026-08-20T15:15:05.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://server.smartytech.io/match?redirect=https%3A%2F%2Fprebid.admatic.de%2Fsetuid%3Fbidder%3Dmembrana%26gdpr%3D%26gdpr_consent%3D%26f%3Di%26uid%3D%7Buser_id%7D
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://server.smartytech.io/match?redirect=https%3A%2F%2Fprebid.admatic.de%2Fsetuid%3Fbidder%3Dmembrana%26gdpr%3D%26gdpr_consent%3D%26f%3Di%26uid%3D%7Buser_id%7D
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: tuuid
+  domain: bidswitch.net
+  path: /
+  value: 3709226b-d38a-46c4-9a56-cf00f555228a
+  expires: 2026-08-20T15:15:05.000Z
+  log:
+    stack:
+      - fileName: https://x.bidswitch.net/sync?ssp=vidoomy&gdpr=0&gdpr_consent=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://x.bidswitch.net/sync?ssp=vidoomy&gdpr=0&gdpr_consent=
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: c
+  domain: bidswitch.net
+  path: /
+  value: '1755702905'
+  expires: 2026-08-20T15:15:05.000Z
+  log:
+    stack:
+      - fileName: https://x.bidswitch.net/sync?ssp=vidoomy&gdpr=0&gdpr_consent=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://x.bidswitch.net/sync?ssp=vidoomy&gdpr=0&gdpr_consent=
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: tuuid_lu
+  domain: bidswitch.net
+  path: /
+  value: '1755702905'
+  expires: 2026-08-20T15:15:05.000Z
+  log:
+    stack:
+      - fileName: https://x.bidswitch.net/sync?ssp=vidoomy&gdpr=0&gdpr_consent=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://x.bidswitch.net/sync?ssp=vidoomy&gdpr=0&gdpr_consent=
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: pbw
+  domain: smartadserver.com
+  path: /
+  value: '%24b%3d16999%3b%24o%3d99999'
+  expires: 2026-08-20T15:15:04.000Z
+  log:
+    stack:
+      - fileName: https://prg.smartadserver.com/prebid/v1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://prg.smartadserver.com/prebid/v1
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: TestIfCookieP
+  domain: smartadserver.com
+  path: /
+  value: ok
+  expires: 2026-08-20T15:15:04.000Z
+  log:
+    stack:
+      - fileName: https://prg.smartadserver.com/prebid/v1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://prg.smartadserver.com/prebid/v1
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: _rxuuid
+  domain: 1rx.io
+  path: /
+  value: >-
+    %7B%22rx_uuid%22%3A%22RX-f5d40a3b-daf8-42ca-a5a1-1affb79df7a7-003%22%2C%22zdxidn%22%3A%222069.116%22%2C%22nxtrdr%22%3A%22https%3A%2F%2Frtb-csync.smartadserver.com%2Fredir%2F%3Fissi%3D1%26partnerid%3D162%26partneruserid%3D%5BRX_UUID%5D%22%7D
+  expires: 2026-08-20T15:15:04.000Z
+  log:
+    stack:
+      - fileName: https://sync.1rx.io/usersync2/rmpssp?sub=smilewanted
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://sync.1rx.io/usersync2/rmpssp?sub=smilewanted
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: CMID
+  domain: casalemedia.com
+  path: /
+  value: aKXmeLmqP3AAMbDMA5SmUwAA
+  expires: 2026-08-20T15:15:04.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ssum-sec.casalemedia.com/usermatch?d=https%3A%2F%2Fwww.politico.com%2F&s=184674&cb=https%3A%2F%2Fcdn.indexww.com%2Fht%2Fhtw-pixel.gif%3F
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ssum-sec.casalemedia.com/usermatch?d=https%3A%2F%2Fwww.politico.com%2F&s=184674&cb=https%3A%2F%2Fcdn.indexww.com%2Fht%2Fhtw-pixel.gif%3F
+    type: Cookie.HTTP
+    location: >-
+      https://ssum-sec.casalemedia.com/usermatch?d=https%3A%2F%2Fwww.politico.com%2F&s=184674&cb=https%3A%2F%2Fcdn.indexww.com%2Fht%2Fhtw-pixel.gif%3F
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: gckp
+  domain: cxense.com
+  path: /
+  value: sac9om3fiw762eov6ejj5ejri
+  expires: 2026-08-20T15:15:04.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://api.cxense.com/profile/user/segment?callback=cXJsonpCB2&persisted=1bb0283fe6bf0c26d91e4997c5b5afa1bf6f9d07&json=%7B%22identities%22%3A%5B%7B%22id%22%3A%22mek46dzvvl5a8cmj%22%2C%22type%22%3A%22cx%22%7D%5D%7D
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://api.cxense.com/profile/user/segment?callback=cXJsonpCB2&persisted=1bb0283fe6bf0c26d91e4997c5b5afa1bf6f9d07&json=%7B%22identities%22%3A%5B%7B%22id%22%3A%22mek46dzvvl5a8cmj%22%2C%22type%22%3A%22cx%22%7D%5D%7D
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: TAPID
+  domain: tealiumiq.com
+  path: /
+  value: politico/main>0198c80c40cb00028eeedb828b4005069005806100590|
+  expires: 2026-08-20T15:15:03.000Z
+  log:
+    stack:
+      - fileName: https://collect.tealiumiq.com/politico/main/2/i.gif
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://collect.tealiumiq.com/politico/main/2/i.gif
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: bcookie
+  domain: linkedin.com
+  path: /
+  value: '"v=2&86b63472-db1e-4c94-8c2d-50851ffd3836"'
+  expires: 2026-08-20T15:15:03.000Z
+  log:
+    stack:
+      - fileName: https://px.ads.linkedin.com/wa/
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://px.ads.linkedin.com/wa/
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: li_gc
+  domain: linkedin.com
+  path: /
+  value: MTswOzE3NTU3MDI5MDM7MjswMjHgZQGpVrUEK+x65z/Htuf7kUo2hGvikQv2C2cVe0BEcw==
+  expires: 2026-02-16T15:15:03.000Z
+  log:
+    stack:
+      - fileName: https://px.ads.linkedin.com/wa/
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://px.ads.linkedin.com/wa/
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 180
+  session: false
+  firstPartyStorage: false
+- name: KTPCACOOKIE
+  domain: pubmatic.com
+  path: /
+  value: 'YES'
+  expires: 2025-11-18T15:15:05.000Z
+  log:
+    stack:
+      - columnNumber: 14726
+        lineNumber: 1
+        fileName: >-
+          https://ads.pubmatic.com/AdServer/js/user_sync.html?kdntuid=1&p=27180&gpp=DBAA&gpp_sid=-1
+        functionName: ax
+        source: '    at ax (https://ads.pubmatic.com/AdServer/js/user_sync.html?kdntuid=1&p=27180&gpp=DBAA&gpp_sid=-1:1:14726)'
+      - columnNumber: 19382
+        lineNumber: 1
+        fileName: >-
+          https://ads.pubmatic.com/AdServer/js/user_sync.html?kdntuid=1&p=27180&gpp=DBAA&gpp_sid=-1
+        functionName: j
+        source: '    at j (https://ads.pubmatic.com/AdServer/js/user_sync.html?kdntuid=1&p=27180&gpp=DBAA&gpp_sid=-1:1:19382)'
+    type: Cookie.JS
+    location: https://www.politico.com
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: uids
+  domain: admatic.de
+  path: /
+  value: >-
+    eyJ0ZW1wVUlEcyI6eyJhZG1hdGljZGUiOnsiZXhwaXJlcyI6IjIwMjUtMDktMTlUMTU6MTU6MDUuOTE1WiIsInVpZCI6IjBlMDBmZjA4LWJlZWItNGUyYS05NTk0LTEyN2Q0MWQzZGY3MiJ9fX0=
+  expires: 2025-11-18T15:15:05.000Z
+  log:
+    stack:
+      - columnNumber: 357
+        lineNumber: 1
+        fileName: >-
+          https://static.cdn.admatic.de/cookie.html?bidder=membrana&gdpr=&gdpr_consent=&f=i&uid=2d9272c3-a3ef-4bc8-93e6-882b93fdcf64
+        functionName: setCookie
+        source: '    at setCookie (https://static.cdn.admatic.de/cookie.html?bidder=membrana&gdpr=&gdpr_consent=&f=i&uid=2d9272c3-a3ef-4bc8-93e6-882b93fdcf64:1:357)'
+      - columnNumber: 1062
+        lineNumber: 1
+        fileName: >-
+          https://static.cdn.admatic.de/cookie.html?bidder=membrana&gdpr=&gdpr_consent=&f=i&uid=2d9272c3-a3ef-4bc8-93e6-882b93fdcf64
+        source: '    at https://static.cdn.admatic.de/cookie.html?bidder=membrana&gdpr=&gdpr_consent=&f=i&uid=2d9272c3-a3ef-4bc8-93e6-882b93fdcf64:1:1062'
+    type: Cookie.JS
+    location: https://dsp-service.admatic.de
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: viewer_token
+  domain: csync.loopme.me
+  path: /
+  value: 74426afb-3d69-47c5-9a6a-de2c5c6389ef
+  expires: 2025-11-18T15:15:05.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://csync.loopme.me/?pubid=11468&gdpr=0&gdpr_consent=&redirect=https%3A%2F%2Fcsync.smilewanted.com%2Fset_partner_userid_get%2Floopme%2F{viewer_token}
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://csync.loopme.me/?pubid=11468&gdpr=0&gdpr_consent=&redirect=https%3A%2F%2Fcsync.smilewanted.com%2Fset_partner_userid_get%2Floopme%2F{viewer_token}
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: CMPS
+  domain: casalemedia.com
+  path: /
+  value: '4520'
+  expires: 2025-11-18T15:15:04.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ssum-sec.casalemedia.com/usermatch?d=https%3A%2F%2Fwww.politico.com%2F&s=184674&cb=https%3A%2F%2Fcdn.indexww.com%2Fht%2Fhtw-pixel.gif%3F
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ssum-sec.casalemedia.com/usermatch?d=https%3A%2F%2Fwww.politico.com%2F&s=184674&cb=https%3A%2F%2Fcdn.indexww.com%2Fht%2Fhtw-pixel.gif%3F
+    type: Cookie.HTTP
+    location: >-
+      https://ssum-sec.casalemedia.com/usermatch?d=https%3A%2F%2Fwww.politico.com%2F&s=184674&cb=https%3A%2F%2Fcdn.indexww.com%2Fht%2Fhtw-pixel.gif%3F
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: CMPRO
+  domain: casalemedia.com
+  path: /
+  value: '4520'
+  expires: 2025-11-18T15:15:04.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://ssum-sec.casalemedia.com/usermatch?d=https%3A%2F%2Fwww.politico.com%2F&s=184674&cb=https%3A%2F%2Fcdn.indexww.com%2Fht%2Fhtw-pixel.gif%3F
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ssum-sec.casalemedia.com/usermatch?d=https%3A%2F%2Fwww.politico.com%2F&s=184674&cb=https%3A%2F%2Fcdn.indexww.com%2Fht%2Fhtw-pixel.gif%3F
+    type: Cookie.HTTP
+    location: >-
+      https://ssum-sec.casalemedia.com/usermatch?d=https%3A%2F%2Fwww.politico.com%2F&s=184674&cb=https%3A%2F%2Fcdn.indexww.com%2Fht%2Fhtw-pixel.gif%3F
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: pid
+  domain: smartadserver.com
+  path: /
+  value: '5869970836864881499'
+  expires: 2025-11-18T00:00:00.000Z
+  log:
+    stack:
+      - fileName: https://prg.smartadserver.com/prebid/v1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://prg.smartadserver.com/prebid/v1
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 89.36
+  session: false
+  firstPartyStorage: false
+- name: uid
+  domain: adform.net
+  path: /
+  value: '7088841724230186873'
+  expires: 2025-10-19T15:15:05.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://cm.adform.net/cookie?redirect_url=https%3A%2F%2Fcsync.smilewanted.com%2Fset_partner_userid_get%2Fadform%2F%24UID
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://cm.adform.net/cookie?redirect_url=https%3A%2F%2Fcsync.smilewanted.com%2Fset_partner_userid_get%2Fadform%2F%24UID
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 60
+  session: false
+  firstPartyStorage: false
+- name: UID
+  domain: ads.stickyadstv.com
+  path: /
+  value: 343d9a2af2a78d50984942e44d74dc8f
+  expires: 2025-09-19T15:15:06.000Z
+  log:
+    stack:
+      - fileName: https://ads.stickyadstv.com/user-matching?id=3602&gdpr=0&gdpr_consent=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ads.stickyadstv.com/user-matching?id=3602&gdpr=0&gdpr_consent=
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 30
+  session: false
+  firstPartyStorage: false
+- name: uid
+  domain: admatic.de
+  path: /
+  value: 0e00ff08-beeb-4e2a-9594-127d41d3df72
+  expires: 2025-09-19T15:15:05.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://dsp-service.admatic.de/cookie_sync?r=https%3A%2F%2Fcsync.smilewanted.com%2Fset_partner_userid_get%2Fadmatic_autres%2F%24%7BUSER_ID%7D
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://dsp-service.admatic.de/cookie_sync?r=https%3A%2F%2Fcsync.smilewanted.com%2Fset_partner_userid_get%2Fadmatic_autres%2F%24%7BUSER_ID%7D
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 30
+  session: false
+  firstPartyStorage: false
+- name: lluid
+  domain: vdo.ai
+  path: /
+  value: 972fabfe-da85-5eed-5fb5-78ed68d82836
+  expires: 2025-09-19T15:15:05.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://tracker.ortb.vdo.ai/sync?id=7&gdpr=0&gdpr_consent=&redirect=https%3A%2F%2Fcsync.smilewanted.com%2Fset_partner_userid_get%2Fvdo_ai%2F%7BPLL_USER_ID%7D
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://tracker.ortb.vdo.ai/sync?id=7&gdpr=0&gdpr_consent=&redirect=https%3A%2F%2Fcsync.smilewanted.com%2Fset_partner_userid_get%2Fvdo_ai%2F%7BPLL_USER_ID%7D
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 30
+  session: false
+  firstPartyStorage: false
+- name: admtr
+  domain: admanmedia.com
+  path: /
+  value: f2f3d29f-58cf-41bf-ad7c-857b86781564
+  expires: 2025-08-27T14:36:19.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://cs.admanmedia.com/c899400112bd5b9243b3993d9a074653.gif?puid=[UID]&redir=https%3A%2F%2Fcsync.smilewanted.com%2Fset_partner_userid_get%2Fillumin%2F%5BUID%5D&gdpr=0&gdpr_consent=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://cs.admanmedia.com/c899400112bd5b9243b3993d9a074653.gif?puid=[UID]&redir=https%3A%2F%2Fcsync.smilewanted.com%2Fset_partner_userid_get%2Fillumin%2F%5BUID%5D&gdpr=0&gdpr_consent=
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 6.97
+  session: false
+  firstPartyStorage: false
+- name: ac_r
+  domain: admanmedia.com
+  path: /
+  value: CS147:1756307706899
+  expires: 2025-08-27T14:36:19.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://cs.admanmedia.com/c899400112bd5b9243b3993d9a074653.gif?puid=[UID]&redir=https%3A%2F%2Fcsync.smilewanted.com%2Fset_partner_userid_get%2Fillumin%2F%5BUID%5D&gdpr=0&gdpr_consent=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://cs.admanmedia.com/c899400112bd5b9243b3993d9a074653.gif?puid=[UID]&redir=https%3A%2F%2Fcsync.smilewanted.com%2Fset_partner_userid_get%2Fillumin%2F%5BUID%5D&gdpr=0&gdpr_consent=
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 6.97
+  session: false
+  firstPartyStorage: false
+- name: sasd2
+  domain: smartadserver.com
+  path: /
+  value: >-
+    q=%24qc%3D1308803039%3B%24ql%3DMedium%3B%24qpc%3Dcv1%3B%24qpc%3Dcv*%3B%24qpc%3Dcv1*%3B%24qt%3D78_2220_42160t%3B%24dma%3D0%3B%24qo%3D5&c=1&l=548761361&lo=-1253724308&lt=638912997042067870&o=1
+  expires: 2025-08-21T15:15:04.000Z
+  log:
+    stack:
+      - fileName: https://prg.smartadserver.com/prebid/v1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://prg.smartadserver.com/prebid/v1
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 1
+  session: false
+  firstPartyStorage: false
+- name: sasd
+  domain: smartadserver.com
+  path: /
+  value: >-
+    %24qc%3D1308803039%3B%24ql%3DMedium%3B%24qpc%3Dcv1%3B%24qpc%3Dcv*%3B%24qpc%3Dcv1*%3B%24qt%3D78_2220_42160t%3B%24dma%3D0%3B%24qo%3D5
+  expires: 2025-08-21T15:15:04.000Z
+  log:
+    stack:
+      - fileName: https://prg.smartadserver.com/prebid/v1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://prg.smartadserver.com/prebid/v1
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 1
+  session: false
+  firstPartyStorage: false
+- name: lidc
+  domain: linkedin.com
+  path: /
+  value: >-
+    "b=TGST04:s=T:r=T:a=T:p=T:g=3524:u=1:x=1:i=1755702903:t=1755789303:v=2:sig=AQH0D__8M2YWVmiYv-_2A7twjvpziUrU"
+  expires: 2025-08-21T15:15:03.000Z
+  log:
+    stack:
+      - fileName: https://px.ads.linkedin.com/wa/
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://px.ads.linkedin.com/wa/
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 1
+  session: false
+  firstPartyStorage: false
+- name: __cf_bm
+  domain: twitter.com
+  path: /
+  value: >-
+    zGooO7QN_73dJbk0jR0aQxacwgMDqKNItN6BK7sZQjY-1755702903-1.0.1.1-pDDU36BzoGmAeyaVmMVoPCIsRlYp9STZiMGu8dLN2Y0GaPY9p1g1E88liHM4LEBccdJVHeoHqR2YZQKGNREjj._HYi6bSy9kkxl_t5xYj6E
+  expires: 2025-08-20T15:45:03.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://syndication.twitter.com/settings?session_id=0ae6d4bcb9ce326cfb118bf6ddf0efd70d1c3dc4
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://syndication.twitter.com/settings?session_id=0ae6d4bcb9ce326cfb118bf6ddf0efd70d1c3dc4
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 0.02
+  session: false
+  firstPartyStorage: false
+- name: __cf_bm
+  domain: t.co
+  path: /
+  value: >-
+    Kx93g2ekVIzngF5M_e6BnOIzZg.CtimP0ugP4XeWox0-1755702903-1.0.1.1-xZum7bRm7ACzTZj0CP0gVypNqOmMbziWKfsqtqkXHfochxm0xEc0wOVkMRY4jIqufbtQHkGJmAkCMZ6tilvsyOgeyLVVuKrzepC9WpL1NWg
+  expires: 2025-08-20T15:45:03.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://t.co/i/adsct?bci=3&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=2&event_id=c59ae495-244a-4c2c-8229-1fb5a835be41&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=226d3d9e-ff49-4e53-b957-7eea62c598e0&tw_document_href=https%3A%2F%2Fwww.politico.com%2Fvideo%2F2025%2F05%2F24%2Fad-greatest-nation-biden-for-president-1628636&tw_iframe_status=0&tw_order_quantity=0&tw_sale_amount=0&txn_id=nyj3v&type=javascript&version=2.3.33
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://t.co/i/adsct?bci=3&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=2&event_id=c59ae495-244a-4c2c-8229-1fb5a835be41&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=226d3d9e-ff49-4e53-b957-7eea62c598e0&tw_document_href=https%3A%2F%2Fwww.politico.com%2Fvideo%2F2025%2F05%2F24%2Fad-greatest-nation-biden-for-president-1628636&tw_iframe_status=0&tw_order_quantity=0&tw_sale_amount=0&txn_id=nyj3v&type=javascript&version=2.3.33
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 0.02
+  session: false
+  firstPartyStorage: false
+- name: __cf_bm
+  domain: vod.politico.com
+  path: /
+  value: >-
+    QgFadsybbshaDWZGO.1.mWpphsMivaEoPF3YO3rMgFM-1755702903-1.0.1.1-VqWbqbfZCbntNafJbpRlE9CDF4eF9AXReNWZqfIp7ZOH_KOEEqsBHecCdu2jHS2bbldewYExY0P9IezNStY6dWa343mzWbgRx9gCjU7Xtp8
+  expires: 2025-08-20T15:45:03.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://vod.politico.com/media/v1/hls/v4/aes128/1155968404/bf512db1-8d24-4656-8f75-bbdb643e5ee5/10e8dec9-a3a7-4777-98a0-3bb7e77f77ca/ece047e3-6cf9-4785-89aa-8d8034691aeb/5x/segment0.ts
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://vod.politico.com/media/v1/hls/v4/aes128/1155968404/bf512db1-8d24-4656-8f75-bbdb643e5ee5/10e8dec9-a3a7-4777-98a0-3bb7e77f77ca/ece047e3-6cf9-4785-89aa-8d8034691aeb/5x/segment0.ts
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 0.02
+  session: false
+  firstPartyStorage: false
+- name: test_cookie
+  domain: doubleclick.net
+  path: /
+  value: CheckForPermission
+  expires: 2025-08-20T15:30:03.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://googleads.g.doubleclick.net/pagead/viewthroughconversion/825814891/?random=1755702903594&cv=11&fst=1755702903594&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be58i1za200xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527906~104528501~104684208~104684211~104948813&u_w=800&u_h=600&url=https%3A%2F%2Fwww.politico.com%2Fvideo%2F2025%2F05%2F24%2Fad-greatest-nation-biden-for-president-1628636&hn=www.googleadservices.com&frm=0&tiba=Ad%3A%20%27Greatest%20Nation%27%20%7C%20Biden%20for%20President%20-%20POLITICO&npa=0&auid=1079161090.1755702904&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&gpp=DBAA&gpp_sid=-1&data=event%3Dgtag.config&rfmt=3&fmt=4
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://googleads.g.doubleclick.net/pagead/viewthroughconversion/825814891/?random=1755702903594&cv=11&fst=1755702903594&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be58i1za200xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527906~104528501~104684208~104684211~104948813&u_w=800&u_h=600&url=https%3A%2F%2Fwww.politico.com%2Fvideo%2F2025%2F05%2F24%2Fad-greatest-nation-biden-for-president-1628636&hn=www.googleadservices.com&frm=0&tiba=Ad%3A%20%27Greatest%20Nation%27%20%7C%20Biden%20for%20President%20-%20POLITICO&npa=0&auid=1079161090.1755702904&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&gpp=DBAA&gpp_sid=-1&data=event%3Dgtag.config&rfmt=3&fmt=4
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: _chartbeat4
+  domain: politico.com
+  path: /
+  value: t=CjUh9OC7p1AAB4EE4PGf890DgJRv1&E=0&x=1339&c=0.11&y=2266&w=927
+  expires: 2025-08-20T15:16:10.000Z
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _v__cb_cp
+  domain: politico.com
+  path: /
+  value: DPlgM4BtoxcGDzSCACD_9qbFeUdo
+  expires: 2025-08-20T15:16:10.000Z
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: com
+  path: /
+  value: mek46dyhyvom9r
+  expires: 2025-08-20T15:15:32.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: politico.com
+  path: /
+  value: mek46dyhyvom9r
+  expires: 2025-08-20T15:15:32.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _rdc1755702904242
+  domain: politico.com
+  path: /
+  value: writeable
+  expires: 2025-08-20T15:15:14.000Z
+  log:
+    stack:
+      - columnNumber: 114444
+        lineNumber: 12
+        fileName: https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js
+        source: '    at https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js:12:114444'
+      - columnNumber: 113365
+        lineNumber: 12
+        fileName: https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js
+        functionName: r
+        source: '    at r (https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js:12:113365)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: vs
+  domain: smartadserver.com
+  path: /
+  value: 664221=6645075
+  expires: 2001-01-01T00:00:00.000Z
+  log:
+    stack:
+      - fileName: https://prg.smartadserver.com/prebid/v1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://prg.smartadserver.com/prebid/v1
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: -8997.64
+  session: false
+  firstPartyStorage: false
+- name: TestIfCookie
+  domain: smartadserver.com
+  path: /
+  value: ok
+  expires: 2001-01-01T00:00:00.000Z
+  log:
+    stack:
+      - fileName: https://prg.smartadserver.com/prebid/v1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://prg.smartadserver.com/prebid/v1
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: -8997.64
+  session: false
+  firstPartyStorage: false
+- name: _mkto_trk
+  value: id:966-KHF-533&token:_mch-politico.com-e449c413781ca2efc70f3f2d733398a1
+  domain: politico.com
+  path: /
+  expires: 1790262904.39674
+  size: 80
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:15:04.396Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 310
+        lineNumber: 11
+        fileName: https://munchkin.marketo.net/164/munchkin.js
+        functionName: g.store
+        source: '    at g.store (https://munchkin.marketo.net/164/munchkin.js:11:310)'
+      - columnNumber: 209
+        lineNumber: 18
+        fileName: https://munchkin.marketo.net/164/munchkin.js
+        functionName: B
+        source: '    at B (https://munchkin.marketo.net/164/munchkin.js:18:209)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: s_vi
+  value: '[CS]v1|3452F33B5D1D1848-60001AD8C2822CE3[CE]'
+  domain: politico.com
+  path: /
+  expires: 1790262903.182024
+  size: 48
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:15:03.182Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: >-
+          https://smetrics.politico.com/b/ss/allbrittonpolitico2/1/JS-2.22.3/s58194020156065?AQB=1&pccr=true&vidn=3452F33B5D1D1848-60001AD8C2822CE3&ndh=1&pf=1&t=20%2F7%2F2025%2016%3A15%3A3%203%20-60&fid=29CD15F29EABB863-041FE0E6FAD44BAA&ce=UTF-8&cdp=2&pageName=video%20-%201628636%20-%2020250524%20-%20Ad%3A%20%27Greatest%20Nation%27%20%7C%20Biden%20for%20President&g=https%3A%2F%2Fwww.politico.com%2Fvideo%2F2025%2F05%2F24%2Fad-greatest-nation-biden-for-president-1628636&cc=USD&ch=video&server=www.politico.com&events=event1&c1=video&v1=video%20-%201628636%20-%2020250524%20-%20Ad%3A%20%27Greatest%20Nation%27%20%7C%20Biden%20for%20President&v2=video&v3=video&v7=1628636&c8=1628636&v9=anonymous&c10=https%3A%2F%2Fwww.politico.com%2Fvideo%2F2025%2F05%2F24%2Fad-greatest-nation-biden-for-president-1628636&v10=www.politico.com&c11=Ad%3A%20%27Greatest%20Nation%27%20%7C%20Biden%20for%20President&v11=6373400593112&c13=20250524&c22=D%3Ds_vi&v23=D%3Ds_vi&c27=false&c28=11%3A00AM&c29=Wednesday&v29=11%3A00AM&c30=First%20Visit&v30=Wednesday&c31=New&v31=First%20Visit&c32=1&v32=New&v33=1&c35=video%20-%201628636%20-%2020250524%20-%20Ad%3A%20%27Greatest%20Nation%27%20%7C%20Biden%20for%20President&c42=free&c45=anonymous&c47=0000014b-3270-d4f3-a3cb-f3ffa8610000%2F00000196-fea7-de01-adff-feaff53e0000&c50=video&c51=video&c52=2025&c53=05&c54=24&c55=ad-greatest-nation-biden-for-president-1628636&c60=1628636%20-%2020250524&c61=politico&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&AQE=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://smetrics.politico.com/b/ss/allbrittonpolitico2/1/JS-2.22.3/s58194020156065?AQB=1&pccr=true&vidn=3452F33B5D1D1848-60001AD8C2822CE3&ndh=1&pf=1&t=20%2F7%2F2025%2016%3A15%3A3%203%20-60&fid=29CD15F29EABB863-041FE0E6FAD44BAA&ce=UTF-8&cdp=2&pageName=video%20-%201628636%20-%2020250524%20-%20Ad%3A%20%27Greatest%20Nation%27%20%7C%20Biden%20for%20President&g=https%3A%2F%2Fwww.politico.com%2Fvideo%2F2025%2F05%2F24%2Fad-greatest-nation-biden-for-president-1628636&cc=USD&ch=video&server=www.politico.com&events=event1&c1=video&v1=video%20-%201628636%20-%2020250524%20-%20Ad%3A%20%27Greatest%20Nation%27%20%7C%20Biden%20for%20President&v2=video&v3=video&v7=1628636&c8=1628636&v9=anonymous&c10=https%3A%2F%2Fwww.politico.com%2Fvideo%2F2025%2F05%2F24%2Fad-greatest-nation-biden-for-president-1628636&v10=www.politico.com&c11=Ad%3A%20%27Greatest%20Nation%27%20%7C%20Biden%20for%20President&v11=6373400593112&c13=20250524&c22=D%3Ds_vi&v23=D%3Ds_vi&c27=false&c28=11%3A00AM&c29=Wednesday&v29=11%3A00AM&c30=First%20Visit&v30=Wednesday&c31=New&v31=First%20Visit&c32=1&v32=New&v33=1&c35=video%20-%201628636%20-%2020250524%20-%20Ad%3A%20%27Greatest%20Nation%27%20%7C%20Biden%20for%20President&c42=free&c45=anonymous&c47=0000014b-3270-d4f3-a3cb-f3ffa8610000%2F00000196-fea7-de01-adff-feaff53e0000&c50=video&c51=video&c52=2025&c53=05&c54=24&c55=ad-greatest-nation-biden-for-president-1628636&c60=1628636%20-%2020250524&c61=politico&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&AQE=1
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: xbc
+  value: '%7Bkpex%7Dd5w3XONqZGXwqfXOPy4_93KX63wU82qKXWTq5qrSImY'
+  domain: politico.com
+  path: /
+  expires: 1790262903.059367
+  size: 56
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:15:03.059Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.piano.io/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.piano.io/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.piano.io/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.piano.io/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: __tbc
+  value: '%7Bkpex%7DU1QL2YSR7-1jtsdwey3kLeGbETUrfaYlEAXs_q0HJez98YHFqVYsVq_Nhkg1h6OG'
+  domain: politico.com
+  path: /
+  expires: 1790262903.050549
+  size: 79
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:15:03.050Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.piano.io/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.piano.io/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.piano.io/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.piano.io/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: s_fid
+  value: 29CD15F29EABB863-041FE0E6FAD44BAA
+  domain: politico.com
+  path: /
+  expires: 1790262903.032941
+  size: 38
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:15:03.032Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 1681
+        lineNumber: 460
+        fileName: https://tags.tiqcdn.com/utag/politico/main/prod/utag.js
+        functionName: AppMeasurement.a.c_w.a.cookieWrite
+        source: '    at AppMeasurement.a.c_w.a.cookieWrite (https://tags.tiqcdn.com/utag/politico/main/prod/utag.js:460:1681)'
+      - columnNumber: 4746
+        lineNumber: 461
+        fileName: https://tags.tiqcdn.com/utag/politico/main/prod/utag.js
+        functionName: AppMeasurement.a.Ob
+        source: '    at AppMeasurement.a.Ob (https://tags.tiqcdn.com/utag/politico/main/prod/utag.js:461:4746)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: utag_dslv
+  value: '1755702903010'
+  domain: politico.com
+  path: /
+  expires: 1790262903.010772
+  size: 22
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:15:03.010Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 81
+        lineNumber: 397
+        fileName: https://tags.tiqcdn.com/utag/politico/main/prod/utag.js
+        functionName: q
+        source: '    at q (https://tags.tiqcdn.com/utag/politico/main/prod/utag.js:397:81)'
+      - columnNumber: 130
+        lineNumber: 402
+        fileName: https://tags.tiqcdn.com/utag/politico/main/prod/utag.js
+        source: '    at https://tags.tiqcdn.com/utag/politico/main/prod/utag.js:402:130'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: cX_P
+  value: mek46dzvvl5a8cmj
+  domain: politico.com
+  path: /
+  expires: 1789830904
+  size: 20
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:15:04.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 52354
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.set
+        source: '    at Object.set (https://cdn.cxense.com/cx.js:6:52354)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: _pctx
+  value: '%7Bu%7DN4IgrgzgpgThIC4B2YA2qA05owMoBcBDfSREQpAeyRCwgEt8oBJAE0RXQF8g'
+  domain: politico.com
+  path: /
+  expires: 1789830903
+  size: 72
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:15:03.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.piano.io/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.piano.io/api/tinypass.min.js:1:34896)'
+      - columnNumber: 61388
+        lineNumber: 1
+        fileName: https://cdn.piano.io/api/tinypass.min.js
+        functionName: f
+        source: '    at f (https://cdn.piano.io/api/tinypass.min.js:1:61388)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: _cb
+  value: B9U1sJB8SC_wBt6DSO
+  domain: politico.com
+  path: /
+  expires: 1789830903
+  size: 21
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:15:03.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: _chartbeat2
+  value: .1755702903726.1755702903726.1.BXcqHABvsuCeD7XX1zmeJB6CnROKU.1
+  domain: politico.com
+  path: /
+  expires: 1789830903
+  size: 73
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:15:03.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: _v__chartbeat3
+  value: DmxyYxDX0NOfDKlTRW
+  domain: politico.com
+  path: /
+  expires: 1789830903
+  size: 32
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:15:03.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: _pcid
+  value: '%7B%22browserId%22%3A%22mek46dzvvl5a8cmj%22%7D'
+  domain: politico.com
+  path: /
+  expires: 1789830902
+  size: 51
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:15:02.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.piano.io/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.piano.io/api/tinypass.min.js:1:34896)'
+      - columnNumber: 61388
+        lineNumber: 1
+        fileName: https://cdn.piano.io/api/tinypass.min.js
+        functionName: f
+        source: '    at f (https://cdn.piano.io/api/tinypass.min.js:1:61388)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: cto_bundle
+  value: >-
+    h9Ch5l9VNWtnY3FBS1NNVDBJdDdqeWdCZkd2RktzbmdicUloRGxZYzRqWFQ1dFRuSmVqYXd2Q21TME02bWZmUWpqMlJHVm1hN0JNTGY0cTdOZFh5R29YcERMMjVKeXhLRiUyQmVNUTRYa1ZVJTJGV2xMT2slM0Q
+  domain: criteo.com
+  path: /
+  expires: 1789398905.294142
+  size: 169
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://politico.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-09-14T15:15:05.294Z
+  expiresDays: 390
+  log:
+    stack:
+      - fileName: >-
+          https://dis.criteo.com/dis/usersync.aspx?r=73&p=342&dis=0&url=https%3a%2f%2fssp-sync.criteo.com%2fuser-sync%2fredirect%3fuid%3d%40%40CRITEO_USERID%40%40%26dised%3dtrue%26gdpr%3d%26gdprapplies%3dFalse%26ccpa%3d%26gpp%3d%26gpp_sid%3d%26profile%3d342%26redir%3dhttps%253A%252F%252Fcsync.smilewanted.com%252Fset_partner_userid_get%252Fcriteo%252F%2524%7bCRITEO_USER_ID%7d&gdpr=&gdpr_consent=&gpp=&gpp_sid=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://dis.criteo.com/dis/usersync.aspx?r=73&p=342&dis=0&url=https%3a%2f%2fssp-sync.criteo.com%2fuser-sync%2fredirect%3fuid%3d%40%40CRITEO_USERID%40%40%26dised%3dtrue%26gdpr%3d%26gdprapplies%3dFalse%26ccpa%3d%26gpp%3d%26gpp_sid%3d%26profile%3d342%26redir%3dhttps%253A%252F%252Fcsync.smilewanted.com%252Fset_partner_userid_get%252Fcriteo%252F%2524%7bCRITEO_USER_ID%7d&gdpr=&gdpr_consent=&gpp=&gpp_sid=
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: cto_bundle
+  value: >-
+    tKgNll9TdDJzc3lCV2ZXbzVrRXVQTjF5QiUyRnFGNlpXVlE4VE9makxqdSUyRlp0VGFBajFXd2R0dFNiTGNrOGJsSHZRQVlSNlFKODU2MUNaSzREVzBTYTF4cTNya0RyYnBPUFpTVVAlMkI2ZHdKT3RuNGJhNCUzRA
+  domain: criteo.com
+  path: /openrtb_2_5/pbjs/auction
+  expires: 1789398904.397438
+  size: 172
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://politico.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-09-14T15:15:04.397Z
+  expiresDays: 390
+  log:
+    stack:
+      - fileName: >-
+          https://grid-bidder.criteo.com/openrtb_2_5/pbjs/auction/request?profileId=207&av=37&wv=9.16.0&cb=91782914480&lsavail=1&networkId=724
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://grid-bidder.criteo.com/openrtb_2_5/pbjs/auction/request?profileId=207&av=37&wv=9.16.0&cb=91782914480&lsavail=1&networkId=724
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: cto_bundle
+  value: >-
+    y-uzbl8lMkIzblppeG9QY2swb0x1ZzRpeTNJa2tWZENmcnhqWjFTcThqdWI3b004eER5bzljbFNGSmtWc0J1SFlwMEtwbjVzM1NISUlveURra0tOdWNYQ3FJVE1KcDk0a3ExeXFpUTl2aWQwdnB6dkhHWUNjeU5SNUFMWDBubE9ZNSUyQklXR2U
+  domain: www.politico.com
+  path: /
+  expires: 1789398904
+  size: 193
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-14T15:15:04.000Z
+  expiresDays: 390
+  log:
+    stack:
+      - columnNumber: 114444
+        lineNumber: 12
+        fileName: https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js
+        source: '    at https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js:12:114444'
+      - columnNumber: 113365
+        lineNumber: 12
+        fileName: https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js
+        functionName: r
+        source: '    at r (https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js:12:113365)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: ts
+  value: '1755702906'
+  domain: creativecdn.com
+  path: /
+  expires: 1787238907.104802
+  size: 12
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://politico.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-08-20T15:15:07.104Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: https://creativecdn.com/cm-notify?pi=vidoomy
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://creativecdn.com/cm-notify?pi=vidoomy
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: usnatUUID
+  value: 704bf053-2f3b-447c-8c45-88f8e61bbfae
+  domain: politico.com
+  path: /
+  expires: 1787238903.82091
+  size: 45
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:15:03.820Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 10552
+        lineNumber: 1
+        fileName: >-
+          https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js
+        functionName: t.setCookiesAction
+        source: '    at t.setCookiesAction (https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js:1:10552)'
+      - columnNumber: 9539
+        lineNumber: 1
+        fileName: >-
+          https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js
+        source: '    at https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js:1:9539'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: cf_clearance
+  value: >-
+    PLSB_Ay8UaIK_mNuhTt1AK4iG0UStsKlwMwNG2Ho1Mw-1755702902-1.2.1.1-R7iNRC_SPbDZGwI1psbD8.1uBddLRTjxSvoAagzq01Bzu4hDSV_YRu2pATCbtraY53PvBgzY8a5M5gg5QqsLcu0T9icpMt5BSRWRdWeIvLTpmF1gksBZJfSVN60cbl49Ca3ZS0FE6XSFwc72qAxQ_2DusQRemhH3GOR5qxJpZOw4wsmk_tgW85ueRnbsmy2rSJRfg9H_ad3ubG1y112uM5hZfSURXM.b24yJLftIqUM
+  domain: www.politico.com
+  path: /
+  expires: 1787238903.011811
+  size: 310
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://politico.com
+    hasCrossSiteAncestor: false
+  expiresUTC: 2026-08-20T15:15:03.011Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://www.politico.com/cdn-cgi/challenge-platform/h/b/jsd/r/0.628158639619468:1755699935:QomwrTwNGTSlNT-zbsROqf_j_wdZHYecA_Eh1VNXe8g/9722d7fdfcce6007
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.politico.com/cdn-cgi/challenge-platform/h/b/jsd/r/0.628158639619468:1755699935:QomwrTwNGTSlNT-zbsROqf_j_wdZHYecA_Eh1VNXe8g/9722d7fdfcce6007
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: utag_main
+  value: >-
+    v_id:0198c80c40cb00028eeedb828b4005069005806100590$_sn:1$_se:1$_ss:1$_st:1755704702992$ses_id:1755702902992%3Bexp-session$_pn:1%3Bexp-session$_prevpage:video%20-%201628636%20-%2020250524%20-%20Ad%3A%20'Greatest%20Nation'%20%7C%20Biden%20for%20President%3Bexp-1755706502999$as_event_flag:true%3Bexp-session$vapi_domain:politico.com$dc_visit:1$dc_event:1%3Bexp-session$dc_region:eu-west-1%3Bexp-session
+  domain: politico.com
+  path: /
+  expires: 1787238903
+  size: 409
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:15:03.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 16
+        lineNumber: 330
+        fileName: https://tags.tiqcdn.com/utag/politico/main/prod/utag.js
+        functionName: Object.SC
+        source: '    at Object.SC (https://tags.tiqcdn.com/utag/politico/main/prod/utag.js:330:16)'
+      - columnNumber: 25
+        lineNumber: 637
+        fileName: https://tags.tiqcdn.com/utag/politico/main/prod/utag.js
+        functionName: XMLHttpRequest.<anonymous>
+        source: '    at XMLHttpRequest.<anonymous> (https://tags.tiqcdn.com/utag/politico/main/prod/utag.js:637:25)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: nol_fpid
+  value: >-
+    fsxyztrjqtq6hweusnxmfq4zmqwul1755702905|1755702905235|1755702905235|1755702905235
+  domain: politico.com
+  path: /
+  expires: 1771254905
+  size: 89
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T15:15:05.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 17141
+        lineNumber: 6
+        fileName: https://cdn-gl.imrworldwide.com/novms/js/2/nlsSDK600.bundle.min.js
+        functionName: Object.e [as _set]
+        source: '    at Object.e [as _set] (https://cdn-gl.imrworldwide.com/novms/js/2/nlsSDK600.bundle.min.js:6:17141)'
+      - columnNumber: 17785
+        lineNumber: 6
+        fileName: https://cdn-gl.imrworldwide.com/novms/js/2/nlsSDK600.bundle.min.js
+        functionName: Object.t [as create]
+        source: '    at Object.t [as create] (https://cdn-gl.imrworldwide.com/novms/js/2/nlsSDK600.bundle.min.js:6:17785)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: receive-cookie-deprecation
+  value: '1'
+  domain: smartadserver.com
+  path: /
+  expires: 1771254904.589269
+  size: 27
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://politico.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T15:15:04.589Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://prg.smartadserver.com/prebid/v1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://prg.smartadserver.com/prebid/v1
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: receive-cookie-deprecation
+  value: '1'
+  domain: 3lift.com
+  path: /
+  expires: 1763478904.412666
+  size: 27
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://politico.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2025-11-18T15:15:04.412Z
+  expiresDays: 90
+  log:
+    stack:
+      - fileName: >-
+          https://tlx.3lift.com/header/auction?lib=prebid&v=9.16.0&referrer=https%3A%2F%2Fwww.politico.com%2Fvideo%2F2025%2F05%2F24%2Fad-greatest-nation-biden-for-president-1628636&tmax=3000
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://tlx.3lift.com/header/auction?lib=prebid&v=9.16.0&referrer=https%3A%2F%2Fwww.politico.com%2Fvideo%2F2025%2F05%2F24%2Fad-greatest-nation-biden-for-president-1628636&tmax=3000
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: _gcl_au
+  value: 1.1.1079161090.1755702904
+  domain: politico.com
+  path: /
+  expires: 1763478903
+  size: 32
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T15:15:03.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 379
+        fileName: https://www.googletagmanager.com/gtag/js?id=AW-825814891
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=AW-825814891:379:273)'
+      - columnNumber: 239
+        lineNumber: 381
+        fileName: https://www.googletagmanager.com/gtag/js?id=AW-825814891
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=AW-825814891:381:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: utag_vnum
+  value: 1758294903001&vn=1
+  domain: politico.com
+  path: /
+  expires: 1758294903
+  size: 27
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:15:03.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 81
+        lineNumber: 397
+        fileName: https://tags.tiqcdn.com/utag/politico/main/prod/utag.js
+        functionName: q
+        source: '    at q (https://tags.tiqcdn.com/utag/politico/main/prod/utag.js:397:81)'
+      - columnNumber: 243
+        lineNumber: 398
+        fileName: https://tags.tiqcdn.com/utag/politico/main/prod/utag.js
+        source: '    at https://tags.tiqcdn.com/utag/politico/main/prod/utag.js:398:243'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: __pat
+  value: '-14400000'
+  domain: politico.com
+  path: /
+  expires: 1758294903
+  size: 14
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:15:03.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.piano.io/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.piano.io/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.piano.io/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.piano.io/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: __pvi
+  value: >-
+    eyJpZCI6InYtbWVrNDZlMGV6cm1tc29oNSIsImRvbWFpbiI6Ii5wb2xpdGljby5jb20iLCJ0aW1lIjoxNzU1NzAyOTAzMDU1fQ%3D%3D
+  domain: politico.com
+  path: /
+  expires: 1755789303
+  size: 109
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T15:15:03.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.piano.io/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.piano.io/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.piano.io/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.piano.io/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: utag_invisit
+  value: 'true'
+  domain: politico.com
+  path: /
+  expires: 1755704703
+  size: 16
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:45:03.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 81
+        lineNumber: 397
+        fileName: https://tags.tiqcdn.com/utag/politico/main/prod/utag.js
+        functionName: q
+        source: '    at q (https://tags.tiqcdn.com/utag/politico/main/prod/utag.js:397:81)'
+      - columnNumber: 276
+        lineNumber: 398
+        fileName: https://tags.tiqcdn.com/utag/politico/main/prod/utag.js
+        source: '    at https://tags.tiqcdn.com/utag/politico/main/prod/utag.js:398:276'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: utag_vi
+  value: '1755702903001'
+  domain: politico.com
+  path: /
+  expires: 1755704703
+  size: 20
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:45:03.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 81
+        lineNumber: 397
+        fileName: https://tags.tiqcdn.com/utag/politico/main/prod/utag.js
+        functionName: q
+        source: '    at q (https://tags.tiqcdn.com/utag/politico/main/prod/utag.js:397:81)'
+      - columnNumber: 324
+        lineNumber: 398
+        fileName: https://tags.tiqcdn.com/utag/politico/main/prod/utag.js
+        source: '    at https://tags.tiqcdn.com/utag/politico/main/prod/utag.js:398:324'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: utag_dslv_s
+  value: First Visit
+  domain: politico.com
+  path: /
+  expires: 1755704703
+  size: 22
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:45:03.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 81
+        lineNumber: 397
+        fileName: https://tags.tiqcdn.com/utag/politico/main/prod/utag.js
+        functionName: q
+        source: '    at q (https://tags.tiqcdn.com/utag/politico/main/prod/utag.js:397:81)'
+      - columnNumber: 139
+        lineNumber: 402
+        fileName: https://tags.tiqcdn.com/utag/politico/main/prod/utag.js
+        source: '    at https://tags.tiqcdn.com/utag/politico/main/prod/utag.js:402:139'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: _cb_svref
+  value: external
+  domain: politico.com
+  path: /
+  expires: 1755704703
+  size: 17
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:45:03.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: __cf_bm
+  value: >-
+    hr1ahfbeNu9w80JWSD0dIZnYoMpGB5MwLi.VFFxB6Ig-1755702901-1.0.1.1-eV17lwVPEJT_6fAKsv.9OaUkTjCIHK9GiqJY3Pp20koZR4oLmf7Cav79CCKrZD5wWJFX90glOhxgnNTLAxaVwMz62Cq4L8owHlC7feXiZQE
+  domain: static.politico.com
+  path: /
+  expires: 1755704702.222147
+  size: 177
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:45:02.222Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - fileName: >-
+          https://static.politico.com/resource/0000017e-7fd1-d4e5-adfe-7ff9f1280001/styleguide/assets/fonts/battletoads/icons/icons.7a2184d4a311fd32a930b02c1d654ae4.woff2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://static.politico.com/resource/0000017e-7fd1-d4e5-adfe-7ff9f1280001/styleguide/assets/fonts/battletoads/icons/icons.7a2184d4a311fd32a930b02c1d654ae4.woff2
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: __cf_bm
+  value: >-
+    oo5aoaCE0VJ.h_4t3fG9fWMvmnIaWjMEKqOqgGGOSFE-1755702901-1.0.1.1-5MKWqGzZoLUoKI_7c0jZ_M6pu3kjhMyhEzX4vqiM2jXIok6TSf6A0X05KBKP3vG4WQphDqVbJORpVrIIu.fJyPe2IToM0mBvitx1N.t8jEM
+  domain: www.politico.com
+  path: /
+  expires: 1755704702.126736
+  size: 177
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:45:02.126Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - fileName: https://www.politico.com/site.webmanifest?v=2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.politico.com/site.webmanifest?v=2
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: optout
+  domain: criteo.com
+  path: /
+  value: '0'
+  expires: 1970-01-01T00:00:00.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://gum.criteo.com/syncframe?origin=criteoPrebidAdapter&topUrl=www.politico.com&gpp=DBAA&gpp_sid=-1#{%22cw%22:true,%22lsw%22:true,%22origin%22:%22criteoPrebidAdapter%22,%22requestId%22:%220.9196830692206522%22,%22tld%22:%22www.politico.com%22,%22topUrl%22:%22www.politico.com%22,%22version%22:%229_16_0%22}
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://gum.criteo.com/syncframe?origin=criteoPrebidAdapter&topUrl=www.politico.com&gpp=DBAA&gpp_sid=-1#{%22cw%22:true,%22lsw%22:true,%22origin%22:%22criteoPrebidAdapter%22,%22requestId%22:%220.9196830692206522%22,%22tld%22:%22www.politico.com%22,%22topUrl%22:%22www.politico.com%22,%22version%22:%229_16_0%22}
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  expiresDays: -20320.64
+  session: false
+  firstPartyStorage: false
+- name: _cfuvid
+  value: 6T4dLhU2O277d9enT.FovR6EYitmB6q3TInGwQb5ePQ-1755702901779-0.0.1.1-604800000
+  domain: www.politico.com
+  path: /
+  expires: -1
+  size: 82
+  httpOnly: true
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: https://www.politico.com/site.webmanifest?v=2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.politico.com/site.webmanifest?v=2
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: _cfuvid
+  value: Hs1XXWYVXsSFSJ.Qpz7lJDP_5hvqJyEQb.1T6w86mnA-1755702901874-0.0.1.1-604800000
+  domain: static.politico.com
+  path: /
+  expires: -1
+  size: 82
+  httpOnly: true
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: >-
+          https://static.politico.com/resource/0000017e-7fd1-d4e5-adfe-7ff9f1280001/styleguide/assets/fonts/battletoads/icons/icons.7a2184d4a311fd32a930b02c1d654ae4.woff2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://static.politico.com/resource/0000017e-7fd1-d4e5-adfe-7ff9f1280001/styleguide/assets/fonts/battletoads/icons/icons.7a2184d4a311fd32a930b02c1d654ae4.woff2
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: _cp_pt
+  value: video
+  domain: politico.com
+  path: /
+  expires: -1
+  size: 11
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 2045
+        lineNumber: 380
+        fileName: https://tags.tiqcdn.com/utag/politico/main/prod/utag.js
+        functionName: utag.handler.extend
+        source: '    at utag.handler.extend (https://tags.tiqcdn.com/utag/politico/main/prod/utag.js:380:2045)'
+      - columnNumber: 24
+        lineNumber: 353
+        fileName: https://tags.tiqcdn.com/utag/politico/main/prod/utag.js
+        functionName: Object.RE
+        source: '    at Object.RE (https://tags.tiqcdn.com/utag/politico/main/prod/utag.js:353:24)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: utag_vs
+  value: '1'
+  domain: politico.com
+  path: /
+  expires: -1
+  size: 8
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 81
+        lineNumber: 397
+        fileName: https://tags.tiqcdn.com/utag/politico/main/prod/utag.js
+        functionName: q
+        source: '    at q (https://tags.tiqcdn.com/utag/politico/main/prod/utag.js:397:81)'
+      - columnNumber: 61
+        lineNumber: 401
+        fileName: https://tags.tiqcdn.com/utag/politico/main/prod/utag.js
+        source: '    at https://tags.tiqcdn.com/utag/politico/main/prod/utag.js:401:61'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: SC_LINKS
+  value: '%5B%5BB%5D%5D'
+  domain: politico.com
+  path: /
+  expires: -1
+  size: 21
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 1681
+        lineNumber: 460
+        fileName: https://tags.tiqcdn.com/utag/politico/main/prod/utag.js
+        functionName: AppMeasurement.a.c_w.a.cookieWrite
+        source: '    at AppMeasurement.a.c_w.a.cookieWrite (https://tags.tiqcdn.com/utag/politico/main/prod/utag.js:460:1681)'
+      - columnNumber: 79
+        lineNumber: 488
+        fileName: https://tags.tiqcdn.com/utag/politico/main/prod/utag.js
+        functionName: AppMeasurement.eval [as setupLinkTrack]
+        source: '    at AppMeasurement.eval [as setupLinkTrack] (https://tags.tiqcdn.com/utag/politico/main/prod/utag.js:488:79'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: s_cc
+  value: 'true'
+  domain: politico.com
+  path: /
+  expires: -1
+  size: 8
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 1681
+        lineNumber: 460
+        fileName: https://tags.tiqcdn.com/utag/politico/main/prod/utag.js
+        functionName: AppMeasurement.a.c_w.a.cookieWrite
+        source: '    at AppMeasurement.a.c_w.a.cookieWrite (https://tags.tiqcdn.com/utag/politico/main/prod/utag.js:460:1681)'
+      - columnNumber: 12272
+        lineNumber: 460
+        fileName: https://tags.tiqcdn.com/utag/politico/main/prod/utag.js
+        functionName: AppMeasurement.a.Sb
+        source: '    at AppMeasurement.a.Sb (https://tags.tiqcdn.com/utag/politico/main/prod/utag.js:460:12272)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  firstPartyStorage: false
+- name: _cbt
+  domain: politico.com
+  path: /video/2025/05/24
+  value: _cbt
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 211
+        lineNumber: 18
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: mb
+        source: '    at mb (https://static.chartbeat.com/js/chartbeat_video.js:18:211)'
+      - columnNumber: 128
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: jc
+        source: '    at jc (https://static.chartbeat.com/js/chartbeat_video.js:36:128)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  session: true
+  firstPartyStorage: false
+- name: _vapi1755702903024
+  domain: politico.com
+  path: /video/2025/05/24
+  value: _vapi1755702903024
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 817
+        lineNumber: 528
+        fileName: https://tags.tiqcdn.com/utag/politico/main/prod/utag.js
+        source: '    at https://tags.tiqcdn.com/utag/politico/main/prod/utag.js:528:817'
+      - columnNumber: 131
+        lineNumber: 529
+        fileName: https://tags.tiqcdn.com/utag/politico/main/prod/utag.js
+        source: '    at https://tags.tiqcdn.com/utag/politico/main/prod/utag.js:529:131'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  session: true
+  firstPartyStorage: false
+- name: _cfuvid
+  domain: vod.politico.com
+  path: /
+  value: ynJg5fzUedU64ZP9N0F4yWbs5wEutnqTeXV93T4DO_c-1755702903657-0.0.1.1-604800000
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://vod.politico.com/media/v1/hls/v4/aes128/1155968404/bf512db1-8d24-4656-8f75-bbdb643e5ee5/10e8dec9-a3a7-4777-98a0-3bb7e77f77ca/ece047e3-6cf9-4785-89aa-8d8034691aeb/5x/segment0.ts
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://vod.politico.com/media/v1/hls/v4/aes128/1155968404/bf512db1-8d24-4656-8f75-bbdb643e5ee5/10e8dec9-a3a7-4777-98a0-3bb7e77f77ca/ece047e3-6cf9-4785-89aa-8d8034691aeb/5x/segment0.ts
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702905038_33acrossId
+  domain: www.politico.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114444
+        lineNumber: 12
+        fileName: https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js
+        source: '    at https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js:12:114444'
+      - columnNumber: 113365
+        lineNumber: 12
+        fileName: https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js
+        functionName: r
+        source: '    at r (https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js:12:113365)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702905038_33acrossId
+  domain: politico.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114444
+        lineNumber: 12
+        fileName: https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js
+        source: '    at https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js:12:114444'
+      - columnNumber: 113365
+        lineNumber: 12
+        fileName: https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js
+        functionName: r
+        source: '    at r (https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js:12:113365)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702905038_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114444
+        lineNumber: 12
+        fileName: https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js
+        source: '    at https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js:12:114444'
+      - columnNumber: 113365
+        lineNumber: 12
+        fileName: https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js
+        functionName: r
+        source: '    at r (https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js:12:113365)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702905045_33acrossId
+  domain: www.politico.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114444
+        lineNumber: 12
+        fileName: https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js
+        source: '    at https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js:12:114444'
+      - columnNumber: 113365
+        lineNumber: 12
+        fileName: https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js
+        functionName: r
+        source: '    at r (https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js:12:113365)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702905045_33acrossId
+  domain: politico.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114444
+        lineNumber: 12
+        fileName: https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js
+        source: '    at https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js:12:114444'
+      - columnNumber: 113365
+        lineNumber: 12
+        fileName: https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js
+        functionName: r
+        source: '    at r (https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js:12:113365)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702905045_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114444
+        lineNumber: 12
+        fileName: https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js
+        source: '    at https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js:12:114444'
+      - columnNumber: 113365
+        lineNumber: 12
+        fileName: https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js
+        functionName: r
+        source: '    at r (https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js:12:113365)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702905050_33acrossId
+  domain: www.politico.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114444
+        lineNumber: 12
+        fileName: https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js
+        source: '    at https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js:12:114444'
+      - columnNumber: 113365
+        lineNumber: 12
+        fileName: https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js
+        functionName: r
+        source: '    at r (https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js:12:113365)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702905050_33acrossId
+  domain: politico.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114444
+        lineNumber: 12
+        fileName: https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js
+        source: '    at https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js:12:114444'
+      - columnNumber: 113365
+        lineNumber: 12
+        fileName: https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js
+        functionName: r
+        source: '    at r (https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js:12:113365)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702905050_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114444
+        lineNumber: 12
+        fileName: https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js
+        source: '    at https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js:12:114444'
+      - columnNumber: 113365
+        lineNumber: 12
+        fileName: https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js
+        functionName: r
+        source: '    at r (https://www.asadcdn.com/adlib/prebid/9.16.0/politico.js:12:113365)'
+    type: Cookie.JS
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  session: true
+  firstPartyStorage: false
+- name: equativ
+  domain: pxl.iqm.com
+  path: /
+  value: MTc1NjkxMjUwNDg0NA==
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://pxl.iqm.com/i/ck/equativ?cid=SMART_USER_ID&redir=https%3A%2F%2Frtb-csync.smartadserver.com%2Fredir%2F%3Fissi%3D1%26partnerid%3D154%26partneruserid%3D%7BIQM_COOKIE%7D&gdpr=0&gdpr_consent=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://pxl.iqm.com/i/ck/equativ?cid=SMART_USER_ID&redir=https%3A%2F%2Frtb-csync.smartadserver.com%2Fredir%2F%3Fissi%3D1%26partnerid%3D154%26partneruserid%3D%7BIQM_COOKIE%7D&gdpr=0&gdpr_consent=
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  session: true
+  firstPartyStorage: false
+- name: iqm.retarget.uid
+  domain: pxl.iqm.com
+  path: /
+  value: 68da7e29-7b1d-4410-94e8-b2b6486627a3
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://pxl.iqm.com/i/ck/equativ?cid=SMART_USER_ID&redir=https%3A%2F%2Frtb-csync.smartadserver.com%2Fredir%2F%3Fissi%3D1%26partnerid%3D154%26partneruserid%3D%7BIQM_COOKIE%7D&gdpr=0&gdpr_consent=
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://pxl.iqm.com/i/ck/equativ?cid=SMART_USER_ID&redir=https%3A%2F%2Frtb-csync.smartadserver.com%2Fredir%2F%3Fissi%3D1%26partnerid%3D154%26partneruserid%3D%7BIQM_COOKIE%7D&gdpr=0&gdpr_consent=
+    type: Cookie.HTTP
+    location: >-
+      https://www.politico.com/video/2025/05/24/ad-greatest-nation-biden-for-president-1628636
+  session: true
+  firstPartyStorage: false
+- name: cookietest
+  domain: vid.vidoomy.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 23956
+        lineNumber: 4
+        fileName: >-
+          https://vid.vidoomy.com/sync?gdpr=0&gdpr_consent=&us_privacy=&redirect=https%3A%2F%2Fcsync.smilewanted.com%2Fset_partner_userid_get%2Fvidoomyvideo%2F%7B%7BVID%7D%7D
+        functionName: cookiesEnabled
+        source: '    at cookiesEnabled (https://vid.vidoomy.com/sync?gdpr=0&gdpr_consent=&us_privacy=&redirect=https%3A%2F%2Fcsync.smilewanted.com%2Fset_partner_userid_get%2Fvidoomyvideo%2F%7B%7BVID%7D%7D:4:23956)'
+      - columnNumber: 1880
+        lineNumber: 4
+        fileName: >-
+          https://vid.vidoomy.com/sync?gdpr=0&gdpr_consent=&us_privacy=&redirect=https%3A%2F%2Fcsync.smilewanted.com%2Fset_partner_userid_get%2Fvidoomyvideo%2F%7B%7BVID%7D%7D
+        functionName: $
+        source: '    at $ (https://vid.vidoomy.com/sync?gdpr=0&gdpr_consent=&us_privacy=&redirect=https%3A%2F%2Fcsync.smilewanted.com%2Fset_partner_userid_get%2Fvidoomyvideo%2F%7B%7BVID%7D%7D:4:1880)'
+    type: Cookie.JS
+    location: https://csync.smilewanted.com
+  session: true
+  firstPartyStorage: false

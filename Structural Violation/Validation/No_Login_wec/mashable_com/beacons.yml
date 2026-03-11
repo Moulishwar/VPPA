@@ -1,0 +1,1033 @@
+- url: >-
+    https://g.mashable.com/mashable.js?url=https%3A%2F%2Fmashable.com%2Fvideo%2Fstephen-colbert-doge-elon-musk-black-eye
+  query:
+    url: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  filter: '||g.mashable.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:31 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||g.mashable.com^
+  occurrances: 1
+- url: https://cdn.ziffstatic.com/jst/zdconsent.js
+  query: null
+  filter: /zdconsent.js
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:21:31 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with fanboy-annoyance.txt filter /zdconsent.js
+  occurrances: 1
+- url: https://cdn.static.zdbb.net/js/z0WVjCBSEeGLoxIxOQVEwQ.min.js
+  query: null
+  filter: '||zdbb.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:31 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||zdbb.net^
+  occurrances: 1
+- url: https://www.googletagmanager.com/gtag/js?id=G-BPBF083TYP
+  query:
+    id: G-BPBF083TYP
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:31 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 2
+- url: >-
+    https://cdn.p-n.io/pushly-sdk.min.js?domain_key=TXpY3X8ls7A4Zbp78hzgCks4F8YHWBaGK9tn
+  query:
+    domain_key: TXpY3X8ls7A4Zbp78hzgCks4F8YHWBaGK9tn
+  filter: /pushly-sdk.min.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:31 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter /pushly-sdk.min.js
+  occurrances: 2
+- url: >-
+    https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015
+  query: null
+  filter: '||cloudflareinsights.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:31 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter
+        ||cloudflareinsights.com^$third-party
+  occurrances: 1
+- url: https://www.googletagmanager.com/gtm.js?id=GTM-MN78SWW
+  query:
+    id: GTM-MN78SWW
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:31 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://static.chartbeat.com/js/chartbeat_video.js
+  query: null
+  filter: '||chartbeat.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:31 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||chartbeat.com^$third-party
+  occurrances: 1
+- url: >-
+    https://ping.chartbeat.net/ping?h=mashable.com&p=%2Fvideo%2Fstephen-colbert-doge-elon-musk-black-eye&u=CwxV50iyHhqDK9Nc1&d=mashable.com&g=65789&g0=Category%20-%20Entertainment%2CCategory%20-%20TV%20Shows%2CTag%20-%20stephen-colbert%2CTag%20-%20elon-musk%2CContent%20Type%20-%20article&g1=Shannon%20Connellan&g4=article&n=1&f=00001&c=0&x=0&m=0&y=6190&o=1680&w=927&j=45&R=1&W=0&I=0&E=0&e=0&r=&PA=https%3A%2F%2Fmashable.com%2Fvideo%2Fstephen-colbert-doge-elon-musk-black-eye&b=715&t=DaBEnWD2hwAcCEJTYWB0XCPEDt4A1h&V=150&i=Stephen%20Colbert%20goes%20all%20Sherlock%20on%20Elon%20Musk%27s%20black%20eye%20suspect%20%7C%20Mashable&tz=-60&sn=1&sv=BSZVX1BV7q_9CmZoUNPQHOxCFvbBg&sr=external&sd=1&im=067b9fff&_
+  query:
+    h: mashable.com
+    p: /video/stephen-colbert-doge-elon-musk-black-eye
+    u: CwxV50iyHhqDK9Nc1
+    d: mashable.com
+    g: 65789
+    g0: >-
+      Category - Entertainment,Category - TV Shows,Tag - stephen-colbert,Tag -
+      elon-musk,Content Type - article
+    g1: Shannon Connellan
+    g4: article
+    'n': 1
+    f: '00001'
+    c: 0
+    x: 0
+    m: 0
+    'y': 6190
+    o: 1680
+    w: 927
+    j: 45
+    R: 1
+    W: 0
+    I: 0
+    E: 0
+    e: 0
+    r: ''
+    PA: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+    b: 715
+    t: DaBEnWD2hwAcCEJTYWB0XCPEDt4A1h
+    V: 150
+    i: >-
+      Stephen Colbert goes all Sherlock on Elon Musk's black eye suspect |
+      Mashable
+    tz: -60
+    sn: 1
+    sv: BSZVX1BV7q_9CmZoUNPQHOxCFvbBg
+    sr: external
+    sd: 1
+    im: 067b9fff
+    _: null
+  filter: /ping?h=
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:32 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter /ping?h=
+  occurrances: 1
+- url: https://cdn.static.zdbb.net/eu/js/z0WVjCBSEeGLoxIxOQVEwQ.min.js
+  query: null
+  filter: '||zdbb.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:32 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||zdbb.net^
+  occurrances: 1
+- url: https://zdbb.net/check_c?eu_consent=&zd_opt_out=
+  query:
+    eu_consent: ''
+    zd_opt_out: ''
+  filter: '||zdbb.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:32 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||zdbb.net^
+  occurrances: 1
+- url: >-
+    https://publisher-assets.spot.im/ad/event-tracking/pixel-ads-google-adsense.html
+  query: null
+  filter: /event-tracking/*$domain=~github.com
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:32 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter /event-tracking/*$domain=~github.com
+  occurrances: 1
+- url: https://s.pinimg.com/ct/core.js
+  query: null
+  filter: '||s.pinimg.com/ct/core.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:32 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||s.pinimg.com/ct/core.js
+  occurrances: 1
+- url: https://sb.scorecardresearch.com/beacon.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:32 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://tru.am/scripts/custom/ziffmedia.js
+  query: null
+  filter: '||tru.am^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:32 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||tru.am^
+  occurrances: 1
+- url: https://cdn.taboola.com/libtrc/unip/1011908/tfa.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:32 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://tru.am/scripts/ta-pagesocial-sdk.js
+  query: null
+  filter: '||tru.am^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:32 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||tru.am^
+  occurrances: 1
+- url: https://psb.taboola.com/topics_api
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:32 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://trc.taboola.com/1011908/trc/3/json?tim=1755688892869&data=%7B%22id%22%3A788%2C%22ii%22%3A%22%2Fvideo%2Fstephen-colbert-doge-elon-musk-black-eye%22%2C%22it%22%3A%22video%22%2C%22sd%22%3Anull%2C%22ui%22%3Anull%2C%22vi%22%3A1755688892852%2C%22cv%22%3A%2220250817-11-RELEASE%22%2C%22uiv%22%3A%22default%22%2C%22u%22%3A%22https%3A%2F%2Fmashable.com%2Fvideo%2Fstephen-colbert-doge-elon-musk-black-eye%22%2C%22e%22%3Anull%2C%22cb%22%3A%22TFASC.trkCallback%22%2C%22qs%22%3A%22%22%2C%22r%22%3A%5B%7B%22li%22%3A%22rbox-tracking%22%2C%22s%22%3A0%2C%22uim%22%3A%22rbox-tracking%3Apub%3Dmashable-sc%3Aabp%3D0%22%2C%22uip%22%3A%22rbox-tracking%22%2C%22orig_uip%22%3A%22rbox-tracking%22%7D%5D%2C%22mpvd%22%3A%7B%22en%22%3A%22page_view%22%2C%22tim%22%3A1755688892867%2C%22ref%22%3Anull%2C%22item-url%22%3A%22https%3A%2F%2Fmashable.com%2Fvideo%2Fstephen-colbert-doge-elon-musk-black-eye%22%2C%22tos%22%3A3%2C%22ssd%22%3A1%2C%22scd%22%3A0%2C%22ccpaPs%22%3A%221---%22%2C%22it%22%3A%22JS_PIXEL%22%2C%22supv%22%3Atrue%7D%2C%22ccpa%22%3A%221---%22%2C%22pa%22%3A%7B%22su%22%3Atrue%7D%2C%22psb%22%3Atrue%7D&pubit=i
+  query:
+    tim: 1755688892869
+    data:
+      id: 788
+      ii: /video/stephen-colbert-doge-elon-musk-black-eye
+      it: video
+      sd: null
+      ui: null
+      vi: 1755688892852
+      cv: 20250817-11-RELEASE
+      uiv: default
+      u: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      e: null
+      cb: TFASC.trkCallback
+      qs: ''
+      r:
+        - li: rbox-tracking
+          s: 0
+          uim: rbox-tracking:pub=mashable-sc:abp=0
+          uip: rbox-tracking
+          orig_uip: rbox-tracking
+      mpvd:
+        en: page_view
+        tim: 1755688892867
+        ref: null
+        item-url: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+        tos: 3
+        ssd: 1
+        scd: 0
+        ccpaPs: 1---
+        it: JS_PIXEL
+        supv: true
+      ccpa: 1---
+      pa:
+        su: true
+      psb: true
+    pubit: i
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:32 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://zdbb.net/clear_c
+  query: null
+  filter: '||zdbb.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:32 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||zdbb.net^
+  occurrances: 2
+- url: https://beacon.tru.am/beacon
+  query: null
+  filter: '||tru.am^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:32 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||tru.am^
+  occurrances: 1
+- url: >-
+    https://gurgle.zdbb.net/info?url=https%3A%2F%2Fmashable.com%2Fvideo%2Fstephen-colbert-doge-elon-musk-black-eye&fpx=1&lcl_id=&eu_consent=&zd_opt_out=
+  query:
+    url: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+    fpx: 1
+    lcl_id: ''
+    eu_consent: ''
+    zd_opt_out: ''
+  filter: '||zdbb.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:32 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||zdbb.net^
+  occurrances: 1
+- url: >-
+    https://ct.pinterest.com/user/?tid=2613644251448&pd=%7B%22np%22%3A%22gtm%22%7D&cb=1755688892990&dep=2%2CPAGE_LOAD
+  query:
+    tid: 2613644251448
+    pd:
+      np: gtm
+    cb: 1755688892990
+    dep: 2,PAGE_LOAD
+  filter: '||ct.pinterest.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:32 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||ct.pinterest.com^
+  occurrances: 2
+- url: >-
+    https://ct.pinterest.com/v3/?tid=2613644251448&pd=%7B%22np%22%3A%22gtm%22%7D&event=init&ad=%7B%22loc%22%3A%22https%3A%2F%2Fmashable.com%2Fvideo%2Fstephen-colbert-doge-elon-musk-black-eye%22%2C%22ref%22%3A%22%22%2C%22if%22%3Afalse%2C%22sh%22%3A600%2C%22sw%22%3A800%2C%22mh%22%3A%2231a98a45%22%2C%22is_eu%22%3Atrue%2C%22architecture%22%3A%22%22%2C%22bitness%22%3A%22%22%2C%22brands%22%3A%5B%7B%22brand%22%3A%22Chromium%22%2C%22version%22%3A%22137%22%7D%2C%7B%22brand%22%3A%22Not%2FA)Brand%22%2C%22version%22%3A%2224%22%7D%5D%2C%22mobile%22%3Afalse%2C%22model%22%3A%22%22%2C%22platform%22%3A%22Windows%22%2C%22platformVersion%22%3A%22%22%2C%22uaFullVersion%22%3A%22%22%2C%22ecm_enabled%22%3Atrue%7D&cb=1755688892995
+  query:
+    tid: 2613644251448
+    pd:
+      np: gtm
+    event: init
+    ad:
+      loc: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      ref: ''
+      if: false
+      sh: 600
+      sw: 800
+      mh: 31a98a45
+      is_eu: true
+      architecture: ''
+      bitness: ''
+      brands:
+        - brand: Chromium
+          version: '137'
+        - brand: Not/A)Brand
+          version: '24'
+      mobile: false
+      model: ''
+      platform: Windows
+      platformVersion: ''
+      uaFullVersion: ''
+      ecm_enabled: true
+    cb: 1755688892995
+  filter: '||ct.pinterest.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:32 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||ct.pinterest.com^
+  occurrances: 2
+- url: >-
+    https://vtrk.doubleverify.com/?ec=dvtag&ea=ad-request&ctx=33936767&cmp=DV1379166&cd111=success&cm106=0&cm107=117&cd112=modern&cd115=&cm116=1&cd102=847a954&cd103=&cd107=0db049a9-989c-4d51-b06b-8dfba1c90be4&cd109=modern&cd108=&cd105=33936767&cd106=DV1379166&cd104=mashable.com&cd101=ad-request&cm101=1&cid=e1bb03ba-0081-4125-8af5-2b1d463e9984&t=event&v=1&z=e1bb03ba-0081-4125-8af5-2b1d463e9984&cd160=e1bb03ba-0081-4125-8af5-2b1d463e9984
+  query:
+    ec: dvtag
+    ea: ad-request
+    ctx: 33936767
+    cmp: DV1379166
+    cd111: success
+    cm106: 0
+    cm107: 117
+    cd112: modern
+    cd115: ''
+    cm116: 1
+    cd102: 847a954
+    cd103: ''
+    cd107: 0db049a9-989c-4d51-b06b-8dfba1c90be4
+    cd109: modern
+    cd108: ''
+    cd105: 33936767
+    cd106: DV1379166
+    cd104: mashable.com
+    cd101: ad-request
+    cm101: 1
+    cid: e1bb03ba-0081-4125-8af5-2b1d463e9984
+    t: event
+    v: 1
+    z: e1bb03ba-0081-4125-8af5-2b1d463e9984
+    cd160: e1bb03ba-0081-4125-8af5-2b1d463e9984
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:33 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: https://ct.pinterest.com/static/ct/token_create.js
+  query: null
+  filter: '||ct.pinterest.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:33 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||ct.pinterest.com^
+  occurrances: 1
+- url: https://ct.pinterest.com/ct.html
+  query: null
+  filter: '||ct.pinterest.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:33 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||ct.pinterest.com^
+  occurrances: 1
+- url: https://mashable.com/cdn-cgi/rum?
+  query: null
+  filter: /cdn-cgi/rum?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:33 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter /cdn-cgi/rum?
+  occurrances: 2
+- url: >-
+    https://jogger.zdbb.net/check?href=https%3A%2F%2Fmashable.com%2Fvideo%2Fstephen-colbert-doge-elon-musk-black-eye
+  query:
+    href: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+  filter: '||zdbb.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:33 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||zdbb.net^
+  occurrances: 1
+- url: >-
+    https://region1.google-analytics.com/g/collect?v=2&tid=G-BPBF083TYP&gtm=45je58i1v893581250za200zb78412387zd78412387&_p=1755688891996&gcs=G100&gcd=13q3p3q3q5l1&npa=1&dma_cps=-&dma=1&tcfd=10s5u&tag_exp=101509157~103116026~103200004~103233427~104527906~104528501~104684208~104684211~104948813~105102050&cid=1407497950.1755688893&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=denied&_s=1&sid=1755688892&sct=1&seg=0&dl=https%3A%2F%2Fmashable.com%2Fvideo%2Fstephen-colbert-doge-elon-musk-black-eye&dt=Stephen%20Colbert%20goes%20all%20Sherlock%20on%20Elon%20Musk%27s%20black%20eye%20suspect%20%7C%20Mashable&_tu=AAg&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.session=mDiU0HC6aKmejvu34d&ep.session_uuid=76f20666-2fe6-4260-adb9-3d792bb154f4&ep.template=viral_video&ep.split_test_identifier=&ep.split_test_variant=&ep.ad_block=NotBlocked&ep.author=Shannon%20Connellan&ep.categories=TV%20Shows&ep.channel_name=Entertainment&ep.content_id=01pfBWerplqfTcBsPrky9qG&ep.content_lead_type=No%20Lead%20Image&ep.content_source_name=Internal&ep.content_source_type=Internal&epn.day_published=3&epn.days_since_originally_published=78&epn.days_since_updated=78&ep.first_published_at=06%2F03%2F2025&ep.focus_keyword=colbert%20musk%20black%20eye&ep.job_function=Fun%2FEntertaining&ep.level_of_effort=Less%20than%20one%20hour&ep.linked_phrases=&epn.month_published=6&ep.object_type=video&ep.object_uuid=01pfBWerplqfTcBsPrky9qG&ep.pageview_type=Standard&ep.published_at=06%2F03%2F2025&ep.revenue_page_type=&ep.story_flags=&ep.tags=stephen-colbert%2Celon-musk&ep.video_show_name=&epn.weeks_since_originally_published=11&epn.weeks_since_updated=11&epn.year_published=2025&tfd=1746
+  query:
+    v: 2
+    tid: G-BPBF083TYP
+    gtm: 45je58i1v893581250za200zb78412387zd78412387
+    _p: 1755688891996
+    gcs: G100
+    gcd: 13q3p3q3q5l1
+    npa: 1
+    dma_cps: '-'
+    dma: 1
+    tcfd: 10s5u
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527906~104528501~104684208~104684211~104948813~105102050
+    cid: 1407497950.1755688
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: denied
+    _s: 1
+    sid: 1755688892
+    sct: 1
+    seg: 0
+    dl: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+    dt: >-
+      Stephen Colbert goes all Sherlock on Elon Musk's black eye suspect |
+      Mashable
+    _tu: AAg
+    en: page_view
+    _fv: 1
+    _nsi: 1
+    _ss: 1
+    _ee: 1
+    ep.session: mDiU0HC6aKmejvu34d
+    ep.session_uuid: 76f20666-2fe6-4260-adb9-3d792bb154f4
+    ep.template: viral_video
+    ep.split_test_identifier: ''
+    ep.split_test_variant: ''
+    ep.ad_block: NotBlocked
+    ep.author: Shannon Connellan
+    ep.categories: TV Shows
+    ep.channel_name: Entertainment
+    ep.content_id: 01pfBWerplqfTcBsPrky9qG
+    ep.content_lead_type: No Lead Image
+    ep.content_source_name: Internal
+    ep.content_source_type: Internal
+    epn.day_published: 3
+    epn.days_since_originally_published: 78
+    epn.days_since_updated: 78
+    ep.first_published_at: 06/03/2025
+    ep.focus_keyword: colbert musk black eye
+    ep.job_function: Fun/Entertaining
+    ep.level_of_effort: Less than one hour
+    ep.linked_phrases: ''
+    epn.month_published: 6
+    ep.object_type: video
+    ep.object_uuid: 01pfBWerplqfTcBsPrky9qG
+    ep.pageview_type: Standard
+    ep.published_at: 06/03/2025
+    ep.revenue_page_type: ''
+    ep.story_flags: ''
+    ep.tags: stephen-colbert,elon-musk
+    ep.video_show_name: ''
+    epn.weeks_since_originally_published: 11
+    epn.weeks_since_updated: 11
+    epn.year_published: 2025
+    tfd: 1746
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:33 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||google-analytics.com^$third-party
+  occurrances: 4
+- url: https://direct-events-collector.spot.im/api/v2/events?stream_name=init
+  query:
+    stream_name: init
+  filter: '||direct-events-collector.spot.im^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:33 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||direct-events-collector.spot.im^
+  occurrances: 2
+- url: https://fundingchoicesmessages.google.com/i/106213651?ers=3
+  query:
+    ers: 3
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:21:33 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: >-
+    https://pagead2.googlesyndication.com/pagead/gen_204?id=ama_stats&su=mashable.com&doc=complete&pg_h=6536&pg_w=1680&pg_hs=6536&c=4&aa_c=0&av_h=211.250&av_w=416.250&av_a=116206.250&s=281&all_s=281&b=3566.938&all_b=3566.938&d=0.129&all_d=0.129&ard=0.042&all_ard=0.042&dt=d
+  query:
+    id: ama_stats
+    su: mashable.com
+    doc: complete
+    pg_h: 6536
+    pg_w: 1680
+    pg_hs: 6536
+    c: 4
+    aa_c: 0
+    av_h: 211.25
+    av_w: 416.25
+    av_a: 116206.25
+    s: 281
+    all_s: 281
+    b: 3566.938
+    all_b: 3566.938
+    d: 0.129
+    all_d: 0.129
+    ard: 0.042
+    all_ard: 0.042
+    dt: d
+  filter: /gen_204?$image,other,ping,script
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:33 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter /gen_204?$image,other,ping,script
+  occurrances: 1
+- url: >-
+    https://csi.gstatic.com/csi?v=2&s=pagead&action=csi_pagead&dmc=8&top=1&puid=1~mejvu4g6&c=5468197346758786&e=31086814%2C95366806%2C83321073%2C31061691%2C31061692&ctx=1&met.9=1.1el~2.1it&met.10=1_2.COCOEhAAGPCGXyD-DygA~1_4.CKCQBRDlPBjwhl8g_g8oAQ~1_11.CAAQABjwhl8g_g8oAA~1_16.CKCQBRAAGPCGXyD-DygA~1_7.CAAQABjwhl8g_g8oAA~1_1.CBkQGRjwhl8g_g8oAQ&met.1=1.mejvu2sm~6.1~7.f~8.2f~9.2f~10.4k~11.2q~12.4k~13.56~14.6y~15.5c~16.cf~17.ri~18.ri~19.17u~20.188~21.18b~22.eg~23.eg&met.3=113.1nl_2~112.1nk_3
+  query:
+    v: 2
+    s: pagead
+    action: csi_pagead
+    dmc: 8
+    top: 1
+    puid: 1~mejvu4g6
+    c: 5468197346758786
+    e: 31086814,95366806,83321073,31061691,31061692
+    ctx: 1
+    met.9: 1.1el~2.1it
+    met.10: >-
+      1_2.COCOEhAAGPCGXyD-DygA~1_4.CKCQBRDlPBjwhl8g_g8oAQ~1_11.CAAQABjwhl8g_g8oAA~1_16.CKCQBRAAGPCGXyD-DygA~1_7.CAAQABjwhl8g_g8oAA~1_1.CBkQGRjwhl8g_g8oAQ
+    met.1: >-
+      1.mejvu2sm~6.1~7.f~8.2f~9.2f~10.4k~11.2q~12.4k~13.56~14.6y~15.5c~16.cf~17.ri~18.ri~19.17u~20.188~21.18b~22.eg~23.eg
+    met.3: 113.1nl_2~112.1nk_3
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:33 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 2
+- url: >-
+    https://fundingchoicesmessages.google.com/el/AGSKWxWurqNgJ2p8Yl-_a50l-uelvZM7eEphoRpn2JfG00IBKsuiyqa8AtOmy_NAstlj7jj54TPUTLAZnhnfOCxyXy7-shusghvqdtjOir6xtZJO1s3_DZOnHIQpD3RT1kUmQmto00c9cQ==
+  query: null
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:21:33 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: >-
+    https://fundingchoicesmessages.google.com/f/AGSKWxUjl59zG6ob7_Za2Bjg1Cald56Eq1u-PfLvSXrKdM0pOO424hGqD_Zg8Y0Nf7C2TDKmJyangHFRKK12WVBmnz2suUKXhkTivNKI6zIBf5Q14Hck_FlFgwAFmLXpM6NZ0o85NK0M6Q==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1Njg4ODkzLDkyMDAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly9tYXNoYWJsZS5jb20vdmlkZW8vc3RlcGhlbi1jb2xiZXJ0LWRvZ2UtZWxvbi1tdXNrLWJsYWNrLWV5ZSIsbnVsbCxbWzgsInJnLVRVUk84RGJ3Il0sWzksImVuLUdCIl0sWzE5LCIxIl0sWzE3LCJbMF0iXSxbMjQsIiJdLFsyNSwiW1szMTA2MTY5MSwzMTA2MTY5Ml1dIl0sWzI5LCJmYWxzZSJdXV0
+  query:
+    fccs: >-
+      W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1Njg4ODkzLDkyMDAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly9tYXNoYWJsZS5jb20vdmlkZW8vc3RlcGhlbi1jb2xiZXJ0LWRvZ2UtZWxvbi1tdXNrLWJsYWNrLWV5ZSIsbnVsbCxbWzgsInJnLVRVUk84RGJ3Il0sWzksImVuLUdCIl0sWzE5LCIxIl0sWzE3LCJbMF0iXSxbMjQsIiJdLFsyNSwiW1szMTA2MTY5MSwzMTA2MTY5Ml1dIl0sWzI5LCJmYWxzZSJdXV0
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:21:33 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: https://id5-sync.com/api/config/prebid
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:34 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||id5-sync.com^
+  occurrances: 1
+- url: https://id.crwdcntrl.net/id
+  query: null
+  filter: '||crwdcntrl.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:34 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||crwdcntrl.net^
+  occurrances: 1
+- url: https://match.adsrvr.org/track/rid?ttd_pid=343asog&fmt=json
+  query:
+    ttd_pid: 343asog
+    fmt: json
+  filter: '||adsrvr.org^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:34 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||adsrvr.org^$third-party
+  occurrances: 1
+- url: https://rumcdn.geoedge.be/191e27c7-e539-4da7-98e5-2d3c626338be/grumi-ip.js
+  query: null
+  filter: '||geoedge.be^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:34 GMT
+  stack:
+    - fileName: about:blank
+      source: >-
+        requested from about:blank and matched with easyprivacy.txt filter
+        ||geoedge.be^
+  occurrances: 1
+- url: https://lb.eu-1-id5-sync.com/lb/v1
+  query: null
+  filter: '||eu-1-id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:34 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||eu-1-id5-sync.com^
+  occurrances: 1
+- url: https://api-2-0.spot.im/v1.0.0/conversation/realtime/read
+  query: null
+  filter: '||spot.im/v1.0.0/conversation/realtime/read'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:34 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter
+        ||spot.im/v1.0.0/conversation/realtime/read
+  occurrances: 2
+- url: https://id5-sync.com/g/v2/1235.json
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:34 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||id5-sync.com^
+  occurrances: 1
+- url: https://pix.spot.im/api/v1/pixels
+  query: null
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:34 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: https://rumcdn.geoedge.be/191e27c7-e539-4da7-98e5-2d3c626338be/grumi.js
+  query: null
+  filter: '||geoedge.be^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:34 GMT
+  stack:
+    - fileName: about:blank
+      source: >-
+        requested from about:blank and matched with easyprivacy.txt filter
+        ||geoedge.be^
+  occurrances: 1
+- url: >-
+    https://gum.criteo.com/sid/json?origin=prebid&topUrl=https%3A%2F%2Fmashable.com%2F&domain=mashable.com&cw=1&lsw=1&us_privacy=1---&gdprString=CQWcqAAQWcqAAAcABBENB4FgAAAAAEPgACiQAAAW8ABMNCogjLIgRCJQMIIEACgrCACgQBAAAkDRAQAmDApyBgAusJkAIAUAAwQAgABBgACAAASABCIAKACAQAAQCBQABgAQBAQAMDAAGACxEAgABAdAxTAggECwASMyqDTAlAASCAlsqEEgGBBXCEIs8AggREwUAAAIABQEAADwWAhJICViQQBcQTQAAEAAAUQIECKRswBBQGaLQXgyfRkaYBg-YJklMgyAJgjIyTYhN-Ew8chRCghyE2AA.YAAACHwAAAAA&gdpr=1
+  query:
+    origin: prebid
+    topUrl: https://mashable.com/
+    domain: mashable.com
+    cw: 1
+    lsw: 1
+    us_privacy: 1---
+    gdprString: >-
+      CQWcqAAQWcqAAAcABBENB4FgAAAAAEPgACiQAAAW8ABMNCogjLIgRCJQMIIEACgrCACgQBAAAkDRAQAmDApyBgAusJkAIAUAAwQAgABBgACAAASABCIAKACAQAAQCBQABgAQBAQAMDAAGACxEAgABAdAxTAggECwASMyqDTAlAASCAlsqEEgGBBXCEIs8AggREwUAAAIABQEAADwWAhJICViQQBcQTQAAEAAAUQIECKRswBBQGaLQXgyfRkaYBg-YJklMgyAJgjIyTYhN-Ew8chRCghyE2AA.YAAACHwAAAAA
+    gdpr: 1
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:34 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||criteo.com^$third-party
+  occurrances: 1
+- url: https://eventer-player.bqstreamer.com/tr
+  query: null
+  filter: '||bqstreamer.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:35 GMT
+  stack:
+    - source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||bqstreamer.com^
+  occurrances: 1
+- url: https://secure.cdn.fastclick.net/js/pubcid/latest/pubcid.min.js
+  query: null
+  filter: /pubcid.min.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:35 GMT
+  stack:
+    - fileName: about:blank
+      source: >-
+        requested from about:blank and matched with easyprivacy.txt filter
+        /pubcid.min.js
+  occurrances: 1
+- url: https://tags.crwdcntrl.net/lt/c/16576/sync.min.js
+  query: null
+  filter: '||crwdcntrl.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:35 GMT
+  stack:
+    - fileName: about:blank
+      source: >-
+        requested from about:blank and matched with easyprivacy.txt filter
+        ||crwdcntrl.net^
+  occurrances: 1
+- url: >-
+    https://cdn.hadronid.net/hadron.js?url=https%3A%2F%2Fmashable.com%2Fvideo%2Fstephen-colbert-doge-elon-musk-black-eye&ref=https%3A%2F%2Fmashable.com%2Fvideo%2Fstephen-colbert-doge-elon-musk-black-eye&_it=amazon&partner_id=471
+  query:
+    url: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+    ref: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+    _it: amazon
+    partner_id: 471
+  filter: '||hadronid.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:35 GMT
+  stack:
+    - fileName: about:blank
+      source: >-
+        requested from about:blank and matched with easyprivacy.txt filter
+        ||hadronid.net^$third-party
+  occurrances: 1
+- url: https://cdn.id5-sync.com/api/1.0/id5-api.js
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:35 GMT
+  stack:
+    - fileName: about:blank
+      source: >-
+        requested from about:blank and matched with easyprivacy.txt filter
+        ||id5-sync.com^
+  occurrances: 1
+- url: >-
+    https://grid-bidder.criteo.com/openrtb_2_5/pbjs/auction/request?profileId=207&av=37&wv=8.52.0&cb=8000981610&lsavail=1
+  query:
+    profileId: 207
+    av: 37
+    wv: 8.52.0
+    cb: 8000981610
+    lsavail: 1
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:37 GMT
+  stack:
+    - fileName: about:blank
+      source: >-
+        requested from about:blank and matched with easyprivacy.txt filter
+        ||criteo.com^$third-party
+  occurrances: 2
+- url: https://ap.lijit.com/rtb/bid?src=prebid_prebid_8.52.0
+  query:
+    src: prebid_prebid_8.52.0
+  filter: /ap.lijit.com/*
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:37 GMT
+  stack:
+    - fileName: about:blank
+      source: >-
+        requested from about:blank and matched with easyprivacy.txt filter
+        /ap.lijit.com/*
+  occurrances: 1
+- url: >-
+    https://trc-events.taboola.com/1011908/log/3/unip?en=pre_d_eng_tb&tos=4557&scd=0&ssd=1&est=1755688892862&ver=36&isls=true&src=i&invt=4500&msa=5609&rv=1&tim=1755688897420&vi=1755688892852&ri=39a3bcddf7870d18eb502556b4aa3f2b&ref=null&cv=20250817-11-RELEASE&item-url=https%3A%2F%2Fmashable.com%2Fvideo%2Fstephen-colbert-doge-elon-musk-black-eye&ccpaPs=1---&it=JS_PIXEL
+  query:
+    en: pre_d_eng_tb
+    tos: 4557
+    scd: 0
+    ssd: 1
+    est: 1755688892862
+    ver: 36
+    isls: true
+    src: i
+    invt: 4500
+    msa: 5609
+    rv: 1
+    tim: 1755688897420
+    vi: 1755688892852
+    ri: 39a3bcddf7870d18eb502556b4aa3f2b
+    ref: null
+    cv: 20250817-11-RELEASE
+    item-url: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+    ccpaPs: 1---
+    it: JS_PIXEL
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:37 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://tag.bounceexchange.com/3441/i.js
+  query: null
+  filter: '||bounceexchange.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:39 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||bounceexchange.com^
+  occurrances: 1
+- url: https://c.evidon.com/pub/icong1.png
+  query: null
+  filter: '||evidon.com/pub/'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:39 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||evidon.com/pub/
+  occurrances: 1
+- url: >-
+    https://assets.bounceexchange.com/assets/smart-tag/versioned/runtime_c81e76ee00d795b1eebf8d27949f8dc5.br.js
+  query: null
+  filter: '||bounceexchange.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:40 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||bounceexchange.com^
+  occurrances: 1
+- url: >-
+    https://assets.bounceexchange.com/assets/smart-tag/versioned/main-v2_cd42c22817422807ea45ea253b56a1a3.br.js
+  query: null
+  filter: '||bounceexchange.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:40 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||bounceexchange.com^
+  occurrances: 1
+- url: >-
+    https://assets.bounceexchange.com/assets/smart-tag/versioned/cjs_min_c84323e2726f3e99b307ab7740c6434b.js
+  query: null
+  filter: '||bounceexchange.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:40 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter ||bounceexchange.com^
+  occurrances: 1
+- url: https://data.client.openweb.bid/ow-benchmark
+  query: null
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:21:40 GMT
+  stack:
+    - fileName: https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye
+      source: >-
+        requested from
+        https://mashable.com/video/stephen-colbert-doge-elon-musk-black-eye and
+        matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1

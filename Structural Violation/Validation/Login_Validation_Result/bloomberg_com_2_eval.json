@@ -1,0 +1,132 @@
+{
+  "url": "https://www.bloomberg.com/news/videos/2025-07-30/executive-education-boosts-harvard-s-revenue-video",
+  "site_name": "bloomberg_com_2",
+  "analysis_timestamp": "2025-08-20T15:14:14.623103",
+  "tracking_domains": {
+    "detected_domains": 10,
+    "wec_domains": 2,
+    "overlap": 1,
+    "detected_unique": 9,
+    "wec_unique": 1,
+    "overlap_rate": 9.090909090909092,
+    "detected_overlap": 10.0,
+    "wec_overlap": 50.0,
+    "coverage_score": 90.0,
+    "missing_rate": 50.0,
+    "overlap_domains": [
+      "www.googletagmanager.com"
+    ],
+    "detected_unique_domains": [
+      "s0.2mdn.net",
+      "pagead2.googlesyndication.com",
+      "api.rlcdn.com",
+      "securepubads.g.doubleclick.net",
+      "imasdk.googleapis.com",
+      "id.sv.rkdms.com",
+      "infinity-c15.youboranqs01.com",
+      "js-sec.indexww.com",
+      "a-fds.youborafds01.com"
+    ],
+    "wec_unique_domains": [
+      "region1.google-analytics.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 3,
+    "wec_cookies": 10,
+    "overlap": 0,
+    "detected_unique": 3,
+    "wec_unique": 10,
+    "overlap_rate": 0.0,
+    "detected_overlap": 0.0,
+    "wec_overlap": 0.0,
+    "coverage_score": 100.0,
+    "missing_rate": 100.0,
+    "overlap_cookies": [],
+    "detected_unique_cookies": [
+      "consentUUID",
+      "geo_info",
+      "_sp_krux"
+    ],
+    "wec_unique_cookies": [
+      "_pxvid",
+      "session_key",
+      "_session_id_backup",
+      "agent_id",
+      "_pxde",
+      "session_id",
+      "_pxhd",
+      "_pxttld",
+      "pxcts",
+      "_px2"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 23,
+    "wec_storage": 3,
+    "overlap": 0,
+    "detected_unique": 23,
+    "wec_unique": 3,
+    "overlap_rate": 0.0,
+    "detected_overlap": 0.0,
+    "wec_overlap": 0.0,
+    "coverage_score": 100.0,
+    "missing_rate": 100.0,
+    "overlap_storage": [],
+    "detected_unique_storage": [
+      "youbora.session",
+      "coordinatorServiceData-expiration",
+      "abbaPlatformFeed-frontend-expiration",
+      "daysDelinquent",
+      "youbora.data",
+      "abbaExperiments",
+      "youbora.dataTime",
+      "_sp_non_keyed_local_state",
+      "youbora.youboraDeviceUUID",
+      "_sp_local_state",
+      "coordinatorServiceData",
+      "abbaTargets",
+      "isDelinquent",
+      "youbora.sessionExpire",
+      "_sp_user_consent_31489",
+      "lastKnownUserInfo",
+      "test",
+      "IXWRAPPERLiveRampIp",
+      "youboraOffline.views",
+      "IXWRAPPERMerkleIp",
+      "abbaPlatformFeed-frontend",
+      "youbora.test",
+      "youbora.accCode"
+    ],
+    "wec_unique_storage": [
+      "PX8FCGYgk4_px_fp",
+      "PX8FCGYgk4_px-ff",
+      "PX8FCGYgk4_px_hvd"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 71,
+      "earliest_timestamp": 1755532691401,
+      "latest_timestamp": 1755532693951
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 10.0,
+    "tracking_coverage": 90.0,
+    "tracking_missing": 50.0,
+    "cookie_overlap": 0.0,
+    "cookie_coverage": 100.0,
+    "cookie_missing": 100.0,
+    "storage_overlap": 0.0,
+    "storage_coverage": 100.0,
+    "storage_missing": 100.0,
+    "total_overlap_rate": 10.0,
+    "total_coverage_rate": 96.66666666666667,
+    "total_missing_rate": 83.33333333333333
+  }
+}

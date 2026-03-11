@@ -1,0 +1,225 @@
+- name: _fbp
+  domain: org
+  path: /
+  value: fb.0.1755688759736.75766856017062287
+  expires: 2025-11-18T11:19:19.000Z
+  log:
+    stack:
+      - columnNumber: 1031
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: v
+        source: '    at v (https://connect.facebook.net/en_US/fbevents.js:294:1031)'
+      - columnNumber: 1582
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: x
+        source: '    at x (https://connect.facebook.net/en_US/fbevents.js:294:1582)'
+    type: Cookie.JS
+    location: >-
+      https://citylimits.org/watch-how-should-nycha-fund-repairs-a-city-limits-conversation/
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: test_cookie
+  domain: doubleclick.net
+  path: /
+  value: CheckForPermission
+  expires: 2025-08-20T11:34:17.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://securepubads.g.doubleclick.net/pagead/ppub_config?ippd=citylimits.org
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://securepubads.g.doubleclick.net/pagead/ppub_config?ippd=citylimits.org
+    type: Cookie.HTTP
+    location: >-
+      https://citylimits.org/watch-how-should-nycha-fund-repairs-a-city-limits-conversation/
+  expiresDays: 0.01
+  session: false
+  firstPartyStorage: false
+- name: TESTCOOKIESENABLED
+  domain: citylimits.org
+  path: /watch-how-should-nycha-fund-repairs-a-city-limits-conversation
+  value: '1'
+  expires: 2025-08-20T11:20:19.000Z
+  log:
+    stack:
+      - columnNumber: 292869
+        lineNumber: 19
+        fileName: >-
+          https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508140101/pubads_impl.js
+        functionName: _.t.set
+        source: '    at _.t.set (https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508140101/pubads_impl.js:19:292869)'
+      - columnNumber: 42451
+        lineNumber: 19
+        fileName: >-
+          https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508140101/pubads_impl.js
+        functionName: uj
+        source: '    at uj (https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508140101/pubads_impl.js:19:42451)'
+    type: Cookie.JS
+    location: >-
+      https://citylimits.org/watch-how-should-nycha-fund-repairs-a-city-limits-conversation/
+  expiresDays: 0
+  session: false
+  firstPartyStorage: true
+- name: _ga_JDM9R8XH2D
+  value: GS2.1.s1755688759$o1$g0$t1755688759$j60$l0$h778606714
+  domain: citylimits.org
+  path: /
+  expires: 1790248759.704226
+  size: 67
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:19:19.704Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 514
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-JDM9R8XH2D
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-JDM9R8XH2D:514:273)'
+      - columnNumber: 239
+        lineNumber: 516
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-JDM9R8XH2D
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-JDM9R8XH2D:516:239)'
+    type: Cookie.JS
+    location: >-
+      https://citylimits.org/watch-how-should-nycha-fund-repairs-a-city-limits-conversation/
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.305551821.1755688760
+  domain: citylimits.org
+  path: /
+  expires: 1790248759.657415
+  size: 29
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T11:19:19.657Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 514
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-JDM9R8XH2D
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-JDM9R8XH2D:514:273)'
+      - columnNumber: 239
+        lineNumber: 516
+        fileName: https://www.googletagmanager.com/gtag/js?id=G-JDM9R8XH2D
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-JDM9R8XH2D:516:239)'
+    type: Cookie.JS
+    location: >-
+      https://citylimits.org/watch-how-should-nycha-fund-repairs-a-city-limits-conversation/
+  firstPartyStorage: false
+- name: __eoi
+  value: >-
+    ID=ce816134e76ffb7e:T=1755688758:RT=1755688758:S=AA-AfjZcNgRVZ0WufkgXsI_e948Y
+  domain: citylimits.org
+  path: /
+  expires: 1771240758
+  size: 82
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T11:19:18.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 292869
+        lineNumber: 19
+        fileName: >-
+          https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508140101/pubads_impl.js
+        functionName: _.t.set
+        source: '    at _.t.set (https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508140101/pubads_impl.js:19:292869)'
+      - columnNumber: 42896
+        lineNumber: 19
+        fileName: >-
+          https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508140101/pubads_impl.js
+        functionName: xj
+        source: '    at xj (https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508140101/pubads_impl.js:19:42896)'
+    type: Cookie.JS
+    location: >-
+      https://citylimits.org/watch-how-should-nycha-fund-repairs-a-city-limits-conversation/
+  firstPartyStorage: false
+- name: _fbp
+  value: fb.1.1755688759736.75766856017062287
+  domain: citylimits.org
+  path: /
+  expires: 1763464759
+  size: 40
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T11:19:19.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 1031
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: v
+        source: '    at v (https://connect.facebook.net/en_US/fbevents.js:294:1031)'
+      - columnNumber: 1582
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: x
+        source: '    at x (https://connect.facebook.net/en_US/fbevents.js:294:1582)'
+    type: Cookie.JS
+    location: >-
+      https://citylimits.org/watch-how-should-nycha-fund-repairs-a-city-limits-conversation/
+  firstPartyStorage: false
+- name: trx_addons_is_retina
+  value: '0'
+  domain: citylimits.org
+  path: /
+  expires: -1
+  size: 21
+  httpOnly: false
+  secure: false
+  session: true
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 1662
+        lineNumber: 3
+        fileName: https://citylimits.org/wp-content/plugins/trx_addons/js/__scripts.js
+        functionName: window.trx_addons_set_cookie
+        source: '    at window.trx_addons_set_cookie (https://citylimits.org/wp-content/plugins/trx_addons/js/__scripts.js:3:1662)'
+      - columnNumber: 83985
+        lineNumber: 3
+        fileName: https://citylimits.org/wp-content/plugins/trx_addons/js/__scripts.js
+        functionName: trx_addons_init_actions
+        source: '    at trx_addons_init_actions (https://citylimits.org/wp-content/plugins/trx_addons/js/__scripts.js:3:83985)'
+    type: Cookie.JS
+    location: >-
+      https://citylimits.org/watch-how-should-nycha-fund-repairs-a-city-limits-conversation/
+  firstPartyStorage: false

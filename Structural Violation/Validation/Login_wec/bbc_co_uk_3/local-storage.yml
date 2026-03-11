@@ -1,0 +1,96 @@
+https://www.bbc.co.uk:
+  DotmetricsSiteData:
+    value:
+      DM_SitIdT1383: 1755699219438
+      DM_SitId1383SecIdT11831: 1755699219438
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 11550
+          lineNumber: 1
+          fileName: https://uk-script.dotmetrics.net/Scripts/script.js?v=345
+          functionName: v
+          source: '    at v (https://uk-script.dotmetrics.net/Scripts/script.js?v=345:1:11550)'
+        - columnNumber: 51506
+          lineNumber: 1
+          fileName: https://uk-script.dotmetrics.net/Scripts/script.js?v=345
+          functionName: Object.createStartData
+          source: '    at Object.createStartData (https://uk-script.dotmetrics.net/Scripts/script.js?v=345:1:51506)'
+      type: Storage.LocalStorage
+      location: https://www.bbc.co.uk/programmes/p0cwcfb8
+  DotMetrics.DomainCookie:
+    value:
+      dc: 4f035689-3eaa-40a6-aa93-eb897216a0d9
+      ts: 1755699219124
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 38
+          lineNumber: 242
+          fileName: >-
+            https://uk-script.dotmetrics.net/door.js?d=www.bbc.co.uk&t=programmesps
+          functionName: updateDomainCookie
+          source: '    at updateDomainCookie (https://uk-script.dotmetrics.net/door.js?d=www.bbc.co.uk&t=programmesps:242:38)'
+        - columnNumber: 9
+          lineNumber: 224
+          fileName: >-
+            https://uk-script.dotmetrics.net/door.js?d=www.bbc.co.uk&t=programmesps
+          functionName: getDomainCookie
+          source: '    at getDomainCookie (https://uk-script.dotmetrics.net/door.js?d=www.bbc.co.uk&t=programmesps:224:9)'
+      type: Storage.LocalStorage
+      location: https://www.bbc.co.uk/programmes/p0cwcfb8
+https://emp.bbc.co.uk:
+  smphtml5_vbr:
+    value: 2812000
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 16171
+          lineNumber: 67
+          fileName: https://emp.bbc.co.uk/emp/SMPj/2.59.1/iframe.html
+          functionName: P
+          source: '    at P (https://emp.bbc.co.uk/emp/SMPj/2.59.1/iframe.html:67:16171)'
+        - columnNumber: 19817
+          lineNumber: 67
+          fileName: https://emp.bbc.co.uk/emp/SMPj/2.59.1/iframe.html
+          source: '    at https://emp.bbc.co.uk/emp/SMPj/2.59.1/iframe.html:67:19817'
+      type: Storage.LocalStorage
+      location: https://www.bbc.co.uk
+  dashjs_audio_settings:
+    value:
+      settings:
+        lang: en
+        audioChannelConfiguration: '2'
+        role: main
+      timestamp: 1755699000000
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 607814
+          lineNumber: 2
+          fileName: https://emp.bbci.co.uk/emp/dashjs/3.2.0-13/dash.all.min.js
+          functionName: Object.setSavedMediaSettings
+          source: '    at Object.setSavedMediaSettings (https://emp.bbci.co.uk/emp/dashjs/3.2.0-13/dash.all.min.js:2:607814)'
+        - columnNumber: 372764
+          lineNumber: 2
+          fileName: https://emp.bbci.co.uk/emp/dashjs/3.2.0-13/dash.all.min.js
+          functionName: c
+          source: '    at c (https://emp.bbci.co.uk/emp/dashjs/3.2.0-13/dash.all.min.js:2:372764)'
+      type: Storage.LocalStorage
+      location: https://www.bbc.co.uk
+  smphtml5_abr:
+    value: 96000
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 16119
+          lineNumber: 67
+          fileName: https://emp.bbc.co.uk/emp/SMPj/2.59.1/iframe.html
+          functionName: P
+          source: '    at P (https://emp.bbc.co.uk/emp/SMPj/2.59.1/iframe.html:67:16119)'
+        - columnNumber: 19817
+          lineNumber: 67
+          fileName: https://emp.bbc.co.uk/emp/SMPj/2.59.1/iframe.html
+          source: '    at https://emp.bbc.co.uk/emp/SMPj/2.59.1/iframe.html:67:19817'
+      type: Storage.LocalStorage
+      location: https://www.bbc.co.uk

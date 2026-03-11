@@ -1,0 +1,218 @@
+- name: dd_cookie_test_6b8e8604-94c3-47ec-a5bd-a303daadcc29
+  domain: edx.org
+  path: /
+  value: test
+  expires: 2025-08-20T14:47:22.000Z
+  log:
+    stack:
+      - columnNumber: 962122
+        lineNumber: 2
+        fileName: https://learning.edx.org/651.9bd468fa4a481ed7b7c0.js
+        functionName: l
+        source: '    at l (https://learning.edx.org/651.9bd468fa4a481ed7b7c0.js:2:962122)'
+      - columnNumber: 962494
+        lineNumber: 2
+        fileName: https://learning.edx.org/651.9bd468fa4a481ed7b7c0.js
+        functionName: p
+        source: '    at p (https://learning.edx.org/651.9bd468fa4a481ed7b7c0.js:2:962494)'
+    type: Cookie.JS
+    location: >-
+      https://learning.edx.org/course/course-v1:IBM+AI0101EN+1T2025/block-v1:IBM+AI0101EN+1T2025+type@sequential+block@get_started/block-v1:IBM+AI0101EN+1T2025+type@vertical+block@lets_do_it
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: dd_cookie_test_f7000095-72d9-4aee-bdb3-8b40e4458a7b
+  domain: edx.org
+  path: /
+  value: test
+  expires: 2025-08-20T14:47:22.000Z
+  log:
+    stack:
+      - columnNumber: 962122
+        lineNumber: 2
+        fileName: https://learning.edx.org/651.9bd468fa4a481ed7b7c0.js
+        functionName: l
+        source: '    at l (https://learning.edx.org/651.9bd468fa4a481ed7b7c0.js:2:962122)'
+      - columnNumber: 962494
+        lineNumber: 2
+        fileName: https://learning.edx.org/651.9bd468fa4a481ed7b7c0.js
+        functionName: p
+        source: '    at p (https://learning.edx.org/651.9bd468fa4a481ed7b7c0.js:2:962494)'
+    type: Cookie.JS
+    location: >-
+      https://learning.edx.org/course/course-v1:IBM+AI0101EN+1T2025/block-v1:IBM+AI0101EN+1T2025+type@sequential+block@get_started/block-v1:IBM+AI0101EN+1T2025+type@vertical+block@lets_do_it
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: dd_site_test_f9d8494b-7b6f-49c9-a0bc-896ec726e379
+  domain: edx.org
+  path: /
+  value: test
+  expires: 2025-08-20T14:46:23.000Z
+  log:
+    stack:
+      - columnNumber: 962122
+        lineNumber: 2
+        fileName: https://learning.edx.org/651.9bd468fa4a481ed7b7c0.js
+        functionName: l
+        source: '    at l (https://learning.edx.org/651.9bd468fa4a481ed7b7c0.js:2:962122)'
+      - columnNumber: 962746
+        lineNumber: 2
+        fileName: https://learning.edx.org/651.9bd468fa4a481ed7b7c0.js
+        functionName: b
+        source: '    at b (https://learning.edx.org/651.9bd468fa4a481ed7b7c0.js:2:962746)'
+    type: Cookie.JS
+    location: >-
+      https://learning.edx.org/course/course-v1:IBM+AI0101EN+1T2025/block-v1:IBM+AI0101EN+1T2025+type@sequential+block@get_started/block-v1:IBM+AI0101EN+1T2025+type@vertical+block@lets_do_it
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: OptanonConsent
+  value: >-
+    isGpcEnabled=0&datestamp=Wed+Aug+20+2025+15%3A46%3A20+GMT%2B0100+(British+Summer+Time)&version=202407.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=80a1239c-db55-4695-9518-e706470c647c&interactionCount=0&isAnonUser=1&landingPath=https%3A%2F%2Flearning.edx.org%2Fcourse%2Fcourse-v1%3AIBM+AI0101EN+1T2025%2Fblock-v1%3AIBM+AI0101EN+1T2025+type%40sequential+block%40get_started%2Fblock-v1%3AIBM+AI0101EN+1T2025+type%40vertical+block%40lets_do_it&groups=C0001%3A1%2CC0003%3A0%2CC0002%3A0%2CBG55%3A0%2CC0004%3A0
+  domain: edx.org
+  path: /
+  expires: 1787237180
+  size: 529
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:46:20.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 22264
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202407.2.0/otBannerSdk.js
+        functionName: Ot.setCookie
+        source: '    at Ot.setCookie (https://cdn.cookielaw.org/scripttemplates/202407.2.0/otBannerSdk.js:7:22264)'
+      - columnNumber: 20560
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202407.2.0/otBannerSdk.js
+        functionName: Ot.writeCookieParam
+        source: '    at Ot.writeCookieParam (https://cdn.cookielaw.org/scripttemplates/202407.2.0/otBannerSdk.js:7:20560)'
+    type: Cookie.JS
+    location: >-
+      https://learning.edx.org/course/course-v1:IBM+AI0101EN+1T2025/block-v1:IBM+AI0101EN+1T2025+type@sequential+block@get_started/block-v1:IBM+AI0101EN+1T2025+type@vertical+block@lets_do_it
+  firstPartyStorage: false
+- name: lms_sessionid
+  value: >-
+    1|rvymi4o20kw6kmg8h3lielggf6gqak9w|IIGpw5KjjL42|IjZjNTJkNjg0ZmJmMjMxMDVkMzM0YzNhZTI4NDQ3ZDNjN2M0OWY2MmE3MzFjZmRjMDFjMzI5OGZlZTAzYjEwYjAi:1uok50:4kP2xXPaSvsfd3T2LnmSpRVw-NASx0Y0Gt-azDav8mA
+  domain: courses.edx.org
+  path: /
+  expires: 1756910782.489352
+  size: 200
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-03T14:46:22.489Z
+  expiresDays: 14
+  log:
+    stack:
+      - fileName: https://courses.edx.org/login_refresh
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://courses.edx.org/login_refresh
+    type: Cookie.HTTP
+    location: >-
+      https://learning.edx.org/course/course-v1:IBM+AI0101EN+1T2025/block-v1:IBM+AI0101EN+1T2025+type@sequential+block@get_started/block-v1:IBM+AI0101EN+1T2025+type@vertical+block@lets_do_it
+  firstPartyStorage: false
+- name: _dd_s
+  value: >-
+    rum=0&expire=1755702082138&logs=1&id=007a9e2f-212b-430e-90e1-8d68c0e88c6a&created=1755701182137
+  domain: edx.org
+  path: /
+  expires: 1755702082
+  size: 100
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://edx.org
+    hasCrossSiteAncestor: false
+  expiresUTC: 2025-08-20T15:01:22.000Z
+  expiresDays: 0.01
+  log:
+    stack:
+      - columnNumber: 962122
+        lineNumber: 2
+        fileName: https://learning.edx.org/651.9bd468fa4a481ed7b7c0.js
+        functionName: l
+        source: '    at l (https://learning.edx.org/651.9bd468fa4a481ed7b7c0.js:2:962122)'
+      - columnNumber: 7257189
+        lineNumber: 2
+        fileName: https://learning.edx.org/651.9bd468fa4a481ed7b7c0.js
+        functionName: e.type.h.Q_.COOKIE.m.persistSession
+        source: '    at e.type.h.Q_.COOKIE.m.persistSession (https://learning.edx.org/651.9bd468fa4a481ed7b7c0.js:2:7257189)'
+    type: Cookie.JS
+    location: >-
+      https://learning.edx.org/course/course-v1:IBM+AI0101EN+1T2025/block-v1:IBM+AI0101EN+1T2025+type@sequential+block@get_started/block-v1:IBM+AI0101EN+1T2025+type@vertical+block@lets_do_it
+  firstPartyStorage: false
+- name: AWSELBCORS
+  value: >-
+    D1EF6B6510E347E5B895826CD53CF4FD55E0CFA9A92AE5DB628AA42965D3B1F6484B289FA88941CEDC750227FD9B228DC2C50D7037583EAE591F65FD084E6693F1009EDC31
+  domain: courses.edx.org
+  path: /
+  expires: 1755701302.489541
+  size: 148
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:48:22.489Z
+  expiresDays: 0
+  log:
+    stack:
+      - fileName: https://courses.edx.org/login_refresh
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://courses.edx.org/login_refresh
+    type: Cookie.HTTP
+    location: >-
+      https://learning.edx.org/course/course-v1:IBM+AI0101EN+1T2025/block-v1:IBM+AI0101EN+1T2025+type@sequential+block@get_started/block-v1:IBM+AI0101EN+1T2025+type@vertical+block@lets_do_it
+  firstPartyStorage: false
+- name: AWSELB
+  value: >-
+    D1EF6B6510E347E5B895826CD53CF4FD55E0CFA9A92AE5DB628AA42965D3B1F6484B289FA88941CEDC750227FD9B228DC2C50D7037583EAE591F65FD084E6693F1009EDC31
+  domain: courses.edx.org
+  path: /
+  expires: 1755701302.489501
+  size: 144
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:48:22.489Z
+  expiresDays: 0
+  log:
+    stack:
+      - fileName: https://courses.edx.org/login_refresh
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://courses.edx.org/login_refresh
+    type: Cookie.HTTP
+    location: >-
+      https://learning.edx.org/course/course-v1:IBM+AI0101EN+1T2025/block-v1:IBM+AI0101EN+1T2025+type@sequential+block@get_started/block-v1:IBM+AI0101EN+1T2025+type@vertical+block@lets_do_it
+  firstPartyStorage: false

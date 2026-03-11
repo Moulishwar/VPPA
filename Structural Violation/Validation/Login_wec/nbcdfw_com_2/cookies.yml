@@ -1,0 +1,886 @@
+- name: uid
+  domain: criteo.com
+  path: /
+  value: aab10880-fc9f-4936-a438-2f7c86541599
+  expires: 2026-09-14T15:06:03.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://gum.criteo.com/syncframe?origin=publishertag&topUrl=www.nbcdfw.com#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22nbcdfw.com%22,%22topUrl%22:%22www.nbcdfw.com%22,%22version%22:162,%22origin%22:%22publishertag%22,%22requestId%22:%220.5603483335500574%22}
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://gum.criteo.com/syncframe?origin=publishertag&topUrl=www.nbcdfw.com#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22nbcdfw.com%22,%22topUrl%22:%22www.nbcdfw.com%22,%22version%22:162,%22origin%22:%22publishertag%22,%22requestId%22:%220.5603483335500574%22}
+    type: Cookie.HTTP
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  expiresDays: 390
+  session: false
+  firstPartyStorage: false
+- name: _s
+  domain: app.link
+  path: /
+  value: NesxsOmxzIZOaQFFrPCJZvWa8HDH5qRf%2F%2FJ7bhrIedzsvB9QP6GflkLGqSpfKWwc
+  expires: 2026-08-20T15:06:04.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://app.link/_r?sdk=web2.86.4&branch_key=key_live_mo2K4FuAPNlslrbohvxwvckaBCaCYNeL&callback=branch_callback__0
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://app.link/_r?sdk=web2.86.4&branch_key=key_live_mo2K4FuAPNlslrbohvxwvckaBCaCYNeL&callback=branch_callback__0
+    type: Cookie.HTTP
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: demdex
+  domain: demdex.net
+  path: /
+  value: '62527914437165253330084893945257168683'
+  expires: 2026-02-16T15:06:03.000Z
+  log:
+    stack:
+      - fileName: https://nbcu.demdex.net/event?d_dil_ver=9.5&_ts=1755702367434
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://nbcu.demdex.net/event?d_dil_ver=9.5&_ts=1755702367434
+    type: Cookie.HTTP
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  expiresDays: 180
+  session: false
+  firstPartyStorage: false
+- name: cto_pub_test_tld
+  domain: nbcdfw.com
+  path: /
+  value: test
+  expires: 2025-08-20T16:06:05.000Z
+  log:
+    stack:
+      - columnNumber: 36090
+        lineNumber: 1
+        fileName: https://static.criteo.net/js/ld/publishertag.js
+        functionName: e.setCookieString
+        source: '    at e.setCookieString (https://static.criteo.net/js/ld/publishertag.js:1:36090)'
+      - columnNumber: 35462
+        lineNumber: 1
+        fileName: https://static.criteo.net/js/ld/publishertag.js
+        functionName: e.setCookie
+        source: '    at e.setCookie (https://static.criteo.net/js/ld/publishertag.js:1:35462)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  expiresDays: 0.04
+  session: false
+  firstPartyStorage: false
+- name: cto_writeable
+  domain: nbcdfw.com
+  path: /
+  value: '1'
+  expires: 2025-08-20T16:06:04.000Z
+  log:
+    stack:
+      - columnNumber: 36090
+        lineNumber: 1
+        fileName: https://static.criteo.net/js/ld/publishertag.js
+        functionName: e.setCookieString
+        source: '    at e.setCookieString (https://static.criteo.net/js/ld/publishertag.js:1:36090)'
+      - columnNumber: 35462
+        lineNumber: 1
+        fileName: https://static.criteo.net/js/ld/publishertag.js
+        functionName: e.setCookie
+        source: '    at e.setCookie (https://static.criteo.net/js/ld/publishertag.js:1:35462)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  expiresDays: 0.04
+  session: false
+  firstPartyStorage: false
+- name: _dp
+  domain: demdex.net
+  path: /
+  value: '1'
+  expires: 2025-08-20T15:07:04.000Z
+  log:
+    stack:
+      - columnNumber: 99
+        lineNumber: 6
+        fileName: https://nbcuni.demdex.net/dest5.html?d_nsid=0
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://nbcuni.demdex.net/dest5.html?d_nsid=0:6:99)'
+      - columnNumber: 147
+        lineNumber: 5
+        fileName: https://nbcuni.demdex.net/dest5.html?d_nsid=0
+        functionName: Object.canSetCookie
+        source: '    at Object.canSetCookie (https://nbcuni.demdex.net/dest5.html?d_nsid=0:5:147)'
+    type: Cookie.JS
+    location: https://www.nbcdfw.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: parsely_uuid
+  domain: nbcdfw.com
+  path: /
+  value: undefined
+  expires: 2025-08-20T15:06:02.000Z
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/nbcdfw.com/p.js?ver=3.20.6
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/nbcdfw.com/p.js?ver=3.20.6:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/nbcdfw.com/p.js?ver=3.20.6
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/nbcdfw.com/p.js?ver=3.20.6:7:28423)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: s_tslv
+  value: '1755702367427'
+  domain: nbcdfw.com
+  path: /
+  expires: 1790262367.428272
+  size: 19
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:06:07.428Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 26933
+        lineNumber: 8
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: e.cookieWrite
+        source: '    at e.cookieWrite (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:8:26933)'
+      - columnNumber: 14158
+        lineNumber: 3
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: AppMeasurement.t [as getTimeSinceLastVisit]
+        source: '    at AppMeasurement.t [as getTimeSinceLastVisit] (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:3:14158)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  firstPartyStorage: false
+- name: AMCV_A8AB776A5245B4220A490D44%40AdobeOrg
+  value: >-
+    -2121179033%7CMCIDTS%7C20321%7CMCMID%7C62403829248481917030104058959858277097%7CMCAAMLH-1756307164%7C6%7CMCAAMB-1756307164%7C6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y%7CMCOPTOUT-1755709564s%7CNONE%7CvVersion%7C5.3.0
+  domain: nbcdfw.com
+  path: /
+  expires: 1790262364.198884
+  size: 266
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:06:04.198Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 25321
+        lineNumber: 5
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: Object.set
+        source: '    at Object.set (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:5:25321)'
+      - columnNumber: 17640
+        lineNumber: 6
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: Ue.b.cookieWrite
+        source: '    at Ue.b.cookieWrite (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:6:17640)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  firstPartyStorage: false
+- name: _parsely_visitor
+  value: >-
+    {%22id%22:%22pid=6d93105c-b9b1-4bc1-a269-8f9522102a2f%22%2C%22session_count%22:1%2C%22last_session_ts%22:1755702363735}
+  domain: nbcdfw.com
+  path: /
+  expires: 1789866363
+  size: 135
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-20T01:06:03.000Z
+  expiresDays: 395.42
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/nbcdfw.com/p.js?ver=3.20.6
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/nbcdfw.com/p.js?ver=3.20.6:7:28147)'
+      - columnNumber: 28354
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/nbcdfw.com/p.js?ver=3.20.6
+        functionName: n.extendExpiry
+        source: '    at n.extendExpiry (https://cdn.parsely.com/keys/nbcdfw.com/p.js?ver=3.20.6:7:28354)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  firstPartyStorage: false
+- name: cto_bundle
+  value: >-
+    Sp1ZvV94TkF2b2RiSkJSJTJCNnBUZk8wcmEzU1VzWTg0M2RMVDZCWW1SVEo3S2wxVnVKSFNVem41WUMlMkZ1TGR1N1VPajAwNnBmZXcxZDJabUMxVlplJTJCbWJpVlU4REVLQTZ5YiUyQjVKVGFwdFppdTV3YmlzJTNE
+  domain: criteo.com
+  path: /
+  expires: 1789398365.764354
+  size: 174
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://nbcdfw.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-09-14T15:06:05.764Z
+  expiresDays: 390
+  log:
+    stack:
+      - fileName: >-
+          https://gum.criteo.com/sid/json?origin=publishertag&domain=nbcdfw.com&sn=ChromeSyncframe&so=0&topUrl=www.nbcdfw.com&topicsavail=1&fledgeavail=1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://gum.criteo.com/sid/json?origin=publishertag&domain=nbcdfw.com&sn=ChromeSyncframe&so=0&topUrl=www.nbcdfw.com&topicsavail=1&fledgeavail=1
+    type: Cookie.HTTP
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  firstPartyStorage: false
+- name: cto_bundle
+  value: >-
+    1wzVrV9wU0FPVU9LY2E0R0EzWWtiUGpuQmF2V3JLSUlzM21VN2JNZ1hWMWlSOHEwWW1HJTJGa01nakdTZjhMY3JaMFk3RjU2Z0RTOHZaNFBmYXFBTjQ3ZzNTQ3RXcFRLdXZiSGY5blZ3R1hvRHhMQnZtOCUyQkVuTjJhVkhBVWpidE5BWmZya00
+  domain: nbcdfw.com
+  path: /
+  expires: 1789398365
+  size: 193
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-14T15:06:05.000Z
+  expiresDays: 390
+  log:
+    stack:
+      - columnNumber: 36090
+        lineNumber: 1
+        fileName: https://static.criteo.net/js/ld/publishertag.js
+        functionName: e.setCookieString
+        source: '    at e.setCookieString (https://static.criteo.net/js/ld/publishertag.js:1:36090)'
+      - columnNumber: 35462
+        lineNumber: 1
+        fileName: https://static.criteo.net/js/ld/publishertag.js
+        functionName: e.setCookie
+        source: '    at e.setCookie (https://static.criteo.net/js/ld/publishertag.js:1:35462)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  firstPartyStorage: false
+- name: s_vnc365
+  value: 1787238364458%26vn%3D1
+  domain: nbcdfw.com
+  path: /
+  expires: 1787266799
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T22:59:59.000Z
+  expiresDays: 365.33
+  log:
+    stack:
+      - columnNumber: 26933
+        lineNumber: 8
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: e.cookieWrite
+        source: '    at e.cookieWrite (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:8:26933)'
+      - columnNumber: 21894
+        lineNumber: 3
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: AppMeasurement.t [as getVisitNum]
+        source: '    at AppMeasurement.t [as getVisitNum] (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:3:21894)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  firstPartyStorage: false
+- name: sailthru_content
+  value: 720906c1dd1c0e2e891c6578e773bf59
+  domain: www.nbcdfw.com
+  path: /
+  expires: 1787238364
+  size: 48
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:06:04.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 121945
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534
+        functionName: Object.create
+        source: '    at Object.create (https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534:2:121945)'
+      - columnNumber: 122939
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534
+        functionName: Object.updateSailthruContentCookie
+        source: '    at Object.updateSailthruContentCookie (https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534:2:122939)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  firstPartyStorage: false
+- name: sailthru_visitor
+  value: b154d5a3-d26a-4f0e-9804-37800eebc90f
+  domain: www.nbcdfw.com
+  path: /
+  expires: 1787238364
+  size: 52
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:06:04.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 121945
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534
+        functionName: Object.create
+        source: '    at Object.create (https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534:2:121945)'
+      - columnNumber: 170933
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534
+        functionName: sr
+        source: '    at sr (https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534:2:170933)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  firstPartyStorage: false
+- name: usprivacy
+  value: 1---
+  domain: www.nbcdfw.com
+  path: /
+  expires: 1787238364
+  size: 13
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:06:04.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 20
+        lineNumber: 144
+        fileName: https://cdn.cookielaw.org/opt-out/otCCPAiab.js
+        functionName: createCookie
+        source: '    at createCookie (https://cdn.cookielaw.org/opt-out/otCCPAiab.js:144:20)'
+      - columnNumber: 4
+        lineNumber: 203
+        fileName: https://cdn.cookielaw.org/opt-out/otCCPAiab.js
+        functionName: Object.createPrivacyCookie [as create]
+        source: '    at Object.createPrivacyCookie [as create] (https://cdn.cookielaw.org/opt-out/otCCPAiab.js:203:4)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  firstPartyStorage: false
+- name: OptanonConsent
+  value: >-
+    isGpcEnabled=0&datestamp=Wed+Aug+20+2025+16%3A06%3A04+GMT%2B0100+(British+Summer+Time)&version=202309.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=e9b6af92-3f99-4f7a-b8f9-bdecf8c59e7e&interactionCount=0&landingPath=https%3A%2F%2Fwww.nbcdfw.com%2Fvideo%2Fnews%2Fpolitics%2Flone-star-politics%2Ftexans-gear-up-for-a-political-brawl-over-redistricting%2F3894488%2F&groups=1%3A1%2C9%3A1%2C10%3A1%2C14%3A1%2C12%3A1%2C11%3A1%2C13%3A1%2COOF%3A1%2CUSP%3A1
+  domain: nbcdfw.com
+  path: /
+  expires: 1787238364
+  size: 472
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:06:04.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 21322
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js
+        functionName: Ht.setCookie
+        source: '    at Ht.setCookie (https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js:7:21322)'
+      - columnNumber: 19618
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js
+        functionName: Ht.writeCookieParam
+        source: '    at Ht.writeCookieParam (https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js:7:19618)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  firstPartyStorage: false
+- name: __eoi
+  value: >-
+    ID=005ff6f3a128843f:T=1755702364:RT=1755702364:S=AA-AfjbewiSiUKXHvyJjPDbi0Ih4
+  domain: nbcdfw.com
+  path: /
+  expires: 1771254364
+  size: 82
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T15:06:04.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 293301
+        lineNumber: 19
+        fileName: >-
+          https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508180101/pubads_impl.js?cb=31094145
+        functionName: _.t.set
+        source: '    at _.t.set (https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508180101/pubads_impl.js?cb=31094145:19:293301)'
+      - columnNumber: 43296
+        lineNumber: 19
+        fileName: >-
+          https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508180101/pubads_impl.js?cb=31094145
+        functionName: Bj
+        source: '    at Bj (https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508180101/pubads_impl.js?cb=31094145:19:43296)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  firstPartyStorage: false
+- name: aam_uuid
+  value: '62133200939549779960131131687161197298'
+  domain: nbcdfw.com
+  path: /
+  expires: 1764342367
+  size: 46
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-28T15:06:07.000Z
+  expiresDays: 100
+  log:
+    stack:
+      - columnNumber: 1667
+        lineNumber: 5
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:5:1667)'
+      - columnNumber: 30172
+        lineNumber: 4
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: defaultCallback
+        source: '    at defaultCallback (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:4:30172)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  firstPartyStorage: false
+- name: s_nr30
+  value: 1755702367424-New
+  domain: nbcdfw.com
+  path: /
+  expires: 1758294367
+  size: 23
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:06:07.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 26933
+        lineNumber: 8
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: e.cookieWrite
+        source: '    at e.cookieWrite (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:8:26933)'
+      - columnNumber: 1038
+        lineNumber: 3
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: AppMeasurement.t [as getNewRepeat]
+        source: '    at AppMeasurement.t [as getNewRepeat] (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:3:1038)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  firstPartyStorage: false
+- name: s_ivc
+  value: 'true'
+  domain: nbcdfw.com
+  path: /
+  expires: 1755704167
+  size: 9
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:36:07.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 26933
+        lineNumber: 8
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: e.cookieWrite
+        source: '    at e.cookieWrite (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:8:26933)'
+      - columnNumber: 21667
+        lineNumber: 3
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: AppMeasurement.t [as getVisitNum]
+        source: '    at AppMeasurement.t [as getVisitNum] (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:3:21667)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  firstPartyStorage: false
+- name: s_inv
+  value: '0'
+  domain: nbcdfw.com
+  path: /
+  expires: 1755704167
+  size: 6
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:36:07.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 26933
+        lineNumber: 8
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: e.cookieWrite
+        source: '    at e.cookieWrite (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:8:26933)'
+      - columnNumber: 14260
+        lineNumber: 3
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: AppMeasurement.t [as getTimeSinceLastVisit]
+        source: '    at AppMeasurement.t [as getTimeSinceLastVisit] (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:3:14260)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  firstPartyStorage: false
+- name: nbcu_prepagename
+  value: news%3Adetail%20content%20page
+  domain: nbcdfw.com
+  path: /
+  expires: 1755704167
+  size: 46
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:36:07.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 26933
+        lineNumber: 8
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: e.cookieWrite
+        source: '    at e.cookieWrite (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:8:26933)'
+      - columnNumber: 6273
+        lineNumber: 3
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: AppMeasurement.t [as getPreviousValue]
+        source: '    at AppMeasurement.t [as getPreviousValue] (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:3:6273)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  firstPartyStorage: false
+- name: sailthru_pageviews
+  value: '1'
+  domain: www.nbcdfw.com
+  path: /
+  expires: 1755704163
+  size: 19
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:36:03.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 121945
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534
+        functionName: Object.create
+        source: '    at Object.create (https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534:2:121945)'
+      - columnNumber: 123101
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534
+        functionName: Object.updatePageviewsCookie
+        source: '    at Object.updatePageviewsCookie (https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534:2:123101)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  firstPartyStorage: false
+- name: _parsely_session
+  value: >-
+    {%22sid%22:1%2C%22surl%22:%22https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/%22%2C%22sref%22:%22%22%2C%22sts%22:1755702363735%2C%22slts%22:0}
+  domain: nbcdfw.com
+  path: /
+  expires: 1755704163
+  size: 236
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:36:03.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/nbcdfw.com/p.js?ver=3.20.6
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/nbcdfw.com/p.js?ver=3.20.6:7:28147)'
+      - columnNumber: 28354
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/nbcdfw.com/p.js?ver=3.20.6
+        functionName: n.extendExpiry
+        source: '    at n.extendExpiry (https://cdn.parsely.com/keys/nbcdfw.com/p.js?ver=3.20.6:7:28354)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  firstPartyStorage: false
+- name: optout
+  domain: criteo.com
+  path: /
+  value: '0'
+  expires: 1970-01-01T00:00:00.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://gum.criteo.com/syncframe?origin=publishertag&topUrl=www.nbcdfw.com#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22nbcdfw.com%22,%22topUrl%22:%22www.nbcdfw.com%22,%22version%22:162,%22origin%22:%22publishertag%22,%22requestId%22:%220.5603483335500574%22}
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://gum.criteo.com/syncframe?origin=publishertag&topUrl=www.nbcdfw.com#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22nbcdfw.com%22,%22topUrl%22:%22www.nbcdfw.com%22,%22version%22:162,%22origin%22:%22publishertag%22,%22requestId%22:%220.5603483335500574%22}
+    type: Cookie.HTTP
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  expiresDays: -20320.63
+  session: false
+  firstPartyStorage: false
+- name: AMCVS_A8AB776A5245B4220A490D44%40AdobeOrg
+  value: '1'
+  domain: nbcdfw.com
+  path: /
+  expires: -1
+  size: 42
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 25321
+        lineNumber: 5
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: Object.set
+        source: '    at Object.set (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:5:25321)'
+      - columnNumber: 17640
+        lineNumber: 6
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: Ue.b.cookieWrite
+        source: '    at Ue.b.cookieWrite (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:6:17640)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  firstPartyStorage: false
+- name: s_cc
+  value: 'true'
+  domain: nbcdfw.com
+  path: /
+  expires: -1
+  size: 8
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 1678
+        lineNumber: 2
+        fileName: >-
+          https://assets.adobedtm.com/extensions/EPb56e12d7054b4acea984e91c910051cc/AppMeasurement.min.js
+        functionName: AppMeasurement.g.c_w.g.cookieWrite
+        source: '    at AppMeasurement.g.c_w.g.cookieWrite (https://assets.adobedtm.com/extensions/EPb56e12d7054b4acea984e91c910051cc/AppMeasurement.min.js:2:1678)'
+      - columnNumber: 12234
+        lineNumber: 2
+        fileName: >-
+          https://assets.adobedtm.com/extensions/EPb56e12d7054b4acea984e91c910051cc/AppMeasurement.min.js
+        functionName: AppMeasurement.g.Sb
+        source: '    at AppMeasurement.g.Sb (https://assets.adobedtm.com/extensions/EPb56e12d7054b4acea984e91c910051cc/AppMeasurement.min.js:2:12234)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  firstPartyStorage: false
+- name: s_plt
+  value: 3.03%2Cnews%3Adetail%20content%20page
+  domain: nbcdfw.com
+  path: /
+  expires: -1
+  size: 42
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 26933
+        lineNumber: 8
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: e.cookieWrite
+        source: '    at e.cookieWrite (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:8:26933)'
+      - columnNumber: 26121
+        lineNumber: 8
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: 'n'
+        source: '    at n (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:8:26121)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  firstPartyStorage: false
+- name: cookies.js_dtest
+  domain: nbcdfw.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 28147
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/nbcdfw.com/p.js?ver=3.20.6
+        functionName: n.set
+        source: '    at n.set (https://cdn.parsely.com/keys/nbcdfw.com/p.js?ver=3.20.6:7:28147)'
+      - columnNumber: 28423
+        lineNumber: 7
+        fileName: https://cdn.parsely.com/keys/nbcdfw.com/p.js?ver=3.20.6
+        functionName: n.expire
+        source: '    at n.expire (https://cdn.parsely.com/keys/nbcdfw.com/p.js?ver=3.20.6:7:28423)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  session: true
+  firstPartyStorage: false
+- name: test
+  domain: nbcdfw.com
+  path: /
+  value: cookie
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 25321
+        lineNumber: 5
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: Object.set
+        source: '    at Object.set (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:5:25321)'
+      - columnNumber: 25857
+        lineNumber: 5
+        fileName: >-
+          https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js
+        functionName: W
+        source: '    at W (https://assets.adobedtm.com/a2ef59fba8e9/3ba8c6b033ff/launch-6a742ce4ddf5.min.js:5:25857)'
+    type: Cookie.JS
+    location: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/texans-gear-up-for-a-political-brawl-over-redistricting/3894488/
+  session: true
+  firstPartyStorage: false

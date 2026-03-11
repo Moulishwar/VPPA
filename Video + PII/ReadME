@@ -1,0 +1,332 @@
+# Video + PII VPPA Detection Tool
+
+A comprehensive tool for detecting Video Privacy Protection Act (VPPA) violations through advanced browser fingerprinting, authentication state management, and multi-platform tracking detection.
+
+Usage: python vppa_detector.py  --target <target_url> --title <title_content> --login <login_url> (Optional) --video <video_url> (optional)
+
+
+## Overview
+
+This tool implements sophisticated VPPA violation detection by:
+
+1. **Authentication State Management**: Maintains login sessions for major platforms (Facebook, Google, etc.)
+2. **Advanced Fingerprinting**: Detects browser fingerprinting attempts and tracking mechanisms
+3. **Multi-Platform Detection**: Identifies tracking across Facebook, Google, Twitter, LinkedIn, and Amazon
+4. **Video-Specific Analysis**: Focuses on video content tracking and PII sharing
+
+## Features
+
+### Core Detection Capabilities
+
+- **Authentication State Persistence**: Saves and reuses login sessions for accurate tracking detection
+- **Facebook c_user Detection**: Essential for detecting Facebook tracking and VPPA violations
+- **Multi-Platform Login Support**: Facebook, Google, Twitter, LinkedIn, Amazon
+- **Advanced Fingerprinting Detection**: Identifies sophisticated tracking techniques
+- **Video Content Analysis**: Specific detection for video-related privacy violations
+- **PII Sharing Detection**: Identifies personally identifiable information sharing
+- **Real-time Monitoring**: Live detection of tracking attempts during browsing
+
+### Technical Features
+
+- **Browser State Management**: Persistent authentication across sessions
+- **Cookie Analysis**: Deep analysis of tracking cookies and identifiers
+- **Network Request Monitoring**: Captures all network traffic for analysis
+- **JavaScript Instrumentation**: Advanced browser fingerprinting detection
+- **False Positive Reduction**: Enhanced detection accuracy with reduced false positives
+
+## Installation
+
+### Prerequisites
+
+- Python 3.8 or higher
+- Firefox browser (for Playwright)
+- Valid accounts on target platforms (Facebook, Google, etc.)
+
+### Setup
+
+1. **Clone or download the project files**
+
+2. **Install Python dependencies**:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Install Playwright browsers**:
+   ```bash
+   playwright install firefox
+   ```
+
+4. **Set up authentication states**:
+   ```bash
+   # For Facebook login (required for c_user detection)
+   python scripts/login_setup.py
+   
+   # For multi-platform login (optional)
+   python scripts/setup_multi_login.py
+   ```
+
+## Usage
+
+### Step 1: Authentication Setup
+
+#### Facebook Login (Required for c_user detection)
+
+```bash
+python scripts/login_setup.py
+```
+
+This script will:
+- Open a browser window for manual Facebook login
+- Verify successful login and c_user cookie presence
+- Save authentication state to `auth_states/facebook_auth.json`
+- Enable Facebook tracking detection in VPPA analysis
+
+#### Multi-Platform Login (Optional)
+
+```bash
+python scripts/setup_multi_login.py
+```
+
+This script supports login to:
+- Facebook (for c_user detection)
+- Google (for tracking analysis)
+- Twitter/X (for social media tracking)
+- LinkedIn (for professional network tracking)
+- Amazon (for e-commerce tracking)
+
+### Step 2: VPPA Detection
+
+#### Single URL Analysis
+
+```bash
+python vppa_detector.py --url "https://example.com" --auth-state auth_states/facebook_auth.json
+```
+
+#### Batch URL Analysis
+
+```bash
+python vppa_detector.py --batch urls.txt --auth-state auth_states/facebook_auth.json --output results/
+```
+
+### Command Line Options
+
+- `--url`: Single URL to analyze
+- `--batch`: Text file containing URLs (one per line)
+- `--auth-state`: Path to authentication state file
+- `--output`: Output directory for results
+- `--headless`: Run in headless mode (default: False for better detection)
+- `--timeout`: Page load timeout in seconds (default: 30)
+
+## Authentication State Management
+
+### Why Authentication States?
+
+VPPA violations often occur when users are logged into social media platforms. The c_user cookie from Facebook, for example, is essential for detecting:
+
+- Facebook Pixel tracking
+- Cross-site tracking
+- Video content sharing
+- PII transmission to third parties
+
+### Authentication State Files
+
+- **`auth_states/facebook_auth.json`**: Facebook login state with c_user cookie
+- **`auth_states/multi_site_auth.json`**: Multi-platform authentication state
+
+### State Verification
+
+```bash
+# Verify existing authentication state
+python scripts/login_setup.py
+# The script will check for existing states and offer verification
+```
+
+## Output Structure
+
+### Detection Results
+
+```json
+{
+  "url": "https://example.com",
+  "timestamp": "2024-01-15T10:30:00Z",
+  "authentication_state": "facebook_auth.json",
+  "vppa_violations": {
+    "facebook_tracking": {
+      "detected": true,
+      "c_user_cookie": "100012345678901",
+      "pixel_requests": 3,
+      "video_data_shared": true,
+      "evidence": ["Facebook Pixel detected", "Video content tracking identified"]
+    },
+    "google_tracking": {
+      "detected": false,
+      "analytics_requests": 0
+    },
+    "cross_site_tracking": {
+      "detected": true,
+      "tracking_domains": ["facebook.com", "google-analytics.com"],
+      "pii_shared": true
+    }
+  },
+  "fingerprinting_detection": {
+    "canvas_fingerprinting": false,
+    "audio_fingerprinting": false,
+    "webgl_fingerprinting": false,
+    "font_fingerprinting": true
+  },
+  "video_content_analysis": {
+    "video_elements": 2,
+    "video_tracking": true,
+    "viewing_data_collected": true,
+    "vppa_compliance": "violation"
+  },
+  "recommendations": [
+    "Implement proper consent mechanisms for video tracking",
+    "Remove Facebook Pixel from video pages",
+    "Add VPPA compliance notices"
+  ]
+}
+```
+
+## Technical Architecture
+
+### File Structure
+
+```
+Video + PII/
+├── vppa_detector.py              # Main VPPA detection tool
+├── scripts/
+│   ├── login_setup.py            # Facebook login setup
+│   └── setup_multi_login.py      # Multi-platform login setup
+├── instrument/
+│   └── Fingerprint.js            # Browser fingerprinting detection
+├── auth_states/                  # Authentication state files
+│   ├── facebook_auth.json
+│   └── multi_site_auth.json
+├── Known_Trackers/              # Tracker domain lists
+├── Results/                     # Detection results
+└── src/                         # Source code modules
+```
+
+### Detection Methods
+
+1. **Authentication-Based Detection**: Uses saved login states for accurate tracking detection
+2. **Cookie Analysis**: Deep analysis of tracking cookies (c_user, _ga, etc.)
+3. **Network Monitoring**: Captures all HTTP requests for tracking analysis
+4. **JavaScript Instrumentation**: Detects browser fingerprinting attempts
+5. **Video Content Analysis**: Specific detection for video-related privacy violations
+
+### Browser Fingerprinting Detection
+
+The `instrument/Fingerprint.js` file provides:
+
+- **Canvas Fingerprinting**: Detects canvas-based tracking
+- **Audio Fingerprinting**: Identifies audio context tracking
+- **WebGL Fingerprinting**: Detects WebGL-based tracking
+- **Font Fingerprinting**: Identifies font enumeration tracking
+- **False Positive Reduction**: Enhanced accuracy with reduced false positives
+
+## VPPA Compliance Analysis
+
+### Key Detection Areas
+
+1. **Video Content Tracking**: Detects tracking of video viewing behavior
+2. **PII Sharing**: Identifies sharing of personally identifiable information
+3. **Cross-Site Tracking**: Detects tracking across multiple domains
+4. **Consent Violations**: Identifies tracking without proper consent
+5. **Data Retention**: Analyzes data retention practices
+
+### Legal Framework
+
+The tool analyzes compliance with:
+- **VPPA 18 U.S.C. § 2710**: Video Privacy Protection Act
+- **Consent Requirements**: Explicit consent for video data disclosure
+- **Data Retention Limits**: 24-month maximum consent period
+- **Withdrawal Mechanisms**: User ability to withdraw consent
+
+## Troubleshooting
+
+### Common Issues
+
+1. **Authentication State Not Found**
+   ```bash
+   # Re-run login setup
+   python scripts/login_setup.py
+   ```
+
+2. **c_user Cookie Missing**
+   - Ensure successful Facebook login
+   - Check for 2FA or security prompts
+   - Verify login in browser manually
+
+3. **Detection Accuracy Issues**
+   - Use non-headless mode for better detection
+   - Increase timeout values for slow-loading sites
+   - Verify authentication state is current
+
+4. **Playwright Browser Issues**
+   ```bash
+   playwright install firefox
+   playwright install-deps
+   ```
+
+### Performance Tips
+
+- **Use SSD Storage**: Faster authentication state loading
+- **Limit Concurrent Sessions**: Avoid overwhelming target sites
+- **Regular State Updates**: Refresh authentication states periodically
+- **Monitor Rate Limits**: Respect website rate limiting
+
+## Security and Privacy
+
+### Data Handling
+
+- **Local Storage**: All data stored locally on your machine
+- **No External Transmission**: No data sent to external servers
+- **Secure Authentication**: Authentication states stored securely
+- **Privacy Compliance**: Tool respects website privacy policies
+
+### Ethical Usage
+
+- **Research Purposes**: Intended for academic research and compliance testing
+- **Rate Limiting**: Respects website rate limits and terms of service
+- **Consent**: Only test sites you have permission to analyze
+- **Documentation**: Maintain records of testing activities
+
+## Research Applications
+
+### Academic Research
+
+- **VPPA Compliance Studies**: Large-scale compliance analysis
+- **Tracking Mechanism Research**: Analysis of modern tracking techniques
+- **Privacy Policy Evaluation**: Assessment of privacy policy effectiveness
+- **Regulatory Impact Studies**: Analysis of regulatory compliance
+
+### Industry Applications
+
+- **Compliance Auditing**: Automated VPPA compliance assessment
+- **Privacy Impact Assessment**: Evaluation of privacy risks
+- **Policy Development**: Evidence-based policy recommendations
+- **Best Practice Development**: Industry compliance standards
+
+## Contributing
+
+To contribute to this project:
+1. Follow existing code style and patterns
+2. Add comprehensive tests for new features
+3. Update documentation for any changes
+4. Ensure compatibility with existing detection methods
+5. Validate detection accuracy through testing
+
+## License
+
+This project is intended for academic and research purposes. Please respect website terms of service and applicable privacy laws when using this tool.
+
+## Support
+
+For issues and questions:
+1. Check the troubleshooting section
+2. Verify authentication states are properly configured
+3. Ensure all dependencies are installed
+4. Review error logs for specific issues
+5. Check the project documentation for detailed guidance

@@ -1,0 +1,1028 @@
+- url: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534
+  query:
+    ver: 202534
+  filter: '||sail-horizon.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:07:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with fanboy-annoyance.txt filter
+        ||sail-horizon.com^$third-party
+  occurrances: 1
+- url: https://cdn.parsely.com/keys/nbcmiami.com/p.js?ver=3.20.6
+  query:
+    ver: 3.20.6
+  filter: '||parsely.com/keys/$script,third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter
+        ||parsely.com/keys/$script,third-party
+  occurrances: 1
+- url: https://stats.wp.com/e-202534.js
+  query: null
+  filter: '||stats.wp.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||stats.wp.com^
+  occurrances: 1
+- url: >-
+    https://api.sail-personalize.com/v1/personalize/simple?pageviews=1&isMobile=0
+  query:
+    pageviews: 1
+    isMobile: 0
+  filter: '?pageviews=$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ?pageviews=$third-party
+  occurrances: 2
+- url: https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location/dnsfeed
+  query: null
+  filter: '||onetrust.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:07:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with fanboy-annoyance.txt filter ||onetrust.com^$third-party
+  occurrances: 1
+- url: https://sb.scorecardresearch.com/beacon.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://cdn.taboola.com/libtrc/nbcots-network/loader.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://c2.taboola.com/nr/nbcots-wtvj/newsroom.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://sb.scorecardresearch.com/b?c1=2&c2=6035083&cs_it=b1&cv=4.13.0%2B2504041036&ns__t=1755702466729&ns_c=UTF-8&cs_cfg=1001110&cs_ucfr=&c7=https%3A%2F%2Fwww.nbcmiami.com%2Fvideo%2Fnews%2Fnational-international%2Fval-kilmer-dead-65-top-gun-tombstone-batman%2F3580960%2F&c8=Top%20Gun%20actor%20Val%20Kilmer%20dead%20at%2065%20%E2%80%93%20NBC%206%20South%20Florida&c9=
+  query:
+    c1: 2
+    c2: 6035083
+    cs_it: b1
+    cv: 4.13.0+2504041036
+    ns__t: 1755702466729
+    ns_c: UTF-8
+    cs_cfg: 1001110
+    cs_ucfr: ''
+    c7: >-
+      https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+    c8: Top Gun actor Val Kilmer dead at 65 – NBC 6 South Florida
+    c9: ''
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://cdn.branch.io/branch-latest.min.js
+  query: null
+  filter: '||branch.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||branch.io^$third-party
+  occurrances: 1
+- url: >-
+    https://dpm.demdex.net/id?d_visid_ver=5.3.0&d_fieldgroup=MC&d_rtbd=json&d_ver=2&d_orgid=A8AB776A5245B4220A490D44%40AdobeOrg&d_nsid=0&ts=1755702466872
+  query:
+    d_visid_ver: 5.3.0
+    d_fieldgroup: MC
+    d_rtbd: json
+    d_ver: 2
+    d_orgid: A8AB776A5245B4220A490D44@AdobeOrg
+    d_nsid: 0
+    ts: 1755702466872
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||demdex.net^
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/extensions/EPb56e12d7054b4acea984e91c910051cc/AppMeasurement.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/extensions/EPb56e12d7054b4acea984e91c910051cc/AppMeasurement_Module_ActivityMap.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js
+  query: null
+  filter: /otBannerSdk.js
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:07:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with fanboy-annoyance.txt filter /otBannerSdk.js
+  occurrances: 1
+- url: https://static.criteo.net/js/ld/publishertag.js
+  query: null
+  filter: '||criteo.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||criteo.net^$third-party
+  occurrances: 1
+- url: >-
+    https://id.sv.rkdms.com/identity/?vendor=idsv2&sv_cid=5274_04512&sv_pubid=NBCLOCAL&sv_domain=www.nbcmiami.com
+  query:
+    vendor: idsv2
+    sv_cid: '5274_04512'
+    sv_pubid: NBCLOCAL
+    sv_domain: www.nbcmiami.com
+  filter: '||rkdms.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||rkdms.com^
+  occurrances: 1
+- url: https://match.adsrvr.org/track/rid?ttd_pid=casale&fmt=json&p=185796
+  query:
+    ttd_pid: casale
+    fmt: json
+    p: 185796
+  filter: '||adsrvr.org^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||adsrvr.org^$third-party
+  occurrances: 1
+- url: >-
+    https://pixel.wp.com/g.gif?v=ext&blog=165596159&post=3580960&tz=-4&srv=www.nbcmiami.com&hp=vip&j=1%3A14.5&host=www.nbcmiami.com&ref=&fcp=608&rand=0.46811171133781004
+  query:
+    v: ext
+    blog: 165596159
+    post: 3580960
+    tz: -4
+    srv: www.nbcmiami.com
+    hp: vip
+    j: '1:14.5'
+    host: www.nbcmiami.com
+    ref: ''
+    fcp: 608
+    rand: 0.46811171133781004
+  filter: '||pixel.wp.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:46 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||pixel.wp.com^
+  occurrances: 1
+- url: https://nbcuni.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.nbcmiami.com
+  query:
+    d_nsid: 0
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:47 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||demdex.net^
+  occurrances: 1
+- url: https://pm-widget.taboola.com/nbcots-network/load.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:47 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://gum.criteo.com/sync?c=72&r=2&j=TRC.getRTUS&us_privacy=1---&gdpr=0&gdpr_consent=&gdpr_pd=
+  query:
+    c: 72
+    r: 2
+    j: TRC.getRTUS
+    us_privacy: 1---
+    gdpr: 0
+    gdpr_consent: ''
+    gdpr_pd: ''
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:47 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||criteo.com^$third-party
+  occurrances: 1
+- url: >-
+    https://beacon.taboola.com/?ab=trecs&pub=nbcots-wtvj&trecsImpl=before&start=0&end=0
+  query:
+    ab: trecs
+    pub: nbcots-wtvj
+    trecsImpl: before
+    start: 0
+    end: 0
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:47 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://jssdkcdns.mparticle.com/js/v2/us1-36d67c9e4d591d4bb1bc1fa6c82ffcb9/mparticle.js?env=0
+  query:
+    env: 0
+  filter: '||mparticle.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:47 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||mparticle.com^$third-party
+  occurrances: 1
+- url: >-
+    https://app.link/_r?sdk=web2.86.4&branch_key=key_live_hl1G1ttqMQewtG9drqHZ2cmnFCoKCG4Z&callback=branch_callback__0
+  query:
+    sdk: web2.86.4
+    branch_key: key_live_hl1G1ttqMQewtG9drqHZ2cmnFCoKCG4Z
+    callback: branch_callback__0
+  filter: '||app.link/_r?$script,third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:47 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter
+        ||app.link/_r?$script,third-party
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s54156252465639
+  query: null
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:47 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: https://nbcu.demdex.net/event?d_dil_ver=9.5&_ts=1755702467502
+  query:
+    d_dil_ver: 9.5
+    _ts: 1755702467502
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:47 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||demdex.net^
+  occurrances: 7
+- url: https://pm-widget.taboola.com/nbcots-network/pmk-20220605.44.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:47 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://api2.branch.io/v1/open
+  query: null
+  filter: '||branch.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:47 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||branch.io^$third-party
+  occurrances: 1
+- url: https://bidder.criteo.com/cdb?ptv=162&profileId=154&cb=84685359779
+  query:
+    ptv: 162
+    profileId: 154
+    cb: 84685359779
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:47 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||criteo.com^$third-party
+  occurrances: 1
+- url: https://api2.branch.io/v1/pageview
+  query: null
+  filter: '||branch.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:47 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||branch.io^$third-party
+  occurrances: 1
+- url: https://bidder.criteo.com/csm/events
+  query: null
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:47 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: https://js-agent.newrelic.com/nr-rum-1.295.0.min.js
+  query: null
+  filter: '||newrelic.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:47 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||newrelic.com^$third-party
+  occurrances: 1
+- url: >-
+    https://gum.criteo.com/syncframe?origin=publishertag&topUrl=www.nbcmiami.com#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22nbcmiami.com%22,%22topUrl%22:%22www.nbcmiami.com%22,%22version%22:162,%22origin%22:%22publishertag%22,%22requestId%22:%220.3507051257327697%22}
+  query:
+    origin: publishertag
+    topUrl: www.nbcmiami.com
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:47 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||criteo.com^$third-party
+  occurrances: 1
+- url: >-
+    https://bam.nr-data.net/1/53cef82690?a=189190456&v=1.295.0&to=YVBXYBEFVkZSU00NVlgadFcXDVdbHEdLBUlGUEc%3D&rst=2078&ck=0&s=2065535ce8ec9c4b&ref=https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/&ptid=fadcbb25febe1169&ap=2147&be=87&fe=1877&dc=864&at=TRdAFlkfRRkRURteQktI&fsh=1&perf=%7B%22timing%22:%7B%22of%22:1755702465999,%22n%22:0,%22f%22:1,%22dn%22:13,%22dne%22:14,%22c%22:14,%22s%22:37,%22ce%22:57,%22rq%22:58,%22rp%22:88,%22rpe%22:205,%22di%22:851,%22ds%22:937,%22de%22:951,%22dc%22:1951,%22l%22:1951,%22le%22:1964%7D,%22navigation%22:%7B%7D%7D&fp=528&fcp=608
+  query:
+    a: 189190456
+    v: 1.295.0
+    to: YVBXYBEFVkZSU00NVlgadFcXDVdbHEdLBUlGUEc=
+    rst: 2078
+    ck: 0
+    s: 2065535ce8ec9c4b
+    ref: >-
+      https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+    ptid: fadcbb25febe1169
+    ap: 2147
+    be: 87
+    fe: 1877
+    dc: 864
+    at: TRdAFlkfRRkRURteQktI
+    fsh: 1
+    perf:
+      timing:
+        of: 1755702465999
+        'n': 0
+        f: 1
+        dn: 13
+        dne: 14
+        c: 14
+        s: 37
+        ce: 57
+        rq: 58
+        rp: 88
+        rpe: 205
+        di: 851
+        ds: 937
+        de: 951
+        dc: 1951
+        l: 1951
+        le: 1964
+      navigation: {}
+    fp: 528
+    fcp: 608
+  filter: '||nr-data.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:48 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||nr-data.net^$third-party
+  occurrances: 1
+- url: https://ep2.adtrafficquality.google/generate_204?zoJDdw
+  query:
+    zoJDdw: null
+  filter: /generate_204?$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:48 GMT
+  stack:
+    - fileName: https://ep2.adtrafficquality.google/sodar/sodar2/237/runner.html
+      source: >-
+        requested from
+        https://ep2.adtrafficquality.google/sodar/sodar2/237/runner.html and
+        matched with easyprivacy.txt filter /generate_204?$image
+  occurrances: 1
+- url: https://events.launchdarkly.com/events/diagnostic/61e73e52574f7e16d1e36e36
+  query: null
+  filter: '||events.launchdarkly.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:49 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter
+        ||events.launchdarkly.com^$third-party
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s55111184354082?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2016%3A7%3A49%203%20-60&mid=21525737285087631383623262841709124020&aamlh=6&ce=UTF-8&pageName=news%3Adetail%20content%20page&g=https%3A%2F%2Fwww.nbcmiami.com%2Fvideo%2Fnews%2Fnational-international%2Fval-kilmer-dead-65-top-gun-tombstone-batman%2F3580960%2F&c.&actionmodule=identity%20state%20change&actionname=identity%20state%20change&.c&cc=USD&c1=news&c2=video%20landing&c3=national-international&c8=nbc&c9=ami&c10=WTVJ&c20=nbcuotsdivisiontotal&c21=100110370602&c22=Top%20Gun%20actor%20Val%20Kilmer%20dead%20at%2065&c23=video%20hub&c48=desktop&c52=news%3Adetail%20content%20page&c53=identity%20state%20change&c54=news%3Adetail%20content%20page%20%7C%20identity%20state%20change&c55=identity%20state%20change&v123=unauthenticated&pe=lnk_o&pev2=identity%20state%20change&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=A8AB776A5245B4220A490D44%40AdobeOrg&lrt=111&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 16:7:49 3 -60
+    mid: 2.152573728508763e+37
+    aamlh: 6
+    ce: UTF-8
+    pageName: news:detail content page
+    g: >-
+      https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+    c.: null
+    actionmodule: identity state change
+    actionname: identity state change
+    .c: null
+    cc: USD
+    c1: news
+    c2: video landing
+    c3: national-international
+    c8: nbc
+    c9: ami
+    c10: WTVJ
+    c20: nbcuotsdivisiontotal
+    c21: 100110370602
+    c22: Top Gun actor Val Kilmer dead at 65
+    c23: video hub
+    c48: desktop
+    c52: news:detail content page
+    c53: identity state change
+    c54: news:detail content page | identity state change
+    c55: identity state change
+    v123: unauthenticated
+    pe: lnk_o
+    pev2: identity state change
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: A8AB776A5245B4220A490D44@AdobeOrg
+    lrt: 111
+    AQE: 1
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:49 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s56833399107418?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2016%3A7%3A49%203%20-60&mid=21525737285087631383623262841709124020&aamlh=6&ce=UTF-8&pageName=news%3Adetail%20content%20page&g=https%3A%2F%2Fwww.nbcmiami.com%2Fvideo%2Fnews%2Fnational-international%2Fval-kilmer-dead-65-top-gun-tombstone-batman%2F3580960%2F&c.&actionmodule=identity%20state%20change&actionname=identity%20state%20change&.c&cc=USD&c1=news&c2=video%20landing&c3=national-international&c8=nbc&c9=ami&c10=WTVJ&c20=nbcuotsdivisiontotal&c21=100110370602&c22=Top%20Gun%20actor%20Val%20Kilmer%20dead%20at%2065&c23=video%20hub&c48=desktop&c52=news%3Adetail%20content%20page&c53=identity%20state%20change&c54=news%3Adetail%20content%20page%20%7C%20identity%20state%20change&c55=identity%20state%20change&v123=unauthenticated&pe=lnk_o&pev2=identity%20state%20change&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=A8AB776A5245B4220A490D44%40AdobeOrg&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 16:7:49 3 -60
+    mid: 2.152573728508763e+37
+    aamlh: 6
+    ce: UTF-8
+    pageName: news:detail content page
+    g: >-
+      https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+    c.: null
+    actionmodule: identity state change
+    actionname: identity state change
+    .c: null
+    cc: USD
+    c1: news
+    c2: video landing
+    c3: national-international
+    c8: nbc
+    c9: ami
+    c10: WTVJ
+    c20: nbcuotsdivisiontotal
+    c21: 100110370602
+    c22: Top Gun actor Val Kilmer dead at 65
+    c23: video hub
+    c48: desktop
+    c52: news:detail content page
+    c53: identity state change
+    c54: news:detail content page | identity state change
+    c55: identity state change
+    v123: unauthenticated
+    pe: lnk_o
+    pev2: identity state change
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: A8AB776A5245B4220A490D44@AdobeOrg
+    AQE: 1
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:49 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s58609008308924?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2016%3A7%3A49%203%20-60&mid=21525737285087631383623262841709124020&aamlh=6&ce=UTF-8&pageName=news%3Adetail%20content%20page&g=https%3A%2F%2Fwww.nbcmiami.com%2Fvideo%2Fnews%2Fnational-international%2Fval-kilmer-dead-65-top-gun-tombstone-batman%2F3580960%2F&c.&actionmodule=identity%20state%20change&actionname=identity%20state%20change&.c&cc=USD&c1=news&c2=video%20landing&c3=national-international&c8=nbc&c9=ami&c10=WTVJ&c20=nbcuotsdivisiontotal&c21=100110370602&c22=Top%20Gun%20actor%20Val%20Kilmer%20dead%20at%2065&c23=video%20hub&c48=desktop&c52=news%3Adetail%20content%20page&c53=identity%20state%20change&c54=news%3Adetail%20content%20page%20%7C%20identity%20state%20change&c55=identity%20state%20change&v123=unauthenticated&pe=lnk_o&pev2=identity%20state%20change&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=A8AB776A5245B4220A490D44%40AdobeOrg&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 16:7:49 3 -60
+    mid: 2.152573728508763e+37
+    aamlh: 6
+    ce: UTF-8
+    pageName: news:detail content page
+    g: >-
+      https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+    c.: null
+    actionmodule: identity state change
+    actionname: identity state change
+    .c: null
+    cc: USD
+    c1: news
+    c2: video landing
+    c3: national-international
+    c8: nbc
+    c9: ami
+    c10: WTVJ
+    c20: nbcuotsdivisiontotal
+    c21: 100110370602
+    c22: Top Gun actor Val Kilmer dead at 65
+    c23: video hub
+    c48: desktop
+    c52: news:detail content page
+    c53: identity state change
+    c54: news:detail content page | identity state change
+    c55: identity state change
+    v123: unauthenticated
+    pe: lnk_o
+    pev2: identity state change
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: A8AB776A5245B4220A490D44@AdobeOrg
+    AQE: 1
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:49 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s55005334207230?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2016%3A7%3A49%203%20-60&mid=21525737285087631383623262841709124020&aamlh=6&ce=UTF-8&pageName=news%3Adetail%20content%20page&g=https%3A%2F%2Fwww.nbcmiami.com%2Fvideo%2Fnews%2Fnational-international%2Fval-kilmer-dead-65-top-gun-tombstone-batman%2F3580960%2F&c.&actionmodule=identity%20state%20change&actionname=identity%20state%20change&.c&cc=USD&c1=news&c2=video%20landing&c3=national-international&c8=nbc&c9=ami&c10=WTVJ&c20=nbcuotsdivisiontotal&c21=100110370602&c22=Top%20Gun%20actor%20Val%20Kilmer%20dead%20at%2065&c23=video%20hub&c48=desktop&c52=news%3Adetail%20content%20page&c53=identity%20state%20change&c54=news%3Adetail%20content%20page%20%7C%20identity%20state%20change&c55=identity%20state%20change&v123=unauthenticated&pe=lnk_o&pev2=identity%20state%20change&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=A8AB776A5245B4220A490D44%40AdobeOrg&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 16:7:49 3 -60
+    mid: 2.152573728508763e+37
+    aamlh: 6
+    ce: UTF-8
+    pageName: news:detail content page
+    g: >-
+      https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+    c.: null
+    actionmodule: identity state change
+    actionname: identity state change
+    .c: null
+    cc: USD
+    c1: news
+    c2: video landing
+    c3: national-international
+    c8: nbc
+    c9: ami
+    c10: WTVJ
+    c20: nbcuotsdivisiontotal
+    c21: 100110370602
+    c22: Top Gun actor Val Kilmer dead at 65
+    c23: video hub
+    c48: desktop
+    c52: news:detail content page
+    c53: identity state change
+    c54: news:detail content page | identity state change
+    c55: identity state change
+    v123: unauthenticated
+    pe: lnk_o
+    pev2: identity state change
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: A8AB776A5245B4220A490D44@AdobeOrg
+    AQE: 1
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:49 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.hb.omtrdc.net/settings/a8ab776a5245b4220a490d44-adobeorg.xml?r=1755702470476
+  query:
+    r: 1755702470476
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:50 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s53392800112773
+  query: null
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:50 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.hb.omtrdc.net/?s:sc:rsid=nbcuotsdivisiontotal&s:sc:tracking_server=nbcume.sc.omtrdc.net&h:sc:ssl=1&s:sp:ovp=jwplayer&s:sp:sdk=8.30.1%2Bcommercial_master.549.hls.js%401.4.10.jwplayer%40mono.jwplayer-ads-dai%40mono.jwplayer-ads-freewheel%40mono.jwplayer-ads-googima%40mono.jwplayer-ads-header-bidding%40github%3Ajwplayer%2Fjwplayer-ads-header-bidding%23v7.4.5.jwplayer-ads-vast%40mono.jwplayer-analytics%40github%3Ajwplayer%2Fjwplayer-analytics%233.43.x.jwplayer-analytics-kraken%40v0.0.4.jwplayer-plugin-gapro%40mono&s:sp:channel=WTVJ&s:sp:player_name=jw%20player&s:sp:hb_version=js-2.1.1.192-0bfddc&l:sp:hb_api_lvl=4&s:event:sid=1755702470478769790768&s:event:type=start&l:event:duration=0&l:event:playhead=0&l:event:ts=1755702470498&l:event:prev_ts=-1&s:asset:type=main&s:asset:name=DIT%20NAT%20TOS%20ENT%20KILMER%20OBIT%20040125%20JB.mp4&s:asset:video_id=Vl0uXBh9o8ly&s:asset:publisher=A8AB776A5245B4220A490D44%40AdobeOrg&l:asset:length=78&s:stream:type=vod&l:stream:bitrate=50000&l:stream:fps=29&l:stream:dropped_frames=0&l:stream:startup_time=0&s:meta:a.media.asset=Vl0uXBh9o8ly&s:meta:ovp=html5&s:meta:player_type=fullplayer&s:meta:network=nbc&s:meta:videomarketorigination=NATIONALNBC&s:meta:videocontentsource=nbc&s:meta:videoSentiment=neutral&s:meta:videoTopic=entertainment&s:meta:minute=16%3A07&s:meta:hour=16%3A00&s:meta:day=Wednesday&s:meta:date=08%2F20%2F2025&s:meta:videompxid=2418462275980&s:meta:platform=desktop&s:meta:businessunit=ami&s:meta:videopageurl=https%3A%2F%2Fwww.nbcmiami.com%2Fvideo%2Fnews%2Fnational-international%2Fval-kilmer-dead-65-top-gun-tombstone-batman%2F3580960%2F&s:meta:continuousplay=first%20play&s:meta:videotag=u.s.-%26amp%3B%20world%2C%20news%2C%20actors&s:meta:videocollection=us%20%26amp%3B%20world%20videos
+  query:
+    s:sc:rsid: nbcuotsdivisiontotal
+    s:sc:tracking_server: nbcume.sc.omtrdc.net
+    h:sc:ssl: 1
+    s:sp:ovp: jwplayer
+    s:sp:sdk: >-
+      8.30.1+commercial_master.549.hls.js@1.4.10.jwplayer@mono.jwplayer-ads-dai@mono.jwplayer-ads-freewheel@mono.jwplayer-ads-googima@mono.jwplayer-ads-header-bidding@github:jwplayer/jwplayer-ads-header-bidding#v7.4.5.jwplayer-ads-vast@mono.jwplayer-analytics@github:jwplayer/jwplayer-analytics#3.43.x.jwplayer-analytics-kraken@v0.0.4.jwplayer-plugin-gapro@mono
+    s:sp:channel: WTVJ
+    s:sp:player_name: jw player
+    s:sp:hb_version: js-2.1.1.192-0bfddc
+    l:sp:hb_api_lvl: 4
+    s:event:sid: 1.7557024704787697e+21
+    s:event:type: start
+    l:event:duration: 0
+    l:event:playhead: 0
+    l:event:ts: 1755702470498
+    l:event:prev_ts: -1
+    s:asset:type: main
+    s:asset:name: DIT NAT TOS ENT KILMER OBIT 040125 JB.mp4
+    s:asset:video_id: Vl0uXBh9o8ly
+    s:asset:publisher: A8AB776A5245B4220A490D44@AdobeOrg
+    l:asset:length: 78
+    s:stream:type: vod
+    l:stream:bitrate: 50000
+    l:stream:fps: 29
+    l:stream:dropped_frames: 0
+    l:stream:startup_time: 0
+    s:meta:a.media.asset: Vl0uXBh9o8ly
+    s:meta:ovp: html5
+    s:meta:player_type: fullplayer
+    s:meta:network: nbc
+    s:meta:videomarketorigination: NATIONALNBC
+    s:meta:videocontentsource: nbc
+    s:meta:videoSentiment: neutral
+    s:meta:videoTopic: entertainment
+    s:meta:minute: '16:07'
+    s:meta:hour: '16:00'
+    s:meta:day: Wednesday
+    s:meta:date: 08/20/2025
+    s:meta:videompxid: 2418462275980
+    s:meta:platform: desktop
+    s:meta:businessunit: ami
+    s:meta:videopageurl: >-
+      https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+    s:meta:continuousplay: first play
+    s:meta:videotag: u.s.-&amp; world, news, actors
+    s:meta:videocollection: us &amp; world videos
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:50 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 2
+- url: >-
+    https://prd.jwpltx.com/v1/jwplayer6/ping.gif?h=612860378&e=pa&n=9811848543270322&abc=0&aid=NZmKqxH6Ee6MGB6nOJnC5g&amp=0&at=1&c=2&ccp=0&cp=1&d=1&eb=0&ed=6&emi=15mo7rf5r1x3&i=0&lid=1exb1ec1xni2&lsa=set&mt=1&pbd=1&pbr=1&pgi=g497jb1ln6bn&ph=0&pii=0&pl=0&plc=1&pli=18vlwpt1xbc3&pp=hlsjs&ppm=VOD&prc=1&ps=3&pss=1&pt=Top%20Gun%20actor%20Val%20Kilmer%20dead%20at%2065%20%E2%80%93%20NBC%206%20South%20Florida&pu=https%3A%2F%2Fwww.nbcmiami.com%2Fvideo%2Fnews%2Fnational-international%2Fval-kilmer-dead-65-top-gun-tombstone-batman%2F3580960%2F&pv=8.30.1&pyc=0&s=0&sdk=0&stc=1&stpe=0&tv=4.0.9&vb=0&vi=0&vl=90&wd=836&ab=1&cme=0&flc=0&lng=en-US&mu=https%3A%2F%2Fprodamdlim.akamaized.net%2Fout%2Fv1%2F7ac9cf09a1ca41768a2a9a80dc91a70b%2F2bb150785d0e46878b849fb4f8add1c9%2Fd81eee37923941738ba5c009f69b18ec%2Findex.m3u8&pd=2&pdr=&plng=en-US&pni=0&pogt=Top%20Gun%20actor%20Val%20Kilmer%20dead%20at%2065&pr=2&tb=0&vd=78&sa=1755702470503
+  query:
+    h: 612860378
+    e: pa
+    'n': 9811848543270322
+    abc: 0
+    aid: NZmKqxH6Ee6MGB6nOJnC5g
+    amp: 0
+    at: 1
+    c: 2
+    ccp: 0
+    cp: 1
+    d: 1
+    eb: 0
+    ed: 6
+    emi: 15mo7rf5r1x3
+    i: 0
+    lid: 1exb1ec1xni2
+    lsa: set
+    mt: 1
+    pbd: 1
+    pbr: 1
+    pgi: g497jb1ln6bn
+    ph: 0
+    pii: 0
+    pl: 0
+    plc: 1
+    pli: 18vlwpt1xbc3
+    pp: hlsjs
+    ppm: VOD
+    prc: 1
+    ps: 3
+    pss: 1
+    pt: Top Gun actor Val Kilmer dead at 65 – NBC 6 South Florida
+    pu: >-
+      https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+    pv: 8.30.1
+    pyc: 0
+    s: 0
+    sdk: 0
+    stc: 1
+    stpe: 0
+    tv: 4.0.9
+    vb: 0
+    vi: 0
+    vl: 90
+    wd: 836
+    ab: 1
+    cme: 0
+    flc: 0
+    lng: en-US
+    mu: >-
+      https://prodamdlim.akamaized.net/out/v1/7ac9cf09a1ca41768a2a9a80dc91a70b/2bb150785d0e46878b849fb4f8add1c9/d81eee37923941738ba5c009f69b18ec/index.m3u8
+    pd: 2
+    pdr: ''
+    plng: en-US
+    pni: 0
+    pogt: Top Gun actor Val Kilmer dead at 65
+    pr: 2
+    tb: 0
+    vd: 78
+    sa: 1755702470503
+  filter: /ping.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:50 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter /ping.gif?
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s58538804771511?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2016%3A7%3A51%203%20-60&mid=21525737285087631383623262841709124020&aamlh=6&ce=UTF-8&pageName=news%3Adetail%20content%20page&g=https%3A%2F%2Fwww.nbcmiami.com%2Fvideo%2Fnews%2Fnational-international%2Fval-kilmer-dead-65-top-gun-tombstone-batman%2F3580960%2F&cc=USD&events=event1&v120=%23page%7C0.19%7C1680%7Cwww.nbcmiami.com%3Fp%3D3580960&pe=lnk_o&pev2=CLS&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=A8AB776A5245B4220A490D44%40AdobeOrg&lrt=44&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 16:7:51 3 -60
+    mid: 2.152573728508763e+37
+    aamlh: 6
+    ce: UTF-8
+    pageName: news:detail content page
+    g: >-
+      https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+    cc: USD
+    events: event1
+    v120: '#page|0.19|1680|www.nbcmiami.com?p=3580960'
+    pe: lnk_o
+    pev2: CLS
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: A8AB776A5245B4220A490D44@AdobeOrg
+    lrt: 44
+    AQE: 1
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:51 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: https://prebid-a.rubiconproject.com/event
+  query: null
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:07:51 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+      source: >-
+        requested from
+        https://www.nbcmiami.com/video/news/national-international/val-kilmer-dead-65-top-gun-tombstone-batman/3580960/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1

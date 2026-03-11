@@ -1,0 +1,1109 @@
+- url: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=202534
+  query:
+    ver: 202534
+  filter: '||sail-horizon.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:06:27 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with fanboy-annoyance.txt filter
+        ||sail-horizon.com^$third-party
+  occurrances: 1
+- url: https://cdn.parsely.com/keys/nbcdfw.com/p.js?ver=3.20.6
+  query:
+    ver: 3.20.6
+  filter: '||parsely.com/keys/$script,third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:27 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter
+        ||parsely.com/keys/$script,third-party
+  occurrances: 1
+- url: https://stats.wp.com/e-202534.js
+  query: null
+  filter: '||stats.wp.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:27 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter ||stats.wp.com^
+  occurrances: 1
+- url: >-
+    https://api.sail-personalize.com/v1/personalize/simple?pageviews=1&isMobile=0
+  query:
+    pageviews: 1
+    isMobile: 0
+  filter: '?pageviews=$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:27 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter ?pageviews=$third-party
+  occurrances: 2
+- url: https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location/dnsfeed
+  query: null
+  filter: '||onetrust.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:06:28 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with fanboy-annoyance.txt filter ||onetrust.com^$third-party
+  occurrances: 1
+- url: https://sb.scorecardresearch.com/beacon.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:28 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://cdn.taboola.com/libtrc/nbcots-network/loader.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:28 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://c2.taboola.com/nr/nbcots-kxas-tv/newsroom.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:28 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://sb.scorecardresearch.com/b?c1=2&c2=6035083&cs_it=b1&cv=4.13.0%2B2504041036&ns__t=1755702388144&ns_c=UTF-8&cs_cfg=1001110&cs_ucfr=&c7=https%3A%2F%2Fwww.nbcdfw.com%2Fvideo%2Fnews%2Fpolitics%2Flone-star-politics%2Fwill-redistricting-steal-the-show-in-abbotts-30-day-special-session%2F3894486%2F&c8=Will%20redistricting%20steal%20the%20show%20in%20Abbott%E2%80%99s%2030-day%20special%20session%3F%20%E2%80%93%20NBC%205%20Dallas-Fort%20Worth&c9=
+  query:
+    c1: 2
+    c2: 6035083
+    cs_it: b1
+    cv: 4.13.0+2504041036
+    ns__t: 1755702388144
+    ns_c: UTF-8
+    cs_cfg: 1001110
+    cs_ucfr: ''
+    c7: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+    c8: >-
+      Will redistricting steal the show in Abbott’s 30-day special session? –
+      NBC 5 Dallas-Fort Worth
+    c9: ''
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:28 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://cdn.cookielaw.org/scripttemplates/202309.1.0/otBannerSdk.js
+  query: null
+  filter: /otBannerSdk.js
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:06:28 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with fanboy-annoyance.txt filter /otBannerSdk.js
+  occurrances: 1
+- url: https://cdn.branch.io/branch-latest.min.js
+  query: null
+  filter: '||branch.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:28 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter ||branch.io^$third-party
+  occurrances: 1
+- url: >-
+    https://dpm.demdex.net/id?d_visid_ver=5.3.0&d_fieldgroup=MC&d_rtbd=json&d_ver=2&d_orgid=A8AB776A5245B4220A490D44%40AdobeOrg&d_nsid=0&ts=1755702388307
+  query:
+    d_visid_ver: 5.3.0
+    d_fieldgroup: MC
+    d_rtbd: json
+    d_ver: 2
+    d_orgid: A8AB776A5245B4220A490D44@AdobeOrg
+    d_nsid: 0
+    ts: 1755702388307
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:28 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter ||demdex.net^
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/extensions/EPb56e12d7054b4acea984e91c910051cc/AppMeasurement.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:28 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/extensions/EPb56e12d7054b4acea984e91c910051cc/AppMeasurement_Module_ActivityMap.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:28 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://static.criteo.net/js/ld/publishertag.js
+  query: null
+  filter: '||criteo.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:28 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter ||criteo.net^$third-party
+  occurrances: 1
+- url: >-
+    https://id.sv.rkdms.com/identity/?vendor=idsv2&sv_cid=5274_04512&sv_pubid=NBCLOCAL&sv_domain=www.nbcdfw.com
+  query:
+    vendor: idsv2
+    sv_cid: '5274_04512'
+    sv_pubid: NBCLOCAL
+    sv_domain: www.nbcdfw.com
+  filter: '||rkdms.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:28 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter ||rkdms.com^
+  occurrances: 1
+- url: https://match.adsrvr.org/track/rid?ttd_pid=casale&fmt=json&p=185796
+  query:
+    ttd_pid: casale
+    fmt: json
+    p: 185796
+  filter: '||adsrvr.org^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:28 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter ||adsrvr.org^$third-party
+  occurrances: 1
+- url: >-
+    https://pixel.wp.com/g.gif?v=ext&blog=165596142&post=3894486&tz=-5&srv=www.nbcdfw.com&hp=vip&j=1%3A14.5&host=www.nbcdfw.com&ref=&fcp=928&rand=0.3697595337115398
+  query:
+    v: ext
+    blog: 165596142
+    post: 3894486
+    tz: -5
+    srv: www.nbcdfw.com
+    hp: vip
+    j: '1:14.5'
+    host: www.nbcdfw.com
+    ref: ''
+    fcp: 928
+    rand: 0.3697595337115398
+  filter: '||pixel.wp.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:28 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter ||pixel.wp.com^
+  occurrances: 1
+- url: https://pm-widget.taboola.com/nbcots-network/load.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:28 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: >-
+    https://gum.criteo.com/sync?c=72&r=2&j=TRC.getRTUS&us_privacy=1---&gdpr=0&gdpr_consent=&gdpr_pd=
+  query:
+    c: 72
+    r: 2
+    j: TRC.getRTUS
+    us_privacy: 1---
+    gdpr: 0
+    gdpr_consent: ''
+    gdpr_pd: ''
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:28 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter ||criteo.com^$third-party
+  occurrances: 1
+- url: >-
+    https://beacon.taboola.com/?ab=trecs&pub=nbcots-kxas-tv&trecsImpl=before&start=0&end=0
+  query:
+    ab: trecs
+    pub: nbcots-kxas-tv
+    trecsImpl: before
+    start: 0
+    end: 0
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:28 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://nbcuni.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.nbcdfw.com
+  query:
+    d_nsid: 0
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:28 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||demdex.net^
+  occurrances: 1
+- url: >-
+    https://jssdkcdns.mparticle.com/js/v2/us1-36d67c9e4d591d4bb1bc1fa6c82ffcb9/mparticle.js?env=0
+  query:
+    env: 0
+  filter: '||mparticle.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:28 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter ||mparticle.com^$third-party
+  occurrances: 1
+- url: >-
+    https://app.link/_r?sdk=web2.86.4&branch_key=key_live_mo2K4FuAPNlslrbohvxwvckaBCaCYNeL&callback=branch_callback__0
+  query:
+    sdk: web2.86.4
+    branch_key: key_live_mo2K4FuAPNlslrbohvxwvckaBCaCYNeL
+    callback: branch_callback__0
+  filter: '||app.link/_r?$script,third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:28 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter
+        ||app.link/_r?$script,third-party
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s56266433642504
+  query: null
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:28 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: https://nbcu.demdex.net/event?d_dil_ver=9.5&_ts=1755702388871
+  query:
+    d_dil_ver: 9.5
+    _ts: 1755702388871
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:28 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter ||demdex.net^
+  occurrances: 6
+- url: https://pm-widget.taboola.com/nbcots-network/pmk-20220605.44.js
+  query: null
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:28 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://api2.branch.io/v1/open
+  query: null
+  filter: '||branch.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:29 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter ||branch.io^$third-party
+  occurrances: 1
+- url: https://api2.branch.io/v1/pageview
+  query: null
+  filter: '||branch.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:29 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter ||branch.io^$third-party
+  occurrances: 1
+- url: >-
+    https://gum.criteo.com/syncframe?origin=publishertag&topUrl=www.nbcdfw.com#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22nbcdfw.com%22,%22topUrl%22:%22www.nbcdfw.com%22,%22version%22:162,%22origin%22:%22publishertag%22,%22requestId%22:%220.11496761725416649%22}
+  query:
+    origin: publishertag
+    topUrl: www.nbcdfw.com
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:29 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||criteo.com^$third-party
+  occurrances: 1
+- url: https://ep2.adtrafficquality.google/generate_204?S0AnWA
+  query:
+    S0AnWA: null
+  filter: /generate_204?$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:30 GMT
+  stack:
+    - fileName: https://ep2.adtrafficquality.google/sodar/sodar2/237/runner.html
+      source: >-
+        requested from
+        https://ep2.adtrafficquality.google/sodar/sodar2/237/runner.html and
+        matched with easyprivacy.txt filter /generate_204?$image
+  occurrances: 1
+- url: https://events.launchdarkly.com/events/diagnostic/61e73e52574f7e16d1e36e36
+  query: null
+  filter: '||events.launchdarkly.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:30 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter
+        ||events.launchdarkly.com^$third-party
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s582215914446?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2016%3A6%3A30%203%20-60&mid=63115056101547267150207868057924042777&aamlh=6&ce=UTF-8&pageName=news%3Adetail%20content%20page&g=https%3A%2F%2Fwww.nbcdfw.com%2Fvideo%2Fnews%2Fpolitics%2Flone-star-politics%2Fwill-redistricting-steal-the-show-in-abbotts-30-day-special-session%2F3894486%2F&c.&actionmodule=identity%20state%20change&actionname=identity%20state%20change&.c&cc=USD&c1=news&c2=video%20landing&c3=politics&c4=lone-star-politics&c8=nbc&c9=dfw&c10=KXAS&c20=nbcuotsdivisiontotal&c21=10083894486&c22=Will%20redistricting%20steal%20the%20show%20in%20Abbotts%2030-day%20special%20session&c23=video%20hub&c48=desktop&c52=news%3Adetail%20content%20page&c53=identity%20state%20change&c54=news%3Adetail%20content%20page%20%7C%20identity%20state%20change&c55=identity%20state%20change&v123=unauthenticated&pe=lnk_o&pev2=identity%20state%20change&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=A8AB776A5245B4220A490D44%40AdobeOrg&lrt=116&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 16:6:30 3 -60
+    mid: 6.311505610154727e+37
+    aamlh: 6
+    ce: UTF-8
+    pageName: news:detail content page
+    g: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+    c.: null
+    actionmodule: identity state change
+    actionname: identity state change
+    .c: null
+    cc: USD
+    c1: news
+    c2: video landing
+    c3: politics
+    c4: lone-star-politics
+    c8: nbc
+    c9: dfw
+    c10: KXAS
+    c20: nbcuotsdivisiontotal
+    c21: 10083894486
+    c22: Will redistricting steal the show in Abbotts 30-day special session
+    c23: video hub
+    c48: desktop
+    c52: news:detail content page
+    c53: identity state change
+    c54: news:detail content page | identity state change
+    c55: identity state change
+    v123: unauthenticated
+    pe: lnk_o
+    pev2: identity state change
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: A8AB776A5245B4220A490D44@AdobeOrg
+    lrt: 116
+    AQE: 1
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:30 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s51403205962347?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2016%3A6%3A30%203%20-60&mid=63115056101547267150207868057924042777&aamlh=6&ce=UTF-8&pageName=news%3Adetail%20content%20page&g=https%3A%2F%2Fwww.nbcdfw.com%2Fvideo%2Fnews%2Fpolitics%2Flone-star-politics%2Fwill-redistricting-steal-the-show-in-abbotts-30-day-special-session%2F3894486%2F&c.&actionmodule=identity%20state%20change&actionname=identity%20state%20change&.c&cc=USD&c1=news&c2=video%20landing&c3=politics&c4=lone-star-politics&c8=nbc&c9=dfw&c10=KXAS&c20=nbcuotsdivisiontotal&c21=10083894486&c22=Will%20redistricting%20steal%20the%20show%20in%20Abbotts%2030-day%20special%20session&c23=video%20hub&c48=desktop&c52=news%3Adetail%20content%20page&c53=identity%20state%20change&c54=news%3Adetail%20content%20page%20%7C%20identity%20state%20change&c55=identity%20state%20change&v123=unauthenticated&pe=lnk_o&pev2=identity%20state%20change&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=A8AB776A5245B4220A490D44%40AdobeOrg&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 16:6:30 3 -60
+    mid: 6.311505610154727e+37
+    aamlh: 6
+    ce: UTF-8
+    pageName: news:detail content page
+    g: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+    c.: null
+    actionmodule: identity state change
+    actionname: identity state change
+    .c: null
+    cc: USD
+    c1: news
+    c2: video landing
+    c3: politics
+    c4: lone-star-politics
+    c8: nbc
+    c9: dfw
+    c10: KXAS
+    c20: nbcuotsdivisiontotal
+    c21: 10083894486
+    c22: Will redistricting steal the show in Abbotts 30-day special session
+    c23: video hub
+    c48: desktop
+    c52: news:detail content page
+    c53: identity state change
+    c54: news:detail content page | identity state change
+    c55: identity state change
+    v123: unauthenticated
+    pe: lnk_o
+    pev2: identity state change
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: A8AB776A5245B4220A490D44@AdobeOrg
+    AQE: 1
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:30 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s56065993351050?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2016%3A6%3A30%203%20-60&mid=63115056101547267150207868057924042777&aamlh=6&ce=UTF-8&pageName=news%3Adetail%20content%20page&g=https%3A%2F%2Fwww.nbcdfw.com%2Fvideo%2Fnews%2Fpolitics%2Flone-star-politics%2Fwill-redistricting-steal-the-show-in-abbotts-30-day-special-session%2F3894486%2F&c.&actionmodule=identity%20state%20change&actionname=identity%20state%20change&.c&cc=USD&c1=news&c2=video%20landing&c3=politics&c4=lone-star-politics&c8=nbc&c9=dfw&c10=KXAS&c20=nbcuotsdivisiontotal&c21=10083894486&c22=Will%20redistricting%20steal%20the%20show%20in%20Abbotts%2030-day%20special%20session&c23=video%20hub&c48=desktop&c52=news%3Adetail%20content%20page&c53=identity%20state%20change&c54=news%3Adetail%20content%20page%20%7C%20identity%20state%20change&c55=identity%20state%20change&v123=unauthenticated&pe=lnk_o&pev2=identity%20state%20change&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=A8AB776A5245B4220A490D44%40AdobeOrg&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 16:6:30 3 -60
+    mid: 6.311505610154727e+37
+    aamlh: 6
+    ce: UTF-8
+    pageName: news:detail content page
+    g: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+    c.: null
+    actionmodule: identity state change
+    actionname: identity state change
+    .c: null
+    cc: USD
+    c1: news
+    c2: video landing
+    c3: politics
+    c4: lone-star-politics
+    c8: nbc
+    c9: dfw
+    c10: KXAS
+    c20: nbcuotsdivisiontotal
+    c21: 10083894486
+    c22: Will redistricting steal the show in Abbotts 30-day special session
+    c23: video hub
+    c48: desktop
+    c52: news:detail content page
+    c53: identity state change
+    c54: news:detail content page | identity state change
+    c55: identity state change
+    v123: unauthenticated
+    pe: lnk_o
+    pev2: identity state change
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: A8AB776A5245B4220A490D44@AdobeOrg
+    AQE: 1
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:30 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s51401774122395?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2016%3A6%3A30%203%20-60&mid=63115056101547267150207868057924042777&aamlh=6&ce=UTF-8&pageName=news%3Adetail%20content%20page&g=https%3A%2F%2Fwww.nbcdfw.com%2Fvideo%2Fnews%2Fpolitics%2Flone-star-politics%2Fwill-redistricting-steal-the-show-in-abbotts-30-day-special-session%2F3894486%2F&c.&actionmodule=identity%20state%20change&actionname=identity%20state%20change&.c&cc=USD&c1=news&c2=video%20landing&c3=politics&c4=lone-star-politics&c8=nbc&c9=dfw&c10=KXAS&c20=nbcuotsdivisiontotal&c21=10083894486&c22=Will%20redistricting%20steal%20the%20show%20in%20Abbotts%2030-day%20special%20session&c23=video%20hub&c48=desktop&c52=news%3Adetail%20content%20page&c53=identity%20state%20change&c54=news%3Adetail%20content%20page%20%7C%20identity%20state%20change&c55=identity%20state%20change&v123=unauthenticated&pe=lnk_o&pev2=identity%20state%20change&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=A8AB776A5245B4220A490D44%40AdobeOrg&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 16:6:30 3 -60
+    mid: 6.311505610154727e+37
+    aamlh: 6
+    ce: UTF-8
+    pageName: news:detail content page
+    g: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+    c.: null
+    actionmodule: identity state change
+    actionname: identity state change
+    .c: null
+    cc: USD
+    c1: news
+    c2: video landing
+    c3: politics
+    c4: lone-star-politics
+    c8: nbc
+    c9: dfw
+    c10: KXAS
+    c20: nbcuotsdivisiontotal
+    c21: 10083894486
+    c22: Will redistricting steal the show in Abbotts 30-day special session
+    c23: video hub
+    c48: desktop
+    c52: news:detail content page
+    c53: identity state change
+    c54: news:detail content page | identity state change
+    c55: identity state change
+    v123: unauthenticated
+    pe: lnk_o
+    pev2: identity state change
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: A8AB776A5245B4220A490D44@AdobeOrg
+    AQE: 1
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:30 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.hb.omtrdc.net/settings/a8ab776a5245b4220a490d44-adobeorg.xml?r=1755702391853
+  query:
+    r: 1755702391853
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:32 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.sc.omtrdc.net/b/ss/nbcuotsdivisiontotal/1/JS-2.22.3-LEWM/s53586447999275
+  query: null
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:32 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://nbcume.hb.omtrdc.net/?s:sc:rsid=nbcuotsdivisiontotal&s:sc:tracking_server=nbcume.sc.omtrdc.net&h:sc:ssl=1&s:sp:ovp=jwplayer&s:sp:sdk=8.30.1%2Bcommercial_master.549.hls.js%401.4.10.jwplayer%40mono.jwplayer-ads-dai%40mono.jwplayer-ads-freewheel%40mono.jwplayer-ads-googima%40mono.jwplayer-ads-header-bidding%40github%3Ajwplayer%2Fjwplayer-ads-header-bidding%23v7.4.5.jwplayer-ads-vast%40mono.jwplayer-analytics%40github%3Ajwplayer%2Fjwplayer-analytics%233.43.x.jwplayer-analytics-kraken%40v0.0.4.jwplayer-plugin-gapro%40mono&s:sp:channel=KXAS&s:sp:player_name=jw%20player&s:sp:hb_version=js-2.1.1.192-0bfddc&l:sp:hb_api_lvl=4&s:event:sid=1755702391856507895250&s:event:type=start&l:event:duration=0&l:event:playhead=0&l:event:ts=1755702391881&l:event:prev_ts=-1&s:asset:type=main&s:asset:name=ill%20redistricting%20steal%20the%20show%20in%20Abbott%E2%80%99s%2030-day%20special%20session%3F&s:asset:video_id=3P_4gsI8_WiF&s:asset:publisher=A8AB776A5245B4220A490D44%40AdobeOrg&l:asset:length=146&s:stream:type=vod&l:stream:bitrate=50000&l:stream:fps=29&l:stream:dropped_frames=0&l:stream:startup_time=0&s:meta:a.media.asset=3P_4gsI8_WiF&s:meta:ovp=html5&s:meta:player_type=fullplayer&s:meta:network=nbc&s:meta:videomarketorigination=KXAS&s:meta:videocontentsource=nbc&s:meta:minute=16%3A06&s:meta:hour=16%3A00&s:meta:day=Wednesday&s:meta:date=08%2F20%2F2025&s:meta:videompxid=2441352259823&s:meta:platform=desktop&s:meta:businessunit=dfw&s:meta:videopageurl=https%3A%2F%2Fwww.nbcdfw.com%2Fvideo%2Fnews%2Fpolitics%2Flone-star-politics%2Fwill-redistricting-steal-the-show-in-abbotts-30-day-special-session%2F3894486%2F&s:meta:continuousplay=first%20play&s:meta:videotag=politics%2C%20lone-star%20politics%2C%20greg-abbott%2C%20news%2C%20lone-star%20politics&s:meta:videocollection=home%20top%20videos%2C%20lone%20star%20politics%2C%20texas%20news
+  query:
+    s:sc:rsid: nbcuotsdivisiontotal
+    s:sc:tracking_server: nbcume.sc.omtrdc.net
+    h:sc:ssl: 1
+    s:sp:ovp: jwplayer
+    s:sp:sdk: >-
+      8.30.1+commercial_master.549.hls.js@1.4.10.jwplayer@mono.jwplayer-ads-dai@mono.jwplayer-ads-freewheel@mono.jwplayer-ads-googima@mono.jwplayer-ads-header-bidding@github:jwplayer/jwplayer-ads-header-bidding#v7.4.5.jwplayer-ads-vast@mono.jwplayer-analytics@github:jwplayer/jwplayer-analytics#3.43.x.jwplayer-analytics-kraken@v0.0.4.jwplayer-plugin-gapro@mono
+    s:sp:channel: KXAS
+    s:sp:player_name: jw player
+    s:sp:hb_version: js-2.1.1.192-0bfddc
+    l:sp:hb_api_lvl: 4
+    s:event:sid: 1.755702391856508e+21
+    s:event:type: start
+    l:event:duration: 0
+    l:event:playhead: 0
+    l:event:ts: 1755702391881
+    l:event:prev_ts: -1
+    s:asset:type: main
+    s:asset:name: ill redistricting steal the show in Abbott’s 30-day special session?
+    s:asset:video_id: 3P_4gsI8_WiF
+    s:asset:publisher: A8AB776A5245B4220A490D44@AdobeOrg
+    l:asset:length: 146
+    s:stream:type: vod
+    l:stream:bitrate: 50000
+    l:stream:fps: 29
+    l:stream:dropped_frames: 0
+    l:stream:startup_time: 0
+    s:meta:a.media.asset: 3P_4gsI8_WiF
+    s:meta:ovp: html5
+    s:meta:player_type: fullplayer
+    s:meta:network: nbc
+    s:meta:videomarketorigination: KXAS
+    s:meta:videocontentsource: nbc
+    s:meta:minute: '16:06'
+    s:meta:hour: '16:00'
+    s:meta:day: Wednesday
+    s:meta:date: 08/20/2025
+    s:meta:videompxid: 2441352259823
+    s:meta:platform: desktop
+    s:meta:businessunit: dfw
+    s:meta:videopageurl: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+    s:meta:continuousplay: first play
+    s:meta:videotag: politics, lone-star politics, greg-abbott, news, lone-star politics
+    s:meta:videocollection: home top videos, lone star politics, texas news
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:32 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 2
+- url: >-
+    https://prd.jwpltx.com/v1/jwplayer6/ping.gif?h=-1364101831&e=pa&n=0590096194449183&abc=0&aid=NZmKqxH6Ee6MGB6nOJnC5g&amp=0&at=1&c=2&ccp=0&cp=1&d=1&eb=0&ed=6&emi=12e9it5v6nr4&i=0&lid=fzcaji13u4ok&lsa=set&mt=1&pbd=1&pbr=1&pgi=qxe9i9djl6dp&ph=0&pii=0&pl=0&plc=1&pli=19t8h4f1hyj5&pp=hlsjs&ppm=VOD&prc=1&ps=3&pss=1&pt=Will%20redistricting%20steal%20the%20show%20in%20Abbott%E2%80%99s%2030-day%20special%20session%3F%20%E2%80%93%20NBC%205%20Dallas-Fort%20Worth&pu=https%3A%2F%2Fwww.nbcdfw.com%2Fvideo%2Fnews%2Fpolitics%2Flone-star-politics%2Fwill-redistricting-steal-the-show-in-abbotts-30-day-special-session%2F3894486%2F&pv=8.30.1&pyc=0&s=0&sdk=0&stc=1&stpe=0&tv=4.0.9&vb=1&vi=1&vl=90&wd=836&ab=1&cme=0&flc=0&lng=en-US&mu=https%3A%2F%2Fprodamdlim.akamaized.net%2Fout%2Fv1%2F0a9d2f74f68d46139d0484b7bfa53e28%2F2bb150785d0e46878b849fb4f8add1c9%2Fd81eee37923941738ba5c009f69b18ec%2Findex.m3u8&pd=2&pdr=&plng=en-US&pni=0&pogt=Will%20redistricting%20steal%20the%20show%20in%20Abbott%27s%2030-day%20special%20session%3F&pr=2&tb=0&vd=146&sa=1755702391887
+  query:
+    h: -1364101831
+    e: pa
+    'n': '0590096194449183'
+    abc: 0
+    aid: NZmKqxH6Ee6MGB6nOJnC5g
+    amp: 0
+    at: 1
+    c: 2
+    ccp: 0
+    cp: 1
+    d: 1
+    eb: 0
+    ed: 6
+    emi: 12e9it5v6nr4
+    i: 0
+    lid: fzcaji13u4ok
+    lsa: set
+    mt: 1
+    pbd: 1
+    pbr: 1
+    pgi: qxe9i9djl6dp
+    ph: 0
+    pii: 0
+    pl: 0
+    plc: 1
+    pli: 19t8h4f1hyj5
+    pp: hlsjs
+    ppm: VOD
+    prc: 1
+    ps: 3
+    pss: 1
+    pt: >-
+      Will redistricting steal the show in Abbott’s 30-day special session? –
+      NBC 5 Dallas-Fort Worth
+    pu: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+    pv: 8.30.1
+    pyc: 0
+    s: 0
+    sdk: 0
+    stc: 1
+    stpe: 0
+    tv: 4.0.9
+    vb: 1
+    vi: 1
+    vl: 90
+    wd: 836
+    ab: 1
+    cme: 0
+    flc: 0
+    lng: en-US
+    mu: >-
+      https://prodamdlim.akamaized.net/out/v1/0a9d2f74f68d46139d0484b7bfa53e28/2bb150785d0e46878b849fb4f8add1c9/d81eee37923941738ba5c009f69b18ec/index.m3u8
+    pd: 2
+    pdr: ''
+    plng: en-US
+    pni: 0
+    pogt: Will redistricting steal the show in Abbott's 30-day special session?
+    pr: 2
+    tb: 0
+    vd: 146
+    sa: 1755702391887
+  filter: /ping.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:32 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter /ping.gif?
+  occurrances: 1
+- url: >-
+    https://prd.jwpltx.com/v1/clienta/ping.gif?h=-714018060&e=ar&n=2053398568718581&abc=0&aid=NZmKqxH6Ee6MGB6nOJnC5g&amp=0&at=1&c=2&ccp=0&cp=1&d=1&eb=0&ed=6&emi=12e9it5v6nr4&i=0&lid=fzcaji13u4ok&lsa=set&mt=1&pbd=1&pbr=1&pgi=qxe9i9djl6dp&ph=0&pii=0&pl=0&plc=1&pli=19t8h4f1hyj5&pp=hlsjs&ppm=VOD&prc=1&ps=3&pss=1&pt=Will%20redistricting%20steal%20the%20show%20in%20Abbott%E2%80%99s%2030-day%20special%20session%3F%20%E2%80%93%20NBC%205%20Dallas-Fort%20Worth&pu=https%3A%2F%2Fwww.nbcdfw.com%2Fvideo%2Fnews%2Fpolitics%2Flone-star-politics%2Fwill-redistricting-steal-the-show-in-abbotts-30-day-special-session%2F3894486%2F&pv=8.30.1&pyc=0&s=0&sdk=0&stc=1&stpe=0&tv=4.0.9&vb=0&vi=0&vl=90&wd=836&ab=1&awi=1&awc=1&p=-1&pc=0&pi=0&pr=2&rtp=%7B%7D&sa=1755702392458
+  query:
+    h: -714018060
+    e: ar
+    'n': 2053398568718581
+    abc: 0
+    aid: NZmKqxH6Ee6MGB6nOJnC5g
+    amp: 0
+    at: 1
+    c: 2
+    ccp: 0
+    cp: 1
+    d: 1
+    eb: 0
+    ed: 6
+    emi: 12e9it5v6nr4
+    i: 0
+    lid: fzcaji13u4ok
+    lsa: set
+    mt: 1
+    pbd: 1
+    pbr: 1
+    pgi: qxe9i9djl6dp
+    ph: 0
+    pii: 0
+    pl: 0
+    plc: 1
+    pli: 19t8h4f1hyj5
+    pp: hlsjs
+    ppm: VOD
+    prc: 1
+    ps: 3
+    pss: 1
+    pt: >-
+      Will redistricting steal the show in Abbott’s 30-day special session? –
+      NBC 5 Dallas-Fort Worth
+    pu: >-
+      https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+    pv: 8.30.1
+    pyc: 0
+    s: 0
+    sdk: 0
+    stc: 1
+    stpe: 0
+    tv: 4.0.9
+    vb: 0
+    vi: 0
+    vl: 90
+    wd: 836
+    ab: 1
+    awi: 1
+    awc: 1
+    p: -1
+    pc: 0
+    pi: 0
+    pr: 2
+    rtp: {}
+    sa: 1755702392458
+  filter: /ping.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:32 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter /ping.gif?
+  occurrances: 1
+- url: >-
+    https://tpsc-ew1.doubleverify.com/event.png?impid=607ced3335a24e4a8863b49f3263172b&flavor=0&gdpr=&gdpr_consent=&ee_dp_omvk=doubleverify.com-omid&ee_dp_isom=1&ee_dp_btreg=4915780058138484400842&ee_dp_btadsrv=4915780058138484400842&ee_dp_bnce=1&ee_dp_alm=marked&pltm=1&iskpm=1&ismmm=1&isocm=1&dvp_atali=1&ee_dp_isioms=1&ee_dp_isaioms=0&ee_dp_csc=1&ee_dp_cspf=1&ee_dp_asmm=1&vdur=119&eoid=25&te_strt=1&te_init=55&te_sup=0&te_exec=0&msrjs=8345&sdf=67108868&vit=2&ee_dp_mrci=1&rmi=16&tltms=133&tetms=8&msltms=55&vltms=119&sei=290&vetms=14&tuviims=95&tuviems=228&dvp_dtcov=2&sim=3&msrcanlm=8648&msrcannum=4&ee_dp_tmads=3143&ee_dp_msrcanlt=8%3A1%3A(0)%2C32%3A4%3A(0%3B0%3B0%3B0)%2C64%3A1%3A(0)%2C128%3A1%3A(0)%2C256%3A1%3A(0)%2C8192%3A1%3A(0)%2C65536%3A4%3A(0%3B0%3B0%3B0)&ee_dp_btros=32%3A4%3A(0%3B0%3B0%3B0)%2C64%3A1%3A(3)%2C8192%3A1%3A(3)&ee_dp_btsc=32%3A4%3A(a-154-0%2Fimg-136-0%2Fspan-90-0%2Fiframe-6-0%2Fdiv-396-0%2Fsvg-12-0%3Ba-154-0%2Fimg-136-0%2Fspan-90-0%2Fiframe-8-0%2Fdiv-396-0%2Fsvg-12-0%3Ba-154-0%2Fimg-136-0%2Fspan-93-0%2Fiframe-7-0%2Fdiv-419-0%2Fsvg-12-0%3Ba-154-0%2Fimg-136-0%2Fspan-93-0%2Fiframe-8-0%2Fdiv-420-0%2Fsvg-12-0)&ismms=40&isumms=39&nvr=6&isgmmims=40&isgmv4mims=40&elmtp=3&isbxdms=3051&b11=3287&adhgt=250&adwdth=970&norwdth=970&norhgt=250&vsos=51&ivsos=51&dvp_vsosnmr=16&ivsosm=1&dvp_mvpw=device-width&dvp_mvpis=1&lftb=3287&sffb=3287&msrdp=1&naral=8256&vct=1&vphgt=927&vpwdth=1680&chgt=250&cwdth=970&scrhgt=600&scrwdth=800&strp=100&advisonl=true&isiabvms=942&isuiabvms=942&isgmpims=39&isgmv4dpims=942&ispmxpms=942&ishvm=1&istchm=1&isascm=1&isaclkm=1&isscrlm=1&engalms=38&engscrlms=2645&engscrlmsv2=2645&dvp_hdnAd=0&dvp_pageEng=true&dvp_dpr=1&vstsz=706&m50invms=3287&ee_dp_issiabvm=40&ee_dp_issiabvv=1050&ee_dp_cvcmeeid=1&metp=1&meeid=1&ee_dp_saw=970&ee_dp_sah=250&ee_dp_ald=%7B%224194304%22%3A%7B%22r%22%3A7%2C%22i%22%3A500%2C%22a%22%3A%5B%7B%22d%22%3A-1%2C%22t%22%3A%22DIV%22%2C%22s%22%3A%221680x336%22%2C%22b%22%3Afalse%2C%22a%22%3A%22advertiser-served%22%7D%5D%2C%22c%22%3A%7B%22n%22%3A0%2C%22d%22%3A-1%2C%22t%22%3A%22DIV%22%2C%22s%22%3A%221680x336%22%2C%22b%22%3Afalse%2C%22a%22%3A%22advertiser-served%22%7D%7D%7D&ee_dp_fbce=1&ttfurm=3159
+  query:
+    impid: 607ced3335a24e4a8863b49f3263172b
+    flavor: 0
+    gdpr: ''
+    gdpr_consent: ''
+    ee_dp_omvk: doubleverify.com-omid
+    ee_dp_isom: 1
+    ee_dp_btreg: 4.915780058138484e+21
+    ee_dp_btadsrv: 4.915780058138484e+21
+    ee_dp_bnce: 1
+    ee_dp_alm: marked
+    pltm: 1
+    iskpm: 1
+    ismmm: 1
+    isocm: 1
+    dvp_atali: 1
+    ee_dp_isioms: 1
+    ee_dp_isaioms: 0
+    ee_dp_csc: 1
+    ee_dp_cspf: 1
+    ee_dp_asmm: 1
+    vdur: 119
+    eoid: 25
+    te_strt: 1
+    te_init: 55
+    te_sup: 0
+    te_exec: 0
+    msrjs: 8345
+    sdf: 67108868
+    vit: 2
+    ee_dp_mrci: 1
+    rmi: 16
+    tltms: 133
+    tetms: 8
+    msltms: 55
+    vltms: 119
+    sei: 290
+    vetms: 14
+    tuviims: 95
+    tuviems: 228
+    dvp_dtcov: 2
+    sim: 3
+    msrcanlm: 8648
+    msrcannum: 4
+    ee_dp_tmads: 3143
+    ee_dp_msrcanlt: >-
+      8:1:(0),32:4:(0;0;0;0),64:1:(0),128:1:(0),256:1:(0),8192:1:(0),65536:4:(0;0;0;0)
+    ee_dp_btros: 32:4:(0;0;0;0),64:1:(3),8192:1:(3)
+    ee_dp_btsc: >-
+      32:4:(a-154-0/img-136-0/span-90-0/iframe-6-0/div-396-0/svg-12-0;a-154-0/img-136-0/span-90-0/iframe-8-0/div-396-0/svg-12-0;a-154-0/img-136-0/span-93-0/iframe-7-0/div-419-0/svg-12-0;a-154-0/img-136-0/span-93-0/iframe-8-0/div-420-0/svg-12-0)
+    ismms: 40
+    isumms: 39
+    nvr: 6
+    isgmmims: 40
+    isgmv4mims: 40
+    elmtp: 3
+    isbxdms: 3051
+    b11: 3287
+    adhgt: 250
+    adwdth: 970
+    norwdth: 970
+    norhgt: 250
+    vsos: 51
+    ivsos: 51
+    dvp_vsosnmr: 16
+    ivsosm: 1
+    dvp_mvpw: device-width
+    dvp_mvpis: 1
+    lftb: 3287
+    sffb: 3287
+    msrdp: 1
+    naral: 8256
+    vct: 1
+    vphgt: 927
+    vpwdth: 1680
+    chgt: 250
+    cwdth: 970
+    scrhgt: 600
+    scrwdth: 800
+    strp: 100
+    advisonl: true
+    isiabvms: 942
+    isuiabvms: 942
+    isgmpims: 39
+    isgmv4dpims: 942
+    ispmxpms: 942
+    ishvm: 1
+    istchm: 1
+    isascm: 1
+    isaclkm: 1
+    isscrlm: 1
+    engalms: 38
+    engscrlms: 2645
+    engscrlmsv2: 2645
+    dvp_hdnAd: 0
+    dvp_pageEng: true
+    dvp_dpr: 1
+    vstsz: 706
+    m50invms: 3287
+    ee_dp_issiabvm: 40
+    ee_dp_issiabvv: 1050
+    ee_dp_cvcmeeid: 1
+    metp: 1
+    meeid: 1
+    ee_dp_saw: 970
+    ee_dp_sah: 250
+    ee_dp_ald:
+      '4194304':
+        r: 7
+        i: 500
+        a:
+          - d: -1
+            t: DIV
+            s: 1680x336
+            b: false
+            a: advertiser-served
+        c:
+          'n': 0
+          d: -1
+          t: DIV
+          s: 1680x336
+          b: false
+          a: advertiser-served
+    ee_dp_fbce: 1
+    ttfurm: 3159
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:32 GMT
+  stack:
+    - fileName: about:blank
+      source: >-
+        requested from about:blank and matched with easyprivacy.txt filter
+        $ping,third-party
+  occurrances: 1
+- url: https://events.launchdarkly.com/events/bulk/61e73e52574f7e16d1e36e36
+  query: null
+  filter: '||events.launchdarkly.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:06:32 GMT
+  stack:
+    - fileName: >-
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+      source: >-
+        requested from
+        https://www.nbcdfw.com/video/news/politics/lone-star-politics/will-redistricting-steal-the-show-in-abbotts-30-day-special-session/3894486/
+        and matched with easyprivacy.txt filter
+        ||events.launchdarkly.com^$third-party
+  occurrances: 1

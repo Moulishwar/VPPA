@@ -1,0 +1,887 @@
+- url: https://www.googletagmanager.com/gtm.js?id=GTM-KDZ92J
+  query:
+    id: GTM-KDZ92J
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:50 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://applets.ebxcdn.com/ebx.js
+  query: null
+  filter: '||applets.ebxcdn.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:50 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter ||applets.ebxcdn.com^
+  occurrances: 1
+- url: >-
+    https://www.seattletimes.com/wp-content/plugins/st-user-messaging/dist/st-user-messaging-main-bundle.js?ver=1755541857
+  query:
+    ver: 1755541857
+  filter: '||seattletimes.com/wp-content/plugins/st-user-messaging/$script'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:22:50 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with fanboy-annoyance.txt filter
+        ||seattletimes.com/wp-content/plugins/st-user-messaging/$script
+  occurrances: 1
+- url: >-
+    https://p.typekit.net/p.css?s=1&k=lty1dar&ht=tk&f=4664.4667.5199.5200.5022.5035.5178.5310&a=1740476&app=typekit&e=css
+  query:
+    s: 1
+    k: lty1dar
+    ht: tk
+    f: 4664.4667.5199.5200.5022.5035.5178.5310
+    a: 1740476
+    app: typekit
+    e: css
+  filter: '||p.typekit.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:50 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter ||p.typekit.net^
+  occurrances: 1
+- url: >-
+    https://www.googletagmanager.com/gtag/js?id=G-3BBN1BHX44&cx=c&gtm=45He58i1v6707840za200
+  query:
+    id: G-3BBN1BHX44
+    cx: c
+    gtm: 45He58i1v6707840za200
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:51 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://js.matheranalytics.com/s/ma39482/93382992/ml.js?cb7=1693
+  query:
+    cb7: 1693
+  filter: '||matheranalytics.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:51 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter ||matheranalytics.com^
+  occurrances: 1
+- url: >-
+    https://cdn.p-n.io/pushly-sdk.min.js?domain_key=5PYtX3tOeW6xvo5rIlz9xALDt933Xdu9fsDU
+  query:
+    domain_key: 5PYtX3tOeW6xvo5rIlz9xALDt933Xdu9fsDU
+  filter: /pushly-sdk.min.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:51 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter /pushly-sdk.min.js
+  occurrances: 2
+- url: https://sdk.mrf.io/statics/marfeel-sdk.js?id=2907
+  query:
+    id: 2907
+  filter: '||mrf.io/statics/marfeel-sdk.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:51 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter ||mrf.io/statics/marfeel-sdk.js
+  occurrances: 1
+- url: >-
+    https://sb.scorecardresearch.com/b?c1=2&c2=6950471&ns__t=1755703371158&ns_c=UTF-8&c8=WATCH%3A%20Western%20Washington%20residents%20recover%20after%20bomb%20cyclone%20havoc%20%7C%20The%20Seattle%20Times&c7=https%3A%2F%2Fwww.seattletimes.com%2Fseattle-news%2Fweather%2Fwatch-western-washington-residents-recover-after-bomb-cyclone-havoc%2F&c9=
+  query:
+    c1: 2
+    c2: 6950471
+    ns__t: 1755703371158
+    ns_c: UTF-8
+    c8: >-
+      WATCH: Western Washington residents recover after bomb cyclone havoc | The
+      Seattle Times
+    c7: >-
+      https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+    c9: ''
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:51 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: >-
+    https://www.facebook.com/tr?id=1511322088923926&ev=PageView&cd[content_name]=www.seattletimes.com%2Fseattle-news%2Fweather%2Fwatch-western-washington-residents-recover-after-bomb-cyclone-havoc%2F&gtmcb=1637682201
+  query:
+    id: 1511322088923926
+    ev: PageView
+    cd[content_name]: >-
+      www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+    gtmcb: 1637682201
+  filter: .facebook.com/tr?$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:51 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter .facebook.com/tr?$image
+  occurrances: 1
+- url: >-
+    https://trc.taboola.com/1607462/log/3/unip?en=page_view&item-url=https%3A%2F%2Fwww.seattletimes.com%2Fseattle-news%2Fweather%2Fwatch-western-washington-residents-recover-after-bomb-cyclone-havoc%2F&ref=&gtmcb=402192410
+  query:
+    en: page_view
+    item-url: >-
+      https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+    ref: ''
+    gtmcb: 402192410
+  filter: '||taboola.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:51 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter ||taboola.com^$third-party
+  occurrances: 1
+- url: https://pixel.sitescout.com/iap/7a8ab1ab1e014ce7
+  query: null
+  filter: '||sitescout.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:51 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter ||sitescout.com^$third-party
+  occurrances: 1
+- url: https://static.chartbeat.com/js/chartbeat_mab.js
+  query: null
+  filter: '||static.chartbeat.com/js/chartbeat_mab.js$script,redirect=chartbeat.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:51 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter
+        ||static.chartbeat.com/js/chartbeat_mab.js$script,redirect=chartbeat.js
+  occurrances: 1
+- url: https://static.chartbeat.com/js/subscriptions.js
+  query: null
+  filter: '||chartbeat.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:51 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter ||chartbeat.com^$third-party
+  occurrances: 1
+- url: https://applets.ebxcdn.com/applets/www.seattletimes.com/scripts.js
+  query: null
+  filter: '||applets.ebxcdn.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:51 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter ||applets.ebxcdn.com^
+  occurrances: 1
+- url: https://ssl.p.jwpcdn.com/player/v/8.38.3/gapro.js
+  query: null
+  filter: /gapro.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:51 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter /gapro.js
+  occurrances: 1
+- url: https://js.matheranalytics.com/static/ltm/ma39482/93382992/17/ml.br.js
+  query: null
+  filter: '||matheranalytics.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:51 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter ||matheranalytics.com^
+  occurrances: 1
+- url: https://events.newsroom.bi/ingest.php
+  query: null
+  filter: '||events.newsroom.bi^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:51 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter ||events.newsroom.bi^
+  occurrances: 4
+- url: >-
+    https://mab.chartbeat.com/mab_strategy/headline_testing/get_strategy/?host=seattletimes.com&domain=seattletimes.com&path=%2Fseattle-news%2Fweather%2Fwatch-western-washington-residents-recover-after-bomb-cyclone-havoc%2F
+  query:
+    host: seattletimes.com
+    domain: seattletimes.com
+    path: >-
+      /seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+  filter: '||chartbeat.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:51 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter ||chartbeat.com^$third-party
+  occurrances: 1
+- url: https://a24397840812.cdn.optimizely.com/client_storage/a24397840812.html
+  query: null
+  filter: '||optimizely.com/client_storage/'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:51 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||optimizely.com/client_storage/
+  occurrances: 1
+- url: >-
+    https://region1.analytics.google.com/g/collect?v=2&tid=G-3BBN1BHX44&gtm=45je58i1v881200871z86707840za200zb6707840zd6707840&_p=1755703371003&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&tag_exp=101509157~102015666~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813&cid=1698972600.1755703372&ecid=1966617687&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=&ec_mode=a&_s=1&dl=https%3A%2F%2Fwww.seattletimes.com%2Fseattle-news%2Fweather%2Fwatch-western-washington-residents-recover-after-bomb-cyclone-havoc%2F&dr=&sid=1755703371&sct=1&seg=0&dt=WATCH%3A%20Western%20Washington%20residents%20recover%20after%20bomb%20cyclone%20havoc%20%7C%20The%20Seattle%20Times&tfd=1412
+  query:
+    v: 2
+    tid: G-3BBN1BHX44
+    gtm: 45je58i1v881200871z86707840za200zb6707840zd6707840
+    _p: 1755703371003
+    _gaz: 1
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    dma: 0
+    tag_exp: >-
+      101509157~102015666~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813
+    cid: 1698972600.1755702
+    ecid: 1966617687
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: ''
+    ec_mode: a
+    _s: 1
+    dl: >-
+      https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+    dr: ''
+    sid: 1755703371
+    sct: 1
+    seg: 0
+    dt: >-
+      WATCH: Western Washington residents recover after bomb cyclone havoc | The
+      Seattle Times
+    tfd: 1412
+  filter: '||analytics.google.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:51 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter
+        ||analytics.google.com^$third-party
+  occurrances: 4
+- url: >-
+    https://stats.g.doubleclick.net/g/collect?v=2&tid=G-3BBN1BHX44&cid=1698972600.1755703372&gtm=45je58i1v881200871z86707840za200zb6707840zd6707840&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=101509157~102015666~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813
+  query:
+    v: 2
+    tid: G-3BBN1BHX44
+    cid: 1698972600.1755702
+    gtm: 45je58i1v881200871z86707840za200zb6707840zd6707840
+    aip: 1
+    dma: 0
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    frm: 0
+    tag_exp: >-
+      101509157~102015666~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:51 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: https://events.newsroom.bi/data/rfv.php
+  query: null
+  filter: '||events.newsroom.bi^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:52 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter ||events.newsroom.bi^
+  occurrances: 1
+- url: >-
+    https://www.i.matheranalytics.com/i?e=pv&page=WATCH%3A%20Western%20Washington%20residents%20recover%20after%20bomb%20cyclone%20havoc%20%7C%20The%20Seattle%20Times&artid=17931863&artpubt=1732152040&artsrc=wordpress&arttype=Seattle%20Times%20video%20editor&artupt=1732207487&auth=Ramon%20Dompor&hier=seattle-news%7Cphoto-video%7Cvideo%7Cweather&ptype=story&paracnt=4&prem=1&sec=seattle-news&wrdcnt=108&tv=js-3.0.169&tna=Mather&aid=v1&p=web&tz=Europe%2FLondon&tzoff=-60&lang=en-GB&cs=UTF-8&navt=link&f_pdf=1&res=800x600&cd=24&cookie=1&f_es6=1&f_gears=2&tvltm=17&tid=2c135dd3-3a7e-4f58-b96b-e62b6d1bdc94&pid=b4a1333a-9f38-49e5-b0a1-7c3990285c6c&dtm=1755703372321&qnm=_matherq&visible=1&tabid=08217c18-1dfd-49d8-933a-99f55560ba57&url=https%3A%2F%2Fwww.seattletimes.com%2Fseattle-news%2Fweather%2Fwatch-western-washington-residents-recover-after-bomb-cyclone-havoc%2F&vp=1680x927&ds=1680x3108&tofa=1755703372&vid=1&lvidt=1755703372&duid=046b3d82-6cbe-4d07-8afd-6a2559518bca&cid=ma39482&mrk=93382992&cx=eyJwZXJmIjp7InN0YXJ0IjoiMTc1NTcwMzM3MDU2MSIsInJlZGlyQ250IjoiMCIsIm5hdlR5cGUiOiJsaW5rIiwiaGVhcFUiOiIzOC4yNzc2MjVtYiIsImhlYXBUIjoiNDMuODI4MTA1bWIiLCJmc3RQYWludCI6IjU3NiIsImZldGNoUyI6IjEiLCJkb21haW5TIjoiOSIsImRvbWFpbkUiOiIxMCIsImNvbm5TIjoiMTAiLCJjb25uRSI6IjM1Iiwic3NsUyI6IjIxIiwicmVxdVMiOiIzNSIsInJlc3BTIjoiNTAiLCJyZXNwRSI6IjU1IiwiZG9tTG9hZCI6IjU2IiwiZG9tSW50ZXIiOiI2NTEiLCJkb21Mb2FkUyI6Ijc1NCIsImRvbUxvYWRFIjoiNzU4In0sImlkZW50aXRpZXMiOlt7InR5cGUiOiJnYSIsImlkIjoiMTY5ODk3MjYwMCIsInJlZlRpbWUiOiIxNzU1NzAzMzcyMzIwIn1dLCJhdWRpZW5jZSI6W3sicHJvdmlkZXIiOiJ1c2VyREIiLCJzZWdtZW50cyI6WyJNQVRIRVJfUFdfR1JPVVBDXzIwMjUwNDIxIiwiTUFUSEVSX1UySV9QQVlXQUxMM18yMDIzMDkwNyJdLCJwYWdlSWQiOiJiNGExMzMzYS05ZjM4LTQ5ZTUtYjBhMS03YzM5OTAyODVjNmMifSx7InByb3ZpZGVyIjoiaVNlZ3MiLCJzZWdtZW50cyI6WyJNQVRIRVJfUFdfR1JPVVBDXzIwMjUwNDIxIiwiTUFUSEVSX1UySV9QQVlXQUxMM18yMDIzMDkwNyJdLCJwYWdlSWQiOiJiNGExMzMzYS05ZjM4LTQ5ZTUtYjBhMS03YzM5OTAyODVjNmMifV19
+  query:
+    e: pv
+    page: >-
+      WATCH: Western Washington residents recover after bomb cyclone havoc | The
+      Seattle Times
+    artid: 17931863
+    artpubt: 1732152040
+    artsrc: wordpress
+    arttype: Seattle Times video editor
+    artupt: 1732207487
+    auth: Ramon Dompor
+    hier: seattle-news|photo-video|video|weather
+    ptype: story
+    paracnt: 4
+    prem: 1
+    sec: seattle-news
+    wrdcnt: 108
+    tv: js-3.0.169
+    tna: Mather
+    aid: v1
+    p: web
+    tz: Europe/London
+    tzoff: -60
+    lang: en-GB
+    cs: UTF-8
+    navt: link
+    f_pdf: 1
+    res: 800x600
+    cd: 24
+    cookie: 1
+    f_es6: 1
+    f_gears: 2
+    tvltm: 17
+    tid: 2c135dd3-3a7e-4f58-b96b-e62b6d1bdc94
+    pid: b4a1333a-9f38-49e5-b0a1-7c3990285c6c
+    dtm: 1755703372321
+    qnm: _matherq
+    visible: 1
+    tabid: 08217c18-1dfd-49d8-933a-99f55560ba57
+    url: >-
+      https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+    vp: 1680x927
+    ds: 1680x3108
+    tofa: 1755703372
+    vid: 1
+    lvidt: 1755703372
+    duid: 046b3d82-6cbe-4d07-8afd-6a2559518bca
+    cid: ma39482
+    mrk: 93382992
+    cx: >-
+      eyJwZXJmIjp7InN0YXJ0IjoiMTc1NTcwMzM3MDU2MSIsInJlZGlyQ250IjoiMCIsIm5hdlR5cGUiOiJsaW5rIiwiaGVhcFUiOiIzOC4yNzc2MjVtYiIsImhlYXBUIjoiNDMuODI4MTA1bWIiLCJmc3RQYWludCI6IjU3NiIsImZldGNoUyI6IjEiLCJkb21haW5TIjoiOSIsImRvbWFpbkUiOiIxMCIsImNvbm5TIjoiMTAiLCJjb25uRSI6IjM1Iiwic3NsUyI6IjIxIiwicmVxdVMiOiIzNSIsInJlc3BTIjoiNTAiLCJyZXNwRSI6IjU1IiwiZG9tTG9hZCI6IjU2IiwiZG9tSW50ZXIiOiI2NTEiLCJkb21Mb2FkUyI6Ijc1NCIsImRvbUxvYWRFIjoiNzU4In0sImlkZW50aXRpZXMiOlt7InR5cGUiOiJnYSIsImlkIjoiMTY5ODk3MjYwMCIsInJlZlRpbWUiOiIxNzU1NzAzMzcyMzIwIn1dLCJhdWRpZW5jZSI6W3sicHJvdmlkZXIiOiJ1c2VyREIiLCJzZWdtZW50cyI6WyJNQVRIRVJfUFdfR1JPVVBDXzIwMjUwNDIxIiwiTUFUSEVSX1UySV9QQVlXQUxMM18yMDIzMDkwNyJdLCJwYWdlSWQiOiJiNGExMzMzYS05ZjM4LTQ5ZTUtYjBhMS03YzM5OTAyODVjNmMifSx7InByb3ZpZGVyIjoiaVNlZ3MiLCJzZWdtZW50cyI6WyJNQVRIRVJfUFdfR1JPVVBDXzIwMjUwNDIxIiwiTUFUSEVSX1UySV9QQVlXQUxMM18yMDIzMDkwNyJdLCJwYWdlSWQiOiJiNGExMzMzYS05ZjM4LTQ5ZTUtYjBhMS03YzM5OTAyODVjNmMifV19
+  filter: '||matheranalytics.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:52 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter ||matheranalytics.com^
+  occurrances: 1
+- url: https://events.newsroom.bi/recirculation/recirculation.php
+  query: null
+  filter: '||events.newsroom.bi^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:52 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter ||events.newsroom.bi^
+  occurrances: 2
+- url: >-
+    https://gum.criteo.com/sid/json?origin=prebid&topUrl=https%3A%2F%2Fwww.seattletimes.com%2F&domain=www.seattletimes.com&cw=1&lsw=1&us_privacy=1YNN
+  query:
+    origin: prebid
+    topUrl: https://www.seattletimes.com/
+    domain: www.seattletimes.com
+    cw: 1
+    lsw: 1
+    us_privacy: 1YNN
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:52 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter ||criteo.com^$third-party
+  occurrances: 1
+- url: >-
+    https://fid.agkn.com/f?apiKey=2254903614&r=https%3A%2F%2Fwww.seattletimes.com%2Fseattle-news%2Fweather%2Fwatch-western-washington-residents-recover-after-bomb-cyclone-havoc%2F
+  query:
+    apiKey: 2254903614
+    r: >-
+      https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+  filter: '||agkn.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:52 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter ||agkn.com^
+  occurrances: 1
+- url: https://id5-sync.com/api/config/prebid
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:52 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter ||id5-sync.com^
+  occurrances: 1
+- url: https://fundingchoicesmessages.google.com/i/81279359?ers=3
+  query:
+    ers: 3
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:22:52 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: https://lb.eu-1-id5-sync.com/lb/v1
+  query: null
+  filter: '||eu-1-id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:52 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter ||eu-1-id5-sync.com^
+  occurrances: 1
+- url: https://id5-sync.com/g/v2/1016.json
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:52 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter ||id5-sync.com^
+  occurrances: 1
+- url: https://logx.optimizely.com/v1/events
+  query: null
+  filter: '||logx.optimizely.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:52 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter ||logx.optimizely.com^
+  occurrances: 1
+- url: >-
+    https://fundingchoicesmessages.google.com/el/AGSKWxUIjw7HTP5XgJvha7UzewjADKVZ8A1YLf22sHzL_ftpYl3hpU2jrcaQlSNzhDP-hIMzWxlPO00neA1lok3oG0q4eeEJ6LHFz7NKUrxTpw0p8BF2Uq4ZE_4tj4VJV3SURzhbcY9gGQ==
+  query: null
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:22:52 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 3
+- url: >-
+    https://fundingchoicesmessages.google.com/f/AGSKWxVMt_lLTripEo2UdPgySn9zhhdfOPRwKeuJOq5yZoeKlRcFBHKy1v-LUHZlTRQ3NDEGKULGNzGCYVz7pd_j8ZCcB7vaJVd52hWMp9GbvpsqvZImZGi1bANg4DfnqWR8SZuYoiXTLw==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1NzAzMzcyLDk2MTAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly93d3cuc2VhdHRsZXRpbWVzLmNvbS9zZWF0dGxlLW5ld3Mvd2VhdGhlci93YXRjaC13ZXN0ZXJuLXdhc2hpbmd0b24tcmVzaWRlbnRzLXJlY292ZXItYWZ0ZXItYm9tYi1jeWNsb25lLWhhdm9jLyIsbnVsbCxbWzgsInJnLVRVUk84RGJ3Il0sWzksImVuLUdCIl0sWzE5LCIxIl0sWzE3LCJbMF0iXSxbMjQsIiJdLFsyOSwiZmFsc2UiXV1d
+  query:
+    fccs: >-
+      W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1NzAzMzcyLDk2MTAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly93d3cuc2VhdHRsZXRpbWVzLmNvbS9zZWF0dGxlLW5ld3Mvd2VhdGhlci93YXRjaC13ZXN0ZXJuLXdhc2hpbmd0b24tcmVzaWRlbnRzLXJlY292ZXItYWZ0ZXItYm9tYi1jeWNsb25lLWhhdm9jLyIsbnVsbCxbWzgsInJnLVRVUk84RGJ3Il0sWzksImVuLUdCIl0sWzE5LCIxIl0sWzE3LCJbMF0iXSxbMjQsIiJdLFsyOSwiZmFsc2UiXV1d
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:22:52 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: https://static.chartbeat.com/js/chartbeat.js
+  query: null
+  filter: '||static.chartbeat.com/js/chartbeat.js$script,redirect=chartbeat.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:53 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter
+        ||static.chartbeat.com/js/chartbeat.js$script,redirect=chartbeat.js
+  occurrances: 1
+- url: >-
+    https://prd.jwpltx.com/v1/jwplayer6/ping.gif?h=1875045211&e=e&n=8836886493242001&abc=0&aid=u_FQNjvVEeuo7Yavw6dXlQ&amp=0&ask=XWiiz0hS&at=1&c=1&ccp=0&cp=0&d=0&eb=0&ed=6&emi=g4ajtu8g56sj&i=0&id=zEcSd4TC&lid=1wyfrux1yecp&lsa=set&mt=0&pbd=1&pbr=1&pgi=eiyztf1d0my9&ph=1&pid=ueDh6oRX&pii=0&pl=675&plc=1&pli=ssqpq11trbeh&pp=hlsjs&ppm=VOD&prc=1&ps=4&pss=1&pt=WATCH%3A%20Western%20Washington%20residents%20recover%20after%20bomb%20cyclone%20havoc%20%7C%20The%20Seattle%20Times&pu=https%3A%2F%2Fwww.seattletimes.com%2Fseattle-news%2Fweather%2Fwatch-western-washington-residents-recover-after-bomb-cyclone-havoc%2F&pv=8.38.3&pyc=0&s=1&sdk=0&stc=1&stpe=0&t=WATCH%3A%20Downed%20trees%20litter%20Puget%20Sound%20in%20bomb%20cyclone%20aftermath&tv=4.0.9&vb=0&vi=0.43&vl=90&wd=1200&ab=1&cae=0&cb=1&cdid=jwplayer-featured-media-zEcSd4TC&cme=0&dd=0&flc=0&fv=&ga=1&lng=en-US&mk=hls&mu=https%3A%2F%2Fcdn.jwplayer.com%2Fmanifests%2FzEcSd4TC.m3u8&pbc=0&pd=2&pdr=&plng=en-US&plt=1900&pni=1&po=0&pogt=WATCH%3A%20Western%20Washington%20residents%20recover%20after%20bomb%20cyclone%20havoc&pvt=1&rf=%2F%2Fcdn.jwplayer.com%2Fv2%2Fplaylists%2F9egPoLDw%3Frelated_media_id%3DMEDIAID&sn=%7B%22controlbar%22%3A%7B%22background%22%3A%22rgba(0%2C0%2C0%2C0)%22%2C%22icons%22%3A%22rgba(255%2C255%2C255%2C0.8)%22%2C%22iconsActive%22%3A%22%23FFFFFF%22%2C%22text%22%3A%22%23FFFFFF%22%7D%2C%22menus%22%3A%7B%22background%22%3A%22%23333333%22%2C%22text%22%3A%22rgba(255%2C255%2C255%2C0.8)%22%2C%22textActive%22%3A%22%23FFFFFF%22%7D%2C%22timeslider%22%3A%7B%22progress%22%3A%22%23F2F2F2%22%2C%22rail%22%3A%22rgba(255%2C255%2C255%2C0.3)%22%7D%2C%22tooltips%22%3A%7B%22background%22%3A%22%23FFFFFF%22%2C%22text%22%3A%22%23000000%22%7D%7D&sp=0&st=990&sa=1755703372443
+  query:
+    h: 1875045211
+    e: e
+    'n': 8836886493242001
+    abc: 0
+    aid: u_FQNjvVEeuo7Yavw6dXlQ
+    amp: 0
+    ask: XWiiz0hS
+    at: 1
+    c: 1
+    ccp: 0
+    cp: 0
+    d: 0
+    eb: 0
+    ed: 6
+    emi: g4ajtu8g56sj
+    i: 0
+    id: zEcSd4TC
+    lid: 1wyfrux1yecp
+    lsa: set
+    mt: 0
+    pbd: 1
+    pbr: 1
+    pgi: eiyztf1d0my9
+    ph: 1
+    pid: ueDh6oRX
+    pii: 0
+    pl: 675
+    plc: 1
+    pli: ssqpq11trbeh
+    pp: hlsjs
+    ppm: VOD
+    prc: 1
+    ps: 4
+    pss: 1
+    pt: >-
+      WATCH: Western Washington residents recover after bomb cyclone havoc | The
+      Seattle Times
+    pu: >-
+      https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+    pv: 8.38.3
+    pyc: 0
+    s: 1
+    sdk: 0
+    stc: 1
+    stpe: 0
+    t: 'WATCH: Downed trees litter Puget Sound in bomb cyclone aftermath'
+    tv: 4.0.9
+    vb: 0
+    vi: 0.43
+    vl: 90
+    wd: 1200
+    ab: 1
+    cae: 0
+    cb: 1
+    cdid: jwplayer-featured-media-zEcSd4TC
+    cme: 0
+    dd: 0
+    flc: 0
+    fv: ''
+    ga: 1
+    lng: en-US
+    mk: hls
+    mu: https://cdn.jwplayer.com/manifests/zEcSd4TC.m3u8
+    pbc: 0
+    pd: 2
+    pdr: ''
+    plng: en-US
+    plt: 1900
+    pni: 1
+    po: 0
+    pogt: 'WATCH: Western Washington residents recover after bomb cyclone havoc'
+    pvt: 1
+    rf: //cdn.jwplayer.com/v2/playlists/9egPoLDw?related_media_id=MEDIAID
+    sn:
+      controlbar:
+        background: rgba(0,0,0,0)
+        icons: rgba(255,255,255,0.8)
+        iconsActive: '#FFFFFF'
+        text: '#FFFFFF'
+      menus:
+        background: '#333333'
+        text: rgba(255,255,255,0.8)
+        textActive: '#FFFFFF'
+      timeslider:
+        progress: '#F2F2F2'
+        rail: rgba(255,255,255,0.3)
+      tooltips:
+        background: '#FFFFFF'
+        text: '#000000'
+    sp: 0
+    st: 990
+    sa: 1755703372443
+  filter: /ping.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:53 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter /ping.gif?
+  occurrances: 2
+- url: https://sb.scorecardresearch.com/c2/6950471/cs.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:53 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: >-
+    https://ping.chartbeat.net/ping?h=seattletimes.com&p=%2Fseattle-news%2Fweather%2Fwatch-western-washington-residents-recover-after-bomb-cyclone-havoc%2F&u=nK8idDoIjGcB4WWDP&d=seattletimes.com&g=22565&g0=seattle-news&g1=Ramon%20Dompor&g7=1732207487000&n=1&f=00001&c=0&x=0&m=0&y=3811&o=1680&w=927&j=45&R=1&W=0&I=0&E=0&e=0&r=&PA=https%3A%2F%2Fwww.seattletimes.com%2Fseattle-news%2Fweather%2Fwatch-western-washington-residents-recover-after-bomb-cyclone-havoc%2F&b=2769&t=CsbA9AB-svfWBebHKYluHzLBd2EWA&V=150&i=WATCH%3A%20Western%20Washington%20residents%20recover%20after%20bomb%20cyclone%20havoc&tz=-60&_acct=anon&sn=1&sv=ktdkZCvcImeBAXkEytGYBZohrll&sr=external&sd=1&im=067b0ff3&_
+  query:
+    h: seattletimes.com
+    p: >-
+      /seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+    u: nK8idDoIjGcB4WWDP
+    d: seattletimes.com
+    g: 22565
+    g0: seattle-news
+    g1: Ramon Dompor
+    g7: 1732207487000
+    'n': 1
+    f: '00001'
+    c: 0
+    x: 0
+    m: 0
+    'y': 3811
+    o: 1680
+    w: 927
+    j: 45
+    R: 1
+    W: 0
+    I: 0
+    E: 0
+    e: 0
+    r: ''
+    PA: >-
+      https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+    b: 2769
+    t: CsbA9AB-svfWBebHKYluHzLBd2EWA
+    V: 150
+    i: 'WATCH: Western Washington residents recover after bomb cyclone havoc'
+    tz: -60
+    _acct: anon
+    sn: 1
+    sv: ktdkZCvcImeBAXkEytGYBZohrll
+    sr: external
+    sd: 1
+    im: 067b0ff3
+    _: null
+  filter: /ping?h=
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:53 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter /ping?h=
+  occurrances: 1
+- url: https://sb.scorecardresearch.com/internal-c2/default/cs.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:53 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://ams-pageview-public.s3.amazonaws.com/1x1-pixel.png?id=2193d8ce5c29
+  query:
+    id: 2193d8ce5c29
+  filter: '||ams-pageview-public.s3.amazonaws.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:53 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter
+        ||ams-pageview-public.s3.amazonaws.com^
+  occurrances: 1
+- url: https://events.newsroom.bi/multimedia.php
+  query: null
+  filter: '||events.newsroom.bi^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:22:54 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with easyprivacy.txt filter ||events.newsroom.bi^
+  occurrances: 3
+- url: >-
+    https://www.seattletimes.com/wp-content/plugins/st-user-messaging/dist/st-user-messaging-764-bundle.js?ver=1e939e887ccb3984e95a
+  query:
+    ver: 1e939e887ccb3984e95a
+  filter: '||seattletimes.com/wp-content/plugins/st-user-messaging/$script'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:22:54 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with fanboy-annoyance.txt filter
+        ||seattletimes.com/wp-content/plugins/st-user-messaging/$script
+  occurrances: 1
+- url: >-
+    https://www.seattletimes.com/wp-content/plugins/st-user-messaging/dist/st-user-messaging-259-bundle.js?ver=1d8f5e9b88ec9224b3b6
+  query:
+    ver: 1d8f5e9b88ec9224b3b6
+  filter: '||seattletimes.com/wp-content/plugins/st-user-messaging/$script'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:22:54 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with fanboy-annoyance.txt filter
+        ||seattletimes.com/wp-content/plugins/st-user-messaging/$script
+  occurrances: 1
+- url: >-
+    https://www.seattletimes.com/wp-content/plugins/st-user-messaging/dist/st-user-messaging-newslettersignupsplashdesktop-bundle.js?ver=19506b212f7ec610415a
+  query:
+    ver: 19506b212f7ec610415a
+  filter: '||seattletimes.com/wp-content/plugins/st-user-messaging/$script'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 15:22:54 GMT
+  stack:
+    - fileName: >-
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+      source: >-
+        requested from
+        https://www.seattletimes.com/seattle-news/weather/watch-western-washington-residents-recover-after-bomb-cyclone-havoc/
+        and matched with fanboy-annoyance.txt filter
+        ||seattletimes.com/wp-content/plugins/st-user-messaging/$script
+  occurrances: 1

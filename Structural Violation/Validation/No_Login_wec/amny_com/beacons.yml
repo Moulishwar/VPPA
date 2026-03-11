@@ -1,0 +1,689 @@
+- url: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=6.8.2
+  query:
+    ver: 6.8.2
+  filter: '||sail-horizon.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:17:49 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with fanboy-annoyance.txt filter
+        ||sail-horizon.com^$third-party
+  occurrances: 1
+- url: https://www.googletagmanager.com/gtag/js?id=UA-42545688-2
+  query:
+    id: UA-42545688-2
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:49 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 2
+- url: https://static.getclicky.com/js
+  query: null
+  filter: '||getclicky.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:49 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with easyprivacy.txt filter ||getclicky.com^$third-party
+  occurrances: 1
+- url: https://cdn01.basis.net/assets/up.js?um=1
+  query:
+    um: 1
+  filter: '||basis.net/assets/up.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:49 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with easyprivacy.txt filter ||basis.net/assets/up.js
+  occurrances: 1
+- url: https://cdn.parsely.com/keys/amny.com/p.js
+  query: null
+  filter: '||parsely.com/keys/$script,third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:50 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with easyprivacy.txt filter
+        ||parsely.com/keys/$script,third-party
+  occurrances: 1
+- url: https://stats.wp.com/e-202534.js
+  query: null
+  filter: '||stats.wp.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:50 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with easyprivacy.txt filter ||stats.wp.com^
+  occurrances: 1
+- url: https://secure.quantserve.com/quant.js
+  query: null
+  filter: '||quantserve.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:50 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with easyprivacy.txt filter ||quantserve.com^
+  occurrances: 1
+- url: https://cdn.keywee.co/dist/analytics.min.js
+  query: null
+  filter: '||keywee.co^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:50 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with easyprivacy.txt filter ||keywee.co^$third-party
+  occurrances: 1
+- url: https://cavecurtain.com/scripts/81fbb54c5a758194b29864aa9486e7d7c7e6.js
+  query: null
+  filter: '||cavecurtain.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:50 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with easyprivacy.txt filter ||cavecurtain.com^
+  occurrances: 1
+- url: >-
+    https://pixel.wp.com/g.gif?v=ext&blog=228294986&post=137727239&tz=-4&srv=www.amny.com&hp=vip&j=1%3A14.9.1&host=www.amny.com&ref=&fcp=952&rand=0.12492009264170323
+  query:
+    v: ext
+    blog: 228294986
+    post: 137727239
+    tz: -4
+    srv: www.amny.com
+    hp: vip
+    j: 1:14.9.1
+    host: www.amny.com
+    ref: ''
+    fcp: 952
+    rand: 0.12492009264170323
+  filter: '||pixel.wp.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:50 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with easyprivacy.txt filter ||pixel.wp.com^
+  occurrances: 1
+- url: >-
+    https://in.getclicky.com/in.php?site_id=101216176&href=%2Fvideo%2Fvideo-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online%2F&title=Romance%20Scams%20Highlighted%20in%20Holiday%20Online%20Safety%20Tips&res=800x600&lang=en-GB&tz=Europe%2FLondon&tc=10&ck=1&x=dap8zo
+  query:
+    site_id: 101216176
+    href: >-
+      /video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+    title: Romance Scams Highlighted in Holiday Online Safety Tips
+    res: 800x600
+    lang: en-GB
+    tz: Europe/London
+    tc: 10
+    ck: 1
+    x: dap8zo
+  filter: '||getclicky.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:51 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with easyprivacy.txt filter ||getclicky.com^$third-party
+  occurrances: 1
+- url: https://www.google-analytics.com/analytics.js
+  query: null
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:51 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with easyprivacy.txt filter
+        ||google-analytics.com^$third-party
+  occurrances: 1
+- url: https://rules.quantcount.com/rules-p-b9L3JGn1-4d-_.js
+  query: null
+  filter: '||quantcount.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:51 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with easyprivacy.txt filter ||quantcount.com^$third-party
+  occurrances: 1
+- url: https://cdn.keywee.co/dist/analytics-1.5.12.min.js
+  query: null
+  filter: '||keywee.co^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:51 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with easyprivacy.txt filter ||keywee.co^$third-party
+  occurrances: 1
+- url: https://fundingchoicesmessages.google.com/i/1048906?ers=3
+  query:
+    ers: 3
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:17:51 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: https://cdn.keywee.co/config/158.js
+  query: null
+  filter: '||keywee.co^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:51 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with easyprivacy.txt filter ||keywee.co^$third-party
+  occurrances: 1
+- url: >-
+    https://fundingchoicesmessages.google.com/i/ca-pub-6749561928889346?href=https%3A%2F%2Fwww.amny.com%2Fvideo%2Fvideo-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online&ers=2
+  query:
+    href: >-
+      https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online
+    ers: 2
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:17:51 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: >-
+    https://region1.analytics.google.com/g/collect?v=2&tid=G-XJYLNCK4WG&gtm=45je58i1h1v890236505za200&_p=1755688670515&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&tag_exp=101509157~102015666~103116026~103200004~103233427~104527906~104528501~104630779~104630781~104684208~104684211~104948813&cid=207751926.1755688671&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=&_eu=AAAI&_s=1&sid=1755688671&sct=1&seg=0&dl=https%3A%2F%2Fwww.amny.com%2Fvideo%2Fvideo-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online%2F&dt=Romance%20Scams%20Highlighted%20in%20Holiday%20Online%20Safety%20Tips&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=1731
+  query:
+    v: 2
+    tid: G-XJYLNCK4WG
+    gtm: 45je58i1h1v890236505za200
+    _p: 1755688670515
+    _gaz: 1
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    dma: 0
+    tag_exp: >-
+      101509157~102015666~103116026~103200004~103233427~104527906~104528501~104630779~104630781~104684208~104684211~104948813
+    cid: 207751926.17556888
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: ''
+    _eu: AAAI
+    _s: 1
+    sid: 1755688671
+    sct: 1
+    seg: 0
+    dl: >-
+      https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+    dt: Romance Scams Highlighted in Holiday Online Safety Tips
+    en: page_view
+    _fv: 1
+    _nsi: 1
+    _ss: 1
+    tfd: 1731
+  filter: '||analytics.google.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:51 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with easyprivacy.txt filter
+        ||analytics.google.com^$third-party
+  occurrances: 2
+- url: >-
+    https://stats.g.doubleclick.net/g/collect?v=2&tid=G-XJYLNCK4WG&cid=207751926.1755688671&gtm=45je58i1h1v890236505za200&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=101509157~102015666~103116026~103200004~103233427~104527906~104528501~104630779~104630781~104684208~104684211~104948813
+  query:
+    v: 2
+    tid: G-XJYLNCK4WG
+    cid: 207751926.17556888
+    gtm: 45je58i1h1v890236505za200
+    aip: 1
+    dma: 0
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    frm: 0
+    tag_exp: >-
+      101509157~102015666~103116026~103200004~103233427~104527906~104528501~104630779~104630781~104684208~104684211~104948813
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:51 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: https://pixel-sync.sitescout.com/dmp/asyncPixelSync
+  query: null
+  filter: '||sitescout.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:51 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||sitescout.com^$third-party
+  occurrances: 1
+- url: >-
+    https://pixel.sitescout.com/up/022704a675d5c4cd?cntr_url=https%3A%2F%2Fwww.amny.com%2Fvideo%2Fvideo-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online%2F
+  query:
+    cntr_url: >-
+      https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+  filter: '||sitescout.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:51 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with easyprivacy.txt filter ||sitescout.com^$third-party
+  occurrances: 1
+- url: https://cdn.keywee.co/dist/sp-2.9.1.js
+  query: null
+  filter: '||keywee.co^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:51 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with easyprivacy.txt filter ||keywee.co^$third-party
+  occurrances: 1
+- url: https://connect.facebook.net/en_US/fbevents.js
+  query: null
+  filter: /fbevents.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:51 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with easyprivacy.txt filter /fbevents.js
+  occurrances: 1
+- url: >-
+    https://pixel.quantserve.com/pixel;r=19450013;rf=0;a=p-b9L3JGn1-4d-_;url=https%3A%2F%2Fwww.amny.com%2Fvideo%2Fvideo-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online%2F;ns=0;ce=1;qjs=1;qv=228ee872-20250820103301;ref=;dst=1;et=1755688671554;tzo=-60;ogl=locale.en_US%2Ctype.article%2Ctitle.Romance%20Scams%20Highlighted%20in%20Holiday%20Online%20Safety%20Tips%2Cdescription.Romance%20scams%20and%20online%20safety%20are%20spotlighted%20in%20a%20new%20video%252C%20providing%20tips%20f%2Curl.https%3A%2F%2Fwww%252Eamny%252Ecom%2Fvideo%2Fvideo-protect-yourself-this-holiday-season-avoid-roma%2Csite_name.amNewYork%2Cupdated_time.2025-01-07T05%3A39%3A14-05%3A00%2Cimage.https%3A%2F%2Fwww%252Eamny%252Ecom%2Fwp-content%2Fuploads%2F2024%2F12%2FGettyImages-1467438295%252Ejpg%3Fquali%2Cimage%3Asecure_url.https%3A%2F%2Fwww%252Eamny%252Ecom%2Fwp-content%2Fuploads%2F2024%2F12%2FGettyImages-1467438295%252Ejpg%3Fquali%2Cimage%3Aalt.romance%2Cvideo.https%3A%2F%2Fwww%252Eyoutube%252Ecom%2Fembed%2FeDcAba7kLfs;d=amny.com;uht=2;fpan=1;fpa=P1-c65caf20-1417-48f7-bdbe-3824e7e11406;pbc=;_ses=a9572cba-50cb-4be3-aaf4-8a9c36fab7c0;_seg=0;_ss=1;gdpr=0;mdl=
+  query: null
+  filter: '||quantserve.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:51 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with easyprivacy.txt filter ||quantserve.com^
+  occurrances: 1
+- url: >-
+    https://pixel.keywee.co/i?stm=1755688671642&e=pv&url=https%3A%2F%2Fwww.amny.com%2Fvideo%2Fvideo-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online%2F&page=Romance%20Scams%20Highlighted%20in%20Holiday%20Online%20Safety%20Tips&tv=js-2.9.1&tna=cf&aid=158&p=web&tz=Europe%2FLondon&lang=en-GB&cs=UTF-8&f_pdf=1&f_qt=0&f_realp=0&f_wma=0&f_dir=0&f_fla=0&f_java=0&f_gears=0&f_ag=0&res=800x600&cd=24&cookie=1&f_passive=1&f_wheel=wheel&eid=3e53d25f-1ccf-44d4-ac61-a96bb23b19c6&dtm=1755688671640&vp=1680x927&ds=1680x6684&vid=1&sid=e4551c97-9cfb-443b-9444-07240a344435&duid=09370c55-d16c-41b3-8e53-3cb5340aaa30&fp=485454407
+  query:
+    stm: 1755688671642
+    e: pv
+    url: >-
+      https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+    page: Romance Scams Highlighted in Holiday Online Safety Tips
+    tv: js-2.9.1
+    tna: cf
+    aid: 158
+    p: web
+    tz: Europe/London
+    lang: en-GB
+    cs: UTF-8
+    f_pdf: 1
+    f_qt: 0
+    f_realp: 0
+    f_wma: 0
+    f_dir: 0
+    f_fla: 0
+    f_java: 0
+    f_gears: 0
+    f_ag: 0
+    res: 800x600
+    cd: 24
+    cookie: 1
+    f_passive: 1
+    f_wheel: wheel
+    eid: 3e53d25f-1ccf-44d4-ac61-a96bb23b19c6
+    dtm: 1755688671640
+    vp: 1680x927
+    ds: 1680x6684
+    vid: 1
+    sid: e4551c97-9cfb-443b-9444-07240a344435
+    duid: 09370c55-d16c-41b3-8e53-3cb5340aaa30
+    fp: 485454407
+  filter: '||keywee.co^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:51 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with easyprivacy.txt filter ||keywee.co^$third-party
+  occurrances: 1
+- url: >-
+    https://connect.facebook.net/signals/config/278428291008855?v=2.9.225&r=stable&domain=www.amny.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137
+  query:
+    v: 2.9.225
+    r: stable
+    domain: www.amny.com
+    hme: 3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8
+    ex_m: >-
+      84,145,126,18,119,59,40,120,65,58,133,73,13,83,26,114,105,63,66,113,130,92,135,7,3,4,6,5,2,74,82,136,210,157,53,215,212,213,46,172,25,62,219,218,160,28,52,8,55,78,79,80,85,109,27,24,112,108,107,127,64,129,128,42,110,51,102,12,132,37,201,203,167,21,22,23,15,16,36,33,34,69,75,77,90,118,121,38,91,19,17,96,60,31,123,122,124,115,20,30,50,89,131,29,182,153,259,199,143,185,178,87,111,68,100,45,39,98,99,104,49,14,106,97,56,41,93,44,47,0,81,134,1,103,11,101,9,48,76,54,125,57,95,72,71,43,116,70,67,61,94,86,35,117,32,88,10,137
+  filter: '||connect.facebook.net/signals/$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:51 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with easyprivacy.txt filter
+        ||connect.facebook.net/signals/$third-party
+  occurrances: 1
+- url: >-
+    https://fundingchoicesmessages.google.com/el/AGSKWxUR8qCu7NcXssDMEuZE7nUYhRnHk9cC3GvoM7d7XcWLURCiOwS1cOziec0W5ovjnWNZkQ46oPnF1r6LiLbW5AVvgtvMWsgs5qID_5QZf0hgvXO6BD58os9N9grxRHxwxKGwAHL29Q==
+  query: null
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:17:51 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 3
+- url: >-
+    https://fundingchoicesmessages.google.com/f/AGSKWxW3IM5dVEvbJmVAGYDEMWiNLtDdoI0Rkf2BL-U7EhD-MuUJAif3RyRWQL7D8hZCEBGCyKN3YFdmz5DW7a52MowgcpVE-m9eeVbNpoB2Q_3L3uusMsEGF2RaxXiqAkyUrPNF-HMFww==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1Njg4NjcxLDgzOTAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly93d3cuYW1ueS5jb20vdmlkZW8vdmlkZW8tcHJvdGVjdC15b3Vyc2VsZi10aGlzLWhvbGlkYXktc2Vhc29uLWF2b2lkLXJvbWFuY2Utc2NhbXMtYW5kLXN0YXktc2FmZS1vbmxpbmUvIixudWxsLFtbMjYsIjEzIl0sWzgsInJnLVRVUk84RGJ3Il0sWzksImVuLUdCIl0sWzE5LCIxIl0sWzE3LCJbMF0iXSxbMjQsIiJdLFsyNSwiW1s5NTM1OTI2MV1dIl0sWzI5LCJmYWxzZSJdXV0
+  query:
+    fccs: >-
+      W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1Njg4NjcxLDgzOTAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly93d3cuYW1ueS5jb20vdmlkZW8vdmlkZW8tcHJvdGVjdC15b3Vyc2VsZi10aGlzLWhvbGlkYXktc2Vhc29uLWF2b2lkLXJvbWFuY2Utc2NhbXMtYW5kLXN0YXktc2FmZS1vbmxpbmUvIixudWxsLFtbMjYsIjEzIl0sWzgsInJnLVRVUk84RGJ3Il0sWzksImVuLUdCIl0sWzE5LCIxIl0sWzE3LCJbMF0iXSxbMjQsIiJdLFsyNSwiW1s5NTM1OTI2MV1dIl0sWzI5LCJmYWxzZSJdXV0
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:17:51 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: https://cavecurtain.com/u/o1wtmqvvly2p5ulp19t2rmrfm61ttle7gtcy4pax8g
+  query: null
+  filter: '||cavecurtain.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:51 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with easyprivacy.txt filter ||cavecurtain.com^
+  occurrances: 1
+- url: https://cavecurtain.com/o1x5abhbmzb1uh2z7qjxjksjmc9aocjc429mrvrrnk
+  query: null
+  filter: '||cavecurtain.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:51 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with easyprivacy.txt filter ||cavecurtain.com^
+  occurrances: 1
+- url: >-
+    https://www.facebook.com/tr/?id=278428291008855&ev=KWCEPV&dl=https%3A%2F%2Fwww.amny.com%2Fvideo%2Fvideo-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online%2F&rl=&if=false&ts=1755688672044&cd[noad30]=1&cd[noadcm]=1&cd[nokart]=0&cd[pvps]=1&cd[slensec]=0&cd[ar30d]=1&cd[arcm]=1&cd[kar30d]=0&cd[karcm]=0&cd[ts30d]=0&cd[tscm]=0&cd[kru]=0&sw=800&sh=600&v=2.9.225&r=stable&ec=0&o=4126&fbp=fb.1.1755688672040.638067515299032019&ler=empty&plt=1234.5&it=1755688671804&coo=false&dpo=LDU&dpoco=0&dpost=0&tm=2&cdl=&rqm=GET
+  query:
+    id: 278428291008855
+    ev: KWCEPV
+    dl: >-
+      https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+    rl: ''
+    if: false
+    ts: 1755688672044
+    cd[noad30]: 1
+    cd[noadcm]: 1
+    cd[nokart]: 0
+    cd[pvps]: 1
+    cd[slensec]: 0
+    cd[ar30d]: 1
+    cd[arcm]: 1
+    cd[kar30d]: 0
+    cd[karcm]: 0
+    cd[ts30d]: 0
+    cd[tscm]: 0
+    cd[kru]: 0
+    sw: 800
+    sh: 600
+    v: 2.9.225
+    r: stable
+    ec: 0
+    o: 4126
+    fbp: fb.1.1755688672040.638067515299032019
+    ler: empty
+    plt: 1234.5
+    it: 1755688671804
+    coo: false
+    dpo: LDU
+    dpoco: 0
+    dpost: 0
+    tm: 2
+    cdl: ''
+    rqm: GET
+  filter: .facebook.com/tr/$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:52 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with easyprivacy.txt filter .facebook.com/tr/$image
+  occurrances: 2
+- url: >-
+    https://www.facebook.com/privacy_sandbox/pixel/register/trigger/?id=278428291008855&ev=PageView&dl=https%3A%2F%2Fwww.amny.com%2Fvideo%2Fvideo-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online%2F&rl=&if=false&ts=1755688672049&sw=800&sh=600&v=2.9.225&r=stable&ec=1&o=4126&fbp=fb.1.1755688672040.638067515299032019&ler=empty&pmd[title]=Romance%20Scams%20Highlighted%20in%20Holiday%20Online%20Safety%20Tips&plt=1234.5&it=1755688671804&coo=false&dpo=LDU&dpoco=0&dpost=0&tm=1&cdl=&rqm=FGET
+  query:
+    id: 278428291008855
+    ev: PageView
+    dl: >-
+      https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+    rl: ''
+    if: false
+    ts: 1755688672049
+    sw: 800
+    sh: 600
+    v: 2.9.225
+    r: stable
+    ec: 1
+    o: 4126
+    fbp: fb.1.1755688672040.638067515299032019
+    ler: empty
+    pmd[title]: Romance Scams Highlighted in Holiday Online Safety Tips
+    plt: 1234.5
+    it: 1755688671804
+    coo: false
+    dpo: LDU
+    dpoco: 0
+    dpost: 0
+    tm: 1
+    cdl: ''
+    rqm: FGET
+  filter: '&ev=PageView&'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:52 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with easyprivacy.txt filter &ev=PageView&
+  occurrances: 1
+- url: https://www.youtube.com/generate_204?s_HoTQ
+  query:
+    s_HoTQ: null
+  filter: /generate_204?$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:52 GMT
+  stack:
+    - fileName: https://www.youtube.com/embed/eDcAba7kLfs?si=YJJqFIKE4s2brtD4
+      source: >-
+        requested from
+        https://www.youtube.com/embed/eDcAba7kLfs?si=YJJqFIKE4s2brtD4 and
+        matched with easyprivacy.txt filter /generate_204?$image
+  occurrances: 1
+- url: https://play.google.com/log?hasfast=true&authuser=0&format=json
+  query:
+    hasfast: true
+    authuser: 0
+    format: json
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:52 GMT
+  stack:
+    - fileName: https://www.youtube.com/embed/eDcAba7kLfs?si=YJJqFIKE4s2brtD4
+      source: >-
+        requested from
+        https://www.youtube.com/embed/eDcAba7kLfs?si=YJJqFIKE4s2brtD4 and
+        matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://api.sail-personalize.com/v1/personalize/simple?pageviews=1&isMobile=0&okv=%7B%7D
+  query:
+    pageviews: 1
+    isMobile: 0
+    okv: {}
+  filter: '?pageviews=$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:52 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with easyprivacy.txt filter ?pageviews=$third-party
+  occurrances: 2
+- url: https://ws.zoominfo.com/pixel/67f9328604cdad59a959b3b2/?iszitag=true
+  query:
+    iszitag: true
+  filter: '||zoominfo.com/pixel/'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:53 GMT
+  stack:
+    - fileName: >-
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+      source: >-
+        requested from
+        https://www.amny.com/video/video-protect-yourself-this-holiday-season-avoid-romance-scams-and-stay-safe-online/
+        and matched with easyprivacy.txt filter ||zoominfo.com/pixel/
+  occurrances: 2
+- url: https://www.youtube.com/youtubei/v1/log_event?alt=json
+  query:
+    alt: json
+  filter: '||youtube.com/youtubei/v1/log_event?'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:17:53 GMT
+  stack:
+    - fileName: https://www.youtube.com/embed/eDcAba7kLfs?si=YJJqFIKE4s2brtD4
+      source: >-
+        requested from
+        https://www.youtube.com/embed/eDcAba7kLfs?si=YJJqFIKE4s2brtD4 and
+        matched with easyprivacy.txt filter ||youtube.com/youtubei/v1/log_event?
+  occurrances: 1

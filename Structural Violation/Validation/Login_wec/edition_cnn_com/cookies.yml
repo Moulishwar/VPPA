@@ -1,0 +1,531 @@
+- name: psm%3Atest
+  domain: cnn.com
+  path: /
+  value: 'true'
+  expires: 2026-08-20T14:21:06.000Z
+  log:
+    stack:
+      - columnNumber: 35322
+        lineNumber: 1
+        fileName: >-
+          https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js
+        functionName: Go
+        source: '    at Go (https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js:1:35322)'
+      - columnNumber: 34867
+        lineNumber: 1
+        fileName: >-
+          https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js
+        functionName: nt
+        source: '    at nt (https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js:1:34867)'
+    type: Cookie.JS
+    location: >-
+      https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: _dlt
+  domain: cnn.com
+  path: /
+  value: '1'
+  expires: 2025-08-21T14:21:07.000Z
+  log:
+    stack:
+      - columnNumber: 19103
+        lineNumber: 2
+        fileName: https://secure.quantserve.com/quant.js
+        source: '    at https://secure.quantserve.com/quant.js:2:19103'
+      - columnNumber: 19272
+        lineNumber: 2
+        fileName: https://secure.quantserve.com/quant.js
+        source: '    at https://secure.quantserve.com/quant.js:2:19272'
+    type: Cookie.JS
+    location: >-
+      https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid
+  expiresDays: 1
+  session: false
+  firstPartyStorage: false
+- name: akacd_cvp_prod_ion
+  domain: turnip.cdn.turner.com
+  path: /
+  value: 1755699787~rv=53~id=2686a9ed04d5ecf6c051cc87cd63e584
+  expires: 2025-08-20T14:23:07.000Z
+  log:
+    stack:
+      - fileName: https://turnip.cdn.turner.com/top/player-ui/2.18.0-7/player-ui.min.js
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://turnip.cdn.turner.com/top/player-ui/2.18.0-7/player-ui.min.js
+    type: Cookie.HTTP
+    location: >-
+      https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: akaalb_me-prod-03102020
+  domain: medium.ngtv.io
+  path: /
+  value: >-
+    1755699727~op=aka_prod:aka-east-prod|~rv=4~m=aka-east-prod:0|~os=77af6be3f5f8005d531cfcb6a9745dc4~id=d10e664fa5278cfb0792b08bdbfd6a09
+  expires: 2025-08-20T14:22:07.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://medium.ngtv.io/v2/media/me51d86e8bc963908196439b769a116c8a0b3c28bf/desktop?appId=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuZXR3b3JrIjoiY25uIiwicHJvZHVjdCI6ImNubiIsInBsYXRmb3JtIjoid2ViLXRvcDIiLCJhcHBJZCI6ImNubi1jbm4td2ViLXRvcDItOWowYnI2In0.TbUdtroeG7T1gfSTUfdobssbI8vPsAX6tFEX5KI8hcA
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://medium.ngtv.io/v2/media/me51d86e8bc963908196439b769a116c8a0b3c28bf/desktop?appId=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuZXR3b3JrIjoiY25uIiwicHJvZHVjdCI6ImNubiIsInBsYXRmb3JtIjoid2ViLXRvcDIiLCJhcHBJZCI6ImNubi1jbm4td2ViLXRvcDItOWowYnI2In0.TbUdtroeG7T1gfSTUfdobssbI8vPsAX6tFEX5KI8hcA
+    type: Cookie.HTTP
+    location: >-
+      https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: PsmCoppaPrivacyMode
+  domain: cnn.com
+  path: /
+  value: 'null'
+  expires: 2025-08-20T14:21:06.000Z
+  log:
+    stack:
+      - columnNumber: 35322
+        lineNumber: 1
+        fileName: >-
+          https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js
+        functionName: Go
+        source: '    at Go (https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js:1:35322)'
+      - columnNumber: 34867
+        lineNumber: 1
+        fileName: >-
+          https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js
+        functionName: nt
+        source: '    at nt (https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js:1:34867)'
+    type: Cookie.JS
+    location: >-
+      https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: nexus-web-application-identifier
+  value: ed41a7a5-d96a-425b-8bf9-8a1806d143fd|1755699667124
+  domain: edition.cnn.com
+  path: /
+  expires: 1790259667.125425
+  size: 82
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:21:07.125Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 216540
+        lineNumber: 8
+        fileName: https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer
+        source: '    at https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer:8:216540'
+      - columnNumber: 216600
+        lineNumber: 8
+        fileName: https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer
+        source: '    at https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer:8:216600'
+    type: Cookie.JS
+    location: >-
+      https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid
+  firstPartyStorage: false
+- name: muxData
+  value: >-
+    =undefined&mux_viewer_id=54afe651-fbe4-4f34-9b04-f8f2c47fbb61&msn=0.5555301876176433&sid=8a3fad0b-9ab2-4ea3-9792-df6247bf7a87&sst=1755699668347&sex=1755701168369
+  domain: edition.cnn.com
+  path: /
+  expires: 1787235668
+  size: 168
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:21:08.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 2865620
+        lineNumber: 8
+        fileName: https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer
+        functionName: r [as set]
+        source: '    at r [as set] (https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer:8:2865620)'
+      - columnNumber: 2867576
+        lineNumber: 8
+        fileName: https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer
+        functionName: ue
+        source: '    at ue (https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer:8:2867576)'
+    type: Cookie.JS
+    location: >-
+      https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid
+  firstPartyStorage: false
+- name: OptanonControl
+  value: ccc=GB&csc=&cic=0&otvers=202508.1.0&pctm=0&reg=gdpr&ustcs=1---&vers=4.2.1
+  domain: cnn.com
+  path: /
+  expires: 1787235667
+  size: 87
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:21:07.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 74200
+        lineNumber: 390
+        fileName: >-
+          https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid
+        functionName: ue
+        source: '    at ue (https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid:390:74200)'
+      - columnNumber: 94178
+        lineNumber: 390
+        fileName: >-
+          https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid
+        functionName: et
+        source: '    at et (https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid:390:94178)'
+    type: Cookie.JS
+    location: >-
+      https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid
+  firstPartyStorage: false
+- name: OptanonConsent
+  value: >-
+    isGpcEnabled=0&datestamp=Wed+Aug+20+2025+15%3A21%3A06+GMT%2B0100+(British+Summer+Time)&version=202508.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=feb331a2-6376-4d99-9d1b-7c98f472f3e2&interactionCount=0&isAnonUser=1&landingPath=https%3A%2F%2Fedition.cnn.com%2F2025%2F08%2F11%2Ftravel%2Fvideo%2Fayvalik-turkey-restaurant-for-two-spc-digvid&groups=req%3A1%2Cdsh%3A1%2Cdsl%3A1
+  domain: cnn.com
+  path: /
+  expires: 1787235666
+  size: 398
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:21:06.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 37059
+        lineNumber: 7
+        fileName: >-
+          https://edition.cnn.com/wbdotp/scripttemplates/202508.1.0/otBannerSdk.js
+        functionName: xt.setCookie
+        source: '    at xt.setCookie (https://edition.cnn.com/wbdotp/scripttemplates/202508.1.0/otBannerSdk.js:7:37059)'
+      - columnNumber: 34980
+        lineNumber: 7
+        fileName: >-
+          https://edition.cnn.com/wbdotp/scripttemplates/202508.1.0/otBannerSdk.js
+        functionName: xt.writeCookieParam
+        source: '    at xt.writeCookieParam (https://edition.cnn.com/wbdotp/scripttemplates/202508.1.0/otBannerSdk.js:7:34980)'
+    type: Cookie.JS
+    location: >-
+      https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid
+  firstPartyStorage: false
+- name: FastAB
+  value: >-
+    0=2379,1=1966,2=3116,3=7203,4=2496,5=1143,6=3484,7=9384,8=0657,9=5921,10=2070,11=3855,12=9673,13=6641,14=0239,15=3369,16=0855,17=1246,18=5288,19=5707
+  domain: cnn.com
+  path: /
+  expires: 1787235665.188502
+  size: 155
+  httpOnly: true
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:21:05.188Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: wbdFch
+  value: 3ab2734b1ab758e5ede75302d674dffee929c48d
+  domain: edition.cnn.com
+  path: /2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid
+  expires: 1755699695.188543
+  size: 46
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:21:35.188Z
+  expiresDays: 0
+  log:
+    stack:
+      - fileName: >-
+          https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: true
+- name: optimizelyOptOut
+  domain: edition.cnn.com
+  path: /
+  value: 'null'
+  expires: 1970-01-01T00:00:00.000Z
+  log:
+    stack:
+      - columnNumber: 136201
+        lineNumber: 2
+        fileName: https://cdn.optimizely.com/public/125375509/s/videoleafprod.js
+        functionName: t.setCookie
+        source: '    at t.setCookie (https://cdn.optimizely.com/public/125375509/s/videoleafprod.js:2:136201)'
+      - columnNumber: 200941
+        lineNumber: 2
+        fileName: https://cdn.optimizely.com/public/125375509/s/videoleafprod.js
+        functionName: t.set
+        source: '    at t.set (https://cdn.optimizely.com/public/125375509/s/videoleafprod.js:2:200941)'
+    type: Cookie.JS
+    location: >-
+      https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid
+  expiresDays: -20320.6
+  session: false
+  firstPartyStorage: false
+- name: optimizelyOptOut
+  domain: cnn.com
+  path: /
+  value: 'null'
+  expires: 1970-01-01T00:00:00.000Z
+  log:
+    stack:
+      - columnNumber: 136201
+        lineNumber: 2
+        fileName: https://cdn.optimizely.com/public/125375509/s/videoleafprod.js
+        functionName: t.setCookie
+        source: '    at t.setCookie (https://cdn.optimizely.com/public/125375509/s/videoleafprod.js:2:136201)'
+      - columnNumber: 200941
+        lineNumber: 2
+        fileName: https://cdn.optimizely.com/public/125375509/s/videoleafprod.js
+        functionName: t.set
+        source: '    at t.set (https://cdn.optimizely.com/public/125375509/s/videoleafprod.js:2:200941)'
+    type: Cookie.JS
+    location: >-
+      https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid
+  expiresDays: -20320.6
+  session: false
+  firstPartyStorage: false
+- name: SecGpc
+  value: '0'
+  domain: cnn.com
+  path: /
+  expires: -1
+  size: 7
+  httpOnly: false
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: https://edition.cnn.com/media/sites/cnn/favicon.ico
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://edition.cnn.com/media/sites/cnn/favicon.ico
+    type: Cookie.HTTP
+    location: >-
+      https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid
+  firstPartyStorage: false
+- name: countryCode
+  value: GB
+  domain: cnn.com
+  path: /
+  expires: -1
+  size: 13
+  httpOnly: false
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: >-
+          https://media.cnn.com/api/v1/images/stellar/videothumbnails/83651654-11673552-generated-thumbnail.jpg?c=16x9&q=h_540,w_960,c_fill
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://media.cnn.com/api/v1/images/stellar/videothumbnails/83651654-11673552-generated-thumbnail.jpg?c=16x9&q=h_540,w_960,c_fill
+    type: Cookie.HTTP
+    location: >-
+      https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid
+  firstPartyStorage: false
+- name: stateCode
+  value: COV
+  domain: cnn.com
+  path: /
+  expires: -1
+  size: 12
+  httpOnly: false
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: >-
+          https://media.cnn.com/api/v1/images/stellar/videothumbnails/83651654-11673552-generated-thumbnail.jpg?c=16x9&q=h_540,w_960,c_fill
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://media.cnn.com/api/v1/images/stellar/videothumbnails/83651654-11673552-generated-thumbnail.jpg?c=16x9&q=h_540,w_960,c_fill
+    type: Cookie.HTTP
+    location: >-
+      https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid
+  firstPartyStorage: false
+- name: usprivacy
+  value: 1---
+  domain: cnn.com
+  path: /
+  expires: -1
+  size: 13
+  httpOnly: false
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 74200
+        lineNumber: 390
+        fileName: >-
+          https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid
+        functionName: ue
+        source: '    at ue (https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid:390:74200)'
+      - columnNumber: 91729
+        lineNumber: 390
+        fileName: >-
+          https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid
+        functionName: Ye
+        source: '    at Ye (https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid:390:91729)'
+    type: Cookie.JS
+    location: >-
+      https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid
+  firstPartyStorage: false
+- name: geoData
+  value: coventry|COV|cv2 3an|GB|EU|100|broadband|52.420|-1.470
+  domain: cnn.com
+  path: /
+  expires: -1
+  size: 61
+  httpOnly: false
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: >-
+          https://media.cnn.com/api/v1/images/stellar/videothumbnails/83651654-11673552-generated-thumbnail.jpg?c=16x9&q=h_540,w_960,c_fill
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://media.cnn.com/api/v1/images/stellar/videothumbnails/83651654-11673552-generated-thumbnail.jpg?c=16x9&q=h_540,w_960,c_fill
+    type: Cookie.HTTP
+    location: >-
+      https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid
+  firstPartyStorage: false
+- name: TEST_AMCV_COOKIE_WRITE
+  domain: cnn.com
+  path: /
+  value: cookie
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 10307
+        lineNumber: 3
+        fileName: >-
+          https://lightning.cnn.com/launch/7be62238e4c3/97fa00444124/launch-2878c87af5e3.min.js
+        functionName: Object.set
+        source: '    at Object.set (https://lightning.cnn.com/launch/7be62238e4c3/97fa00444124/launch-2878c87af5e3.min.js:3:10307)'
+      - columnNumber: 10843
+        lineNumber: 3
+        fileName: >-
+          https://lightning.cnn.com/launch/7be62238e4c3/97fa00444124/launch-2878c87af5e3.min.js
+        functionName: W
+        source: '    at W (https://lightning.cnn.com/launch/7be62238e4c3/97fa00444124/launch-2878c87af5e3.min.js:3:10843)'
+    type: Cookie.JS
+    location: >-
+      https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid
+  session: true
+  firstPartyStorage: false
+- name: __tld__
+  domain: cnn.com
+  path: /2025/08/11/travel/video
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 33659
+        lineNumber: 1
+        fileName: >-
+          https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js
+        functionName: 'n'
+        source: '    at n (https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js:1:33659)'
+      - columnNumber: 33330
+        lineNumber: 1
+        fileName: >-
+          https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js
+        functionName: r.exports
+        source: '    at r.exports (https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js:1:33330)'
+    type: Cookie.JS
+    location: >-
+      https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid
+  session: true
+  firstPartyStorage: false
+- name: ljt_reader
+  domain: lijit.com
+  path: /
+  value: LMsdASZHO6qywsLHSHu8ru8L
+  expires: -1
+  log:
+    stack:
+      - fileName: https://ap.lijit.com/readerinfo/v2
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://ap.lijit.com/readerinfo/v2
+    type: Cookie.HTTP
+    location: >-
+      https://edition.cnn.com/2025/08/11/travel/video/ayvalik-turkey-restaurant-for-two-spc-digvid
+  session: true
+  firstPartyStorage: false

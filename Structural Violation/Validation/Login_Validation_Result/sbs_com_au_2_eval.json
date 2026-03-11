@@ -1,0 +1,135 @@
+{
+  "url": "https://www.sbs.com.au/news/video/treasury-advice-leaked-possible-productivity-outcomes-revealed/v9ypux7wf",
+  "site_name": "sbs_com_au_2",
+  "analysis_timestamp": "2025-08-20T16:21:59.476017",
+  "tracking_domains": {
+    "detected_domains": 21,
+    "wec_domains": 9,
+    "overlap": 7,
+    "detected_unique": 14,
+    "wec_unique": 2,
+    "overlap_rate": 30.434782608695656,
+    "detected_overlap": 33.33333333333333,
+    "wec_overlap": 77.77777777777779,
+    "coverage_score": 66.66666666666666,
+    "missing_rate": 22.22222222222222,
+    "overlap_domains": [
+      "connect.facebook.net",
+      "static.chartbeat.com",
+      "ep2.adtrafficquality.google",
+      "bam.nr-data.net",
+      "ping.chartbeat.net",
+      "www.facebook.com",
+      "js-agent.newrelic.com"
+    ],
+    "detected_unique_domains": [
+      "accounts.google.com",
+      "fonts.googleapis.com",
+      "synchroscript.deliveryengine.adswizz.com",
+      "imasdk.googleapis.com",
+      "cdn.adswizz.com",
+      "delivery-cdn-cf.adswizz.com",
+      "s0.2mdn.net",
+      "tagan.adlightning.com",
+      "securepubads.g.doubleclick.net",
+      "synchrobox.adswizz.com",
+      "f1e820f52ceafa0c2ff7146d70fbe1b1.safeframe.googlesyndication.com",
+      "pagead2.googlesyndication.com",
+      "fonts.gstatic.com",
+      "ep1.adtrafficquality.google"
+    ],
+    "wec_unique_domains": [
+      "adobedc.demdex.net",
+      "assets.adobedtm.com"
+    ]
+  },
+  "cookies": {
+    "detected_cookies": 10,
+    "wec_cookies": 14,
+    "overlap": 9,
+    "detected_unique": 1,
+    "wec_unique": 5,
+    "overlap_rate": 60.0,
+    "detected_overlap": 90.0,
+    "wec_overlap": 64.28571428571429,
+    "coverage_score": 10.0,
+    "missing_rate": 35.714285714285715,
+    "overlap_cookies": [
+      "com.adobe.alloy.getTld",
+      "_chartbeat2",
+      "_cbt",
+      "AMCV_5BD3248D541C319B0A4C98C6%40AdobeOrg",
+      "__eoi",
+      "_cb_svref",
+      "_cb",
+      "browserWidth",
+      "_fbp"
+    ],
+    "detected_unique_cookies": [
+      "kndctr_5BD3248D541C319B0A4C98C6_AdobeOrg_consent"
+    ],
+    "wec_unique_cookies": [
+      "_chartbeat4",
+      "kndctr_5BD3248D541C319B0A4C98C6_AdobeOrg_identity",
+      "sessionId",
+      "demdex",
+      "kndctr_5BD3248D541C319B0A4C98C6_AdobeOrg_cluster"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 12,
+    "wec_storage": 12,
+    "overlap": 11,
+    "detected_unique": 1,
+    "wec_unique": 1,
+    "overlap_rate": 84.61538461538461,
+    "detected_overlap": 91.66666666666666,
+    "wec_overlap": 91.66666666666666,
+    "coverage_score": 8.333333333333332,
+    "missing_rate": 8.333333333333332,
+    "overlap_storage": [
+      "_chartbeat2",
+      "originalVideoId",
+      "lastExternalReferrerTime",
+      "NRBA_SESSION",
+      "_cb_svref",
+      "_cb",
+      "_fda__video-player",
+      "_cb_svref_expires",
+      "_chartbeat2_expires",
+      "lastExternalReferrer",
+      "_cb_expires"
+    ],
+    "detected_unique_storage": [
+      "_cb_ls_test"
+    ],
+    "wec_unique_storage": [
+      "topicsLastReferenceTime"
+    ]
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 158,
+      "earliest_timestamp": 1755535379415,
+      "latest_timestamp": 1755535435999
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 33.33333333333333,
+    "tracking_coverage": 66.66666666666666,
+    "tracking_missing": 22.22222222222222,
+    "cookie_overlap": 90.0,
+    "cookie_coverage": 10.0,
+    "cookie_missing": 35.714285714285715,
+    "storage_overlap": 91.66666666666666,
+    "storage_coverage": 8.333333333333332,
+    "storage_missing": 8.333333333333332,
+    "total_overlap_rate": 71.66666666666667,
+    "total_coverage_rate": 28.33333333333333,
+    "total_missing_rate": 22.08994708994709
+  }
+}

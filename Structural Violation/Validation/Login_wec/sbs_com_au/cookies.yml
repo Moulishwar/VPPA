@@ -1,0 +1,489 @@
+- name: _fbp
+  domain: au
+  path: /
+  value: fb.0.1755703286950.816625936288555120
+  expires: 2025-11-18T15:21:26.000Z
+  log:
+    stack:
+      - columnNumber: 1031
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: v
+        source: '    at v (https://connect.facebook.net/en_US/fbevents.js:294:1031)'
+      - columnNumber: 1582
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: x
+        source: '    at x (https://connect.facebook.net/en_US/fbevents.js:294:1582)'
+    type: Cookie.JS
+    location: >-
+      https://www.sbs.com.au/news/video/srebrenica-massacre-survivors-denounce-hatred-30-years-on/6frjxdwef
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: _fbp
+  domain: com.au
+  path: /
+  value: fb.1.1755703286950.816625936288555120
+  expires: 2025-11-18T15:21:26.000Z
+  log:
+    stack:
+      - columnNumber: 1031
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: v
+        source: '    at v (https://connect.facebook.net/en_US/fbevents.js:294:1031)'
+      - columnNumber: 1582
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: x
+        source: '    at x (https://connect.facebook.net/en_US/fbevents.js:294:1582)'
+    type: Cookie.JS
+    location: >-
+      https://www.sbs.com.au/news/video/srebrenica-massacre-survivors-denounce-hatred-30-years-on/6frjxdwef
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: _chartbeat4
+  domain: sbs.com.au
+  path: /
+  value: t=yDtUzDaLE2TcregCB59FkqCbPiZ5&E=0&x=2863&c=0.1&y=3790&w=927
+  expires: 2025-08-20T15:22:33.000Z
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.sbs.com.au/news/video/srebrenica-massacre-survivors-denounce-hatred-30-years-on/6frjxdwef
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cb
+  value: CevyJzBtjKVhizEuw
+  domain: sbs.com.au
+  path: /
+  expires: 1789831287
+  size: 20
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:21:27.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.sbs.com.au/news/video/srebrenica-massacre-survivors-denounce-hatred-30-years-on/6frjxdwef
+  firstPartyStorage: false
+- name: _chartbeat2
+  value: .1755703287255.1755703287255.1.2vBz_D30v48Dp2b6WlLAd8C3-ep4.1
+  domain: sbs.com.au
+  path: /
+  expires: 1789831287
+  size: 72
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:21:27.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.sbs.com.au/news/video/srebrenica-massacre-survivors-denounce-hatred-30-years-on/6frjxdwef
+  firstPartyStorage: false
+- name: kndctr_5BD3248D541C319B0A4C98C6_AdobeOrg_identity
+  value: >-
+    CiY0OTg0Mjk4MjAzMTIxNTk4NjcxMDYwODM1MjQwMzg1NzYwNzkwMVITCL62yMCMMxABGAEqBElSTDEwAPABvrbIwIwz
+  domain: sbs.com.au
+  path: /
+  expires: 1789831286
+  size: 141
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:21:26.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 27618
+        lineNumber: 7
+        fileName: >-
+          https://assets.adobedtm.com/7eb402e7d4e3/07b11c8be4a2/launch-373bee098ba1.min.js
+        functionName: Object.n [as set]
+        source: '    at Object.n [as set] (https://assets.adobedtm.com/7eb402e7d4e3/07b11c8be4a2/launch-373bee098ba1.min.js:7:27618)'
+      - columnNumber: 3831
+        lineNumber: 8
+        fileName: >-
+          https://assets.adobedtm.com/7eb402e7d4e3/07b11c8be4a2/launch-373bee098ba1.min.js
+        functionName: Object.set
+        source: '    at Object.set (https://assets.adobedtm.com/7eb402e7d4e3/07b11c8be4a2/launch-373bee098ba1.min.js:8:3831)'
+    type: Cookie.JS
+    location: >-
+      https://www.sbs.com.au/news/video/srebrenica-massacre-survivors-denounce-hatred-30-years-on/6frjxdwef
+  firstPartyStorage: false
+- name: AMCV_5BD3248D541C319B0A4C98C6%40AdobeOrg
+  value: MCMID|49842982031215986710608352403857607901
+  domain: sbs.com.au
+  path: /
+  expires: 1789399286
+  size: 84
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-14T15:21:26.000Z
+  expiresDays: 390
+  log:
+    stack:
+      - columnNumber: 27618
+        lineNumber: 7
+        fileName: >-
+          https://assets.adobedtm.com/7eb402e7d4e3/07b11c8be4a2/launch-373bee098ba1.min.js
+        functionName: Object.n [as set]
+        source: '    at Object.n [as set] (https://assets.adobedtm.com/7eb402e7d4e3/07b11c8be4a2/launch-373bee098ba1.min.js:7:27618)'
+      - columnNumber: 3831
+        lineNumber: 8
+        fileName: >-
+          https://assets.adobedtm.com/7eb402e7d4e3/07b11c8be4a2/launch-373bee098ba1.min.js
+        functionName: Object.set
+        source: '    at Object.set (https://assets.adobedtm.com/7eb402e7d4e3/07b11c8be4a2/launch-373bee098ba1.min.js:8:3831)'
+    type: Cookie.JS
+    location: >-
+      https://www.sbs.com.au/news/video/srebrenica-massacre-survivors-denounce-hatred-30-years-on/6frjxdwef
+  firstPartyStorage: false
+- name: __eoi
+  value: >-
+    ID=29708e56123c2d04:T=1755703286:RT=1755703286:S=AA-AfjYsQxipgcCIOwtqHpMAXFJN
+  domain: sbs.com.au
+  path: /
+  expires: 1771255286
+  size: 82
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T15:21:26.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 292869
+        lineNumber: 19
+        fileName: >-
+          https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508140101/pubads_impl.js
+        functionName: _.t.set
+        source: '    at _.t.set (https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508140101/pubads_impl.js:19:292869)'
+      - columnNumber: 42896
+        lineNumber: 19
+        fileName: >-
+          https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508140101/pubads_impl.js
+        functionName: xj
+        source: '    at xj (https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508140101/pubads_impl.js:19:42896)'
+    type: Cookie.JS
+    location: >-
+      https://www.sbs.com.au/news/video/srebrenica-massacre-survivors-denounce-hatred-30-years-on/6frjxdwef
+  firstPartyStorage: false
+- name: _fbp
+  value: fb.2.1755703286950.816625936288555120
+  domain: sbs.com.au
+  path: /
+  expires: 1763479286
+  size: 41
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T15:21:26.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 1031
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: v
+        source: '    at v (https://connect.facebook.net/en_US/fbevents.js:294:1031)'
+      - columnNumber: 1582
+        lineNumber: 294
+        fileName: https://connect.facebook.net/en_US/fbevents.js
+        functionName: x
+        source: '    at x (https://connect.facebook.net/en_US/fbevents.js:294:1582)'
+    type: Cookie.JS
+    location: >-
+      https://www.sbs.com.au/news/video/srebrenica-massacre-survivors-denounce-hatred-30-years-on/6frjxdwef
+  firstPartyStorage: false
+- name: browserWidth
+  value: '1680'
+  domain: www.sbs.com.au
+  path: /
+  expires: 1755705884
+  size: 16
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T16:04:44.000Z
+  expiresDays: 0.03
+  log:
+    stack:
+      - columnNumber: 30710
+        lineNumber: 1
+        fileName: https://www.sbs.com.au/_next/static/chunks/3550-e62bbf15bf74fff3.js
+        functionName: setCookie
+        source: '    at setCookie (https://www.sbs.com.au/_next/static/chunks/3550-e62bbf15bf74fff3.js:1:30710)'
+      - columnNumber: 311532
+        lineNumber: 1
+        fileName: https://www.sbs.com.au/_next/static/chunks/9943-1f5a80ce6fd329ba.js
+        functionName: d.trailing
+        source: '    at d.trailing (https://www.sbs.com.au/_next/static/chunks/9943-1f5a80ce6fd329ba.js:1:311532)'
+    type: Cookie.JS
+    location: >-
+      https://www.sbs.com.au/news/video/srebrenica-massacre-survivors-denounce-hatred-30-years-on/6frjxdwef
+  firstPartyStorage: false
+- name: _cb_svref
+  value: external
+  domain: sbs.com.au
+  path: /
+  expires: 1755705087
+  size: 17
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:51:27.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.sbs.com.au/news/video/srebrenica-massacre-survivors-denounce-hatred-30-years-on/6frjxdwef
+  firstPartyStorage: false
+- name: kndctr_5BD3248D541C319B0A4C98C6_AdobeOrg_cluster
+  value: irl1
+  domain: sbs.com.au
+  path: /
+  expires: 1755705086
+  size: 52
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:51:26.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 27618
+        lineNumber: 7
+        fileName: >-
+          https://assets.adobedtm.com/7eb402e7d4e3/07b11c8be4a2/launch-373bee098ba1.min.js
+        functionName: Object.n [as set]
+        source: '    at Object.n [as set] (https://assets.adobedtm.com/7eb402e7d4e3/07b11c8be4a2/launch-373bee098ba1.min.js:7:27618)'
+      - columnNumber: 3831
+        lineNumber: 8
+        fileName: >-
+          https://assets.adobedtm.com/7eb402e7d4e3/07b11c8be4a2/launch-373bee098ba1.min.js
+        functionName: Object.set
+        source: '    at Object.set (https://assets.adobedtm.com/7eb402e7d4e3/07b11c8be4a2/launch-373bee098ba1.min.js:8:3831)'
+    type: Cookie.JS
+    location: >-
+      https://www.sbs.com.au/news/video/srebrenica-massacre-survivors-denounce-hatred-30-years-on/6frjxdwef
+  firstPartyStorage: false
+- name: com.adobe.alloy.getTld
+  domain: com.au
+  path: /
+  value: com.adobe.alloy.getTld
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 27618
+        lineNumber: 7
+        fileName: >-
+          https://assets.adobedtm.com/7eb402e7d4e3/07b11c8be4a2/launch-373bee098ba1.min.js
+        functionName: Object.n [as set]
+        source: '    at Object.n [as set] (https://assets.adobedtm.com/7eb402e7d4e3/07b11c8be4a2/launch-373bee098ba1.min.js:7:27618)'
+      - columnNumber: 9171
+        lineNumber: 8
+        fileName: >-
+          https://assets.adobedtm.com/7eb402e7d4e3/07b11c8be4a2/launch-373bee098ba1.min.js
+        functionName: Kt
+        source: '    at Kt (https://assets.adobedtm.com/7eb402e7d4e3/07b11c8be4a2/launch-373bee098ba1.min.js:8:9171)'
+    type: Cookie.JS
+    location: >-
+      https://www.sbs.com.au/news/video/srebrenica-massacre-survivors-denounce-hatred-30-years-on/6frjxdwef
+  session: true
+  firstPartyStorage: false
+- name: com.adobe.alloy.getTld
+  domain: sbs.com.au
+  path: /
+  value: com.adobe.alloy.getTld
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 27618
+        lineNumber: 7
+        fileName: >-
+          https://assets.adobedtm.com/7eb402e7d4e3/07b11c8be4a2/launch-373bee098ba1.min.js
+        functionName: Object.n [as set]
+        source: '    at Object.n [as set] (https://assets.adobedtm.com/7eb402e7d4e3/07b11c8be4a2/launch-373bee098ba1.min.js:7:27618)'
+      - columnNumber: 9171
+        lineNumber: 8
+        fileName: >-
+          https://assets.adobedtm.com/7eb402e7d4e3/07b11c8be4a2/launch-373bee098ba1.min.js
+        functionName: Kt
+        source: '    at Kt (https://assets.adobedtm.com/7eb402e7d4e3/07b11c8be4a2/launch-373bee098ba1.min.js:8:9171)'
+    type: Cookie.JS
+    location: >-
+      https://www.sbs.com.au/news/video/srebrenica-massacre-survivors-denounce-hatred-30-years-on/6frjxdwef
+  session: true
+  firstPartyStorage: false
+- name: sessionId
+  domain: adswizz.com
+  path: /
+  value: b4d02726ac3f2a897416a3c92cb67ca
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://synchroscript.deliveryengine.adswizz.com/www/delivery/afr.php?zoneid=9&aw_0_req.gdpr=false
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://synchroscript.deliveryengine.adswizz.com/www/delivery/afr.php?zoneid=9&aw_0_req.gdpr=false
+    type: Cookie.HTTP
+    location: >-
+      https://www.sbs.com.au/news/video/srebrenica-massacre-survivors-denounce-hatred-30-years-on/6frjxdwef
+  session: true
+  firstPartyStorage: false
+- name: demdex
+  domain: demdex.net
+  path: /
+  value: '49813886733134616910611353874348808617'
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://adobedc.demdex.net/ee/v1/interact?configId=1e323727-4a77-48bd-8642-f905cdb03b37&requestId=20e485ed-d618-4521-acef-d8047e44dac0
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://adobedc.demdex.net/ee/v1/interact?configId=1e323727-4a77-48bd-8642-f905cdb03b37&requestId=20e485ed-d618-4521-acef-d8047e44dac0
+    type: Cookie.HTTP
+    location: >-
+      https://www.sbs.com.au/news/video/srebrenica-massacre-survivors-denounce-hatred-30-years-on/6frjxdwef
+  session: true
+  firstPartyStorage: false
+- name: _cbt
+  domain: com.au
+  path: /news/video/srebrenica-massacre-survivors-denounce-hatred-30-years-on
+  value: _cbt
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 390
+        lineNumber: 16
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: Xa
+        source: '    at Xa (https://static.chartbeat.com/js/chartbeat.js:16:390)'
+      - columnNumber: 128
+        lineNumber: 34
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: Rb
+        source: '    at Rb (https://static.chartbeat.com/js/chartbeat.js:34:128)'
+    type: Cookie.JS
+    location: >-
+      https://www.sbs.com.au/news/video/srebrenica-massacre-survivors-denounce-hatred-30-years-on/6frjxdwef
+  session: true
+  firstPartyStorage: false
+- name: _cbt
+  domain: sbs.com.au
+  path: /news/video/srebrenica-massacre-survivors-denounce-hatred-30-years-on
+  value: _cbt
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 390
+        lineNumber: 16
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: Xa
+        source: '    at Xa (https://static.chartbeat.com/js/chartbeat.js:16:390)'
+      - columnNumber: 128
+        lineNumber: 34
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: Rb
+        source: '    at Rb (https://static.chartbeat.com/js/chartbeat.js:34:128)'
+    type: Cookie.JS
+    location: >-
+      https://www.sbs.com.au/news/video/srebrenica-massacre-survivors-denounce-hatred-30-years-on/6frjxdwef
+  session: true
+  firstPartyStorage: false

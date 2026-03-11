@@ -1,0 +1,700 @@
+- name: nyt-check3pc
+  domain: static01.nyt.com
+  path: /
+  value: 'true'
+  expires: 2025-08-20T15:18:17.000Z
+  log:
+    stack:
+      - columnNumber: 25
+        lineNumber: 11
+        fileName: https://static01.nyt.com/ads/tpc-check.html
+        functionName: setCookie
+        source: '    at setCookie (https://static01.nyt.com/ads/tpc-check.html:11:25)'
+      - columnNumber: 5
+        lineNumber: 40
+        fileName: https://static01.nyt.com/ads/tpc-check.html
+        source: '    at https://static01.nyt.com/ads/tpc-check.html:40:5'
+    type: Cookie.JS
+    location: https://www.nytimes.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _chartbeat4
+  domain: nytimes.com
+  path: /
+  value: t=CL3OPs0LqkiCnDeGtJOj0bDuPlyN&E=0&x=3120&c=0.06&y=4083&w=927
+  expires: 2025-08-20T15:14:22.000Z
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _v__cb_cp
+  domain: nytimes.com
+  path: /
+  value: '-fsmgklfGMBx741FBtd3ReB3KmZr'
+  expires: 2025-08-20T15:14:22.000Z
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: dd_cookie_test_9d714ae5-5b77-4319-9649-e919d8312597
+  domain: www.nytimes.com
+  path: /
+  value: test
+  expires: 2025-08-20T15:14:17.000Z
+  log:
+    stack:
+      - columnNumber: 6141
+        lineNumber: 1
+        fileName: https://www.datadoghq-browser-agent.com/us1/v6/datadog-rum.js
+        functionName: dt
+        source: '    at dt (https://www.datadoghq-browser-agent.com/us1/v6/datadog-rum.js:1:6141)'
+      - columnNumber: 8371
+        lineNumber: 1
+        fileName: https://www.datadoghq-browser-agent.com/us1/v6/datadog-rum.js
+        source: '    at https://www.datadoghq-browser-agent.com/us1/v6/datadog-rum.js:1:8371'
+    type: Cookie.JS
+    location: >-
+      https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: iter_id
+  value: >-
+    eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhaWQiOiI2OGE1ZTYwZjFiYzgyMmQyNDY1NmJhYjkiLCJjb21wYW55X2lkIjoiNWMwOThiM2QxNjU0YzEwMDAxMmM2OGY5IiwiaWF0IjoxNzU1NzAyNzk5fQ.4mQcwkzj6_5YaoiPLBfaylOT8BbJj_oy-h3uWHJih6c
+  domain: nytimes.com
+  path: /
+  expires: 1790262799.698186
+  size: 210
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:13:19.698Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 920
+        lineNumber: 2
+        fileName: https://platform.iteratehq.com/match-prod-d8d3a28dbf24d5fb1ed8.js
+        functionName: o.i [as set]
+        source: '    at o.i [as set] (https://platform.iteratehq.com/match-prod-d8d3a28dbf24d5fb1ed8.js:2:920)'
+      - columnNumber: 48074
+        lineNumber: 2
+        fileName: https://platform.iteratehq.com/match-prod-d8d3a28dbf24d5fb1ed8.js
+        functionName: Object.saveAuth
+        source: '    at Object.saveAuth (https://platform.iteratehq.com/match-prod-d8d3a28dbf24d5fb1ed8.js:2:48074)'
+    type: Cookie.JS
+    location: >-
+      https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+  firstPartyStorage: false
+- name: gpp-string
+  value: '",,DBABLA~BVQqAAAAAABo.QA"'
+  domain: nytimes.com
+  path: /
+  expires: 1789872798.44763
+  size: 36
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-20T02:53:18.447Z
+  expiresDays: 395.49
+  log:
+    stack:
+      - fileName: https://purr.nytimes.com/v1/purr-cache
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://purr.nytimes.com/v1/purr-cache
+    type: Cookie.HTTP
+    location: >-
+      https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+  firstPartyStorage: false
+- name: purr-pref-agent
+  value: <G_<C_<T0<Tp1_<Tp2_<Tp3_<Tp4_<Tp7_<a0_
+  domain: nytimes.com
+  path: /
+  expires: 1789872798.4476
+  size: 53
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-20T02:53:18.447Z
+  expiresDays: 395.49
+  log:
+    stack:
+      - fileName: https://purr.nytimes.com/v1/purr-cache
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://purr.nytimes.com/v1/purr-cache
+    type: Cookie.HTTP
+    location: >-
+      https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+  firstPartyStorage: false
+- name: purr-cache
+  value: <G_<C_<T0<Tp1_<Tp2_<Tp3_<Tp4_<Tp7_<a0_<K0<S0<r<ua
+  domain: nytimes.com
+  path: /
+  expires: 1789872798.447549
+  size: 59
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-20T02:53:18.447Z
+  expiresDays: 395.49
+  log:
+    stack:
+      - fileName: https://purr.nytimes.com/v1/purr-cache
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://purr.nytimes.com/v1/purr-cache
+    type: Cookie.HTTP
+    location: >-
+      https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+  firstPartyStorage: false
+- name: _cb
+  value: rkrB-Dl2ofVDPKvlJ
+  domain: nytimes.com
+  path: /
+  expires: 1789830798
+  size: 20
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:13:18.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+  firstPartyStorage: false
+- name: _chartbeat2
+  value: .1755702798842.1755702798842.1.BFhfY3BabcDUBL8qXJsdwBOBF1sL5.1
+  domain: nytimes.com
+  path: /
+  expires: 1789830798
+  size: 73
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:13:18.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+  firstPartyStorage: false
+- name: _v__chartbeat3
+  value: CGebVeDtUta0DIjvgC
+  domain: nytimes.com
+  path: /
+  expires: 1789830798
+  size: 32
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:13:18.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+  firstPartyStorage: false
+- name: nyt-a
+  value: AOW1RXPOZnbuB_EaNWM_V9
+  domain: nytimes.com
+  path: /
+  expires: 1787238801.538177
+  size: 27
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:13:21.538Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: _dd_s
+  value: aid=4c9006c4-5d76-4e91-8c73-d8a12d2554ad&rum=0&expire=1755703701131
+  domain: www.nytimes.com
+  path: /
+  expires: 1787238801
+  size: 72
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://nytimes.com
+    hasCrossSiteAncestor: false
+  expiresUTC: 2026-08-20T15:13:21.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 6141
+        lineNumber: 1
+        fileName: https://www.datadoghq-browser-agent.com/us1/v6/datadog-rum.js
+        functionName: dt
+        source: '    at dt (https://www.datadoghq-browser-agent.com/us1/v6/datadog-rum.js:1:6141)'
+      - columnNumber: 8513
+        lineNumber: 1
+        fileName: https://www.datadoghq-browser-agent.com/us1/v6/datadog-rum.js
+        functionName: Bt
+        source: '    at Bt (https://www.datadoghq-browser-agent.com/us1/v6/datadog-rum.js:1:8513)'
+    type: Cookie.JS
+    location: >-
+      https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+  firstPartyStorage: false
+- name: datadome
+  value: >-
+    INn~WZNTeVbgnltXaFPgsfC3avBElIXqiVg1EY7J_aCYs77lUJSKFCZEcZepYifQxGbarq_3ni3fyf543GzZLRUe5NzyyjO3meISYUyOHFIE9Cp0wHhwk8UcKW~i4wl~
+  domain: www.nytimes.com
+  path: /
+  expires: 1787238798.675923
+  size: 136
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:13:18.675Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 94736
+        lineNumber: 2
+        fileName: https://dd.nytimes.com/tags.js
+        functionName: t.exports.setCookie
+        source: '    at t.exports.setCookie (https://dd.nytimes.com/tags.js:2:94736)'
+      - columnNumber: 107884
+        lineNumber: 2
+        fileName: https://dd.nytimes.com/tags.js
+        functionName: d.onreadystatechange
+        source: '    at d.onreadystatechange (https://dd.nytimes.com/tags.js:2:107884)'
+    type: Cookie.JS
+    location: >-
+      https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+  firstPartyStorage: false
+- name: nyt-jkidd
+  value: >-
+    uid=0&lastRequest=1755702797926&activeDays=%5B0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C1%5D&adv=1&a7dv=1&a14dv=1&a21dv=1&lastKnownType=anon&newsStartDate=&entitlements=
+  domain: nytimes.com
+  path: /
+  expires: 1787238798.35078
+  size: 252
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:13:18.350Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://a.nytimes.com/svc/nyt/data-layer?assetUrl=https%3A%2F%2Fwww.nytimes.com%2Fvideo%2Fworld%2Feurope%2F100000010332400%2Ftrump-putin-meeting-zelensky.html&caller_id=nyt-vi&jkcb=1755702797924&referrer=&sourceApp=nyt-vi
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://a.nytimes.com/svc/nyt/data-layer?assetUrl=https%3A%2F%2Fwww.nytimes.com%2Fvideo%2Fworld%2Feurope%2F100000010332400%2Ftrump-putin-meeting-zelensky.html&caller_id=nyt-vi&jkcb=1755702797924&referrer=&sourceApp=nyt-vi
+    type: Cookie.HTTP
+    location: >-
+      https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+  firstPartyStorage: false
+- name: jkidd-p
+  value: prevPage=&currPage=
+  domain: a.nytimes.com
+  path: /
+  expires: 1787238798.350739
+  size: 26
+  httpOnly: true
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:13:18.350Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://a.nytimes.com/svc/nyt/data-layer?assetUrl=https%3A%2F%2Fwww.nytimes.com%2Fvideo%2Fworld%2Feurope%2F100000010332400%2Ftrump-putin-meeting-zelensky.html&caller_id=nyt-vi&jkcb=1755702797924&referrer=&sourceApp=nyt-vi
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://a.nytimes.com/svc/nyt/data-layer?assetUrl=https%3A%2F%2Fwww.nytimes.com%2Fvideo%2Fworld%2Feurope%2F100000010332400%2Ftrump-putin-meeting-zelensky.html&caller_id=nyt-vi&jkcb=1755702797924&referrer=&sourceApp=nyt-vi
+    type: Cookie.HTTP
+    location: >-
+      https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+  firstPartyStorage: false
+- name: sessionIndex
+  value: 1|1755702796756|AOW1RXPOZnbuB_EaNWM_V9|1755702796756
+  domain: et.nytimes.com
+  path: /
+  expires: 1787238797.209875
+  size: 64
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:13:17.209Z
+  expiresDays: 365
+  firstPartyStorage: false
+- name: nyt-purr
+  value: cfhhpnahhudlhulssdds2fdnd
+  domain: nytimes.com
+  path: /
+  expires: 1787238796.603667
+  size: 33
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:13:16.603Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: >-
+          https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: et-ppvid
+  value: >-
+    https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html=MNOX90MFs_nKqgt-5Pnv_Cgq
+  domain: et.nytimes.com
+  path: /
+  expires: 1755789201.538577
+  size: 125
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T15:13:21.538Z
+  expiresDays: 1
+  firstPartyStorage: false
+- name: nyt-gdpr
+  value: '1'
+  domain: nytimes.com
+  path: /
+  expires: 1755724401.267651
+  size: 9
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T21:13:21.267Z
+  expiresDays: 0.25
+  log:
+    stack:
+      - fileName: >-
+          https://www.nytimes.com/vi-assets/static-assets/siteIndexContent-4d1c7861bfd46f3ee58c.js
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.nytimes.com/vi-assets/static-assets/siteIndexContent-4d1c7861bfd46f3ee58c.js
+    type: Cookie.HTTP
+    location: >-
+      https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+  firstPartyStorage: false
+- name: sessionActive
+  value: 'true'
+  domain: et.nytimes.com
+  path: /
+  expires: 1755704601.538486
+  size: 17
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:43:21.538Z
+  expiresDays: 0.02
+  firstPartyStorage: false
+- name: _cb_svref
+  value: external
+  domain: nytimes.com
+  path: /
+  expires: 1755704598
+  size: 17
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:43:18.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+  firstPartyStorage: false
+- name: datadome
+  domain: nytimes.com
+  path: /
+  value: '0'
+  expires: 1970-01-01T00:00:00.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://www.nytimes.com/vi-assets/static-assets/siteIndexContent-4d1c7861bfd46f3ee58c.js
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.nytimes.com/vi-assets/static-assets/siteIndexContent-4d1c7861bfd46f3ee58c.js
+    type: Cookie.HTTP
+    location: >-
+      https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+  expiresDays: -20320.63
+  session: false
+  firstPartyStorage: false
+- name: nyt-traceid
+  value: 0000000000000000460f7ca656b3e45f
+  domain: nytimes.com
+  path: /
+  expires: -1
+  size: 43
+  httpOnly: false
+  secure: true
+  session: true
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: >-
+          https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: jkidd-s
+  value: referrer=&landing=&start=1755702797926&isNew=1&pageIndex=1
+  domain: a.nytimes.com
+  path: /
+  expires: -1
+  size: 65
+  httpOnly: true
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: >-
+          https://a.nytimes.com/svc/nyt/data-layer?assetUrl=https%3A%2F%2Fwww.nytimes.com%2Fvideo%2Fworld%2Feurope%2F100000010332400%2Ftrump-putin-meeting-zelensky.html&caller_id=nyt-vi&jkcb=1755702797924&referrer=&sourceApp=nyt-vi
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://a.nytimes.com/svc/nyt/data-layer?assetUrl=https%3A%2F%2Fwww.nytimes.com%2Fvideo%2Fworld%2Feurope%2F100000010332400%2Ftrump-putin-meeting-zelensky.html&caller_id=nyt-vi&jkcb=1755702797924&referrer=&sourceApp=nyt-vi
+    type: Cookie.HTTP
+    location: >-
+      https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+  firstPartyStorage: false
+- name: dd_testcookie
+  domain: www.nytimes.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 53157
+        lineNumber: 2
+        fileName: https://dd.nytimes.com/tags.js
+        functionName: In.D
+        source: '    at In.D (https://dd.nytimes.com/tags.js:2:53157)'
+      - columnNumber: 24965
+        lineNumber: 2
+        fileName: https://dd.nytimes.com/tags.js
+        source: '    at https://dd.nytimes.com/tags.js:2:24965'
+    type: Cookie.JS
+    location: >-
+      https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+  session: true
+  firstPartyStorage: false
+- name: GCLB
+  domain: www.nytimes.com
+  path: /
+  value: '"7652433ab06d7dce"'
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://www.nytimes.com/statsig/rgstr?k=client-AkrHGgWqd8ygLMakFYSt6a5N7t1RFjTPb6XlY95T3hb&st=js-on-device-eval-client&sv=3.12.1&t=1755702798333&sid=062ca058-0e0a-4c89-92f4-f7f3adeaf4ef&ec=3
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.nytimes.com/statsig/rgstr?k=client-AkrHGgWqd8ygLMakFYSt6a5N7t1RFjTPb6XlY95T3hb&st=js-on-device-eval-client&sv=3.12.1&t=1755702798333&sid=062ca058-0e0a-4c89-92f4-f7f3adeaf4ef&ec=3
+    type: Cookie.HTTP
+    location: >-
+      https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+  session: true
+  firstPartyStorage: false
+- name: _cbt
+  domain: nytimes.com
+  path: /video/world/europe/100000010332400
+  value: _cbt
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 211
+        lineNumber: 18
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: mb
+        source: '    at mb (https://static.chartbeat.com/js/chartbeat_video.js:18:211)'
+      - columnNumber: 128
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: jc
+        source: '    at jc (https://static.chartbeat.com/js/chartbeat_video.js:36:128)'
+    type: Cookie.JS
+    location: >-
+      https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+  session: true
+  firstPartyStorage: false

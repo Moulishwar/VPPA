@@ -1,0 +1,1271 @@
+- url: https://player.anyclip.com/anyclip-widget/lre-widget/prod/v1/src/lre.js
+  query: null
+  filter: >-
+    ||player.anyclip.com^$script,third-party,domain=~click2houston.com|~clickondetroit.com|~clickorlando.com|~ksat.com|~news4jax.com|~wsls.com
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:23:25 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with fanboy-annoyance.txt filter
+        ||player.anyclip.com^$script,third-party,domain=~click2houston.com|~clickondetroit.com|~clickorlando.com|~ksat.com|~news4jax.com|~wsls.com
+  occurrances: 1
+- url: https://a.optmnstr.com/app/js/api.min.js
+  query: null
+  filter: '||optmnstr.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:23:25 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with fanboy-annoyance.txt filter ||optmnstr.com^$third-party
+  occurrances: 1
+- url: https://coatfood.com/public/7874784cbe8898b/e31ebabca708cdc505e80.js
+  query: null
+  filter: '||coatfood.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:25 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||coatfood.com^
+  occurrances: 1
+- url: https://a.omappapi.com/app/js/api.min.js
+  query: null
+  filter: '||omappapi.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:25 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||omappapi.com^
+  occurrances: 1
+- url: https://www.googletagmanager.com/gtm.js?id=GTM-TMX5L69
+  query:
+    id: GTM-TMX5L69
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:25 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://www.google-analytics.com/analytics.js
+  query: null
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:25 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||google-analytics.com^$third-party
+  occurrances: 1
+- url: >-
+    https://www.google-analytics.com/j/collect?v=1&_v=j102&a=700751381&t=pageview&_s=1&dl=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video%2F&ul=en-gb&dt=Gov.%20Josh%20Shapiro%20and%20first%20lady%20reminisce%20about%20marriage%20in%20anniversary%20video%20%7C%20PhillyVoice&sr=800x600&vp=1680x927&_u=YGBAgEABAAAAACAAI~&jid=1222905537&gjid=1158245542&cid=1057931533.1755689006&tid=UA-56540822-1&_gid=471307491.1755689006&_slc=1&cd1=Culture&cd2=Social%20Media&cd3=Josh%20Shapiro&cd4=Pennsylvania&cd5=Michaela%20Althouse&cd6=article%20page&cd7=PhillyVoice%20Staff&cd8=05282025&z=509553749
+  query:
+    v: 1
+    _v: j102
+    a: 700751381
+    t: pageview
+    _s: 1
+    dl: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+    ul: en-gb
+    dt: >-
+      Gov. Josh Shapiro and first lady reminisce about marriage in anniversary
+      video | PhillyVoice
+    sr: 800x600
+    vp: 1680x927
+    _u: YGBAgEABAAAAACAAI~
+    jid: 1222905537
+    gjid: 1158245542
+    cid: 1057931533.1755689
+    tid: UA-56540822-1
+    _gid: 471307491.1755689
+    _slc: 1
+    cd1: Culture
+    cd2: Social Media
+    cd3: Josh Shapiro
+    cd4: Pennsylvania
+    cd5: Michaela Althouse
+    cd6: article page
+    cd7: PhillyVoice Staff
+    cd8: '05282025'
+    z: 509553749
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:25 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||google-analytics.com^$third-party
+  occurrances: 1
+- url: https://a.omappapi.com/app/js/api.min.css
+  query: null
+  filter: '||omappapi.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:25 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||omappapi.com^
+  occurrances: 1
+- url: https://api.omappapi.com/v2/embed/123324?d=phillyvoice.com
+  query:
+    d: phillyvoice.com
+  filter: '||omappapi.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:25 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||omappapi.com^
+  occurrances: 1
+- url: >-
+    https://marketplace.anyclip.com/v1/lre-events?cid=&inx=&rt=89&val=vjs&wnx=0&abc=&ty=wlo&v=0&ext=&ta=1&lnx=0&us=&sid=H0sWQAisO0II2hNxNgImZfBbykt7aU4m&pid=phillyvoicecom&wid=0011r00001qbFvJ_374&psi=7p1u5Hz8TmN9nhBbPG6TvbjMfyxlJ3pv&pt=a
+  query:
+    cid: ''
+    inx: ''
+    rt: 89
+    val: vjs
+    wnx: 0
+    abc: ''
+    ty: wlo
+    v: 0
+    ext: ''
+    ta: 1
+    lnx: 0
+    us: ''
+    sid: H0sWQAisO0II2hNxNgImZfBbykt7aU4m
+    pid: phillyvoicecom
+    wid: 0011r00001qbFvJ_374
+    psi: 7p1u5Hz8TmN9nhBbPG6TvbjMfyxlJ3pv
+    pt: a
+  filter: '||anyclip.com/v1/lre-events?'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||anyclip.com/v1/lre-events?
+  occurrances: 15
+- url: https://api.omappapi.com/v2/embed/51791?d=phillyvoice.com
+  query:
+    d: phillyvoice.com
+  filter: '||omappapi.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||omappapi.com^
+  occurrances: 1
+- url: https://a.omappapi.com/app/js/5.788742de.min.js
+  query: null
+  filter: '||omappapi.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||omappapi.com^
+  occurrances: 1
+- url: >-
+    https://www.googletagmanager.com/gtag/js?id=G-PREQSLLLMX&cx=c&gtm=45He58i1v77920174za200
+  query:
+    id: G-PREQSLLLMX
+    cx: c
+    gtm: 45He58i1v77920174za200
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: >-
+    https://btloader.com/tag?o=5698917485248512&upapi=true&domain=phillyvoice.com
+  query:
+    o: 5698917485248512
+    upapi: true
+    domain: phillyvoice.com
+  filter: '||btloader.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||btloader.com^
+  occurrances: 2
+- url: >-
+    https://b.delivery.consentmanager.net/delivery/cmp.php?&cdid=aa95c00731726&h=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video%2F&&__cmpfcc=1&cmpdarkmode=1&l=en&ls=EN_EN&lp=EN&o=1755689006319
+  query:
+    '': null
+    cdid: aa95c00731726
+    h: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+    __cmpfcc: 1
+    cmpdarkmode: 1
+    l: en
+    ls: EN_EN
+    lp: EN
+    o: 1755689006319
+  filter: '||consentmanager.net^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with fanboy-annoyance.txt filter
+        ||consentmanager.net^$third-party
+  occurrances: 1
+- url: https://cdn.consentmanager.net/delivery/js/cmp_final.min.js
+  query: null
+  filter: '||consentmanager.net^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with fanboy-annoyance.txt filter
+        ||consentmanager.net^$third-party
+  occurrances: 1
+- url: https://a.omappapi.com/app/js/4.d1c04c20.min.js
+  query: null
+  filter: '||omappapi.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||omappapi.com^
+  occurrances: 1
+- url: https://a.omappapi.com/app/js/16.bd49b39f.min.js
+  query: null
+  filter: '||omappapi.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||omappapi.com^
+  occurrances: 1
+- url: https://www.clarity.ms/tag/ruzcbyv17b
+  query: null
+  filter: '||clarity.ms^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: >-
+        https://instaread.co/player?article=josh-and-lori-shapiro-share-secret-to-28-years-of-blissful-bliss-in-anniversary-video&publication=phillyvoice&article_url=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video&version=1755687600000
+      source: >-
+        requested from
+        https://instaread.co/player?article=josh-and-lori-shapiro-share-secret-to-28-years-of-blissful-bliss-in-anniversary-video&publication=phillyvoice&article_url=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video&version=1755687600000
+        and matched with easyprivacy.txt filter ||clarity.ms^
+  occurrances: 1
+- url: >-
+    https://region1.google-analytics.com/g/collect?v=2&tid=G-PREQSLLLMX&gtm=45je58i1v870819655z877920174za200zb77920174zd77920174&_p=1755689005526&gcd=13l3l3l3l1l1&npa=0&dma=0&tcfd=10000&tag_exp=101509157~103116026~103200004~103233427~104527906~104528500~104684208~104684211~104948813&cid=1057931533.1755689006&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=&_s=1&sid=1755689006&sct=1&seg=0&dl=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video%2F&dt=Gov.%20Josh%20Shapiro%20and%20first%20lady%20reminisce%20about%20marriage%20in%20anniversary%20video%20%7C%20PhillyVoice&en=page_view&_fv=1&_ss=1&ep.Section=Culture&ep.Topic_Tag=Social%20Media&ep.Arbitrary_Tag=Josh%20Shapiro&ep.Geographic_Tag=Pennsylvania&ep.Author=Michaela%20Althouse&ep.Page_Type=article%20page&ep.Source=PhillyVoice%20Staff&ep.Pub_Date=05282025&ep.Wordcount=298&ep.path_clean=%2Fjosh-lori-shapiro-anniversary-video%2F&tfd=1610
+  query:
+    v: 2
+    tid: G-PREQSLLLMX
+    gtm: 45je58i1v870819655z877920174za200zb77920174zd77920174
+    _p: 1755689005526
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    dma: 0
+    tcfd: 10000
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527906~104528500~104684208~104684211~104948813
+    cid: 1057931533.1755689
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: ''
+    _s: 1
+    sid: 1755689006
+    sct: 1
+    seg: 0
+    dl: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+    dt: >-
+      Gov. Josh Shapiro and first lady reminisce about marriage in anniversary
+      video | PhillyVoice
+    en: page_view
+    _fv: 1
+    _ss: 1
+    ep.Section: Culture
+    ep.Topic_Tag: Social Media
+    ep.Arbitrary_Tag: Josh Shapiro
+    ep.Geographic_Tag: Pennsylvania
+    ep.Author: Michaela Althouse
+    ep.Page_Type: article page
+    ep.Source: PhillyVoice Staff
+    ep.Pub_Date: '05282025'
+    ep.Wordcount: 298
+    ep.path_clean: /josh-lori-shapiro-anniversary-video/
+    tfd: 1610
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||google-analytics.com^$third-party
+  occurrances: 6
+- url: https://player-api.instaread.co/api/metrics/collect
+  query: null
+  filter: /api/metrics/collect
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        /api/metrics/collect
+  occurrances: 2
+- url: https://coatfood.com/send/g1ri9kfnav45lhmdagjjfoxrfu10ram92u7wy9ax0v
+  query: null
+  filter: '||coatfood.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||coatfood.com^
+  occurrances: 1
+- url: >-
+    https://btloader.com/websiteconfig?bt_env=prod&o=5698917485248512&w=phillyvoice.com
+  query:
+    bt_env: prod
+    o: 5698917485248512
+    w: phillyvoice.com
+  filter: '||btloader.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||btloader.com^
+  occurrances: 1
+- url: https://ad-delivery.net/px.gif?ch=2
+  query:
+    ch: 2
+  filter: /px.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter /px.gif?
+  occurrances: 8
+- url: >-
+    https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250
+  query:
+    ad: 300x250
+    ad_box_: 1
+    adnet: 1
+    showad: 1
+    size: 250x250
+  filter: .doubleclick.net/$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter .doubleclick.net/$image
+  occurrances: 4
+- url: https://scripts.clarity.ms/0.8.25/clarity.js
+  query: null
+  filter: '||clarity.ms^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: >-
+        https://instaread.co/player?article=josh-and-lori-shapiro-share-secret-to-28-years-of-blissful-bliss-in-anniversary-video&publication=phillyvoice&article_url=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video&version=1755687600000
+      source: >-
+        requested from
+        https://instaread.co/player?article=josh-and-lori-shapiro-share-secret-to-28-years-of-blissful-bliss-in-anniversary-video&publication=phillyvoice&article_url=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video&version=1755687600000
+        and matched with easyprivacy.txt filter ||clarity.ms^
+  occurrances: 1
+- url: https://a.omappapi.com/app/js/18.5c2054c5.min.js
+  query: null
+  filter: '||omappapi.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||omappapi.com^
+  occurrances: 1
+- url: https://a.omappapi.com/app/js/26.564270cb.min.js
+  query: null
+  filter: '||omappapi.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||omappapi.com^
+  occurrances: 1
+- url: https://a.omappapi.com/app/js/32.1dfbe809.min.js
+  query: null
+  filter: '||omappapi.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||omappapi.com^
+  occurrances: 1
+- url: https://a.omappapi.com/app/js/9.8114229b.min.js
+  query: null
+  filter: '||omappapi.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||omappapi.com^
+  occurrances: 1
+- url: https://a.omappapi.com/app/js/0.bc80f3cc.min.js
+  query: null
+  filter: '||omappapi.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||omappapi.com^
+  occurrances: 1
+- url: https://a.omappapi.com/app/js/8.d971824c.min.js
+  query: null
+  filter: '||omappapi.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||omappapi.com^
+  occurrances: 1
+- url: https://a.omappapi.com/app/js/10.3df31ec4.min.js
+  query: null
+  filter: '||omappapi.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||omappapi.com^
+  occurrances: 1
+- url: https://a.omappapi.com/app/js/27.8fd4488d.min.js
+  query: null
+  filter: '||omappapi.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||omappapi.com^
+  occurrances: 1
+- url: https://a.omappapi.com/app/js/25.f56ea0b0.min.js
+  query: null
+  filter: '||omappapi.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||omappapi.com^
+  occurrances: 1
+- url: https://a.omappapi.com/app/js/15.933b9be1.min.js
+  query: null
+  filter: '||omappapi.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||omappapi.com^
+  occurrances: 1
+- url: https://a.omappapi.com/app/js/1.599c5014.min.js
+  query: null
+  filter: '||omappapi.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||omappapi.com^
+  occurrances: 1
+- url: https://a.omappapi.com/app/js/20.01b17732.min.js
+  query: null
+  filter: '||omappapi.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||omappapi.com^
+  occurrances: 1
+- url: https://ipv4.icanhazip.com/
+  query: null
+  filter: '||icanhazip.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:26 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||icanhazip.com^$third-party
+  occurrances: 1
+- url: https://sb.scorecardresearch.com/cs/6035453/beacon.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:27 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: >-
+    https://player.anyclip.com/anyclip-widget/lre-widget/prod/v1/src/display-ads-manager.js
+  query: null
+  filter: >-
+    ||player.anyclip.com^$script,third-party,domain=~click2houston.com|~clickondetroit.com|~clickorlando.com|~ksat.com|~news4jax.com|~wsls.com
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:23:27 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with fanboy-annoyance.txt filter
+        ||player.anyclip.com^$script,third-party,domain=~click2houston.com|~clickondetroit.com|~clickorlando.com|~ksat.com|~news4jax.com|~wsls.com
+  occurrances: 1
+- url: >-
+    https://cdn.consentmanager.net/delivery/customdata/bV8xLndfODY2ODUucl9HRFBSLmxfZW4uZF8zNDI5My54Xzk2LnYucC50XzM0MjkzLnh0Xzgx.js
+  query: null
+  filter: '||consentmanager.net^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:23:27 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with fanboy-annoyance.txt filter
+        ||consentmanager.net^$third-party
+  occurrances: 1
+- url: https://c.clarity.ms/c.gif
+  query: null
+  filter: '||clarity.ms^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:27 GMT
+  stack:
+    - fileName: >-
+        https://instaread.co/player?article=josh-and-lori-shapiro-share-secret-to-28-years-of-blissful-bliss-in-anniversary-video&publication=phillyvoice&article_url=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video&version=1755687600000
+      source: >-
+        requested from
+        https://instaread.co/player?article=josh-and-lori-shapiro-share-secret-to-28-years-of-blissful-bliss-in-anniversary-video&publication=phillyvoice&article_url=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video&version=1755687600000
+        and matched with easyprivacy.txt filter ||clarity.ms^
+  occurrances: 2
+- url: https://coatfood.com/g1rtx513bwcia43ngxae7myvg08hm1rdq34llfrrfz
+  query: null
+  filter: '||coatfood.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:27 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||coatfood.com^
+  occurrances: 1
+- url: https://www.youtube.com/generate_204?G48QLw
+  query:
+    G48QLw: null
+  filter: /generate_204?$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:27 GMT
+  stack:
+    - fileName: https://www.youtube.com/embed/_0aqaIjyiWk?feature=oembed
+      source: >-
+        requested from https://www.youtube.com/embed/_0aqaIjyiWk?feature=oembed
+        and matched with easyprivacy.txt filter /generate_204?$image
+  occurrances: 1
+- url: https://play.google.com/log?hasfast=true&authuser=0&format=json
+  query:
+    hasfast: true
+    authuser: 0
+    format: json
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:27 GMT
+  stack:
+    - fileName: https://www.youtube.com/embed/_0aqaIjyiWk?feature=oembed
+      source: >-
+        requested from https://www.youtube.com/embed/_0aqaIjyiWk?feature=oembed
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: https://secure.cdn.fastclick.net/js/pubcid/latest/pubcid.min.js
+  query: null
+  filter: /pubcid.min.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:27 GMT
+  stack:
+    - fileName: about:blank
+      source: >-
+        requested from about:blank and matched with easyprivacy.txt filter
+        /pubcid.min.js
+  occurrances: 2
+- url: https://tags.crwdcntrl.net/lt/c/16576/sync.min.js
+  query: null
+  filter: '||crwdcntrl.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:27 GMT
+  stack:
+    - fileName: about:blank
+      source: >-
+        requested from about:blank and matched with easyprivacy.txt filter
+        ||crwdcntrl.net^
+  occurrances: 2
+- url: >-
+    https://cdn.hadronid.net/hadron.js?url=about%3Ablank&ref=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video%2F&_it=amazon&partner_id=170
+  query:
+    url: about:blank
+    ref: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+    _it: amazon
+    partner_id: 170
+  filter: '||hadronid.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:27 GMT
+  stack:
+    - fileName: about:blank
+      source: >-
+        requested from about:blank and matched with easyprivacy.txt filter
+        ||hadronid.net^$third-party
+  occurrances: 2
+- url: https://s.clarity.ms/collect
+  query: null
+  filter: '||clarity.ms^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:27 GMT
+  stack:
+    - fileName: >-
+        https://instaread.co/player?article=josh-and-lori-shapiro-share-secret-to-28-years-of-blissful-bliss-in-anniversary-video&publication=phillyvoice&article_url=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video&version=1755687600000
+      source: >-
+        requested from
+        https://instaread.co/player?article=josh-and-lori-shapiro-share-secret-to-28-years-of-blissful-bliss-in-anniversary-video&publication=phillyvoice&article_url=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video&version=1755687600000
+        and matched with easyprivacy.txt filter ||clarity.ms^
+  occurrances: 2
+- url: >-
+    https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=9EAE955CF9794D4AA3EDE2409AA6F947&RedC=c.clarity.ms&MXFR=10575E50B9086E253165481EBD086017
+  query:
+    ctsa: mr
+    CtsSyncId: 9EAE955CF9794D4AA3EDE2409AA6F947
+    RedC: c.clarity.ms
+    MXFR: 10575E50B9086E253165481EBD086017
+  filter: /c.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:27 GMT
+  stack:
+    - fileName: >-
+        https://instaread.co/player?article=josh-and-lori-shapiro-share-secret-to-28-years-of-blissful-bliss-in-anniversary-video&publication=phillyvoice&article_url=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video&version=1755687600000
+      source: >-
+        requested from
+        https://instaread.co/player?article=josh-and-lori-shapiro-share-secret-to-28-years-of-blissful-bliss-in-anniversary-video&publication=phillyvoice&article_url=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video&version=1755687600000
+        and matched with easyprivacy.txt filter /c.gif?
+  occurrances: 1
+- url: https://sb.scorecardresearch.com/internal-cs/6035453/beacon.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:27 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://player.anyclip.com/anyclip-widget/lre-widget/prod/v1/src/prebid.js
+  query: null
+  filter: >-
+    ||player.anyclip.com^$script,third-party,domain=~click2houston.com|~clickondetroit.com|~clickorlando.com|~ksat.com|~news4jax.com|~wsls.com
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:23:27 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with fanboy-annoyance.txt filter
+        ||player.anyclip.com^$script,third-party,domain=~click2houston.com|~clickondetroit.com|~clickorlando.com|~ksat.com|~news4jax.com|~wsls.com
+  occurrances: 1
+- url: >-
+    https://b.delivery.consentmanager.net/delivery/info/?id=86685&did=1&cfdid=1&t=pv.d_ncs.d_ancs.d_bncs.cv&h=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video%2F&o=1755689007707&l=EN&lv=105993&d=1&ct=14&e=&e2=&e3=&i=&sv=81&dv=96&
+  query:
+    id: 86685
+    did: 1
+    cfdid: 1
+    t: pv.d_ncs.d_ancs.d_bncs.cv
+    h: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+    o: 1755689007707
+    l: EN
+    lv: 105993
+    d: 1
+    ct: 14
+    e: ''
+    e2: ''
+    e3: ''
+    i: ''
+    sv: 81
+    dv: 96
+    '': null
+  filter: '||consentmanager.net/delivery/info/$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:27 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter
+        ||consentmanager.net/delivery/info/$third-party
+  occurrances: 2
+- url: https://cdn.consentmanager.net/delivery/flags/en.gif
+  query: null
+  filter: '||consentmanager.net^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:23:27 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with fanboy-annoyance.txt filter
+        ||consentmanager.net^$third-party
+  occurrances: 1
+- url: >-
+    https://player.anyclip.com/anyclip-widget/lre-widget/prod/v1/src/sync.js?ts=1755689006064
+  query:
+    ts: 1755689006064
+  filter: >-
+    ||player.anyclip.com^$script,third-party,domain=~click2houston.com|~clickondetroit.com|~clickorlando.com|~ksat.com|~news4jax.com|~wsls.com
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:23:27 GMT
+  stack:
+    - fileName: about:blank
+      source: >-
+        requested from about:blank and matched with fanboy-annoyance.txt filter
+        ||player.anyclip.com^$script,third-party,domain=~click2houston.com|~clickondetroit.com|~clickorlando.com|~ksat.com|~news4jax.com|~wsls.com
+  occurrances: 1
+- url: >-
+    https://referrer.disqus.com/juggler/event.js?experiment=default&variant=control&page_referrer=https%3A%2F%2Fwww.phillyvoice.com%2F&product=embed&thread=10551215731&thread_id=10551215731&forum=phillyvoice&forum_id=3359912&zone=thread&verb=load&object_type=section&object_id=email_subscriptions&section=email_subscriptions&extra_data=%7B%22user_verified%22%3Afalse%2C%22email_subscription_prompt%22%3A%7B%22title%22%3A%22We+have+awesome+news+for+you!%22%2C%22description_copy%22%3A%22Get+the+latest+rumors%2C+analysis%2C+hot+takes+%26+more+from+the+PhillyVoice+Sports+team+delivered+daily.%22%2C%22confirmation_copy%22%3A%22Thanks+for+subscribing+to+the+daily+Sports+newsletter+from+PhillyVoice!+If+you%27d+like+to+unsubscribe%2C+there+will+be+a+link+in+emails+you+receive+from+PhillyVoice.%22%7D%7D&event=activity&imp=5960ss922u3njv&area=n%2Fa
+  query:
+    experiment: default
+    variant: control
+    page_referrer: https://www.phillyvoice.com/
+    product: embed
+    thread: 10551215731
+    thread_id: 10551215731
+    forum: phillyvoice
+    forum_id: 3359912
+    zone: thread
+    verb: load
+    object_type: section
+    object_id: email_subscriptions
+    section: email_subscriptions
+    extra_data:
+      user_verified: false
+      email_subscription_prompt:
+        title: We+have+awesome+news+for+you!
+        description_copy: >-
+          Get+the+latest+rumors,+analysis,+hot+takes+&+more+from+the+PhillyVoice+Sports+team+delivered+daily.
+        confirmation_copy: >-
+          Thanks+for+subscribing+to+the+daily+Sports+newsletter+from+PhillyVoice!+If+you'd+like+to+unsubscribe,+there+will+be+a+link+in+emails+you+receive+from+PhillyVoice.
+    event: activity
+    imp: 5960ss922u3njv
+    area: n/a
+  filter: '||referrer.disqus.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:27 GMT
+  stack:
+    - fileName: >-
+        https://disqus.com/embed/comments/?base=default&f=phillyvoice&t_u=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video%2F&t_d=Gov.%20Josh%20Shapiro%20and%20first%20lady%20reminisce%20about%20marriage%20in%20anniversary%20video%20%7C%20PhillyVoice&t_t=Gov.%20Josh%20Shapiro%20and%20first%20lady%20reminisce%20about%20marriage%20in%20anniversary%20video%20%7C%20PhillyVoice&s_o=default#version=899397965d3ae4c97a216345ca76b527
+      source: >-
+        requested from
+        https://disqus.com/embed/comments/?base=default&f=phillyvoice&t_u=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video%2F&t_d=Gov.%20Josh%20Shapiro%20and%20first%20lady%20reminisce%20about%20marriage%20in%20anniversary%20video%20%7C%20PhillyVoice&t_t=Gov.%20Josh%20Shapiro%20and%20first%20lady%20reminisce%20about%20marriage%20in%20anniversary%20video%20%7C%20PhillyVoice&s_o=default#version=899397965d3ae4c97a216345ca76b527
+        and matched with easyprivacy.txt filter ||referrer.disqus.com^
+  occurrances: 2
+- url: https://match.adsrvr.org/track/rid?ttd_pid=pubmatic&fmt=json
+  query:
+    ttd_pid: pubmatic
+    fmt: json
+  filter: '||adsrvr.org^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:27 GMT
+  stack:
+    - fileName: about:blank
+      source: >-
+        requested from about:blank and matched with easyprivacy.txt filter
+        ||adsrvr.org^$third-party
+  occurrances: 1
+- url: https://referrer.disqus.com/juggler/stat.gif?event=cmp.present
+  query:
+    event: cmp.present
+  filter: '||referrer.disqus.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:27 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||referrer.disqus.com^
+  occurrances: 2
+- url: >-
+    https://marketplace.anyclip.com/v1/events?sti=E70ZCo4B6-PlaS3L9k5j&aty=ban&geo=GB&cid=n5gvsqrtgvruewrzim3ve6c7o5gu4432&inx=0&rt=2129&val=&wnx=1&abc=&ty=frq&v=1&ext=&ta=1&lnx=0&us=&pbs=xe&dev=desktop&dom=www.phillyvoice.com&bw=Chrome%2C126&os=Linux&sid=H0sWQAisO0II2hNxNgImZfBbykt7aU4m&pid=phillyvoicecom&wid=0011r00001qbFvJ_374&psi=7p1u5Hz8TmN9nhBbPG6TvbjMfyxlJ3pv&pt=a
+  query:
+    sti: E70ZCo4B6-PlaS3L9k5j
+    aty: ban
+    geo: GB
+    cid: n5gvsqrtgvruewrzim3ve6c7o5gu4432
+    inx: 0
+    rt: 2129
+    val: ''
+    wnx: 1
+    abc: ''
+    ty: frq
+    v: 1
+    ext: ''
+    ta: 1
+    lnx: 0
+    us: ''
+    pbs: xe
+    dev: desktop
+    dom: www.phillyvoice.com
+    bw: Chrome,126
+    os: Linux
+    sid: H0sWQAisO0II2hNxNgImZfBbykt7aU4m
+    pid: phillyvoicecom
+    wid: 0011r00001qbFvJ_374
+    psi: 7p1u5Hz8TmN9nhBbPG6TvbjMfyxlJ3pv
+    pt: a
+  filter: '||anyclip.com/v1/events'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:28 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||anyclip.com/v1/events
+  occurrances: 12
+- url: >-
+    https://referrer.disqus.com/juggler/event.gif?abe=0&embed_hidden=0&load_time=324&event=init_embed&thread=10551215731&forum=phillyvoice&forum_id=3359912&imp=5960ss922u3njv&thread_slug=gov_josh_shapiro_and_first_lady_reminisce_about_marriage_in_anniversary_video_phillyvoice&user_type=anon&theme=next&dnt=0&tracking_enabled=0&experiment=network_default_hidden&variant=fallthrough&service=dynamic&promoted_enabled=false&max_enabled=false&referrer=https%3A%2F%2Fwww.phillyvoice.com%2F
+  query:
+    abe: 0
+    embed_hidden: 0
+    load_time: 324
+    event: init_embed
+    thread: 10551215731
+    forum: phillyvoice
+    forum_id: 3359912
+    imp: 5960ss922u3njv
+    thread_slug: >-
+      gov_josh_shapiro_and_first_lady_reminisce_about_marriage_in_anniversary_video_phillyvoice
+    user_type: anon
+    theme: next
+    dnt: 0
+    tracking_enabled: 0
+    experiment: network_default_hidden
+    variant: fallthrough
+    service: dynamic
+    promoted_enabled: false
+    max_enabled: false
+    referrer: https://www.phillyvoice.com/
+  filter: '||referrer.disqus.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:28 GMT
+  stack:
+    - fileName: >-
+        https://disqus.com/embed/comments/?base=default&f=phillyvoice&t_u=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video%2F&t_d=Gov.%20Josh%20Shapiro%20and%20first%20lady%20reminisce%20about%20marriage%20in%20anniversary%20video%20%7C%20PhillyVoice&t_t=Gov.%20Josh%20Shapiro%20and%20first%20lady%20reminisce%20about%20marriage%20in%20anniversary%20video%20%7C%20PhillyVoice&s_o=default#version=899397965d3ae4c97a216345ca76b527
+      source: >-
+        requested from
+        https://disqus.com/embed/comments/?base=default&f=phillyvoice&t_u=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video%2F&t_d=Gov.%20Josh%20Shapiro%20and%20first%20lady%20reminisce%20about%20marriage%20in%20anniversary%20video%20%7C%20PhillyVoice&t_t=Gov.%20Josh%20Shapiro%20and%20first%20lady%20reminisce%20about%20marriage%20in%20anniversary%20video%20%7C%20PhillyVoice&s_o=default#version=899397965d3ae4c97a216345ca76b527
+        and matched with easyprivacy.txt filter ||referrer.disqus.com^
+  occurrances: 1
+- url: >-
+    https://player.anyclip.com/lreprx/js/v1/src/lreprx.js?sid=H0sWQAisO0II2hNxNgImZfBbykt7aU4m&imaw=0&wf=1
+  query:
+    sid: H0sWQAisO0II2hNxNgImZfBbykt7aU4m
+    imaw: 0
+    wf: 1
+  filter: >-
+    ||player.anyclip.com^$script,third-party,domain=~click2houston.com|~clickondetroit.com|~clickorlando.com|~ksat.com|~news4jax.com|~wsls.com
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:23:28 GMT
+  stack:
+    - fileName: about:srcdoc
+      source: >-
+        requested from about:srcdoc and matched with fanboy-annoyance.txt filter
+        ||player.anyclip.com^$script,third-party,domain=~click2houston.com|~clickondetroit.com|~clickorlando.com|~ksat.com|~news4jax.com|~wsls.com
+  occurrances: 1
+- url: https://player.anyclip.com/lreprx/js/v1/src/omweb-v1.js
+  query: null
+  filter: >-
+    ||player.anyclip.com^$script,third-party,domain=~click2houston.com|~clickondetroit.com|~clickorlando.com|~ksat.com|~news4jax.com|~wsls.com
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:23:28 GMT
+  stack:
+    - fileName: about:srcdoc
+      source: >-
+        requested from about:srcdoc and matched with fanboy-annoyance.txt filter
+        ||player.anyclip.com^$script,third-party,domain=~click2houston.com|~clickondetroit.com|~clickorlando.com|~ksat.com|~news4jax.com|~wsls.com
+  occurrances: 1
+- url: https://player.anyclip.com/lreprx/js/v1/src/omid-session-client-v1.js
+  query: null
+  filter: >-
+    ||player.anyclip.com^$script,third-party,domain=~click2houston.com|~clickondetroit.com|~clickorlando.com|~ksat.com|~news4jax.com|~wsls.com
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:23:28 GMT
+  stack:
+    - fileName: about:srcdoc
+      source: >-
+        requested from about:srcdoc and matched with fanboy-annoyance.txt filter
+        ||player.anyclip.com^$script,third-party,domain=~click2houston.com|~clickondetroit.com|~clickorlando.com|~ksat.com|~news4jax.com|~wsls.com
+  occurrances: 1
+- url: >-
+    https://btloader.com/trustedIframe.html?o=5698917485248512&tid=AOrI6TGzo-6zCEliZX-98c7383697&upapi=true
+  query:
+    o: 5698917485248512
+    tid: AOrI6TGzo-6zCEliZX-98c7383697
+    upapi: true
+  filter: '||btloader.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:28 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||btloader.com^
+  occurrances: 2
+- url: https://api.btloader.com/country?o=5698917485248512
+  query:
+    o: 5698917485248512
+  filter: '||btloader.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:28 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||btloader.com^
+  occurrances: 1
+- url: >-
+    https://api.btloader.com/pv?nlf=false&tid=AOrI6TGzo-6zCEliZX-98c7383697&sid=wWqlPtua-UHW0iqnptQ-98c7383697&cv=2.1.138&upapi=true
+  query:
+    nlf: false
+    tid: AOrI6TGzo-6zCEliZX-98c7383697
+    sid: wWqlPtua-UHW0iqnptQ-98c7383697
+    cv: 2.1.138
+    upapi: true
+  filter: '||btloader.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:28 GMT
+  stack:
+    - fileName: https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/
+      source: >-
+        requested from
+        https://www.phillyvoice.com/josh-lori-shapiro-anniversary-video/ and
+        matched with easyprivacy.txt filter ||btloader.com^
+  occurrances: 1
+- url: https://player.anyclip.com/lreprx/js/v1/src/prebid.js
+  query: null
+  filter: >-
+    ||player.anyclip.com^$script,third-party,domain=~click2houston.com|~clickondetroit.com|~clickorlando.com|~ksat.com|~news4jax.com|~wsls.com
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:23:28 GMT
+  stack:
+    - fileName: about:srcdoc
+      source: >-
+        requested from about:srcdoc and matched with fanboy-annoyance.txt filter
+        ||player.anyclip.com^$script,third-party,domain=~click2houston.com|~clickondetroit.com|~clickorlando.com|~ksat.com|~news4jax.com|~wsls.com
+  occurrances: 1
+- url: https://fid.agkn.com/f?apiKey=3000000015
+  query:
+    apiKey: 3000000015
+  filter: '||agkn.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:28 GMT
+  stack:
+    - fileName: about:blank
+      source: >-
+        requested from about:blank and matched with easyprivacy.txt filter
+        ||agkn.com^
+  occurrances: 1
+- url: https://www.youtube.com/youtubei/v1/log_event?alt=json
+  query:
+    alt: json
+  filter: '||youtube.com/youtubei/v1/log_event?'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:28 GMT
+  stack:
+    - fileName: https://www.youtube.com/embed/_0aqaIjyiWk?feature=oembed
+      source: >-
+        requested from https://www.youtube.com/embed/_0aqaIjyiWk?feature=oembed
+        and matched with easyprivacy.txt filter
+        ||youtube.com/youtubei/v1/log_event?
+  occurrances: 1
+- url: >-
+    https://cdn.confiant-integrations.net/Kn8sHhkPqb02JxOA7Dfxp-1zYJM/gpt_and_prebid/config.js
+  query: null
+  filter: '||confiant-integrations.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:28 GMT
+  stack:
+    - fileName: >-
+        https://instaread.co/player?article=josh-and-lori-shapiro-share-secret-to-28-years-of-blissful-bliss-in-anniversary-video&publication=phillyvoice&article_url=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video&version=1755687600000
+      source: >-
+        requested from
+        https://instaread.co/player?article=josh-and-lori-shapiro-share-secret-to-28-years-of-blissful-bliss-in-anniversary-video&publication=phillyvoice&article_url=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video&version=1755687600000
+        and matched with easyprivacy.txt filter ||confiant-integrations.net^
+  occurrances: 1
+- url: https://cdn.adpushup.com/pbuseridscripts/quantcast.js
+  query: null
+  filter: /quantcast.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:28 GMT
+  stack:
+    - fileName: >-
+        https://instaread.co/player?article=josh-and-lori-shapiro-share-secret-to-28-years-of-blissful-bliss-in-anniversary-video&publication=phillyvoice&article_url=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video&version=1755687600000
+      source: >-
+        requested from
+        https://instaread.co/player?article=josh-and-lori-shapiro-share-secret-to-28-years-of-blissful-bliss-in-anniversary-video&publication=phillyvoice&article_url=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video&version=1755687600000
+        and matched with easyprivacy.txt filter /quantcast.js
+  occurrances: 1
+- url: https://secure.quantserve.com/quant.js
+  query: null
+  filter: '||quantserve.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:28 GMT
+  stack:
+    - fileName: >-
+        https://instaread.co/player?article=josh-and-lori-shapiro-share-secret-to-28-years-of-blissful-bliss-in-anniversary-video&publication=phillyvoice&article_url=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video&version=1755687600000
+      source: >-
+        requested from
+        https://instaread.co/player?article=josh-and-lori-shapiro-share-secret-to-28-years-of-blissful-bliss-in-anniversary-video&publication=phillyvoice&article_url=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video&version=1755687600000
+        and matched with easyprivacy.txt filter ||quantserve.com^
+  occurrances: 1
+- url: https://cdn.confiant-integrations.net/gptprebidnative/202508181115/wrap.js
+  query: null
+  filter: '||confiant-integrations.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:29 GMT
+  stack:
+    - fileName: >-
+        https://instaread.co/player?article=josh-and-lori-shapiro-share-secret-to-28-years-of-blissful-bliss-in-anniversary-video&publication=phillyvoice&article_url=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video&version=1755687600000
+      source: >-
+        requested from
+        https://instaread.co/player?article=josh-and-lori-shapiro-share-secret-to-28-years-of-blissful-bliss-in-anniversary-video&publication=phillyvoice&article_url=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video&version=1755687600000
+        and matched with easyprivacy.txt filter ||confiant-integrations.net^
+  occurrances: 1
+- url: https://rules.quantcount.com/rules-p-54Nt-1NAaEEe0.js
+  query: null
+  filter: '||quantcount.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:29 GMT
+  stack:
+    - fileName: >-
+        https://instaread.co/player?article=josh-and-lori-shapiro-share-secret-to-28-years-of-blissful-bliss-in-anniversary-video&publication=phillyvoice&article_url=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video&version=1755687600000
+      source: >-
+        requested from
+        https://instaread.co/player?article=josh-and-lori-shapiro-share-secret-to-28-years-of-blissful-bliss-in-anniversary-video&publication=phillyvoice&article_url=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video&version=1755687600000
+        and matched with easyprivacy.txt filter ||quantcount.com^$third-party
+  occurrances: 1
+- url: >-
+    https://pixel.quantserve.com/pixel;r=199882608;rf=0;a=p-54Nt-1NAaEEe0;url=https%3A%2F%2Finstaread.co%2Fplayer%3Farticle%3Djosh-and-lori-shapiro-share-secret-to-28-years-of-blissful-bliss-in-anniversary-video%26publication%3Dphillyvoice%26article_url%3Dhttps%253A%252F%252Fwww.phillyvoice.com%252Fjosh-lori-shapiro-anniversary-video%26version%3D1755687600000;ref=https%3A%2F%2Fwww.phillyvoice.com%2F;ns=1;ce=1;qjs=1;qv=228ee872-20250820103301;dst=1;et=1755689009120;tzo=-60;ogl=;d=instaread.co;uh=e51ed67dfb8d91dc24b15e2ace0c3bc33bc53c3e1dfb09200d6c2f8387d67ea6;uht=2;fpan=1;fpa=P1-6f0fdcbf-f5c4-4566-93bf-69efbc1dd018;pbc=;_ses=c1753d26-be6b-488e-a821-87c16f9e9745;_seg=0;_ss=1;gdpr=0;mdl=
+  query: null
+  filter: '||quantserve.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:29 GMT
+  stack:
+    - fileName: >-
+        https://instaread.co/player?article=josh-and-lori-shapiro-share-secret-to-28-years-of-blissful-bliss-in-anniversary-video&publication=phillyvoice&article_url=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video&version=1755687600000
+      source: >-
+        requested from
+        https://instaread.co/player?article=josh-and-lori-shapiro-share-secret-to-28-years-of-blissful-bliss-in-anniversary-video&publication=phillyvoice&article_url=https%3A%2F%2Fwww.phillyvoice.com%2Fjosh-lori-shapiro-anniversary-video&version=1755687600000
+        and matched with easyprivacy.txt filter ||quantserve.com^
+  occurrances: 1
+- url: >-
+    https://csi.gstatic.com/csi?v=2&s=ima&dmc=8&puid=1~mejvwl62&c=4262330672236&slotId=2131165336118&eee=missing-element&bi=missing-id&vast_v=4.0&lima_p_ich=0&lima_p_icu=0
+  query:
+    v: 2
+    s: ima
+    dmc: 8
+    puid: 1~mejvwl62
+    c: 4262330672236
+    slotId: 2131165336118
+    eee: missing-element
+    bi: missing-id
+    vast_v: 4
+    lima_p_ich: 0
+    lima_p_icu: 0
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:29 GMT
+  stack:
+    - fileName: >-
+        https://imasdk.googleapis.com/js/core/bridge3.714.1_en.html?gdpr=1#fid=goog_1489652695
+      source: >-
+        requested from
+        https://imasdk.googleapis.com/js/core/bridge3.714.1_en.html?gdpr=1#fid=goog_1489652695
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 6
+- url: >-
+    https://pixel.mathtag.com/sync/iframe?gdpr=&gdpr_consent=&exsync=https%3A%2F%2Fuser-sync-api.anyclip.com%2Fsetuid%3Fbidder%3Dmediamath%26uid%3D%5BMM_UUID%5D
+  query:
+    gdpr: ''
+    gdpr_consent: ''
+    exsync: https://user-sync-api.anyclip.com/setuid?bidder=mediamath&uid=[MM_UUID]
+  filter: /pixel.mathtag.com/*
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:30 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        /pixel.mathtag.com/*
+  occurrances: 2
+- url: https://pixel.mathtag.com/comp/img?mt_id=99&ns=xx&gdpr=&gdpr_consent=&bcdv=0
+  query:
+    mt_id: 99
+    ns: xx
+    gdpr: ''
+    gdpr_consent: ''
+    bcdv: 0
+  filter: /pixel.mathtag.com/*
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:31 GMT
+  stack:
+    - fileName: >-
+        https://pixel.mathtag.com/sync/iframe?gdpr=&gdpr_consent=&exsync=https%3A%2F%2Fuser-sync-api.anyclip.com%2Fsetuid%3Fbidder%3Dmediamath%26uid%3D%5BMM_UUID%5D
+      source: >-
+        requested from
+        https://pixel.mathtag.com/sync/iframe?gdpr=&gdpr_consent=&exsync=https%3A%2F%2Fuser-sync-api.anyclip.com%2Fsetuid%3Fbidder%3Dmediamath%26uid%3D%5BMM_UUID%5D
+        and matched with easyprivacy.txt filter /pixel.mathtag.com/*
+  occurrances: 2
+- url: >-
+    https://pixel.mathtag.com/misc/img?mop_seq=0:1&mt_cb=382747&mop_top=&gdpr=&gdpr_consent=
+  query:
+    mop_seq: '0:1'
+    mt_cb: 382747
+    mop_top: ''
+    gdpr: ''
+    gdpr_consent: ''
+  filter: /pixel.mathtag.com/*
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:31 GMT
+  stack:
+    - fileName: >-
+        https://pixel.mathtag.com/sync/iframe?mt_uuid=c85e68a5-b032-4500-9862-29f8f3f9bc3b&no_iframe=1&exsync=https%3A%2F%2Fuser-sync-api.anyclip.com%2Fsetuid%3Fbidder%3Dmediamath%26uid%3D%5BMM_UUID%5D&gdpr=&gdpr_consent=&source=mathtag
+      source: >-
+        requested from
+        https://pixel.mathtag.com/sync/iframe?mt_uuid=c85e68a5-b032-4500-9862-29f8f3f9bc3b&no_iframe=1&exsync=https%3A%2F%2Fuser-sync-api.anyclip.com%2Fsetuid%3Fbidder%3Dmediamath%26uid%3D%5BMM_UUID%5D&gdpr=&gdpr_consent=&source=mathtag
+        and matched with easyprivacy.txt filter /pixel.mathtag.com/*
+  occurrances: 2
+- url: >-
+    https://x.bidswitch.net/check_uuid/https%3A%2F%2Fuser-sync-api.anyclip.com%2Fsetuid%3Fbidder%3Dgrid%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D%26uid%3D%24%7BBSW_UUID%7D
+  query: null
+  filter: '||bidswitch.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:31 GMT
+  stack:
+    - fileName: about:blank
+      source: >-
+        requested from about:blank and matched with easyprivacy.txt filter
+        ||bidswitch.net^
+  occurrances: 1

@@ -1,0 +1,231 @@
+- url: https://www.datadoghq-browser-agent.com/us1/v6/datadog-rum.js
+  query: null
+  filter: '||datadoghq-browser-agent.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:13:16 GMT
+  stack:
+    - fileName: >-
+        https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+      source: >-
+        requested from
+        https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+        and matched with easyprivacy.txt filter
+        ||datadoghq-browser-agent.com^$third-party
+  occurrances: 1
+- url: >-
+    https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x
+  query:
+    id: GTM-P528B3
+    gtm_auth: tfAzqo1rYDLgYhmTnSjPqw
+    gtm_preview: env-130
+    gtm_cookies_win: x
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:13:16 GMT
+  stack:
+    - fileName: >-
+        https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+      source: >-
+        requested from
+        https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://a.et.nytimes.com/track
+  query: null
+  filter: '||et.nytimes.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:13:16 GMT
+  stack:
+    - fileName: >-
+        https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+      source: >-
+        requested from
+        https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+        and matched with easyprivacy.txt filter ||et.nytimes.com^
+  occurrances: 7
+- url: >-
+    https://als-svc.nytimes.com/als?uri=nyt%3A%2F%2Fvideo%2F34bab30f-1c4c-5d26-b674-0da8e6f15d84&typ=video&prop=nyt&plat=web
+  query:
+    uri: nyt://video/34bab30f-1c4c-5d26-b674-0da8e6f15d84
+    typ: video
+    prop: nyt
+    plat: web
+  filter: '||als-svc.nytimes.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:13:16 GMT
+  stack:
+    - fileName: >-
+        https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+      source: >-
+        requested from
+        https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+        and matched with easyprivacy.txt filter ||als-svc.nytimes.com^
+  occurrances: 1
+- url: https://static01.nyt.com/ads/tpc-check.html
+  query: null
+  filter: '||nyt.com/ads/tpc-check.html$domain=nytimes.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:13:16 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||nyt.com/ads/tpc-check.html$domain=nytimes.com
+  occurrances: 1
+- url: https://dd.nytimes.com/tags.js
+  query: null
+  filter: '||dd.nytimes.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:13:17 GMT
+  stack:
+    - fileName: >-
+        https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+      source: >-
+        requested from
+        https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+        and matched with easyprivacy.txt filter ||dd.nytimes.com^
+  occurrances: 1
+- url: https://purr.nytimes.com/v1/purr-cache
+  query: null
+  filter: '||nytimes.com/v1/purr-cache'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:13:17 GMT
+  stack:
+    - fileName: >-
+        https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+      source: >-
+        requested from
+        https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+        and matched with easyprivacy.txt filter ||nytimes.com/v1/purr-cache
+  occurrances: 1
+- url: https://static.chartbeat.com/js/chartbeat_video.js
+  query: null
+  filter: '||chartbeat.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:13:18 GMT
+  stack:
+    - fileName: >-
+        https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+      source: >-
+        requested from
+        https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+        and matched with easyprivacy.txt filter ||chartbeat.com^$third-party
+  occurrances: 1
+- url: https://cdn.brandmetrics.com/tag/85a1ebf79602421aa1c2c2f24d32cb6c/nyt.js
+  query: null
+  filter: '||brandmetrics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:13:18 GMT
+  stack:
+    - fileName: >-
+        https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+      source: >-
+        requested from
+        https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+        and matched with easyprivacy.txt filter ||brandmetrics.com^$third-party
+  occurrances: 1
+- url: https://dd.nytimes.com/js/
+  query: null
+  filter: '||dd.nytimes.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:13:18 GMT
+  stack:
+    - fileName: >-
+        https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+      source: >-
+        requested from
+        https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+        and matched with easyprivacy.txt filter ||dd.nytimes.com^
+  occurrances: 2
+- url: >-
+    https://pnytimes.chartbeat.net/ping?h=nytimes.com&p=nytimes.com%2Fvideo%2Fworld%2Feurope%2F100000010332400%2Ftrump-putin-meeting-zelensky.html&u=rkrB-Dl2ofVDPKvlJ&d=nytimes.com&g=16698&g0=world%2CEurope%2Cinternational_desk&g1=No%20Author&g6=%2F29390238%2Fnyt%2Fvideo%7C%7C1&g7=1754875296184&n=1&f=00001&c=0&x=0&m=0&y=4047&o=1680&w=927&j=45&R=1&W=0&I=0&E=0&e=0&r=&PA=https%3A%2F%2Fwww.nytimes.com%2Fvideo%2Fworld%2Feurope%2F100000010332400%2Ftrump-putin-meeting-zelensky.html%3Fsmid%3Dpl-share&b=2434&t=CL3OPs0LqkiCnDeGtJOj0bDuPlyN&V=150&i=Zelensky%20Rejects%20Trump%E2%80%99s%20Suggestion%20That%20Ukraine%20May%20Cede%20Land%20To%20Russia&tz=-60&_acct=anon&sn=1&sv=BFhfY3BabcDUBL8qXJsdwBOBF1sL5&sr=external&sd=1&im=06679ef3&_
+  query:
+    h: nytimes.com
+    p: >-
+      nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html
+    u: rkrB-Dl2ofVDPKvlJ
+    d: nytimes.com
+    g: 16698
+    g0: world,Europe,international_desk
+    g1: No Author
+    g6: /29390238/nyt/video||1
+    g7: 1754875296184
+    'n': 1
+    f: '00001'
+    c: 0
+    x: 0
+    m: 0
+    'y': 4047
+    o: 1680
+    w: 927
+    j: 45
+    R: 1
+    W: 0
+    I: 0
+    E: 0
+    e: 0
+    r: ''
+    PA: >-
+      https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+    b: 2434
+    t: CL3OPs0LqkiCnDeGtJOj0bDuPlyN
+    V: 150
+    i: Zelensky Rejects Trump’s Suggestion That Ukraine May Cede Land To Russia
+    tz: -60
+    _acct: anon
+    sn: 1
+    sv: BFhfY3BabcDUBL8qXJsdwBOBF1sL5
+    sr: external
+    sd: 1
+    im: 06679ef3
+    _: null
+  filter: '||chartbeat.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:13:18 GMT
+  stack:
+    - fileName: >-
+        https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+      source: >-
+        requested from
+        https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+        and matched with easyprivacy.txt filter ||chartbeat.net^$third-party
+  occurrances: 1
+- url: https://a.et.nytimes.com//.status
+  query: null
+  filter: '||et.nytimes.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:13:19 GMT
+  stack:
+    - fileName: >-
+        https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+      source: >-
+        requested from
+        https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+        and matched with easyprivacy.txt filter ||et.nytimes.com^
+  occurrances: 1
+- url: https://platform.iteratehq.com/loader.js
+  query: null
+  filter: '||platform.iteratehq.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:13:19 GMT
+  stack:
+    - fileName: >-
+        https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+      source: >-
+        requested from
+        https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+        and matched with easyprivacy.txt filter ||platform.iteratehq.com^
+  occurrances: 1
+- url: https://platform.iteratehq.com/match-prod-d8d3a28dbf24d5fb1ed8.js
+  query: null
+  filter: '||platform.iteratehq.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:13:19 GMT
+  stack:
+    - fileName: >-
+        https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+      source: >-
+        requested from
+        https://www.nytimes.com/video/world/europe/100000010332400/trump-putin-meeting-zelensky.html?smid=pl-share
+        and matched with easyprivacy.txt filter ||platform.iteratehq.com^
+  occurrances: 1

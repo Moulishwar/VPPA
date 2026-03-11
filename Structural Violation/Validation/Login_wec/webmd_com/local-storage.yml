@@ -1,0 +1,22 @@
+https://www.webmd.com:
+  fipt:
+    value:
+      - '3609'
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 1000
+          lineNumber: 1
+          fileName: >-
+            https://img.lb.wbmdstatic.com/webmd_v1_static_vue/091e9c5e8228bbea/client/js/588.feb82568.js
+          functionName: c
+          source: '    at c (https://img.lb.wbmdstatic.com/webmd_v1_static_vue/091e9c5e8228bbea/client/js/588.feb82568.js:1:1000)'
+        - columnNumber: 403
+          lineNumber: 1
+          fileName: >-
+            https://img.lb.wbmdstatic.com/webmd_v1_static_vue/091e9c5e8228bbea/client/js/588.feb82568.js
+          functionName: d
+          source: '    at d (https://img.lb.wbmdstatic.com/webmd_v1_static_vue/091e9c5e8228bbea/client/js/588.feb82568.js:1:403)'
+      type: Storage.LocalStorage
+      location: >-
+        https://www.webmd.com/parenting/video/surgeon-general-advisory-social-media

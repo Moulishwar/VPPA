@@ -1,0 +1,146 @@
+- name: consentUUID
+  value: b753f337-19ed-4c05-bb2d-baff8ed570c7
+  domain: ft.com
+  path: /
+  expires: 1787235880.537007
+  size: 47
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:24:40.537Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 10552
+        lineNumber: 1
+        fileName: >-
+          https://consent-manager.ft.com/unified/wrapperMessagingWithoutDetection.js
+        functionName: t.setCookiesAction
+        source: '    at t.setCookiesAction (https://consent-manager.ft.com/unified/wrapperMessagingWithoutDetection.js:1:10552)'
+      - columnNumber: 9539
+        lineNumber: 1
+        fileName: >-
+          https://consent-manager.ft.com/unified/wrapperMessagingWithoutDetection.js
+        source: '    at https://consent-manager.ft.com/unified/wrapperMessagingWithoutDetection.js:1:9539'
+    type: Cookie.JS
+    location: https://www.ft.com/video/4d1a1666-20d4-4930-ab80-eda742640f16
+  firstPartyStorage: false
+- name: spoor-id
+  value: e61b3fee-bcd6-4de4-8cc0-6ff97d635e29
+  domain: ft.com
+  path: /
+  expires: 1787235879.266932
+  size: 44
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:24:39.266Z
+  expiresDays: 365
+  log:
+    stack:
+      - fileName: https://www.ft.com/video/4d1a1666-20d4-4930-ab80-eda742640f16
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.ft.com/video/4d1a1666-20d4-4930-ab80-eda742640f16
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: _fs_cd_cp_pRdRgnTnF68pCV2F
+  value: >-
+    AfY6lY4O6nGpPJFf21kWHA8FLozgz8zYPod4KfTodsHUIOSF6VbgT0d_9nx0kuO6uPrSfn7nFCOB1yqNnfWtASz8RKQPQh1S58H4pDu9KivOTmh38ib1P3QqJAH3gRPLYrr1nZaoh4wfEIzK7aiqEyohmwekxy6kPJI_JL7PGXitsFGzvkKANULO
+  domain: ft.com
+  path: /
+  expires: 1755703480.305793
+  size: 210
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:24:40.305Z
+  expiresDays: 0.04
+  log:
+    stack:
+      - fileName: https://www.ft.com/_fs-ch-1T1wmsGaOgGaSxcX/acd
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.ft.com/_fs-ch-1T1wmsGaOgGaSxcX/acd
+    type: Cookie.HTTP
+    location: https://www.ft.com/video/4d1a1666-20d4-4930-ab80-eda742640f16
+  firstPartyStorage: false
+- name: FtComEntryPoint
+  value: /video/4d1a1666-20d4-4930-ab80-eda742640f16
+  domain: ft.com
+  path: /
+  expires: 1755701679.266866
+  size: 58
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:54:39.266Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - fileName: https://www.ft.com/video/4d1a1666-20d4-4930-ab80-eda742640f16
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.ft.com/video/4d1a1666-20d4-4930-ab80-eda742640f16
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: OriginalReferer
+  value: None
+  domain: ft.com
+  path: /
+  expires: 1755701679.266492
+  size: 19
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:54:39.266Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - fileName: https://www.ft.com/video/4d1a1666-20d4-4930-ab80-eda742640f16
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.ft.com/video/4d1a1666-20d4-4930-ab80-eda742640f16
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: consentUUID
+  domain: consent-manager.ft.com
+  path: /
+  value: b753f337-19ed-4c05-bb2d-baff8ed570c7
+  expires: -1
+  log:
+    stack:
+      - fileName: >-
+          https://consent-manager.ft.com/mms/set_consent_cookies?consentUUID=b753f337-19ed-4c05-bb2d-baff8ed570c7&consentUUID_maxAge=31536000&hasCsp=true
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://consent-manager.ft.com/mms/set_consent_cookies?consentUUID=b753f337-19ed-4c05-bb2d-baff8ed570c7&consentUUID_maxAge=31536000&hasCsp=true
+    type: Cookie.HTTP
+    location: https://www.ft.com/video/4d1a1666-20d4-4930-ab80-eda742640f16
+  session: true
+  firstPartyStorage: false

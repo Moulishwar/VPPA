@@ -1,0 +1,126 @@
+{
+  "url": "https://www.reuters.com/video/watch/idRW717914082025RP1/?chan=business",
+  "site_name": "reuters_com_2",
+  "analysis_timestamp": "2025-08-20T16:15:42.434352",
+  "tracking_domains": {
+    "detected_domains": 31,
+    "wec_domains": 0,
+    "overlap": 0,
+    "detected_unique": 31,
+    "wec_unique": 0,
+    "overlap_rate": 0.0,
+    "detected_overlap": 0.0,
+    "wec_overlap": 0.0,
+    "coverage_score": 100.0,
+    "missing_rate": 0.0,
+    "overlap_domains": [],
+    "detected_unique_domains": [
+      "accounts.google.com",
+      "ssl.p.jwpcdn.com",
+      "entitlements.jwplayer.com",
+      "trial-eum-clientnsv4-s.akamaihd.net",
+      "c.go-mpulse.net",
+      "s0.2mdn.net",
+      "beacon.tru.am",
+      "capi.connatix.com",
+      "trial-eum-clienttons-s.akamaihd.net",
+      "pagead2.googlesyndication.com",
+      "ib.adnxs-simple.com",
+      "imasdk.googleapis.com",
+      "news.google.com",
+      "d.pub.network",
+      "www.dianomi.com",
+      "tru.am",
+      "d7gq4cyccn2wo2fdk2xa-p69rdx-d396a319c-clientnsv4-s.akamaihd.net",
+      "securepubads.g.doubleclick.net",
+      "csi.gstatic.com",
+      "cdn.cookielaw.org",
+      "31-205-14-11_s-2-19-117-96_ts-1755535022-clienttons-s.akamaihd.net",
+      "www.googletagmanager.com",
+      "a.pub.network",
+      "hbopenbid.pubmatic.com",
+      "geolocation.onetrust.com",
+      "static.adsafeprotected.com",
+      "s.go-mpulse.net",
+      "prd.jwpltx.com",
+      "pixel.adsafeprotected.com",
+      "cdn.jwplayer.com",
+      "prebid-server.rubiconproject.com"
+    ],
+    "wec_unique_domains": []
+  },
+  "cookies": {
+    "detected_cookies": 6,
+    "wec_cookies": 3,
+    "overlap": 2,
+    "detected_unique": 4,
+    "wec_unique": 1,
+    "overlap_rate": 28.57142857142857,
+    "detected_overlap": 33.33333333333333,
+    "wec_overlap": 66.66666666666666,
+    "coverage_score": 66.66666666666666,
+    "missing_rate": 33.33333333333333,
+    "overlap_cookies": [
+      "datadome",
+      "dd_testcookie"
+    ],
+    "detected_unique_cookies": [
+      "OptanonAlertBoxClosed",
+      "cleared-onetrust-cookies",
+      "OptanonConsent",
+      "usprivacy"
+    ],
+    "wec_unique_cookies": [
+      "reuters-geo"
+    ]
+  },
+  "local_storage": {
+    "detected_storage": 8,
+    "wec_storage": 0,
+    "overlap": 0,
+    "detected_unique": 8,
+    "wec_unique": 0,
+    "overlap_rate": 0.0,
+    "detected_overlap": 0.0,
+    "wec_overlap": 0.0,
+    "coverage_score": 100.0,
+    "missing_rate": 0.0,
+    "overlap_storage": [],
+    "detected_unique_storage": [
+      "i18nextLng",
+      "_boomr_akamaiXhrRetry",
+      "i18next.translate.boo",
+      "_boomr_clss",
+      "ArcId.test",
+      "ArcP",
+      "ArcP.test",
+      "isVideoPageTheaterMode"
+    ],
+    "wec_unique_storage": []
+  },
+  "pre_consent_validation": {
+    "pre_consent_events": {
+      "detected_tool_count": 56,
+      "earliest_timestamp": 1755535019447,
+      "latest_timestamp": 1755535083637
+    },
+    "tracking_indicators": {
+      "pre_consent_tracking": true,
+      "third_party_transmission": true
+    }
+  },
+  "scores": {
+    "tracking_overlap": 0.0,
+    "tracking_coverage": 100.0,
+    "tracking_missing": 0.0,
+    "cookie_overlap": 33.33333333333333,
+    "cookie_coverage": 66.66666666666666,
+    "cookie_missing": 33.33333333333333,
+    "storage_overlap": 0.0,
+    "storage_coverage": 100.0,
+    "storage_missing": 0.0,
+    "total_overlap_rate": 33.33333333333333,
+    "total_coverage_rate": 88.88888888888887,
+    "total_missing_rate": 33.33333333333333
+  }
+}

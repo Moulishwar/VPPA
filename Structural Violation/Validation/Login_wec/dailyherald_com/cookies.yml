@@ -1,0 +1,2278 @@
+- name: _pctx
+  domain: cdn.cxense.com
+  path: /
+  value: '%7Bu%7DN4IgrgzgpgThIC4B2YA2qA05owMoBcBDfSREQpAeyRCwgEt8oBJAE0RXQF8g'
+  expires: 2026-09-19T14:19:29.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 27191
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: v
+        source: '    at v (https://cdn.cxense.com/cx.js:6:27191)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com
+  expiresDays: 395
+  session: false
+  firstPartyStorage: false
+- name: suid
+  domain: simpli.fi
+  path: /
+  value: 7BFE596B95ED4F0BA2C12C1E1D1DEF1D
+  expires: 2026-08-21T14:19:26.000Z
+  log:
+    stack:
+      - fileName: https://tag.simpli.fi/sifitag/1f46e590-f7f6-0135-43e0-067f653fa718
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://tag.simpli.fi/sifitag/1f46e590-f7f6-0135-43e0-067f653fa718
+    type: Cookie.HTTP
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  expiresDays: 366
+  session: false
+  firstPartyStorage: false
+- name: suid_legacy
+  domain: simpli.fi
+  path: /
+  value: 7BFE596B95ED4F0BA2C12C1E1D1DEF1D
+  expires: 2026-08-21T14:19:26.000Z
+  log:
+    stack:
+      - fileName: https://tag.simpli.fi/sifitag/1f46e590-f7f6-0135-43e0-067f653fa718
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://tag.simpli.fi/sifitag/1f46e590-f7f6-0135-43e0-067f653fa718
+    type: Cookie.HTTP
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  expiresDays: 366
+  session: false
+  firstPartyStorage: false
+- name: gckp
+  domain: cxense.com
+  path: /
+  value: 6gefbd9okly211kish4n9euv4
+  expires: 2026-08-20T14:19:29.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://id.cxense.com/public/user/id?json=%7B%22identities%22%3A%5B%7B%22type%22%3A%22ckp%22%2C%22id%22%3A%22mek26wxgf2bhq8uq%22%7D%2C%7B%22type%22%3A%22lst%22%2C%22id%22%3A%227eavauwm1g9m1xk8q541aqo5m%22%7D%2C%7B%22type%22%3A%22cst%22%2C%22id%22%3A%227eavauwm1g9m1xk8q541aqo5m%22%7D%5D%7D&callback=cXJsonpCB1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://id.cxense.com/public/user/id?json=%7B%22identities%22%3A%5B%7B%22type%22%3A%22ckp%22%2C%22id%22%3A%22mek26wxgf2bhq8uq%22%7D%2C%7B%22type%22%3A%22lst%22%2C%22id%22%3A%227eavauwm1g9m1xk8q541aqo5m%22%7D%2C%7B%22type%22%3A%22cst%22%2C%22id%22%3A%227eavauwm1g9m1xk8q541aqo5m%22%7D%5D%7D&callback=cXJsonpCB1
+    type: Cookie.HTTP
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: opt_out
+  domain: postrelease.com
+  path: /
+  value: '1'
+  expires: 2026-08-20T14:19:27.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://jadserve.postrelease.com/t?ntv_mvi=&ntv_url=https%253A%252F%252Fwww.dailyherald.com%252Fvideo%252F%253FplaylistVideoId%253D6376338011112
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://jadserve.postrelease.com/t?ntv_mvi=&ntv_url=https%253A%252F%252Fwww.dailyherald.com%252Fvideo%252F%253FplaylistVideoId%253D6376338011112
+    type: Cookie.HTTP
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: V
+  domain: contextweb.com
+  path: /
+  value: ScLs9IqDyaQd
+  expires: 2026-08-15T14:19:28.000Z
+  log:
+    stack:
+      - fileName: https://bid.contextweb.com/header/ortb?src=prebid
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://bid.contextweb.com/header/ortb?src=prebid
+    type: Cookie.HTTP
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  expiresDays: 360
+  session: false
+  firstPartyStorage: false
+- name: VP
+  domain: contextweb.com
+  path: /
+  value: part_ScLs9IqDyaQd
+  expires: 2026-08-15T14:19:28.000Z
+  log:
+    stack:
+      - fileName: https://bid.contextweb.com/header/ortb?src=prebid
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://bid.contextweb.com/header/ortb?src=prebid
+    type: Cookie.HTTP
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  expiresDays: 360
+  session: false
+  firstPartyStorage: false
+- name: id5
+  domain: id5-sync.com
+  path: /
+  value: a6401407-dcac-7e3a-b8bd-e5d1c3479140#1755699566721#1
+  expires: 2025-11-18T14:19:26.000Z
+  log:
+    stack:
+      - fileName: https://id5-sync.com/api/config/prebid
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://id5-sync.com/api/config/prebid
+    type: Cookie.HTTP
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: _chartbeat4
+  domain: dailyherald.com
+  path: /
+  value: t=BcnDxiBEVctDqkA1LBW8CFhBf5lRd&E=0&x=1483&c=0.06&y=2410&w=927
+  expires: 2025-08-20T14:20:33.000Z
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: cxense.com
+  path: /
+  value: mek26xtkvcqt2q
+  expires: 2025-08-20T14:19:59.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: cdn.cxense.com
+  path: /
+  value: mek26xtkvcqt2q
+  expires: 2025-08-20T14:19:59.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: com
+  path: /
+  value: mek26wu2lifzxm
+  expires: 2025-08-20T14:19:58.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: dailyherald.com
+  path: /
+  value: mek26wu2lifzxm
+  expires: 2025-08-20T14:19:58.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _rdc1755699568454
+  domain: dailyherald.com
+  path: /
+  value: writeable
+  expires: 2025-08-20T14:19:38.000Z
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: vf
+  domain: contextweb.com
+  path: /
+  value: '1'
+  expires: 2025-08-20T14:19:28.000Z
+  log:
+    stack:
+      - fileName: https://bid.contextweb.com/header/ortb?src=prebid
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://bid.contextweb.com/header/ortb?src=prebid
+    type: Cookie.HTTP
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: wf
+  domain: contextweb.com
+  path: /
+  value: '0'
+  expires: 2025-08-20T14:19:28.000Z
+  log:
+    stack:
+      - fileName: https://bid.contextweb.com/header/ortb?src=prebid
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://bid.contextweb.com/header/ortb?src=prebid
+    type: Cookie.HTTP
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  expiresDays: -0.0
+  session: false
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.2.1007031764.1755699568
+  domain: dailyherald.com
+  path: /
+  expires: 1790259572.55041
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:19:32.550Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 15
+        lineNumber: 70
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: ma
+        source: '    at ma (https://www.google-analytics.com/analytics.js:70:15)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: _ga_0JFY7B0Y1P
+  value: GS2.1.s1755699567$o1$g0$t1755699572$j55$l0$h0
+  domain: dailyherald.com
+  path: /
+  expires: 1790259572.120143
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:19:32.120Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 486
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-0JFY7B0Y1P&cx=c&gtm=45He58j0h2v72614454za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-0JFY7B0Y1P&cx=c&gtm=45He58j0h2v72614454za200:486:273)'
+      - columnNumber: 239
+        lineNumber: 488
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-0JFY7B0Y1P&cx=c&gtm=45He58j0h2v72614454za200
+        functionName: ws
+        source: '    at ws (https://www.googletagmanager.com/gtag/js?id=G-0JFY7B0Y1P&cx=c&gtm=45He58j0h2v72614454za200:488:239)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: xbc
+  value: '%7Bkpex%7D3m6Cgja_Wih5rNGHuTaHQs3CKK-zeVJuffzeWNxsNXA'
+  domain: dailyherald.com
+  path: /
+  expires: 1790259568.997498
+  size: 56
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:19:28.997Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: __tbc
+  value: '%7Bkpex%7Db6nuK1ZFZp4z_tSjUcoR-EGEA_b9v0bPqjgAT4_Ohx2ybNkJuJogrC4cqiJnHJtZ'
+  domain: dailyherald.com
+  path: /
+  expires: 1790259568.988931
+  size: 79
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:19:28.988Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: _matherSegments
+  value: MATHER_U9_INSTANTOFF1_20220319
+  domain: dailyherald.com
+  path: /
+  expires: 1790259568.295567
+  size: 45
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:19:28.295Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 76
+        lineNumber: 8
+        fileName: https://js.matheranalytics.com/s/ma39598/515466300/ml.js?cb=1693
+        functionName: Object.cookie
+        source: '    at Object.cookie (https://js.matheranalytics.com/s/ma39598/515466300/ml.js?cb=1693:8:76)'
+      - columnNumber: 43376
+        lineNumber: 21
+        fileName: https://js.matheranalytics.com/s/ma39598/515466300/ml.js?cb=1693
+        functionName: Object.setCookieValue
+        source: '    at Object.setCookieValue (https://js.matheranalytics.com/s/ma39598/515466300/ml.js?cb=1693:21:43376)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: _matheriSegs
+  value: MATHER_U9_INSTANTOFF1_20220319
+  domain: dailyherald.com
+  path: /
+  expires: 1790259568.293964
+  size: 42
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:19:28.293Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 76
+        lineNumber: 8
+        fileName: https://js.matheranalytics.com/s/ma39598/515466300/ml.js?cb=1693
+        functionName: Object.cookie
+        source: '    at Object.cookie (https://js.matheranalytics.com/s/ma39598/515466300/ml.js?cb=1693:8:76)'
+      - columnNumber: 43376
+        lineNumber: 21
+        fileName: https://js.matheranalytics.com/s/ma39598/515466300/ml.js?cb=1693
+        functionName: Object.setCookieValue
+        source: '    at Object.setCookieValue (https://js.matheranalytics.com/s/ma39598/515466300/ml.js?cb=1693:21:43376)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: _ml_id
+  value: 10ca34f8-a93e-40f0-af05-080a59532ce8.1755699568.1.1755699568.1755699568
+  domain: dailyherald.com
+  path: /
+  expires: 1790259568.288878
+  size: 77
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:19:28.288Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 76
+        lineNumber: 8
+        fileName: https://js.matheranalytics.com/s/ma39598/515466300/ml.js?cb=1693
+        functionName: Object.cookie
+        source: '    at Object.cookie (https://js.matheranalytics.com/s/ma39598/515466300/ml.js?cb=1693:8:76)'
+      - columnNumber: 30764
+        lineNumber: 21
+        fileName: https://js.matheranalytics.com/s/ma39598/515466300/ml.js?cb=1693
+        functionName: O
+        source: '    at O (https://js.matheranalytics.com/s/ma39598/515466300/ml.js?cb=1693:21:30764)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: cX_P
+  value: mek26wxgf2bhq8uq
+  domain: dailyherald.com
+  path: /
+  expires: 1789827569
+  size: 20
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:19:29.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 52354
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.set
+        source: '    at Object.set (https://cdn.cxense.com/cx.js:6:52354)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: cX_G
+  value: cx%3A241lts4f9hsho32c6w9w14hipo%3Agtespsnwmipw
+  domain: dailyherald.com
+  path: /
+  expires: 1789827569
+  size: 50
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:19:29.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 52354
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.set
+        source: '    at Object.set (https://cdn.cxense.com/cx.js:6:52354)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: _cb
+  value: DjJeZ8Ho_guBMstPw
+  domain: dailyherald.com
+  path: /
+  expires: 1789827569
+  size: 20
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:19:29.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: _chartbeat2
+  value: .1755699569768.1755699569768.1.C3VdaECBmDOpDK7NI_D-FHN1B-3l4f.1
+  domain: dailyherald.com
+  path: /
+  expires: 1789827569
+  size: 74
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:19:29.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: _pctx
+  value: >-
+    %7Bu%7DN4IgrgzgpgThIC4B2YA2qA05owMoBcBDfSREQpAeyRCwgEt8oBJAEzIEYOAWABgA5u3QQCYAbAHYAnFICsY-rI4gAvkA
+  domain: dailyherald.com
+  path: /
+  expires: 1789827568
+  size: 104
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:19:28.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 61388
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: f
+        source: '    at f (https://cdn.tinypass.com/api/tinypass.min.js:1:61388)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: _pcid
+  value: '%7B%22browserId%22%3A%22mek26wxgf2bhq8uq%22%7D'
+  domain: dailyherald.com
+  path: /
+  expires: 1789827568
+  size: 51
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T14:19:28.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 61388
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: f
+        source: '    at f (https://cdn.tinypass.com/api/tinypass.min.js:1:61388)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: cto_bundle
+  value: >-
+    G08D8V9kZ2ElMkJOYnowb2xmczJjWTlqbndPaWtFMjdMeFBlSXZCV2xMdHlFT3QlMkIlMkZSY1VudkRlRjNPUEpmcmZVSDFPQmFHRFI0WGd1d1psNWVCNjl2SjVyJTJGR1BxeHA2RjdmVFdnWHZYNjdqRDJ1b3BHenh6OFFUUiUyRmpTQlJ3ZkFrZFlmVGk
+  domain: criteo.com
+  path: /openrtb_2_5/pbjs/auction
+  expires: 1789395568.274172
+  size: 201
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://dailyherald.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-09-14T14:19:28.274Z
+  expiresDays: 390
+  log:
+    stack:
+      - fileName: >-
+          https://grid-bidder.criteo.com/openrtb_2_5/pbjs/auction/request?profileId=207&av=37&wv=9.38.0&cb=37964189860&lsavail=1&networkId=12015
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://grid-bidder.criteo.com/openrtb_2_5/pbjs/auction/request?profileId=207&av=37&wv=9.38.0&cb=37964189860&lsavail=1&networkId=12015
+    type: Cookie.HTTP
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: _vfa
+  value: >-
+    www%2Edailyherald%2Ecom.00000000-0000-4000-8000-544782020c4d.391706fe-37d6-4f4d-b4f0-3431237c8d98.1755699568.1755699568.1755699568.1
+  domain: dailyherald.com
+  path: /
+  expires: 1787235572.614636
+  size: 136
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T14:19:32.614Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 335157
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: a
+        source: '    at a (https://cdn.viafoura.net/vf-v2.js:3:335157)'
+      - columnNumber: 231324
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: E.write
+        source: '    at E.write (https://cdn.viafoura.net/vf-v2.js:3:231324)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: visid_incap_3237688
+  value: bFK3iGtQRk+g90YeY8U4N23ZpWgAAAAAQUIPAAAAAADE8jIg/7I1P6diSsKZkVLJ
+  domain: dailyherald.com
+  path: /
+  expires: 1787181679.666453
+  size: 83
+  httpOnly: true
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-19T23:21:19.666Z
+  expiresDays: 364.38
+  log:
+    stack:
+      - fileName: >-
+          https://share.dailyherald.com/eEditionImages/crop147x133/DuPage-County.jpg
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://share.dailyherald.com/eEditionImages/crop147x133/DuPage-County.jpg
+    type: Cookie.HTTP
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: visid_incap_929947
+  value: lHDyXn7UQyqm66qSTnyzw2zZpWgAAAAAQUIPAAAAAADEYMfNaT3FcUsy6vR1ip4e
+  domain: dailyherald.com
+  path: /
+  expires: 1787178189.052255
+  size: 82
+  httpOnly: true
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-19T22:23:09.052Z
+  expiresDays: 364.34
+  log:
+    stack:
+      - fileName: https://www.dailyherald.com/manifest.json
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.dailyherald.com/manifest.json
+    type: Cookie.HTTP
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: receive-cookie-deprecation
+  value: '1'
+  domain: prebid.media.net
+  path: /
+  expires: 1771251568.494907
+  size: 27
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  partitionKey:
+    topLevelSite: https://dailyherald.com
+    hasCrossSiteAncestor: true
+  expiresUTC: 2026-02-16T14:19:28.494Z
+  expiresDays: 180
+  log:
+    stack:
+      - fileName: https://prebid.media.net/rtb/prebid?cid=8CU85Q7N7
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://prebid.media.net/rtb/prebid?cid=8CU85Q7N7
+    type: Cookie.HTTP
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: _pubcid
+  value: 49c4358c-9ea1-4435-b642-eee75ae28c68
+  domain: dailyherald.com
+  path: /
+  expires: 1771251568
+  size: 43
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T14:19:28.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: _pubcid_cst
+  value: zix7LPQsHA%3D%3D
+  domain: dailyherald.com
+  path: /
+  expires: 1771251568
+  size: 27
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T14:19:28.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: _pn
+  value: >-
+    eyJzdWIiOnsidWRyIjowLCJpZCI6IlB1bm5NZlFMemxETnYwRzBpRVNmSU0wTUlrT3dMelVsIiwic3MiOjB9LCJsdWEiOjE3NTU2OTk1NjczNDZ9
+  domain: dailyherald.com
+  path: /
+  expires: 1771251567
+  size: 115
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T14:19:27.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 96130
+        lineNumber: 1
+        fileName: >-
+          https://cdn.p-n.io/pushly-sdk.min.js?domain_key=qdGT1zQoMOplpLubDrYDK6gDywAwYrAPp8jo
+        functionName: set _documentCookie
+        source: '    at set _documentCookie (https://cdn.p-n.io/pushly-sdk.min.js?domain_key=qdGT1zQoMOplpLubDrYDK6gDywAwYrAPp8jo:1:96130)'
+      - columnNumber: 99009
+        lineNumber: 1
+        fileName: >-
+          https://cdn.p-n.io/pushly-sdk.min.js?domain_key=qdGT1zQoMOplpLubDrYDK6gDywAwYrAPp8jo
+        functionName: e._persist
+        source: '    at e._persist (https://cdn.p-n.io/pushly-sdk.min.js?domain_key=qdGT1zQoMOplpLubDrYDK6gDywAwYrAPp8jo:1:99009)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: __pnahc
+  value: '0'
+  domain: www.dailyherald.com
+  path: /
+  expires: 1763479168
+  size: 8
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T15:19:28.000Z
+  expiresDays: 90.04
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: pbjs-unifiedid
+  value: >-
+    %7B%22TDID_LOOKUP%22%3A%22FALSE%22%2C%22TDID_CREATED_AT%22%3A%222025-08-20T14%3A19%3A28%22%7D
+  domain: www.dailyherald.com
+  path: /
+  expires: 1760883568
+  size: 107
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T14:19:28.000Z
+  expiresDays: 60
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: pbjs-unifiedid_cst
+  value: zix7LPQsHA%3D%3D
+  domain: www.dailyherald.com
+  path: /
+  expires: 1760883568
+  size: 34
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T14:19:28.000Z
+  expiresDays: 60
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: __pid
+  value: .dailyherald.com
+  domain: dailyherald.com
+  path: /
+  expires: 1758291568
+  size: 21
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: High
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T14:19:28.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: __pat
+  value: '-18000000'
+  domain: dailyherald.com
+  path: /
+  expires: 1758291568
+  size: 14
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T14:19:28.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: _gid
+  value: GA1.2.1593113236.1755699573
+  domain: dailyherald.com
+  path: /
+  expires: 1755785972
+  size: 31
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:19:32.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 401
+        lineNumber: 69
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: ma
+        source: '    at ma (https://www.google-analytics.com/analytics.js:69:401)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: __pvi
+  value: >-
+    eyJpZCI6InYtbWVrMjZ3eHhpZXoyY2NjcSIsImRvbWFpbiI6Ii5kYWlseWhlcmFsZC5jb20iLCJ0aW1lIjoxNzU1Njk5NTY4OTk1fQ%3D%3D
+  domain: dailyherald.com
+  path: /
+  expires: 1755785968
+  size: 113
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:19:28.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: _vfb
+  value: >-
+    www%2Edailyherald%2Ecom.00000000-0000-4000-8000-544782020c4d.4.10.1755699568....
+  domain: dailyherald.com
+  path: /
+  expires: 1755701372.609414
+  size: 84
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:49:32.609Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 335157
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: a
+        source: '    at a (https://cdn.viafoura.net/vf-v2.js:3:335157)'
+      - columnNumber: 231324
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: E.write
+        source: '    at E.write (https://cdn.viafoura.net/vf-v2.js:3:231324)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: _cb_svref
+  value: external
+  domain: dailyherald.com
+  path: /
+  expires: 1755701369
+  size: 17
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:49:29.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: _ml_ses
+  value: '*'
+  domain: dailyherald.com
+  path: /
+  expires: 1755701368
+  size: 8
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:49:28.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 76
+        lineNumber: 8
+        fileName: https://js.matheranalytics.com/s/ma39598/515466300/ml.js?cb=1693
+        functionName: Object.cookie
+        source: '    at Object.cookie (https://js.matheranalytics.com/s/ma39598/515466300/ml.js?cb=1693:8:76)'
+      - columnNumber: 42878
+        lineNumber: 21
+        fileName: https://js.matheranalytics.com/s/ma39598/515466300/ml.js?cb=1693
+        functionName: Object.setSesionCookie
+        source: '    at Object.setSesionCookie (https://js.matheranalytics.com/s/ma39598/515466300/ml.js?cb=1693:21:42878)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: _vfz
+  value: >-
+    www%2Edailyherald%2Ecom.00000000-0000-4000-8000-544782020c4d.1755699568.1.medium=direct|source=|sharer_uuid=|terms=
+  domain: www.dailyherald.com
+  path: /
+  expires: 1755699932.61074
+  size: 119
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:25:32.610Z
+  expiresDays: 0
+  log:
+    stack:
+      - columnNumber: 335157
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: a
+        source: '    at a (https://cdn.viafoura.net/vf-v2.js:3:335157)'
+      - columnNumber: 231324
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: E.write
+        source: '    at E.write (https://cdn.viafoura.net/vf-v2.js:3:231324)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: _vfz
+  value: >-
+    www%2Edailyherald%2Ecom.00000000-0000-4000-8000-544782020c4d.1755699568.1.medium=direct|source=|sharer_uuid=|terms=
+  domain: dailyherald.com
+  path: /
+  expires: 1755699929.72908
+  size: 119
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:25:29.729Z
+  expiresDays: 0
+  log:
+    stack:
+      - columnNumber: 25746
+        lineNumber: 1
+        fileName: https://cdn.viafoura.net/entry/index.js
+        functionName: he
+        source: '    at he (https://cdn.viafoura.net/entry/index.js:1:25746)'
+      - columnNumber: 26947
+        lineNumber: 1
+        fileName: https://cdn.viafoura.net/entry/index.js
+        functionName: ye
+        source: '    at ye (https://cdn.viafoura.net/entry/index.js:1:26947)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: __adblocker
+  value: 'false'
+  domain: www.dailyherald.com
+  path: /
+  expires: 1755699867
+  size: 16
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:24:27.000Z
+  expiresDays: 0
+  log:
+    stack:
+      - columnNumber: 900
+        lineNumber: 1
+        fileName: https://www.npttech.com/advertising.js
+        functionName: 'n'
+        source: '    at n (https://www.npttech.com/advertising.js:1:900)'
+      - columnNumber: 1033
+        lineNumber: 1
+        fileName: https://www.npttech.com/advertising.js
+        functionName: Array.c
+        source: '    at Array.c (https://www.npttech.com/advertising.js:1:1033)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: _gat_pianoTracker
+  value: '1'
+  domain: dailyherald.com
+  path: /
+  expires: 1755699632
+  size: 18
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:20:32.000Z
+  expiresDays: 0
+  log:
+    stack:
+      - columnNumber: 585
+        lineNumber: 37
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: zc
+        source: '    at zc (https://www.google-analytics.com/analytics.js:37:585)'
+      - columnNumber: 25
+        lineNumber: 84
+        fileName: https://www.google-analytics.com/analytics.js
+        functionName: Qd
+        source: '    at Qd (https://www.google-analytics.com/analytics.js:84:25)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: ___utmvc
+  value: >-
+    ueNoLnYuNK7TG9xELZzH1jEKXG+fKxerdvsV7DCrZIZVeNxQWd/TOZcWBHzDsaNFo5YNCKmczEqqOs6dp7ZiSHRO7wx2oli5Hd9+GDTbxaIbjN+OD7lcxwHM7l71FaU/Hh2Vf+oJYkzEHJFVtC+Duj8ntZ/BnL6pLbchIN6hjr6O4FvAokluOsAOK2c8c1aC6c1P73mU9wOPH4y/VD6B+SmTaQGbxCdl+cNoA/QQPFe4L3OD7parLveHudY7VSkuipyaNBKTQViSGYGBuzDXKiFA8uDdIQ/pEUhIMS4eNPiu5tuTBHZkhG5SIyYQoWr3YtrLfDNCuhKzQsJgdWyWnqMFZEJutjuZSyoUtDiV9ysoT6JRvSbCFiy6HIfEOAwB8pSUBSPG6ZtbC5D16TNUhHahBvWBknfEL/3fH6j7rte332SOp23yjzzvAcLr0yd/VoQNv0sabrebV5nmg7JcxD/IEspxQHJFC6Vnh+iO/HkkKajk9vBcN0Q/fyGsJB7dY21HmeLobAlM3gRrdzaGGUsahWLwUhyZcYJgmPPkkGJ/3VzU7Il/WVZtOUTNFic8yhqgn+CpThnAVq6VtFEB737VHO4yZsm5EUuMz9gcpHnGkgkk5rOk501p0iOmzRUL6AvzJYGVUCjuFYdVFobWJTD1Ud7A/N33XJH9xgKJG7LEu12u41lxOITb1mpZIG97ia6cI98aVnqJz3qjNwFgYJDUnLSxbQNhm8qfqkpsFo3HwCSRrDY/2DACkcKfzJ0WQn4pWmoAKJNU1FOcFb6mQFv8fO48LxffOfXHXmg8tzVCJIKbVsJaHd+5fw4kdSFAJyTO/OOLXdZHiNF4Yhe053dvyo6wJ3CLfZRWBAQrUbh8mlgX8U/24Tvmjahd12W5rh9eBgl773YyWdCnTbhLb8STJJe7lNmriPCqSp3BpxsO5txQoyQV131zGqKcp4y+yxJZrTaCa5Qb0jEgxUQKWBxB8a4fC1LtPy70BQye4QZdRb1pp+KMwtYgfhTzR/kOqEp0H8MJSbYNWPvspkHdEEBpe1xqFo+WB7y7mjLkcIY+hCtzsnd+Eaz0Sb5IYjmRwdEmPaQ49cJ8WfxwY8CUcHkCe2xe77NKoSOH+zYo4dc7VbZP1Jke5oEW6ZEI3ixGujyS04lL2fSzyLrhyYtS/MYVs/zNpQMt9CuIlnDKUGAqb1ckxcCvQCGztOlUvMPbEyUscqms15FYZ0pnefjT8cmWpdjmeC34mDAjE+s5zA2QBEg2ya889YDDNtWuXO+MnwAF+TqkIPYL8ospgOng4eLiHQgnKrCHKwYamGzjsj2MnfnfRZD9c9fjX0802prz3//OEBFXwkBAon6mIG6383ighryxSkrjB6CgebuhrduXNvPOtz2FxIVxhSFwdwi8mrWIDqS/GcoRaHg+cT5mFvLIA9vtnyBwumaOWnCwdasvqdq7Ix7GOa1ZvI7IGnmtP94PrCYEqYZ2DpiGTW4+nU/UCk0UxATdfc+84Yf+KHJRHhXTpYxwz5h+JzrHq+5h3cZ6Y5rWhnki8XdpPuMBPEnGkvY0nKaMHP4vSBmBwQlPdMuot58iJMwWI4c0IrSQjj3SrLKy88d8XZbBd13Vtixd/sJBgRuBe5mCx0ygpJHuUmDO/bpg5vgOFKNWfdruljQi0gpZjK4eFwmA2NB02f6Jv/FULXKVPOmZc1nRpq0CYKnygrcKXXHHWNX8O3M/wax8G2CThq3bMOwRn3QUGDN0nOcQS5qWvC0qkyF/82o9AGF/OI56mTULs99ZxSe3iacNLDmrZKVZPumG5YK16HvrG/81StUCRJffkL8ioITpqYqWKi9LUkrlYn9ocpQLYmgso4GKCzKkGecl+yinatBurMNdi1OwaekuXWrveyQD5MC4W66MRprYJnYkocp+YFu1mHQ/rGPmfmez1tvp/z+ExrX5Cj1gnCMPyrOMr07yktqKBz0P+MYV6t6RQHtBqwIRdTQa8MFrzwPSNoMH3jZik6lb+Tp8O1/zPJXLN+Gs03quARruX7k7bKZLzNjkq7pcf+8tA+/hxAydmPqEX3J1WbsbdQvevtk1BGsMpONAAMJAbo6ypCKd38f6t76hsqZMe3drkewdsIllKDaMmylCh+Jve1qpcek1BRuge3s7MaqhHcWy3CNNNQr0bEEVnIeVoacQWMWGvqcYGMlpbtTrlU23PkhA3eHgEWs98k88J1omKADC+GM2d453SEat2fEfdlI4KXypZ7+3fufBrPXRnfbr64zZwFP2WSXmg8paJtTGei+Dhi8Q76h4dIYYlc2R13VUwfEVspcDB0MzB7VFYFxChgVTFhomuIgvR0IxWu7HmWpZB2pYEqRZLybMDMKF3EHxMSvMvpyqK3GuHQmwPzZ76/MkhzY2/U/N1m+Rgm0FFubAAzmlQAuap/r7wbYhYSGsjETWcMqZz+V5siSK+cuMIT4zvXlUqLUQhfr9DopKy6k5WzImLpYbJtMLDvnwdiJyNinB7Pj9lF9ASlONxB7zrD62DegXUs6sIrpdAQOPaO19EWbTTySDvcekEpSF8BmA6EKdrIuslwXElxtjz8NLIqRfe0jZHLFguOIP8702jEhwPBTssMpzOuQNtkMX+qXD4+liZhttqICe5UHNkiPb9Eb0ky3yu/L03mfAOGCJ6EF0HVUW7GegZY2qjTQJxOD/V1O60oT1l2YsSkoAGBlyDZgL67pHNF+n67CBY08J6Qcb5jy2dpMl6RXlF8exM3zzHh3H84Q97GRigdcAbWg3fGhAF04Ntg7goVTnZUu8/QmbIzDHwCxkaWdlc3Q9MTkyOTUwLDE5MjgyOCxzPTczOWM5Y2E3OWI5ZDVjODE3Y2FiNmFhMWE4Njg4Mzc1YTg5Yzc4NjA3OTlhYTFhMDc3OTk3YThhNzU3Mjg0Nzk2MTc4NjlhNzkwODM3NTZl
+  domain: www.dailyherald.com
+  path: /
+  expires: 1755699587
+  size: 2956
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:19:47.000Z
+  expiresDays: 0
+  log:
+    stack:
+      - columnNumber: 59907
+        lineNumber: 1
+        fileName: >-
+          https://www.dailyherald.com/_Incapsula_Resource?SWJIYLWA=719d34d31c8e3a6e6fffd425f7e032f3&ns=1&cb=1053753944
+        functionName: _0xb74752
+        source: '    at _0xb74752 (https://www.dailyherald.com/_Incapsula_Resource?SWJIYLWA=719d34d31c8e3a6e6fffd425f7e032f3&ns=1&cb=1053753944:1:59907)'
+      - columnNumber: 54334
+        lineNumber: 1
+        fileName: >-
+          https://www.dailyherald.com/_Incapsula_Resource?SWJIYLWA=719d34d31c8e3a6e6fffd425f7e032f3&ns=1&cb=1053753944
+        functionName: Object._0x3bc0e2 [as FAg]
+        source: '    at Object._0x3bc0e2 [as FAg] (https://www.dailyherald.com/_Incapsula_Resource?SWJIYLWA=719d34d31c8e3a6e6fffd425f7e032f3&ns=1&cb=1053753944:1:54334)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: incap_ses_869_929947
+  value: WitWbSn/XDsnLeCCNE8PDGzZpWgAAAAALW/a4vt+pmKesrPQ/JIyzA==
+  domain: dailyherald.com
+  path: /
+  expires: -1
+  size: 76
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: https://www.dailyherald.com/manifest.json
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.dailyherald.com/manifest.json
+    type: Cookie.HTTP
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: incap_ses_1631_3237688
+  value: cTg1V6C1SiOtomFDO3qiFm3ZpWgAAAAAtdQLfBuBi77+IlBb40Przw==
+  domain: dailyherald.com
+  path: /
+  expires: -1
+  size: 78
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: >-
+          https://share.dailyherald.com/eEditionImages/crop147x133/DuPage-County.jpg
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://share.dailyherald.com/eEditionImages/crop147x133/DuPage-County.jpg
+    type: Cookie.HTTP
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  firstPartyStorage: false
+- name: _gd1755699567097_33acrossId
+  domain: www.dailyherald.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 107240
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        source: '    at https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:107240'
+      - columnNumber: 106877
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        functionName: r
+        source: '    at r (https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:106877)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _gd1755699567097_33acrossId
+  domain: dailyherald.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 107240
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        source: '    at https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:107240'
+      - columnNumber: 106877
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        functionName: r
+        source: '    at r (https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:106877)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _gd1755699567097_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 107240
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        source: '    at https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:107240'
+      - columnNumber: 106877
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        functionName: r
+        source: '    at r (https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:106877)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _gd1755699567108_33acrossId
+  domain: www.dailyherald.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 107240
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        source: '    at https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:107240'
+      - columnNumber: 106877
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        functionName: r
+        source: '    at r (https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:106877)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _gd1755699567108_33acrossId
+  domain: dailyherald.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 107240
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        source: '    at https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:107240'
+      - columnNumber: 106877
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        functionName: r
+        source: '    at r (https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:106877)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _gd1755699567108_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 107240
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        source: '    at https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:107240'
+      - columnNumber: 106877
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        functionName: r
+        source: '    at r (https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:106877)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _gd1755699567112_33acrossId
+  domain: www.dailyherald.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 107240
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        source: '    at https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:107240'
+      - columnNumber: 106877
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        functionName: r
+        source: '    at r (https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:106877)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _gd1755699567112_33acrossId
+  domain: dailyherald.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 107240
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        source: '    at https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:107240'
+      - columnNumber: 106877
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        functionName: r
+        source: '    at r (https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:106877)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _gd1755699567112_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 107240
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        source: '    at https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:107240'
+      - columnNumber: 106877
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        functionName: r
+        source: '    at r (https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:106877)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _gd1755699567115_33acrossId
+  domain: www.dailyherald.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 107240
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        source: '    at https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:107240'
+      - columnNumber: 106877
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        functionName: r
+        source: '    at r (https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:106877)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _gd1755699567115_33acrossId
+  domain: dailyherald.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 107240
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        source: '    at https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:107240'
+      - columnNumber: 106877
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        functionName: r
+        source: '    at r (https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:106877)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _gd1755699567115_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 107240
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        source: '    at https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:107240'
+      - columnNumber: 106877
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        functionName: r
+        source: '    at r (https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:106877)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _gd1755699567119_33acrossId
+  domain: www.dailyherald.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 107240
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        source: '    at https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:107240'
+      - columnNumber: 106877
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        functionName: r
+        source: '    at r (https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:106877)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _gd1755699567119_33acrossId
+  domain: dailyherald.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 107240
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        source: '    at https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:107240'
+      - columnNumber: 106877
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        functionName: r
+        source: '    at r (https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:106877)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _gd1755699567119_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 107240
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        source: '    at https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:107240'
+      - columnNumber: 106877
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        functionName: r
+        source: '    at r (https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:106877)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _gd1755699567125_33acrossId
+  domain: www.dailyherald.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 107240
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        source: '    at https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:107240'
+      - columnNumber: 106877
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        functionName: r
+        source: '    at r (https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:106877)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _gd1755699567125_33acrossId
+  domain: dailyherald.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 107240
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        source: '    at https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:107240'
+      - columnNumber: 106877
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        functionName: r
+        source: '    at r (https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:106877)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _gd1755699567125_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 107240
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        source: '    at https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:107240'
+      - columnNumber: 106877
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        functionName: r
+        source: '    at r (https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:106877)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _gd1755699567132_33acrossId
+  domain: www.dailyherald.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 107240
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        source: '    at https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:107240'
+      - columnNumber: 106877
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        functionName: r
+        source: '    at r (https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:106877)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _gd1755699567132_33acrossId
+  domain: dailyherald.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 107240
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        source: '    at https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:107240'
+      - columnNumber: 106877
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        functionName: r
+        source: '    at r (https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:106877)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _gd1755699567132_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 107240
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        source: '    at https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:107240'
+      - columnNumber: 106877
+        lineNumber: 8
+        fileName: >-
+          https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505
+        functionName: r
+        source: '    at r (https://www.dailyherald.com/wp-content/themes/pdh/js/prebid/prebid.js?ver=20250505:8:106877)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _sw_tld_check
+  domain: dailyherald.com
+  path: /video
+  value: cookie
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 99496
+        lineNumber: 1
+        fileName: >-
+          https://cdn.p-n.io/pushly-sdk.min.js?domain_key=qdGT1zQoMOplpLubDrYDK6gDywAwYrAPp8jo
+        source: '    at https://cdn.p-n.io/pushly-sdk.min.js?domain_key=qdGT1zQoMOplpLubDrYDK6gDywAwYrAPp8jo:1:99496'
+      - columnNumber: 99664
+        lineNumber: 1
+        fileName: >-
+          https://cdn.p-n.io/pushly-sdk.min.js?domain_key=qdGT1zQoMOplpLubDrYDK6gDywAwYrAPp8jo
+        functionName: e._getDomain
+        source: '    at e._getDomain (https://cdn.p-n.io/pushly-sdk.min.js?domain_key=qdGT1zQoMOplpLubDrYDK6gDywAwYrAPp8jo:1:99664)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _gd1755699568495_sharedId
+  domain: www.dailyherald.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _gd1755699568495_sharedId
+  domain: dailyherald.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _gd1755699568495_sharedId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _gd1755699568509_sharedId
+  domain: www.dailyherald.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _gd1755699568509_sharedId
+  domain: dailyherald.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _gd1755699568509_sharedId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 114533
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:114533'
+      - columnNumber: 113448
+        lineNumber: 1
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/156500/13793/pwt.js:1:113448)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: nlbi_929947
+  domain: dailyherald.com
+  path: /
+  value: 8yyfGlxMeneX2RZFZjrVMQAAAAChLC0w2VHSWVaaC26NIe4M
+  expires: -1
+  log:
+    stack:
+      - fileName: https://www.dailyherald.com/manifest.json
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.dailyherald.com/manifest.json
+    type: Cookie.HTTP
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _vf_rd_test_1755699569711
+  domain: com
+  path: /
+  value: _test_1755699569711
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 25746
+        lineNumber: 1
+        fileName: https://cdn.viafoura.net/entry/index.js
+        functionName: he
+        source: '    at he (https://cdn.viafoura.net/entry/index.js:1:25746)'
+      - columnNumber: 25547
+        lineNumber: 1
+        fileName: https://cdn.viafoura.net/entry/index.js
+        source: '    at https://cdn.viafoura.net/entry/index.js:1:25547'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _vf_rd_test_1755699569711
+  domain: dailyherald.com
+  path: /
+  value: _test_1755699569711
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 25746
+        lineNumber: 1
+        fileName: https://cdn.viafoura.net/entry/index.js
+        functionName: he
+        source: '    at he (https://cdn.viafoura.net/entry/index.js:1:25746)'
+      - columnNumber: 25547
+        lineNumber: 1
+        fileName: https://cdn.viafoura.net/entry/index.js
+        source: '    at https://cdn.viafoura.net/entry/index.js:1:25547'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _cbt
+  domain: dailyherald.com
+  path: /video
+  value: _cbt
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 390
+        lineNumber: 16
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: Xa
+        source: '    at Xa (https://static.chartbeat.com/js/chartbeat.js:16:390)'
+      - columnNumber: 128
+        lineNumber: 34
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: Rb
+        source: '    at Rb (https://static.chartbeat.com/js/chartbeat.js:34:128)'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _vf_rd_test_1755699572478
+  domain: com
+  path: /
+  value: _test_1755699572478
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 335157
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: a
+        source: '    at a (https://cdn.viafoura.net/vf-v2.js:3:335157)'
+      - columnNumber: 334870
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        source: '    at https://cdn.viafoura.net/vf-v2.js:3:334870'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _vf_rd_test_1755699572478
+  domain: dailyherald.com
+  path: /
+  value: _test_1755699572478
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 335157
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: a
+        source: '    at a (https://cdn.viafoura.net/vf-v2.js:3:335157)'
+      - columnNumber: 334870
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        source: '    at https://cdn.viafoura.net/vf-v2.js:3:334870'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _vf_rd_test_1755699572485
+  domain: com
+  path: /
+  value: _test_1755699572485
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 335157
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: a
+        source: '    at a (https://cdn.viafoura.net/vf-v2.js:3:335157)'
+      - columnNumber: 334870
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        source: '    at https://cdn.viafoura.net/vf-v2.js:3:334870'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _vf_rd_test_1755699572485
+  domain: dailyherald.com
+  path: /
+  value: _test_1755699572485
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 335157
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: a
+        source: '    at a (https://cdn.viafoura.net/vf-v2.js:3:335157)'
+      - columnNumber: 334870
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        source: '    at https://cdn.viafoura.net/vf-v2.js:3:334870'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _vf_rd_test_1755699572605
+  domain: com
+  path: /
+  value: _test_1755699572605
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 335157
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: a
+        source: '    at a (https://cdn.viafoura.net/vf-v2.js:3:335157)'
+      - columnNumber: 334870
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        source: '    at https://cdn.viafoura.net/vf-v2.js:3:334870'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _vf_rd_test_1755699572605
+  domain: dailyherald.com
+  path: /
+  value: _test_1755699572605
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 335157
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: a
+        source: '    at a (https://cdn.viafoura.net/vf-v2.js:3:335157)'
+      - columnNumber: 334870
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        source: '    at https://cdn.viafoura.net/vf-v2.js:3:334870'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _vf_rd_test_1755699572611
+  domain: com
+  path: /
+  value: _test_1755699572611
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 335157
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: a
+        source: '    at a (https://cdn.viafoura.net/vf-v2.js:3:335157)'
+      - columnNumber: 334870
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        source: '    at https://cdn.viafoura.net/vf-v2.js:3:334870'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false
+- name: _vf_rd_test_1755699572611
+  domain: dailyherald.com
+  path: /
+  value: _test_1755699572611
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 335157
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        functionName: a
+        source: '    at a (https://cdn.viafoura.net/vf-v2.js:3:335157)'
+      - columnNumber: 334870
+        lineNumber: 3
+        fileName: https://cdn.viafoura.net/vf-v2.js
+        source: '    at https://cdn.viafoura.net/vf-v2.js:3:334870'
+    type: Cookie.JS
+    location: https://www.dailyherald.com/video/?playlistVideoId=6376338011112
+  session: true
+  firstPartyStorage: false

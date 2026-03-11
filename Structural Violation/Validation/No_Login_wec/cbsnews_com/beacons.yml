@@ -1,0 +1,118 @@
+- url: https://global.ketchcdn.com/web/v3/config/cbs_news/cbsnews/boot.js
+  query: null
+  filter: '||ketchcdn.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:18:33 GMT
+  stack:
+    - fileName: >-
+        https://www.cbsnews.com/video/atlanta-police-officer-gunman-dead-after-shooting-near-cdc-headquarters-emory-university/
+      source: >-
+        requested from
+        https://www.cbsnews.com/video/atlanta-police-officer-gunman-dead-after-shooting-near-cdc-headquarters-emory-university/
+        and matched with fanboy-annoyance.txt filter ||ketchcdn.com^$third-party
+  occurrances: 1
+- url: https://cdn.ketchjs.com/lanyard/v2/lanyard.js
+  query: null
+  filter: '||ketchjs.com/lanyard/'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:18:33 GMT
+  stack:
+    - fileName: >-
+        https://www.cbsnews.com/video/atlanta-police-officer-gunman-dead-after-shooting-near-cdc-headquarters-emory-university/
+      source: >-
+        requested from
+        https://www.cbsnews.com/video/atlanta-police-officer-gunman-dead-after-shooting-near-cdc-headquarters-emory-university/
+        and matched with fanboy-annoyance.txt filter ||ketchjs.com/lanyard/
+  occurrances: 1
+- url: https://global.ketchcdn.com/web/v3/ip
+  query: null
+  filter: '||ketchcdn.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:18:34 GMT
+  stack:
+    - fileName: >-
+        https://www.cbsnews.com/video/atlanta-police-officer-gunman-dead-after-shooting-near-cdc-headquarters-emory-university/
+      source: >-
+        requested from
+        https://www.cbsnews.com/video/atlanta-police-officer-gunman-dead-after-shooting-near-cdc-headquarters-emory-university/
+        and matched with fanboy-annoyance.txt filter ||ketchcdn.com^$third-party
+  occurrances: 1
+- url: >-
+    https://global.ketchcdn.com/web/v3/config/cbs_news/cbsnews/production/gdpr/en-US/config.json?hash=8244367866466996253
+  query:
+    hash: 8244367866466996000
+  filter: '||ketchcdn.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:18:34 GMT
+  stack:
+    - fileName: >-
+        https://www.cbsnews.com/video/atlanta-police-officer-gunman-dead-after-shooting-near-cdc-headquarters-emory-university/
+      source: >-
+        requested from
+        https://www.cbsnews.com/video/atlanta-police-officer-gunman-dead-after-shooting-near-cdc-headquarters-emory-university/
+        and matched with fanboy-annoyance.txt filter ||ketchcdn.com^$third-party
+  occurrances: 1
+- url: >-
+    https://global.ketchcdn.com/web/v2/log?hasConsent=false&url=https%3A%2F%2Fwww.cbsnews.com%2Fvideo%2Fatlanta-police-officer-gunman-dead-after-shooting-near-cdc-headquarters-emory-university%2F&property=cbsnews&environment=production&jurisdiction=gdpr&tenant=cbs_news&dver=1749653752&event_type=once_identities&ids=eyJzd2JfY2JzbmV3cyI6IjEzNTYxMmQxLTZmMzctNDMzYS1iMjg1LTQxYmVjNGZiNDM0YiJ9&region=GB
+  query:
+    hasConsent: false
+    url: >-
+      https://www.cbsnews.com/video/atlanta-police-officer-gunman-dead-after-shooting-near-cdc-headquarters-emory-university/
+    property: cbsnews
+    environment: production
+    jurisdiction: gdpr
+    tenant: cbs_news
+    dver: 1749653752
+    event_type: once_identities
+    ids: eyJzd2JfY2JzbmV3cyI6IjEzNTYxMmQxLTZmMzctNDMzYS1iMjg1LTQxYmVjNGZiNDM0YiJ9
+    region: GB
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:18:34 GMT
+  stack:
+    - fileName: >-
+        https://www.cbsnews.com/video/atlanta-police-officer-gunman-dead-after-shooting-near-cdc-headquarters-emory-university/
+      source: >-
+        requested from
+        https://www.cbsnews.com/video/atlanta-police-officer-gunman-dead-after-shooting-near-cdc-headquarters-emory-university/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 2
+- url: https://global.ketchcdn.com/gvl/eu/vendor-list.json
+  query: null
+  filter: '||ketchcdn.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:18:34 GMT
+  stack:
+    - fileName: >-
+        https://www.cbsnews.com/video/atlanta-police-officer-gunman-dead-after-shooting-near-cdc-headquarters-emory-university/
+      source: >-
+        requested from
+        https://www.cbsnews.com/video/atlanta-police-officer-gunman-dead-after-shooting-near-cdc-headquarters-emory-university/
+        and matched with fanboy-annoyance.txt filter ||ketchcdn.com^$third-party
+  occurrances: 2
+- url: https://global.ketchcdn.com/web/v3/consent/cbs_news/get
+  query: null
+  filter: '||ketchcdn.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:18:34 GMT
+  stack:
+    - fileName: >-
+        https://www.cbsnews.com/video/atlanta-police-officer-gunman-dead-after-shooting-near-cdc-headquarters-emory-university/
+      source: >-
+        requested from
+        https://www.cbsnews.com/video/atlanta-police-officer-gunman-dead-after-shooting-near-cdc-headquarters-emory-university/
+        and matched with fanboy-annoyance.txt filter ||ketchcdn.com^$third-party
+  occurrances: 1
+- url: https://global.ketchcdn.com/web/v3/consent/cbs_news/update
+  query: null
+  filter: '||ketchcdn.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:18:34 GMT
+  stack:
+    - fileName: >-
+        https://www.cbsnews.com/video/atlanta-police-officer-gunman-dead-after-shooting-near-cdc-headquarters-emory-university/
+      source: >-
+        requested from
+        https://www.cbsnews.com/video/atlanta-police-officer-gunman-dead-after-shooting-near-cdc-headquarters-emory-university/
+        and matched with fanboy-annoyance.txt filter ||ketchcdn.com^$third-party
+  occurrances: 1

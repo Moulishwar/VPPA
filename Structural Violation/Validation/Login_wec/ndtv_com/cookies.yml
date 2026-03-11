@@ -1,0 +1,1352 @@
+- name: ar_debug
+  domain: region1.google-analytics.com
+  path: /
+  value: '1'
+  expires: 2025-11-18T15:11:07.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://region1.google-analytics.com/privacy-sandbox/register-conversion?_c=1&cid=1389220903.1755702668&dbk=2443230511587754744&dma=0&en=page_view&gtm=45je58j0h2v873431283z876535019za200zb76535019zd76535019&npa=0&tid=G-XQCGTLW8NV&dl=https%3A%2F%2Fwww.ndtv.com%3F
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://region1.google-analytics.com/privacy-sandbox/register-conversion?_c=1&cid=1389220903.1755702668&dbk=2443230511587754744&dma=0&en=page_view&gtm=45je58j0h2v873431283z876535019za200zb76535019zd76535019&npa=0&tid=G-XQCGTLW8NV&dl=https%3A%2F%2Fwww.ndtv.com%3F
+    type: Cookie.HTTP
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: id5
+  domain: id5-sync.com
+  path: /
+  value: 300679fe-986d-794f-a2ae-70ff407dca1f#1755702666590#1
+  expires: 2025-11-18T15:11:06.000Z
+  log:
+    stack:
+      - fileName: https://id5-sync.com/bounce
+        source: set in Set-Cookie HTTP response header for https://id5-sync.com/bounce
+    type: Cookie.HTTP
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  expiresDays: 90
+  session: false
+  firstPartyStorage: false
+- name: _chartbeat4
+  domain: ndtv.com
+  path: /
+  value: t=2bY0mCT0de1BDj1bBBXxuisD3l2Yd&E=0&x=2768&c=0.13&y=3695&w=927
+  expires: 2025-08-20T15:12:14.000Z
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _rdc1755702666659
+  domain: ndtv.com
+  path: /
+  value: writeable
+  expires: 2025-08-20T15:11:16.000Z
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _ga_XQCGTLW8NV
+  value: GS2.1.s1755702667$o1$g0$t1755702673$j56$l0$h421027973
+  domain: ndtv.com
+  path: /
+  expires: 1790262673.1447
+  size: 67
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:11:13.144Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 536
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-XQCGTLW8NV&cx=c&gtm=45He58j0h2v76535019za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-XQCGTLW8NV&cx=c&gtm=45He58j0h2v76535019za200:536:273)'
+      - columnNumber: 239
+        lineNumber: 538
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-XQCGTLW8NV&cx=c&gtm=45He58j0h2v76535019za200
+        functionName: ws
+        source: '    at ws (https://www.googletagmanager.com/gtag/js?id=G-XQCGTLW8NV&cx=c&gtm=45He58j0h2v76535019za200:538:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  firstPartyStorage: false
+- name: _ga_EDK4P8CHKM
+  value: GS2.1.s1755702668$o1$g0$t1755702669$j59$l0$h0
+  domain: ndtv.com
+  path: /
+  expires: 1790262669.197643
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:11:09.197Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 495
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=G-EDK4P8CHKM&cx=c&gtm=45je58j0h2v873431283za200zb76535019
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/destination?id=G-EDK4P8CHKM&cx=c&gtm=45je58j0h2v873431283za200zb76535019:495:273)'
+      - columnNumber: 239
+        lineNumber: 497
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=G-EDK4P8CHKM&cx=c&gtm=45je58j0h2v873431283za200zb76535019
+        functionName: ws
+        source: '    at ws (https://www.googletagmanager.com/gtag/destination?id=G-EDK4P8CHKM&cx=c&gtm=45je58j0h2v873431283za200zb76535019:497:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  firstPartyStorage: false
+- name: __utma
+  value: 165355488.761756809.1755702667.1755702667.1755702667.1
+  domain: ndtv.com
+  path: /
+  expires: 1790262669.153196
+  size: 60
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:11:09.153Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 222
+        lineNumber: 28
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: X
+        source: '    at X (https://ssl.google-analytics.com/ga.js:28:222)'
+      - columnNumber: 654
+        lineNumber: 39
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: Xc
+        source: '    at Xc (https://ssl.google-analytics.com/ga.js:39:654)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.1389220903.1755702668
+  domain: ndtv.com
+  path: /
+  expires: 1790262668.62492
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:11:08.624Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 495
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=G-EDK4P8CHKM&cx=c&gtm=45je58j0h2v873431283za200zb76535019
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/destination?id=G-EDK4P8CHKM&cx=c&gtm=45je58j0h2v873431283za200zb76535019:495:273)'
+      - columnNumber: 239
+        lineNumber: 497
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=G-EDK4P8CHKM&cx=c&gtm=45je58j0h2v873431283za200zb76535019
+        functionName: ws
+        source: '    at ws (https://www.googletagmanager.com/gtag/destination?id=G-EDK4P8CHKM&cx=c&gtm=45je58j0h2v873431283za200zb76535019:497:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  firstPartyStorage: false
+- name: _ga_WHYDFTB5HJ
+  value: GS2.1.s1755702667$o1$g0$t1755702667$j60$l0$h0
+  domain: ndtv.com
+  path: /
+  expires: 1790262667.931953
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:11:07.931Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 479
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=G-WHYDFTB5HJ&cx=c&gtm=45je58j0h2v873431283za200zb76535019
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/destination?id=G-WHYDFTB5HJ&cx=c&gtm=45je58j0h2v873431283za200zb76535019:479:273)'
+      - columnNumber: 239
+        lineNumber: 481
+        fileName: >-
+          https://www.googletagmanager.com/gtag/destination?id=G-WHYDFTB5HJ&cx=c&gtm=45je58j0h2v873431283za200zb76535019
+        functionName: ws
+        source: '    at ws (https://www.googletagmanager.com/gtag/destination?id=G-WHYDFTB5HJ&cx=c&gtm=45je58j0h2v873431283za200zb76535019:481:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  firstPartyStorage: false
+- name: _cb
+  value: B-NirCkljTBCYx0gO
+  domain: ndtv.com
+  path: /
+  expires: 1789830666
+  size: 20
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:11:06.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  firstPartyStorage: false
+- name: _chartbeat2
+  value: .1755702666503.1755702666503.1.C-fsEnUdHg0D88mIiDrfZf7MnK3L.1
+  domain: ndtv.com
+  path: /
+  expires: 1789830666
+  size: 72
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:11:06.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  firstPartyStorage: false
+- name: __utmz
+  value: 165355488.1755702667.1.1.utmcsr=(direct)|utmccn=(direct)|utmcmd=(none)
+  domain: ndtv.com
+  path: /
+  expires: 1771470669
+  size: 76
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-19T03:11:09.000Z
+  expiresDays: 182.5
+  log:
+    stack:
+      - columnNumber: 222
+        lineNumber: 28
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: X
+        source: '    at X (https://ssl.google-analytics.com/ga.js:28:222)'
+      - columnNumber: 769
+        lineNumber: 39
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: Xc
+        source: '    at Xc (https://ssl.google-analytics.com/ga.js:39:769)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  firstPartyStorage: false
+- name: __eoi
+  value: >-
+    ID=b2caeefa2c944aaf:T=1755702667:RT=1755702667:S=AA-AfjZsEy7dobjYTk00eBnYkY5p
+  domain: ndtv.com
+  path: /
+  expires: 1771254667
+  size: 82
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T15:11:07.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 293
+        lineNumber: 615
+        fileName: https://imasdk.googleapis.com/js/sdkloader/ima3.js
+        functionName: m.set
+        source: '    at m.set (https://imasdk.googleapis.com/js/sdkloader/ima3.js:615:293)'
+      - columnNumber: 237
+        lineNumber: 618
+        fileName: https://imasdk.googleapis.com/js/sdkloader/ima3.js
+        functionName: zT
+        source: '    at zT (https://imasdk.googleapis.com/js/sdkloader/ima3.js:618:237)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  firstPartyStorage: false
+- name: _gcl_au
+  value: 1.1.2072627292.1755702667
+  domain: ndtv.com
+  path: /
+  expires: 1763478667
+  size: 32
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T15:11:07.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 503
+        fileName: https://www.googletagmanager.com/gtm.js?id=GTM-N2R2KQQ
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtm.js?id=GTM-N2R2KQQ:503:273)'
+      - columnNumber: 239
+        lineNumber: 505
+        fileName: https://www.googletagmanager.com/gtm.js?id=GTM-N2R2KQQ
+        functionName: ws
+        source: '    at ws (https://www.googletagmanager.com/gtm.js?id=GTM-N2R2KQQ:505:239)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  firstPartyStorage: false
+- name: pbjs-unifiedid
+  value: >-
+    %7B%22TDID_LOOKUP%22%3A%22FALSE%22%2C%22TDID_CREATED_AT%22%3A%222025-08-20T15%3A11%3A06%22%7D
+  domain: www.ndtv.com
+  path: /
+  expires: 1760886667
+  size: 107
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T15:11:07.000Z
+  expiresDays: 60
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  firstPartyStorage: false
+- name: pbjs-unifiedid_cst
+  value: zix7LPQsHA%3D%3D
+  domain: www.ndtv.com
+  path: /
+  expires: 1760886667
+  size: 34
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-10-19T15:11:07.000Z
+  expiresDays: 60
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  firstPartyStorage: false
+- name: _sharedID
+  value: 89f81511-ef41-4e0e-a375-b367cd7e581d
+  domain: ndtv.com
+  path: /
+  expires: 1758294666
+  size: 45
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:11:06.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  firstPartyStorage: false
+- name: _sharedID_cst
+  value: zix7LPQsHA%3D%3D
+  domain: ndtv.com
+  path: /
+  expires: 1758294666
+  size: 29
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:11:06.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  firstPartyStorage: false
+- name: __usrCntry
+  value: GB
+  domain: www.ndtv.com
+  path: /
+  expires: 1755789066
+  size: 12
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T15:11:06.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 29
+        lineNumber: 93
+        fileName: >-
+          https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+        functionName: setCookie
+        source: '    at setCookie (https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523:93:29)'
+      - columnNumber: 21
+        lineNumber: 584
+        fileName: >-
+          https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+        source: '    at https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523:584:21'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  firstPartyStorage: false
+- name: english_session
+  value: >-
+    eyJpdiI6IjhjcjFXZ1BaK1RaUXlPOVVXRmZheGc9PSIsInZhbHVlIjoibndsYmk3VTdSNTZ4ejEvWEY4MlRKN1NoTGp3MDh2SHFYekRVbkFBNnI1UlNselExMXRqVWdlNmM3RFJiaWVRbXFtOW4zNnpYazZ4WlFzV0o0S01sU0VhQ0NBUVhCRStMTjVRdnplVEJMTytYMFJiTStmcVFFS09ndkZmWndpcVYiLCJtYWMiOiIyNTc0ODY3MWMxNTM5ZmQ0N2FhODhjZWJjMTc1MDk1MWEwYzFhOWUzYWRjOWUyZGJkNGZkNGUyMDVjMDEwYTI5IiwidGFnIjoiIn0%3D
+  domain: www.ndtv.com
+  path: /
+  expires: 1755709865.525138
+  size: 357
+  httpOnly: true
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T17:11:05.525Z
+  expiresDays: 0.08
+  log:
+    stack:
+      - fileName: >-
+          https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: XSRF-TOKEN
+  value: >-
+    eyJpdiI6ImhZQ0RlVFRrclZSM3duK3BjMlNvcVE9PSIsInZhbHVlIjoiRm1ZcjczK2x4YzE3THNaYkpCS1JJaGtndkNsTzZwMzQ0cjFyNFBzRE9Bck5tNi9ZVFgyUlRaMW9ycXordUc2T0I0c2hVc0NpYnhnNU1LTC9xSkdCQzUreWk1TUoxU09CS3owZVVtRHE5b1grc0tCQk5lQ1JaM3d0Zkt2dFNreXoiLCJtYWMiOiJlZDkxNDkxNDlmMmJiZDJkMjkzMDI2NzE4OWMyNjg3ZWQ1OTA2MDgxYWYyZTBkYjQyNTQ4YTE4ZjBkNTU5MTRlIiwidGFnIjoiIn0%3D
+  domain: www.ndtv.com
+  path: /
+  expires: 1755709865.524873
+  size: 352
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T17:11:05.524Z
+  expiresDays: 0.08
+  log:
+    stack:
+      - fileName: >-
+          https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: tvc_adBlocker_check
+  value: '1'
+  domain: ndtv.com
+  path: /
+  expires: 1755704469
+  size: 20
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:41:09.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 28
+        lineNumber: 5
+        fileName: https://www.googletagmanager.com/gtm.js?id=GTM-N2R2KQQ
+        functionName: Function.eval
+        source: '    at Function.eval (https://www.googletagmanager.com/gtm.js?id=GTM-N2R2KQQ:5:28'
+      - columnNumber: 497
+        lineNumber: 202
+        fileName: https://www.googletagmanager.com/gtm.js?id=GTM-N2R2KQQ
+        functionName: Ka.H
+        source: '    at Ka.H (https://www.googletagmanager.com/gtm.js?id=GTM-N2R2KQQ:202:497)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  firstPartyStorage: false
+- name: __utmb
+  value: 165355488.4.9.1755702669138
+  domain: ndtv.com
+  path: /
+  expires: 1755704469
+  size: 33
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:41:09.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 222
+        lineNumber: 28
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: X
+        source: '    at X (https://ssl.google-analytics.com/ga.js:28:222)'
+      - columnNumber: 688
+        lineNumber: 39
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: Xc
+        source: '    at Xc (https://ssl.google-analytics.com/ga.js:39:688)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  firstPartyStorage: false
+- name: _cb_svref
+  value: external
+  domain: ndtv.com
+  path: /
+  expires: 1755704466
+  size: 17
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:41:06.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 35
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: M.create
+        source: '    at M.create (https://static.chartbeat.com/js/chartbeat.js:35:269)'
+      - columnNumber: 543
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: n.create
+        source: '    at n.create (https://static.chartbeat.com/js/chartbeat.js:36:543)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  firstPartyStorage: false
+- name: __utmt
+  value: '1'
+  domain: ndtv.com
+  path: /
+  expires: 1755703267
+  size: 7
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:21:07.000Z
+  expiresDays: 0.01
+  log:
+    stack:
+      - columnNumber: 222
+        lineNumber: 28
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: X
+        source: '    at X (https://ssl.google-analytics.com/ga.js:28:222)'
+      - columnNumber: 265
+        lineNumber: 57
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: hf
+        source: '    at hf (https://ssl.google-analytics.com/ga.js:57:265)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  firstPartyStorage: false
+- name: __utmc
+  value: '165355488'
+  domain: ndtv.com
+  path: /
+  expires: -1
+  size: 15
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 222
+        lineNumber: 28
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: X
+        source: '    at X (https://ssl.google-analytics.com/ga.js:28:222)'
+      - columnNumber: 722
+        lineNumber: 39
+        fileName: https://ssl.google-analytics.com/ga.js
+        functionName: Xc
+        source: '    at Xc (https://ssl.google-analytics.com/ga.js:39:722)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  firstPartyStorage: false
+- name: _cbt
+  domain: ndtv.com
+  path: /video
+  value: _cbt
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 390
+        lineNumber: 16
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: Xa
+        source: '    at Xa (https://static.chartbeat.com/js/chartbeat.js:16:390)'
+      - columnNumber: 128
+        lineNumber: 34
+        fileName: https://static.chartbeat.com/js/chartbeat.js
+        functionName: Rb
+        source: '    at Rb (https://static.chartbeat.com/js/chartbeat.js:34:128)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702666671_sharedId
+  domain: www.ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702666671_sharedId
+  domain: ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702666671_sharedId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702666684_sharedId
+  domain: www.ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702666684_sharedId
+  domain: ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702666684_sharedId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702667172_33acrossId
+  domain: www.ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702667172_33acrossId
+  domain: ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702667172_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702667186_33acrossId
+  domain: www.ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702667186_33acrossId
+  domain: ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702667186_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702667190_33acrossId
+  domain: www.ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702667190_33acrossId
+  domain: ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702667190_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702667204_33acrossId
+  domain: www.ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702667204_33acrossId
+  domain: ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702667204_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702667207_33acrossId
+  domain: www.ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702667207_33acrossId
+  domain: ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702667207_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702667210_33acrossId
+  domain: www.ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702667210_33acrossId
+  domain: ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702667210_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702667213_33acrossId
+  domain: www.ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702667213_33acrossId
+  domain: ndtv.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702667213_33acrossId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 115247
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        source: '    at https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:115247'
+      - columnNumber: 114162
+        lineNumber: 21
+        fileName: https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js
+        functionName: i
+        source: '    at i (https://ads.pubmatic.com/AdServer/js/pwt/158451/3766/pwt.js:21:114162)'
+    type: Cookie.JS
+    location: >-
+      https://www.ndtv.com/video/tejashwi-yadav-vs-bihar-deputy-cm-fresh-political-flashpoint-in-bihar-978523
+  session: true
+  firstPartyStorage: false

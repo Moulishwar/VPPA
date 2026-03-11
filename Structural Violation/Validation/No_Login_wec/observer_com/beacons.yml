@@ -1,0 +1,869 @@
+- url: https://www.googletagmanager.com/gtag/js?id=G-T9PLB60R8S
+  query:
+    id: G-T9PLB60R8S
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:05 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=5.5.1
+  query:
+    ver: 5.5.1
+  filter: '||sail-horizon.com^$third-party'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:23:05 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with fanboy-annoyance.txt filter
+        ||sail-horizon.com^$third-party
+  occurrances: 1
+- url: https://cdn.parsely.com/keys/observer.com/p.js?ver=3.20.6
+  query:
+    ver: 3.20.6
+  filter: '||parsely.com/keys/$script,third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:05 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter
+        ||parsely.com/keys/$script,third-party
+  occurrances: 1
+- url: https://stats.wp.com/e-202534.js
+  query: null
+  filter: '||stats.wp.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:05 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter ||stats.wp.com^
+  occurrances: 1
+- url: https://www.google-analytics.com/analytics.js
+  query: null
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:06 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter
+        ||google-analytics.com^$third-party
+  occurrances: 1
+- url: https://truculentrate.com/scripts/3f92345fab9c/22bdf0221b6555de6cdadcba
+  query: null
+  filter: '||truculentrate.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:06 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter ||truculentrate.com^
+  occurrances: 1
+- url: https://sb.scorecardresearch.com/cs/37161820/beacon.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:06 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://connect.facebook.net/en_US/fbevents.js
+  query: null
+  filter: /fbevents.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:06 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter /fbevents.js
+  occurrances: 1
+- url: >-
+    https://api.sail-personalize.com/v1/personalize/simple?pageviews=1&isMobile=0
+  query:
+    pageviews: 1
+    isMobile: 0
+  filter: '?pageviews=$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:06 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter ?pageviews=$third-party
+  occurrances: 2
+- url: https://sb.scorecardresearch.com/internal-cs/default/beacon.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:06 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: >-
+    https://pixel.wp.com/g.gif?v=ext&blog=168679389&post=254281&tz=-4&srv=observer.com&hp=vip&j=1%3A14.0&host=observer.com&ref=&fcp=512&rand=0.24208157736217872
+  query:
+    v: ext
+    blog: 168679389
+    post: 254281
+    tz: -4
+    srv: observer.com
+    hp: vip
+    j: '1:14.0'
+    host: observer.com
+    ref: ''
+    fcp: 512
+    rand: 0.24208157736217872
+  filter: '||pixel.wp.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:06 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter ||pixel.wp.com^
+  occurrances: 1
+- url: >-
+    https://www.google-analytics.com/gtm/js?id=GTM-NXSTMDF&cid=449079130.1755688987
+  query:
+    id: GTM-NXSTMDF
+    cid: 449079130.1755689
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:06 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter
+        ||google-analytics.com^$third-party
+  occurrances: 1
+- url: >-
+    https://sb.scorecardresearch.com/b?c1=2&c2=37161820&cs_it=b1&cv=4.13.0%2B2504041036&ns__t=1755688986590&ns_c=UTF-8&cs_cfg=1001110&c7=https%3A%2F%2Fobserver.com%2F2012%2F07%2Fhappy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video%2F&c8=%E2%80%98Happy%20Little%20Clouds%E2%80%99%3A%20PBS%20Takes%20Preemptive%20Measures%20With%20Bob%20Ross%20Mashup%20(Video)%20%7C%20Observer&c9=
+  query:
+    c1: 2
+    c2: 37161820
+    cs_it: b1
+    cv: 4.13.0+2504041036
+    ns__t: 1755688986590
+    ns_c: UTF-8
+    cs_cfg: 1001110
+    c7: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+    c8: >-
+      ‘Happy Little Clouds’: PBS Takes Preemptive Measures With Bob Ross Mashup
+      (Video) | Observer
+    c9: ''
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:06 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: >-
+    https://region1.analytics.google.com/g/collect?v=2&tid=G-T9PLB60R8S&gtm=45je58i1v878262212za200zd878262212&_p=1755688986094&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813&cid=449079130.1755688987&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=&_s=1&sid=1755688986&sct=1&seg=0&dl=https%3A%2F%2Fobserver.com%2F2012%2F07%2Fhappy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video%2F&dt=%E2%80%98Happy%20Little%20Clouds%E2%80%99%3A%20PBS%20Takes%20Preemptive%20Measures%20With%20Bob%20Ross%20Mashup%20(Video)%20%7C%20Observer&en=page_view&_fv=1&_ss=1&_ee=1&tfd=1039
+  query:
+    v: 2
+    tid: G-T9PLB60R8S
+    gtm: 45je58i1v878262212za200zd878262212
+    _p: 1755688986094
+    _gaz: 1
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    dma: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813
+    cid: 449079130.1755689
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: ''
+    _s: 1
+    sid: 1755688986
+    sct: 1
+    seg: 0
+    dl: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+    dt: >-
+      ‘Happy Little Clouds’: PBS Takes Preemptive Measures With Bob Ross Mashup
+      (Video) | Observer
+    en: page_view
+    _fv: 1
+    _ss: 1
+    _ee: 1
+    tfd: 1039
+  filter: '||analytics.google.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:06 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter
+        ||analytics.google.com^$third-party
+  occurrances: 2
+- url: >-
+    https://stats.g.doubleclick.net/g/collect?v=2&tid=G-T9PLB60R8S&cid=449079130.1755688987&gtm=45je58i1v878262212za200zd878262212&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813
+  query:
+    v: 2
+    tid: G-T9PLB60R8S
+    cid: 449079130.1755689
+    gtm: 45je58i1v878262212za200zd878262212
+    aip: 1
+    dma: 0
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    frm: 0
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:06 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://connect.facebook.net/signals/config/618909876214345?v=2.9.225&r=stable&domain=observer.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137
+  query:
+    v: 2.9.225
+    r: stable
+    domain: observer.com
+    hme: 3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8
+    ex_m: >-
+      84,145,126,18,119,59,40,120,65,58,133,73,13,83,26,114,105,63,66,113,130,92,135,7,3,4,6,5,2,74,82,136,210,157,53,215,212,213,46,172,25,62,219,218,160,28,52,8,55,78,79,80,85,109,27,24,112,108,107,127,64,129,128,42,110,51,102,12,132,37,201,203,167,21,22,23,15,16,36,33,34,69,75,77,90,118,121,38,91,19,17,96,60,31,123,122,124,115,20,30,50,89,131,29,182,153,259,199,143,185,178,87,111,68,100,45,39,98,99,104,49,14,106,97,56,41,93,44,47,0,81,134,1,103,11,101,9,48,76,54,125,57,95,72,71,43,116,70,67,61,94,86,35,117,32,88,10,137
+  filter: '||connect.facebook.net/signals/$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:06 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter
+        ||connect.facebook.net/signals/$third-party
+  occurrances: 1
+- url: >-
+    https://www.facebook.com/tr/?id=618909876214345&ev=PageView&dl=https%3A%2F%2Fobserver.com%2F2012%2F07%2Fhappy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video%2F&rl=&if=false&ts=1755688986912&sw=800&sh=600&v=2.9.225&r=stable&ec=0&o=4126&fbp=fb.1.1755688986909.499791967322684212&ler=empty&pmd[title]=%E2%80%98Happy%20Little%20Clouds%E2%80%99%3A%20PBS%20Takes%20Preemptive%20Measures%20With%20Bob%20Ross%20Mashup%20(Video)%20%7C%20Observer&plt=869.6999999880791&it=1755688986749&coo=false&cdl=&exp=m0&rqm=GET
+  query:
+    id: 618909876214345
+    ev: PageView
+    dl: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+    rl: ''
+    if: false
+    ts: 1755688986912
+    sw: 800
+    sh: 600
+    v: 2.9.225
+    r: stable
+    ec: 0
+    o: 4126
+    fbp: fb.1.1755688986909.499791967322684212
+    ler: empty
+    pmd[title]: >-
+      ‘Happy Little Clouds’: PBS Takes Preemptive Measures With Bob Ross Mashup
+      (Video) | Observer
+    plt: 869.6999999880791
+    it: 1755688986749
+    coo: false
+    cdl: ''
+    exp: m0
+    rqm: GET
+  filter: .facebook.com/tr/$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:06 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter .facebook.com/tr/$image
+  occurrances: 2
+- url: >-
+    https://www.facebook.com/privacy_sandbox/pixel/register/trigger/?id=618909876214345&ev=PageView&dl=https%3A%2F%2Fobserver.com%2F2012%2F07%2Fhappy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video%2F&rl=&if=false&ts=1755688986912&sw=800&sh=600&v=2.9.225&r=stable&ec=0&o=4126&fbp=fb.1.1755688986909.499791967322684212&ler=empty&pmd[title]=%E2%80%98Happy%20Little%20Clouds%E2%80%99%3A%20PBS%20Takes%20Preemptive%20Measures%20With%20Bob%20Ross%20Mashup%20(Video)%20%7C%20Observer&plt=869.6999999880791&it=1755688986749&coo=false&cdl=&exp=m0&rqm=FGET
+  query:
+    id: 618909876214345
+    ev: PageView
+    dl: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+    rl: ''
+    if: false
+    ts: 1755688986912
+    sw: 800
+    sh: 600
+    v: 2.9.225
+    r: stable
+    ec: 0
+    o: 4126
+    fbp: fb.1.1755688986909.499791967322684212
+    ler: empty
+    pmd[title]: >-
+      ‘Happy Little Clouds’: PBS Takes Preemptive Measures With Bob Ross Mashup
+      (Video) | Observer
+    plt: 869.6999999880791
+    it: 1755688986749
+    coo: false
+    cdl: ''
+    exp: m0
+    rqm: FGET
+  filter: '&ev=PageView&'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:06 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter &ev=PageView&
+  occurrances: 2
+- url: https://truculentrate.com/post/p1nzshzf2eow8mvpfx2oa28y7t5t36t26_mzd2i1acn
+  query: null
+  filter: '||truculentrate.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:07 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter ||truculentrate.com^
+  occurrances: 1
+- url: https://truculentrate.com/p1no4xdz1dgjk0ef9gbti47u7myc8fnxj_e2ofbkfxj
+  query: null
+  filter: '||truculentrate.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:07 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter ||truculentrate.com^
+  occurrances: 1
+- url: https://fundingchoicesmessages.google.com/i/22133348250?ers=3
+  query:
+    ers: 3
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:23:07 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: >-
+    https://gum.criteo.com/sid/json?origin=prebid&topUrl=https%3A%2F%2Fobserver.com%2F&domain=observer.com&cw=1&lsw=1
+  query:
+    origin: prebid
+    topUrl: https://observer.com/
+    domain: observer.com
+    cw: 1
+    lsw: 1
+  filter: '||criteo.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:07 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter ||criteo.com^$third-party
+  occurrances: 2
+- url: >-
+    https://fid.agkn.com/f?apiKey=2254903614&r=https%3A%2F%2Fobserver.com%2F2012%2F07%2Fhappy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video%2F
+  query:
+    apiKey: 2254903614
+    r: >-
+      https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+  filter: '||agkn.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:07 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter ||agkn.com^
+  occurrances: 1
+- url: https://id5-sync.com/api/config/prebid
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:07 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter ||id5-sync.com^
+  occurrances: 1
+- url: https://www.youtube.com/generate_204?jnyOjA
+  query:
+    jnyOjA: null
+  filter: /generate_204?$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:07 GMT
+  stack:
+    - fileName: https://www.youtube.com/embed/OFzXaFbxDcM?feature=oembed
+      source: >-
+        requested from https://www.youtube.com/embed/OFzXaFbxDcM?feature=oembed
+        and matched with easyprivacy.txt filter /generate_204?$image
+  occurrances: 2
+- url: https://play.google.com/log?hasfast=true&authuser=0&format=json
+  query:
+    hasfast: true
+    authuser: 0
+    format: json
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:07 GMT
+  stack:
+    - fileName: https://www.youtube.com/embed/OFzXaFbxDcM?feature=oembed
+      source: >-
+        requested from https://www.youtube.com/embed/OFzXaFbxDcM?feature=oembed
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 2
+- url: https://cdn.id5-sync.com/api/1.0/id5-api.js
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:07 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter ||id5-sync.com^
+  occurrances: 1
+- url: https://lb.eu-1-id5-sync.com/lb/v1
+  query: null
+  filter: '||eu-1-id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:07 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter ||eu-1-id5-sync.com^
+  occurrances: 1
+- url: >-
+    https://fundingchoicesmessages.google.com/el/AGSKWxVuAyqnNYLMWKLT4NUnoNfOHRw76MFwfdyn9MOo9EevhgDvo7Fl7LRxO0uOttK-PhpGVAqMVtwFfMi3QbfSu8Gy4sX5I2vtTEftaymrfo4UqSHhxk14tcIc8qPzK_PvMtoxn9PYTg==
+  query: null
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:23:07 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 3
+- url: >-
+    https://fundingchoicesmessages.google.com/f/AGSKWxULra3GPKxZXgRYh9pjqMoeqof8Ik5I35TbC-3_DmeCNM21Qz5BXTQIwivmwDa963QREDPgRl3w5KtA1vPKHi8NMRU6m1l47_fG1lUwIwQHmGn3tVBkQXKOcUzdGl8RKEReVS-skQ==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1Njg4OTg3LDg5OTAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly9vYnNlcnZlci5jb20vMjAxMi8wNy9oYXBweS1saXR0bGUtY2xvdWRzLXBicy10YWtlcy1wcmVlbXB0aXZlLW1lYXN1cmVzLXdpdGgtYm9iLXJvc3MtbWFzaC11cC12aWRlby8iLG51bGwsW1s4LCJyZy1UVVJPOERidyJdLFs5LCJlbi1HQiJdLFsxOSwiMSJdLFsxNywiWzBdIl0sWzI0LCIiXSxbMjUsIltbOTUzNDAyNTIsOTUzNDAyNTRdXSJdLFsyOSwiZmFsc2UiXV1d
+  query:
+    fccs: >-
+      W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU1Njg4OTg3LDg5OTAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly9vYnNlcnZlci5jb20vMjAxMi8wNy9oYXBweS1saXR0bGUtY2xvdWRzLXBicy10YWtlcy1wcmVlbXB0aXZlLW1lYXN1cmVzLXdpdGgtYm9iLXJvc3MtbWFzaC11cC12aWRlby8iLG51bGwsW1s4LCJyZy1UVVJPOERidyJdLFs5LCJlbi1HQiJdLFsxOSwiMSJdLFsxNywiWzBdIl0sWzI0LCIiXSxbMjUsIltbOTUzNDAyNTIsOTUzNDAyNTRdXSJdLFsyOSwiZmFsc2UiXV1d
+  filter: '||fundingchoicesmessages.google.com^'
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:23:07 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with fanboy-annoyance.txt filter
+        ||fundingchoicesmessages.google.com^
+  occurrances: 1
+- url: https://id5-sync.com/g/v2/1016.json
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:08 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter ||id5-sync.com^
+  occurrances: 1
+- url: https://truculentrate.com/p1paesd76jmaz4su5s23dude8hzoi7dkr_mm3n7wo13
+  query: null
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:08 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: https://ams-pageview-public.s3.amazonaws.com/1x1-pixel.png?id=1e511584efcb
+  query:
+    id: 1e511584efcb
+  filter: '||ams-pageview-public.s3.amazonaws.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:08 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter
+        ||ams-pageview-public.s3.amazonaws.com^
+  occurrances: 1
+- url: https://www.youtube.com/youtubei/v1/log_event?alt=json
+  query:
+    alt: json
+  filter: '||youtube.com/youtubei/v1/log_event?'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:09 GMT
+  stack:
+    - fileName: https://www.youtube.com/embed/OFzXaFbxDcM?feature=oembed
+      source: >-
+        requested from https://www.youtube.com/embed/OFzXaFbxDcM?feature=oembed
+        and matched with easyprivacy.txt filter
+        ||youtube.com/youtubei/v1/log_event?
+  occurrances: 2
+- url: https://www.googletagmanager.com/gtm.js?id=GTM-5BPNP6
+  query:
+    id: GTM-5BPNP6
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:09 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://id.crwdcntrl.net/id?c=17207
+  query:
+    c: 17207
+  filter: '||crwdcntrl.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:09 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter ||crwdcntrl.net^
+  occurrances: 1
+- url: https://match.adsrvr.org/track/rid?ttd_pid=pubmatic&fmt=json
+  query:
+    ttd_pid: pubmatic
+    fmt: json
+  filter: '||adsrvr.org^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:09 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter ||adsrvr.org^$third-party
+  occurrances: 1
+- url: https://secure.quantserve.com/quant.js
+  query: null
+  filter: '||quantserve.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:09 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter ||quantserve.com^
+  occurrances: 1
+- url: https://static.hotjar.com/c/hotjar-3537567.js?sv=7
+  query:
+    sv: 7
+  filter: '||hotjar.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:09 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter ||hotjar.com^$third-party
+  occurrances: 1
+- url: https://s.skimresources.com/js/85704X1538064.skimlinks.js
+  query: null
+  filter: .skimlinks.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:09 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter .skimlinks.js
+  occurrances: 1
+- url: >-
+    https://connect.facebook.net/signals/config/832096553515722?v=2.9.225&r=stable&domain=observer.com&hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137%2C225%2C224%2C226%2C231%2C232%2C233%2C229%2C221%2C159%2C197%2C220%2C222%2C261%2C200%2C146%2C190%2C174%2C155%2C258%2C140%2C163%2C147%2C180%2C154%2C211%2C138%2C168%2C188
+  query:
+    v: 2.9.225
+    r: stable
+    domain: observer.com
+    hme: 3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8
+    ex_m: >-
+      84,145,126,18,119,59,40,120,65,58,133,73,13,83,26,114,105,63,66,113,130,92,135,7,3,4,6,5,2,74,82,136,210,157,53,215,212,213,46,172,25,62,219,218,160,28,52,8,55,78,79,80,85,109,27,24,112,108,107,127,64,129,128,42,110,51,102,12,132,37,201,203,167,21,22,23,15,16,36,33,34,69,75,77,90,118,121,38,91,19,17,96,60,31,123,122,124,115,20,30,50,89,131,29,182,153,259,199,143,185,178,87,111,68,100,45,39,98,99,104,49,14,106,97,56,41,93,44,47,0,81,134,1,103,11,101,9,48,76,54,125,57,95,72,71,43,116,70,67,61,94,86,35,117,32,88,10,137,225,224,226,231,232,233,229,221,159,197,220,222,261,200,146,190,174,155,258,140,163,147,180,154,211,138,168,188
+  filter: '||connect.facebook.net/signals/$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:09 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter
+        ||connect.facebook.net/signals/$third-party
+  occurrances: 1
+- url: https://sb.scorecardresearch.com/beacon.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:09 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter
+        ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://cdn.cookielaw.org/scripttemplates/6.9.0/otBannerSdk.js
+  query: null
+  filter: /otBannerSdk.js
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 11:23:10 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with fanboy-annoyance.txt filter /otBannerSdk.js
+  occurrances: 1
+- url: >-
+    https://t.skimresources.com/api/v2/robots.txt?__skimjs_preflight__please_ignore__=true&rnd=0.2091829604629989
+  query:
+    __skimjs_preflight__please_ignore__: true
+    rnd: 0.2091829604629989
+  filter: '||t.skimresources.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:10 GMT
+  stack:
+    - fileName: about:blank
+      source: >-
+        requested from about:blank and matched with easyprivacy.txt filter
+        ||t.skimresources.com^
+  occurrances: 1
+- url: https://p.skimresources.com/px.gif?ch=1&rn=5.93048282554712
+  query:
+    ch: 1
+    rn: 5.93048282554712
+  filter: '||p.skimresources.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:10 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter ||p.skimresources.com^
+  occurrances: 2
+- url: https://r.skimresources.com/api/
+  query: null
+  filter: '||r.skimresources.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:10 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter ||r.skimresources.com^
+  occurrances: 2
+- url: https://rules.quantcount.com/rules-p-UtaLhd9K6h6Mf.js
+  query: null
+  filter: '||quantcount.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:10 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter ||quantcount.com^$third-party
+  occurrances: 1
+- url: https://www.google-analytics.com/plugins/ua/linkid.js
+  query: null
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:10 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter
+        ||google-analytics.com^$third-party
+  occurrances: 1
+- url: https://t.skimresources.com/api/v2/page
+  query: null
+  filter: '||t.skimresources.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:10 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter ||t.skimresources.com^
+  occurrances: 1
+- url: https://script.hotjar.com/modules.79484904679daf64371c.js
+  query: null
+  filter: '||hotjar.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:10 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter ||hotjar.com^$third-party
+  occurrances: 1
+- url: https://vc.hotjar.io/sessions/3537567?s=0.25&r=0.09469964815218956
+  query:
+    s: 0.25
+    r: 0.09469964815218956
+  filter: '||hotjar.io^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:10 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter ||hotjar.io^$third-party
+  occurrances: 1
+- url: >-
+    https://pixel.quantserve.com/pixel;r=1767036945;source=gtm;rf=0;a=p-UtaLhd9K6h6Mf;url=https%3A%2F%2Fobserver.com%2F2012%2F07%2Fhappy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video%2F;ns=0;ce=1;qjs=1;qv=228ee872-20250820103301;ref=;dst=1;et=1755688990790;tzo=-60;ogl=type.article%2Ctitle.%E2%80%98Happy%20Little%20Clouds%E2%80%99%3A%20PBS%20Takes%20Preemptive%20Measures%20With%20Bob%20Ross%20Mashup%20(Video%2Curl.https%3A%2F%2Fobserver%252Ecom%2F2012%2F07%2Fhappy-little-clouds-pbs-takes-preemptive-measures-w%2Cdescription.Kudos%20to%20PBS%20for%20getting%20on%20the%20ball%20with%20this%20whole%20Internet%2Fmeme%20fad%252E%20Unlike%20s%2Csite_name.Observer%2Cimage.https%3A%2F%2Fobserver%252Ecom%2Fwp-content%2Fuploads%2Fsites%2F2%2F2012%2F07%2Fbobross%252Ejpg%3Fquality%3D80%2Cimage%3Awidth.468%2Cimage%3Aheight.342%2Cimage%3Aalt.Bob%20Ross'%20'Happy%20Little%20Clouds'%20(YouTube)%2Clocale.en_US;d=observer.com;uht=2;fpan=1;fpa=P1-8d4b7371-3576-4d68-b8f4-b317c1d46c93;pbc=9cd3f504-d935-4219-8815-71193c1dfca8;_ses=382f3a34-42f7-4cb9-a260-fbd2f0a18987;_seg=0;_ss=1;gdpr=0;mdl=
+  query: null
+  filter: '||quantserve.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 11:23:10 GMT
+  stack:
+    - fileName: >-
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+      source: >-
+        requested from
+        https://observer.com/2012/07/happy-little-clouds-pbs-takes-preemptive-measures-with-bob-ross-mash-up-video/
+        and matched with easyprivacy.txt filter ||quantserve.com^
+  occurrances: 1

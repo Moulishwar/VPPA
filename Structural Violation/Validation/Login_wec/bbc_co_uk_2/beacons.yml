@@ -1,0 +1,193 @@
+- url: >-
+    https://mybbc-analytics.files.bbci.co.uk/reverb-client-js/smarttag-5.29.4.min.js
+  query: null
+  filter: '||mybbc-analytics.files.bbci.co.uk/reverb-client-js/smarttag-'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:13:24 GMT
+  stack:
+    - fileName: https://www.bbc.co.uk/programmes/p0cgtwpb
+      source: >-
+        requested from https://www.bbc.co.uk/programmes/p0cgtwpb and matched
+        with easyprivacy.txt filter
+        ||mybbc-analytics.files.bbci.co.uk/reverb-client-js/smarttag-
+  occurrances: 1
+- url: >-
+    https://static.files.bbci.co.uk/cookies/89084ad19f882cc639ab585219943122/cookie-banner/cookie-prompt/bbccookies.min.css
+  query: null
+  filter: /cookie-banner/*
+  listName: fanboy-annoyance.txt
+  timestamp: Wed, 20 Aug 2025 14:13:24 GMT
+  stack:
+    - fileName: https://www.bbc.co.uk/programmes/p0cgtwpb
+      source: >-
+        requested from https://www.bbc.co.uk/programmes/p0cgtwpb and matched
+        with fanboy-annoyance.txt filter /cookie-banner/*
+  occurrances: 1
+- url: https://uk-script.dotmetrics.net/door.js?d=www.bbc.co.uk&t=programmesps
+  query:
+    d: www.bbc.co.uk
+    t: programmesps
+  filter: '||dotmetrics.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:13:24 GMT
+  stack:
+    - fileName: https://www.bbc.co.uk/programmes/p0cgtwpb
+      source: >-
+        requested from https://www.bbc.co.uk/programmes/p0cgtwpb and matched
+        with easyprivacy.txt filter ||dotmetrics.net^$third-party
+  occurrances: 1
+- url: >-
+    https://a1.api.bbc.co.uk/hit.xiti?s=598300&idclient=6ebaf434-64dc-49ac-9358-8ed018e62b74&ts=1755699204902&vtag=5.29.4&ptag=js&r=800x600x24x24&re=1680x927&hl=15x13x24&lng=en-GB&idp=1513245041115&jv=0&p=clip::programmes.p0cgtwpb.page&s2=64&x1=[urn%3Abbc%3Apips%3Ap0cgtwpb]&x2=[responsive]&x3=[programmes]&x4=[en]&x5=[https%3A%2F%2Fwww.bbc.co.uk%2Fprogrammes%2Fp0cgtwpb]&x7=[player-clip]&x8=[reverb-3.9.2]&x9=[BBC%20News%20-%20BBC%20News%2C%20Randall%20Ryti%20on%20the%20healthiest%20county%20in%20the%20United%20States]&x11=[Randall%2BRyti%2Bon%2Bthe%2Bhealthiest%2Bcounty%2Bin%2Bthe%2BUnited%2BStates]&x12=[BBC%2BNews]&x14=[bbc_news]&x16=[true]&content_type=player-clip&language=en&library_version=reverb-3.9.2&experience_global_platform=orbit&experience_global_nav_count=12&experience_global_nav_type=Public%20Service%20Default&app_name=programmes&app_type=responsive&ref=
+  query:
+    s: 598300
+    idclient: 6ebaf434-64dc-49ac-9358-8ed018e62b74
+    ts: 1755699204902
+    vtag: 5.29.4
+    ptag: js
+    r: 800x600x24x24
+    re: 1680x927
+    hl: 15x13x24
+    lng: en-GB
+    idp: 1513245041115
+    jv: 0
+    p: clip::programmes.p0cgtwpb.page
+    s2: 64
+    x1: '[urn:bbc:pips:p0cgtwpb]'
+    x2: '[responsive]'
+    x3: '[programmes]'
+    x4: '[en]'
+    x5: '[https://www.bbc.co.uk/programmes/p0cgtwpb]'
+    x7: '[player-clip]'
+    x8: '[reverb-3.9.2]'
+    x9: >-
+      [BBC News - BBC News, Randall Ryti on the healthiest county in the United
+      States]
+    x11: '[Randall+Ryti+on+the+healthiest+county+in+the+United+States]'
+    x12: '[BBC+News]'
+    x14: '[bbc_news]'
+    x16:
+      - true
+    content_type: player-clip
+    language: en
+    library_version: reverb-3.9.2
+    experience_global_platform: orbit
+    experience_global_nav_count: 12
+    experience_global_nav_type: Public Service Default
+    app_name: programmes
+    app_type: responsive
+    ref: ''
+  filter: '||a1.api.bbc.co.uk^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:13:24 GMT
+  stack:
+    - fileName: https://www.bbc.co.uk/programmes/p0cgtwpb
+      source: >-
+        requested from https://www.bbc.co.uk/programmes/p0cgtwpb and matched
+        with easyprivacy.txt filter ||a1.api.bbc.co.uk^
+  occurrances: 2
+- url: >-
+    https://uk-script.dotmetrics.net/hit.gif?id=11831&url=https%3A%2F%2Fwww.bbc.co.uk%2Fprogrammes%2Fp0cgtwpb&dom=www.bbc.co.uk&r=1755699205162&pvs=1&ecid=a8a4a576-37c7-4b7e-94c1-5eb57da77a39&dc=293c9df3-355f-4e4d-82ef-ac40c4763aa7&c=true&tzOffset=-60&doorUrl=http%3a%2f%2fuk-script.dotmetrics.net%2fdoor.js%3fd%3dwww.bbc.co.uk%26t%3dprogrammesps&dfph=&ver=345
+  query:
+    id: 11831
+    url: https://www.bbc.co.uk/programmes/p0cgtwpb
+    dom: www.bbc.co.uk
+    r: 1755699205162
+    pvs: 1
+    ecid: a8a4a576-37c7-4b7e-94c1-5eb57da77a39
+    dc: 293c9df3-355f-4e4d-82ef-ac40c4763aa7
+    c: true
+    tzOffset: -60
+    doorUrl: http://uk-script.dotmetrics.net/door.js?d=www.bbc.co.uk&t=programmesps
+    dfph: ''
+    ver: 345
+  filter: '||dotmetrics.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:13:25 GMT
+  stack:
+    - fileName: https://www.bbc.co.uk/programmes/p0cgtwpb
+      source: >-
+        requested from https://www.bbc.co.uk/programmes/p0cgtwpb and matched
+        with easyprivacy.txt filter ||dotmetrics.net^$third-party
+  occurrances: 1
+- url: >-
+    https://rm-script.dotmetrics.net/hit.gif?id=11831&url=https%3A%2F%2Fwww.bbc.co.uk%2Fprogrammes%2Fp0cgtwpb&dom=www.bbc.co.uk&r=1755699205162&pvs=1&pvid=a8a4a576-37c7-4b7e-94c1-5eb57da77a39&c=true&tzOffset=-60
+  query:
+    id: 11831
+    url: https://www.bbc.co.uk/programmes/p0cgtwpb
+    dom: www.bbc.co.uk
+    r: 1755699205162
+    pvs: 1
+    pvid: a8a4a576-37c7-4b7e-94c1-5eb57da77a39
+    c: true
+    tzOffset: -60
+  filter: '||dotmetrics.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:13:25 GMT
+  stack:
+    - fileName: https://www.bbc.co.uk/programmes/p0cgtwpb
+      source: >-
+        requested from https://www.bbc.co.uk/programmes/p0cgtwpb and matched
+        with easyprivacy.txt filter ||dotmetrics.net^$third-party
+  occurrances: 1
+- url: https://uk-script.dotmetrics.net/Scripts/script.js?v=345
+  query:
+    v: 345
+  filter: '||dotmetrics.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:13:25 GMT
+  stack:
+    - fileName: https://www.bbc.co.uk/programmes/p0cgtwpb
+      source: >-
+        requested from https://www.bbc.co.uk/programmes/p0cgtwpb and matched
+        with easyprivacy.txt filter ||dotmetrics.net^$third-party
+  occurrances: 1
+- url: >-
+    https://uk-script.dotmetrics.net/SiteEvent.dotmetrics?r=1755699205511&v=eyJpZCI6MTE4MzEsImZsIjp0cnVlLCJkb20iOiJ3d3cuYmJjLmNvLnVrIiwibHNvIjpudWxsLCJ1cmwiOiJodHRwczovL3d3dy5iYmMuY28udWsvcHJvZ3JhbW1lcy9wMGNndHdwYiIsInJ1cmwiOiIiLCJlY2lkIjoiYThhNGE1NzYtMzdjNy00YjdlLTk0YzEtNWViNTdkYTc3YTM5IiwiZGMiOiIyOTNjOWRmMy0zNTVmLTRlNGQtODJlZi1hYzQwYzQ3NjNhYTciLCJ2ZXIiOjM0NSwiZGZwaCI6IiIsInR6T2Zmc2V0IjotNjAsIm9zcyI6dHJ1ZSwib3NlcyI6dHJ1ZX0%3D
+  query:
+    r: 1755699205511
+    v: >-
+      eyJpZCI6MTE4MzEsImZsIjp0cnVlLCJkb20iOiJ3d3cuYmJjLmNvLnVrIiwibHNvIjpudWxsLCJ1cmwiOiJodHRwczovL3d3dy5iYmMuY28udWsvcHJvZ3JhbW1lcy9wMGNndHdwYiIsInJ1cmwiOiIiLCJlY2lkIjoiYThhNGE1NzYtMzdjNy00YjdlLTk0YzEtNWViNTdkYTc3YTM5IiwiZGMiOiIyOTNjOWRmMy0zNTVmLTRlNGQtODJlZi1hYzQwYzQ3NjNhYTciLCJ2ZXIiOjM0NSwiZGZwaCI6IiIsInR6T2Zmc2V0IjotNjAsIm9zcyI6dHJ1ZSwib3NlcyI6dHJ1ZX0=
+  filter: '||dotmetrics.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:13:25 GMT
+  stack:
+    - fileName: https://www.bbc.co.uk/programmes/p0cgtwpb
+      source: >-
+        requested from https://www.bbc.co.uk/programmes/p0cgtwpb and matched
+        with easyprivacy.txt filter ||dotmetrics.net^$third-party
+  occurrances: 1
+- url: >-
+    https://r.bbci.co.uk/p/av/0/-/smpj/2.1.0/smphtml5/2.59.1.fe23f15.u/C07ED7C0-7D2F-47E1-AF0A-16877276F489/1/programmes.bbc_news.randall_ryti_on_the_healthiest_county_in_the_united_states.clip.p0cgtwpb.page/-/-/unknown/ondemand/pc/p0cgtwpq
+  query: null
+  filter: '||r.bbci.co.uk^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:13:25 GMT
+  stack:
+    - fileName: https://emp.bbc.co.uk/emp/SMPj/2.59.1/iframe.html
+      source: >-
+        requested from https://emp.bbc.co.uk/emp/SMPj/2.59.1/iframe.html and
+        matched with easyprivacy.txt filter ||r.bbci.co.uk^
+  occurrances: 1
+- url: >-
+    https://r.bbci.co.uk/ps/av/0/-/smpj/2.1.0/smphtml5/2.59.1.fe23f15.u/C07ED7C0-7D2F-47E1-AF0A-16877276F489/2/programmes.bbc_news.randall_ryti_on_the_healthiest_county_in_the_united_states.clip.p0cgtwpb.page/mf_bidi_dash_https/dash/video/ondemand/pc/p0cgtwpq/121/2072
+  query: null
+  filter: '||r.bbci.co.uk^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:13:28 GMT
+  stack:
+    - fileName: https://emp.bbc.co.uk/emp/SMPj/2.59.1/iframe.html
+      source: >-
+        requested from https://emp.bbc.co.uk/emp/SMPj/2.59.1/iframe.html and
+        matched with easyprivacy.txt filter ||r.bbci.co.uk^
+  occurrances: 1
+- url: https://uk-script.dotmetrics.net/BeaconEvent.dotmetrics
+  query: null
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:13:28 GMT
+  stack:
+    - fileName: https://www.bbc.co.uk/programmes/p0cgtwpb
+      source: >-
+        requested from https://www.bbc.co.uk/programmes/p0cgtwpb and matched
+        with easyprivacy.txt filter $ping,third-party
+  occurrances: 1

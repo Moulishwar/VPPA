@@ -1,0 +1,57 @@
+- url: https://client.rum.us-east-1.amazonaws.com/1.0.2/cwr.js
+  query: null
+  filter: '://client.rum.'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:17:10 GMT
+  stack:
+    - fileName: >-
+        https://www.cbssports.com/watch/nhl/video/brad-marchand-shayne-gostisbehere-scrap-in-game-1
+      source: >-
+        requested from
+        https://www.cbssports.com/watch/nhl/video/brad-marchand-shayne-gostisbehere-scrap-in-game-1
+        and matched with easyprivacy.txt filter ://client.rum.
+  occurrances: 1
+- url: >-
+    https://dpm.demdex.net/id?d_rtbd=json&d_ver=2&d_orgid=10D31225525FF5790A490D4D@AdobeOrg
+  query:
+    d_rtbd: json
+    d_ver: 2
+    d_orgid: 10D31225525FF5790A490D4D@AdobeOrg
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:17:11 GMT
+  stack:
+    - fileName: >-
+        https://www.cbssports.com/watch/nhl/video/brad-marchand-shayne-gostisbehere-scrap-in-game-1
+      source: >-
+        requested from
+        https://www.cbssports.com/watch/nhl/video/brad-marchand-shayne-gostisbehere-scrap-in-game-1
+        and matched with easyprivacy.txt filter ||demdex.net^
+  occurrances: 1
+- url: >-
+    https://csi.gstatic.com/csi?v=2&s=ima&dmc=8&puid=1~mek240ef&c=5069188361555&slotId=2534594180777&eee=missing-element&bi=missing-id&vast_v=4.1&vmfc=7&vhc=0&lima_p_ich=0&lima_p_icu=0
+  query:
+    v: 2
+    s: ima
+    dmc: 8
+    puid: 1~mek240ef
+    c: 5069188361555
+    slotId: 2534594180777
+    eee: missing-element
+    bi: missing-id
+    vast_v: 4.1
+    vmfc: 7
+    vhc: 0
+    lima_p_ich: 0
+    lima_p_icu: 0
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:17:13 GMT
+  stack:
+    - fileName: >-
+        https://imasdk.googleapis.com/js/core/bridge3.714.1_en.html?gdpr=1#fid=goog_1567033993
+      source: >-
+        requested from
+        https://imasdk.googleapis.com/js/core/bridge3.714.1_en.html?gdpr=1#fid=goog_1567033993
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 5

@@ -1,0 +1,1367 @@
+- name: _pctx
+  domain: cdn.cxense.com
+  path: /
+  value: '%7Bu%7DN4IgrgzgpgThIC4B2YA2qA05owMoBcBDfSREQpAeyRCwgEt8oBJAE0RXQF8g'
+  expires: 2026-09-19T15:25:40.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 27191
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: v
+        source: '    at v (https://cdn.cxense.com/cx.js:6:27191)'
+    type: Cookie.JS
+    location: https://www.telegraph.co.uk
+  expiresDays: 395
+  session: false
+  firstPartyStorage: false
+- name: gckp
+  domain: cxense.com
+  path: /
+  value: 2a8ssq05fphnf2i5h66qbfgngh
+  expires: 2026-08-20T15:25:39.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://id.cxense.com/public/user/id?json=%7B%22identities%22%3A%5B%7B%22type%22%3A%22ckp%22%2C%22id%22%3A%22mek4k13fy3xabn4n%22%7D%2C%7B%22type%22%3A%22lst%22%2C%22id%22%3A%2216qngdbz41fin380rrleo5yt3z%22%7D%2C%7B%22type%22%3A%22cst%22%2C%22id%22%3A%2216qngdbz41fin380rrleo5yt3z%22%7D%5D%7D&callback=cXJsonpCB1
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://id.cxense.com/public/user/id?json=%7B%22identities%22%3A%5B%7B%22type%22%3A%22ckp%22%2C%22id%22%3A%22mek4k13fy3xabn4n%22%7D%2C%7B%22type%22%3A%22lst%22%2C%22id%22%3A%2216qngdbz41fin380rrleo5yt3z%22%7D%2C%7B%22type%22%3A%22cst%22%2C%22id%22%3A%2216qngdbz41fin380rrleo5yt3z%22%7D%5D%7D&callback=cXJsonpCB1
+    type: Cookie.HTTP
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: demdex
+  domain: demdex.net
+  path: /
+  value: '52103184888746652390645688848957802859'
+  expires: 2026-02-16T15:25:37.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://dpm.demdex.net/id?d_visid_ver=4.5.2&d_fieldgroup=MC&d_rtbd=json&d_ver=2&d_orgid=2C7336C753C676BA0A490D4B%40AdobeOrg&d_nsid=0&ts=1755703538229
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://dpm.demdex.net/id?d_visid_ver=4.5.2&d_fieldgroup=MC&d_rtbd=json&d_ver=2&d_orgid=2C7336C753C676BA0A490D4B%40AdobeOrg&d_nsid=0&ts=1755703538229
+    type: Cookie.HTTP
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  expiresDays: 180
+  session: false
+  firstPartyStorage: false
+- name: _chartbeat4
+  domain: telegraph.co.uk
+  path: /
+  value: t=BoAgufCxRxZmCFRgvPDX3j-0CDk5Vb&E=0&x=0&c=0.07&y=2940&w=927
+  expires: 2025-08-20T15:26:43.000Z
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: com
+  path: /
+  value: mek4k1mf73k6za
+  expires: 2025-08-20T15:26:10.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: https://www.telegraph.co.uk
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: cxense.com
+  path: /
+  value: mek4k1mf73k6za
+  expires: 2025-08-20T15:26:10.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: https://www.telegraph.co.uk
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: cdn.cxense.com
+  path: /
+  value: mek4k1mf73k6za
+  expires: 2025-08-20T15:26:10.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: https://www.telegraph.co.uk
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: uk
+  path: /
+  value: mek4k11v68qjvo
+  expires: 2025-08-20T15:26:09.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: co.uk
+  path: /
+  value: mek4k11v68qjvo
+  expires: 2025-08-20T15:26:09.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: _cookie_test
+  domain: telegraph.co.uk
+  path: /
+  value: mek4k11v68qjvo
+  expires: 2025-08-20T15:26:09.000Z
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: t
+        source: '    at t (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 1754
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.l [as getTopLevelDomain]
+        source: '    at Object.l [as getTopLevelDomain] (https://cdn.cxense.com/cx.js:6:1754)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  expiresDays: 0
+  session: false
+  firstPartyStorage: false
+- name: xbc
+  value: '%7Bkpex%7DYe0qorKoOjGyCT0uIP_rao3EMO6G6NwUKlWJI94lJQ8'
+  domain: telegraph.co.uk
+  path: /
+  expires: 1790263539.796586
+  size: 56
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:25:39.796Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: __tbc
+  value: '%7Bkpex%7DOfBNB4Ff93BjNUWYns_g3VcMVpZOiyAQjlwGPOpfA0fShoMwYPxBKggiI8gzSWf0'
+  domain: telegraph.co.uk
+  path: /
+  expires: 1790263539.793383
+  size: 79
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:25:39.793Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: AMCV_2C7336C753C676BA0A490D4B%40AdobeOrg
+  value: >-
+    -432600572%7CMCIDTS%7C20321%7CMCMID%7C52083709451856422860647654536810904402%7CMCAAMLH-1756308338%7C6%7CMCAAMB-1756308338%7C6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y%7CMCOPTOUT-1755710738s%7CNONE%7CMCAID%7CNONE%7CvVersion%7C4.5.2
+  domain: telegraph.co.uk
+  path: /
+  expires: 1790263538.543551
+  size: 280
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:25:38.543Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 2627
+        lineNumber: 6
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: Object.set
+        source: '    at Object.set (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:6:2627)'
+      - columnNumber: 25493
+        lineNumber: 6
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: Re.m.cookieWrite
+        source: '    at Re.m.cookieWrite (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:6:25493)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: s_ecid
+  value: MCMID%7C52083709451856422860647654536810904402
+  domain: telegraph.co.uk
+  path: /
+  expires: 1790263538.50896
+  size: 52
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:25:38.508Z
+  expiresDays: 400
+  log:
+    stack:
+      - fileName: >-
+          https://smetrics.telegraph.co.uk/id?d_visid_ver=4.5.2&d_fieldgroup=A&mcorgid=2C7336C753C676BA0A490D4B%40AdobeOrg&mid=52083709451856422860647654536810904402&ts=1755703538484
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://smetrics.telegraph.co.uk/id?d_visid_ver=4.5.2&d_fieldgroup=A&mcorgid=2C7336C753C676BA0A490D4B%40AdobeOrg&mid=52083709451856422860647654536810904402&ts=1755703538484
+    type: Cookie.HTTP
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: cX_G
+  value: cx%3A1yuw9q4bsqk382zgz33kl3nq2d%3Ani2c1lv1vwnj
+  domain: telegraph.co.uk
+  path: /
+  expires: 1789831540
+  size: 50
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:25:40.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 52354
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.set
+        source: '    at Object.set (https://cdn.cxense.com/cx.js:6:52354)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: _cb
+  value: CUBy2rDKIyb7DgaK1w
+  domain: telegraph.co.uk
+  path: /
+  expires: 1789831539
+  size: 21
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:25:39.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: _chartbeat2
+  value: .1755703539064.1755703539064.1.DnrbBRIVJ-bjVF1YBZru69b_SdX.1
+  domain: telegraph.co.uk
+  path: /
+  expires: 1789831539
+  size: 71
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:25:39.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: _pctx
+  value: >-
+    %7Bu%7DN4IgrgzgpgThIC4B2YA2qA05owMoBcBDfSREQpAeyRCwgEt8oBJAEzIEYOAWABgA4AzPwCcAdkF9BvAKwAmfr24gAvkA
+  domain: telegraph.co.uk
+  path: /
+  expires: 1789831539
+  size: 104
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:25:39.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 61388
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: f
+        source: '    at f (https://cdn.tinypass.com/api/tinypass.min.js:1:61388)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: _pcid
+  value: '%7B%22browserId%22%3A%22mek4k13fy3xabn4n%22%7D'
+  domain: telegraph.co.uk
+  path: /
+  expires: 1789831539
+  size: 51
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:25:39.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 61388
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: f
+        source: '    at f (https://cdn.tinypass.com/api/tinypass.min.js:1:61388)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: _pcus
+  value: >-
+    eyJ1c2VyU2VnbWVudHMiOnsiQ09NUE9TRVIxWCI6eyJzZWdtZW50cyI6WyJMVHJldHVybjowZTJlNzBlODMyYzUyNDRlZmE1NGNiYjIzZWM1ODVkYzJiNDcwYmMyOm5vX3Njb3JlIiwiTFRzOjQ4MDA1OWEyNjM3MjBmNGQ2OGQwMzY2YWNkOTgxMDc1N2M5MGIzODA6bm9fc2NvcmUiLCJDU2NvcmU6OTFlMmM4Mzc2OGU1NTU2YmJjMDdlNDU4MDQ4YzNjOGUyOTdmZWI0MzoyIl19fX0%3D
+  domain: telegraph.co.uk
+  path: /
+  expires: 1789831539
+  size: 295
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:25:39.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 61388
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: f
+        source: '    at f (https://cdn.tinypass.com/api/tinypass.min.js:1:61388)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: cX_P
+  value: mek4k13fy3xabn4n
+  domain: telegraph.co.uk
+  path: /
+  expires: 1789831539
+  size: 20
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:25:39.000Z
+  expiresDays: 395
+  log:
+    stack:
+      - columnNumber: 1097
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.cxense.com/cx.js:6:1097)'
+      - columnNumber: 52354
+        lineNumber: 6
+        fileName: https://cdn.cxense.com/cx.js
+        functionName: Object.set
+        source: '    at Object.set (https://cdn.cxense.com/cx.js:6:52354)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: kndctr_2C7336C753C676BA0A490D4B_AdobeOrg_identity
+  value: >-
+    CiY3OTExODU4NzAzMzgxMzgzMTY0MjM4MDA1MTY4OTYwNzgxNDYyN1ITCOPi18CMMxABGAEqBElSTDEwAPAB4%2DLXwIwz
+  domain: telegraph.co.uk
+  path: /
+  expires: 1789831538.370864
+  size: 143
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-19T15:25:38.370Z
+  expiresDays: 395
+  log:
+    stack:
+      - fileName: >-
+          https://smetrics.telegraph.co.uk/ee/v1/identity/acquire?configId=d8335474-11d6-405d-8e97-fcbefb61ea64&requestId=a8ca39ae-1d3f-4eb4-9514-13e210ebcd37
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://smetrics.telegraph.co.uk/ee/v1/identity/acquire?configId=d8335474-11d6-405d-8e97-fcbefb61ea64&requestId=a8ca39ae-1d3f-4eb4-9514-13e210ebcd37
+    type: Cookie.HTTP
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: _sp_su
+  value: 'false'
+  domain: telegraph.co.uk
+  path: /
+  expires: 1787239538.835504
+  size: 11
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:25:38.835Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 10552
+        lineNumber: 1
+        fileName: >-
+          https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js
+        functionName: t.setCookiesAction
+        source: '    at t.setCookiesAction (https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js:1:10552)'
+      - columnNumber: 16277
+        lineNumber: 1
+        fileName: >-
+          https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js
+        functionName: t.sampleUser
+        source: '    at t.sampleUser (https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js:1:16277)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: signedLspa
+  value: undefined
+  domain: telegraph.co.uk
+  path: /
+  expires: 1787239538.82707
+  size: 19
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:25:38.827Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 10552
+        lineNumber: 1
+        fileName: >-
+          https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js
+        functionName: t.setCookiesAction
+        source: '    at t.setCookiesAction (https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js:1:10552)'
+      - columnNumber: 8193
+        lineNumber: 1
+        fileName: >-
+          https://cdn.privacy-mgmt.com/unified/4.37.1/ccpa-gpp.c6dab0a73d2eb9f1f494.bundle.js
+        source: '    at https://cdn.privacy-mgmt.com/unified/4.37.1/ccpa-gpp.c6dab0a73d2eb9f1f494.bundle.js:1:8193'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: ccpaApplies
+  value: 'false'
+  domain: telegraph.co.uk
+  path: /
+  expires: 1787239538.826918
+  size: 16
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:25:38.826Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 10552
+        lineNumber: 1
+        fileName: >-
+          https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js
+        functionName: t.setCookiesAction
+        source: '    at t.setCookiesAction (https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js:1:10552)'
+      - columnNumber: 8193
+        lineNumber: 1
+        fileName: >-
+          https://cdn.privacy-mgmt.com/unified/4.37.1/ccpa-gpp.c6dab0a73d2eb9f1f494.bundle.js
+        source: '    at https://cdn.privacy-mgmt.com/unified/4.37.1/ccpa-gpp.c6dab0a73d2eb9f1f494.bundle.js:1:8193'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: dnsDisplayed
+  value: undefined
+  domain: telegraph.co.uk
+  path: /
+  expires: 1787239538.826646
+  size: 21
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:25:38.826Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 10552
+        lineNumber: 1
+        fileName: >-
+          https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js
+        functionName: t.setCookiesAction
+        source: '    at t.setCookiesAction (https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js:1:10552)'
+      - columnNumber: 8193
+        lineNumber: 1
+        fileName: >-
+          https://cdn.privacy-mgmt.com/unified/4.37.1/ccpa-gpp.c6dab0a73d2eb9f1f494.bundle.js
+        source: '    at https://cdn.privacy-mgmt.com/unified/4.37.1/ccpa-gpp.c6dab0a73d2eb9f1f494.bundle.js:1:8193'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: s_vis_repeat
+  value: 1755703538268-New
+  domain: telegraph.co.uk
+  path: /
+  expires: 1787239538
+  size: 29
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:25:38.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 31409
+        lineNumber: 3
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: Object.source
+        source: '    at Object.source (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:3:31409)'
+      - columnNumber: 12948
+        lineNumber: 4
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: e.exports
+        source: '    at e.exports (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:4:12948)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: bm_s
+  value: >-
+    YAAQT2kXAvna4q2YAQAA+/oVyAPDERtU/Ol+NZAWsMyp8OqnMs8SfBvPEmXiDXhJoUCGIkcA2ZfBI6qpVsY3IFR1qOxP+9aJ4pfMyocn3+yA4c81LOMkrE8db7luqoN3fpNTscB8AK+G3+ZHSTJsmIwc/Eop5R6DvKfeDAyE5IUPzAMeFHYAXhaUzJX9kycItV+EtgyngIuAwTmx2tqDP2FXtC1Q3TFdmEVfSUDVb4vqFD/F5rYTyKihcU98S1BxWmFoqlmf2GZB3KHofujOwP4ZyNY3BNf9tOHrnOK8/yiNqY16QdRz/FQm9WS2q9fXqWa4wWZA8tIQw3rsdEkb5BoFdoAWAYU5ohPmYycWoxV3uT1zaejgJ/ZoGpzYDf7abXLd1rGga+iqBand4EBxq7Xry1oNf84Fu8mjlVq/bu9WNwcgq0sT1AhTLIzA0ymfMfqNX0uv1kNFCnoy36B8xv9A+4wj0ercVw3A63jzbeQ/dvy0SM9S8yBFOVV+OO1r9EoUFgdfeG1nP1arZfSmzyMvODrIKWK0r5FimA+PzjJzGi3CCONgoopKmmw=
+  domain: telegraph.co.uk
+  path: /
+  expires: 1758381940.829168
+  size: 576
+  httpOnly: true
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-20T15:25:40.829Z
+  expiresDays: 31
+  log:
+    stack:
+      - fileName: >-
+          https://www.telegraph.co.uk/X9OOw_/E/6/3KuQqkDJaA/SbuJ0wz1awa5/dVJSDWIB/N3/V2PHgHbVJFAQ
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.telegraph.co.uk/X9OOw_/E/6/3KuQqkDJaA/SbuJ0wz1awa5/dVJSDWIB/N3/V2PHgHbVJFAQ
+    type: Cookie.HTTP
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: __pat
+  value: '3600000'
+  domain: telegraph.co.uk
+  path: /
+  expires: 1758295539
+  size: 12
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:25:39.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: bm_lso
+  value: >-
+    A59414E7BC9EBE63C3F47AA3C9F2695036418FEA8B03D6E551D51704620271B8~YAAQT2kXAnnS4q2YAQAAMO8VyARYkV3xK0tOgKnfZUB/WTbdUOkDkaM/TcpN6YQ8OR9Gzle01OnXk2N0a4XPL1/LwMKmXOkxTyvdq2X0/P9CPya9LBniiJeS5M18MXE2VptmVnR3oDK9klsjpFUFfi5F+xWtGMibdRczIqLhDvfZBM4k5RxWVqCbLrxK2UrGNx4tHDB9zMo+oe+F6olPhQGUrCi6Od21W7uIvWmzonhGvhhZe9Tvb7a48m6uBvolhRQdQMXs8DWMd8cymDZsBtNOD3SQn9YfpkYrMrRMQJgParcJqKj8WoIyO3Akvaojgq+L61unPGkv997wlv/Px4NV9eoSb5qUTL4qDL3T/F6kPYmJuKatlRiJ45PGHsph3tzpHknDhxUoj348I99TUE6+1VP0wGzpqlRjaZq6jTclr9j6x/VFxjK1AuYoHJnVH2YM/iQp2N21FbF5Gvz1nhgI^1755703538420
+  domain: www.telegraph.co.uk
+  path: /
+  expires: 1758295538
+  size: 557
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T15:25:38.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 89125
+        lineNumber: 1
+        fileName: >-
+          https://www.telegraph.co.uk/X9OOw_/E/6/3KuQqkDJaA/SbuJ0wz1awa5/dVJSDWIB/N3/V2PHgHbVJFAQ?v=bf774c23-72b7-00eb-0047-72b6e9f50217
+        functionName: dMd
+        source: '    at dMd (https://www.telegraph.co.uk/X9OOw_/E/6/3KuQqkDJaA/SbuJ0wz1awa5/dVJSDWIB/N3/V2PHgHbVJFAQ?v=bf774c23-72b7-00eb-0047-72b6e9f50217:1:89125)'
+      - columnNumber: 121114
+        lineNumber: 1
+        fileName: >-
+          https://www.telegraph.co.uk/X9OOw_/E/6/3KuQqkDJaA/SbuJ0wz1awa5/dVJSDWIB/N3/V2PHgHbVJFAQ?v=bf774c23-72b7-00eb-0047-72b6e9f50217
+        functionName: RFd
+        source: '    at RFd (https://www.telegraph.co.uk/X9OOw_/E/6/3KuQqkDJaA/SbuJ0wz1awa5/dVJSDWIB/N3/V2PHgHbVJFAQ?v=bf774c23-72b7-00eb-0047-72b6e9f50217:1:121114)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: __pvi
+  value: >-
+    eyJpZCI6InYtbWVrNGsxM3Z3MW1ldW1wZCIsImRvbWFpbiI6Ii50ZWxlZ3JhcGguY28udWsiLCJ0aW1lIjoxNzU1NzAzNTM5Nzk1fQ%3D%3D
+  domain: telegraph.co.uk
+  path: /
+  expires: 1755789939
+  size: 113
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T15:25:39.000Z
+  expiresDays: 1
+  log:
+    stack:
+      - columnNumber: 34896
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: Object.t [as set]
+        source: '    at Object.t [as set] (https://cdn.tinypass.com/api/tinypass.min.js:1:34896)'
+      - columnNumber: 76758
+        lineNumber: 1
+        fileName: https://cdn.tinypass.com/api/tinypass.min.js
+        functionName: set
+        source: '    at set (https://cdn.tinypass.com/api/tinypass.min.js:1:76758)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: bm_so
+  value: >-
+    A59414E7BC9EBE63C3F47AA3C9F2695036418FEA8B03D6E551D51704620271B8~YAAQT2kXAnnS4q2YAQAAMO8VyARYkV3xK0tOgKnfZUB/WTbdUOkDkaM/TcpN6YQ8OR9Gzle01OnXk2N0a4XPL1/LwMKmXOkxTyvdq2X0/P9CPya9LBniiJeS5M18MXE2VptmVnR3oDK9klsjpFUFfi5F+xWtGMibdRczIqLhDvfZBM4k5RxWVqCbLrxK2UrGNx4tHDB9zMo+oe+F6olPhQGUrCi6Od21W7uIvWmzonhGvhhZe9Tvb7a48m6uBvolhRQdQMXs8DWMd8cymDZsBtNOD3SQn9YfpkYrMrRMQJgParcJqKj8WoIyO3Akvaojgq+L61unPGkv997wlv/Px4NV9eoSb5qUTL4qDL3T/F6kPYmJuKatlRiJ45PGHsph3tzpHknDhxUoj348I99TUE6+1VP0wGzpqlRjaZq6jTclr9j6x/VFxjK1AuYoHJnVH2YM/iQp2N21FbF5Gvz1nhgI
+  domain: telegraph.co.uk
+  path: /
+  expires: 1755789937.811234
+  size: 542
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T15:25:37.811Z
+  expiresDays: 1
+  log:
+    stack:
+      - fileName: >-
+          https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: ak_bmsc
+  value: >-
+    FC95F3C63FA76326305BF42C9F2F472C~000000000000000000000000000000~YAAQT2kXAujU4q2YAQAAzPIVyBwWJ/k1OwL+hOERpHHNqCWAlXU3YgVgFVB9nc1nzjiafEPzBPqXdz0yv6hYgPTOoMw8KbEVf+jaC2IfCHnZFztoncN1X55V0GGd8L3dnIpycpgkKItRRtnwQsgj04O39oru+X2GfeWCFVYlfjVKZ/gJYJHcEKjJqeyLHbLdafylXKx0WlIDfJ29uYTH2smYU9xe4eQp4MSLR121T1tpVt+M7BRgO2tuqku4VJ9C+Y/+vGw1wPvs5nKDemiJJJMAMXSGLHzDlEXMhCEe/24roSqTF/oSOZhZOXKDBSTL1j4S8Zw4mo1dXdfjOUP2dTQK/rL0JgnoAwc5M5JMhGQtXXnYbLK3xyZNcOHMQlvlf2T1e+4TH8X/g+36hnfyBQ==
+  domain: telegraph.co.uk
+  path: /
+  expires: 1755710738.734428
+  size: 479
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T17:25:38.734Z
+  expiresDays: 0.08
+  log:
+    stack:
+      - fileName: https://www.telegraph.co.uk/bin/telegraph/recombee-config
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.telegraph.co.uk/bin/telegraph/recombee-config
+    type: Cookie.HTTP
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: bm_ss
+  value: ab8e18ef4e
+  domain: telegraph.co.uk
+  path: /
+  expires: 1755707137.810779
+  size: 15
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T16:25:37.810Z
+  expiresDays: 0.04
+  log:
+    stack:
+      - fileName: >-
+          https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: kndctr_2C7336C753C676BA0A490D4B_AdobeOrg_cluster
+  value: irl1
+  domain: telegraph.co.uk
+  path: /
+  expires: 1755705342.353076
+  size: 52
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:55:42.353Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - fileName: >-
+          https://smetrics.telegraph.co.uk/ee/irl1/v1/interact?configId=d8335474-11d6-405d-8e97-fcbefb61ea64&requestId=db44c0cf-3091-4a82-8cfd-7e9686e67ca0
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://smetrics.telegraph.co.uk/ee/irl1/v1/interact?configId=d8335474-11d6-405d-8e97-fcbefb61ea64&requestId=db44c0cf-3091-4a82-8cfd-7e9686e67ca0
+    type: Cookie.HTTP
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: _cb_svref
+  value: external
+  domain: telegraph.co.uk
+  path: /
+  expires: 1755705339
+  size: 17
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:55:39.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 269
+        lineNumber: 37
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: H.create
+        source: '    at H.create (https://static.chartbeat.com/js/chartbeat_video.js:37:269)'
+      - columnNumber: 574
+        lineNumber: 38
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: q.create
+        source: '    at q.create (https://static.chartbeat.com/js/chartbeat_video.js:38:574)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: _topp
+  value: '1755703538270'
+  domain: www.telegraph.co.uk
+  path: /
+  expires: 1755705338
+  size: 18
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:55:38.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 9518
+        lineNumber: 22
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: Object.o [as set]
+        source: '    at Object.o [as set] (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:22:9518)'
+      - columnNumber: 13077
+        lineNumber: 22
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: e.setCookie
+        source: '    at e.setCookie (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:22:13077)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: adb_vis_num_day
+  domain: telegraph.co.uk
+  path: /
+  value: '1'
+  expires: 1970-01-01T00:00:00.000Z
+  log:
+    stack:
+      - columnNumber: 17
+        lineNumber: 14
+        source: '    at <anonymous>:14:17'
+      - columnNumber: 10065
+        lineNumber: 5
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        source: '    at https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:5:10065'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  expiresDays: -20320.64
+  session: false
+  firstPartyStorage: false
+- name: adb_vis_num_week
+  domain: telegraph.co.uk
+  path: /
+  value: '1'
+  expires: 1970-01-01T00:00:00.000Z
+  log:
+    stack:
+      - columnNumber: 17
+        lineNumber: 18
+        source: '    at <anonymous>:18:17'
+      - columnNumber: 10065
+        lineNumber: 5
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        source: '    at https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:5:10065'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  expiresDays: -20320.64
+  session: false
+  firstPartyStorage: false
+- name: adb_vis_num_session
+  domain: telegraph.co.uk
+  path: /
+  value: '1'
+  expires: 1970-01-01T00:00:00.000Z
+  log:
+    stack:
+      - columnNumber: 17
+        lineNumber: 22
+        source: '    at <anonymous>:22:17'
+      - columnNumber: 10065
+        lineNumber: 5
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        source: '    at https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:5:10065'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  expiresDays: -20320.64
+  session: false
+  firstPartyStorage: false
+- name: artTags
+  value: >-
+    foreign aid,gaza,top story,standard,world news,hamas,us content,israel-hamas
+    war
+  domain: telegraph.co.uk
+  path: /
+  expires: -1
+  size: 87
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 1539
+        lineNumber: 3
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:3:1539)'
+      - columnNumber: 16
+        lineNumber: 307
+        source: '    at <anonymous>:307:16'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: AMCVS_2C7336C753C676BA0A490D4B%40AdobeOrg
+  value: '1'
+  domain: telegraph.co.uk
+  path: /
+  expires: -1
+  size: 42
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 2627
+        lineNumber: 6
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: Object.set
+        source: '    at Object.set (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:6:2627)'
+      - columnNumber: 25493
+        lineNumber: 6
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: Re.m.cookieWrite
+        source: '    at Re.m.cookieWrite (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:6:25493)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: qm_mrk-funnel
+  value: '0'
+  domain: telegraph.co.uk
+  path: /
+  expires: -1
+  size: 14
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 764
+        lineNumber: 708
+        fileName: https://cdn.quantummetric.com/qscripts/quantum-telegraph.js
+        source: '    at https://cdn.quantummetric.com/qscripts/quantum-telegraph.js:708:764'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: propensityData
+  value: no_score+no_score++2
+  domain: telegraph.co.uk
+  path: /
+  expires: -1
+  size: 34
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 1539
+        lineNumber: 3
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:3:1539)'
+      - columnNumber: 1612
+        lineNumber: 2
+        source: '    at <anonymous>:2:1612'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  firstPartyStorage: false
+- name: test
+  domain: co.uk
+  path: /
+  value: cookie
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 2627
+        lineNumber: 6
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: Object.set
+        source: '    at Object.set (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:6:2627)'
+      - columnNumber: 3071
+        lineNumber: 6
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: q
+        source: '    at q (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:6:3071)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  session: true
+  firstPartyStorage: false
+- name: test
+  domain: telegraph.co.uk
+  path: /
+  value: cookie
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 2627
+        lineNumber: 6
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: Object.set
+        source: '    at Object.set (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:6:2627)'
+      - columnNumber: 3071
+        lineNumber: 6
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: q
+        source: '    at q (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:6:3071)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  session: true
+  firstPartyStorage: false
+- name: com.adobe.alloy.getTld
+  domain: co.uk
+  path: /
+  value: com.adobe.alloy.getTld
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 32179
+        lineNumber: 7
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: Object.o [as set]
+        source: '    at Object.o [as set] (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:7:32179)'
+      - columnNumber: 6241
+        lineNumber: 8
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: Gt
+        source: '    at Gt (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:8:6241)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  session: true
+  firstPartyStorage: false
+- name: com.adobe.alloy.getTld
+  domain: telegraph.co.uk
+  path: /
+  value: com.adobe.alloy.getTld
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 32179
+        lineNumber: 7
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: Object.o [as set]
+        source: '    at Object.o [as set] (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:7:32179)'
+      - columnNumber: 6241
+        lineNumber: 8
+        fileName: >-
+          https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js
+        functionName: Gt
+        source: '    at Gt (https://assets.adobedtm.com/71dcbb11123ce6b2e1ce4d47fd79a130aad3fc95/satelliteLib-177113f60f763788009998023cd15615fe2168a2.js:8:6241)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  session: true
+  firstPartyStorage: false
+- name: _cbt
+  domain: co.uk
+  path: /world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza
+  value: _cbt
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 211
+        lineNumber: 18
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: mb
+        source: '    at mb (https://static.chartbeat.com/js/chartbeat_video.js:18:211)'
+      - columnNumber: 128
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: jc
+        source: '    at jc (https://static.chartbeat.com/js/chartbeat_video.js:36:128)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  session: true
+  firstPartyStorage: false
+- name: _cbt
+  domain: telegraph.co.uk
+  path: /world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza
+  value: _cbt
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 211
+        lineNumber: 18
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: mb
+        source: '    at mb (https://static.chartbeat.com/js/chartbeat_video.js:18:211)'
+      - columnNumber: 128
+        lineNumber: 36
+        fileName: https://static.chartbeat.com/js/chartbeat_video.js
+        functionName: jc
+        source: '    at jc (https://static.chartbeat.com/js/chartbeat_video.js:36:128)'
+    type: Cookie.JS
+    location: >-
+      https://www.telegraph.co.uk/world-news/2025/01/23/hamas-battles-bandits-over-aid-trucks-in-gaza/
+  session: true
+  firstPartyStorage: false

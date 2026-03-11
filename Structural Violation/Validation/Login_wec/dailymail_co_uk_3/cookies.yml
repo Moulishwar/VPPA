@@ -1,0 +1,577 @@
+- name: _ga_C9F47K6NW6
+  domain: co.uk
+  path: /
+  value: deleted
+  expires: 2027-08-20T14:20:33.000Z
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 273
+        lineNumber: 474
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-C9F47K6NW6&l=molFeDataLayer
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-C9F47K6NW6&l=molFeDataLayer:474:273)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/video/sport/video-3494411/Video-Wayne-Rooney-debuts-Match-Day-presenter-Mark-Chapman.html
+  expiresDays: 730
+  session: false
+  firstPartyStorage: false
+- name: _ga
+  domain: co.uk
+  path: /
+  value: GA1.1.1444073707.1755699634
+  expires: 2027-08-20T14:20:33.000Z
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 273
+        lineNumber: 474
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-C9F47K6NW6&l=molFeDataLayer
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-C9F47K6NW6&l=molFeDataLayer:474:273)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/video/sport/video-3494411/Video-Wayne-Rooney-debuts-Match-Day-presenter-Mark-Chapman.html
+  expiresDays: 730
+  session: false
+  firstPartyStorage: false
+- name: ak_bmsc
+  domain: anm.co.uk
+  path: /
+  value: >-
+    F79320EA780A31F60694E1AFAC3B9898~000000000000000000000000000000~YAAQroR7XPa60qyYAQAAxFraxxyrQ076CFYd+KWyTnUkkcBdwaX3pUAuOGINBIo02wNl5ZJaYzntrKtFOXRuSxwQx+bYcfXbhvay7CBLcPTp/JyjCLv2C9HELxAJfvHaiNjJTGKgFUQXvPgfzBNirJ+ggN026bQGaMF5tI3hpOq6w9nZHacd0QYNbV24SKB4xUDPumINYxLCd9OFimWZLWX2wqtwofBkRDV/QTqaoXQ2QQ5BiLE62171Tk1y/4+Q5cUAJctuFVx4Ph1uGBPQVSM8EkkS3US8QXH46qUPeQk69/chjSImp9Iudm5di/rWsb1mj2+sUQmCAjbmsMlNT+Wvx+Hvz12n2nHZqo+9NfIMzVC/+WiILxhqJOS1TZXJ3t0R9Qf1cwi6Uw==
+  expires: 2025-08-20T16:20:32.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://hulkprod.anm.co.uk/api/web-push-notification/v1/organisation/mol/pull-campaign
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://hulkprod.anm.co.uk/api/web-push-notification/v1/organisation/mol/pull-campaign
+    type: Cookie.HTTP
+    location: >-
+      https://www.dailymail.co.uk/video/sport/video-3494411/Video-Wayne-Rooney-debuts-Match-Day-presenter-Mark-Chapman.html
+  expiresDays: 0.08
+  session: false
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.1444073707.1755699634
+  domain: dailymail.co.uk
+  path: /
+  expires: 1790259633.660086
+  size: 30
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:20:33.660Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 273
+        lineNumber: 474
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-C9F47K6NW6&l=molFeDataLayer
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-C9F47K6NW6&l=molFeDataLayer:474:273)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/video/sport/video-3494411/Video-Wayne-Rooney-debuts-Match-Day-presenter-Mark-Chapman.html
+  firstPartyStorage: false
+- name: _ga_C9F47K6NW6
+  value: GS2.1.s1755699633$o1$g0$t1755699633$j60$l0$h1318349637
+  domain: dailymail.co.uk
+  path: /
+  expires: 1790259633.65803
+  size: 68
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:20:33.658Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 273
+        lineNumber: 474
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-C9F47K6NW6&l=molFeDataLayer
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-C9F47K6NW6&l=molFeDataLayer:474:273)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/video/sport/video-3494411/Video-Wayne-Rooney-debuts-Match-Day-presenter-Mark-Chapman.html
+  firstPartyStorage: false
+- name: dm_clientsegment
+  value: c
+  domain: www.dailymail.co.uk
+  path: /
+  expires: 1790259632.117387
+  size: 17
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T14:20:32.117Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 125284
+        lineNumber: 2
+        fileName: >-
+          https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js
+        functionName: o.i [as set]
+        source: '    at o.i [as set] (https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js:2:125284)'
+      - columnNumber: 203733
+        lineNumber: 2
+        fileName: >-
+          https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js
+        functionName: Object.setItem
+        source: '    at Object.setItem (https://www.dailymail.co.uk/static/mol-fe/static/mol-fe-sync-bundle/15.2.0/desktop.js:2:203733)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/video/sport/video-3494411/Video-Wayne-Rooney-debuts-Match-Day-presenter-Mark-Chapman.html
+  firstPartyStorage: false
+- name: _vwo_uuid_v2
+  value: DCD47CF3C3A0C8E07B529B256EAE2B287|0c009e8fa79606dd42b377ad6d31ffa3
+  domain: dailymail.co.uk
+  path: /
+  expires: 1787322032
+  size: 78
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-21T14:20:32.000Z
+  expiresDays: 366
+  log:
+    stack:
+      - columnNumber: 225
+        lineNumber: 3
+        functionName: f
+        source: '    at f (<anonymous>:3:225)'
+      - columnNumber: 962
+        lineNumber: 3
+        source: '    at <anonymous>:3:962'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/video/sport/video-3494411/Video-Wayne-Rooney-debuts-Match-Day-presenter-Mark-Chapman.html
+  firstPartyStorage: false
+- name: _vwo_uuid
+  value: DCD47CF3C3A0C8E07B529B256EAE2B287
+  domain: dailymail.co.uk
+  path: /
+  expires: 1787256585
+  size: 42
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T20:09:45.000Z
+  expiresDays: 365.24
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 32348
+        lineNumber: 2
+        functionName: Object._create
+        source: '    at Object._create (<anonymous>:2:32348)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/video/sport/video-3494411/Video-Wayne-Rooney-debuts-Match-Day-presenter-Mark-Chapman.html
+  firstPartyStorage: false
+- name: _vis_opt_s
+  value: 1%7C
+  domain: dailymail.co.uk
+  path: /
+  expires: 1764339633
+  size: 14
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-28T14:20:33.000Z
+  expiresDays: 100
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 25200
+        lineNumber: 2
+        functionName: re
+        source: '    at re (<anonymous>:2:25200)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/video/sport/video-3494411/Video-Wayne-Rooney-debuts-Match-Day-presenter-Mark-Chapman.html
+  firstPartyStorage: false
+- name: _vwo_ds
+  value: 3%3Aa_1%2Ct_1%3A0%241755699631%3A39.54112041%3A%3A%3A8_1%3A1
+  domain: dailymail.co.uk
+  path: /
+  expires: 1763475633
+  size: 67
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-11-18T14:20:33.000Z
+  expiresDays: 90
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 32348
+        lineNumber: 2
+        functionName: Object._create
+        source: '    at Object._create (<anonymous>:2:32348)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/video/sport/video-3494411/Video-Wayne-Rooney-debuts-Match-Day-presenter-Mark-Chapman.html
+  firstPartyStorage: false
+- name: bm_s
+  value: >-
+    YAAQXGkXAgnA87SYAQAAXGDaxwMqymD/QM0zra2xUVRUW89re8N2itO0JpyvWUYSyfN7XsWafGE7aR65lNZcSsSpAamu1ZMEt5m91zuo5UiGhCR/P9oHuWpE+rkojLDezxY2Uaopch+cSFynohD4mq/oxep5r70dzuGTvAzo5vp/lYLkMo977LFZjE+bAAJrlNBmcVYdkEzUbMq+L4mx5JnlPuGVHsURiAtSUIqPZ6Im/z5En9j3eRy27jPUNEHyeV9bzOHlv75/f6uuVd2xwkSDA5KKjUOHEAFRsmPwi2QCdrPIcDEdZ9UbNEHtesxlHZD/+JSKT2Hvgiu8wTT60RcziLeaAbzg0cyKCMeVMFbYziKn4KNcmbLC1RS0KFEbLurbHYXoZwGJh8HirdFvVMy5NpW0M41uJeBzqn5IZk2xoUXRQXY3cvSfducvWkQewjxJmq9VAfw36lAW2reAxFllqq5e/U8JUtHmIokwvOT5wPsLr7Fkpp52VGRcOJGW4HiGMLMk8unEbHgVGXV4As3g4GvVHPoCmFqnt55/Mjp4MNHOa17NF05d8Pw=
+  domain: dailymail.co.uk
+  path: /
+  expires: 1758378034.656689
+  size: 576
+  httpOnly: true
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-20T14:20:34.656Z
+  expiresDays: 31
+  log:
+    stack:
+      - fileName: >-
+          https://www.dailymail.co.uk/FGO7UJiB4JrzCLZWJf6aWQpO/rzYiwfENw7/NTI3W3ReUgE/YGs7W/2sHbB5FAQ
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.dailymail.co.uk/FGO7UJiB4JrzCLZWJf6aWQpO/rzYiwfENw7/NTI3W3ReUgE/YGs7W/2sHbB5FAQ
+    type: Cookie.HTTP
+    location: >-
+      https://www.dailymail.co.uk/video/sport/video-3494411/Video-Wayne-Rooney-debuts-Match-Day-presenter-Mark-Chapman.html
+  firstPartyStorage: false
+- name: bm_lso
+  value: >-
+    0F78AC9862E741E6D3FDDA38006155C3811047CA1CAEE38CBC0F77B44D8EB91F~YAAQXGkXAo2387SYAQAAilPaxwTXXBHs2Eb7AXkjB31vcv2kQSMHABlJfU9FbOEbCG7WWB6I5Y2qhJvL7Iro2pqQigKXe4epnyZ8R+SgSY5LzfYDnP5CW2L4Ov7ehccPNp4NeCygFZ8RTFtZBr7SXMagLnQNSX+1mSE1SYrI6yUzis0fOjUzUuY6Y9aX9hCHAOvKFrEfJ3rPI3ZdPEzP7l5/qaiyoIEvB6l563ckzLf7sU61zenpFF7hRsAxyCkWRDIrn3yl+Il1jbP2pANBO3rnXcSZDa7nKfjIhiKi5KmvkM5mWjFoKjKJXXem5lJiOoSBB15EOlAMfdOJCzsTySGEe+KV3foe3tMhkjtKgKJ8mOxRWNyQTzZ8wJuWSuoPL+fltytDjyv6h3j1gPJfGv9YpamzyI9ddLyakMXOXRyGqk8G7lSV2R0a1nDSloies2pXyMH8yMUksZV+qRfjMhB9^1755699632676
+  domain: www.dailymail.co.uk
+  path: /
+  expires: 1758291632
+  size: 557
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-09-19T14:20:32.000Z
+  expiresDays: 30
+  log:
+    stack:
+      - columnNumber: 44611
+        lineNumber: 1
+        fileName: >-
+          https://www.dailymail.co.uk/FGO7UJiB4JrzCLZWJf6aWQpO/rzYiwfENw7/NTI3W3ReUgE/YGs7W/2sHbB5FAQ?v=0f049172-6dfa-cfec-8115-33f8134a0217
+        functionName: NI
+        source: '    at NI (https://www.dailymail.co.uk/FGO7UJiB4JrzCLZWJf6aWQpO/rzYiwfENw7/NTI3W3ReUgE/YGs7W/2sHbB5FAQ?v=0f049172-6dfa-cfec-8115-33f8134a0217:1:44611)'
+      - columnNumber: 75595
+        lineNumber: 1
+        fileName: >-
+          https://www.dailymail.co.uk/FGO7UJiB4JrzCLZWJf6aWQpO/rzYiwfENw7/NTI3W3ReUgE/YGs7W/2sHbB5FAQ?v=0f049172-6dfa-cfec-8115-33f8134a0217
+        functionName: mf2
+        source: '    at mf2 (https://www.dailymail.co.uk/FGO7UJiB4JrzCLZWJf6aWQpO/rzYiwfENw7/NTI3W3ReUgE/YGs7W/2sHbB5FAQ?v=0f049172-6dfa-cfec-8115-33f8134a0217:1:75595)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/video/sport/video-3494411/Video-Wayne-Rooney-debuts-Match-Day-presenter-Mark-Chapman.html
+  firstPartyStorage: false
+- name: RT
+  value: >-
+    "z=1&dm=dailymail.co.uk&si=690cfe11-01b1-472f-9c90-9d7b14d664dc&ss=mek2895f&sl=1&tt=254&bcn=%2F%2F02179914.akstat.io%2F&ld=288"
+  domain: dailymail.co.uk
+  path: /
+  expires: 1756304433
+  size: 129
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T14:20:33.000Z
+  expiresDays: 7
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 7314
+        lineNumber: 10
+        fileName: https://s.go-mpulse.net/boomerang/RQAJ2-Q4TGF-HEKJL-TAEAK-5V3VD
+        functionName: Object.setCookie
+        source: '    at Object.setCookie (https://s.go-mpulse.net/boomerang/RQAJ2-Q4TGF-HEKJL-TAEAK-5V3VD:10:7314)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/video/sport/video-3494411/Video-Wayne-Rooney-debuts-Match-Day-presenter-Mark-Chapman.html
+  firstPartyStorage: false
+- name: bm_so
+  value: >-
+    0F78AC9862E741E6D3FDDA38006155C3811047CA1CAEE38CBC0F77B44D8EB91F~YAAQXGkXAo2387SYAQAAilPaxwTXXBHs2Eb7AXkjB31vcv2kQSMHABlJfU9FbOEbCG7WWB6I5Y2qhJvL7Iro2pqQigKXe4epnyZ8R+SgSY5LzfYDnP5CW2L4Ov7ehccPNp4NeCygFZ8RTFtZBr7SXMagLnQNSX+1mSE1SYrI6yUzis0fOjUzUuY6Y9aX9hCHAOvKFrEfJ3rPI3ZdPEzP7l5/qaiyoIEvB6l563ckzLf7sU61zenpFF7hRsAxyCkWRDIrn3yl+Il1jbP2pANBO3rnXcSZDa7nKfjIhiKi5KmvkM5mWjFoKjKJXXem5lJiOoSBB15EOlAMfdOJCzsTySGEe+KV3foe3tMhkjtKgKJ8mOxRWNyQTzZ8wJuWSuoPL+fltytDjyv6h3j1gPJfGv9YpamzyI9ddLyakMXOXRyGqk8G7lSV2R0a1nDSloies2pXyMH8yMUksZV+qRfjMhB9
+  domain: dailymail.co.uk
+  path: /
+  expires: 1755786031.375924
+  size: 542
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-21T14:20:31.375Z
+  expiresDays: 1
+  log:
+    stack:
+      - fileName: >-
+          https://www.dailymail.co.uk/video/sport/video-3494411/Video-Wayne-Rooney-debuts-Match-Day-presenter-Mark-Chapman.html
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.dailymail.co.uk/video/sport/video-3494411/Video-Wayne-Rooney-debuts-Match-Day-presenter-Mark-Chapman.html
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: bm_sv
+  value: >-
+    72CE473F0D09431B86F5430FFDE4092F~YAAQXGkXAje887SYAQAA6lnaxxyaQKNxsUdd9t7DyfOL1isoljeNePZ3oNHRJ3OvbyV9zadxDpYtG6XFHkKZj7WAogqKCX5tCEI8C4+IzegrgLUEQ1vf+0P99yp2jrxru5GmHW2ta7jjd56aBzCr5ZPWzdFbjPI+epj5VPRVZgoloPy7nlInOXqHf/QvjDeFpoKT+jc7jX108+of3mbmxLqJPhd0zXeH5GqnD0UmK7rgkbqZfmREeB7XIlZmDj1Gepe6qVc=~1
+  domain: dailymail.co.uk
+  path: /
+  expires: 1755706833.007624
+  size: 304
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T16:20:33.007Z
+  expiresDays: 0.08
+  log:
+    stack:
+      - fileName: >-
+          https://www.dailymail.co.uk/api/player/1581810589614489901/video-sources.json?geo=GB
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.dailymail.co.uk/api/player/1581810589614489901/video-sources.json?geo=GB
+    type: Cookie.HTTP
+    location: >-
+      https://www.dailymail.co.uk/video/sport/video-3494411/Video-Wayne-Rooney-debuts-Match-Day-presenter-Mark-Chapman.html
+  firstPartyStorage: false
+- name: ak_bmsc
+  value: >-
+    B046ECC64620DBC47305652F730350B0~000000000000000000000000000000~YAAQXGkXAou387SYAQAAilPaxxzJqDq8raHGw7VZQwP3WICDfDF4ZRP7LGApczmWj/hq49hDTBdZ3ArmEoUIgIioA0nVzPXRMBymL1dFBLY44v7kgg+9C8jCzah1wr8edQewFzsfIo2QK1tXDAoZZkQLJJTHdv0rvX1g3wyWY8nuftVTNF8g4PQv1uc6S1DPPaleRsv63/fECh2jD5KucclV04V5hKbur44sqCTOueIAShiF0FzOVVqnVIlhlMEYXi3Muuh0sahsgqGmJvrNUY7Cy+u3EC369kBCxORvksUXKeO2o9Geeet7Z0aZRpzaLFud7CYcTU+vMGkOixI+TNpc8fu5VmEdrsPwzk0nksxjuhGl2PrmpnhPD1cCo6z6/p/mnOFLgzoPKgSqt3ACnw==
+  domain: dailymail.co.uk
+  path: /
+  expires: 1755706831.375846
+  size: 479
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T16:20:31.375Z
+  expiresDays: 0.08
+  log:
+    stack:
+      - fileName: https://crta.dailymail.co.uk/
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://crta.dailymail.co.uk/
+    type: Cookie.HTTP
+    location: >-
+      https://www.dailymail.co.uk/video/sport/video-3494411/Video-Wayne-Rooney-debuts-Match-Day-presenter-Mark-Chapman.html
+  firstPartyStorage: false
+- name: bm_ss
+  value: ab8e18ef4e
+  domain: dailymail.co.uk
+  path: /
+  expires: 1755703231.375824
+  size: 15
+  httpOnly: true
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:20:31.375Z
+  expiresDays: 0.04
+  log:
+    stack:
+      - fileName: >-
+          https://www.dailymail.co.uk/video/sport/video-3494411/Video-Wayne-Rooney-debuts-Match-Day-presenter-Mark-Chapman.html
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.dailymail.co.uk/video/sport/video-3494411/Video-Wayne-Rooney-debuts-Match-Day-presenter-Mark-Chapman.html
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: AKA_A2
+  value: A
+  domain: dailymail.co.uk
+  path: /
+  expires: 1755703231.375443
+  size: 7
+  httpOnly: true
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:20:31.375Z
+  expiresDays: 0.04
+  log:
+    stack:
+      - fileName: >-
+          https://www.dailymail.co.uk/video/sport/video-3494411/Video-Wayne-Rooney-debuts-Match-Day-presenter-Mark-Chapman.html
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.dailymail.co.uk/video/sport/video-3494411/Video-Wayne-Rooney-debuts-Match-Day-presenter-Mark-Chapman.html
+    type: Cookie.HTTP
+    location: about:blank
+  firstPartyStorage: false
+- name: _vwo_sn
+  value: 0%3A1%3Ar2.visualwebsiteoptimizer.com%3A1%3A1%3Areferrer%3D
+  domain: dailymail.co.uk
+  path: /
+  expires: 1755701435
+  size: 66
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T14:50:35.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 32348
+        lineNumber: 2
+        functionName: Object._create
+        source: '    at Object._create (<anonymous>:2:32348)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/video/sport/video-3494411/Video-Wayne-Rooney-debuts-Match-Day-presenter-Mark-Chapman.html
+  firstPartyStorage: false
+- name: gab
+  value: 0ea38b6becbcb4c8254954774474f11c
+  domain: www.dailymail.co.uk
+  path: /
+  expires: -1
+  size: 35
+  httpOnly: false
+  secure: true
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - fileName: https://www.dailymail.co.uk/manifest.json
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://www.dailymail.co.uk/manifest.json
+    type: Cookie.HTTP
+    location: >-
+      https://www.dailymail.co.uk/video/sport/video-3494411/Video-Wayne-Rooney-debuts-Match-Day-presenter-Mark-Chapman.html
+  firstPartyStorage: false
+- name: _vis_opt_test_cookie
+  value: '1'
+  domain: dailymail.co.uk
+  path: /
+  expires: -1
+  size: 21
+  httpOnly: false
+  secure: false
+  session: true
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  log:
+    stack:
+      - columnNumber: 24663
+        lineNumber: 2
+        functionName: HTMLDocument.cookie
+        source: '    at HTMLDocument.cookie (<anonymous>:2:24663)'
+      - columnNumber: 25200
+        lineNumber: 2
+        functionName: re
+        source: '    at re (<anonymous>:2:25200)'
+    type: Cookie.JS
+    location: >-
+      https://www.dailymail.co.uk/video/sport/video-3494411/Video-Wayne-Rooney-debuts-Match-Day-presenter-Mark-Chapman.html
+  firstPartyStorage: false

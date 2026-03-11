@@ -1,0 +1,903 @@
+- url: https://a02342.theargus.co.uk/unified/wrapperMessagingWithoutDetection.js
+  query: null
+  filter: '://a02342.'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:41 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter ://a02342.
+  occurrances: 1
+- url: >-
+    https://www.theargus.co.uk/resources/responsive-static/vendor/adobe/VisitorAPI.js?cb=NCuPnGLG
+  query:
+    cb: NCuPnGLG
+  filter: /VisitorAPI.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:41 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter /VisitorAPI.js
+  occurrances: 1
+- url: >-
+    https://a02342.theargus.co.uk/unified/4.37.1/gdpr-tcf.b521910849dfd2aa2880.bundle.js
+  query: null
+  filter: '://a02342.'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:42 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter ://a02342.
+  occurrances: 1
+- url: >-
+    https://a02342.theargus.co.uk/mms/v2/get_site_data?hasCsp=true&href=https%3A%2F%2Fwww.theargus.co.uk%2Fvideo%2F232492%2F&account_id=52
+  query:
+    hasCsp: true
+    href: https://www.theargus.co.uk/video/232492/
+    account_id: 52
+  filter: '://a02342.'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:42 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter ://a02342.
+  occurrances: 1
+- url: >-
+    https://a02342.theargus.co.uk/wrapper/v2/meta-data?hasCsp=true&accountId=52&env=prod&metadata=%7B%22gdpr%22%3A%7B%7D%7D&propertyId=332&scriptVersion=4.37.1&scriptType=unified
+  query:
+    hasCsp: true
+    accountId: 52
+    env: prod
+    metadata:
+      gdpr: {}
+    propertyId: 332
+    scriptVersion: 4.37.1
+    scriptType: unified
+  filter: '://a02342.'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:42 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter ://a02342.
+  occurrances: 1
+- url: >-
+    https://a02342.theargus.co.uk/wrapper/v2/messages?hasCsp=true&env=prod&body=%7B%22accountId%22%3A52%2C%22campaignEnv%22%3A%22prod%22%2C%22campaigns%22%3A%7B%22gdpr%22%3A%7B%22consentStatus%22%3A%7B%7D%2C%22targetingParams%22%3A%7B%22subscribed%22%3Afalse%2C%22privacy%22%3Afalse%7D%7D%7D%2C%22clientMMSOrigin%22%3A%22https%3A%2F%2Fa02342.theargus.co.uk%22%2C%22hasCSP%22%3Atrue%2C%22includeData%22%3A%7B%22localState%22%3A%7B%22type%22%3A%22string%22%7D%2C%22actions%22%3A%7B%22type%22%3A%22RecordString%22%7D%2C%22cookies%22%3A%7B%22type%22%3A%22RecordString%22%7D%7D%2C%22propertyHref%22%3A%22https%3A%2F%2Fwww.theargus.co.uk%2Fvideo%2F232492%2F%22%7D&localState=null&metadata=%7B%22gdpr%22%3A%7B%22applies%22%3Atrue%7D%7D&nonKeyedLocalState=null&ch=478093072493375290f929&scriptVersion=4.37.1&scriptType=unified
+  query:
+    hasCsp: true
+    env: prod
+    body:
+      accountId: 52
+      campaignEnv: prod
+      campaigns:
+        gdpr:
+          consentStatus: {}
+          targetingParams:
+            subscribed: false
+            privacy: false
+      clientMMSOrigin: https://a02342.theargus.co.uk
+      hasCSP: true
+      includeData:
+        localState:
+          type: string
+        actions:
+          type: RecordString
+        cookies:
+          type: RecordString
+      propertyHref: https://www.theargus.co.uk/video/232492/
+    localState: null
+    metadata:
+      gdpr:
+        applies: true
+    nonKeyedLocalState: null
+    ch: 478093072493375290f929
+    scriptVersion: 4.37.1
+    scriptType: unified
+  filter: '://a02342.'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:42 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter ://a02342.
+  occurrances: 1
+- url: >-
+    https://dpm.demdex.net/id?d_visid_ver=3.3.0&d_fieldgroup=MC&d_rtbd=json&d_ver=2&d_orgid=F0695E09512D2BCD0A490D4D%40AdobeOrg&d_nsid=0&ts=1755703602721
+  query:
+    d_visid_ver: 3.3.0
+    d_fieldgroup: MC
+    d_rtbd: json
+    d_ver: 2
+    d_orgid: F0695E09512D2BCD0A490D4D@AdobeOrg
+    d_nsid: 0
+    ts: 1755703602721
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:42 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter ||demdex.net^
+  occurrances: 1
+- url: >-
+    https://a02342.theargus.co.uk/index.html?hasCsp=true&message_id=1348145&consentUUID=null&consent_origin=https%3A%2F%2Fa02342.theargus.co.uk%2Fconsent%2Ftcfv2&preload_message=true&version=v1
+  query:
+    hasCsp: true
+    message_id: 1348145
+    consentUUID: null
+    consent_origin: https://a02342.theargus.co.uk/consent/tcfv2
+    preload_message: true
+    version: v1
+  filter: '://a02342.'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:42 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ://a02342.
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/extensions/EP31dbb9c60e404ba1aa6e746d49be6f29/AppMeasurement.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:42 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/extensions/EP31dbb9c60e404ba1aa6e746d49be6f29/AppMeasurement_Module_ActivityMap.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:42 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://applets.ebxcdn.com/ebx.js
+  query: null
+  filter: '||applets.ebxcdn.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:42 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter ||applets.ebxcdn.com^
+  occurrances: 1
+- url: https://btloader.com/tag?o=5688297061875712&upapi=true
+  query:
+    o: 5688297061875712
+    upapi: true
+  filter: '||btloader.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:42 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter ||btloader.com^
+  occurrances: 1
+- url: https://cdn.parsely.com/keys/theargus.co.uk/p.js
+  query: null
+  filter: '||parsely.com/keys/$script,third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:42 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter ||parsely.com/keys/$script,third-party
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/499440d21de9/54b957ecfb7e/0469b0eefdba/RCf3f6e121756149558cdc0dc3710557fd-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:42 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: >-
+    https://assets.adobedtm.com/499440d21de9/54b957ecfb7e/0469b0eefdba/RC2f293f723ed74d1cab1ae093825aefd0-source.min.js
+  query: null
+  filter: '||adobedtm.com^$third-party,domain=~adobe.com|~costco.com'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:42 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter
+        ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
+  occurrances: 1
+- url: https://a02342.theargus.co.uk/Notice.b88d6.css
+  query: null
+  filter: '://a02342.'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:42 GMT
+  stack:
+    - fileName: >-
+        https://a02342.theargus.co.uk/index.html?hasCsp=true&message_id=1348145&consentUUID=null&consent_origin=https%3A%2F%2Fa02342.theargus.co.uk%2Fconsent%2Ftcfv2&preload_message=true&version=v1
+      source: >-
+        requested from
+        https://a02342.theargus.co.uk/index.html?hasCsp=true&message_id=1348145&consentUUID=null&consent_origin=https%3A%2F%2Fa02342.theargus.co.uk%2Fconsent%2Ftcfv2&preload_message=true&version=v1
+        and matched with easyprivacy.txt filter ://a02342.
+  occurrances: 1
+- url: https://a02342.theargus.co.uk/polyfills.01516.js
+  query: null
+  filter: '://a02342.'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:42 GMT
+  stack:
+    - fileName: >-
+        https://a02342.theargus.co.uk/index.html?hasCsp=true&message_id=1348145&consentUUID=null&consent_origin=https%3A%2F%2Fa02342.theargus.co.uk%2Fconsent%2Ftcfv2&preload_message=true&version=v1
+      source: >-
+        requested from
+        https://a02342.theargus.co.uk/index.html?hasCsp=true&message_id=1348145&consentUUID=null&consent_origin=https%3A%2F%2Fa02342.theargus.co.uk%2Fconsent%2Ftcfv2&preload_message=true&version=v1
+        and matched with easyprivacy.txt filter ://a02342.
+  occurrances: 1
+- url: https://a02342.theargus.co.uk/Notice.80599.js
+  query: null
+  filter: '://a02342.'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:42 GMT
+  stack:
+    - fileName: >-
+        https://a02342.theargus.co.uk/index.html?hasCsp=true&message_id=1348145&consentUUID=null&consent_origin=https%3A%2F%2Fa02342.theargus.co.uk%2Fconsent%2Ftcfv2&preload_message=true&version=v1
+      source: >-
+        requested from
+        https://a02342.theargus.co.uk/index.html?hasCsp=true&message_id=1348145&consentUUID=null&consent_origin=https%3A%2F%2Fa02342.theargus.co.uk%2Fconsent%2Ftcfv2&preload_message=true&version=v1
+        and matched with easyprivacy.txt filter ://a02342.
+  occurrances: 1
+- url: >-
+    https://newsquestdigital.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.theargus.co.uk
+  query:
+    d_nsid: 0
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:43 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||demdex.net^
+  occurrances: 1
+- url: >-
+    https://cm.everesttech.net/cm/dd?d_uuid=16965992592125000984462530757634895036
+  query:
+    d_uuid: 1.6965992592125e+37
+  filter: '||everesttech.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:43 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter ||everesttech.net^
+  occurrances: 1
+- url: >-
+    https://newsquestdigitalmedia.d2.sc.omtrdc.net/b/ss/newsquestgroupprod/1/JS-2.10.0/s54348469473753?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2016%3A26%3A43%203%20-60&mid=22096072260546287713805412000763688349&aamlh=6&ce=UTF-8&ns=newsquestdigitalmedia&cdp=3&pageName=%28www%29%20%2Fvideo%2F232492%2F&g=https%3A%2F%2Fwww.theargus.co.uk%2Fvideo%2F232492%2F&cc=GBP&server=dmh-martini-web13&events=event50%2Cevent2&aamb=6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y&h1=newsquest%2CSussex%2Cwww.theargus.co.uk%2Cvideo%2C232492&v2=%28www%29%20%2Fvideo%2F232492%2F&c3=Video%20news%20from%20the%20The%20Argus&v3=Video%20news%20from%20the%20The%20Argus&c5=VideoModule&v5=VideoModule&c6=video&v6=video&c7=video%2F232492&v7=video%2F232492&c8=video%2F232492&v8=video%2F232492&c9=video%2F232492&v9=video%2F232492&c10=New&v10=New&c16=www.theargus.co.uk&v16=www.theargus.co.uk&c17=Sussex&v17=Sussex&c18=Martini&v18=Martini&c19=1&v19=1&c22=First%20Visit&v22=First%20Visit&c23=1&v23=1&c24=New&v24=New&v27=51730b85f95c8c3f55f9&c39=0&v39=0&c53=standard&c57=Disabled&v61=20%2F08%2F2025&v62=20%2F08%2F2025&v66=Ad-Full&v67=no%2Cnone%2Cyes&v68=no%2Cno%2Cno%2Cno%2Cno%2Cno%2Cno%2Cno%2Cno%2Cno&v74=newsquestgroupprod&v82=no&v93=%3A%3A&v95=yes&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=F0695E09512D2BCD0A490D4D%40AdobeOrg&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 16:26:43 3 -60
+    mid: 2.2096072260546287e+37
+    aamlh: 6
+    ce: UTF-8
+    ns: newsquestdigitalmedia
+    cdp: 3
+    pageName: (www) /video/232492/
+    g: https://www.theargus.co.uk/video/232492/
+    cc: GBP
+    server: dmh-martini-web13
+    events: event50,event2
+    aamb: 6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y
+    h1: newsquest,Sussex,www.theargus.co.uk,video,232492
+    v2: (www) /video/232492/
+    c3: Video news from the The Argus
+    v3: Video news from the The Argus
+    c5: VideoModule
+    v5: VideoModule
+    c6: video
+    v6: video
+    c7: video/232492
+    v7: video/232492
+    c8: video/232492
+    v8: video/232492
+    c9: video/232492
+    v9: video/232492
+    c10: New
+    v10: New
+    c16: www.theargus.co.uk
+    v16: www.theargus.co.uk
+    c17: Sussex
+    v17: Sussex
+    c18: Martini
+    v18: Martini
+    c19: 1
+    v19: 1
+    c22: First Visit
+    v22: First Visit
+    c23: 1
+    v23: 1
+    c24: New
+    v24: New
+    v27: 51730b85f95c8c3f55f9
+    c39: 0
+    v39: 0
+    c53: standard
+    c57: Disabled
+    v61: 20/08/2025
+    v62: 20/08/2025
+    v66: Ad-Full
+    v67: no,none,yes
+    v68: no,no,no,no,no,no,no,no,no,no
+    v74: newsquestgroupprod
+    v82: 'no'
+    v93: '::'
+    v95: 'yes'
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: F0695E09512D2BCD0A490D4D@AdobeOrg
+    AQE: 1
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:43 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://a02342.theargus.co.uk/consent/tcfv2/vendor-list/categories?siteId=332
+  query:
+    siteId: 332
+  filter: '://a02342.'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:43 GMT
+  stack:
+    - fileName: >-
+        https://a02342.theargus.co.uk/index.html?hasCsp=true&message_id=1348145&consentUUID=null&consent_origin=https%3A%2F%2Fa02342.theargus.co.uk%2Fconsent%2Ftcfv2&preload_message=true&version=v1
+      source: >-
+        requested from
+        https://a02342.theargus.co.uk/index.html?hasCsp=true&message_id=1348145&consentUUID=null&consent_origin=https%3A%2F%2Fa02342.theargus.co.uk%2Fconsent%2Ftcfv2&preload_message=true&version=v1
+        and matched with easyprivacy.txt filter ://a02342.
+  occurrances: 2
+- url: https://rum-static.pingdom.net/pa-54b64c6cabe53dc7020aa13a.js
+  query: null
+  filter: '||pingdom.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:43 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter ||pingdom.net^$third-party
+  occurrances: 1
+- url: https://sb.scorecardresearch.com/cs/6887807/beacon.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:43 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://applets.ebxcdn.com/applets/www.theargus.co.uk/scripts.js
+  query: null
+  filter: '||applets.ebxcdn.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:43 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter ||applets.ebxcdn.com^
+  occurrances: 1
+- url: https://cdn.cxense.com/cx.cce.js
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:43 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: https://dpm.demdex.net/ibs:dpid=411&dpuuid=aKXpMgAAAIkuXwN-
+  query: null
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:43 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter ||demdex.net^
+  occurrances: 1
+- url: >-
+    https://newsquestdigitalmedia.d2.sc.omtrdc.net/b/ss/newsquestgroupprod/1/JS-2.10.0-LEWM/s55369050272591?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2016%3A26%3A43%203%20-60&mid=22096072260546287713805412000763688349&aamlh=6&ce=UTF-8&ns=newsquestdigitalmedia&cdp=3&pageName=%28www%29%20%2Fvideo%2F232492%2F&g=https%3A%2F%2Fwww.theargus.co.uk%2Fvideo%2F232492%2F&cc=GBP&events=event76&v2=%28www%29%20%2Fvideo%2F232492%2F&v3=Video%20news%20from%20the%20The%20Argus&v5=VideoModule&v6=video&v16=www.theargus.co.uk&v19=1&v67=no%2Cnone%2Cyes&pe=lnk_o&pev2=Ad%20Block&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=F0695E09512D2BCD0A490D4D%40AdobeOrg&lrt=225&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 16:26:43 3 -60
+    mid: 2.2096072260546287e+37
+    aamlh: 6
+    ce: UTF-8
+    ns: newsquestdigitalmedia
+    cdp: 3
+    pageName: (www) /video/232492/
+    g: https://www.theargus.co.uk/video/232492/
+    cc: GBP
+    events: event76
+    v2: (www) /video/232492/
+    v3: Video news from the The Argus
+    v5: VideoModule
+    v6: video
+    v16: www.theargus.co.uk
+    v19: 1
+    v67: no,none,yes
+    pe: lnk_o
+    pev2: Ad Block
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: F0695E09512D2BCD0A490D4D@AdobeOrg
+    lrt: 225
+    AQE: 1
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:43 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://dpm.demdex.net/demconf.jpg?et:ibs%7cdata:dpid=411&dpuuid=aKXpMgAAAIkuXwN-
+  query:
+    et:ibs%7cdata:dpid: 411
+    dpuuid: aKXpMgAAAIkuXwN-
+  filter: '||demdex.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:43 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter ||demdex.net^
+  occurrances: 1
+- url: https://sb.scorecardresearch.com/internal-cs/default/beacon.js
+  query: null
+  filter: '||scorecardresearch.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:43 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter ||scorecardresearch.com^$third-party
+  occurrances: 1
+- url: https://ad-delivery.net/px.gif?ch=2&e=0.7242942939947167
+  query:
+    ch: 2
+    e: 0.7242942939947167
+  filter: /px.gif?
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:43 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter /px.gif?
+  occurrances: 8
+- url: >-
+    https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&e=0.976697912014624
+  query:
+    ad: 300x250
+    ad_box_: 1
+    adnet: 1
+    showad: 1
+    size: 250x250
+    e: 0.976697912014624
+  filter: .doubleclick.net/$image
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:43 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter .doubleclick.net/$image
+  occurrances: 3
+- url: https://cdn.cxense.com/cx.js
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:43 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter ||cxense.com^
+  occurrances: 2
+- url: >-
+    https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek4leg8jf8g1q77&sid=2479554242773705828&loc=https%3A%2F%2Fwww.theargus.co.uk%2Fvideo%2F232492%2F&new=1&arf=0&ltm=1755703603766&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek4leura9wksiu0&ckp=mek4leg825zzjkcn&glb=&cp_userState=anon
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:43 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||cxense.com^
+  occurrances: 1
+- url: https://p1cluster.cxense.com/p1.js
+  query: null
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:44 GMT
+  stack:
+    - fileName: >-
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek4leg8jf8g1q77&sid=2479554242773705828&loc=https%3A%2F%2Fwww.theargus.co.uk%2Fvideo%2F232492%2F&new=1&arf=0&ltm=1755703603766&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek4leura9wksiu0&ckp=mek4leg825zzjkcn&glb=&cp_userState=anon
+      source: >-
+        requested from
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek4leg8jf8g1q77&sid=2479554242773705828&loc=https%3A%2F%2Fwww.theargus.co.uk%2Fvideo%2F232492%2F&new=1&arf=0&ltm=1755703603766&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek4leura9wksiu0&ckp=mek4leg825zzjkcn&glb=&cp_userState=anon
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: >-
+    https://comcluster.cxense.com/Repo/rep.gif?ver=3.1.6&typ=pgv&rnd=mek4leg8jf8g1q77&sid=2479554242773705828&loc=https%3A%2F%2Fwww.theargus.co.uk%2Fvideo%2F232492%2F&new=1&arf=0&ltm=1755703603766&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek4leura9wksiu0&ckp=mek4leg825zzjkcn&glb=&cp_userState=anon&cst=2id7e0rhy8ivp3aweyxtouo522
+  query:
+    ver: 3.1.6
+    typ: pgv
+    rnd: mek4leg8jf8g1q77
+    sid: 2479554242773705700
+    loc: https://www.theargus.co.uk/video/232492/
+    new: 1
+    arf: 0
+    ltm: 1755703603766
+    ref: ''
+    tzo: -60
+    wsz: 1680x927
+    res: 800x600
+    dpr: 1
+    col: 24
+    bln: en-GB
+    chs: UTF-8
+    cks: mek4leura9wksiu0
+    ckp: mek4leg825zzjkcn
+    glb: ''
+    cp_userState: anon
+    cst: 2id7e0rhy8ivp3aweyxtouo522
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:44 GMT
+  stack:
+    - fileName: >-
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek4leg8jf8g1q77&sid=2479554242773705828&loc=https%3A%2F%2Fwww.theargus.co.uk%2Fvideo%2F232492%2F&new=1&arf=0&ltm=1755703603766&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek4leura9wksiu0&ckp=mek4leg825zzjkcn&glb=&cp_userState=anon
+      source: >-
+        requested from
+        https://cdn.cxense.com/sp1.html#ver=3.1.6&typ=pgv&rnd=mek4leg8jf8g1q77&sid=2479554242773705828&loc=https%3A%2F%2Fwww.theargus.co.uk%2Fvideo%2F232492%2F&new=1&arf=0&ltm=1755703603766&ref=&tzo=-60&wsz=1680x927&res=800x600&dpr=1&col=24&bln=en-GB&chs=UTF-8&cks=mek4leura9wksiu0&ckp=mek4leg825zzjkcn&glb=&cp_userState=anon
+        and matched with easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: >-
+    https://id.cxense.com/public/user/id?json=%7B%22identities%22%3A%5B%7B%22type%22%3A%22ckp%22%2C%22id%22%3A%22mek4leg825zzjkcn%22%7D%2C%7B%22type%22%3A%22lst%22%2C%22id%22%3A%222id7e0rhy8ivp3aweyxtouo522%22%7D%2C%7B%22type%22%3A%22cst%22%2C%22id%22%3A%222id7e0rhy8ivp3aweyxtouo522%22%7D%5D%7D&callback=cXJsonpCB1
+  query:
+    json:
+      identities:
+        - type: ckp
+          id: mek4leg825zzjkcn
+        - type: lst
+          id: 2id7e0rhy8ivp3aweyxtouo522
+        - type: cst
+          id: 2id7e0rhy8ivp3aweyxtouo522
+    callback: cXJsonpCB1
+  filter: '||cxense.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:44 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter ||cxense.com^
+  occurrances: 1
+- url: >-
+    https://newsquestdigitalmedia.d2.sc.omtrdc.net/b/ss/newsquestgroupprod/1/JS-2.10.0-LEWM/s51417828743123?AQB=1&ndh=1&pf=1&t=20%2F7%2F2025%2016%3A26%3A44%203%20-60&mid=22096072260546287713805412000763688349&aamlh=6&ce=UTF-8&ns=newsquestdigitalmedia&cdp=3&pageName=%28www%29%20%2Fvideo%2F232492%2F&g=https%3A%2F%2Fwww.theargus.co.uk%2Fvideo%2F232492%2F&cc=GBP&events=event29&v2=%28www%29%20%2Fvideo%2F232492%2F&v5=VideoModule&v6=video&v10=New&v16=www.theargus.co.uk&v17=Sussex&v18=Martini&v19=1&pe=lnk_o&pev2=Breaking%20news%20alert%20banner%20displayed&s=800x600&c=24&j=1.6&v=N&k=Y&bw=1680&bh=927&mcorgid=F0695E09512D2BCD0A490D4D%40AdobeOrg&lrt=90&AQE=1
+  query:
+    AQB: 1
+    ndh: 1
+    pf: 1
+    t: 20/7/2025 16:26:44 3 -60
+    mid: 2.2096072260546287e+37
+    aamlh: 6
+    ce: UTF-8
+    ns: newsquestdigitalmedia
+    cdp: 3
+    pageName: (www) /video/232492/
+    g: https://www.theargus.co.uk/video/232492/
+    cc: GBP
+    events: event29
+    v2: (www) /video/232492/
+    v5: VideoModule
+    v6: video
+    v10: New
+    v16: www.theargus.co.uk
+    v17: Sussex
+    v18: Martini
+    v19: 1
+    pe: lnk_o
+    pev2: Breaking news alert banner displayed
+    s: 800x600
+    c: 24
+    j: 1.6
+    v: 'N'
+    k: 'Y'
+    bw: 1680
+    bh: 927
+    mcorgid: F0695E09512D2BCD0A490D4D@AdobeOrg
+    lrt: 90
+    AQE: 1
+  filter: '||omtrdc.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:44 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter ||omtrdc.net^
+  occurrances: 1
+- url: >-
+    https://rum-collector-2.pingdom.net/img/beacon.gif?id=54b64c6cabe53dc7020aa13a&sAW=800&sAH=600&bIW=1680&bIH=927&pD=24&dPR=1&or=portrait-primary&nT=0&rC=0&nS=0&cS=60&cE=195&dLE=60&dLS=15&fS=1&hS=78&rE=-1&rS=-1&reS=195&resS=1545&resE=1616&uEE=-1&uES=-1&dL=1551&dI=2493&dCLES=2493&dCLEE=2508&dC=4039&lES=4039&lEE=4045&s=nt&title=Video%20news%20from%20the%20The%20Argus&path=https%3A%2F%2Fwww.theargus.co.uk%2Fvideo%2F232492%2F&ref=&sId=idb6zaga&sST=1755703604&sIS=1&rV=0&v=1.4.1
+  query:
+    id: 54b64c6cabe53dc7020aa13a
+    sAW: 800
+    sAH: 600
+    bIW: 1680
+    bIH: 927
+    pD: 24
+    dPR: 1
+    or: portrait-primary
+    nT: 0
+    rC: 0
+    nS: 0
+    cS: 60
+    cE: 195
+    dLE: 60
+    dLS: 15
+    fS: 1
+    hS: 78
+    rE: -1
+    rS: -1
+    reS: 195
+    resS: 1545
+    resE: 1616
+    uEE: -1
+    uES: -1
+    dL: 1551
+    dI: 2493
+    dCLES: 2493
+    dCLEE: 2508
+    dC: 4039
+    lES: 4039
+    lEE: 4045
+    s: nt
+    title: Video news from the The Argus
+    path: https://www.theargus.co.uk/video/232492/
+    ref: ''
+    sId: idb6zaga
+    sST: 1755703604
+    sIS: 1
+    rV: 0
+    v: 1.4.1
+  filter: '||pingdom.net^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:44 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter ||pingdom.net^$third-party
+  occurrances: 1
+- url: https://rumcdn.geoedge.be/papi.js
+  query: null
+  filter: '||geoedge.be^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:44 GMT
+  stack:
+    - fileName: about:blank
+      source: >-
+        requested from about:blank and matched with easyprivacy.txt filter
+        ||geoedge.be^
+  occurrances: 1
+- url: >-
+    https://btloader.com/trustedIframe.html?o=5688297061875712&tid=eMK1I9PI-Wh5BemaD-98c816f110&upapi=true
+  query:
+    o: 5688297061875712
+    tid: eMK1I9PI-Wh5BemaD-98c816f110
+    upapi: true
+  filter: '||btloader.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:44 GMT
+  stack:
+    - fileName: ''
+      source: >-
+        requested from undefined source and matched with easyprivacy.txt filter
+        ||btloader.com^
+  occurrances: 1
+- url: https://api.btloader.com/country?o=5688297061875712
+  query:
+    o: 5688297061875712
+  filter: '||btloader.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:44 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter ||btloader.com^
+  occurrances: 1
+- url: >-
+    https://api.btloader.com/pv?nlf=false&tid=eMK1I9PI-Wh5BemaD-98c816f110&sid=J0gXh8V2G-G55vx8z6-98c816f110&cv=2.1.141&upapi=true
+  query:
+    nlf: false
+    tid: eMK1I9PI-Wh5BemaD-98c816f110
+    sid: J0gXh8V2G-G55vx8z6-98c816f110
+    cv: 2.1.141
+    upapi: true
+  filter: '||btloader.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:44 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter ||btloader.com^
+  occurrances: 1
+- url: >-
+    https://id.crwdcntrl.net/id?gdpr_applies=true&gdpr_consent=CQWcqAAQWcqAAAGABCENB3FgAAAAAEPgAAwIAAASpgZwAKAAuACgAKgAXAA4AB4AEAAKoAaABqAD8AIoATAAqgBdADEAGgAOYAhABFACOAFGAMoAaIA5wB3AD9AIBAQcBCACIgEWAI4ASkAxQBtADtgH_ATEAmQBSACwgFqALYAXIAuYBdAC8wGLAMkAaaA5YCRoEqQEAgAEBSASAEAMoAdwUAMACoAIoAcwBFAJiAXQGAAgLoEAAQF0DgAIDlh4AcAFQAPwAigBzAEUAREBdBAACA5YhADAAoADUAdxEAEACoBMRIAEAmIByxKACAyQoACAIOARwpABAH6VACgAKABUAEUAOYC6C0AIAGoA7gAA.YAAAAAAAAAAA
+  query:
+    gdpr_applies: true
+    gdpr_consent: >-
+      CQWcqAAQWcqAAAGABCENB3FgAAAAAEPgAAwIAAASpgZwAKAAuACgAKgAXAA4AB4AEAAKoAaABqAD8AIoATAAqgBdADEAGgAOYAhABFACOAFGAMoAaIA5wB3AD9AIBAQcBCACIgEWAI4ASkAxQBtADtgH_ATEAmQBSACwgFqALYAXIAuYBdAC8wGLAMkAaaA5YCRoEqQEAgAEBSASAEAMoAdwUAMACoAIoAcwBFAJiAXQGAAgLoEAAQF0DgAIDlh4AcAFQAPwAigBzAEUAREBdBAACA5YhADAAoADUAdxEAEACoBMRIAEAmIByxKACAyQoACAIOARwpABAH6VACgAKABUAEUAOYC6C0AIAGoA7gAA.YAAAAAAAAAAA
+  filter: '||crwdcntrl.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:44 GMT
+  stack:
+    - fileName: about:blank
+      source: >-
+        requested from about:blank and matched with easyprivacy.txt filter
+        ||crwdcntrl.net^
+  occurrances: 1
+- url: https://match.adsrvr.org/track/rid?ttd_pid=343asog&fmt=json
+  query:
+    ttd_pid: 343asog
+    fmt: json
+  filter: '||adsrvr.org^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:44 GMT
+  stack:
+    - fileName: about:blank
+      source: >-
+        requested from about:blank and matched with easyprivacy.txt filter
+        ||adsrvr.org^$third-party
+  occurrances: 1
+- url: https://rumcdn.geoedge.be/b6b82e90-3c8d-44ff-81fa-91353dea4a6e/grumi.js
+  query: null
+  filter: '||geoedge.be^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:44 GMT
+  stack:
+    - fileName: about:blank
+      source: >-
+        requested from about:blank and matched with easyprivacy.txt filter
+        ||geoedge.be^
+  occurrances: 1
+- url: https://secure.cdn.fastclick.net/js/pubcid/latest/pubcid.min.js
+  query: null
+  filter: /pubcid.min.js
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:44 GMT
+  stack:
+    - fileName: about:blank
+      source: >-
+        requested from about:blank and matched with easyprivacy.txt filter
+        /pubcid.min.js
+  occurrances: 1
+- url: https://tags.crwdcntrl.net/lt/c/16576/sync.min.js
+  query: null
+  filter: '||crwdcntrl.net^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:44 GMT
+  stack:
+    - fileName: about:blank
+      source: >-
+        requested from about:blank and matched with easyprivacy.txt filter
+        ||crwdcntrl.net^
+  occurrances: 1
+- url: https://cdn.id5-sync.com/api/1.0/id5-api.js
+  query: null
+  filter: '||id5-sync.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:44 GMT
+  stack:
+    - fileName: about:blank
+      source: >-
+        requested from about:blank and matched with easyprivacy.txt filter
+        ||id5-sync.com^
+  occurrances: 1
+- url: https://e.channelexco.com/events
+  query: null
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:45 GMT
+  stack:
+    - fileName: https://www.theargus.co.uk/video/232492/
+      source: >-
+        requested from https://www.theargus.co.uk/video/232492/ and matched with
+        easyprivacy.txt filter $ping,third-party
+  occurrances: 1
+- url: >-
+    https://csi.gstatic.com/csi?v=2&s=ima&dmc=8&puid=1~mek4lfyq&c=4334035682472&slotId=2167017841236&eee=missing-element&bi=missing-id&vast_v=4.0&lima_p_ich=0&lima_p_icu=0
+  query:
+    v: 2
+    s: ima
+    dmc: 8
+    puid: 1~mek4lfyq
+    c: 4334035682472
+    slotId: 2167017841236
+    eee: missing-element
+    bi: missing-id
+    vast_v: 4
+    lima_p_ich: 0
+    lima_p_icu: 0
+  filter: $ping,third-party
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 15:26:45 GMT
+  stack:
+    - fileName: >-
+        https://imasdk.googleapis.com/js/core/bridge3.714.1_en.html?gdpr=1#fid=goog_2025496595
+      source: >-
+        requested from
+        https://imasdk.googleapis.com/js/core/bridge3.714.1_en.html?gdpr=1#fid=goog_2025496595
+        and matched with easyprivacy.txt filter $ping,third-party
+  occurrances: 6

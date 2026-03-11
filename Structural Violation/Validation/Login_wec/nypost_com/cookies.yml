@@ -1,0 +1,709 @@
+- name: muc_ads
+  domain: t.co
+  path: /
+  value: 4afa31d9-7c49-4905-a505-e3437538b990
+  expires: 2027-08-20T15:12:57.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://t.co/1/i/adsct?bci=4&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=3&event=%7B%7D&event_id=e71fa5e3-34cf-4622-bf26-e795c01f9a5a&integration=gtm&p_id=Twitter&p_user_id=0&pl_id=89359c15-59fa-41f6-a6c8-3722d51ac7ec&tw_document_href=https%3A%2F%2Fnypost.com%2F2025%2F08%2F12%2Flifestyle%2Famerican-airlines-viral-vaper-doubles-down-on-instagram%2F&tw_iframe_status=0&txn_id=p7svg&type=javascript&version=2.3.33
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://t.co/1/i/adsct?bci=4&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=3&event=%7B%7D&event_id=e71fa5e3-34cf-4622-bf26-e795c01f9a5a&integration=gtm&p_id=Twitter&p_user_id=0&pl_id=89359c15-59fa-41f6-a6c8-3722d51ac7ec&tw_document_href=https%3A%2F%2Fnypost.com%2F2025%2F08%2F12%2Flifestyle%2Famerican-airlines-viral-vaper-doubles-down-on-instagram%2F&tw_iframe_status=0&txn_id=p7svg&type=javascript&version=2.3.33
+    type: Cookie.HTTP
+    location: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+  expiresDays: 730
+  session: false
+  firstPartyStorage: false
+- name: guest_id_marketing
+  domain: twitter.com
+  path: /
+  value: v1%3A175570277726576790
+  expires: 2027-08-20T15:12:57.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://analytics.twitter.com/1/i/adsct?bci=4&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=3&event=%7B%7D&event_id=e71fa5e3-34cf-4622-bf26-e795c01f9a5a&integration=gtm&p_id=Twitter&p_user_id=0&pl_id=89359c15-59fa-41f6-a6c8-3722d51ac7ec&tw_document_href=https%3A%2F%2Fnypost.com%2F2025%2F08%2F12%2Flifestyle%2Famerican-airlines-viral-vaper-doubles-down-on-instagram%2F&tw_iframe_status=0&txn_id=p7svg&type=javascript&version=2.3.33
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://analytics.twitter.com/1/i/adsct?bci=4&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=3&event=%7B%7D&event_id=e71fa5e3-34cf-4622-bf26-e795c01f9a5a&integration=gtm&p_id=Twitter&p_user_id=0&pl_id=89359c15-59fa-41f6-a6c8-3722d51ac7ec&tw_document_href=https%3A%2F%2Fnypost.com%2F2025%2F08%2F12%2Flifestyle%2Famerican-airlines-viral-vaper-doubles-down-on-instagram%2F&tw_iframe_status=0&txn_id=p7svg&type=javascript&version=2.3.33
+    type: Cookie.HTTP
+    location: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+  expiresDays: 730
+  session: false
+  firstPartyStorage: false
+- name: guest_id_ads
+  domain: twitter.com
+  path: /
+  value: v1%3A175570277726576790
+  expires: 2027-08-20T15:12:57.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://analytics.twitter.com/1/i/adsct?bci=4&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=3&event=%7B%7D&event_id=e71fa5e3-34cf-4622-bf26-e795c01f9a5a&integration=gtm&p_id=Twitter&p_user_id=0&pl_id=89359c15-59fa-41f6-a6c8-3722d51ac7ec&tw_document_href=https%3A%2F%2Fnypost.com%2F2025%2F08%2F12%2Flifestyle%2Famerican-airlines-viral-vaper-doubles-down-on-instagram%2F&tw_iframe_status=0&txn_id=p7svg&type=javascript&version=2.3.33
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://analytics.twitter.com/1/i/adsct?bci=4&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=3&event=%7B%7D&event_id=e71fa5e3-34cf-4622-bf26-e795c01f9a5a&integration=gtm&p_id=Twitter&p_user_id=0&pl_id=89359c15-59fa-41f6-a6c8-3722d51ac7ec&tw_document_href=https%3A%2F%2Fnypost.com%2F2025%2F08%2F12%2Flifestyle%2Famerican-airlines-viral-vaper-doubles-down-on-instagram%2F&tw_iframe_status=0&txn_id=p7svg&type=javascript&version=2.3.33
+    type: Cookie.HTTP
+    location: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+  expiresDays: 730
+  session: false
+  firstPartyStorage: false
+- name: personalization_id
+  domain: twitter.com
+  path: /
+  value: '"v1_dMNnfREwIBMxJf6MW/QE7A=="'
+  expires: 2027-08-20T15:12:57.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://analytics.twitter.com/1/i/adsct?bci=4&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=3&event=%7B%7D&event_id=e71fa5e3-34cf-4622-bf26-e795c01f9a5a&integration=gtm&p_id=Twitter&p_user_id=0&pl_id=89359c15-59fa-41f6-a6c8-3722d51ac7ec&tw_document_href=https%3A%2F%2Fnypost.com%2F2025%2F08%2F12%2Flifestyle%2Famerican-airlines-viral-vaper-doubles-down-on-instagram%2F&tw_iframe_status=0&txn_id=p7svg&type=javascript&version=2.3.33
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://analytics.twitter.com/1/i/adsct?bci=4&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=3&event=%7B%7D&event_id=e71fa5e3-34cf-4622-bf26-e795c01f9a5a&integration=gtm&p_id=Twitter&p_user_id=0&pl_id=89359c15-59fa-41f6-a6c8-3722d51ac7ec&tw_document_href=https%3A%2F%2Fnypost.com%2F2025%2F08%2F12%2Flifestyle%2Famerican-airlines-viral-vaper-doubles-down-on-instagram%2F&tw_iframe_status=0&txn_id=p7svg&type=javascript&version=2.3.33
+    type: Cookie.HTTP
+    location: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+  expiresDays: 730
+  session: false
+  firstPartyStorage: false
+- name: guest_id
+  domain: twitter.com
+  path: /
+  value: v1%3A175570277726576790
+  expires: 2027-08-20T15:12:57.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://analytics.twitter.com/1/i/adsct?bci=4&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=3&event=%7B%7D&event_id=e71fa5e3-34cf-4622-bf26-e795c01f9a5a&integration=gtm&p_id=Twitter&p_user_id=0&pl_id=89359c15-59fa-41f6-a6c8-3722d51ac7ec&tw_document_href=https%3A%2F%2Fnypost.com%2F2025%2F08%2F12%2Flifestyle%2Famerican-airlines-viral-vaper-doubles-down-on-instagram%2F&tw_iframe_status=0&txn_id=p7svg&type=javascript&version=2.3.33
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://analytics.twitter.com/1/i/adsct?bci=4&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=3&event=%7B%7D&event_id=e71fa5e3-34cf-4622-bf26-e795c01f9a5a&integration=gtm&p_id=Twitter&p_user_id=0&pl_id=89359c15-59fa-41f6-a6c8-3722d51ac7ec&tw_document_href=https%3A%2F%2Fnypost.com%2F2025%2F08%2F12%2Flifestyle%2Famerican-airlines-viral-vaper-doubles-down-on-instagram%2F&tw_iframe_status=0&txn_id=p7svg&type=javascript&version=2.3.33
+    type: Cookie.HTTP
+    location: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+  expiresDays: 730
+  session: false
+  firstPartyStorage: false
+- name: device_uuid
+  domain: spot.im
+  path: /
+  value: 7efa2817-2427-4fed-81a2-e1bae78818f6
+  expires: 2026-08-20T15:12:57.000Z
+  log:
+    stack:
+      - fileName: https://api-2-0.spot.im/v1.0.0/authenticate
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://api-2-0.spot.im/v1.0.0/authenticate
+    type: Cookie.HTTP
+    location: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+  expiresDays: 365
+  session: false
+  firstPartyStorage: false
+- name: access_token
+  domain: spot.im
+  path: /
+  value: >-
+    eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6IiIsInZlcmlmaWVkIjpmYWxzZSwidXNlcl9pZCI6InVfTzBpZFJsRzZWTU1xIiwiZGlzcGxheV9uYW1lIjoiT3JhbmdlSGFtbWVyIiwidXNlcl9uYW1lIjoiT3JhbmdlSGFtbWVyIiwicmVnaXN0ZXJlZCI6ZmFsc2UsImltYWdlX2lkIjoiI09yYW5nZS1IYW1tZXIiLCJyb2xlcyI6W10sInNzb19kYXRhIjpudWxsLCJwcm92aWRlcnMiOm51bGwsInJlcHV0YXRpb24iOnt9LCJsb2NhdGlvbiI6IiIsImlzX21vZGVyYXRpb25fdmlld2VyIjpmYWxzZSwic3BvdF9pZCI6InNwX1N4OFl1a3dFIiwibGFzdF9jaGVjayI6MTc1NTcwMjc3OCwidmVyc2lvbiI6MiwieC1zcG90aW0tdG9rZW4iOiIwMTI1MDgyMERUTlE1NC5hMjA2ZGI1MjM5ZTZhNWFlZWQ0N2ZmZWViOTBjMGQ3YmE5MTBkOTRjN2ViYTUxZjcyNjRkNWYyZTc2ZTRmMDYzIiwicGVybWlzc2lvbnMiOm51bGwsInNwb3RpbS1kZXZpY2UtdjIiOiJkX3puMjU0M3JPV1pQVnpxVVM5aVZtIiwibmV0d29yayI6eyJuZXR3b3JrX2lkIjoibmV0X255cG9zdCIsIm5ldHdvcmtfbmFtZSI6Ik5ZUG9zdCIsIm5ldHdvcmtfaW1hZ2VfaWQiOiJOWVBvc3QiLCJuZXR3b3JrX2NvbG9yIjoiI0NDMzMzMyJ9LCJzcG90X25hbWUiOiIiLCJkb21haW4iOiIiLCJyb2xlc19udW1iZXIiOjAsInRlbXBfdXNlciI6ZmFsc2UsImV4cCI6MTc4NDEyNDc3OCwic3ViIjoidV9PMGlkUmxHNlZNTXEifQ.ivBIN4BjuEphE8W01ztkTyF37LtF09rGoeXe5udH9qA
+  expires: 2026-07-15T14:12:58.000Z
+  log:
+    stack:
+      - fileName: https://api-2-0.spot.im/v1.0.0/authenticate
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://api-2-0.spot.im/v1.0.0/authenticate
+    type: Cookie.HTTP
+    location: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+  expiresDays: 328.96
+  session: false
+  firstPartyStorage: false
+- name: __cf_bm
+  domain: t.co
+  path: /
+  value: >-
+    EOT17y7Id_yBFF4rnWSjcPjiQKuz8lmC4Jk_sSgUxcY-1755702777-1.0.1.1-W9lZkfLj6QOk3EP9bNsXD6A0A7J84PYmr3x3vyLO6aRNfUN3IRjfV1rQUNVS8M_EHCbORRHHeyqGlMVdfX0IkTNyc5wKZia47.un1tNtBGk
+  expires: 2025-08-20T15:42:57.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://t.co/1/i/adsct?bci=4&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=3&event=%7B%7D&event_id=e71fa5e3-34cf-4622-bf26-e795c01f9a5a&integration=gtm&p_id=Twitter&p_user_id=0&pl_id=89359c15-59fa-41f6-a6c8-3722d51ac7ec&tw_document_href=https%3A%2F%2Fnypost.com%2F2025%2F08%2F12%2Flifestyle%2Famerican-airlines-viral-vaper-doubles-down-on-instagram%2F&tw_iframe_status=0&txn_id=p7svg&type=javascript&version=2.3.33
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://t.co/1/i/adsct?bci=4&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=3&event=%7B%7D&event_id=e71fa5e3-34cf-4622-bf26-e795c01f9a5a&integration=gtm&p_id=Twitter&p_user_id=0&pl_id=89359c15-59fa-41f6-a6c8-3722d51ac7ec&tw_document_href=https%3A%2F%2Fnypost.com%2F2025%2F08%2F12%2Flifestyle%2Famerican-airlines-viral-vaper-doubles-down-on-instagram%2F&tw_iframe_status=0&txn_id=p7svg&type=javascript&version=2.3.33
+    type: Cookie.HTTP
+    location: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+  expiresDays: 0.02
+  session: false
+  firstPartyStorage: false
+- name: __cf_bm
+  domain: twitter.com
+  path: /
+  value: >-
+    rIoE.nh8FOXFTcYkzxz7SD7VTf.b5tJN4TowenVjBBE-1755702777-1.0.1.1-.N6sbV8FbUkWJeE_EyxhSEEO.GnRnp_EdHq3JMW3zaXRbmluW7oIIoiI9nQO_GLg4OcJEg8fknq6lnzEYhg9x.xzRADimI42F_u9RZss17g
+  expires: 2025-08-20T15:42:57.000Z
+  log:
+    stack:
+      - fileName: >-
+          https://analytics.twitter.com/1/i/adsct?bci=4&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=3&event=%7B%7D&event_id=e71fa5e3-34cf-4622-bf26-e795c01f9a5a&integration=gtm&p_id=Twitter&p_user_id=0&pl_id=89359c15-59fa-41f6-a6c8-3722d51ac7ec&tw_document_href=https%3A%2F%2Fnypost.com%2F2025%2F08%2F12%2Flifestyle%2Famerican-airlines-viral-vaper-doubles-down-on-instagram%2F&tw_iframe_status=0&txn_id=p7svg&type=javascript&version=2.3.33
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://analytics.twitter.com/1/i/adsct?bci=4&dv=Europe%2FLondon%26en-GB%26Google%20Inc.%26Win32%26255%26800%26600%2620%2624%26800%26600%2610%26na&eci=3&event=%7B%7D&event_id=e71fa5e3-34cf-4622-bf26-e795c01f9a5a&integration=gtm&p_id=Twitter&p_user_id=0&pl_id=89359c15-59fa-41f6-a6c8-3722d51ac7ec&tw_document_href=https%3A%2F%2Fnypost.com%2F2025%2F08%2F12%2Flifestyle%2Famerican-airlines-viral-vaper-doubles-down-on-instagram%2F&tw_iframe_status=0&txn_id=p7svg&type=javascript&version=2.3.33
+    type: Cookie.HTTP
+    location: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+  expiresDays: 0.02
+  session: false
+  firstPartyStorage: false
+- name: _ga_0DZ7LHF5PZ
+  value: GS2.1.s1755702777$o1$g0$t1755702782$j55$l0$h0
+  domain: nypost.com
+  path: /
+  expires: 1790262782.728001
+  size: 59
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:13:02.728Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 481
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-0DZ7LHF5PZ&cx=c&gtm=45He58i1v71221804za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-0DZ7LHF5PZ&cx=c&gtm=45He58i1v71221804za200:481:273)'
+      - columnNumber: 239
+        lineNumber: 483
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-0DZ7LHF5PZ&cx=c&gtm=45He58i1v71221804za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-0DZ7LHF5PZ&cx=c&gtm=45He58i1v71221804za200:483:239)'
+    type: Cookie.JS
+    location: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+  firstPartyStorage: false
+- name: _ga
+  value: GA1.1.657739205.1755702778
+  domain: nypost.com
+  path: /
+  expires: 1790262777.65329
+  size: 29
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:12:57.653Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 273
+        lineNumber: 481
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-0DZ7LHF5PZ&cx=c&gtm=45He58i1v71221804za200
+        functionName: us
+        source: '    at us (https://www.googletagmanager.com/gtag/js?id=G-0DZ7LHF5PZ&cx=c&gtm=45He58i1v71221804za200:481:273)'
+      - columnNumber: 239
+        lineNumber: 483
+        fileName: >-
+          https://www.googletagmanager.com/gtag/js?id=G-0DZ7LHF5PZ&cx=c&gtm=45He58i1v71221804za200
+        functionName: vs
+        source: '    at vs (https://www.googletagmanager.com/gtag/js?id=G-0DZ7LHF5PZ&cx=c&gtm=45He58i1v71221804za200:483:239)'
+    type: Cookie.JS
+    location: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+  firstPartyStorage: false
+- name: blaize_session
+  value: 52cf17ab-92d5-484f-806f-eeac53b85af1
+  domain: nypost.com
+  path: /
+  expires: 1790262776.675917
+  size: 50
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-09-24T15:12:56.675Z
+  expiresDays: 400
+  log:
+    stack:
+      - columnNumber: 538183
+        lineNumber: 2
+        fileName: >-
+          https://nypost.com/wp-content/plugins/nyp-membership/build/main.bundle.min.js?ver=f18982d40b21cbe5b420
+        functionName: u.set
+        source: '    at u.set (https://nypost.com/wp-content/plugins/nyp-membership/build/main.bundle.min.js?ver=f18982d40b21cbe5b420:2:538183)'
+      - columnNumber: 313289
+        lineNumber: 2
+        fileName: >-
+          https://nypost.com/wp-content/plugins/nyp-membership/build/main.bundle.min.js?ver=f18982d40b21cbe5b420
+        functionName: 'Y'
+        source: '    at Y (https://nypost.com/wp-content/plugins/nyp-membership/build/main.bundle.min.js?ver=f18982d40b21cbe5b420:2:313289)'
+    type: Cookie.JS
+    location: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+  firstPartyStorage: false
+- name: sailthru_content
+  value: 8f847729f23a0ff21e4af296314f2b73
+  domain: nypost.com
+  path: /
+  expires: 1787238780
+  size: 48
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:13:00.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 121945
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=6.5.6
+        functionName: Object.create
+        source: '    at Object.create (https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=6.5.6:2:121945)'
+      - columnNumber: 122939
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=6.5.6
+        functionName: Object.updateSailthruContentCookie
+        source: '    at Object.updateSailthruContentCookie (https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=6.5.6:2:122939)'
+    type: Cookie.JS
+    location: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+  firstPartyStorage: false
+- name: sailthru_visitor
+  value: 0fbb22aa-40d4-4a33-930a-a3d6968e0d9c
+  domain: nypost.com
+  path: /
+  expires: 1787238780
+  size: 52
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:13:00.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 121945
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=6.5.6
+        functionName: Object.create
+        source: '    at Object.create (https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=6.5.6:2:121945)'
+      - columnNumber: 170933
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=6.5.6
+        functionName: sr
+        source: '    at sr (https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=6.5.6:2:170933)'
+    type: Cookie.JS
+    location: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+  firstPartyStorage: false
+- name: _pubcid
+  value: 8cde75d7-9005-4a85-9650-2dc7f485b608
+  domain: nypost.com
+  path: /
+  expires: 1787238779
+  size: 43
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:12:59.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 107361
+        lineNumber: 14
+        fileName: https://pbc.nypost.com/p/nyp/nyp/pb.js?ver=1.0.2
+        source: '    at https://pbc.nypost.com/p/nyp/nyp/pb.js?ver=1.0.2:14:107361'
+      - columnNumber: 106282
+        lineNumber: 14
+        fileName: https://pbc.nypost.com/p/nyp/nyp/pb.js?ver=1.0.2
+        functionName: r
+        source: '    at r (https://pbc.nypost.com/p/nyp/nyp/pb.js?ver=1.0.2:14:106282)'
+    type: Cookie.JS
+    location: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+  firstPartyStorage: false
+- name: _pubcid_cst
+  value: BiwzLOksgg%3D%3D
+  domain: nypost.com
+  path: /
+  expires: 1787238779
+  size: 27
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:12:59.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 107361
+        lineNumber: 14
+        fileName: https://pbc.nypost.com/p/nyp/nyp/pb.js?ver=1.0.2
+        source: '    at https://pbc.nypost.com/p/nyp/nyp/pb.js?ver=1.0.2:14:107361'
+      - columnNumber: 106282
+        lineNumber: 14
+        fileName: https://pbc.nypost.com/p/nyp/nyp/pb.js?ver=1.0.2
+        functionName: r
+        source: '    at r (https://pbc.nypost.com/p/nyp/nyp/pb.js?ver=1.0.2:14:106282)'
+    type: Cookie.JS
+    location: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+  firstPartyStorage: false
+- name: OptanonConsent
+  value: >-
+    isGpcEnabled=0&datestamp=Wed+Aug+20+2025+16%3A12%3A57+GMT%2B0100+(British+Summer+Time)&version=202507.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=ac1c06db-6488-4639-83d1-a74398fef86c&interactionCount=0&isAnonUser=1&landingPath=https%3A%2F%2Fnypost.com%2F2025%2F08%2F12%2Flifestyle%2Famerican-airlines-viral-vaper-doubles-down-on-instagram%2F&groups=1%3A1%2CC0022%3A1%2C3%3A1%2CC0023%3A1%2CV2STACK42%3A0%2C4%3A0%2CC0017%3A0%2CC0030%3A0%2CC0024%3A0%2C2%3A0
+  domain: nypost.com
+  path: /
+  expires: 1787238777
+  size: 480
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Lax
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-08-20T15:12:57.000Z
+  expiresDays: 365
+  log:
+    stack:
+      - columnNumber: 37059
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202507.1.0/otBannerSdk.js
+        functionName: xt.setCookie
+        source: '    at xt.setCookie (https://cdn.cookielaw.org/scripttemplates/202507.1.0/otBannerSdk.js:7:37059)'
+      - columnNumber: 34980
+        lineNumber: 7
+        fileName: https://cdn.cookielaw.org/scripttemplates/202507.1.0/otBannerSdk.js
+        functionName: xt.writeCookieParam
+        source: '    at xt.writeCookieParam (https://cdn.cookielaw.org/scripttemplates/202507.1.0/otBannerSdk.js:7:34980)'
+    type: Cookie.JS
+    location: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+  firstPartyStorage: false
+- name: _pn
+  value: >-
+    eyJzdWIiOnsidWRyIjowLCJpZCI6InhqcmJuOVBMOHY5WVc3TEdocWY0VDFFTlh1UDQwR2RzIiwic3MiOjB9LCJsdWEiOjE3NTU3MDI3Nzc5MDR9
+  domain: nypost.com
+  path: /
+  expires: 1771254777
+  size: 115
+  httpOnly: false
+  secure: false
+  session: false
+  sameSite: Strict
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2026-02-16T15:12:57.000Z
+  expiresDays: 180
+  log:
+    stack:
+      - columnNumber: 96130
+        lineNumber: 1
+        fileName: >-
+          https://cdn.p-n.io/pushly-sdk.min.js?domain_key=lGrO4sEYCy0zUu2DRBSBxuOWIGo8lGqPv8wE
+        functionName: set _documentCookie
+        source: '    at set _documentCookie (https://cdn.p-n.io/pushly-sdk.min.js?domain_key=lGrO4sEYCy0zUu2DRBSBxuOWIGo8lGqPv8wE:1:96130)'
+      - columnNumber: 99009
+        lineNumber: 1
+        fileName: >-
+          https://cdn.p-n.io/pushly-sdk.min.js?domain_key=lGrO4sEYCy0zUu2DRBSBxuOWIGo8lGqPv8wE
+        functionName: e._persist
+        source: '    at e._persist (https://cdn.p-n.io/pushly-sdk.min.js?domain_key=lGrO4sEYCy0zUu2DRBSBxuOWIGo8lGqPv8wE:1:99009)'
+    type: Cookie.JS
+    location: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+  firstPartyStorage: false
+- name: AWSALBCORS
+  value: >-
+    OcBFsUecTmQzyt0EuREck/rlLLkTPSs4v/zLEprisJdQzkF3vY0VXLMNgL3HDkJQvADusWuiDndktHWwCozovmi6giz3NRK0tykX7ygz3g4Rrtxo1hQMtRtuX/rv
+  domain: zephr-v4.nypost.com
+  path: /
+  expires: 1756307576.775206
+  size: 134
+  httpOnly: false
+  secure: true
+  session: false
+  sameSite: None
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T15:12:56.775Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: https://zephr-v4.nypost.com/zephr/decision-engine
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://zephr-v4.nypost.com/zephr/decision-engine
+    type: Cookie.HTTP
+    location: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+  firstPartyStorage: false
+- name: AWSALB
+  value: >-
+    OcBFsUecTmQzyt0EuREck/rlLLkTPSs4v/zLEprisJdQzkF3vY0VXLMNgL3HDkJQvADusWuiDndktHWwCozovmi6giz3NRK0tykX7ygz3g4Rrtxo1hQMtRtuX/rv
+  domain: zephr-v4.nypost.com
+  path: /
+  expires: 1756307576.774935
+  size: 130
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-27T15:12:56.774Z
+  expiresDays: 7
+  log:
+    stack:
+      - fileName: https://zephr-v4.nypost.com/zephr/decision-engine
+        source: >-
+          set in Set-Cookie HTTP response header for
+          https://zephr-v4.nypost.com/zephr/decision-engine
+    type: Cookie.HTTP
+    location: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+  firstPartyStorage: false
+- name: x-cat-lap
+  value: >-
+    eyJjb3VudHJ5X2NvZGUiOiJHQiIsInJlZ2lvbl9jb2RlIjoiRU4iLCJtZXRyb19jb2RlIjoiIiwiY2l0eSI6IkNPVkVOVFJZIiwiemlwX2NvZGUiOiIwMDAwMCJ9
+  domain: nypost.com
+  path: /
+  expires: 1755706381.013112
+  size: 133
+  httpOnly: false
+  secure: true
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T16:13:01.013Z
+  expiresDays: 0.04
+  log:
+    stack:
+      - columnNumber: 89069
+        lineNumber: 2
+        fileName: https://client.openweb.bid/federated/index.bundle.js
+        functionName: u
+        source: '    at u (https://client.openweb.bid/federated/index.bundle.js:2:89069)'
+      - columnNumber: 89897
+        lineNumber: 2
+        fileName: https://client.openweb.bid/federated/index.bundle.js
+        source: '    at https://client.openweb.bid/federated/index.bundle.js:2:89897'
+    type: Cookie.JS
+    location: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+  firstPartyStorage: false
+- name: sailthru_pageviews
+  value: '1'
+  domain: nypost.com
+  path: /
+  expires: 1755704580
+  size: 19
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:43:00.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 121945
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=6.5.6
+        functionName: Object.create
+        source: '    at Object.create (https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=6.5.6:2:121945)'
+      - columnNumber: 123101
+        lineNumber: 2
+        fileName: https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=6.5.6
+        functionName: Object.updatePageviewsCookie
+        source: '    at Object.updatePageviewsCookie (https://ak.sail-horizon.com/spm/spm.v1.min.js?ver=6.5.6:2:123101)'
+    type: Cookie.JS
+    location: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+  firstPartyStorage: false
+- name: spotim_visitId
+  value: >-
+    {%22visitId%22:%227efa2817-2427-4fed-81a2-e1bae78818f6%22%2C%22creationDate%22:%22Wed%20Aug%2020%202025%2016:12:58%20GMT+0100%20(British%20Summer%20Time)%22%2C%22duration%22:1}
+  domain: nypost.com
+  path: /
+  expires: 1755704578
+  size: 190
+  httpOnly: false
+  secure: false
+  session: false
+  priority: Medium
+  sameParty: false
+  sourceScheme: Secure
+  sourcePort: 443
+  expiresUTC: 2025-08-20T15:42:58.000Z
+  expiresDays: 0.02
+  log:
+    stack:
+      - columnNumber: 11897
+        lineNumber: 2
+        fileName: >-
+          https://static-cdn.spot.im/production/social/tags/RC-OW-34049-2/launcher/236-bundle.js
+        functionName: o.i [as set]
+        source: '    at o.i [as set] (https://static-cdn.spot.im/production/social/tags/RC-OW-34049-2/launcher/236-bundle.js:2:11897)'
+      - columnNumber: 17646
+        lineNumber: 1
+        fileName: >-
+          https://static-cdn.spot.im/production/social/tags/RC-OW-34049-2/launcher/775-bundle.js
+        functionName: O
+        source: '    at O (https://static-cdn.spot.im/production/social/tags/RC-OW-34049-2/launcher/775-bundle.js:1:17646)'
+    type: Cookie.JS
+    location: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+  firstPartyStorage: false
+- name: _gd1755702779789_sharedId
+  domain: nypost.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 107361
+        lineNumber: 14
+        fileName: https://pbc.nypost.com/p/nyp/nyp/pb.js?ver=1.0.2
+        source: '    at https://pbc.nypost.com/p/nyp/nyp/pb.js?ver=1.0.2:14:107361'
+      - columnNumber: 106282
+        lineNumber: 14
+        fileName: https://pbc.nypost.com/p/nyp/nyp/pb.js?ver=1.0.2
+        functionName: r
+        source: '    at r (https://pbc.nypost.com/p/nyp/nyp/pb.js?ver=1.0.2:14:106282)'
+    type: Cookie.JS
+    location: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702779789_sharedId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 107361
+        lineNumber: 14
+        fileName: https://pbc.nypost.com/p/nyp/nyp/pb.js?ver=1.0.2
+        source: '    at https://pbc.nypost.com/p/nyp/nyp/pb.js?ver=1.0.2:14:107361'
+      - columnNumber: 106282
+        lineNumber: 14
+        fileName: https://pbc.nypost.com/p/nyp/nyp/pb.js?ver=1.0.2
+        functionName: r
+        source: '    at r (https://pbc.nypost.com/p/nyp/nyp/pb.js?ver=1.0.2:14:106282)'
+    type: Cookie.JS
+    location: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702779794_sharedId
+  domain: nypost.com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 107361
+        lineNumber: 14
+        fileName: https://pbc.nypost.com/p/nyp/nyp/pb.js?ver=1.0.2
+        source: '    at https://pbc.nypost.com/p/nyp/nyp/pb.js?ver=1.0.2:14:107361'
+      - columnNumber: 106282
+        lineNumber: 14
+        fileName: https://pbc.nypost.com/p/nyp/nyp/pb.js?ver=1.0.2
+        functionName: r
+        source: '    at r (https://pbc.nypost.com/p/nyp/nyp/pb.js?ver=1.0.2:14:106282)'
+    type: Cookie.JS
+    location: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+  session: true
+  firstPartyStorage: false
+- name: _gd1755702779794_sharedId
+  domain: com
+  path: /
+  value: '1'
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 107361
+        lineNumber: 14
+        fileName: https://pbc.nypost.com/p/nyp/nyp/pb.js?ver=1.0.2
+        source: '    at https://pbc.nypost.com/p/nyp/nyp/pb.js?ver=1.0.2:14:107361'
+      - columnNumber: 106282
+        lineNumber: 14
+        fileName: https://pbc.nypost.com/p/nyp/nyp/pb.js?ver=1.0.2
+        functionName: r
+        source: '    at r (https://pbc.nypost.com/p/nyp/nyp/pb.js?ver=1.0.2:14:106282)'
+    type: Cookie.JS
+    location: >-
+      https://nypost.com/2025/08/12/lifestyle/american-airlines-viral-vaper-doubles-down-on-instagram/
+  session: true
+  firstPartyStorage: false
+- name: x-cat-lap
+  domain: client.openweb.bid
+  path: /
+  value: >-
+    eyJjb3VudHJ5X2NvZGUiOiJHQiIsInJlZ2lvbl9jb2RlIjoiRU4iLCJtZXRyb19jb2RlIjoiIiwiY2l0eSI6IkNPVkVOVFJZIiwiemlwX2NvZGUiOiIwMDAwMCJ9
+  expires: -1
+  log:
+    stack:
+      - columnNumber: 33
+        lineNumber: 13
+        fileName: https://client.openweb.bid/resolver.html
+        functionName: writeCookie
+        source: '    at writeCookie (https://client.openweb.bid/resolver.html:13:33)'
+      - columnNumber: 25
+        lineNumber: 20
+        fileName: https://client.openweb.bid/resolver.html
+        source: '    at https://client.openweb.bid/resolver.html:20:25'
+    type: Cookie.JS
+    location: https://nypost.com
+  session: true
+  firstPartyStorage: false

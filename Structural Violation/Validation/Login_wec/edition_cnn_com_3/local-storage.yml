@@ -1,0 +1,1925 @@
+https://edition.cnn.com:
+  wmFeatureFlagConfigEtag-psmFFClient-CNN-cnn.com:
+    value: W/"260ed9a05145a03c7dbb6c41d0c051ac"
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 3058
+          lineNumber: 9
+          fileName: >-
+            https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js
+          functionName: ra.set
+          source: '    at ra.set (https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js:9:3058)'
+        - columnNumber: 417
+          lineNumber: 10
+          fileName: >-
+            https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js
+          functionName: io.loadAndSetRemoteConfig
+          source: '    at io.loadAndSetRemoteConfig (https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js:10:417)'
+      type: Storage.LocalStorage
+      location: >-
+        https://edition.cnn.com/2025/03/28/entertainment/video/kindness-contestants-survivor-competitor-with-autism-digvid
+  wmFeatureFlagResults-psmFFClient-CNN-cnn.com:
+    value:
+      - flagId: inBrainTemplateBeta
+        flagName: inBrainTemplateBeta
+        enabled: false
+        updatedSinceLastQuery: true
+        clientId: psmFFClient-CNN-cnn.com
+        userId: e3b59125-ab4b-4945-91b0-e2dc4ab7867f
+        userIdType: ffUserId
+        warnings: []
+      - clientId: psmFFClient-CNN-cnn.com
+        flagId: idresolve
+        flagName: idresolve
+        enabled: true
+        updatedSinceLastQuery: true
+        warnings: []
+      - clientId: psmFFClient-CNN-cnn.com
+        flagId: doppler-send-token-event
+        flagName: doppler-send-token-event
+        enabled: true
+        updatedSinceLastQuery: true
+        warnings: []
+      - flagId: inbrain
+        flagName: inbrain
+        enabled: false
+        updatedSinceLastQuery: true
+        clientId: psmFFClient-CNN-cnn.com
+        userId: e3b59125-ab4b-4945-91b0-e2dc4ab7867f
+        userIdType: ffUserId
+        warnings: []
+      - flagId: isInHHIDExperiment
+        flagName: isInHHIDExperiment
+        enabled: false
+        updatedSinceLastQuery: true
+        clientId: psmFFClient-CNN-cnn.com
+        userId: e3b59125-ab4b-4945-91b0-e2dc4ab7867f
+        userIdType: ffUserId
+        warnings: []
+      - flagId: sendAuthToken2
+        flagName: sendAuthToken2
+        enabled: true
+        updatedSinceLastQuery: true
+        clientId: psmFFClient-CNN-cnn.com
+        userId: e3b59125-ab4b-4945-91b0-e2dc4ab7867f
+        userIdType: ffUserId
+        warnings: []
+      - flagId: inbrain.econ
+        flagName: inbrain.econ
+        enabled: false
+        updatedSinceLastQuery: true
+        clientId: psmFFClient-CNN-cnn.com
+        userId: e3b59125-ab4b-4945-91b0-e2dc4ab7867f
+        userIdType: ffUserId
+        warnings: []
+      - clientId: psmFFClient-CNN-cnn.com
+        flagId: sendHHID
+        flagName: sendHHID
+        enabled: true
+        updatedSinceLastQuery: true
+        warnings: []
+      - flagId: inbrainV1
+        flagName: inbrainV1
+        enabled: true
+        updatedSinceLastQuery: true
+        clientId: psmFFClient-CNN-cnn.com
+        userId: e3b59125-ab4b-4945-91b0-e2dc4ab7867f
+        userIdType: ffUserId
+        warnings: []
+      - flagId: aatest
+        flagName: aatest
+        enabled: false
+        updatedSinceLastQuery: true
+        clientId: psmFFClient-CNN-cnn.com
+        userId: e3b59125-ab4b-4945-91b0-e2dc4ab7867f
+        userIdType: ffUserId
+        warnings: []
+      - clientId: psmFFClient-CNN-cnn.com
+        flagId: inBrainRecommendationsBeta
+        flagName: inBrainRecommendationsBeta
+        enabled: false
+        updatedSinceLastQuery: true
+        warnings: []
+      - flagId: auth-service
+        flagName: auth-service
+        enabled: true
+        updatedSinceLastQuery: true
+        clientId: psmFFClient-CNN-cnn.com
+        userId: e3b59125-ab4b-4945-91b0-e2dc4ab7867f
+        userIdType: ffUserId
+        warnings: []
+      - flagId: doppler-pubsub-event
+        flagName: doppler-pubsub-event
+        enabled: false
+        updatedSinceLastQuery: true
+        clientId: psmFFClient-CNN-cnn.com
+        userId: e3b59125-ab4b-4945-91b0-e2dc4ab7867f
+        userIdType: ffUserId
+        warnings: []
+      - clientId: psmFFClient-CNN-cnn.com
+        flagId: doppler-identity-onstart
+        flagName: doppler-identity-onstart
+        enabled: true
+        updatedSinceLastQuery: true
+        warnings: []
+      - flagId: doppler-heartbeat-event
+        flagName: doppler-heartbeat-event
+        enabled: false
+        updatedSinceLastQuery: true
+        clientId: psmFFClient-CNN-cnn.com
+        userId: e3b59125-ab4b-4945-91b0-e2dc4ab7867f
+        userIdType: ffUserId
+        warnings: []
+      - clientId: psmFFClient-CNN-cnn.com
+        flagId: outside-us-location-check
+        flagName: outside-us-location-check
+        enabled: true
+        updatedSinceLastQuery: true
+        warnings: []
+      - flagId: inBrainSurvey
+        flagName: inBrainSurvey
+        enabled: false
+        updatedSinceLastQuery: true
+        clientId: psmFFClient-CNN-cnn.com
+        userId: e3b59125-ab4b-4945-91b0-e2dc4ab7867f
+        userIdType: ffUserId
+        warnings: []
+      - flagId: isInAuthTokenExperiment
+        flagName: isInAuthTokenExperiment
+        enabled: true
+        updatedSinceLastQuery: true
+        clientId: psmFFClient-CNN-cnn.com
+        userId: e3b59125-ab4b-4945-91b0-e2dc4ab7867f
+        userIdType: ffUserId
+        warnings: []
+      - clientId: psmFFClient-CNN-cnn.com
+        flagId: doppler-identity-oncomplete
+        flagName: doppler-identity-oncomplete
+        enabled: true
+        updatedSinceLastQuery: true
+        warnings: []
+      - flagId: sendAuthToken
+        flagName: sendAuthToken
+        enabled: true
+        updatedSinceLastQuery: true
+        clientId: psmFFClient-CNN-cnn.com
+        userId: e3b59125-ab4b-4945-91b0-e2dc4ab7867f
+        userIdType: ffUserId
+        warnings: []
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 3058
+          lineNumber: 9
+          fileName: >-
+            https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js
+          functionName: ra.set
+          source: '    at ra.set (https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js:9:3058)'
+        - columnNumber: 2056
+          lineNumber: 10
+          fileName: >-
+            https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js
+          functionName: io.cacheFlagResults
+          source: '    at io.cacheFlagResults (https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js:10:2056)'
+      type: Storage.LocalStorage
+      location: >-
+        https://edition.cnn.com/2025/03/28/entertainment/video/kindness-contestants-survivor-competitor-with-autism-digvid
+  top-player::cc-lang:
+    value: 'off'
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 217516
+          lineNumber: 8
+          fileName: >-
+            https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer
+          functionName: Object._setItem
+          source: '    at Object._setItem (https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer:8:217516)'
+        - columnNumber: 217619
+          lineNumber: 8
+          fileName: >-
+            https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer
+          functionName: Object._setAndForgetSync
+          source: '    at Object._setAndForgetSync (https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer:8:217619)'
+      type: Storage.LocalStorage
+      location: >-
+        https://edition.cnn.com/2025/03/28/entertainment/video/kindness-contestants-survivor-competitor-with-autism-digvid
+  signal-floors-e1ccab54-5077-47b1-a710-b9c5490f408b:
+    value:
+      ttl: 1755739800000
+      adUnits:
+        ad_rect_atf_01:
+          - floor: null
+            weight: 0.7
+          - floor: null
+            weight: 0.2
+          - floor: 2.5
+            weight: 0.05
+          - floor: null
+            weight: 0.05
+        ad_bnr_btf_01:
+          - floor: null
+            weight: 0.7
+          - floor: null
+            weight: 0.2
+          - floor: 0.1
+            weight: 0.05
+          - floor: null
+            weight: 0.05
+        ad_bnr_atf_01:
+          - floor: null
+            weight: 0.7
+          - floor: null
+            weight: 0.2
+          - floor: 0.2
+            weight: 0.05
+          - floor: null
+            weight: 0.05
+        ad_bnr_btf_02:
+          - floor: null
+            weight: 0.7
+          - floor: null
+            weight: 0.2
+          - floor: 1
+            weight: 0.05
+          - floor: null
+            weight: 0.05
+        ad_right_atf_01:
+          - floor: null
+            weight: 0.7
+          - floor: null
+            weight: 0.2
+          - floor: 0.4
+            weight: 0.05
+          - floor: null
+            weight: 0.05
+        ad_multi_atf_01:
+          - floor: null
+            weight: 0.7
+          - floor: null
+            weight: 0.2
+          - floor: 2.9
+            weight: 0.05
+          - floor: null
+            weight: 0.05
+        ad_rect_btf_01:
+          - floor: null
+            weight: 0.7
+          - floor: null
+            weight: 0.2
+          - floor: 2.1
+            weight: 0.05
+          - floor: null
+            weight: 0.05
+        ad_multi_atf_02:
+          - floor: null
+            weight: 0.7
+          - floor: null
+            weight: 0.2
+          - floor: 2.4
+            weight: 0.05
+          - floor: null
+            weight: 0.05
+        ad_multi_atf_03:
+          - floor: null
+            weight: 0.7
+          - floor: null
+            weight: 0.2
+          - floor: 0.7
+            weight: 0.05
+          - floor: null
+            weight: 0.05
+        ad_rect_btf_02:
+          - floor: null
+            weight: 0.7
+          - floor: null
+            weight: 0.2
+          - floor: 0.7
+            weight: 0.05
+          - floor: null
+            weight: 0.05
+        ad_multi_atf_04:
+          - floor: null
+            weight: 0.7
+          - floor: null
+            weight: 0.2
+          - floor: 0.7
+            weight: 0.05
+          - floor: null
+            weight: 0.05
+        ad_bnr_btf_04:
+          - floor: null
+            weight: 0.7
+          - floor: null
+            weight: 0.2
+          - floor: 0.7
+            weight: 0.05
+          - floor: null
+            weight: 0.05
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 306
+          lineNumber: 64
+          fileName: >-
+            https://get.s-onetag.com/c15ddde9-ec7d-4a49-b8ca-7a21bc4b943b/tag.min.js
+          functionName: sb.<anonymous>
+          source: '    at sb.<anonymous> (https://get.s-onetag.com/c15ddde9-ec7d-4a49-b8ca-7a21bc4b943b/tag.min.js:64:306)'
+        - columnNumber: 488
+          lineNumber: 63
+          fileName: >-
+            https://get.s-onetag.com/c15ddde9-ec7d-4a49-b8ca-7a21bc4b943b/tag.min.js
+          functionName: k
+          source: '    at k (https://get.s-onetag.com/c15ddde9-ec7d-4a49-b8ca-7a21bc4b943b/tag.min.js:63:488)'
+      type: Storage.LocalStorage
+      location: >-
+        https://edition.cnn.com/2025/03/28/entertainment/video/kindness-contestants-survivor-competitor-with-autism-digvid
+  top-player::lifecycle-playlist-item:
+    value: null
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 217516
+          lineNumber: 8
+          fileName: >-
+            https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer
+          functionName: Object._setItem
+          source: '    at Object._setItem (https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer:8:217516)'
+        - columnNumber: 217619
+          lineNumber: 8
+          fileName: >-
+            https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer
+          functionName: Object._setAndForgetSync
+          source: '    at Object._setAndForgetSync (https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer:8:217619)'
+      type: Storage.LocalStorage
+      location: >-
+        https://edition.cnn.com/2025/03/28/entertainment/video/kindness-contestants-survivor-competitor-with-autism-digvid
+  logger.b59edc73-1f4b-4e20-894b-59bdd2ae485d.reclaimEnd:
+    value: null
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 12081
+          lineNumber: 1
+          fileName: >-
+            https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js
+          functionName: be.set
+          source: '    at be.set (https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js:1:12081)'
+        - columnNumber: 19282
+          lineNumber: 1
+          fileName: >-
+            https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js
+          functionName: Q._ack
+          source: '    at Q._ack (https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js:1:19282)'
+      type: Storage.LocalStorage
+      location: >-
+        https://edition.cnn.com/2025/03/28/entertainment/video/kindness-contestants-survivor-competitor-with-autism-digvid
+  connect-location:
+    value:
+      value: GB
+      expiresAt: 1756304502741
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 145
+          lineNumber: 75
+          fileName: >-
+            https://get.s-onetag.com/c15ddde9-ec7d-4a49-b8ca-7a21bc4b943b/tag.min.js
+          functionName: X.oa
+          source: '    at X.oa (https://get.s-onetag.com/c15ddde9-ec7d-4a49-b8ca-7a21bc4b943b/tag.min.js:75:145)'
+        - columnNumber: 258
+          lineNumber: 74
+          fileName: >-
+            https://get.s-onetag.com/c15ddde9-ec7d-4a49-b8ca-7a21bc4b943b/tag.min.js
+          functionName: X.<anonymous>
+          source: '    at X.<anonymous> (https://get.s-onetag.com/c15ddde9-ec7d-4a49-b8ca-7a21bc4b943b/tag.min.js:74:258)'
+      type: Storage.LocalStorage
+      location: >-
+        https://edition.cnn.com/2025/03/28/entertainment/video/kindness-contestants-survivor-competitor-with-autism-digvid
+  fave_closed_captions:
+    value: 'Off'
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 4944
+          lineNumber: 1
+          fileName: https://registry.api.cnn.io/bundles/fave/latest-4.x/js
+          functionName: Object.storeLocalValue
+          source: '    at Object.storeLocalValue (https://registry.api.cnn.io/bundles/fave/latest-4.x/js:1:4944)'
+        - columnNumber: 263989
+          lineNumber: 1
+          fileName: >-
+            https://registry.api.cnn.io/bundles/fave/topinstance-49501f4d/topinstance
+          functionName: e.value
+          source: '    at e.value (https://registry.api.cnn.io/bundles/fave/topinstance-49501f4d/topinstance:1:263989)'
+      type: Storage.LocalStorage
+      location: >-
+        https://edition.cnn.com/2025/03/28/entertainment/video/kindness-contestants-survivor-competitor-with-autism-digvid
+  top-player::lifecycle-current-time:
+    value: null
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 217516
+          lineNumber: 8
+          fileName: >-
+            https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer
+          functionName: Object._setItem
+          source: '    at Object._setItem (https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer:8:217516)'
+        - columnNumber: 217619
+          lineNumber: 8
+          fileName: >-
+            https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer
+          functionName: Object._setAndForgetSync
+          source: '    at Object._setAndForgetSync (https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer:8:217619)'
+      type: Storage.LocalStorage
+      location: >-
+        https://edition.cnn.com/2025/03/28/entertainment/video/kindness-contestants-survivor-competitor-with-autism-digvid
+  top-player::lifecycle-config:
+    value: null
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 217516
+          lineNumber: 8
+          fileName: >-
+            https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer
+          functionName: Object._setItem
+          source: '    at Object._setItem (https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer:8:217516)'
+        - columnNumber: 217619
+          lineNumber: 8
+          fileName: >-
+            https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer
+          functionName: Object._setAndForgetSync
+          source: '    at Object._setAndForgetSync (https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer:8:217619)'
+      type: Storage.LocalStorage
+      location: >-
+        https://edition.cnn.com/2025/03/28/entertainment/video/kindness-contestants-survivor-competitor-with-autism-digvid
+  iabToFwMappingkey:
+    value:
+      mapping:
+        IAB1-2:
+          id: 392
+          name: Entertainment
+        IAB1-5:
+          id: 419
+          name: Filmed Entertainment
+        IAB1-6:
+          id: 392
+          name: Entertainment
+        IAB1-7:
+          id: 392
+          name: Entertainment
+        IAB10-1:
+          id: 415
+          name: Appliances
+        IAB10-5:
+          id: 434
+          name: Home Furnishings
+        IAB10-6:
+          id: 434
+          name: Home Furnishings
+        IAB10-7:
+          id: 434
+          name: Home Furnishings
+        IAB10-8:
+          id: 393
+          name: Business Services
+        IAB10-9:
+          id: 434
+          name: Home Furnishings
+        IAB11-1:
+          id: 398
+          name: Government/Municipal
+        IAB11-2:
+          id: 398
+          name: Government/Municipal
+        IAB11-3:
+          id: 398
+          name: Government/Municipal
+        IAB11-4:
+          id: 398
+          name: Government/Municipal
+        IAB11-5:
+          id: 421
+          name: Associations
+        IAB12-1:
+          id: 438
+          name: News
+        IAB12-2:
+          id: 438
+          name: News
+        IAB12-3:
+          id: 438
+          name: News
+        IAB13-1:
+          id: 393
+          name: Business Services
+        IAB13-10:
+          id: 393
+          name: Business Services
+        IAB13-11:
+          id: 393
+          name: Business Services
+        IAB13-12:
+          id: 393
+          name: Business Services
+        IAB13-2:
+          id: 393
+          name: Business Services
+        IAB13-3:
+          id: 438
+          name: News
+        IAB13-4:
+          id: 391
+          name: Financial Services
+        IAB13-5:
+          id: 393
+          name: Business Services
+        IAB13-6:
+          id: 436
+          name: Insurance
+        IAB13-7:
+          id: 393
+          name: Business Services
+        IAB13-8:
+          id: 393
+          name: Business Services
+        IAB13-9:
+          id: 393
+          name: Business Services
+        IAB16-1:
+          id: 423
+          name: Pet Food/Supplies
+        IAB16-2:
+          id: 423
+          name: Pet Food/Supplies
+        IAB16-3:
+          id: 423
+          name: Pet Food/Supplies
+        IAB16-4:
+          id: 423
+          name: Pet Food/Supplies
+        IAB16-5:
+          id: 423
+          name: Pet Food/Supplies
+        IAB16-6:
+          id: 423
+          name: Pet Food/Supplies
+        IAB16-7:
+          id: 423
+          name: Pet Food/Supplies
+        IAB17-1:
+          id: 425
+          name: Professional Sports
+        IAB17-10:
+          id: 425
+          name: Professional Sports
+        IAB17-11:
+          id: 425
+          name: Professional Sports
+        IAB17-12:
+          id: 425
+          name: Professional Sports
+        IAB17-13:
+          id: 425
+          name: Professional Sports
+        IAB17-14:
+          id: 425
+          name: Professional Sports
+        IAB17-15:
+          id: 425
+          name: Professional Sports
+        IAB17-16:
+          id: 425
+          name: Professional Sports
+        IAB17-17:
+          id: 425
+          name: Professional Sports
+        IAB17-18:
+          id: 412
+          name: Household Products
+        IAB17-19:
+          id: 425
+          name: Professional Sports
+        IAB17-2:
+          id: 425
+          name: Professional Sports
+        IAB17-20:
+          id: 425
+          name: Professional Sports
+        IAB17-21:
+          id: 425
+          name: Professional Sports
+        IAB17-22:
+          id: 425
+          name: Professional Sports
+        IAB17-23:
+          id: 425
+          name: Professional Sports
+        IAB17-24:
+          id: 425
+          name: Professional Sports
+        IAB17-25:
+          id: 425
+          name: Professional Sports
+        IAB17-26:
+          id: 425
+          name: Professional Sports
+        IAB17-27:
+          id: 425
+          name: Professional Sports
+        IAB17-28:
+          id: 425
+          name: Professional Sports
+        IAB17-29:
+          id: 425
+          name: Professional Sports
+        IAB17-3:
+          id: 425
+          name: Professional Sports
+        IAB17-30:
+          id: 425
+          name: Professional Sports
+        IAB17-31:
+          id: 425
+          name: Professional Sports
+        IAB17-32:
+          id: 425
+          name: Professional Sports
+        IAB17-33:
+          id: 425
+          name: Professional Sports
+        IAB17-34:
+          id: 425
+          name: Professional Sports
+        IAB17-35:
+          id: 425
+          name: Professional Sports
+        IAB17-36:
+          id: 425
+          name: Professional Sports
+        IAB17-37:
+          id: 425
+          name: Professional Sports
+        IAB17-38:
+          id: 425
+          name: Professional Sports
+        IAB17-39:
+          id: 425
+          name: Professional Sports
+        IAB17-4:
+          id: 425
+          name: Professional Sports
+        IAB17-40:
+          id: 425
+          name: Professional Sports
+        IAB17-41:
+          id: 425
+          name: Professional Sports
+        IAB17-42:
+          id: 425
+          name: Professional Sports
+        IAB17-43:
+          id: 425
+          name: Professional Sports
+        IAB17-44:
+          id: 425
+          name: Professional Sports
+        IAB17-5:
+          id: 425
+          name: Professional Sports
+        IAB17-6:
+          id: 425
+          name: Professional Sports
+        IAB17-7:
+          id: 425
+          name: Professional Sports
+        IAB17-8:
+          id: 425
+          name: Professional Sports
+        IAB17-9:
+          id: 425
+          name: Professional Sports
+        IAB18-1:
+          id: 411
+          name: Cosmetics/Toiletries
+        IAB18-2:
+          id: 397
+          name: Apparel
+        IAB18-3:
+          id: 397
+          name: Apparel
+        IAB18-4:
+          id: 418
+          name: Jewelry
+        IAB18-5:
+          id: 397
+          name: Apparel
+        IAB18-6:
+          id: 397
+          name: Apparel
+        IAB19-10:
+          id: 409
+          name: Computing Product
+        IAB19-11:
+          id: 409
+          name: Computing Product
+        IAB19-12:
+          id: 409
+          name: Computing Product
+        IAB19-13:
+          id: 404
+          name: Publishing
+        IAB19-14:
+          id: 409
+          name: Computing Product
+        IAB19-15:
+          id: 409
+          name: Computing Product
+        IAB19-16:
+          id: 409
+          name: Computing Product
+        IAB19-17:
+          id: 419
+          name: Filmed Entertainment
+        IAB19-18:
+          id: 431
+          name: Computing
+        IAB19-19:
+          id: 409
+          name: Computing Product
+        IAB19-2:
+          id: 409
+          name: Computing Product
+        IAB19-20:
+          id: 409
+          name: Computing Product
+        IAB19-21:
+          id: 409
+          name: Computing Product
+        IAB19-22:
+          id: 409
+          name: Computing Product
+        IAB19-23:
+          id: 409
+          name: Computing Product
+        IAB19-24:
+          id: 409
+          name: Computing Product
+        IAB19-25:
+          id: 409
+          name: Computing Product
+        IAB19-26:
+          id: 409
+          name: Computing Product
+        IAB19-27:
+          id: 409
+          name: Computing Product
+        IAB19-28:
+          id: 409
+          name: Computing Product
+        IAB19-29:
+          id: 392
+          name: Entertainment
+        IAB19-3:
+          id: 409
+          name: Computing Product
+        IAB19-30:
+          id: 409
+          name: Computing Product
+        IAB19-31:
+          id: 409
+          name: Computing Product
+        IAB19-32:
+          id: 409
+          name: Computing Product
+        IAB19-33:
+          id: 409
+          name: Computing Product
+        IAB19-34:
+          id: 409
+          name: Computing Product
+        IAB19-35:
+          id: 409
+          name: Computing Product
+        IAB19-36:
+          id: 409
+          name: Computing Product
+        IAB19-4:
+          id: 409
+          name: Computing Product
+        IAB19-5:
+          id: 424
+          name: Photographic Equipment
+        IAB19-6:
+          id: 417
+          name: Telecommunications
+        IAB19-7:
+          id: 409
+          name: Computing Product
+        IAB19-8:
+          id: 432
+          name: Audio and Video Equipment
+        IAB19-9:
+          id: 409
+          name: Computing Product
+        IAB2-1:
+          id: 399
+          name: Automotive
+        IAB2-10:
+          id: 399
+          name: Automotive
+        IAB2-11:
+          id: 399
+          name: Automotive
+        IAB2-12:
+          id: 399
+          name: Automotive
+        IAB2-13:
+          id: 399
+          name: Automotive
+        IAB2-14:
+          id: 399
+          name: Automotive
+        IAB2-15:
+          id: 399
+          name: Automotive
+        IAB2-16:
+          id: 399
+          name: Automotive
+        IAB2-17:
+          id: 399
+          name: Automotive
+        IAB2-18:
+          id: 399
+          name: Automotive
+        IAB2-19:
+          id: 399
+          name: Automotive
+        IAB2-2:
+          id: 399
+          name: Automotive
+        IAB2-20:
+          id: 399
+          name: Automotive
+        IAB2-21:
+          id: 399
+          name: Automotive
+        IAB2-22:
+          id: 399
+          name: Automotive
+        IAB2-23:
+          id: 399
+          name: Automotive
+        IAB2-3:
+          id: 399
+          name: Automotive
+        IAB2-4:
+          id: 399
+          name: Automotive
+        IAB2-5:
+          id: 399
+          name: Automotive
+        IAB2-6:
+          id: 399
+          name: Automotive
+        IAB2-7:
+          id: 399
+          name: Automotive
+        IAB2-8:
+          id: 399
+          name: Automotive
+        IAB2-9:
+          id: 399
+          name: Automotive
+        IAB20-1:
+          id: 395
+          name: Travel/Hotels/Airlines
+        IAB20-10:
+          id: 395
+          name: Travel/Hotels/Airlines
+        IAB20-11:
+          id: 395
+          name: Travel/Hotels/Airlines
+        IAB20-12:
+          id: 395
+          name: Travel/Hotels/Airlines
+        IAB20-13:
+          id: 395
+          name: Travel/Hotels/Airlines
+        IAB20-14:
+          id: 395
+          name: Travel/Hotels/Airlines
+        IAB20-15:
+          id: 395
+          name: Travel/Hotels/Airlines
+        IAB20-16:
+          id: 395
+          name: Travel/Hotels/Airlines
+        IAB20-17:
+          id: 396
+          name: Amusement and Recreation
+        IAB20-18:
+          id: 395
+          name: Travel/Hotels/Airlines
+        IAB20-19:
+          id: 395
+          name: Travel/Hotels/Airlines
+        IAB20-2:
+          id: 395
+          name: Travel/Hotels/Airlines
+        IAB20-20:
+          id: 395
+          name: Travel/Hotels/Airlines
+        IAB20-21:
+          id: 395
+          name: Travel/Hotels/Airlines
+        IAB20-22:
+          id: 395
+          name: Travel/Hotels/Airlines
+        IAB20-23:
+          id: 395
+          name: Travel/Hotels/Airlines
+        IAB20-24:
+          id: 395
+          name: Travel/Hotels/Airlines
+        IAB20-25:
+          id: 395
+          name: Travel/Hotels/Airlines
+        IAB20-26:
+          id: 395
+          name: Travel/Hotels/Airlines
+        IAB20-27:
+          id: 395
+          name: Travel/Hotels/Airlines
+        IAB20-3:
+          id: 428
+          name: Aerospace
+        IAB20-4:
+          id: 395
+          name: Travel/Hotels/Airlines
+        IAB20-5:
+          id: 395
+          name: Travel/Hotels/Airlines
+        IAB20-6:
+          id: 395
+          name: Travel/Hotels/Airlines
+        IAB20-7:
+          id: 395
+          name: Travel/Hotels/Airlines
+        IAB20-8:
+          id: 395
+          name: Travel/Hotels/Airlines
+        IAB20-9:
+          id: 395
+          name: Travel/Hotels/Airlines
+        IAB21-1:
+          id: 416
+          name: Real Estate
+        IAB21-2:
+          id: 416
+          name: Real Estate
+        IAB21-3:
+          id: 416
+          name: Real Estate
+        IAB22-1:
+          id: 403
+          name: Retail Stores/Chains
+        IAB22-2:
+          id: 403
+          name: Retail Stores/Chains
+        IAB22-3:
+          id: 410
+          name: Product
+        IAB3-1:
+          id: 393
+          name: Business Services
+        IAB3-10:
+          id: 393
+          name: Business Services
+        IAB3-11:
+          id: 393
+          name: Business Services
+        IAB3-12:
+          id: 393
+          name: Business Services
+        IAB3-2:
+          id: 393
+          name: Business Services
+        IAB3-3:
+          id: 393
+          name: Business Services
+        IAB3-4:
+          id: 408
+          name: Office Equipment/Supplies
+        IAB3-5:
+          id: 390
+          name: Manufacturing
+        IAB3-6:
+          id: 393
+          name: Business Services
+        IAB3-7:
+          id: 398
+          name: Government/Municipal
+        IAB3-8:
+          id: 393
+          name: Business Services
+        IAB3-9:
+          id: 393
+          name: Business Services
+        IAB4-1:
+          id: 393
+          name: Business Services
+        IAB4-10:
+          id: 429
+          name: Military
+        IAB4-11:
+          id: 393
+          name: Business Services
+        IAB4-2:
+          id: 405
+          name: Educational Services
+        IAB4-3:
+          id: 405
+          name: Educational Services
+        IAB4-4:
+          id: 393
+          name: Business Services
+        IAB4-5:
+          id: 393
+          name: Business Services
+        IAB4-6:
+          id: 393
+          name: Business Services
+        IAB4-7:
+          id: 406
+          name: Health Care Services
+        IAB4-8:
+          id: 405
+          name: Educational Services
+        IAB4-9:
+          id: 417
+          name: Telecommunications
+        IAB5-1:
+          id: 405
+          name: Educational Services
+        IAB5-10:
+          id: 405
+          name: Educational Services
+        IAB5-11:
+          id: 405
+          name: Educational Services
+        IAB5-12:
+          id: 405
+          name: Educational Services
+        IAB5-13:
+          id: 405
+          name: Educational Services
+        IAB5-14:
+          id: 405
+          name: Educational Services
+        IAB5-15:
+          id: 405
+          name: Educational Services
+        IAB5-2:
+          id: 405
+          name: Educational Services
+        IAB5-3:
+          id: 405
+          name: Educational Services
+        IAB5-4:
+          id: 405
+          name: Educational Services
+        IAB5-5:
+          id: 405
+          name: Educational Services
+        IAB5-6:
+          id: 405
+          name: Educational Services
+        IAB5-7:
+          id: 405
+          name: Educational Services
+        IAB5-8:
+          id: 405
+          name: Educational Services
+        IAB5-9:
+          id: 405
+          name: Educational Services
+        IAB7-1:
+          id: 406
+          name: Health Care Services
+        IAB7-10:
+          id: 406
+          name: Health Care Services
+        IAB7-11:
+          id: 406
+          name: Health Care Services
+        IAB7-12:
+          id: 406
+          name: Health Care Services
+        IAB7-13:
+          id: 406
+          name: Health Care Services
+        IAB7-14:
+          id: 406
+          name: Health Care Services
+        IAB7-15:
+          id: 406
+          name: Health Care Services
+        IAB7-16:
+          id: 406
+          name: Health Care Services
+        IAB7-17:
+          id: 406
+          name: Health Care Services
+        IAB7-18:
+          id: 406
+          name: Health Care Services
+        IAB7-19:
+          id: 406
+          name: Health Care Services
+        IAB7-2:
+          id: 406
+          name: Health Care Services
+        IAB7-20:
+          id: 406
+          name: Health Care Services
+        IAB7-21:
+          id: 406
+          name: Health Care Services
+        IAB7-22:
+          id: 406
+          name: Health Care Services
+        IAB7-23:
+          id: 406
+          name: Health Care Services
+        IAB7-24:
+          id: 406
+          name: Health Care Services
+        IAB7-25:
+          id: 406
+          name: Health Care Services
+        IAB7-26:
+          id: 406
+          name: Health Care Services
+        IAB7-27:
+          id: 406
+          name: Health Care Services
+        IAB7-28:
+          id: 406
+          name: Health Care Services
+        IAB7-29:
+          id: 406
+          name: Health Care Services
+        IAB7-3:
+          id: 406
+          name: Health Care Services
+        IAB7-30:
+          id: 406
+          name: Health Care Services
+        IAB7-31:
+          id: 406
+          name: Health Care Services
+        IAB7-32:
+          id: 402
+          name: Pharmaceuticals
+        IAB7-33:
+          id: 406
+          name: Health Care Services
+        IAB7-34:
+          id: 406
+          name: Health Care Services
+        IAB7-35:
+          id: 406
+          name: Health Care Services
+        IAB7-36:
+          id: 406
+          name: Health Care Services
+        IAB7-37:
+          id: 406
+          name: Health Care Services
+        IAB7-38:
+          id: 406
+          name: Health Care Services
+        IAB7-39:
+          id: 406
+          name: Health Care Services
+        IAB7-4:
+          id: 406
+          name: Health Care Services
+        IAB7-40:
+          id: 406
+          name: Health Care Services
+        IAB7-41:
+          id: 406
+          name: Health Care Services
+        IAB7-42:
+          id: 406
+          name: Health Care Services
+        IAB7-43:
+          id: 406
+          name: Health Care Services
+        IAB7-44:
+          id: 433
+          name: Drug Stores
+        IAB7-45:
+          id: 406
+          name: Health Care Services
+        IAB7-5:
+          id: 406
+          name: Health Care Services
+        IAB7-6:
+          id: 406
+          name: Health Care Services
+        IAB7-7:
+          id: 406
+          name: Health Care Services
+        IAB7-8:
+          id: 406
+          name: Health Care Services
+        IAB7-9:
+          id: 406
+          name: Health Care Services
+        IAB8-1:
+          id: 394
+          name: Food
+        IAB8-10:
+          id: 394
+          name: Food
+        IAB8-11:
+          id: 394
+          name: Food
+        IAB8-12:
+          id: 394
+          name: Food
+        IAB8-13:
+          id: 394
+          name: Food
+        IAB8-14:
+          id: 394
+          name: Food
+        IAB8-15:
+          id: 394
+          name: Food
+        IAB8-16:
+          id: 394
+          name: Food
+        IAB8-17:
+          id: 394
+          name: Food
+        IAB8-18:
+          id: 400
+          name: Beer/Wine/Liquor
+        IAB8-2:
+          id: 394
+          name: Food
+        IAB8-3:
+          id: 394
+          name: Food
+        IAB8-4:
+          id: 394
+          name: Food
+        IAB8-5:
+          id: 400
+          name: Beer/Wine/Liquor
+        IAB8-6:
+          id: 401
+          name: Beverages
+        IAB8-7:
+          id: 394
+          name: Food
+        IAB8-8:
+          id: 394
+          name: Food
+        IAB8-9:
+          id: 407
+          name: Restaurant/Fast Food
+        IAB9-1:
+          id: 392
+          name: Entertainment
+        IAB9-11:
+          id: 404
+          name: Publishing
+        IAB9-15:
+          id: 404
+          name: Publishing
+        IAB9-16:
+          id: 392
+          name: Entertainment
+        IAB9-18:
+          id: 393
+          name: Business Services
+        IAB9-19:
+          id: 418
+          name: Jewelry
+        IAB9-23:
+          id: 424
+          name: Photographic Equipment
+        IAB9-24:
+          id: 392
+          name: Entertainment
+        IAB9-25:
+          id: 392
+          name: Entertainment
+        IAB9-3:
+          id: 418
+          name: Jewelry
+        IAB9-30:
+          id: 427
+          name: Toys/Games
+        IAB9-7:
+          id: 413
+          name: Gaming
+        IAB9-5:
+          id: 414
+          name: Gambling
+        IAB9-6:
+          id: 412
+          name: Household Products
+        IAB9-9:
+          id: 426
+          name: Tobacco
+      lastUpdated: 1755699702691
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 240712
+          lineNumber: 1
+          fileName: >-
+            https://edition.cnn.com/media/sites/js/bundles/cnn-edition-adfuel-eaaa2bfaf54830c2161b76b8a86d02a76d717be631693569c4ee50a78091a878.min.js
+          source: '    at https://edition.cnn.com/media/sites/js/bundles/cnn-edition-adfuel-eaaa2bfaf54830c2161b76b8a86d02a76d717be631693569c4ee50a78091a878.min.js:1:240712'
+        - columnNumber: 239987
+          lineNumber: 1
+          fileName: >-
+            https://edition.cnn.com/media/sites/js/bundles/cnn-edition-adfuel-eaaa2bfaf54830c2161b76b8a86d02a76d717be631693569c4ee50a78091a878.min.js
+          functionName: ie
+          source: '    at ie (https://edition.cnn.com/media/sites/js/bundles/cnn-edition-adfuel-eaaa2bfaf54830c2161b76b8a86d02a76d717be631693569c4ee50a78091a878.min.js:1:239987)'
+      type: Storage.LocalStorage
+      location: >-
+        https://edition.cnn.com/2025/03/28/entertainment/video/kindness-contestants-survivor-competitor-with-autism-digvid
+  wmConfigCacheStart-psmFFClient-CNN-cnn.com:
+    value: 1755699703059
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 3058
+          lineNumber: 9
+          fileName: >-
+            https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js
+          functionName: ra.set
+          source: '    at ra.set (https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js:9:3058)'
+        - columnNumber: 11943
+          lineNumber: 9
+          fileName: >-
+            https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js
+          functionName: o
+          source: '    at o (https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js:9:11943)'
+      type: Storage.LocalStorage
+      location: >-
+        https://edition.cnn.com/2025/03/28/entertainment/video/kindness-contestants-survivor-competitor-with-autism-digvid
+  top-player::cc-settings:
+    value: {}
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 217516
+          lineNumber: 8
+          fileName: >-
+            https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer
+          functionName: Object._setItem
+          source: '    at Object._setItem (https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer:8:217516)'
+        - columnNumber: 217619
+          lineNumber: 8
+          fileName: >-
+            https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer
+          functionName: Object._setAndForgetSync
+          source: '    at Object._setAndForgetSync (https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer:8:217619)'
+      type: Storage.LocalStorage
+      location: >-
+        https://edition.cnn.com/2025/03/28/entertainment/video/kindness-contestants-survivor-competitor-with-autism-digvid
+  logger.b59edc73-1f4b-4e20-894b-59bdd2ae485d.ack:
+    value: 1755699708115
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 12081
+          lineNumber: 1
+          fileName: >-
+            https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js
+          functionName: be.set
+          source: '    at be.set (https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js:1:12081)'
+        - columnNumber: 19184
+          lineNumber: 1
+          fileName: >-
+            https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js
+          functionName: Q._ack
+          source: '    at Q._ack (https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js:1:19184)'
+      type: Storage.LocalStorage
+      location: >-
+        https://edition.cnn.com/2025/03/28/entertainment/video/kindness-contestants-survivor-competitor-with-autism-digvid
+  logger.b59edc73-1f4b-4e20-894b-59bdd2ae485d.reclaimStart:
+    value: null
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 12081
+          lineNumber: 1
+          fileName: >-
+            https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js
+          functionName: be.set
+          source: '    at be.set (https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js:1:12081)'
+        - columnNumber: 19236
+          lineNumber: 1
+          fileName: >-
+            https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js
+          functionName: Q._ack
+          source: '    at Q._ack (https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js:1:19236)'
+      type: Storage.LocalStorage
+      location: >-
+        https://edition.cnn.com/2025/03/28/entertainment/video/kindness-contestants-survivor-competitor-with-autism-digvid
+  bitmovinplayer_config:
+    value:
+      b:
+        - 86789450.32205866
+        - 69156491.37270543
+        - 51568104.5349841
+      b_t: 1755699708392
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 1390272
+          lineNumber: 8
+          fileName: >-
+            https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer
+          functionName: e.<computed>.<computed> [as save]
+          source: '    at e.<computed>.<computed> [as save] (https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer:8:1390272)'
+        - columnNumber: 1389335
+          lineNumber: 8
+          fileName: >-
+            https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer
+          functionName: e.<computed>.<computed> [as set]
+          source: '    at e.<computed>.<computed> [as set] (https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer:8:1389335)'
+      type: Storage.LocalStorage
+      location: >-
+        https://edition.cnn.com/2025/03/28/entertainment/video/kindness-contestants-survivor-competitor-with-autism-digvid
+  logger.b59edc73-1f4b-4e20-894b-59bdd2ae485d.inProgress:
+    value: {}
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 12081
+          lineNumber: 1
+          fileName: >-
+            https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js
+          functionName: be.set
+          source: '    at be.set (https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js:1:12081)'
+        - columnNumber: 16959
+          lineNumber: 1
+          fileName: >-
+            https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js
+          functionName: new Q
+          source: '    at new Q (https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js:1:16959)'
+      type: Storage.LocalStorage
+      location: >-
+        https://edition.cnn.com/2025/03/28/entertainment/video/kindness-contestants-survivor-competitor-with-autism-digvid
+  logger.b59edc73-1f4b-4e20-894b-59bdd2ae485d.queue:
+    value: []
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 12081
+          lineNumber: 1
+          fileName: >-
+            https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js
+          functionName: be.set
+          source: '    at be.set (https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js:1:12081)'
+        - columnNumber: 17001
+          lineNumber: 1
+          fileName: >-
+            https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js
+          functionName: new Q
+          source: '    at new Q (https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js:1:17001)'
+      type: Storage.LocalStorage
+      location: >-
+        https://edition.cnn.com/2025/03/28/entertainment/video/kindness-contestants-survivor-competitor-with-autism-digvid
+  top-player::cc-enabled:
+    value: false
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 217516
+          lineNumber: 8
+          fileName: >-
+            https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer
+          functionName: Object._setItem
+          source: '    at Object._setItem (https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer:8:217516)'
+        - columnNumber: 217619
+          lineNumber: 8
+          fileName: >-
+            https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer
+          functionName: Object._setAndForgetSync
+          source: '    at Object._setAndForgetSync (https://registry.api.cnn.io/bundles/fave/topplayer-53bcb37b/topplayer:8:217619)'
+      type: Storage.LocalStorage
+      location: >-
+        https://edition.cnn.com/2025/03/28/entertainment/video/kindness-contestants-survivor-competitor-with-autism-digvid
+  wmFeatureFlagUserId-psmFFClient-CNN-cnn.com:
+    value: e3b59125-ab4b-4945-91b0-e2dc4ab7867f
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 3058
+          lineNumber: 9
+          fileName: >-
+            https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js
+          functionName: ra.set
+          source: '    at ra.set (https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js:9:3058)'
+        - columnNumber: 11619
+          lineNumber: 9
+          fileName: >-
+            https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js
+          functionName: io.init
+          source: '    at io.init (https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js:9:11619)'
+      type: Storage.LocalStorage
+      location: >-
+        https://edition.cnn.com/2025/03/28/entertainment/video/kindness-contestants-survivor-competitor-with-autism-digvid
+  wmFeatureFlagConfig-psmFFClient-CNN-cnn.com:
+    value:
+      featureFlagLibraryVersion: '0.1'
+      flags:
+        - defaultValue: false
+          id: inBrainTemplateBeta
+          cohorts:
+            - cohortCriteria:
+                - cohortCriteriaId: 0
+                  requiredFieldValues:
+                    - tbs
+                    - trutv
+                  requiredFieldName: brand
+              cohortId: 0
+              cohortPriority: 0
+              stickinessProperty: ffUserId
+              rolloutValue: 50
+            - cohortCriteria:
+                - cohortCriteriaId: 0
+                  requiredFieldValues:
+                    - eleague
+                  requiredFieldName: brand
+              cohortId: 1
+              cohortPriority: 1
+              stickinessProperty: ffUserId
+              rolloutValue: 100
+          name: inBrainTemplateBeta
+          type: boolean
+          workspaceId: 52
+        - defaultValue: true
+          id: idresolve
+          cohorts: []
+          name: idresolve
+          type: boolean
+          workspaceId: 52
+        - defaultValue: true
+          id: doppler-send-token-event
+          cohorts: []
+          name: doppler-send-token-event
+          type: boolean
+          workspaceId: 52
+        - defaultValue: false
+          id: inbrain
+          cohorts:
+            - cohortCriteria:
+                - cohortCriteriaId: 0
+                  requiredFieldValues:
+                    - eleague
+                    - tbs
+                    - tnt
+                    - trutv
+                    - adult swim
+                  requiredFieldName: brand
+              cohortId: 0
+              cohortPriority: 0
+              stickinessProperty: ffUserId
+              rolloutValue: 100
+            - cohortCriteria:
+                - cohortCriteriaId: 0
+                  requiredFieldValues:
+                    - discovery
+                  requiredFieldName: brand
+                - cohortCriteriaId: 1
+                  requiredFieldValues:
+                    - psmFFClient-discovery-discoveryplus.com
+                  requiredFieldName: ClientID
+              cohortId: 1
+              cohortPriority: 1
+              stickinessProperty: ffUserId
+              rolloutValue: 0
+          name: inbrain
+          type: boolean
+          workspaceId: 52
+        - defaultValue: false
+          id: isInHHIDExperiment
+          cohorts:
+            - cohortCriteria:
+                - cohortCriteriaId: 0
+                  requiredFieldValues:
+                    - safari
+                  requiredFieldName: browser
+                - cohortCriteriaId: 1
+                  requiredFieldValues:
+                    - cnn
+                    - eleague
+                  requiredFieldName: brand
+              cohortId: 0
+              cohortPriority: 0
+              stickinessProperty: ffUserId
+              rolloutValue: 100
+          name: isInHHIDExperiment
+          type: boolean
+          workspaceId: 52
+        - defaultValue: false
+          id: sendAuthToken2
+          cohorts:
+            - cohortCriteria:
+                - cohortCriteriaId: 0
+                  requiredFieldValues:
+                    - trutv
+                    - cnn
+                  requiredFieldName: brand
+              cohortId: 0
+              cohortPriority: 0
+              stickinessProperty: ffUserId
+              rolloutValue: 50
+          name: sendAuthToken2
+          type: boolean
+          workspaceId: 52
+        - defaultValue: false
+          id: inbrain.econ
+          cohorts:
+            - cohortCriteria:
+                - cohortCriteriaId: 0
+                  requiredFieldValues:
+                    - eleague
+                  requiredFieldName: brand
+              cohortId: 0
+              cohortPriority: 0
+              stickinessProperty: ffUserId
+              rolloutValue: 50
+            - cohortCriteria:
+                - cohortCriteriaId: 0
+                  requiredFieldValues:
+                    - cnn
+                  requiredFieldName: brand
+              cohortId: 1
+              cohortPriority: 1
+              stickinessProperty: ffUserId
+              rolloutValue: 50
+            - cohortCriteria:
+                - cohortCriteriaId: 0
+                  requiredFieldValues:
+                    - trutv
+                  requiredFieldName: brand
+              cohortId: 2
+              cohortPriority: 2
+              stickinessProperty: ffUserId
+              rolloutValue: 50
+            - cohortCriteria:
+                - cohortCriteriaId: 0
+                  requiredFieldValues:
+                    - tbs
+                  requiredFieldName: brand
+              cohortId: 3
+              cohortPriority: 3
+              stickinessProperty: ffUserId
+              rolloutValue: 50
+            - cohortCriteria:
+                - cohortCriteriaId: 0
+                  requiredFieldValues:
+                    - tnt
+                  requiredFieldName: brand
+              cohortId: 4
+              cohortPriority: 4
+              stickinessProperty: ffUserId
+              rolloutValue: 50
+          name: inbrain.econ
+          type: boolean
+          workspaceId: 52
+        - defaultValue: true
+          id: sendHHID
+          cohorts: []
+          name: sendHHID
+          type: boolean
+          workspaceId: 52
+        - defaultValue: true
+          id: inbrainV1
+          cohorts:
+            - cohortCriteria:
+                - cohortCriteriaId: 0
+                  requiredFieldValues:
+                    - tnt
+                    - trutv
+                    - tbs
+                    - eleague
+                  requiredFieldName: brand
+              cohortId: 0
+              cohortPriority: 0
+              stickinessProperty: ffUserId
+              rolloutValue: 0
+          name: inbrainV1
+          type: boolean
+          workspaceId: 52
+        - defaultValue: false
+          id: aatest
+          cohorts:
+            - cohortCriteria: []
+              cohortId: 0
+              cohortPriority: 0
+              stickinessProperty: ffUserId
+              rolloutValue: 50
+          name: aatest
+          type: boolean
+          workspaceId: 52
+        - defaultValue: false
+          id: inBrainRecommendationsBeta
+          cohorts: []
+          name: inBrainRecommendationsBeta
+          type: boolean
+          workspaceId: 52
+        - defaultValue: false
+          id: auth-service
+          cohorts:
+            - cohortCriteria:
+                - cohortCriteriaId: 0
+                  requiredFieldValues:
+                    - prism
+                    - CNN
+                    - foodnetwork
+                    - Bleacher Report
+                    - food
+                    - hgtv
+                    - tlc
+                    - TNT
+                    - Adult Swim
+                    - TBS
+                    - TRUTV
+                    - tlc
+                    - discoverytv
+                    - travelchannel
+                    - animalplanet
+                  requiredFieldName: brand
+              cohortId: 0
+              cohortPriority: 0
+              stickinessProperty: ffUserId
+              rolloutValue: 100
+          name: auth-service
+          type: boolean
+          workspaceId: 52
+        - defaultValue: false
+          id: doppler-pubsub-event
+          cohorts:
+            - cohortCriteria:
+                - cohortCriteriaId: 0
+                  requiredFieldValues:
+                    - Adult Swim
+                  requiredFieldName: brand
+              cohortId: 0
+              cohortPriority: 0
+              stickinessProperty: ffUserId
+              rolloutValue: 100
+          name: doppler-pubsub-event
+          type: boolean
+          workspaceId: 52
+        - defaultValue: true
+          id: doppler-identity-onstart
+          cohorts: []
+          name: doppler-identity-onstart
+          type: boolean
+          workspaceId: 52
+        - defaultValue: false
+          id: doppler-heartbeat-event
+          cohorts:
+            - cohortCriteria:
+                - cohortCriteriaId: 0
+                  requiredFieldValues:
+                    - tcm
+                    - eleague
+                    - tnt
+                    - trutv
+                  requiredFieldName: brand
+              cohortId: 0
+              cohortPriority: 0
+              stickinessProperty: ffUserId
+              rolloutValue: 100
+            - cohortCriteria:
+                - cohortCriteriaId: 0
+                  requiredFieldValues:
+                    - discovery
+                    - hbo max
+                    - max
+                  requiredFieldName: brand
+              cohortId: 1
+              cohortPriority: 1
+              stickinessProperty: ffUserId
+              rolloutValue: 0
+          name: doppler-heartbeat-event
+          type: boolean
+          workspaceId: 52
+        - defaultValue: true
+          id: outside-us-location-check
+          cohorts: []
+          name: outside-us-location-check
+          type: boolean
+          workspaceId: 52
+        - defaultValue: false
+          id: inBrainSurvey
+          cohorts:
+            - cohortCriteria:
+                - cohortCriteriaId: 0
+                  requiredFieldValues:
+                    - eleague
+                  requiredFieldName: brand
+              cohortId: 0
+              cohortPriority: 0
+              stickinessProperty: ffUserId
+              rolloutValue: 100
+          name: inBrainSurvey
+          type: boolean
+          workspaceId: 52
+        - defaultValue: false
+          id: isInAuthTokenExperiment
+          cohorts:
+            - cohortCriteria:
+                - cohortCriteriaId: 0
+                  requiredFieldValues:
+                    - prism
+                    - cnn
+                  requiredFieldName: brand
+              cohortId: 0
+              cohortPriority: 0
+              stickinessProperty: ffUserId
+              rolloutValue: 100
+          name: isInAuthTokenExperiment
+          type: boolean
+          workspaceId: 52
+        - defaultValue: true
+          id: doppler-identity-oncomplete
+          cohorts: []
+          name: doppler-identity-oncomplete
+          type: boolean
+          workspaceId: 52
+        - defaultValue: false
+          id: sendAuthToken
+          cohorts:
+            - cohortCriteria: []
+              cohortId: 0
+              cohortPriority: 0
+              stickinessProperty: ffUserId
+              rolloutValue: 90
+          name: sendAuthToken
+          type: boolean
+          workspaceId: 52
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 3058
+          lineNumber: 9
+          fileName: >-
+            https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js
+          functionName: ra.set
+          source: '    at ra.set (https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js:9:3058)'
+        - columnNumber: 440
+          lineNumber: 10
+          fileName: >-
+            https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js
+          functionName: io.loadAndSetRemoteConfig
+          source: '    at io.loadAndSetRemoteConfig (https://lightning.cnn.com/cdp/psm/i/web/release/4.2.0/psm.legacy.min.umd.js:10:440)'
+      type: Storage.LocalStorage
+      location: >-
+        https://edition.cnn.com/2025/03/28/entertainment/video/kindness-contestants-survivor-competitor-with-autism-digvid
+  connect-location-data:
+    value:
+      value:
+        country: GB
+        consentRequired: 1
+      expiresAt: 1756304502741
+    firstPartyStorage: false
+    log:
+      stack:
+        - columnNumber: 253
+          lineNumber: 13
+          fileName: >-
+            https://get.s-onetag.com/c15ddde9-ec7d-4a49-b8ca-7a21bc4b943b/tag.min.js
+          functionName: J.oa
+          source: '    at J.oa (https://get.s-onetag.com/c15ddde9-ec7d-4a49-b8ca-7a21bc4b943b/tag.min.js:13:253)'
+        - columnNumber: 358
+          lineNumber: 12
+          fileName: >-
+            https://get.s-onetag.com/c15ddde9-ec7d-4a49-b8ca-7a21bc4b943b/tag.min.js
+          functionName: J.<anonymous>
+          source: '    at J.<anonymous> (https://get.s-onetag.com/c15ddde9-ec7d-4a49-b8ca-7a21bc4b943b/tag.min.js:12:358)'
+      type: Storage.LocalStorage
+      location: >-
+        https://edition.cnn.com/2025/03/28/entertainment/video/kindness-contestants-survivor-competitor-with-autism-digvid
+  debug:
+    value: undefined
+    firstPartyStorage: false

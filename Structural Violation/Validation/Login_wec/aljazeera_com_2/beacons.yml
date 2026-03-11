@@ -1,0 +1,204 @@
+- url: https://www.googletagmanager.com/gtag/js?id=G-XN9JB9Q0M1
+  query:
+    id: G-XN9JB9Q0M1
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:00:16 GMT
+  stack:
+    - fileName: >-
+        https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+      source: >-
+        requested from
+        https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://static.chartbeat.com/js/chartbeat.js
+  query: null
+  filter: '||static.chartbeat.com/js/chartbeat.js$script,redirect=chartbeat.js'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:00:16 GMT
+  stack:
+    - fileName: >-
+        https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+      source: >-
+        requested from
+        https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+        and matched with easyprivacy.txt filter
+        ||static.chartbeat.com/js/chartbeat.js$script,redirect=chartbeat.js
+  occurrances: 1
+- url: https://www.googletagmanager.com/gtm.js?id=GTM-MJWQ5L2
+  query:
+    id: GTM-MJWQ5L2
+  filter: '||googletagmanager.com^'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:00:16 GMT
+  stack:
+    - fileName: >-
+        https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+      source: >-
+        requested from
+        https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+        and matched with easyprivacy.txt filter ||googletagmanager.com^
+  occurrances: 1
+- url: https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz
+  query: null
+  filter: '||amplitude.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:00:16 GMT
+  stack:
+    - fileName: >-
+        https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+      source: >-
+        requested from
+        https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+        and matched with easyprivacy.txt filter ||amplitude.com^$third-party
+  occurrances: 1
+- url: >-
+    https://ping.chartbeat.net/ping?h=aljazeera.com&p=%2Fvideo%2Ffeatured-documentaries%2F2025%2F5%2F28%2Ffight-for-the-pacific-episode-2-fallout&u=C1xvtzgSKAqCxrtQH&d=aljazeera.com&g=3291&g0=episode%2CFeatured%20Documentaries%2CDocumentary&g1=No%20Author&g4=Article%20Page&n=1&f=00001&c=0&x=0&m=0&y=1438&o=1680&w=927&j=45&R=1&W=0&I=0&E=0&e=0&r=&PA=https%3A%2F%2Fwww.aljazeera.com%2Fvideo%2Ffeatured-documentaries%2F2025%2F5%2F28%2Ffight-for-the-pacific-episode-2-fallout&b=656&t=DRJlamQY36k9GzLhCxt8TdjU8Vd&V=150&i=Fight%20for%20the%20Pacific%20%E2%80%93%20Episode%202%3A%20Fallout%20Zone&tz=-60&_acct=anon&sn=1&sv=DYtfazCX9UHQDq4ByWCI6KSyDhV2og&sr=external&sd=1&im=067b0fff&_
+  query:
+    h: aljazeera.com
+    p: >-
+      /video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+    u: C1xvtzgSKAqCxrtQH
+    d: aljazeera.com
+    g: 3291
+    g0: episode,Featured Documentaries,Documentary
+    g1: No Author
+    g4: Article Page
+    'n': 1
+    f: '00001'
+    c: 0
+    x: 0
+    m: 0
+    'y': 1438
+    o: 1680
+    w: 927
+    j: 45
+    R: 1
+    W: 0
+    I: 0
+    E: 0
+    e: 0
+    r: ''
+    PA: >-
+      https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+    b: 656
+    t: DRJlamQY36k9GzLhCxt8TdjU8Vd
+    V: 150
+    i: 'Fight for the Pacific – Episode 2: Fallout Zone'
+    tz: -60
+    _acct: anon
+    sn: 1
+    sv: DYtfazCX9UHQDq4ByWCI6KSyDhV2og
+    sr: external
+    sd: 1
+    im: 067b0fff
+    _: null
+  filter: /ping?h=
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:00:17 GMT
+  stack:
+    - fileName: >-
+        https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+      source: >-
+        requested from
+        https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+        and matched with easyprivacy.txt filter /ping?h=
+  occurrances: 1
+- url: >-
+    https://region1.google-analytics.com/g/collect?v=2&tid=G-XN9JB9Q0M1&gtm=45je58i1v894171532za200zd894171532&_p=1755698416494&gcd=13l3l3l3l1l1&npa=0&dma=0&tcfd=10000&tag_exp=101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948812~104948813&cid=1717486213.1755698417&ul=en-gb&sr=800x600&uaa=&uab=&uafvl=&uamb=0&uam=&uap=Windows&uapv=&uaw=0&are=1&frm=0&pscdl=&ngs=1&_s=1&dt=Fight%20for%20the%20Pacific%20%E2%80%93%20Episode%202%3A%20Fallout%20Zone&dl=https%3A%2F%2Fwww.aljazeera.com%2Fvideo%2Ffeatured-documentaries%2F2025%2F5%2F28%2Ffight-for-the-pacific-episode-2-fallout&sid=1755698417&sct=1&seg=0&_tu=AAg&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.anonymize_ip=true&ep.dimension15=Web&ep.dimension1=Documentary&ep.dimension2=Documentary&ep.dimension3=Asia%20Pacific%2C%20Marshall%20Islands%2C%20New%20Zealand%2C%20United%20States%2C%20US%20%26%20Canada&ep.dimension6=episode&ep.dimension8=Documentary%2C%20Asia%20Pacific%2C%20Marshall%20Islands%2C%20New%20Zealand%2C%20United%20States%2C%20US%20%26%20Canada&ep.dimension10=BC-6373495422112&ep.dimension11=2025-05-28T16%3A30%3A00&ep.dimension12=Featured%20Documentaries&ep.dimension13=Article%20Page&ep.dimension14=3733255&ep.dimension17=2025-05-27T09%3A45%3A18&ep.dimension19=fight-for-the-pacific-episode-2-fallout&ep.dimension26=Others&tfd=864
+  query:
+    v: 2
+    tid: G-XN9JB9Q0M1
+    gtm: 45je58i1v894171532za200zd894171532
+    _p: 1755698416494
+    gcd: 13l3l3l3l1l1
+    npa: 0
+    dma: 0
+    tcfd: 10000
+    tag_exp: >-
+      101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948812~104948813
+    cid: 1717486213.1755698
+    ul: en-gb
+    sr: 800x600
+    uaa: ''
+    uab: ''
+    uafvl: ''
+    uamb: 0
+    uam: ''
+    uap: Windows
+    uapv: ''
+    uaw: 0
+    are: 1
+    frm: 0
+    pscdl: ''
+    ngs: 1
+    _s: 1
+    dt: 'Fight for the Pacific – Episode 2: Fallout Zone'
+    dl: >-
+      https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+    sid: 1755698417
+    sct: 1
+    seg: 0
+    _tu: AAg
+    en: page_view
+    _fv: 1
+    _nsi: 1
+    _ss: 1
+    _ee: 1
+    ep.anonymize_ip: true
+    ep.dimension15: Web
+    ep.dimension1: Documentary
+    ep.dimension2: Documentary
+    ep.dimension3: Asia Pacific, Marshall Islands, New Zealand, United States, US & Canada
+    ep.dimension6: episode
+    ep.dimension8: >-
+      Documentary, Asia Pacific, Marshall Islands, New Zealand, United States,
+      US & Canada
+    ep.dimension10: BC-6373495422112
+    ep.dimension11: '2025-05-28T16:30:00'
+    ep.dimension12: Featured Documentaries
+    ep.dimension13: Article Page
+    ep.dimension14: 3733255
+    ep.dimension17: '2025-05-27T09:45:18'
+    ep.dimension19: fight-for-the-pacific-episode-2-fallout
+    ep.dimension26: Others
+    tfd: 864
+  filter: '||google-analytics.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:00:17 GMT
+  stack:
+    - fileName: >-
+        https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+      source: >-
+        requested from
+        https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+        and matched with easyprivacy.txt filter
+        ||google-analytics.com^$third-party
+  occurrances: 1
+- url: https://api.lab.amplitude.com/sdk/vardata
+  query: null
+  filter: '||amplitude.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:00:17 GMT
+  stack:
+    - fileName: >-
+        https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+      source: >-
+        requested from
+        https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+        and matched with easyprivacy.txt filter ||amplitude.com^$third-party
+  occurrances: 1
+- url: https://api2.amplitude.com/2/httpapi
+  query: null
+  filter: '||amplitude.com^$third-party'
+  listName: easyprivacy.txt
+  timestamp: Wed, 20 Aug 2025 14:00:18 GMT
+  stack:
+    - fileName: >-
+        https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+      source: >-
+        requested from
+        https://www.aljazeera.com/video/featured-documentaries/2025/5/28/fight-for-the-pacific-episode-2-fallout
+        and matched with easyprivacy.txt filter ||amplitude.com^$third-party
+  occurrances: 1

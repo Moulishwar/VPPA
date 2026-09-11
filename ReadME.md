@@ -56,7 +56,3 @@ High‑level case study JSON artefacts and some raw result files are **not versi
 - Large JSON case studies, CSV outputs, and certain intermediate result files are **intentionally ignored** (see `.gitignore`) to avoid committing bulky or potentially sensitive artefacts.
 - For full experimental reproduction (including large datasets or site‑specific outputs), please refer to the component‑level `ReadME` files and any supplementary material provided with the dissertation.
 
-## Citation
-
-If you use this toolkit or build on the methodology in academic work, please cite the associated MSc dissertation (details to be filled in with your final thesis title and institution reference).
-
